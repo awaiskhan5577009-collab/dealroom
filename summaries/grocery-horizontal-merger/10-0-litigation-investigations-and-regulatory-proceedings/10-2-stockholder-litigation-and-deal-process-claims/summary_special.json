@@ -1,0 +1,579 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/10-0-litigation-investigations-and-regulatory-proceedings-10-2-stockholder-litig/special",
+ "deal": "grocery-horizontal-merger",
+ "folder": "10.0 Litigation Investigations and Regulatory Proceedings/10.2 Stockholder Litigation and Deal Process Claims",
+ "cluster_phrase": "special",
+ "cluster_slug": "special",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 xlsx) in “10.0 Litigation Investigations and Regulatory Proceedings/10.2 Stockholder Litigation and Deal Process Claims” share the phrase “special”. Companies named in many of them: Meritline Grocers, Inc., Ironhold Grocery Holdings, LP, Cottonwood Companies, Inc. They contain 4 dollar amounts, from $120,000 to $250.0M, and 3 percentages. 3 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example special-committee-minutes-organizational-meeting-and-advisor stands out for secretary, restricted, resolved, further.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "committee",
+   "minutes",
+   "organizational",
+   "meeting",
+   "advisor",
+   "disclosures",
+   "september",
+   "cottonwood",
+   "companies",
+   "board"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meritline Grocers, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Ironhold Grocery Holdings, LP",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 51888,
+   "largest": 59405
+  },
+  "per_document": [
+   {
+    "doc_id": 13915,
+    "file_name": "special-committee-minutes-organizational-meeting-and-advisor-disclosur.docx",
+    "date": null,
+    "distinct_terms": [
+     "secretary",
+     "restricted",
+     "resolved",
+     "further",
+     "procedures",
+     "reviewed",
+     "directors",
+     "present"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Counsel Present: Pemberton Vale LLP",
+      "1. Attendance",
+      "Attended",
+      "2. Call to Order, Quorum, and Purpose of Meeting"
+     ],
+     "numbers": [
+      "27.3%",
+      "$250,000,000",
+      "$120,000",
+      "$6,000,000"
+     ],
+     "companies": [
+      "Corporate Secretary Cottonwood Companies, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 13917,
+    "file_name": "special-dividend-and-merger-process-claims-tracker.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "text",
+     "dividend",
+     "capitalization",
+     "filed",
+     "payment",
+     "shares",
+     "share",
+     "halberd"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Monarch Merger Sub, Inc."
+     ],
+     "sheets": [
+      "Cover & Control",
+      "Matter Log",
+      "Parties & Roles",
+      "Workstream Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 3,
+   "money": 4
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$250,000,000",
+    "context": "“The Special Committee shall review and approve or disapprove any transaction, distribution, recapitalization or other arrangement in which Ironhold or its affiliates receive consideration or economic value in excess of ",
+    "link": {
+     "doc_id": 13915,
+     "preview": "http://localhost:8765/view/13915?q=%22250000000%22",
+     "line": 90
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,000,000",
+    "context": "“Mr. Ashwell disclosed that Ashwell Ridgemont serves as standing strategic advisor to Ironhold Capital Partners, L.P. and receives an annual advisory retainer of $6,000,000 from Ironhold.”",
+    "link": {
+     "doc_id": 13915,
+     "preview": "http://localhost:8765/view/13915?q=%226000000%22",
+     "line": 125
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$120,000",
+    "context": "Counsel reviewed Section 3.7, defining “Related Party Transaction” exceeding $120,000. Counsel noted that the monetary threshold is relevant to the Company’s standard related-party transaction review process.",
+    "link": {
+     "doc_id": 13915,
+     "preview": "http://localhost:8765/view/13915?q=%22120000%22",
+     "line": 103
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "27%",
+    "occurrences": 2
+   },
+   {
+    "text": "27.3%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$120,000",
+   "$250.0M"
+  ]
+ },
+ "tables": {
+  "count": 3,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 13915,
+    "file_name": "special-committee-minutes-organizational-meeting-and-advisor-disclosur.docx",
+    "table_index": 1,
+    "rows": 8,
+    "columns": 5,
+    "header": [
+     "Name / Entity",
+     "Present for Full Meeting / Present for Portion",
+     "Excused Before Executive Session",
+     "Role",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Lena Vaughn",
+      "Present for full meeting",
+      "No",
+      "Chair of Special Committee",
+      "Presided over the meeting; attended as Chair of th"
+     ],
+     [
+      "Harold Beckman",
+      "Present for full meeting",
+      "No",
+      "Special Committee member",
+      "Attended as a Special Committee member; participat"
+     ]
+    ],
+    "introduced_by": "September 29, 2022",
+    "summary": "8 rows x 5 columns: Name / Entity, Present for Full Meeting / Present for Portion, Excused Before Executive Session, Role, Notes",
+    "link": {
+     "doc_id": 13915,
+     "preview": "http://localhost:8765/view/13915?q=%22Name++Entity%22"
+    }
+   },
+   {
+    "doc_id": 13915,
+    "file_name": "special-committee-minutes-organizational-meeting-and-advisor-disclosur.docx",
+    "table_index": 2,
+    "rows": 7,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Disclosure Record"
+    ],
+    "first_rows": [
+     [
+      "Advisor",
+      "Ashwell Ridgemont LLP"
+     ],
+     [
+      "Representative",
+      "Robert Ashwell, Managing Director"
+     ]
+    ],
+    "introduced_by": "September 29, 2022",
+    "summary": "7 rows x 2 columns: Item, Disclosure Record",
+    "link": {
+     "doc_id": 13915,
+     "preview": "http://localhost:8765/view/13915?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 13915,
+    "file_name": "special-committee-minutes-organizational-meeting-and-advisor-disclosur.docx",
+    "table_index": 0,
+    "rows": 4,
+    "columns": 3,
+    "header": [
+     "Name",
+     "Role",
+     "Attendance Status"
+    ],
+    "first_rows": [
+     [
+      "Lena Vaughn",
+      "Chair of the Special Committee",
+      "Attended"
+     ],
+     [
+      "Harold Beckman",
+      "Special Committee member",
+      "Attended"
+     ]
+    ],
+    "introduced_by": "The following members of the Special Committee were present at the meeting:",
+    "summary": "4 rows x 3 columns: Name, Role, Attendance Status",
+    "link": {
+     "doc_id": 13915,
+     "preview": "http://localhost:8765/view/13915?q=%22Name%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 13869,
+    "refs": 33,
+    "link": {
+     "doc_id": 13869,
+     "preview": "http://localhost:8765/view/13869"
+    }
+   },
+   {
+    "doc_id": 13870,
+    "refs": 23,
+    "link": {
+     "doc_id": 13870,
+     "preview": "http://localhost:8765/view/13870"
+    }
+   },
+   {
+    "doc_id": 13879,
+    "refs": 3,
+    "link": {
+     "doc_id": 13879,
+     "preview": "http://localhost:8765/view/13879"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 13917,
+    "file_name": "special-dividend-and-merger-process-claims-tracker.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Cover & Control",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Reference",
+       "Last Updated"
+      ],
+      "link": {
+       "doc_id": 13917,
+       "preview": "http://localhost:8765/view/13917",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13917&idx=0"
+      }
+     },
+     {
+      "name": "Matter Log",
+      "rows": 2,
+      "columns": 12,
+      "headers": [
+       "Matter ID",
+       "Caption",
+       "Forum",
+       "Case Number",
+       "Filed Date",
+       "Matter Owner",
+       "Counsel",
+       "Related Parties / Entities"
+      ],
+      "link": {
+       "doc_id": 13917,
+       "preview": "http://localhost:8765/view/13917",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13917&idx=1"
+      }
+     },
+     {
+      "name": "Parties & Roles",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Full Legal Name",
+       "Short Name",
+       "Tracker Role",
+       "Side / Category",
+       "Entity Type",
+       "Jurisdiction",
+       "Parent / Affiliate",
+       "Primary Workstream(s)"
+      ],
+      "link": {
+       "doc_id": 13917,
+       "preview": "http://localhost:8765/view/13917",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13917&idx=2"
+      }
+     },
+     {
+      "name": "Workstream Register",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Workstream ID",
+       "Workstream Name",
+       "Topic Category",
+       "Matter Caption",
+       "Current Status",
+       "Lead Cottonwood Contact",
+       "Counsel / Advisor",
+       "Principal Parties / People"
+      ],
+      "link": {
+       "doc_id": 13917,
+       "preview": "http://localhost:8765/view/13917",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13917&idx=3"
+      }
+     },
+     {
+      "name": "Claim Topic Map",
+      "rows": 16,
+      "columns": 10,
+      "headers": [
+       "Claim Topic ID",
+       "Claim Topic",
+       "Workstream ID",
+       "Workstream Name",
+       "Parties / Persons",
+       "Key Fact",
+       "Date / Amount",
+       "Record Source"
+      ],
+      "link": {
+       "doc_id": 13917,
+       "preview": "http://localhost:8765/view/13917",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13917&idx=4"
+      }
+     },
+     {
+      "name": "Special Committee Process",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Name / Entity",
+       "Type",
+       "Role",
+       "Employer / Affiliation",
+       "Effective or Participation Date",
+       "Source Document",
+       "Exact Reference",
+       "Workstream ID"
+      ],
+      "link": {
+       "doc_id": 13917,
+       "preview": "http://localhost:8765/view/13917",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13917&idx=5"
+      }
+     },
+     {
+      "name": "Merger Approval Timeline",
+      "rows": 16,
+      "columns": 9,
+      "headers": [
+       "Date",
+       "Event",
+       "Process Area",
+       "Related Document / Agreement",
+       "Workstream ID",
+       "Parties / Participants",
+       "Amount / Term",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 13917,
+       "preview": "http://localhost:8765/view/13917",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13917&idx=6"
+      }
+     },
+     {
+      "name": "Process Record Index",
+      "rows": 16,
+      "columns": 10,
+      "headers": [
+       "Record ID",
+       "Record Name",
+       "Record Date",
+       "Record Type",
+       "Corporate Records Location / Folder",
+       "Associated Workstream ID",
+       "Relevant Parties / Persons",
+       "Exact Section / Exhibit Reference"
+      ],
+      "link": {
+       "doc_id": 13917,
+       "preview": "http://localhost:8765/view/13917",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13917&idx=7"
+      }
+     },
+     {
+      "name": "Dividend Calculations",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Line Item",
+       "Date",
+       "Input Amount",
+       "Unit",
+       "Formula / Derivation",
+       "Result",
+       "Source",
+       "Workstream ID"
+      ],
+      "link": {
+       "doc_id": 13917,
+       "preview": "http://localhost:8765/view/13917",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13917&idx=8"
+      }
+     },
+     {
+      "name": "Capitalization & Holders",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Holder / Group",
+       "Entity / Category",
+       "Shares",
+       "Ownership %",
+       "Dividend Per Share",
+       "Calculated Dividend Receipt",
+       "Role in Tracker",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 13917,
+       "preview": "http://localhost:8765/view/13917",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13917&idx=9"
+      }
+     },
+     {
+      "name": "Financial Advisor Disclosure",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Advisor",
+       "Role",
+       "Primary Person",
+       "Participation / Engagement Date",
+       "Related Entity",
+       "Relationship / Data Point",
+       "Annual Retainer",
+       "Source Document"
+      ],
+      "link": {
+       "doc_id": 13917,
+       "preview": "http://localhost:8765/view/13917",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13917&idx=10"
+      }
+     },
+     {
+      "name": "Ironhold Tracker",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Item ID",
+       "Entity / Person",
+       "Data Category",
+       "Value",
+       "Date",
+       "Source",
+       "Exact Reference",
+       "Associated Workstream ID"
+      ],
+      "link": {
+       "doc_id": 13917,
+       "preview": "http://localhost:8765/view/13917",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13917&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 13915,
+   "file_name": "special-committee-minutes-organizational-meeting-and-advisor-disclosur.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/10.0 Litigation Investigations and Regulatory Proceedings/10.2 Stockholder Litigation and Deal Process Claims/special-committee-minutes-organizational-meeting-and-advisor-disclosur.docx",
+   "preview": "http://localhost:8765/view/13915"
+  },
+  {
+   "doc_id": 13917,
+   "file_name": "special-dividend-and-merger-process-claims-tracker.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/10.0 Litigation Investigations and Regulatory Proceedings/10.2 Stockholder Litigation and Deal Process Claims/special-dividend-and-merger-process-claims-tracker.xlsx",
+   "preview": "http://localhost:8765/view/13917"
+  }
+ ],
+ "search_text": "special grocery-horizontal-merger 10.0 Litigation Investigations and Regulatory Proceedings/10.2 Stockholder Litigation and Deal Process Claims 2 documents (1 docx, 1 xlsx) in “10.0 Litigation Investigations and Regulatory Proceedings/10.2 Stockholder Litigation and Deal Process Claims” share the phrase “special”. Companies named in many of them: Meritline Grocers, Inc., Ironhold Grocery Holdings, LP, Cottonwood Companies, Inc. They contain 4 dollar amounts, from $120,000 to $250.0M, and 3 percentages. 3 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example special-committee-minutes-organizational-meeting-and-advisor stands out for secretary, restricted, resolved, further. committee minutes organizational meeting advisor disclosures september cottonwood companies board Meritline Grocers, Inc. Ironhold Grocery Holdings, LP Cottonwood Companies, Inc."
+}

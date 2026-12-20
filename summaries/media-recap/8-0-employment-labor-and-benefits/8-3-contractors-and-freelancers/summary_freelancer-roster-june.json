@@ -1,0 +1,573 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/8-0-employment-labor-and-benefits-8-3-contractors-and-freelancers/freelancer-roster-june",
+ "deal": "media-recap",
+ "folder": "8.0 Employment Labor and Benefits/8.3 Contractors and Freelancers",
+ "cluster_phrase": "freelancer roster june",
+ "cluster_slug": "freelancer-roster-june",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “8.0 Employment Labor and Benefits/8.3 Contractors and Freelancers” share the phrase “freelancer roster june”. 2 workbooks with 6 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example mcng-brand-creative-and-promo-freelancer-roster-june-30-2024 stands out for mcng, networks, cable, group.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "header",
+   "field",
+   "text",
+   "value",
+   "date",
+   "workbook",
+   "title",
+   "effective",
+   "engaging"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Role",
+    "workbooks": 2
+   },
+   {
+    "name": "Pay Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Freelancer ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-06-30",
+   "2024-06-30"
+  ],
+  "size_chars": {
+   "smallest": 37940,
+   "largest": 78876
+  },
+  "per_document": [
+   {
+    "doc_id": 18950,
+    "file_name": "mcng-brand-creative-and-promo-freelancer-roster-june-30-2024.xlsx",
+    "date": "2024-06-30",
+    "distinct_terms": [
+     "mcng",
+     "networks",
+     "cable",
+     "group",
+     "brand",
+     "statement",
+     "palisade",
+     "promo"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Cable Networks Group, LLC",
+      "Palisade Networks, Inc.",
+      "Marisol Vega Creative LLC"
+     ],
+     "sheets": [
+      "Cover_Header",
+      "Freelancer_Roster",
+      "Role_List",
+      "Brand_Assignments"
+     ]
+    }
+   },
+   {
+    "doc_id": 18956,
+    "file_name": "meridian-uk-continuity-and-content-operations-freelancer-roster-june-3.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "self",
+     "employed",
+     "manager",
+     "content",
+     "approver",
+     "scheduling",
+     "london",
+     "standard"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Media UK Ltd."
+     ],
+     "sheets": [
+      "Cover",
+      "Active Roster",
+      "Lists",
+      "Role Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 6,
+  "formula_status": {
+   "ok": 6
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 18938,
+    "refs": 5,
+    "link": {
+     "doc_id": 18938,
+     "preview": "http://localhost:8765/view/18938"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 18950,
+    "file_name": "mcng-brand-creative-and-promo-freelancer-roster-june-30-2024.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover_Header",
+      "rows": 9,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 18950,
+       "preview": "http://localhost:8765/view/18950",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18950&idx=0"
+      }
+     },
+     {
+      "name": "Freelancer_Roster",
+      "rows": 97,
+      "columns": 24,
+      "headers": [
+       "As-Of Date",
+       "Freelancer ID",
+       "Freelancer or Loan-Out Name",
+       "Role (validated text)",
+       "Brand Assignment (validated text)",
+       "Engaging Entity (validated text)",
+       "Related Network Participant (validated text)",
+       "Supervising Producer"
+      ],
+      "link": {
+       "doc_id": 18950,
+       "preview": "http://localhost:8765/view/18950",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18950&idx=1"
+      }
+     },
+     {
+      "name": "Role_List",
+      "rows": 7,
+      "columns": 5,
+      "headers": [
+       "Role",
+       "Role Family",
+       "Default Pay Type",
+       "Default Template Code",
+       "Roster Use"
+      ],
+      "link": {
+       "doc_id": 18950,
+       "preview": "http://localhost:8765/view/18950",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18950&idx=2"
+      }
+     },
+     {
+      "name": "Brand_Assignments",
+      "rows": 7,
+      "columns": 5,
+      "headers": [
+       "Brand Assignment",
+       "Primary Entity",
+       "Network / Brand Group",
+       "Trademark or Brand Reference",
+       "Roster Category"
+      ],
+      "link": {
+       "doc_id": 18950,
+       "preview": "http://localhost:8765/view/18950",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18950&idx=3"
+      }
+     },
+     {
+      "name": "Pay_Type_Definitions",
+      "rows": 6,
+      "columns": 5,
+      "headers": [
+       "Pay Type",
+       "Definition",
+       "Typical Unit",
+       "Roster Rate Field",
+       "Invoice Matching Basis"
+      ],
+      "link": {
+       "doc_id": 18950,
+       "preview": "http://localhost:8765/view/18950",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18950&idx=4"
+      }
+     },
+     {
+      "name": "Agreement_Templates",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Creative Services Template Code",
+       "Agreement Template",
+       "Role",
+       "Default Pay Type",
+       "Applies To Brand Assignment",
+       "Primary Entity",
+       "Approval Workflow Term"
+      ],
+      "link": {
+       "doc_id": 18950,
+       "preview": "http://localhost:8765/view/18950",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18950&idx=5"
+      }
+     },
+     {
+      "name": "Work_Locations",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Work Location",
+       "Address",
+       "City",
+       "State / Region",
+       "Country",
+       "Location Type",
+       "Primary Use in Roster",
+       "Office Entity"
+      ],
+      "link": {
+       "doc_id": 18950,
+       "preview": "http://localhost:8765/view/18950",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18950&idx=6"
+      }
+     },
+     {
+      "name": "Approval_Workflow",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Workflow Step",
+       "Approval Workflow Status",
+       "Owner Function",
+       "Roster Field Updated",
+       "Applies To",
+       "Approval Record Field"
+      ],
+      "link": {
+       "doc_id": 18950,
+       "preview": "http://localhost:8765/view/18950",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18950&idx=7"
+      }
+     },
+     {
+      "name": "PO_Register",
+      "rows": 97,
+      "columns": 16,
+      "headers": [
+       "Purchase-Order Number",
+       "Freelancer ID",
+       "Freelancer or Loan-Out Name (formula/text)",
+       "Brand Assignment (formula/text)",
+       "Role (formula/text)",
+       "Pay Type (formula/text)",
+       "Agreement Template (formula/text)",
+       "Creative Services Template Code (formula/text)"
+      ],
+      "link": {
+       "doc_id": 18950,
+       "preview": "http://localhost:8765/view/18950",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18950&idx=8"
+      }
+     },
+     {
+      "name": "Summary_Counts",
+      "rows": 60,
+      "columns": 9,
+      "headers": [
+       "Summary Section",
+       "Brand Assignment",
+       "Role",
+       "Pay Type",
+       "Work Location",
+       "Active Count",
+       "Inactive Count",
+       "Total Count"
+      ],
+      "link": {
+       "doc_id": 18950,
+       "preview": "http://localhost:8765/view/18950",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18950&idx=9"
+      }
+     },
+     {
+      "name": "Change_Log",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Change Date",
+       "Freelancer ID",
+       "Field Updated",
+       "Prior Value",
+       "Updated Value",
+       "Approval Workflow Status",
+       "Roster Sponsor"
+      ],
+      "link": {
+       "doc_id": 18950,
+       "preview": "http://localhost:8765/view/18950",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18950&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 18956,
+    "file_name": "meridian-uk-continuity-and-content-operations-freelancer-roster-june-3.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 18956,
+       "preview": "http://localhost:8765/view/18956",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18956&idx=0"
+      }
+     },
+     {
+      "name": "Active Roster",
+      "rows": 97,
+      "columns": 13,
+      "headers": [
+       "Freelancer ID",
+       "Active Status (controlled text)",
+       "Engaging Entity",
+       "Role (controlled text)",
+       "Role Category (controlled text)",
+       "Work Location (controlled text)",
+       "Engagement Start Date",
+       "Pay Type (controlled text)"
+      ],
+      "link": {
+       "doc_id": 18956,
+       "preview": "http://localhost:8765/view/18956",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18956&idx=1"
+      }
+     },
+     {
+      "name": "Lists",
+      "rows": 23,
+      "columns": 5,
+      "headers": [
+       "List Name",
+       "Code / Display Value",
+       "Applies To Column",
+       "Template or Clause Reference",
+       "Sort Order"
+      ],
+      "link": {
+       "doc_id": 18956,
+       "preview": "http://localhost:8765/view/18956",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18956&idx=2"
+      }
+     },
+     {
+      "name": "Role Summary",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Role",
+       "Role Category",
+       "Active Freelancers",
+       "15 Great Marlborough Street Count",
+       "Remote London Supervised Count",
+       "Earliest Engagement Start Date",
+       "Latest Engagement Start Date",
+       "Pay Type"
+      ],
+      "link": {
+       "doc_id": 18956,
+       "preview": "http://localhost:8765/view/18956",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18956&idx=3"
+      }
+     },
+     {
+      "name": "Roster Totals",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Metric",
+       "Formula / Source",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 18956,
+       "preview": "http://localhost:8765/view/18956",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18956&idx=4"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 6
+    },
+    "formulas": [
+     {
+      "sheet": "Roster Totals",
+      "sheet_index": 4,
+      "cell": "B3",
+      "formula": "=COUNTIF('Active Roster'!B:B,\"Active\")",
+      "status": "ok",
+      "result": "96",
+      "link": {
+       "doc_id": 18956,
+       "preview": "http://localhost:8765/view/18956",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18956&idx=4"
+      }
+     },
+     {
+      "sheet": "Roster Totals",
+      "sheet_index": 4,
+      "cell": "B7",
+      "formula": "=COUNTIFS('Active Roster'!B:B,\"Active\",'Active Roster'!F:F,\"15 Great Marlborough Street, London W1F 7HL\")",
+      "status": "ok",
+      "result": "48",
+      "link": {
+       "doc_id": 18956,
+       "preview": "http://localhost:8765/view/18956",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18956&idx=4"
+      }
+     },
+     {
+      "sheet": "Roster Totals",
+      "sheet_index": 4,
+      "cell": "B8",
+      "formula": "=COUNTIFS('Active Roster'!B:B,\"Active\",'Active Roster'!F:F,\"remote — London supervised\")",
+      "status": "ok",
+      "result": "48",
+      "link": {
+       "doc_id": 18956,
+       "preview": "http://localhost:8765/view/18956",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18956&idx=4"
+      }
+     },
+     {
+      "sheet": "Roster Totals",
+      "sheet_index": 4,
+      "cell": "B9",
+      "formula": "=COUNTIFS('Active Roster'!B:B,\"Active\",'Active Roster'!H:H,\"self-employed day rate\")",
+      "status": "ok",
+      "result": "96",
+      "link": {
+       "doc_id": 18956,
+       "preview": "http://localhost:8765/view/18956",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18956&idx=4"
+      }
+     },
+     {
+      "sheet": "Roster Totals",
+      "sheet_index": 4,
+      "cell": "B10",
+      "formula": "=COUNTIFS('Active Roster'!B:B,\"Active\",'Active Roster'!L:L,\"Self-employed\")",
+      "status": "ok",
+      "result": "96",
+      "link": {
+       "doc_id": 18956,
+       "preview": "http://localhost:8765/view/18956",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18956&idx=4"
+      }
+     },
+     {
+      "sheet": "Roster Totals",
+      "sheet_index": 4,
+      "cell": "B11",
+      "formula": "=COUNTIFS('Active Roster'!B:B,\"Active\",'Active Roster'!I:I,\"Meridian UK Standard Freelance Services Agreement Template v2020.1\")",
+      "status": "ok",
+      "result": "96",
+      "link": {
+       "doc_id": 18956,
+       "preview": "http://localhost:8765/view/18956",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18956&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 18950,
+   "file_name": "mcng-brand-creative-and-promo-freelancer-roster-june-30-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024-06-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/8.0 Employment Labor and Benefits/8.3 Contractors and Freelancers/mcng-brand-creative-and-promo-freelancer-roster-june-30-2024.xlsx",
+   "preview": "http://localhost:8765/view/18950"
+  },
+  {
+   "doc_id": 18956,
+   "file_name": "meridian-uk-continuity-and-content-operations-freelancer-roster-june-3.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/8.0 Employment Labor and Benefits/8.3 Contractors and Freelancers/meridian-uk-continuity-and-content-operations-freelancer-roster-june-3.xlsx",
+   "preview": "http://localhost:8765/view/18956"
+  }
+ ],
+ "search_text": "freelancer roster june media-recap 8.0 Employment Labor and Benefits/8.3 Contractors and Freelancers 2 documents (2 xlsx) in “8.0 Employment Labor and Benefits/8.3 Contractors and Freelancers” share the phrase “freelancer roster june”. 2 workbooks with 6 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example mcng-brand-creative-and-promo-freelancer-roster-june-30-2024 stands out for mcng, networks, cable, group. cover header field text value date workbook title effective engaging"
+}

@@ -1,0 +1,759 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/11-0-tax-11-2-tax-provision-attributes-and-transaction-tax-models/utp-support",
+ "deal": "media-recap",
+ "folder": "11.0 Tax/11.2 Tax Provision Attributes and Transaction Tax Models",
+ "cluster_phrase": "utp support",
+ "cluster_slug": "utp-support",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “11.0 Tax/11.2 Tax Provision Attributes and Transaction Tax Models” share the phrase “utp support”. Companies named in many of them: StreamOne Media Services, LLC, Meridian Media Group, Inc. 2 workbooks with 28 formulas (13 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-federal-rd-credit-and-section-174-utp-support.xlsx stands out for contractor, documentation, project, pictures.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "index",
+   "field",
+   "text",
+   "value",
+   "date",
+   "source",
+   "reference",
+   "notes",
+   "workbook"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "StreamOne Media Services, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Tax Year",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Expected Result",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 51949,
+   "largest": 73147
+  },
+  "per_document": [
+   {
+    "doc_id": 17100,
+    "file_name": "fy2023-federal-rd-credit-and-section-174-utp-support.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "contractor",
+     "documentation",
+     "project",
+     "pictures",
+     "records",
+     "extract",
+     "qualification",
+     "retained"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Pictures, Inc."
+     ],
+     "sheets": [
+      "00_Cover_Index",
+      "01_UTP_Reserve_Summary",
+      "02_FIN48_Tie_Out",
+      "03_174_Position_Support"
+     ]
+    }
+   },
+   {
+    "doc_id": 17103,
+    "file_name": "fy2023-foreign-pe-and-transfer-pricing-utp-support.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "foreign",
+     "filing",
+     "item",
+     "sales",
+     "count",
+     "permanent",
+     "establishment",
+     "salt"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Media UK Ltd.",
+      "Meridian Media Australia Pty Ltd.",
+      "Meridian Broadcast Network, LLC"
+     ],
+     "sheets": [
+      "00_Cover",
+      "01_Data_Dictionary",
+      "02_Entity_Jurisdiction_Master",
+      "03_UTP_Item_List"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 28,
+  "formula_status": {
+   "ok": 13,
+   "unsupported": 15
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 17100,
+    "file_name": "fy2023-federal-rd-credit-and-section-174-utp-support.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 29,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Tab Reference",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 17100,
+       "preview": "http://localhost:8765/view/17100",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17100&idx=0"
+      }
+     },
+     {
+      "name": "01_UTP_Reserve_Summary",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Issue ID",
+       "UTP Reserve Category",
+       "Issue Description",
+       "Entity Scope",
+       "Booked Reserve at December 31, 2023",
+       "Primary Support Sheet",
+       "Additional Support Sheets",
+       "Reserve Narrative"
+      ],
+      "link": {
+       "doc_id": 17100,
+       "preview": "http://localhost:8765/view/17100",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17100&idx=1"
+      }
+     },
+     {
+      "name": "02_FIN48_Tie_Out",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "Issue ID",
+       "FIN 48 Rollforward Source",
+       "Effective Date",
+       "UTP Reserve Category",
+       "Beginning Reserve 01/01/2023",
+       "Current-Year Additions for Positions Taken in 2023",
+       "Current-Year Additions for Prior-Year Positions",
+       "Reductions / Settlements / Lapses"
+      ],
+      "link": {
+       "doc_id": 17100,
+       "preview": "http://localhost:8765/view/17100",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17100&idx=2"
+      }
+     },
+     {
+      "name": "03_174_Position_Support",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Line No.",
+       "Entity",
+       "Tax Year",
+       "R&E Cost Pool / Activity Group",
+       "Tax Return Treatment",
+       "Section 174 UTP Reserve Category",
+       "Reserve Amount",
+       "Workpaper Note"
+      ],
+      "link": {
+       "doc_id": 17100,
+       "preview": "http://localhost:8765/view/17100",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17100&idx=3"
+      }
+     },
+     {
+      "name": "04_RD_Credit_Reserve_Support",
+      "rows": 9,
+      "columns": 11,
+      "headers": [
+       "Reserve Component",
+       "Credit Scope",
+       "Entities Covered",
+       "UTP Reserve Category",
+       "Booked Reserve at December 31, 2023",
+       "Reserve Narrative",
+       "Specific Internal-Use Software Qualification Reserve",
+       "Primary Support Sheet"
+      ],
+      "link": {
+       "doc_id": 17100,
+       "preview": "http://localhost:8765/view/17100",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17100&idx=4"
+      }
+     },
+     {
+      "name": "05_QRE_Entity_Summary",
+      "rows": 21,
+      "columns": 16,
+      "headers": [
+       "Entity",
+       "Credit Jurisdiction",
+       "QRE Category",
+       "Wage QRE",
+       "Supplies QRE",
+       "Rental / Cloud QRE",
+       "Gross Contract Research Cost",
+       "Contract Research Inclusion %"
+      ],
+      "link": {
+       "doc_id": 17100,
+       "preview": "http://localhost:8765/view/17100",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17100&idx=5"
+      }
+     },
+     {
+      "name": "06_StreamOne_Project_Support",
+      "rows": 27,
+      "columns": 17,
+      "headers": [
+       "Project / Activity Group",
+       "Entity",
+       "Location / Team",
+       "Tax Year",
+       "Payroll Population Source",
+       "Wage QRE",
+       "Contractor Cost Source",
+       "Gross Contract Research Cost"
+      ],
+      "link": {
+       "doc_id": 17100,
+       "preview": "http://localhost:8765/view/17100",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17100&idx=6"
+      }
+     },
+     {
+      "name": "07_MeridianPictures_Project_Sup",
+      "rows": 18,
+      "columns": 16,
+      "headers": [
+       "Project / Activity Group",
+       "Entity",
+       "Location / Team",
+       "Tax Year",
+       "Payroll Population Source",
+       "Wage QRE",
+       "Contractor Cost Source",
+       "Gross Contract Research Cost"
+      ],
+      "link": {
+       "doc_id": 17100,
+       "preview": "http://localhost:8765/view/17100",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17100&idx=7"
+      }
+     },
+     {
+      "name": "08_Contractor_Documentation_Mat",
+      "rows": 36,
+      "columns": 13,
+      "headers": [
+       "Entity",
+       "Cost Pool / Activity Group",
+       "Contractor Cost Population Reference",
+       "Gross Contractor Cost",
+       "Contract Research Inclusion %",
+       "Qualified Contract Research QRE",
+       "Documentation Type",
+       "Documentation Present"
+      ],
+      "link": {
+       "doc_id": 17100,
+       "preview": "http://localhost:8765/view/17100",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17100&idx=8"
+      }
+     },
+     {
+      "name": "09_State_Credit_Support",
+      "rows": 14,
+      "columns": 13,
+      "headers": [
+       "Jurisdiction",
+       "Entity",
+       "Tax Year",
+       "State QRE",
+       "Gross Contractor Cost",
+       "Qualified Contract Research QRE",
+       "Credit Computation Reference",
+       "Computed State Credit"
+      ],
+      "link": {
+       "doc_id": 17100,
+       "preview": "http://localhost:8765/view/17100",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17100&idx=9"
+      }
+     },
+     {
+      "name": "10_IUS_Qualification_Workpaper",
+      "rows": 27,
+      "columns": 11,
+      "headers": [
+       "Entity",
+       "Software Activity Group",
+       "User / Business Function",
+       "Intended Use",
+       "IUS Classification Reference",
+       "High-Threshold Innovation Documentation Reference",
+       "QRE Support Sheet",
+       "UTP Reserve Category"
+      ],
+      "link": {
+       "doc_id": 17100,
+       "preview": "http://localhost:8765/view/17100",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17100&idx=10"
+      }
+     },
+     {
+      "name": "11_Source_Register",
+      "rows": 19,
+      "columns": 8,
+      "headers": [
+       "Source ID",
+       "Source Document / Data Set",
+       "Effective Date",
+       "Parties / Entity Scope",
+       "Workbook Use",
+       "Tabs Using Source",
+       "Source Amount / Key Field",
+       "Reconciliation Method"
+      ],
+      "link": {
+       "doc_id": 17100,
+       "preview": "http://localhost:8765/view/17100",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17100&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 17103,
+    "file_name": "fy2023-foreign-pe-and-transfer-pricing-utp-support.xlsx",
+    "sheet_count": 16,
+    "sheets": [
+     {
+      "name": "00_Cover",
+      "rows": 17,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=0"
+      }
+     },
+     {
+      "name": "01_Data_Dictionary",
+      "rows": 37,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Description",
+       "Used On Sheets",
+       "Permitted / Expected Values"
+      ],
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=1"
+      }
+     },
+     {
+      "name": "02_Entity_Jurisdiction_Master",
+      "rows": 8,
+      "columns": 11,
+      "headers": [
+       "Entity / Footprint ID",
+       "Full Legal Name or Operational Footprint",
+       "Short Name",
+       "Role in Workbook",
+       "Jurisdiction / Country",
+       "Parent / Operator",
+       "Identifier Type",
+       "Identifier Value"
+      ],
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=2"
+      }
+     },
+     {
+      "name": "03_UTP_Item_List",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "UTP Item ID",
+       "UTP Item Name",
+       "Reserve Category",
+       "Jurisdiction Scope",
+       "Primary Tax Type",
+       "Covered Entity / Business",
+       "FY2023 FIN 48 Rollforward Line ID",
+       "Issue-Support Sheet"
+      ],
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=3"
+      }
+     },
+     {
+      "name": "04_Foreign_Filing_Crossref",
+      "rows": 14,
+      "columns": 13,
+      "headers": [
+       "Cross-Reference ID",
+       "Tax Year",
+       "Source Workbook",
+       "Source Sheet / Control",
+       "Country",
+       "Entity or Branch",
+       "Tax Type",
+       "Filing Status / Control Result"
+      ],
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=4"
+      }
+     },
+     {
+      "name": "05_PE_Support_Matrix",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "PE Support ID",
+       "Country",
+       "Entity / Operational Footprint",
+       "Workbook Role",
+       "Office / Operations Reference",
+       "Employee Count Where Tracked",
+       "FY2023 Filing Matrix Reference",
+       "Filing Matrix Status / Control Result"
+      ],
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=5"
+      }
+     },
+     {
+      "name": "06_TP_Support",
+      "rows": 13,
+      "columns": 13,
+      "headers": [
+       "TP Support Line ID",
+       "UTP Item ID",
+       "FIN 48 Rollforward Line ID",
+       "Transaction / Support Category",
+       "Payor / Service Recipient / Licensee",
+       "Provider / Licensor / Operator",
+       "Jurisdiction(s)",
+       "Related Entity / Footprint ID(s)"
+      ],
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=6"
+      }
+     },
+     {
+      "name": "07_India_PE_Support",
+      "rows": 8,
+      "columns": 14,
+      "headers": [
+       "Support Line ID",
+       "Support Topic",
+       "Country",
+       "Entity / Operational Footprint",
+       "Office / Operations Reference",
+       "Employee Count",
+       "Source Workbook / Sheet",
+       "Source Formula or Source Fact"
+      ],
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=7"
+      }
+     },
+     {
+      "name": "08_State_Sales_Tax_Support",
+      "rows": 13,
+      "columns": 15,
+      "headers": [
+       "Support Line ID",
+       "UTP Item ID",
+       "FIN 48 Rollforward Line ID",
+       "Tax Type",
+       "Jurisdiction",
+       "Jurisdiction Code",
+       "Registered Filing Entity",
+       "Product Family"
+      ],
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=8"
+      }
+     },
+     {
+      "name": "09_Litigation_Deduct_Support",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Support Line ID",
+       "UTP Item ID",
+       "FIN 48 Rollforward Line ID",
+       "Matter / Issue",
+       "Entity / Business",
+       "Case / Proceeding Identifier",
+       "Tax Issue",
+       "Exposure Low USD"
+      ],
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=9"
+      }
+     },
+     {
+      "name": "10_RD_Credit_Support",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Support Line ID",
+       "UTP Item ID",
+       "FIN 48 Rollforward Line ID",
+       "UTP Item Name",
+       "Reserve Category",
+       "Tax Year",
+       "Covered Entity / Business",
+       "Support Source"
+      ],
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=10"
+      }
+     },
+     {
+      "name": "11_FIN48_Tieout",
+      "rows": 7,
+      "columns": 13,
+      "headers": [
+       "UTP Item ID",
+       "UTP Item Name",
+       "FIN 48 Rollforward Line ID",
+       "Reserve Category",
+       "Opening Reserve USD",
+       "FY2023 Additions USD",
+       "FY2023 Reductions USD",
+       "FY2023 Settlements USD"
+      ],
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 13,
+     "unsupported": 15
+    },
+    "formulas": [
+     {
+      "sheet": "14_Control_Totals",
+      "sheet_index": 14,
+      "cell": "D2",
+      "formula": "=COUNTIF('03_UTP_Item_List'!B:B,\"Transfer pricing\")",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=14"
+      }
+     },
+     {
+      "sheet": "14_Control_Totals",
+      "sheet_index": 14,
+      "cell": "D3",
+      "formula": "=COUNTIF('03_UTP_Item_List'!B:B,\"State sales tax\")",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=14"
+      }
+     },
+     {
+      "sheet": "14_Control_Totals",
+      "sheet_index": 14,
+      "cell": "D4",
+      "formula": "=COUNTIF('03_UTP_Item_List'!B:B,\"R&D credits\")",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=14"
+      }
+     },
+     {
+      "sheet": "14_Control_Totals",
+      "sheet_index": 14,
+      "cell": "D5",
+      "formula": "=COUNTIF('03_UTP_Item_List'!B:B,\"Broadcast advertising litigation tax deductibility\")",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=14"
+      }
+     },
+     {
+      "sheet": "14_Control_Totals",
+      "sheet_index": 14,
+      "cell": "D6",
+      "formula": "=COUNTIF('03_UTP_Item_List'!B:B,\"India PE / India corporate income tax\")",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=14"
+      }
+     },
+     {
+      "sheet": "14_Control_Totals",
+      "sheet_index": 14,
+      "cell": "D7",
+      "formula": "=COUNTIF('02_Entity_Jurisdiction_Master'!D:D,\"Foreign affiliate\")",
+      "status": "ok",
+      "result": "3",
+      "link": {
+       "doc_id": 17103,
+       "preview": "http://localhost:8765/view/17103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17103&idx=14"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 17100,
+   "file_name": "fy2023-federal-rd-credit-and-section-174-utp-support.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/11.0 Tax/11.2 Tax Provision Attributes and Transaction Tax Models/fy2023-federal-rd-credit-and-section-174-utp-support.xlsx",
+   "preview": "http://localhost:8765/view/17100"
+  },
+  {
+   "doc_id": 17103,
+   "file_name": "fy2023-foreign-pe-and-transfer-pricing-utp-support.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/11.0 Tax/11.2 Tax Provision Attributes and Transaction Tax Models/fy2023-foreign-pe-and-transfer-pricing-utp-support.xlsx",
+   "preview": "http://localhost:8765/view/17103"
+  }
+ ],
+ "search_text": "utp support media-recap 11.0 Tax/11.2 Tax Provision Attributes and Transaction Tax Models 2 documents (2 xlsx) in “11.0 Tax/11.2 Tax Provision Attributes and Transaction Tax Models” share the phrase “utp support”. Companies named in many of them: StreamOne Media Services, LLC, Meridian Media Group, Inc. 2 workbooks with 28 formulas (13 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-federal-rd-credit-and-section-174-utp-support.xlsx stands out for contractor, documentation, project, pictures. cover index field text value date source reference notes workbook StreamOne Media Services, LLC Meridian Media Group, Inc."
+}

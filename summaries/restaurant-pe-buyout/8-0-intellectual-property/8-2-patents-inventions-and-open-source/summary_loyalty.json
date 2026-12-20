@@ -1,0 +1,467 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/8-0-intellectual-property-8-2-patents-inventions-and-open-source/loyalty",
+ "deal": "restaurant-pe-buyout",
+ "folder": "8.0 Intellectual Property/8.2 Patents Inventions and Open Source",
+ "cluster_phrase": "loyalty",
+ "cluster_slug": "loyalty",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 docx) in “8.0 Intellectual Property/8.2 Patents Inventions and Open Source” share the phrase “loyalty”. They run from 2023 to 2023-09-08. Companies named in many of them: BSC Technologies, LLC. 15 tables in 1 document. They differ in their subject matter: for example 2023-09-08-loyalty-backend-dependency-review-rewards-routing stands out for codepilot, backend, sbom, route.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "dependency",
+   "review",
+   "rewards",
+   "routing",
+   "service",
+   "version",
+   "content",
+   "security",
+   "notes"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "BSC Technologies, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023-09-08"
+  ],
+  "size_chars": {
+   "smallest": 3895,
+   "largest": 132699
+  },
+  "per_document": [
+   {
+    "doc_id": 33944,
+    "file_name": "2023-09-08-loyalty-backend-dependency-review-rewards-routing-service.eml",
+    "date": "2023-09-08",
+    "distinct_terms": [
+     "codepilot",
+     "backend",
+     "sbom",
+     "route",
+     "excerpts",
+     "quote",
+     "evidence",
+     "path"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Theo, Hanna, Evelyn, Douglas —",
+      "Consumer terms version: 2023-07",
+      "Franchisee developer portal terms version: 2023-06"
+     ],
+     "numbers": [],
+     "companies": [
+      "CodePilot Security, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 33954,
+    "file_name": "boardwalk-loyalty-app-and-developer-portal-terms-exhibit-v2023-07.docx",
+    "date": "2023",
+    "distinct_terms": [
+     "notice",
+     "notices",
+     "third",
+     "documentation",
+     "applicable",
+     "client",
+     "rights",
+     "library"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Boardwalk Loyalty App and Developer Portal Terms Exhibit v2023-07",
+      "Subject",
+      "Kind purpose",
+      "July 1, 2023"
+     ],
+     "numbers": [],
+     "companies": [
+      "Boardwalk Subs, Inc.",
+      "Franchise World Headquarters, LLC",
+      "Boardwalk IP Holdings, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 15,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 33954,
+    "file_name": "boardwalk-loyalty-app-and-developer-portal-terms-exhibit-v2023-07.docx",
+    "table_index": 7,
+    "rows": 21,
+    "columns": 12,
+    "header": [
+     "Notice ID",
+     "App Package / Library Name",
+     "Internal Component Name",
+     "Version / Build Reference",
+     "Function in App",
+     "License Family",
+     "Required Notice Text Location",
+     "Copyright / Attribution Field",
+     "Source Availability Field if Required",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "A-APP-001",
+      "React Native runtime components",
+      "app-mobile-runtime-rn",
+      "0.71.x / BNX-App-2023.07",
+      "UI rendering; app navigation",
+      "MIT-style permissive notice license",
+      "Exhibit C; app NOTICE file; app legal screen",
+      "Copyright Meta Platforms, Inc. and contributors, a"
+     ],
+     [
+      "A-APP-002",
+      "Hermes JavaScript engine runtime",
+      "app-mobile-js-engine",
+      "0.12.x / BNX-App-2023.07",
+      "UI rendering; app performance runtime",
+      "MIT-style permissive notice license",
+      "Exhibit C; app NOTICE file",
+      "Copyright Meta Platforms, Inc. and contributors, a"
+     ]
+    ],
+    "introduced_by": "The following index identifies App Client Libraries, internal component references, build information, functional category, license family, ",
+    "summary": "21 rows x 12 columns: Notice ID, App Package / Library Name, Internal Component Name, Version / Build Reference, Function in App, License Family",
+    "link": {
+     "doc_id": 33954,
+     "preview": "http://localhost:8765/view/33954?q=%22Notice+ID%22"
+    }
+   },
+   {
+    "doc_id": 33954,
+    "file_name": "boardwalk-loyalty-app-and-developer-portal-terms-exhibit-v2023-07.docx",
+    "table_index": 8,
+    "rows": 21,
+    "columns": 12,
+    "header": [
+     "Notice ID",
+     "Portal Package / Library Name",
+     "Internal Component Name",
+     "Version / Package Reference",
+     "Function in Developer Portal",
+     "Distributed Through",
+     "License Family",
+     "Required Notice Text Location",
+     "Source Availability Field if Required for That Third-Party L",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "B-PORT-001",
+      "BoardwalkNext TypeScript API Client Dependencies",
+      "portal-ts-client-deps",
+      "2023.06.4 / bnx-ts-client",
+      "API client helper",
+      "Developer Portal download; SDK package; portal NOT",
+      "MIT-style and Apache-style permissive notice licen",
+      "Exhibit C; portal NOTICE file; package-level notic"
+     ],
+     [
+      "B-PORT-002",
+      "Axios",
+      "portal-http-client",
+      "1.4.x / bnx-ts-client",
+      "API client helper",
+      "SDK package; Documentation package",
+      "MIT-style permissive notice license",
+      "Exhibit C; portal NOTICE file; package-level notic"
+     ]
+    ],
+    "introduced_by": "The following index identifies Portal Client Libraries, package references, functional categories, distribution channels, license families, ",
+    "summary": "21 rows x 12 columns: Notice ID, Portal Package / Library Name, Internal Component Name, Version / Package Reference, Function in Developer Portal, Distributed Through",
+    "link": {
+     "doc_id": 33954,
+     "preview": "http://localhost:8765/view/33954?q=%22Notice+ID%22"
+    }
+   },
+   {
+    "doc_id": 33954,
+    "file_name": "boardwalk-loyalty-app-and-developer-portal-terms-exhibit-v2023-07.docx",
+    "table_index": 12,
+    "rows": 7,
+    "columns": 19,
+    "header": [
+     "Distribution Record ID",
+     "App Build Number or Portal Package Version",
+     "Notice Bundle Version",
+     "Exhibit Version",
+     "Consumer Terms Version, if App Build",
+     "Developer Portal Terms Version, if Portal Package",
+     "Package Owner",
+     "Build Date",
+     "Release Date",
+     "Client Library Inventory Attached"
+    ],
+    "first_rows": [
+     [
+      "G-2023-07-APP-001",
+      "BNX-App-iOS-2023.07.0",
+      "NoticeBundle-2023.07-A",
+      "v2023-07",
+      "2023-07",
+      "Not applicable",
+      "iOS App Engineering",
+      "June 23, 2023"
+     ],
+     [
+      "G-2023-07-APP-002",
+      "BNX-App-Android-2023.07.0",
+      "NoticeBundle-2023.07-A",
+      "v2023-07",
+      "2023-07",
+      "Not applicable",
+      "Android App Engineering",
+      "June 23, 2023"
+     ]
+    ],
+    "introduced_by": "This Exhibit G provides the build-by-build record format for BSC legal and product operations. The table may be reproduced, completed and ar",
+    "summary": "7 rows x 19 columns: Distribution Record ID, App Build Number or Portal Package Version, Notice Bundle Version, Exhibit Version, Consumer Terms Version, if App Build, Developer Portal Terms Version, if Portal Package",
+    "link": {
+     "doc_id": 33954,
+     "preview": "http://localhost:8765/view/33954?q=%22Distribution+Record+ID%22"
+    }
+   },
+   {
+    "doc_id": 33954,
+    "file_name": "boardwalk-loyalty-app-and-developer-portal-terms-exhibit-v2023-07.docx",
+    "table_index": 5,
+    "rows": 11,
+    "columns": 10,
+    "header": [
+     "Notice ID",
+     "Library / Package Name",
+     "Distributed With",
+     "Functional Category",
+     "License Family",
+     "Required Notice Location",
+     "Source / Offer Reference if Required",
+     "Restrictions or Attribution Notes",
+     "Last Reviewed Date",
+     "Internal Compliance Owner"
+    ],
+    "first_rows": [
+     [
+      "APP-UI-001",
+      "React Native UI runtime components",
+      "App",
+      "User interface",
+      "Permissive notice license",
+      "App legal notices; Exhibit A; Exhibit C",
+      "Not applicable for Boardwalk proprietary code; thi",
+      "Attribution applies only to the identified third-p"
+     ],
+     [
+      "APP-NET-002",
+      "Axios networking helper",
+      "App",
+      "Networking",
+      "Permissive notice license",
+      "App NOTICE file; Exhibit A; Exhibit C",
+      "Not applicable",
+      "MIT-style notice retained in notice bundle"
+     ]
+    ],
+    "introduced_by": "BSC legal and BoardwalkNext product operations maintain the third-party notice cross-reference using the following structure. Build-specific",
+    "summary": "11 rows x 10 columns: Notice ID, Library / Package Name, Distributed With, Functional Category, License Family, Required Notice Location",
+    "link": {
+     "doc_id": 33954,
+     "preview": "http://localhost:8765/view/33954?q=%22Notice+ID%22"
+    }
+   },
+   {
+    "doc_id": 33954,
+    "file_name": "boardwalk-loyalty-app-and-developer-portal-terms-exhibit-v2023-07.docx",
+    "table_index": 11,
+    "rows": 13,
+    "columns": 4,
+    "header": [
+     "Portal Terms Section",
+     "Topic",
+     "Exhibit / Notice Relevance",
+     "Required or Operative Language"
+    ],
+    "first_rows": [
+     [
+      "Article 2",
+      "Scope; Parties; Portal Operator and Franchisor Rol",
+      "Establishes portal scope, party roles and authorit",
+      "Portal access is limited to authorized franchisee "
+     ],
+     [
+      "Section 2.2",
+      "BSC Technologies, LLC operates and controls the Bo",
+      "Cross-reference to Article 2.1 and Article 4.2",
+      "BSC operates and controls the Developer Portal, ho"
+     ]
+    ],
+    "introduced_by": "This Exhibit E provides a portal-facing EULA and source-code cross-reference for Franchisees and Authorized Developers. It is intended to id",
+    "summary": "13 rows x 4 columns: Portal Terms Section, Topic, Exhibit / Notice Relevance, Required or Operative Language",
+    "link": {
+     "doc_id": 33954,
+     "preview": "http://localhost:8765/view/33954?q=%22Portal+Terms+Section%22"
+    }
+   },
+   {
+    "doc_id": 33954,
+    "file_name": "boardwalk-loyalty-app-and-developer-portal-terms-exhibit-v2023-07.docx",
+    "table_index": 10,
+    "rows": 11,
+    "columns": 4,
+    "header": [
+     "Consumer Terms Section",
+     "Topic",
+     "Exhibit / Notice Relevance",
+     "Required or Operative Language"
+    ],
+    "first_rows": [
+     [
+      "Section 1",
+      "App access and acceptance",
+      "Establishes consumer acceptance flow for App acces",
+      "App users accept the Consumer Terms through app ac"
+     ],
+     [
+      "Section 2",
+      "Boardwalk Subs, Inc. as Boardwalk brand operator f",
+      "Identifies consumer-facing brand operator role ref",
+      "Boardwalk Subs, Inc. is the Boardwalk brand operat"
+     ]
+    ],
+    "introduced_by": "This Exhibit D provides a consumer-facing EULA cross-reference for App users. It is intended to identify where the Consumer Terms version 20",
+    "summary": "11 rows x 4 columns: Consumer Terms Section, Topic, Exhibit / Notice Relevance, Required or Operative Language",
+    "link": {
+     "doc_id": 33954,
+     "preview": "http://localhost:8765/view/33954?q=%22Consumer+Terms+Section%22"
+    }
+   },
+   {
+    "doc_id": 33954,
+    "file_name": "boardwalk-loyalty-app-and-developer-portal-terms-exhibit-v2023-07.docx",
+    "table_index": 9,
+    "rows": 10,
+    "columns": 4,
+    "header": [
+     "License / Notice Group",
+     "Notice ID Cross-References",
+     "Applicable Component IDs",
+     "License Text Location"
+    ],
+    "first_rows": [
+     [
+      "MIT License",
+      "A-APP-001, A-APP-002, A-APP-003, A-APP-008, A-APP-",
+      "App and portal components identified with MIT-styl",
+      "Section C.2"
+     ],
+     [
+      "Apache License 2.0",
+      "A-APP-004, A-APP-005, A-APP-006, A-APP-007, A-APP-",
+      "App and portal components identified with Apache L",
+      "Section C.2"
+     ]
+    ],
+    "introduced_by": "C.1 License Text Index",
+    "summary": "10 rows x 4 columns: License / Notice Group, Notice ID Cross-References, Applicable Component IDs, License Text Location",
+    "link": {
+     "doc_id": 33954,
+     "preview": "http://localhost:8765/view/33954?q=%22License++Notice+Group%22"
+    }
+   },
+   {
+    "doc_id": 33954,
+    "file_name": "boardwalk-loyalty-app-and-developer-portal-terms-exhibit-v2023-07.docx",
+    "table_index": 14,
+    "rows": 14,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Record Entry"
+    ],
+    "first_rows": [
+     [
+      "Franchisee legal name",
+      "________"
+     ],
+     [
+      "Authorized Developer name",
+      "________"
+     ]
+    ],
+    "introduced_by": "H.2 Developer Portal Electronic Acceptance Record",
+    "summary": "14 rows x 2 columns: Field, Record Entry",
+    "link": {
+     "doc_id": 33954,
+     "preview": "http://localhost:8765/view/33954?q=%22Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 33944,
+   "file_name": "2023-09-08-loyalty-backend-dependency-review-rewards-routing-service.eml",
+   "type": "eml",
+   "date": "2023-09-08",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/8.0 Intellectual Property/8.2 Patents Inventions and Open Source/2023-09-08-loyalty-backend-dependency-review-rewards-routing-service.eml",
+   "preview": "http://localhost:8765/view/33944"
+  },
+  {
+   "doc_id": 33954,
+   "file_name": "boardwalk-loyalty-app-and-developer-portal-terms-exhibit-v2023-07.docx",
+   "type": "docx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/8.0 Intellectual Property/8.2 Patents Inventions and Open Source/boardwalk-loyalty-app-and-developer-portal-terms-exhibit-v2023-07.docx",
+   "preview": "http://localhost:8765/view/33954"
+  }
+ ],
+ "search_text": "loyalty restaurant-pe-buyout 8.0 Intellectual Property/8.2 Patents Inventions and Open Source 2 documents (1 eml, 1 docx) in “8.0 Intellectual Property/8.2 Patents Inventions and Open Source” share the phrase “loyalty”. They run from 2023 to 2023-09-08. Companies named in many of them: BSC Technologies, LLC. 15 tables in 1 document. They differ in their subject matter: for example 2023-09-08-loyalty-backend-dependency-review-rewards-routing stands out for codepilot, backend, sbom, route. subject dependency review rewards routing service version content security notes BSC Technologies, LLC"
+}

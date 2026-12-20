@@ -1,0 +1,683 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/10-0-employees-benefits-and-labor-10-3-compensation-retention-and-key-talent/employment-tax",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "10.0 Employees Benefits and Labor/10.3 Compensation Retention and Key Talent",
+ "cluster_phrase": "employment tax",
+ "cluster_slug": "employment-tax",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “10.0 Employees Benefits and Labor/10.3 Compensation Retention and Key Talent” share the phrase “employment tax”. Companies named in many of them: Palisade Interactive, Inc., Confetti Nordic AB, Confetti Mobile Ltd. Sheets they share: Cover_Control. 2 workbooks with 44 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example confetti-nordic-f-skatt-consultant-employment-tax-and-social stands out for sugar, cascade, access, same.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "named",
+   "range",
+   "notes",
+   "workbook"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Confetti Nordic AB",
+    "documents": 2
+   },
+   {
+    "name": "Confetti Mobile Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover_Control",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source_Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Population_Count",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective_Date",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 79716,
+   "largest": 91039
+  },
+  "per_document": [
+   {
+    "doc_id": 10360,
+    "file_name": "confetti-nordic-f-skatt-consultant-employment-tax-and-social-charges-a.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "sugar",
+     "cascade",
+     "access",
+     "same",
+     "slack",
+     "channels",
+     "owner",
+     "months"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Restated Confetti Nordic AB"
+     ],
+     "sheets": [
+      "Workbook_Inputs",
+      "Consultant_Roster",
+      "Roster_Counts_Tenure",
+      "Fee_Cost_Model"
+     ]
+    }
+   },
+   {
+    "doc_id": 10371,
+    "file_name": "embedded-workforce-employment-tax-scoping-analysis-consolidated-and-us.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "vermillion",
+     "publishing",
+     "meridian",
+     "contractor",
+     "active",
+     "independent",
+     "studios",
+     "flex"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Vermillion Publishing LLC",
+      "Meridian Studios LLC",
+      "Palisade Entertainment UK Ltd."
+     ],
+     "sheets": [
+      "Source_Index",
+      "Employee_Census_Tie_Out",
+      "Embedded_Workforce_Recon",
+      "US_FlexQA_LO_Census"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 44,
+  "formula_status": {
+   "computed": 2,
+   "unsupported": 39,
+   "ok": 3
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 10360,
+    "file_name": "confetti-nordic-f-skatt-consultant-employment-tax-and-social-charges-a.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 15,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Named_Range",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=0"
+      }
+     },
+     {
+      "name": "Workbook_Inputs",
+      "rows": 14,
+      "columns": 6,
+      "headers": [
+       "Input_Key",
+       "Input_Label",
+       "Input_Value",
+       "Data_Type",
+       "Used_In",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=1"
+      }
+     },
+     {
+      "name": "Consultant_Roster",
+      "rows": 62,
+      "columns": 16,
+      "headers": [
+       "consultant_id",
+       "consultant_type_code",
+       "role (category)",
+       "tenure_band (category)",
+       "tenure_months",
+       "allocation_percent",
+       "monthly_fixed_fee_SEK",
+       "fee_structure"
+      ],
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=2"
+      }
+     },
+     {
+      "name": "Roster_Counts_Tenure",
+      "rows": 16,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Criteria",
+       "Workbook_Formula (formula text)",
+       "Workbook_Value",
+       "Expected_Value",
+       "Source_Sheet"
+      ],
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=3"
+      }
+     },
+     {
+      "name": "Fee_Cost_Model",
+      "rows": 71,
+      "columns": 14,
+      "headers": [
+       "consultant_id",
+       "role (category)",
+       "tenure_band (category)",
+       "monthly_fixed_fee_SEK",
+       "annualized_fixed_fee_SEK",
+       "allocation_percent",
+       "allocated_monthly_fee_SEK",
+       "allocated_annual_fee_SEK"
+      ],
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=4"
+      }
+     },
+     {
+      "name": "Form_Consulting_Agreement",
+      "rows": 5,
+      "columns": 5,
+      "headers": [
+       "Clause_Number",
+       "Clause_Topic",
+       "Clause_Text",
+       "Roster_Field_Link",
+       "Workbook_Use"
+      ],
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=5"
+      }
+     },
+     {
+      "name": "Live_Economy_Pod_Org_Chart",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "pod_box_id",
+       "pod_name",
+       "product_area",
+       "confetti_nordic_production_manager_box",
+       "worker_category",
+       "role (category)",
+       "worker_count",
+       "same_reporting_box_as_employees"
+      ],
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=6"
+      }
+     },
+     {
+      "name": "Q2_2023_Sprint_Roster",
+      "rows": 71,
+      "columns": 12,
+      "headers": [
+       "sprint_period",
+       "release_name",
+       "task_id",
+       "task_area",
+       "task_description",
+       "criticality",
+       "owner_designation",
+       "worker_category"
+      ],
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=7"
+      }
+     },
+     {
+      "name": "Systems_Access",
+      "rows": 62,
+      "columns": 9,
+      "headers": [
+       "consultant_id",
+       "consultant_type_code",
+       "role (category)",
+       "confetti_nordic_email_account",
+       "production_slack_channel_access",
+       "employee_comparator_access_label",
+       "primary_project",
+       "pod_box_id"
+      ],
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=8"
+      }
+     },
+     {
+      "name": "Payroll_Social_Charge_Model",
+      "rows": 10,
+      "columns": 11,
+      "headers": [
+       "population_slice",
+       "slice_type",
+       "row_count",
+       "monthly_fee_base_SEK",
+       "annual_fee_base_SEK",
+       "withholding_rate_input",
+       "modeled_withholding_SEK",
+       "social_charge_rate_input"
+      ],
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=9"
+      }
+     },
+     {
+      "name": "280G_Comp_Cross_Reference",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "Reference_Category",
+       "Reference_Document_or_Plan",
+       "Effective_Date",
+       "Referenced_Term_or_Field",
+       "Workbook_Link",
+       "Population_Count",
+       "Amount_Field",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=10"
+      }
+     },
+     {
+      "name": "Data_Validation_Controls",
+      "rows": 25,
+      "columns": 6,
+      "headers": [
+       "Control_ID",
+       "Control_Name",
+       "Source_Sheet",
+       "Formula_or_Check (formula text)",
+       "Expected_Value",
+       "Workbook_Value"
+      ],
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 2,
+     "unsupported": 37
+    },
+    "formulas": [
+     {
+      "sheet": "Roster_Counts_Tenure",
+      "sheet_index": 3,
+      "cell": "C2",
+      "formula": "=COUNTIF(Consultant_Roster[consultant_type_code],\"F-skatt consultant\")",
+      "status": "unsupported",
+      "result": "table Consultant_Roster[consultant_type_code]",
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=3"
+      }
+     },
+     {
+      "sheet": "Roster_Counts_Tenure",
+      "sheet_index": 3,
+      "cell": "C3",
+      "formula": "=COUNTIFS(Consultant_Roster[consultant_type_code],\"F-skatt consultant\",Consultant_Roster[role],\"gameplay engineer\")",
+      "status": "unsupported",
+      "result": "table Consultant_Roster[consultant_type_code]",
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=3"
+      }
+     },
+     {
+      "sheet": "Roster_Counts_Tenure",
+      "sheet_index": 3,
+      "cell": "C4",
+      "formula": "=COUNTIFS(Consultant_Roster[consultant_type_code],\"F-skatt consultant\",Consultant_Roster[role],\"economy designer\")",
+      "status": "unsupported",
+      "result": "table Consultant_Roster[consultant_type_code]",
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=3"
+      }
+     },
+     {
+      "sheet": "Roster_Counts_Tenure",
+      "sheet_index": 3,
+      "cell": "C5",
+      "formula": "=COUNTIFS(Consultant_Roster[consultant_type_code],\"F-skatt consultant\",Consultant_Roster[role],\"artist\")",
+      "status": "unsupported",
+      "result": "table Consultant_Roster[consultant_type_code]",
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=3"
+      }
+     },
+     {
+      "sheet": "Roster_Counts_Tenure",
+      "sheet_index": 3,
+      "cell": "C6",
+      "formula": "=SUM(C2:C4)",
+      "status": "computed",
+      "result": "0",
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=3"
+      }
+     },
+     {
+      "sheet": "Roster_Counts_Tenure",
+      "sheet_index": 3,
+      "cell": "C7",
+      "formula": "=COUNTIFS(Consultant_Roster[consultant_type_code],\"F-skatt consultant\",Consultant_Roster[tenure_band],\"18-24 months\")",
+      "status": "unsupported",
+      "result": "table Consultant_Roster[consultant_type_code]",
+      "link": {
+       "doc_id": 10360,
+       "preview": "http://localhost:8765/view/10360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10360&idx=3"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 10371,
+    "file_name": "embedded-workforce-employment-tax-scoping-analysis-consolidated-and-us.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source_or_Calculation"
+      ],
+      "link": {
+       "doc_id": 10371,
+       "preview": "http://localhost:8765/view/10371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10371&idx=0"
+      }
+     },
+     {
+      "name": "Source_Index",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Source_Document",
+       "Effective_Date",
+       "Source_Population_or_Subject",
+       "Covered_Parties",
+       "Referenced_Sheets_or_Sections",
+       "Rows_or_Counts_Used",
+       "Folder"
+      ],
+      "link": {
+       "doc_id": 10371,
+       "preview": "http://localhost:8765/view/10371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10371&idx=1"
+      }
+     },
+     {
+      "name": "Employee_Census_Tie_Out",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Metric_or_Field",
+       "Value",
+       "Source_Workbook",
+       "Source_Sheet",
+       "Definition_or_Source_Text",
+       "As_Of_Date"
+      ],
+      "link": {
+       "doc_id": 10371,
+       "preview": "http://localhost:8765/view/10371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10371&idx=2"
+      }
+     },
+     {
+      "name": "Embedded_Workforce_Recon",
+      "rows": 15,
+      "columns": 10,
+      "headers": [
+       "Population_Component",
+       "Worker_Type_or_Code",
+       "Role_or_Role_Group",
+       "Covered_Entity_Scope",
+       "Work_Location",
+       "Population_Count",
+       "Included_In_Employee_Census",
+       "Census_Exclusion_Basis"
+      ],
+      "link": {
+       "doc_id": 10371,
+       "preview": "http://localhost:8765/view/10371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10371&idx=3"
+      }
+     },
+     {
+      "name": "US_FlexQA_LO_Census",
+      "rows": 187,
+      "columns": 19,
+      "headers": [
+       "worker_id",
+       "worker_type",
+       "role",
+       "role_group",
+       "covered_entity_scope",
+       "program_business_unit",
+       "title_or_program",
+       "work_location"
+      ],
+      "link": {
+       "doc_id": 10371,
+       "preview": "http://localhost:8765/view/10371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10371&idx=4"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 3,
+     "unsupported": 2
+    },
+    "formulas": [
+     {
+      "sheet": "Cover_Control",
+      "sheet_index": 0,
+      "cell": "C15",
+      "formula": "=SUM('US_FlexQA_LO_Census'!R:R)",
+      "status": "ok",
+      "result": "186",
+      "link": {
+       "doc_id": 10371,
+       "preview": "http://localhost:8765/view/10371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10371&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover_Control",
+      "sheet_index": 0,
+      "cell": "C16",
+      "formula": "=COUNTIFS('US_FlexQA_LO_Census'!I:I,40.0)",
+      "status": "ok",
+      "result": "119",
+      "link": {
+       "doc_id": 10371,
+       "preview": "http://localhost:8765/view/10371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10371&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover_Control",
+      "sheet_index": 0,
+      "cell": "C17",
+      "formula": "=COUNTIFS('US_FlexQA_LO_Census'!I:I,45.0)",
+      "status": "ok",
+      "result": "67",
+      "link": {
+       "doc_id": 10371,
+       "preview": "http://localhost:8765/view/10371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10371&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover_Control",
+      "sheet_index": 0,
+      "cell": "C18",
+      "formula": "=COUNTA('UK_PSC_Roster'!A2:A39)",
+      "status": "unsupported",
+      "result": "no sheet UK_PSC_Roster",
+      "link": {
+       "doc_id": 10371,
+       "preview": "http://localhost:8765/view/10371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10371&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover_Control",
+      "sheet_index": 0,
+      "cell": "C19",
+      "formula": "=COUNTA('Confetti_Nordic_Fskatt'!A2:A62)",
+      "status": "unsupported",
+      "result": "no sheet Confetti_Nordic_Fskatt",
+      "link": {
+       "doc_id": 10371,
+       "preview": "http://localhost:8765/view/10371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10371&idx=0"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 10360,
+   "file_name": "confetti-nordic-f-skatt-consultant-employment-tax-and-social-charges-a.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/10.0 Employees Benefits and Labor/10.3 Compensation Retention and Key Talent/confetti-nordic-f-skatt-consultant-employment-tax-and-social-charges-a.xlsx",
+   "preview": "http://localhost:8765/view/10360"
+  },
+  {
+   "doc_id": 10371,
+   "file_name": "embedded-workforce-employment-tax-scoping-analysis-consolidated-and-us.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/10.0 Employees Benefits and Labor/10.3 Compensation Retention and Key Talent/embedded-workforce-employment-tax-scoping-analysis-consolidated-and-us.xlsx",
+   "preview": "http://localhost:8765/view/10371"
+  }
+ ],
+ "search_text": "employment tax gaming-strategic-acquisition 10.0 Employees Benefits and Labor/10.3 Compensation Retention and Key Talent 2 documents (2 xlsx) in “10.0 Employees Benefits and Labor/10.3 Compensation Retention and Key Talent” share the phrase “employment tax”. Companies named in many of them: Palisade Interactive, Inc., Confetti Nordic AB, Confetti Mobile Ltd. Sheets they share: Cover_Control. 2 workbooks with 44 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example confetti-nordic-f-skatt-consultant-employment-tax-and-social stands out for sugar, cascade, access, same. cover control field text value date named range notes workbook Palisade Interactive, Inc. Confetti Nordic AB Confetti Mobile Ltd."
+}

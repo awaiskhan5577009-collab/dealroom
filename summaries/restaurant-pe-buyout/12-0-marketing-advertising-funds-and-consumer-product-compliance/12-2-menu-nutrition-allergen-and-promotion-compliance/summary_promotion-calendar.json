@@ -1,0 +1,491 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/12-0-marketing-advertising-funds-and-consumer-product-compliance-12-2-menu-nutri/promotion-calendar",
+ "deal": "restaurant-pe-buyout",
+ "folder": "12.0 Marketing Advertising Funds and Consumer Product Compliance/12.2 Menu Nutrition Allergen and Promotion Compliance",
+ "cluster_phrase": "promotion calendar",
+ "cluster_slug": "promotion-calendar",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “12.0 Marketing Advertising Funds and Consumer Product Compliance/12.2 Menu Nutrition Allergen and Promotion Compliance” share the phrase “promotion calendar”. They run from 2023 to 2024. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-boardwalknext-app-and-loyalty-promotion-calendar.xlsx stands out for perks, loyalty, boardwalknext, members.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "document",
+   "control",
+   "field",
+   "text",
+   "value",
+   "effective",
+   "date",
+   "notes",
+   "title",
+   "boardwalk"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Campaign Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Campaign ID",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 21257,
+   "largest": 47218
+  },
+  "per_document": [
+   {
+    "doc_id": 31794,
+    "file_name": "fy2023-boardwalknext-app-and-loyalty-promotion-calendar.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "perks",
+     "loyalty",
+     "boardwalknext",
+     "members",
+     "terms",
+     "program",
+     "rewards",
+     "sections"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Boardwalk Global Marketing Coop, LLC",
+      "BSC Technologies, LLC",
+      "Franchise World Headquarters, LLC"
+     ],
+     "sheets": [
+      "00_Document_Control",
+      "01_Parties_Roles",
+      "02_Master_Calendar",
+      "03_Channel_Plan"
+     ]
+    }
+   },
+   {
+    "doc_id": 31796,
+    "file_name": "fy2024-international-and-regional-promotion-calendar-canada-uk-and-eme.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "canada",
+     "international",
+     "emea",
+     "franchising",
+     "store",
+     "holdings",
+     "local",
+     "licensing"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Boardwalk UK Franchising Ltd.",
+      "Boardwalk IP Holdings, Inc.",
+      "Founders Associates Inc."
+     ],
+     "sheets": [
+      "Cover & Document Control",
+      "Parties & Calendar Roles",
+      "Fund & Subaccount Mapping",
+      "Master Calendar"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 31714,
+    "refs": 1,
+    "link": {
+     "doc_id": 31714,
+     "preview": "http://localhost:8765/view/31714"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 31794,
+    "file_name": "fy2023-boardwalknext-app-and-loyalty-promotion-calendar.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "00_Document_Control",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Effective Date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 31794,
+       "preview": "http://localhost:8765/view/31794",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31794&idx=0"
+      }
+     },
+     {
+      "name": "01_Parties_Roles",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Party Legal Name",
+       "Short Name",
+       "Calendar Role",
+       "Jurisdiction",
+       "Side / Function",
+       "Named Contact",
+       "Named Contact Title",
+       "Responsibility in Calendar"
+      ],
+      "link": {
+       "doc_id": 31794,
+       "preview": "http://localhost:8765/view/31794",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31794&idx=1"
+      }
+     },
+     {
+      "name": "02_Master_Calendar",
+      "rows": 8,
+      "columns": 24,
+      "headers": [
+       "Campaign ID",
+       "Campaign Name",
+       "Audience Segment",
+       "Promotion Start Date",
+       "Promotion End Date",
+       "Promotion Dates (formula/text)",
+       "Calendar Month / Season",
+       "Market Scope"
+      ],
+      "link": {
+       "doc_id": 31794,
+       "preview": "http://localhost:8765/view/31794",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31794&idx=2"
+      }
+     },
+     {
+      "name": "03_Channel_Plan",
+      "rows": 31,
+      "columns": 13,
+      "headers": [
+       "Campaign ID",
+       "Campaign Name",
+       "Channel Type",
+       "Specific Channel or Surface",
+       "Planned Live / Send Date",
+       "Planned End Date",
+       "Audience Segment",
+       "Offer Code"
+      ],
+      "link": {
+       "doc_id": 31794,
+       "preview": "http://localhost:8765/view/31794",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31794&idx=3"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 31796,
+    "file_name": "fy2024-international-and-regional-promotion-calendar-canada-uk-and-eme.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover & Document Control",
+      "rows": 12,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 31796,
+       "preview": "http://localhost:8765/view/31796",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31796&idx=0"
+      }
+     },
+     {
+      "name": "Parties & Calendar Roles",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Legal Name",
+       "Short Name",
+       "Role in Calendar",
+       "Jurisdiction",
+       "Identifier",
+       "Regional Coverage",
+       "Address / Office",
+       "Approval or Record Function"
+      ],
+      "link": {
+       "doc_id": 31796,
+       "preview": "http://localhost:8765/view/31796",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31796&idx=1"
+      }
+     },
+     {
+      "name": "Fund & Subaccount Mapping",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Calendar Region",
+       "Regional Advertising Subaccount",
+       "Account Title",
+       "Coordinator Entity",
+       "Coordinator Role",
+       "Market Coverage",
+       "Campaigns in Calendar",
+       "Permitted Campaign Uses"
+      ],
+      "link": {
+       "doc_id": 31796,
+       "preview": "http://localhost:8765/view/31796",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31796&idx=2"
+      }
+     },
+     {
+      "name": "Master Calendar",
+      "rows": 21,
+      "columns": 17,
+      "headers": [
+       "Campaign ID",
+       "Campaign Name",
+       "Market",
+       "Local Flight Window",
+       "Flight Start",
+       "Flight End",
+       "Channel",
+       "Regional Coordinator (entity text)"
+      ],
+      "link": {
+       "doc_id": 31796,
+       "preview": "http://localhost:8765/view/31796",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31796&idx=3"
+      }
+     },
+     {
+      "name": "Monthly Regional View",
+      "rows": 37,
+      "columns": 8,
+      "headers": [
+       "Month",
+       "Region",
+       "Active Campaigns (formula/text)",
+       "Active Channels (formula/text)",
+       "Coordinator Entity (formula/text)",
+       "Localization Owner (formula/text)",
+       "Trademark Review Status Summary (formula/text)",
+       "International Campaign Approval Owner (formula/text)"
+      ],
+      "link": {
+       "doc_id": 31796,
+       "preview": "http://localhost:8765/view/31796",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31796&idx=4"
+      }
+     },
+     {
+      "name": "Localization & Translation Trac",
+      "rows": 7,
+      "columns": 12,
+      "headers": [
+       "Localization Package ID",
+       "Campaign Name",
+       "Market",
+       "Channel Package",
+       "Source Language",
+       "Target Language or Market Copy",
+       "Localization Owner (entity text)",
+       "Translation Status (controlled text)"
+      ],
+      "link": {
+       "doc_id": 31796,
+       "preview": "http://localhost:8765/view/31796",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31796&idx=5"
+      }
+     },
+     {
+      "name": "Trademark & Brand Review",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Review Package ID",
+       "Campaign Name",
+       "Market",
+       "Channel Package",
+       "Boardwalk Marks / Brand Assets Referenced",
+       "Brand / Trademark Usage Reviewer (entity text)",
+       "Trademark Review Status (controlled text)",
+       "Target Review Date"
+      ],
+      "link": {
+       "doc_id": 31796,
+       "preview": "http://localhost:8765/view/31796",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31796&idx=6"
+      }
+     },
+     {
+      "name": "Approval Workflow",
+      "rows": 19,
+      "columns": 9,
+      "headers": [
+       "Campaign Name",
+       "Market",
+       "Approval Sequence",
+       "Approval Role",
+       "Owner / Entity",
+       "Required Action",
+       "Target Approval Date",
+       "Approval Status (controlled text)"
+      ],
+      "link": {
+       "doc_id": 31796,
+       "preview": "http://localhost:8765/view/31796",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31796&idx=7"
+      }
+     },
+     {
+      "name": "Channel & Asset Plan",
+      "rows": 21,
+      "columns": 12,
+      "headers": [
+       "Campaign Name",
+       "Market",
+       "Channel",
+       "Asset Category",
+       "Local Flight Start",
+       "Local Flight End",
+       "Coordinator Entity",
+       "Localization Owner"
+      ],
+      "link": {
+       "doc_id": 31796,
+       "preview": "http://localhost:8765/view/31796",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31796&idx=8"
+      }
+     },
+     {
+      "name": "Campaign Summary",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Campaign Name",
+       "Markets Covered (formula/text)",
+       "Flight Start (formula/date)",
+       "Flight End (formula/date)",
+       "Flight Months (formula/text)",
+       "Channel Count (formula/number)",
+       "Channels (formula/text)",
+       "Coordinator Entities (formula/text)"
+      ],
+      "link": {
+       "doc_id": 31796,
+       "preview": "http://localhost:8765/view/31796",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31796&idx=9"
+      }
+     },
+     {
+      "name": "Data Validation Lists",
+      "rows": 46,
+      "columns": 3,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 31796,
+       "preview": "http://localhost:8765/view/31796",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31796&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 31794,
+   "file_name": "fy2023-boardwalknext-app-and-loyalty-promotion-calendar.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/12.0 Marketing Advertising Funds and Consumer Product Compliance/12.2 Menu Nutrition Allergen and Promotion Compliance/fy2023-boardwalknext-app-and-loyalty-promotion-calendar.xlsx",
+   "preview": "http://localhost:8765/view/31794"
+  },
+  {
+   "doc_id": 31796,
+   "file_name": "fy2024-international-and-regional-promotion-calendar-canada-uk-and-eme.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/12.0 Marketing Advertising Funds and Consumer Product Compliance/12.2 Menu Nutrition Allergen and Promotion Compliance/fy2024-international-and-regional-promotion-calendar-canada-uk-and-eme.xlsx",
+   "preview": "http://localhost:8765/view/31796"
+  }
+ ],
+ "search_text": "promotion calendar restaurant-pe-buyout 12.0 Marketing Advertising Funds and Consumer Product Compliance/12.2 Menu Nutrition Allergen and Promotion Compliance 2 documents (2 xlsx) in “12.0 Marketing Advertising Funds and Consumer Product Compliance/12.2 Menu Nutrition Allergen and Promotion Compliance” share the phrase “promotion calendar”. They run from 2023 to 2024. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-boardwalknext-app-and-loyalty-promotion-calendar.xlsx stands out for perks, loyalty, boardwalknext, members. document control field text value effective date notes title boardwalk"
+}

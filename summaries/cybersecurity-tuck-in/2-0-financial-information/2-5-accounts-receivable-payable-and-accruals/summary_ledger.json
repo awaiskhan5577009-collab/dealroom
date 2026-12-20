@@ -1,0 +1,749 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/2-0-financial-information-2-5-accounts-receivable-payable-and-accruals/ledger",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "2.0 Financial Information/2.5 Accounts Receivable Payable and Accruals",
+ "cluster_phrase": "ledger",
+ "cluster_slug": "ledger",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “2.0 Financial Information/2.5 Accounts Receivable Payable and Accruals” share the phrase “ledger”. Companies named in many of them: Sentinel Cloud Security, Inc. 2 workbooks with 25 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example december-2024-accrued-expense-commission-and-payroll-tax-led stands out for accrued, commissions, accel, approved.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "text",
+   "field",
+   "value",
+   "date",
+   "currency",
+   "reference",
+   "notes",
+   "document",
+   "metadata"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Line ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Category",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 44015,
+   "largest": 82808
+  },
+  "per_document": [
+   {
+    "doc_id": 3819,
+    "file_name": "december-2024-accrued-expense-commission-and-payroll-tax-ledger.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "accrued",
+     "commissions",
+     "accel",
+     "approved",
+     "bookings",
+     "participant",
+     "working",
+     "capital"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Helios Cloud Holdings, Inc.",
+      "CloudForge Infrastructure, Inc.",
+      "Orion Web Services LLC"
+     ],
+     "sheets": [
+      "00 Ledger Control",
+      "01 Parties and Ledger Accounts",
+      "02 NWC Definition and Peg",
+      "03 Vendor Invoice Accrual Ledge"
+     ]
+    }
+   },
+   {
+    "doc_id": 3830,
+    "file_name": "fy-2024-intercompany-accruals-and-transfer-pricing-true-up-ledger.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "india",
+     "royalty",
+     "intercompany",
+     "limited",
+     "cost",
+     "private",
+     "singapore",
+     "margin"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud Israel Ltd.",
+      "Sentinel Cloud India Private Limited",
+      "Sentinel Cloud UK Ltd."
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Workbook_Index",
+      "Agreement_Terms",
+      "Revenue_Bridge_Royalty_Base"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 25,
+  "formula_status": {
+   "computed": 13,
+   "text": 7,
+   "unsupported": 5
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 3080,
+    "refs": 4,
+    "link": {
+     "doc_id": 3080,
+     "preview": "http://localhost:8765/view/3080"
+    }
+   },
+   {
+    "doc_id": 4581,
+    "refs": 2,
+    "link": {
+     "doc_id": 4581,
+     "preview": "http://localhost:8765/view/4581"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 3819,
+    "file_name": "december-2024-accrued-expense-commission-and-payroll-tax-ledger.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "00 Ledger Control",
+      "rows": 25,
+      "columns": 4,
+      "headers": [
+       "Section",
+       "Field",
+       "Value",
+       "Reference or Notes"
+      ],
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=0"
+      }
+     },
+     {
+      "name": "01 Parties and Ledger Accounts",
+      "rows": 10,
+      "columns": 10,
+      "headers": [
+       "Party Short Name",
+       "Full Legal Name",
+       "Role in Workbook",
+       "Side or Category",
+       "Jurisdiction",
+       "Identifier / Address Reference",
+       "Related Ledger Area",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=1"
+      }
+     },
+     {
+      "name": "02 NWC Definition and Peg",
+      "rows": 19,
+      "columns": 10,
+      "headers": [
+       "Line ID",
+       "Section",
+       "Line Type",
+       "Merger Agreement Reference",
+       "Component or Item",
+       "Inclusion Status",
+       "Amount USD",
+       "Formula or Derivation"
+      ],
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=2"
+      }
+     },
+     {
+      "name": "03 Vendor Invoice Accrual Ledge",
+      "rows": 22,
+      "columns": 19,
+      "headers": [
+       "Accrual Line ID",
+       "Vendor Legal Name",
+       "Vendor Short Name",
+       "Contract / MSA Number",
+       "Invoice Reference",
+       "Invoice Date",
+       "Service Period Start",
+       "Service Period End"
+      ],
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=3"
+      }
+     },
+     {
+      "name": "04 AP Listing Cross Reference",
+      "rows": 4,
+      "columns": 14,
+      "headers": [
+       "AP Listing Row ID",
+       "Vendor Legal Name",
+       "Vendor Short Name",
+       "Invoice Reference",
+       "Invoice Date",
+       "Service Period Start",
+       "Service Period End",
+       "AP Listing Date"
+      ],
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=4"
+      }
+     },
+     {
+      "name": "05 Commission Accrual Ledger",
+      "rows": 152,
+      "columns": 15,
+      "headers": [
+       "Commission Ledger Line ID",
+       "Plan Code",
+       "Commission Period",
+       "Earned Period Start",
+       "Earned Period End",
+       "Approval Date",
+       "Approved for Payment USD",
+       "Payment Date"
+      ],
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=5"
+      }
+     },
+     {
+      "name": "06 Employer Payroll Tax Ledger",
+      "rows": 20,
+      "columns": 14,
+      "headers": [
+       "Payroll Tax Line ID",
+       "Batch / Settlement Reference",
+       "Payroll Tax Type",
+       "Employer Entity",
+       "RSU Settlement Date",
+       "Payment Date",
+       "Taxable Event Period",
+       "Employer Payroll Taxes USD"
+      ],
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=6"
+      }
+     },
+     {
+      "name": "07 Accrued Expense Summary and ",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Support Line ID",
+       "Category",
+       "Source Sheet",
+       "Source Line / Plan Code / Vendor",
+       "Amount USD",
+       "December 31 Recorded Balance USD",
+       "Accrual Support Amount USD",
+       "NWC Component"
+      ],
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=7"
+      }
+     },
+     {
+      "name": "08 NWC Classification Rules",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+       "Classification Line ID",
+       "Item or Balance Type",
+       "Merger Agreement Treatment",
+       "Included in Net Working Capital",
+       "Excluded Category",
+       "Amount USD",
+       "Related Sheet",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=8"
+      }
+     },
+     {
+      "name": "09 Source Document Register",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "Source ID",
+       "Source Document or Ledger",
+       "Source Date",
+       "Counterparty / Entity",
+       "Covered Period Start",
+       "Covered Period End",
+       "Amount USD",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=9"
+      }
+     },
+     {
+      "name": "10 Control Totals",
+      "rows": 23,
+      "columns": 7,
+      "headers": [
+       "Control Total Name",
+       "Expected Amount or Value",
+       "Workbook Source Amount or Value",
+       "Difference",
+       "Source Sheet(s)",
+       "Control Formula (formula/text)",
+       "Result"
+      ],
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 13,
+     "text": 7,
+     "unsupported": 5
+    },
+    "formulas": [
+     {
+      "sheet": "02 NWC Definition and Peg",
+      "sheet_index": 2,
+      "cell": "H15",
+      "formula": "=-87500000-(-131200000)",
+      "status": "computed",
+      "result": "43700000 (43,700,000)",
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=2"
+      }
+     },
+     {
+      "sheet": "02 NWC Definition and Peg",
+      "sheet_index": 2,
+      "cell": "H16",
+      "formula": "=14800000+8600000",
+      "status": "computed",
+      "result": "23400000 (23,400,000)",
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=2"
+      }
+     },
+     {
+      "sheet": "02 NWC Definition and Peg",
+      "sheet_index": 2,
+      "cell": "H19",
+      "formula": "=23400000+14200000+6100000",
+      "status": "computed",
+      "result": "43700000 (43,700,000)",
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=2"
+      }
+     },
+     {
+      "sheet": "07 Accrued Expense Summary and ",
+      "sheet_index": 7,
+      "cell": "J4",
+      "formula": "=14800000+8600000",
+      "status": "computed",
+      "result": "23400000 (23,400,000)",
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=7"
+      }
+     },
+     {
+      "sheet": "07 Accrued Expense Summary and ",
+      "sheet_index": 7,
+      "cell": "J7",
+      "formula": "=23400000+14200000+6100000",
+      "status": "computed",
+      "result": "43700000 (43,700,000)",
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=7"
+      }
+     },
+     {
+      "sheet": "07 Accrued Expense Summary and ",
+      "sheet_index": 7,
+      "cell": "J10",
+      "formula": "=-87500000-(-131200000)",
+      "status": "computed",
+      "result": "43700000 (43,700,000)",
+      "link": {
+       "doc_id": 3819,
+       "preview": "http://localhost:8765/view/3819",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3819&idx=7"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 3830,
+    "file_name": "fy-2024-intercompany-accruals-and-transfer-pricing-true-up-ledger.xlsx",
+    "sheet_count": 15,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 20,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3830,
+       "preview": "http://localhost:8765/view/3830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3830&idx=0"
+      }
+     },
+     {
+      "name": "Workbook_Index",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Section No.",
+       "Worksheet",
+       "Purpose",
+       "Primary Amounts / Records"
+      ],
+      "link": {
+       "doc_id": 3830,
+       "preview": "http://localhost:8765/view/3830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3830&idx=1"
+      }
+     },
+     {
+      "name": "Agreement_Terms",
+      "rows": 24,
+      "columns": 7,
+      "headers": [
+       "Reference ID",
+       "Document / Source",
+       "Effective Date / Report Date",
+       "Section / Topic",
+       "Party / Role",
+       "Term / Fact",
+       "Ledger Application"
+      ],
+      "link": {
+       "doc_id": 3830,
+       "preview": "http://localhost:8765/view/3830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3830&idx=2"
+      }
+     },
+     {
+      "name": "Revenue_Bridge_Royalty_Base",
+      "rows": 16,
+      "columns": 6,
+      "headers": [
+       "Bridge Line ID",
+       "Revenue / Adjustment Caption",
+       "FY 2024 Amount USD",
+       "Royalty Base Treatment",
+       "Royalty Base Impact USD",
+       "Agreement / Ledger Note"
+      ],
+      "link": {
+       "doc_id": 3830,
+       "preview": "http://localhost:8765/view/3830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3830&idx=3"
+      }
+     },
+     {
+      "name": "Royalty_Invoice_Register",
+      "rows": 10,
+      "columns": 9,
+      "headers": [
+       "Invoice Line ID",
+       "Quarter / Period",
+       "Invoice Issuer",
+       "Invoice Recipient",
+       "Invoice Amount USD",
+       "GL Account",
+       "Posting Description",
+       "Year-End True-Up Amount USD"
+      ],
+      "link": {
+       "doc_id": 3830,
+       "preview": "http://localhost:8765/view/3830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3830&idx=4"
+      }
+     },
+     {
+      "name": "GL_7350_Royalty_Expense",
+      "rows": 14,
+      "columns": 9,
+      "headers": [
+       "GL Line ID",
+       "GL Account",
+       "Posting Date",
+       "Counterparty",
+       "Posting Source",
+       "Debit USD",
+       "Credit USD",
+       "Net Expense USD"
+      ],
+      "link": {
+       "doc_id": 3830,
+       "preview": "http://localhost:8765/view/3830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3830&idx=5"
+      }
+     },
+     {
+      "name": "India_Cost_Ledger",
+      "rows": 20,
+      "columns": 9,
+      "headers": [
+       "Cost Line ID",
+       "Service Provider",
+       "Service Recipient",
+       "Cost Category",
+       "FY 2024 Amount USD",
+       "Cost Base Treatment",
+       "Markup Rate",
+       "Required Compensation Impact USD"
+      ],
+      "link": {
+       "doc_id": 3830,
+       "preview": "http://localhost:8765/view/3830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3830&idx=6"
+      }
+     },
+     {
+      "name": "Payroll_Tax_Allocation_Detail",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "Allocation Line ID",
+       "Provider",
+       "Service Scope",
+       "Cost Component",
+       "FY 2024 Amount USD",
+       "Included in Service-Cost Base (yes/no)",
+       "Source Cost Ledger Line"
+      ],
+      "link": {
+       "doc_id": 3830,
+       "preview": "http://localhost:8765/view/3830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3830&idx=7"
+      }
+     },
+     {
+      "name": "India_Service_Invoice_Register",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Invoice Line ID",
+       "Service Period",
+       "Invoice Date",
+       "Invoice Issuer",
+       "Invoice Recipient",
+       "Invoice Description",
+       "Invoice Present in Intercompany Billing Folder (yes/no)",
+       "Invoice Amount USD"
+      ],
+      "link": {
+       "doc_id": 3830,
+       "preview": "http://localhost:8765/view/3830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3830&idx=8"
+      }
+     },
+     {
+      "name": "GL_7365_India_Services",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "GL Line ID",
+       "GL Account",
+       "Posting Date",
+       "Counterparty",
+       "Posting Source",
+       "Debit USD",
+       "Credit USD",
+       "Net Expense USD"
+      ],
+      "link": {
+       "doc_id": 3830,
+       "preview": "http://localhost:8765/view/3830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3830&idx=9"
+      }
+     },
+     {
+      "name": "LRD_Margin_TrueUp",
+      "rows": 15,
+      "columns": 10,
+      "headers": [
+       "Line ID",
+       "Entity / Source",
+       "Metric / Topic",
+       "FY 2024 Revenue USD",
+       "FY 2024 Operating Expenses USD",
+       "FY 2024 Operating Income USD",
+       "Operating Margin",
+       "Benchmark / Conclusion"
+      ],
+      "link": {
+       "doc_id": 3830,
+       "preview": "http://localhost:8765/view/3830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3830&idx=10"
+      }
+     },
+     {
+      "name": "Consolidation_Entry_Search",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Search Line ID",
+       "Consolidation Entry List Period",
+       "Search Description",
+       "Matching Entry Count",
+       "Matching Entry Amount USD",
+       "Ledger Note"
+      ],
+      "link": {
+       "doc_id": 3830,
+       "preview": "http://localhost:8765/view/3830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3830&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3819,
+   "file_name": "december-2024-accrued-expense-commission-and-payroll-tax-ledger.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.5 Accounts Receivable Payable and Accruals/december-2024-accrued-expense-commission-and-payroll-tax-ledger.xlsx",
+   "preview": "http://localhost:8765/view/3819"
+  },
+  {
+   "doc_id": 3830,
+   "file_name": "fy-2024-intercompany-accruals-and-transfer-pricing-true-up-ledger.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.5 Accounts Receivable Payable and Accruals/fy-2024-intercompany-accruals-and-transfer-pricing-true-up-ledger.xlsx",
+   "preview": "http://localhost:8765/view/3830"
+  }
+ ],
+ "search_text": "ledger cybersecurity-tuck-in 2.0 Financial Information/2.5 Accounts Receivable Payable and Accruals 2 documents (2 xlsx) in “2.0 Financial Information/2.5 Accounts Receivable Payable and Accruals” share the phrase “ledger”. Companies named in many of them: Sentinel Cloud Security, Inc. 2 workbooks with 25 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example december-2024-accrued-expense-commission-and-payroll-tax-led stands out for accrued, commissions, accel, approved. control text field value date currency reference notes document metadata Sentinel Cloud Security, Inc."
+}

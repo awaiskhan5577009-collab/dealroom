@@ -1,0 +1,567 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/3-0-financial-results-and-forecasts-3-2-revenue-arr-and-customer-economics/cohort",
+ "deal": "enterprise-software-diversification",
+ "folder": "3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics",
+ "cluster_phrase": "cohort",
+ "cluster_slug": "cohort",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics” share the phrase “cohort”. They run from 2021 to 2023. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-fy2023-subscription-cohort-nrr-trend.xlsx stands out for percent, year, planning, implied.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "reporting",
+   "novavault",
+   "systems",
+   "workbook",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Metric",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 6200,
+   "largest": 48275
+  },
+  "per_document": [
+   {
+    "doc_id": 7782,
+    "file_name": "fy2021-fy2023-subscription-cohort-nrr-trend.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "percent",
+     "year",
+     "planning",
+     "implied",
+     "fiscal",
+     "standalone",
+     "index",
+     "saas"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Metric Definitions",
+      "Subscription Mix Trend",
+      "FY2023 Revenue Mix"
+     ]
+    }
+   },
+   {
+    "doc_id": 7817,
+    "file_name": "hyperscaler-arr-cohort-metrics-may-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "cloud",
+     "nimbus",
+     "helios",
+     "atlascloud",
+     "partner",
+     "program",
+     "platform",
+     "marketplace"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "AtlasCloud Web Services, Inc.",
+      "Nimbus Public Cloud Corp.",
+      "Helios Cloud Platform LLC"
+     ],
+     "sheets": [
+      "Cover & Control",
+      "Metric Notes",
+      "Cohort Summary",
+      "AtlasCloud Cohort"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 7782,
+    "file_name": "fy2021-fy2023-subscription-cohort-nrr-trend.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 10,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 7782,
+       "preview": "http://localhost:8765/view/7782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7782&idx=0"
+      }
+     },
+     {
+      "name": "Metric Definitions",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Metric Name",
+       "Abbreviation",
+       "Definition",
+       "Unit",
+       "Formula Reference"
+      ],
+      "link": {
+       "doc_id": 7782,
+       "preview": "http://localhost:8765/view/7782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7782&idx=1"
+      }
+     },
+     {
+      "name": "Subscription Mix Trend",
+      "rows": 5,
+      "columns": 4,
+      "headers": [
+       "Fiscal Year / Planning Line",
+       "Trend Period Flag",
+       "Subscription Mix",
+       "Source / Basis"
+      ],
+      "link": {
+       "doc_id": 7782,
+       "preview": "http://localhost:8765/view/7782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7782&idx=2"
+      }
+     },
+     {
+      "name": "FY2023 Revenue Mix",
+      "rows": 5,
+      "columns": 4,
+      "headers": [
+       "Revenue Category",
+       "FY2023 Revenue ($B)",
+       "FY2023 Revenue Mix",
+       "Formula / Basis"
+      ],
+      "link": {
+       "doc_id": 7782,
+       "preview": "http://localhost:8765/view/7782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7782&idx=3"
+      }
+     },
+     {
+      "name": "NRR and Churn Trend",
+      "rows": 4,
+      "columns": 5,
+      "headers": [
+       "Fiscal Year",
+       "Subscription Cohort NRR",
+       "Gross Churn",
+       "Implied Expansion",
+       "Calculation Status"
+      ],
+      "link": {
+       "doc_id": 7782,
+       "preview": "http://localhost:8765/view/7782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7782&idx=4"
+      }
+     },
+     {
+      "name": "FY2023 Cohort Calc",
+      "rows": 8,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "FY2023 Value",
+       "Formula",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 7782,
+       "preview": "http://localhost:8765/view/7782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7782&idx=5"
+      }
+     },
+     {
+      "name": "Customer Metrics",
+      "rows": 8,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "FY2023 Value",
+       "Unit",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7782,
+       "preview": "http://localhost:8765/view/7782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7782&idx=6"
+      }
+     },
+     {
+      "name": "Planning Reference",
+      "rows": 2,
+      "columns": 4,
+      "headers": [
+       "Planning Reference",
+       "Target Fiscal Year",
+       "Subscription Mix Target",
+       "Basis"
+      ],
+      "link": {
+       "doc_id": 7782,
+       "preview": "http://localhost:8765/view/7782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7782&idx=7"
+      }
+     },
+     {
+      "name": "Formula Checks",
+      "rows": 8,
+      "columns": 4,
+      "headers": [
+       "Check Name",
+       "Formula",
+       "Expected Result",
+       "Linked Sheets"
+      ],
+      "link": {
+       "doc_id": 7782,
+       "preview": "http://localhost:8765/view/7782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7782&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 7817,
+    "file_name": "hyperscaler-arr-cohort-metrics-may-2023.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover & Control",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Currency",
+       "Amount",
+       "Rate"
+      ],
+      "link": {
+       "doc_id": 7817,
+       "preview": "http://localhost:8765/view/7817",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7817&idx=0"
+      }
+     },
+     {
+      "name": "Metric Notes",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Metric / Topic",
+       "Definition / Note",
+       "Calculation Basis",
+       "Included Components",
+       "Excluded Components",
+       "Reference Date / Source"
+      ],
+      "link": {
+       "doc_id": 7817,
+       "preview": "http://localhost:8765/view/7817",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7817&idx=1"
+      }
+     },
+     {
+      "name": "Cohort Summary",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "Hyperscaler Partner",
+       "Primary Offering / Program",
+       "Reporting Month End",
+       "Beginning ARR",
+       "Expansion ARR",
+       "Contraction ARR",
+       "Churned ARR",
+       "New ARR"
+      ],
+      "link": {
+       "doc_id": 7817,
+       "preview": "http://localhost:8765/view/7817",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7817&idx=2"
+      }
+     },
+     {
+      "name": "AtlasCloud Cohort",
+      "rows": 19,
+      "columns": 18,
+      "headers": [
+       "Section",
+       "Line ID",
+       "Line Description",
+       "Reporting Month End",
+       "Hyperscaler Partner",
+       "Partner Program",
+       "Product / Offering",
+       "ARR Component"
+      ],
+      "link": {
+       "doc_id": 7817,
+       "preview": "http://localhost:8765/view/7817",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7817&idx=3"
+      }
+     },
+     {
+      "name": "Nimbus Cohort",
+      "rows": 19,
+      "columns": 18,
+      "headers": [
+       "Section",
+       "Line ID",
+       "Line Description",
+       "Reporting Month End",
+       "Hyperscaler Partner",
+       "Partner Program",
+       "Product / Offering",
+       "ARR Component"
+      ],
+      "link": {
+       "doc_id": 7817,
+       "preview": "http://localhost:8765/view/7817",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7817&idx=4"
+      }
+     },
+     {
+      "name": "Helios Cohort",
+      "rows": 19,
+      "columns": 18,
+      "headers": [
+       "Section",
+       "Line ID",
+       "Line Description",
+       "Reporting Month End",
+       "Hyperscaler Partner",
+       "Partner Program",
+       "Product / Offering",
+       "ARR Component"
+      ],
+      "link": {
+       "doc_id": 7817,
+       "preview": "http://localhost:8765/view/7817",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7817&idx=5"
+      }
+     },
+     {
+      "name": "Program Mapping",
+      "rows": 12,
+      "columns": 8,
+      "headers": [
+       "Hyperscaler Partner",
+       "Program / Offering",
+       "ARR Component",
+       "Source Field / Input",
+       "ARR Inclusion Rule",
+       "Annualization Method",
+       "Agreement / Source Reference",
+       "Included in Hyperscaler ARR"
+      ],
+      "link": {
+       "doc_id": 7817,
+       "preview": "http://localhost:8765/view/7817",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7817&idx=6"
+      }
+     },
+     {
+      "name": "Monthly Trend",
+      "rows": 21,
+      "columns": 11,
+      "headers": [
+       "Reporting Month End",
+       "Hyperscaler Partner",
+       "Product / Offering",
+       "Beginning ARR",
+       "Expansion ARR",
+       "Contraction ARR",
+       "Churned ARR",
+       "New ARR"
+      ],
+      "link": {
+       "doc_id": 7817,
+       "preview": "http://localhost:8765/view/7817",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7817&idx=7"
+      }
+     },
+     {
+      "name": "ARR Bridge",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Hyperscaler Partner",
+       "Reporting Month End",
+       "Beginning ARR",
+       "Expansion ARR",
+       "Contraction ARR",
+       "Churned ARR",
+       "New ARR",
+       "Ending ARR"
+      ],
+      "link": {
+       "doc_id": 7817,
+       "preview": "http://localhost:8765/view/7817",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7817&idx=8"
+      }
+     },
+     {
+      "name": "Source Detail",
+      "rows": 28,
+      "columns": 16,
+      "headers": [
+       "Source Line ID",
+       "Reporting Month End",
+       "Hyperscaler Partner",
+       "Partner Program",
+       "Product / Offering",
+       "Partner Account ID",
+       "Account Segment",
+       "ARR Component"
+      ],
+      "link": {
+       "doc_id": 7817,
+       "preview": "http://localhost:8765/view/7817",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7817&idx=9"
+      }
+     },
+     {
+      "name": "Strategic Accounts & ELAs",
+      "rows": 14,
+      "columns": 10,
+      "headers": [
+       "Hyperscaler Partner",
+       "Product / Offering",
+       "Reporting Month End",
+       "Account Segment",
+       "Number of Accounts",
+       "Strategic-Account ELAs",
+       "Ending ARR",
+       "Average ARR per Account"
+      ],
+      "link": {
+       "doc_id": 7817,
+       "preview": "http://localhost:8765/view/7817",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7817&idx=10"
+      }
+     },
+     {
+      "name": "Data Sources",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Source Name",
+       "Source Type",
+       "Relevant Party / Program",
+       "Period / Effective Date",
+       "Fields Used",
+       "Workbook Destination",
+       "Reference Detail"
+      ],
+      "link": {
+       "doc_id": 7817,
+       "preview": "http://localhost:8765/view/7817",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7817&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7782,
+   "file_name": "fy2021-fy2023-subscription-cohort-nrr-trend.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics/fy2021-fy2023-subscription-cohort-nrr-trend.xlsx",
+   "preview": "http://localhost:8765/view/7782"
+  },
+  {
+   "doc_id": 7817,
+   "file_name": "hyperscaler-arr-cohort-metrics-may-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics/hyperscaler-arr-cohort-metrics-may-2023.xlsx",
+   "preview": "http://localhost:8765/view/7817"
+  }
+ ],
+ "search_text": "cohort enterprise-software-diversification 3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics 2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics” share the phrase “cohort”. They run from 2021 to 2023. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-fy2023-subscription-cohort-nrr-trend.xlsx stands out for percent, year, planning, implied. cover field text value date reporting novavault systems workbook title Novavault Systems, Inc."
+}

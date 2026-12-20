@@ -1,0 +1,497 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/8-0-intellectual-property-8-4-software-data-and-digital-ip-rights/eula",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "8.0 Intellectual Property/8.4 Software Data and Digital IP Rights",
+ "cluster_phrase": "eula",
+ "cluster_slug": "eula",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “8.0 Intellectual Property/8.4 Software Data and Digital IP Rights” share the phrase “eula”. Companies named in many of them: Verdana Diagnostics GmbH, Sentara Diagnostics Corp., Lyric Biosciences, Inc., Kestrel Biotherapeutics, Inc. Wording they share: “This EULA may be executed in counterparts, each of which is deemed an original and all of which together constitute one instrument.” 27 tables in 2 documents; a layout with columns field, entry repeats in 2 documents. They differ in their subject matter: for example kestrel-biomarker-transfer-client-certified-lab-eula.docx stands out for client, certificate, exchange, checksum.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "kestrel",
+   "biomarker",
+   "transfer",
+   "certified",
+   "user",
+   "license",
+   "distribution",
+   "terms",
+   "effective",
+   "date"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "This EULA may be executed in counterparts, each of which is deemed an original and all of which together constitute one instrument.",
+    "documents": 2,
+    "link": {
+     "doc_id": 26255,
+     "preview": "http://localhost:8765/view/26255?q=%22This+EULA+may+be+executed+in+counterparts+each%22",
+     "line": 444
+    }
+   },
+   {
+    "text": "Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, WA 98004, USA;",
+    "documents": 2,
+    "link": {
+     "doc_id": 26255,
+     "preview": "http://localhost:8765/view/26255?q=%22Emerald+Ridge+Tower+900+Bellevue+Way+NE+Bellevue%22",
+     "line": 419
+    }
+   },
+   {
+    "text": "8.0 Intellectual Property/8.4 Software, Data and Digital IP Rights",
+    "documents": 2,
+    "link": {
+     "doc_id": 26255,
+     "preview": "http://localhost:8765/view/26255?q=%228.0+Intellectual+Property8.4+Software+Data+and+Digital+IP%22",
+     "line": 34
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Verdana Diagnostics GmbH",
+    "documents": 2
+   },
+   {
+    "name": "Sentara Diagnostics Corp.",
+    "documents": 2
+   },
+   {
+    "name": "Lyric Biosciences, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 90014,
+   "largest": 111060
+  },
+  "per_document": [
+   {
+    "doc_id": 26255,
+    "file_name": "kestrel-biomarker-transfer-client-certified-lab-eula.docx",
+    "date": null,
+    "distinct_terms": [
+     "client",
+     "certificate",
+     "exchange",
+     "checksum",
+     "sponsor",
+     "bundles",
+     "transferred",
+     "supplied"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Licensed Software: Kestrel Biomarker Transfer Client v2.2",
+      "Parties",
+      "Records Classification",
+      "Records Population"
+     ],
+     "numbers": [],
+     "companies": [
+      "Copyright Kestrel Biotherapeutics, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26272,
+    "file_name": "oncology-digital-pathology-workbench-internal-eula.docx",
+    "date": null,
+    "distinct_terms": [
+     "workbench",
+     "reports",
+     "annotation",
+     "folders",
+     "outputs",
+     "cascadia",
+     "administrator",
+     "reviewer"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Covered workflow categories",
+      "Covered product workflows",
+      "Companion diagnostic programs referenced",
+      "Record notation"
+     ],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics International GmbH",
+      "Cascadia Oncology Corp.",
+      "Toriyama Global Pharmaceuticals K.K."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 27,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 26255,
+    "file_name": "kestrel-biomarker-transfer-client-certified-lab-eula.docx",
+    "table_index": 9,
+    "rows": 4,
+    "columns": 12,
+    "header": [
+     "Partner",
+     "Authorized Assay",
+     "Partner Connection ID",
+     "Encryption Protocol",
+     "Certificate or Key Control Method",
+     "Partner Primary Named Technical Contact",
+     "Partner Alternate Named Technical Contact",
+     "Kestrel Primary Named Technical Contact",
+     "Kestrel Alternate Named Technical Contact",
+     "Audit Log Location"
+    ],
+    "first_rows": [
+     [
+      "Lyric Biosciences, Inc.",
+      "Herantib HER2 IHC assay file exchange",
+      "LYRIC-HER2-IHC-KBTC22-001",
+      "TLS 1.2 or stronger; TLS 1.3 preferred where suppo",
+      "Kestrel-issued endpoint certificate with partner-c",
+      "Dr. Maya Chen, Director, Diagnostic Technical Oper",
+      "Aaron Patel, Senior Systems Engineer, Lyric Biosci",
+      "Elena Morales, Companion Diagnostic Integration Le"
+     ],
+     [
+      "Sentara Diagnostics Corp.",
+      "Uroventix Nectin-4 IHC assay file exchange",
+      "SENTARA-NECTIN4-IHC-KBTC22-001",
+      "TLS 1.2 or stronger; TLS 1.3 preferred where suppo",
+      "Kestrel-issued endpoint certificate with partner-c",
+      "Rebecca Hall, Manager, Laboratory Informatics, Sen",
+      "Daniel Brooks, Principal Network Engineer, Sentara",
+      "Elena Morales, Companion Diagnostic Integration Le"
+     ]
+    ],
+    "introduced_by": "1. Security Control Matrix",
+    "summary": "4 rows x 12 columns: Partner, Authorized Assay, Partner Connection ID, Encryption Protocol, Certificate or Key Control Method, Partner Primary Named Technical Contact",
+    "link": {
+     "doc_id": 26255,
+     "preview": "http://localhost:8765/view/26255?q=%22Partner%22"
+    }
+   },
+   {
+    "doc_id": 26272,
+    "file_name": "oncology-digital-pathology-workbench-internal-eula.docx",
+    "table_index": 6,
+    "rows": 15,
+    "columns": 3,
+    "header": [
+     "Data category",
+     "Description",
+     "Control expectation"
+    ],
+    "first_rows": [
+     [
+      "Digital slide images",
+      "Whole-slide images, scanned pathology images, fiel",
+      "Approved folder only; product tagged; access logge"
+     ],
+     [
+      "Specimen IDs",
+      "Specimen-level identifiers associated with slide o",
+      "Controlled handling; minimized export"
+     ]
+    ],
+    "introduced_by": "Schedule 4.1 Covered Data Categories",
+    "summary": "15 rows x 3 columns: Data category, Description, Control expectation",
+    "link": {
+     "doc_id": 26272,
+     "preview": "http://localhost:8765/view/26272?q=%22Data+category%22"
+    }
+   },
+   {
+    "doc_id": 26272,
+    "file_name": "oncology-digital-pathology-workbench-internal-eula.docx",
+    "table_index": 3,
+    "rows": 4,
+    "columns": 10,
+    "header": [
+     "Product workflow",
+     "Product",
+     "Biomarker or diagnostic focus",
+     "Authorized affiliate user",
+     "Permitted review activities",
+     "Permitted annotation activities",
+     "QC activities",
+     "Approved reports",
+     "Output legend required",
+     "Companion diagnostic limitation"
+    ],
+    "first_rows": [
+     [
+      "Herantib slide-review workflows",
+      "Herantib",
+      "HER2 IHC",
+      "Cascadia, where assigned; Kestrel Switzerland, whe",
+      "Slide viewing; HER2 expression review support; int",
+      "Region-of-interest markings; HER2-related review n",
+      "Image QC; stain QC; case completeness; annotation ",
+      "Review assignment report; annotation summary; QC e"
+     ],
+     [
+      "Uroventix slide-review workflows",
+      "Uroventix",
+      "Nectin-4 IHC",
+      "Kestrel Switzerland, where assigned; Cascadia only",
+      "Slide viewing; Nectin-4 expression review support;",
+      "Region-of-interest markings; Nectin-4-related revi",
+      "Image QC; stain QC; case completeness; annotation ",
+      "Review assignment report; annotation summary; QC e"
+     ]
+    ],
+    "introduced_by": "Schedule 2.1 Matrix",
+    "summary": "4 rows x 10 columns: Product workflow, Product, Biomarker or diagnostic focus, Authorized affiliate user, Permitted review activities, Permitted annotation activities",
+    "link": {
+     "doc_id": 26272,
+     "preview": "http://localhost:8765/view/26272?q=%22Product+workflow%22"
+    }
+   },
+   {
+    "doc_id": 26255,
+    "file_name": "kestrel-biomarker-transfer-client-certified-lab-eula.docx",
+    "table_index": 4,
+    "rows": 4,
+    "columns": 9,
+    "header": [
+     "Authorized Diagnostic Partner",
+     "Address",
+     "Authorized Assay",
+     "Authorized File Exchange Purpose",
+     "Licensed Software",
+     "Permitted Transfer Categories",
+     "Partner Connection ID",
+     "Authorized Environment",
+     "Cross-Referenced Commercial Support Record"
+    ],
+    "first_rows": [
+     [
+      "Lyric Biosciences, Inc.",
+      "350 Massachusetts Avenue, Cambridge, MA 02139, USA",
+      "Herantib HER2 IHC assay file exchange",
+      "Transfer of biomarker and assay-support files for ",
+      "Kestrel Biomarker Transfer Client v2.2",
+      "Assay image bundles; CSV or XML manifest files; re",
+      "LYRIC-HER2-IHC-KBTC22-001",
+      "Lyric certified diagnostic partner environment for"
+     ],
+     [
+      "Sentara Diagnostics Corp.",
+      "1400 Innovation Drive, Carlsbad, CA 92008, USA",
+      "Uroventix Nectin-4 IHC assay file exchange",
+      "Transfer of biomarker and assay-support files for ",
+      "Kestrel Biomarker Transfer Client v2.2",
+      "Assay image bundles; CSV or XML manifest files; re",
+      "SENTARA-NECTIN4-IHC-KBTC22-001",
+      "Sentara certified diagnostic partner environment f"
+     ]
+    ],
+    "introduced_by": "Authorized Use Matrix",
+    "summary": "4 rows x 9 columns: Authorized Diagnostic Partner, Address, Authorized Assay, Authorized File Exchange Purpose, Licensed Software, Permitted Transfer Categories",
+    "link": {
+     "doc_id": 26255,
+     "preview": "http://localhost:8765/view/26255?q=%22Authorized+Diagnostic+Partner%22"
+    }
+   },
+   {
+    "doc_id": 26272,
+    "file_name": "oncology-digital-pathology-workbench-internal-eula.docx",
+    "table_index": 9,
+    "rows": 11,
+    "columns": 3,
+    "header": [
+     "Role",
+     "Typical permissions",
+     "Restrictions"
+    ],
+    "first_rows": [
+     [
+      "Viewer",
+      "View assigned slides, case records, folder status,",
+      "No annotation, export, or administration unless se"
+     ],
+     [
+      "Annotator",
+      "View slides and create or modify annotations withi",
+      "No export or adjudication unless separately assign"
+     ]
+    ],
+    "introduced_by": "Schedule 5.2 Role Catalog",
+    "summary": "11 rows x 3 columns: Role, Typical permissions, Restrictions",
+    "link": {
+     "doc_id": 26272,
+     "preview": "http://localhost:8765/view/26272?q=%22Role%22"
+    }
+   },
+   {
+    "doc_id": 26272,
+    "file_name": "oncology-digital-pathology-workbench-internal-eula.docx",
+    "table_index": 2,
+    "rows": 4,
+    "columns": 8,
+    "header": [
+     "Legal name",
+     "Short name",
+     "Jurisdiction",
+     "Address",
+     "Identifier",
+     "EULA role",
+     "Permitted access scope",
+     "Administrative responsibilities"
+    ],
+    "first_rows": [
+     [
+      "Kestrel Biotherapeutics, Inc.",
+      "Kestrel",
+      "Delaware, USA",
+      "Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue",
+      "EIN: 91-1842307; Delaware file number: 2748109; Na",
+      "Software owner and administrator",
+      "Full administrative access and internal user acces",
+      "Owns and administers Workbench; controls user acce"
+     ],
+     [
+      "Kestrel Biotherapeutics International GmbH",
+      "Kestrel Switzerland",
+      "Zug, Switzerland",
+      "Grafenauweg 22, 6300 Zug, Switzerland",
+      "Swiss UID: CHE-284.611.902; Commercial Register No",
+      "Authorized affiliate user",
+      "Approved Workbench folders; internal review, annot",
+      "Ensures authorized Swiss users follow assigned fol"
+     ]
+    ],
+    "introduced_by": "Schedule 1.1 Party Details Table",
+    "summary": "4 rows x 8 columns: Legal name, Short name, Jurisdiction, Address, Identifier, EULA role",
+    "link": {
+     "doc_id": 26272,
+     "preview": "http://localhost:8765/view/26272?q=%22Legal+name%22"
+    }
+   },
+   {
+    "doc_id": 26272,
+    "file_name": "oncology-digital-pathology-workbench-internal-eula.docx",
+    "table_index": 5,
+    "rows": 14,
+    "columns": 2,
+    "header": [
+     "Prohibited use",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "External distribution",
+      "Providing Workbench software, folders, reports, ob"
+     ],
+     [
+      "Sublicensing",
+      "Granting any third party rights to use, access, ho"
+     ]
+    ],
+    "introduced_by": "Schedule 3.2 Prohibited Uses",
+    "summary": "14 rows x 2 columns: Prohibited use, Description",
+    "link": {
+     "doc_id": 26272,
+     "preview": "http://localhost:8765/view/26272?q=%22Prohibited+use%22"
+    }
+   },
+   {
+    "doc_id": 26272,
+    "file_name": "oncology-digital-pathology-workbench-internal-eula.docx",
+    "table_index": 11,
+    "rows": 14,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Required content"
+    ],
+    "first_rows": [
+     [
+      "Requesting user",
+      "Named individual requesting the export"
+     ],
+     [
+      "Product",
+      "Herantib, Uroventix, Cerviax, or approved multi-pr"
+     ]
+    ],
+    "introduced_by": "Schedule 8.3 Export Exception Form",
+    "summary": "14 rows x 2 columns: Field, Required content",
+    "link": {
+     "doc_id": 26272,
+     "preview": "http://localhost:8765/view/26272?q=%22Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": [
+   {
+    "header": [
+     "field",
+     "entry"
+    ],
+    "documents": 2
+   }
+  ]
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 26255,
+   "file_name": "kestrel-biomarker-transfer-client-certified-lab-eula.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/8.0 Intellectual Property/8.4 Software Data and Digital IP Rights/kestrel-biomarker-transfer-client-certified-lab-eula.docx",
+   "preview": "http://localhost:8765/view/26255"
+  },
+  {
+   "doc_id": 26272,
+   "file_name": "oncology-digital-pathology-workbench-internal-eula.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/8.0 Intellectual Property/8.4 Software Data and Digital IP Rights/oncology-digital-pathology-workbench-internal-eula.docx",
+   "preview": "http://localhost:8765/view/26272"
+  }
+ ],
+ "search_text": "eula pharma-pipeline-acquisition 8.0 Intellectual Property/8.4 Software Data and Digital IP Rights 2 documents (2 docx) in “8.0 Intellectual Property/8.4 Software Data and Digital IP Rights” share the phrase “eula”. Companies named in many of them: Verdana Diagnostics GmbH, Sentara Diagnostics Corp., Lyric Biosciences, Inc., Kestrel Biotherapeutics, Inc. Wording they share: “This EULA may be executed in counterparts, each of which is deemed an original and all of which together constitute one instrument.” 27 tables in 2 documents; a layout with columns field, entry repeats in 2 documents. They differ in their subject matter: for example kestrel-biomarker-transfer-client-certified-lab-eula.docx stands out for client, certificate, exchange, checksum. kestrel biomarker transfer certified user license distribution terms effective date Verdana Diagnostics GmbH Sentara Diagnostics Corp. Lyric Biosciences, Inc. Kestrel Biotherapeutics, Inc."
+}

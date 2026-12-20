@@ -1,0 +1,620 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/2-0-financial-information-2-4-cash-working-capital-and-debt-like-items/bank",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items",
+ "cluster_phrase": "bank",
+ "cluster_slug": "bank",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items” share the phrase “bank”. Companies named in many of them: Sentinel Cloud UK Ltd., Sentinel Cloud Security, Inc., Sentinel Cloud Israel Ltd., Azrieli Group Properties Ltd. 2 workbooks with 10 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example bank-account-register-and-authorized-signer-matrix-as-of-mar stands out for operating, depository, subtotal, united.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "notes",
+   "workbook",
+   "statement",
+   "account"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud UK Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Sentinel Cloud Israel Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Azrieli Group Properties Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Reference Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2025-03-14",
+   "2025-03-14"
+  ],
+  "size_chars": {
+   "smallest": 10862,
+   "largest": 21811
+  },
+  "per_document": [
+   {
+    "doc_id": 3731,
+    "file_name": "bank-account-register-and-authorized-signer-matrix-as-of-march-14-2025.xlsx",
+    "date": "2025-03-14",
+    "distinct_terms": [
+     "operating",
+     "depository",
+     "subtotal",
+     "united",
+     "owner",
+     "singapore",
+     "india",
+     "banks"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud Singapore Pte. Ltd.",
+      "Sentinel Cloud India Private Limited",
+      "DBS Bank Ltd."
+     ],
+     "sheets": [
+      "Cover_Metadata",
+      "Parties_and_Roles",
+      "Account_Register",
+      "Entity_Country_Bank_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 3753,
+    "file_name": "letters-of-credit-bank-guarantees-and-escrow-collateral-detail-as-of-m.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "detail",
+     "million",
+     "lease",
+     "credit",
+     "compensating",
+     "line",
+     "escrow",
+     "letter"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Gramercy Realty Partners LLC",
+      "Embarcadero Tower Associates LP",
+      "Driftwood Data Centers LLC"
+     ],
+     "sheets": [
+      "Cover & Control",
+      "Collateral Detail",
+      "Summary by Collateral Type",
+      "FX Rates"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 10,
+  "formula_status": {
+   "ok": 8,
+   "text": 2
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 3758,
+    "refs": 2,
+    "link": {
+     "doc_id": 3758,
+     "preview": "http://localhost:8765/view/3758"
+    }
+   },
+   {
+    "doc_id": 3730,
+    "refs": 2,
+    "link": {
+     "doc_id": 3730,
+     "preview": "http://localhost:8765/view/3730"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 3731,
+    "file_name": "bank-account-register-and-authorized-signer-matrix-as-of-march-14-2025.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover_Metadata",
+      "rows": 8,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3731,
+       "preview": "http://localhost:8765/view/3731",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3731&idx=0"
+      }
+     },
+     {
+      "name": "Parties_and_Roles",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Party Legal Name",
+       "Short Name",
+       "Party Role",
+       "Jurisdiction / Location",
+       "Identifier",
+       "Register Relevance"
+      ],
+      "link": {
+       "doc_id": 3731,
+       "preview": "http://localhost:8765/view/3731",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3731&idx=1"
+      }
+     },
+     {
+      "name": "Account_Register",
+      "rows": 15,
+      "columns": 15,
+      "headers": [
+       "Account ID",
+       "Status",
+       "Account Owner Legal Name",
+       "Owner Short Name",
+       "Country",
+       "Depository Bank Legal Name",
+       "Bank Short Name",
+       "Account Category"
+      ],
+      "link": {
+       "doc_id": 3731,
+       "preview": "http://localhost:8765/view/3731",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3731&idx=2"
+      }
+     },
+     {
+      "name": "Entity_Country_Bank_Summary",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Account Owner Legal Name",
+       "Country",
+       "Depository Bank Legal Name",
+       "Account Categories Included",
+       "Active Account Count",
+       "Restricted Account Count",
+       "Unrestricted Account Count"
+      ],
+      "link": {
+       "doc_id": 3731,
+       "preview": "http://localhost:8765/view/3731",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3731&idx=3"
+      }
+     },
+     {
+      "name": "Bank_Balance_Reconciliation",
+      "rows": 35,
+      "columns": 13,
+      "headers": [
+       "Account ID",
+       "Account Owner Legal Name",
+       "Depository Bank Legal Name",
+       "Currency (ISO code)",
+       "Bank Statement Balance Local Currency",
+       "Outstanding Deposits Local Currency",
+       "Outstanding Disbursements Local Currency",
+       "Book Balance Local Currency (formula/number)"
+      ],
+      "link": {
+       "doc_id": 3731,
+       "preview": "http://localhost:8765/view/3731",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3731&idx=4"
+      }
+     },
+     {
+      "name": "Restricted_Cash_and_Pledged_Dep",
+      "rows": 4,
+      "columns": 13,
+      "headers": [
+       "Account ID",
+       "Account Owner Legal Name",
+       "Country",
+       "Depository Bank Legal Name",
+       "Account Name",
+       "Currency (ISO code)",
+       "Restricted Cash Type",
+       "Beneficiary / Purpose"
+      ],
+      "link": {
+       "doc_id": 3731,
+       "preview": "http://localhost:8765/view/3731",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3731&idx=5"
+      }
+     },
+     {
+      "name": "Authorized_Signer_Matrix",
+      "rows": 3,
+      "columns": 12,
+      "headers": [
+       "Signer Name",
+       "Title",
+       "Employer",
+       "Treasury Role",
+       "Account Owner Covered",
+       "Covered Depository Bank(s)",
+       "Covered Account IDs",
+       "Group Treasury Approver Flag"
+      ],
+      "link": {
+       "doc_id": 3731,
+       "preview": "http://localhost:8765/view/3731",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3731&idx=6"
+      }
+     },
+     {
+      "name": "Wire_Approval_Rules",
+      "rows": 3,
+      "columns": 9,
+      "headers": [
+       "Rule ID",
+       "Transaction Type",
+       "Rule Statement",
+       "Amount Condition",
+       "USD Threshold",
+       "Minimum Approvers Required",
+       "Eligible Approval Evidence",
+       "Applies To Account Population"
+      ],
+      "link": {
+       "doc_id": 3731,
+       "preview": "http://localhost:8765/view/3731",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3731&idx=7"
+      }
+     },
+     {
+      "name": "Wire_Approval_Test_Template",
+      "rows": 5,
+      "columns": 15,
+      "headers": [
+       "Wire Request ID",
+       "Source Account ID",
+       "Source Account Owner (formula/text)",
+       "Source Depository Bank (formula/text)",
+       "Wire Currency (ISO code)",
+       "Wire Amount Local Currency",
+       "FX Rate to USD",
+       "USD Equivalent Amount (formula/number)"
+      ],
+      "link": {
+       "doc_id": 3731,
+       "preview": "http://localhost:8765/view/3731",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3731&idx=8"
+      }
+     },
+     {
+      "name": "Policy_and_Record_References",
+      "rows": 5,
+      "columns": 5,
+      "headers": [
+       "Reference Type",
+       "Document / Location",
+       "Effective Date",
+       "Section / Reference",
+       "Use in Workbook"
+      ],
+      "link": {
+       "doc_id": 3731,
+       "preview": "http://localhost:8765/view/3731",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3731&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 3753,
+    "file_name": "letters-of-credit-bank-guarantees-and-escrow-collateral-detail-as-of-m.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Cover & Control",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Format / Convention",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3753,
+       "preview": "http://localhost:8765/view/3753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3753&idx=0"
+      }
+     },
+     {
+      "name": "Collateral Detail",
+      "rows": 7,
+      "columns": 22,
+      "headers": [
+       "Line No.",
+       "Collateral Type",
+       "Counterparty / Beneficiary",
+       "Counterparty Short Name",
+       "Obligor / Account Holder",
+       "Related Lease / Contract / Facility",
+       "Property / Collateral Purpose",
+       "Address / Operational Site"
+      ],
+      "link": {
+       "doc_id": 3753,
+       "preview": "http://localhost:8765/view/3753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3753&idx=1"
+      }
+     },
+     {
+      "name": "Summary by Collateral Type",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Summary Line",
+       "Collateral Category",
+       "Included Detail Lines",
+       "Detail Lines Count",
+       "USD Equivalent Unrounded",
+       "USD Equivalent $M Rounded Display",
+       "Display Label",
+       "Formula Source"
+      ],
+      "link": {
+       "doc_id": 3753,
+       "preview": "http://localhost:8765/view/3753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3753&idx=2"
+      }
+     },
+     {
+      "name": "FX Rates",
+      "rows": 3,
+      "columns": 8,
+      "headers": [
+       "Currency Code",
+       "Currency Name",
+       "Rate Type",
+       "Local Currency per USD",
+       "USD per Local Currency",
+       "Effective Date",
+       "Applied Detail Lines",
+       "Formula Use"
+      ],
+      "link": {
+       "doc_id": 3753,
+       "preview": "http://localhost:8765/view/3753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3753&idx=3"
+      }
+     },
+     {
+      "name": "Legal & Source References",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Reference Type",
+       "Counterparty / Source Party",
+       "Document / Source",
+       "Agreement / Contract Number",
+       "Relevant Section / Schedule",
+       "Referenced Data Points",
+       "Source Effective Date",
+       "Related Detail Line"
+      ],
+      "link": {
+       "doc_id": 3753,
+       "preview": "http://localhost:8765/view/3753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3753&idx=4"
+      }
+     },
+     {
+      "name": "Tie-Out & Presentation",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Presentation Bucket",
+       "Included Detail Lines",
+       "Reporting Currency",
+       "Unrounded Amount",
+       "Amount $M Display",
+       "Display Label",
+       "Formula / Link",
+       "Classification Basis"
+      ],
+      "link": {
+       "doc_id": 3753,
+       "preview": "http://localhost:8765/view/3753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3753&idx=5"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 8,
+     "text": 2
+    },
+    "formulas": [
+     {
+      "sheet": "Summary by Collateral Type",
+      "sheet_index": 2,
+      "cell": "H2",
+      "formula": "=SUMIFS('Collateral Detail'!M:M,'Collateral Detail'!B:B,\"Letter-of-credit collateral\")/1000000",
+      "status": "ok",
+      "result": "5.01",
+      "link": {
+       "doc_id": 3753,
+       "preview": "http://localhost:8765/view/3753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3753&idx=2"
+      }
+     },
+     {
+      "sheet": "Summary by Collateral Type",
+      "sheet_index": 2,
+      "cell": "H3",
+      "formula": "=SUMIFS('Collateral Detail'!M:M,'Collateral Detail'!B:B,\"Bank guarantee deposit\")/1000000",
+      "status": "ok",
+      "result": "8.05556",
+      "link": {
+       "doc_id": 3753,
+       "preview": "http://localhost:8765/view/3753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3753&idx=2"
+      }
+     },
+     {
+      "sheet": "Summary by Collateral Type",
+      "sheet_index": 2,
+      "cell": "H4",
+      "formula": "=SUMIFS('Collateral Detail'!M:M,'Collateral Detail'!B:B,\"Escrow collateral\")/1000000",
+      "status": "ok",
+      "result": "5",
+      "link": {
+       "doc_id": 3753,
+       "preview": "http://localhost:8765/view/3753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3753&idx=2"
+      }
+     },
+     {
+      "sheet": "Summary by Collateral Type",
+      "sheet_index": 2,
+      "cell": "H5",
+      "formula": "=SUMIFS('Collateral Detail'!M:M,'Collateral Detail'!B:B,\"Compensating balance\")/1000000",
+      "status": "ok",
+      "result": "3.5",
+      "link": {
+       "doc_id": 3753,
+       "preview": "http://localhost:8765/view/3753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3753&idx=2"
+      }
+     },
+     {
+      "sheet": "Tie-Out & Presentation",
+      "sheet_index": 5,
+      "cell": "G2",
+      "formula": "=SUM('Collateral Detail'!M2:M3)",
+      "status": "ok",
+      "result": "5010000 (5,010,000)",
+      "link": {
+       "doc_id": 3753,
+       "preview": "http://localhost:8765/view/3753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3753&idx=5"
+      }
+     },
+     {
+      "sheet": "Tie-Out & Presentation",
+      "sheet_index": 5,
+      "cell": "G3",
+      "formula": "='Collateral Detail'!M4",
+      "status": "ok",
+      "result": "8055555.56",
+      "link": {
+       "doc_id": 3753,
+       "preview": "http://localhost:8765/view/3753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3753&idx=5"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3731,
+   "file_name": "bank-account-register-and-authorized-signer-matrix-as-of-march-14-2025.xlsx",
+   "type": "xlsx",
+   "date": "2025-03-14",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items/bank-account-register-and-authorized-signer-matrix-as-of-march-14-2025.xlsx",
+   "preview": "http://localhost:8765/view/3731"
+  },
+  {
+   "doc_id": 3753,
+   "file_name": "letters-of-credit-bank-guarantees-and-escrow-collateral-detail-as-of-m.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items/letters-of-credit-bank-guarantees-and-escrow-collateral-detail-as-of-m.xlsx",
+   "preview": "http://localhost:8765/view/3753"
+  }
+ ],
+ "search_text": "bank cybersecurity-tuck-in 2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items 2 documents (2 xlsx) in “2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items” share the phrase “bank”. Companies named in many of them: Sentinel Cloud UK Ltd., Sentinel Cloud Security, Inc., Sentinel Cloud Israel Ltd., Azrieli Group Properties Ltd. 2 workbooks with 10 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example bank-account-register-and-authorized-signer-matrix-as-of-mar stands out for operating, depository, subtotal, united. cover field text value date number notes workbook statement account Sentinel Cloud UK Ltd. Sentinel Cloud Security, Inc. Sentinel Cloud Israel Ltd. Azrieli Group Properties Ltd."
+}

@@ -1,0 +1,572 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/2-0-financial-information-2-3-revenue-arr-billing-and-customer-metrics/sentinel-product-catalog-and-sku-classification",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics",
+ "cluster_phrase": "sentinel product catalog and sku classification",
+ "cluster_slug": "sentinel-product-catalog-and-sku-classification",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics” share the phrase “sentinel product catalog and sku classification”. They run from 2024 to 2025. Companies named in many of them: Sentinel Cloud Security, Inc. Sheets they share: 02 Active SKU Catalog, 01 Cover and Effective Date. 2 workbooks with 32 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example sentinel-product-catalog-and-sku-classification-fy2024-effec stands out for regions, global, adds, plan.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "effective",
+   "date",
+   "field",
+   "text",
+   "value",
+   "owner",
+   "notes",
+   "workbook",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "02 Active SKU Catalog",
+    "workbooks": 2
+   },
+   {
+    "name": "01 Cover and Effective Date",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "SKU Code",
+    "workbooks": 2
+   },
+   {
+    "name": "Revenue Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Product Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Product Family",
+    "workbooks": 2
+   },
+   {
+    "name": "Owner",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Billing Metric",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2025"
+  ],
+  "size_chars": {
+   "smallest": 16109,
+   "largest": 117197
+  },
+  "per_document": [
+   {
+    "doc_id": 3716,
+    "file_name": "sentinel-product-catalog-and-sku-classification-fy2024-effective-janua.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "regions",
+     "global",
+     "adds",
+     "plan",
+     "analyst",
+     "siem",
+     "residency",
+     "account"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 3717,
+    "file_name": "sentinel-product-catalog-and-sku-classification-q1-2025-active-price-b.xlsx",
+    "date": "2025",
+    "distinct_terms": [
+     "available",
+     "supported",
+     "addon",
+     "americas",
+     "identifier",
+     "emea",
+     "apac",
+     "book"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "CloudForge Infrastructure, Inc.",
+      "Orion Web Services LLC"
+     ],
+     "sheets": [
+      "03 SKU Continuity and Supersess",
+      "04 Module Bundle Matrix",
+      "05 Pricing and Billing Rules",
+      "06 Target Cloud Platform Attrib"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 32,
+  "formula_status": {
+   "text": 32
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 3716,
+    "file_name": "sentinel-product-catalog-and-sku-classification-fy2024-effective-janua.xlsx",
+    "sheet_count": 2,
+    "sheets": [
+     {
+      "name": "01 Cover and Effective Date",
+      "rows": 9,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Owner",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3716,
+       "preview": "http://localhost:8765/view/3716",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3716&idx=0"
+      }
+     },
+     {
+      "name": "02 Active SKU Catalog",
+      "rows": 31,
+      "columns": 22,
+      "headers": [
+       "Effective Date",
+       "Fiscal Year",
+       "SKU Code",
+       "Product Name",
+       "Module Bundle",
+       "Product Family",
+       "Revenue Type",
+       "Billing Metric"
+      ],
+      "link": {
+       "doc_id": 3716,
+       "preview": "http://localhost:8765/view/3716",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3716&idx=1"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 3717,
+    "file_name": "sentinel-product-catalog-and-sku-classification-q1-2025-active-price-b.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "01 Cover and Effective Date",
+      "rows": 14,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Owner",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=0"
+      }
+     },
+     {
+      "name": "02 Active SKU Catalog",
+      "rows": 33,
+      "columns": 31,
+      "headers": [
+       "Effective Date",
+       "Price Book Period",
+       "SKU Code",
+       "Prior SKU Identifier",
+       "Product Name",
+       "SKU Category",
+       "Product Family",
+       "Revenue Type"
+      ],
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=1"
+      }
+     },
+     {
+      "name": "03 SKU Continuity and Supersess",
+      "rows": 17,
+      "columns": 12,
+      "headers": [
+       "Effective Date",
+       "Current Price Book",
+       "Superseded Workbook",
+       "Current SKU Code",
+       "Prior FY2024 SKU Identifier",
+       "Continuity Status",
+       "New Quote Applicability",
+       "Renewal and Billing Use"
+      ],
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=2"
+      }
+     },
+     {
+      "name": "04 Module Bundle Matrix",
+      "rows": 91,
+      "columns": 12,
+      "headers": [
+       "Effective Date",
+       "SKU Code",
+       "Product Name",
+       "Bundle or Add-On Name",
+       "Module Name",
+       "Included in SKU",
+       "Module Description",
+       "Revenue Type"
+      ],
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=3"
+      }
+     },
+     {
+      "name": "05 Pricing and Billing Rules",
+      "rows": 33,
+      "columns": 15,
+      "headers": [
+       "Effective Date",
+       "SKU Code",
+       "Product Name",
+       "Revenue Type",
+       "Billing Metric",
+       "Unit List Price",
+       "Currency",
+       "Price Period"
+      ],
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=4"
+      }
+     },
+     {
+      "name": "06 Target Cloud Platform Attrib",
+      "rows": 25,
+      "columns": 14,
+      "headers": [
+       "Effective Date",
+       "SKU Code",
+       "Product Name",
+       "Subscription Package Type",
+       "CloudForge Infrastructure Target Platform",
+       "CloudForge Infrastructure Attribute",
+       "CloudForge Infrastructure Notes",
+       "Orion Web Services Target Platform"
+      ],
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=5"
+      }
+     },
+     {
+      "name": "07 Export Classification Schedu",
+      "rows": 25,
+      "columns": 15,
+      "headers": [
+       "Effective Date",
+       "SKU Code",
+       "Product Name",
+       "Active Software SKU",
+       "Product Family",
+       "Export Classification",
+       "License Exception",
+       "CCATS"
+      ],
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=6"
+      }
+     },
+     {
+      "name": "08 Regional Availability Matrix",
+      "rows": 25,
+      "columns": 15,
+      "headers": [
+       "Effective Date",
+       "SKU Code",
+       "Product Name",
+       "Revenue Type",
+       "Billing Metric",
+       "Americas Sales Availability",
+       "EMEA Sales Availability",
+       "APAC Sales Availability"
+      ],
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=7"
+      }
+     },
+     {
+      "name": "09 Download Provisioning Rules",
+      "rows": 33,
+      "columns": 13,
+      "headers": [
+       "Effective Date",
+       "SKU Code",
+       "Product Name",
+       "Download Eligibility",
+       "Download Eligible",
+       "Customer Deployable Package",
+       "Package Purpose",
+       "Deployment Model"
+      ],
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=8"
+      }
+     },
+     {
+      "name": "10 Revenue Classification Mappi",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Effective Date",
+       "Revenue Type",
+       "SKU Category",
+       "Applicable SKU Codes",
+       "Recognition Basis",
+       "ARR Included",
+       "FY2024 Revenue Amount",
+       "FY2024 Revenue Mix"
+      ],
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=9"
+      }
+     },
+     {
+      "name": "11 Lookups and Validations",
+      "rows": 28,
+      "columns": 8,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Permitted Values or Rule",
+       "Default Value",
+       "Blank Permitted",
+       "Applies To Sheet",
+       "Effective Date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=10"
+      }
+     },
+     {
+      "name": "12 Catalog Summary",
+      "rows": 25,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Formula or Source (formula/text)",
+       "Value (formula/text/number)",
+       "Effective Date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 32
+    },
+    "formulas": [
+     {
+      "sheet": "05 Pricing and Billing Rules",
+      "sheet_index": 4,
+      "cell": "J2",
+      "formula": "=[@[Unit List Price]]*[@[Example Quantity]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=4"
+      }
+     },
+     {
+      "sheet": "05 Pricing and Billing Rules",
+      "sheet_index": 4,
+      "cell": "J3",
+      "formula": "=[@[Unit List Price]]*[@[Example Quantity]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=4"
+      }
+     },
+     {
+      "sheet": "05 Pricing and Billing Rules",
+      "sheet_index": 4,
+      "cell": "J4",
+      "formula": "=[@[Unit List Price]]*[@[Example Quantity]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=4"
+      }
+     },
+     {
+      "sheet": "05 Pricing and Billing Rules",
+      "sheet_index": 4,
+      "cell": "J5",
+      "formula": "=[@[Unit List Price]]*[@[Example Quantity]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=4"
+      }
+     },
+     {
+      "sheet": "05 Pricing and Billing Rules",
+      "sheet_index": 4,
+      "cell": "J6",
+      "formula": "=[@[Unit List Price]]*[@[Example Quantity]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=4"
+      }
+     },
+     {
+      "sheet": "05 Pricing and Billing Rules",
+      "sheet_index": 4,
+      "cell": "J7",
+      "formula": "=[@[Unit List Price]]*[@[Example Quantity]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 3717,
+       "preview": "http://localhost:8765/view/3717",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3717&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3716,
+   "file_name": "sentinel-product-catalog-and-sku-classification-fy2024-effective-janua.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics/sentinel-product-catalog-and-sku-classification-fy2024-effective-janua.xlsx",
+   "preview": "http://localhost:8765/view/3716"
+  },
+  {
+   "doc_id": 3717,
+   "file_name": "sentinel-product-catalog-and-sku-classification-q1-2025-active-price-b.xlsx",
+   "type": "xlsx",
+   "date": "2025",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics/sentinel-product-catalog-and-sku-classification-q1-2025-active-price-b.xlsx",
+   "preview": "http://localhost:8765/view/3717"
+  }
+ ],
+ "search_text": "sentinel product catalog and sku classification cybersecurity-tuck-in 2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics 2 documents (2 xlsx) in “2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics” share the phrase “sentinel product catalog and sku classification”. They run from 2024 to 2025. Companies named in many of them: Sentinel Cloud Security, Inc. Sheets they share: 02 Active SKU Catalog, 01 Cover and Effective Date. 2 workbooks with 32 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example sentinel-product-catalog-and-sku-classification-fy2024-effec stands out for regions, global, adds, plan. cover effective date field text value owner notes workbook title Sentinel Cloud Security, Inc."
+}

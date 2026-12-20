@@ -1,0 +1,1488 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/1-0-corporate-organization-and-governance-1-3-stockholder-approvals-and-voting-r/meeting-of-stockholders",
+ "deal": "media-recap",
+ "folder": "1.0 Corporate Organization and Governance/1.3 Stockholder Approvals and Voting Records",
+ "cluster_phrase": "meeting of stockholders",
+ "cluster_slug": "meeting-of-stockholders",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 4,
+ "document_types": {
+  "xlsx": 3,
+  "docx": 1
+ },
+ "summary": {
+  "text": "4 documents (3 xlsx, 1 docx) in “1.0 Corporate Organization and Governance/1.3 Stockholder Approvals and Voting Records” share the phrase “meeting of stockholders”. They run from 2023 to 2024. Companies named in many of them: Meridian Media Group, Inc., Atlantic Trust Stock Transfer, LLC, Halcyon Pictures Holdings, LLC, Halcyon Merger Sub, Inc. They contain 36 dollar amounts, from $8 to $2.8B, and 6 percentages. 28 tables in 1 document. Sheets they share: 00_Cover, 12_Data_Dictionary, 10_Certification, 04_Proposal_Master, 02_Meeting_Parameters. 3 workbooks with 49 formulas (21 agree with the number beside them, 0 differ). They differ in their subject matter: for example inspector-of-election-final-report-special-meeting-of-stockh stands out for merger, number, population, halcyon.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "report",
+   "title",
+   "inspector",
+   "election",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 4
+   },
+   {
+    "name": "Atlantic Trust Stock Transfer, LLC",
+    "documents": 3
+   },
+   {
+    "name": "Halcyon Pictures Holdings, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Halcyon Merger Sub, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "00_Cover",
+    "workbooks": 3
+   },
+   {
+    "name": "12_Data_Dictionary",
+    "workbooks": 2
+   },
+   {
+    "name": "10_Certification",
+    "workbooks": 2
+   },
+   {
+    "name": "04_Proposal_Master",
+    "workbooks": 2
+   },
+   {
+    "name": "02_Meeting_Parameters",
+    "workbooks": 2
+   },
+   {
+    "name": "01_Parties_and_Roles",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 3
+   },
+   {
+    "name": "Security class",
+    "workbooks": 3
+   },
+   {
+    "name": "Role",
+    "workbooks": 3
+   },
+   {
+    "name": "Proposal no.",
+    "workbooks": 3
+   },
+   {
+    "name": "Permitted or expected values",
+    "workbooks": 3
+   },
+   {
+    "name": "Identifier value",
+    "workbooks": 3
+   },
+   {
+    "name": "Identifier type",
+    "workbooks": 3
+   },
+   {
+    "name": "Field name",
+    "workbooks": 3
+   },
+   {
+    "name": "Field",
+    "workbooks": 3
+   },
+   {
+    "name": "Effective date",
+    "workbooks": 3
+   },
+   {
+    "name": "Description",
+    "workbooks": 3
+   },
+   {
+    "name": "Data type",
+    "workbooks": 3
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 4,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 17631,
+   "largest": 70918
+  },
+  "per_document": [
+   {
+    "doc_id": 16768,
+    "file_name": "inspector-of-election-final-report-special-meeting-of-stockholders-aug.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "merger",
+     "number",
+     "population",
+     "halcyon",
+     "special",
+     "consolidated",
+     "accounted",
+     "transaction"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "03_Record_Date_Population",
+      "05_Vote_Tabulation_by_Class",
+      "06_Class_B_Vote_Detail",
+      "07_Consolidated_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 16769,
+    "file_name": "inspector-of-election-report-2023-annual-meeting-of-stockholders-may-2.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "frequency",
+     "number",
+     "ratification",
+     "annual",
+     "advisory",
+     "director",
+     "auditor",
+     "reconciliation"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "01_Parties_Meeting_Parameters",
+      "02_Record_Date_Share_Counts",
+      "03_Proposal_Master",
+      "04_Director_Election_Tabulation"
+     ]
+    }
+   },
+   {
+    "doc_id": 16770,
+    "file_name": "inspector-of-election-report-2024-annual-meeting-of-stockholders-june-.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "number",
+     "director",
+     "annual",
+     "represented",
+     "ratification",
+     "auditor",
+     "atlantic",
+     "plurality"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "03_Record_Date_Shares",
+      "05_Director_Election_Tab",
+      "06_Auditor_Ratification",
+      "07_Say_On_Pay"
+     ]
+    }
+   },
+   {
+    "doc_id": 16777,
+    "file_name": "meridian-special-meeting-of-stockholders-approval-packet-and-inspector.docx",
+    "date": null,
+    "distinct_terms": [
+     "merger",
+     "annex",
+     "form",
+     "charter",
+     "special",
+     "post",
+     "transaction",
+     "materials"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: 2024-08-21 Special Meeting Date: August 21, 2024",
+      "Table of Contents",
+      "1. Document Control, Source Records and Packet Index",
+      "MMGB"
+     ],
+     "numbers": [
+      "$15.00",
+      "82.1%",
+      "$2,400,000,000",
+      "$15.00"
+     ],
+     "companies": [
+      "Coastline Amusements Holdings, LLC",
+      "Entertainment Finance Investors, LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 36,
+   "percent": 6,
+   "quantity": 33
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$2,750,000,000",
+    "context": "•  $2,750,000,000 cash consideration.",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%222750000000%22",
+     "line": 476
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "The Coastline Buyout involved the sale by Coastline Amusements Holdings, LLC of its controlling Class A voting stock position. Coastline Class A consideration is $2,400,000,000 cash.",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%222400000000%22",
+     "line": 153
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "•  Coastline Class A consideration is $2,400,000,000 cash.",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%222400000000%22",
+     "line": 160
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "The merger proposal included the integrated transaction structure described in the special meeting materials. The transaction included Leg A, the Coastline Buyout; Leg B, the public-shareholder merger; and Leg C, the spo",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%222400000000%22",
+     "line": 356
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "Coastline Class A consideration: $2,400,000,000 cash",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%222400000000%22",
+     "line": 459
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "•  Coastline Class A consideration: $2,400,000,000 cash.",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%222400000000%22",
+     "line": 567
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,750,000,000",
+    "context": "•  $1,750,000,000 stock consideration.",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%221750000000%22",
+     "line": 477
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,500,000,000",
+    "context": "Leg C sponsor primary investment is $1,500,000,000 into the post-close combined entity.",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%221500000000%22",
+     "line": 479
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$13,110,000",
+    "context": "•  Gross intrinsic value before participant tax withholding for in-the-money options may be included: $13,110,000.",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%2213110000%22",
+     "line": 762
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15.00",
+    "context": "Option cash-out and withholding model supporting the equity award schedule. Outstanding options with exercise prices below $15.00: 1,900,000.",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%2215.00%22",
+     "line": 89
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15.00",
+    "context": "The public-shareholder merger involved the conversion of Class B shares held by public stockholders into a cash-and-stock mix. Public Class B consideration is a cash-and-stock mix with stated blended value of $15.00 per ",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%2215.00%22",
+     "line": 155
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15.00",
+    "context": "•  Public Class B consideration is a cash-and-stock mix with stated blended value of $15.00 per Class B share.",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%2215.00%22",
+     "line": 161
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "82.1%",
+    "occurrences": 4
+   },
+   {
+    "text": "72.4%",
+    "occurrences": 2
+   }
+  ],
+  "dollar_range": [
+   "$8",
+   "$2.8B"
+  ]
+ },
+ "tables": {
+  "count": 28,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 16777,
+    "file_name": "meridian-special-meeting-of-stockholders-approval-packet-and-inspector.docx",
+    "table_index": 0,
+    "rows": 18,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Value"
+    ],
+    "first_rows": [
+     [
+      "Document title",
+      "Meridian Special Meeting of Stockholders Approval "
+     ],
+     [
+      "Kind",
+      "stockholder written consents and approval packets"
+     ]
+    ],
+    "introduced_by": "This approval packet records the corporate approval materials maintained for the Special Meeting of Stockholders of Meridian Media Group, In",
+    "summary": "18 rows x 2 columns: Field, Value",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 16777,
+    "file_name": "meridian-special-meeting-of-stockholders-approval-packet-and-inspector.docx",
+    "table_index": 1,
+    "rows": 8,
+    "columns": 3,
+    "header": [
+     "Source Record",
+     "Date / Effective Date",
+     "Relevant References and Contents"
+    ],
+    "first_rows": [
+     [
+      "Agreement and Plan of Merger, Contract No. HAL-MER",
+      "Executed July 8, 2024",
+      "Source agreement for the Halcyon transaction. Rele"
+     ],
+     [
+      "Meridian Record Date Shareholder List and Transfer",
+      "Effective July 8, 2024",
+      "Record-date shareholder list and transfer agent ca"
+     ]
+    ],
+    "introduced_by": "The Office of the Corporate Secretary compiled this packet from the transaction agreement, transfer agent records, equity award treatment mo",
+    "summary": "8 rows x 3 columns: Source Record, Date / Effective Date, Relevant References and Contents",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%22Source+Record%22"
+    }
+   },
+   {
+    "doc_id": 16777,
+    "file_name": "meridian-special-meeting-of-stockholders-approval-packet-and-inspector.docx",
+    "table_index": 2,
+    "rows": 11,
+    "columns": 2,
+    "header": [
+     "Packet Tab",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Tab 1",
+      "Notice of Special Meeting and Agenda"
+     ],
+     [
+      "Tab 2",
+      "Merger Proposal Summary"
+     ]
+    ],
+    "introduced_by": "The approval packet is organized by tabs for ease of reference and archival retention. Each tab corresponds to a category of materials used ",
+    "summary": "11 rows x 2 columns: Packet Tab, Description",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%22Packet+Tab%22"
+    }
+   },
+   {
+    "doc_id": 16777,
+    "file_name": "meridian-special-meeting-of-stockholders-approval-packet-and-inspector.docx",
+    "table_index": 12,
+    "rows": 7,
+    "columns": 3,
+    "header": [
+     "Reference",
+     "Date",
+     "Capitalization / Consideration Item"
+    ],
+    "first_rows": [
+     [
+      "Merger Agreement, Contract No. HAL-MER-2024-0708",
+      "July 8, 2024",
+      "Source agreement for transaction approval"
+     ],
+     [
+      "Section 2.4",
+      "July 8, 2024",
+      "Coastline Class A consideration: $2,400,000,000 ca"
+     ]
+    ],
+    "introduced_by": "The transaction agreement and related schedules provide the principal capitalization and consideration references used in the meeting materi",
+    "summary": "7 rows x 3 columns: Reference, Date, Capitalization / Consideration Item",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%22Reference%22"
+    }
+   },
+   {
+    "doc_id": 16777,
+    "file_name": "meridian-special-meeting-of-stockholders-approval-packet-and-inspector.docx",
+    "table_index": 26,
+    "rows": 7,
+    "columns": 3,
+    "header": [
+     "Support Category",
+     "Class A",
+     "Class B"
+    ],
+    "first_rows": [
+     [
+      "Shares outstanding and entitled to vote",
+      "41,000,000",
+      "646,250,000"
+     ],
+     [
+      "FOR",
+      "41,000,000",
+      "287,400,000"
+     ]
+    ],
+    "introduced_by": "The following summary table ties the proxy, ballot and tabulation support materials to the inspector report totals for the Meridian merger p",
+    "summary": "7 rows x 3 columns: Support Category, Class A, Class B",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%22Support+Category%22"
+    }
+   },
+   {
+    "doc_id": 16777,
+    "file_name": "meridian-special-meeting-of-stockholders-approval-packet-and-inspector.docx",
+    "table_index": 3,
+    "rows": 4,
+    "columns": 5,
+    "header": [
+     "Class",
+     "Shares Issued and Outstanding as of July 8, 2024",
+     "Shares Entitled to Vote at August 21, 2024 Special Meeting",
+     "Votes Per Share",
+     "Aggregate Voting Power"
+    ],
+    "first_rows": [
+     [
+      "Class A Common Stock",
+      "41,000,000",
+      "41,000,000",
+      "10",
+      "410,000,000"
+     ],
+     [
+      "Class B Common Stock",
+      "646,250,000",
+      "646,250,000",
+      "1",
+      "646,250,000"
+     ]
+    ],
+    "introduced_by": "As of the close of business on July 8, 2024, Meridian had two classes of common stock relevant to the special meeting: Class A Common Stock ",
+    "summary": "4 rows x 5 columns: Class, Shares Issued and Outstanding as of July 8, 2024, Shares Entitled to Vote at August 21, 2024 Special Meeting, Votes Per Share, Aggregate Voting Power",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%22Class%22"
+    }
+   },
+   {
+    "doc_id": 16777,
+    "file_name": "meridian-special-meeting-of-stockholders-approval-packet-and-inspector.docx",
+    "table_index": 21,
+    "rows": 4,
+    "columns": 5,
+    "header": [
+     "Date",
+     "Security",
+     "Ledger Activity",
+     "Shares Issued / Cancelled",
+     "Running Class B Shares Outstanding"
+    ],
+    "first_rows": [
+     [
+      "July 1, 2024",
+      "Class B Common Stock",
+      "Opening Class B shares outstanding",
+      "—",
+      "645,000,000"
+     ],
+     [
+      "July 2, 2024",
+      "Class B Common Stock",
+      "Option exercise settlement — 1,250,000 Class B sha",
+      "+1,250,000",
+      "646,250,000"
+     ]
+    ],
+    "introduced_by": "The ledger activity roll-forward for Class B Common Stock is as follows:",
+    "summary": "4 rows x 5 columns: Date, Security, Ledger Activity, Shares Issued / Cancelled, Running Class B Shares Outstanding",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%22Date%22"
+    }
+   },
+   {
+    "doc_id": 16777,
+    "file_name": "meridian-special-meeting-of-stockholders-approval-packet-and-inspector.docx",
+    "table_index": 27,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "File Category",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Record-date shareholder list",
+      "Shareholder list as of the close of business on Ju"
+     ],
+     [
+      "Transfer agent capitalization certification",
+      "Certification of 41,000,000 Class A shares and 646"
+     ]
+    ],
+    "introduced_by": "The corporate secretary’s tabulation support file for the August 21, 2024 special meeting includes the following categories of materials:",
+    "summary": "9 rows x 2 columns: File Category, Description",
+    "link": {
+     "doc_id": 16777,
+     "preview": "http://localhost:8765/view/16777?q=%22File+Category%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 3,
+  "formulas": 49,
+  "formula_status": {
+   "computed": 13,
+   "error": 15,
+   "ok": 21
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 17567,
+    "refs": 6,
+    "link": {
+     "doc_id": 17567,
+     "preview": "http://localhost:8765/view/17567"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 16768,
+    "file_name": "inspector-of-election-final-report-special-meeting-of-stockholders-aug.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "00_Cover",
+      "rows": 21,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=0"
+      }
+     },
+     {
+      "name": "01_Parties_and_Roles",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "Role",
+       "Legal name",
+       "Capacity or description",
+       "Jurisdiction",
+       "Identifier type",
+       "Identifier value",
+       "Relevant date"
+      ],
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=1"
+      }
+     },
+     {
+      "name": "02_Meeting_Parameters",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Parameter",
+       "Value",
+       "Source or basis"
+      ],
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=2"
+      }
+     },
+     {
+      "name": "03_Record_Date_Population",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Line no.",
+       "Security class",
+       "CUSIP (security identifier)",
+       "Shares outstanding and entitled to vote",
+       "Voting population source",
+       "Meeting held date",
+       "Tabulated vote categories accounted (formula/number)",
+       "Population variance (formula/number)"
+      ],
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=3"
+      }
+     },
+     {
+      "name": "04_Proposal_Master",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Proposal no.",
+       "Proposal short name",
+       "Proposal description",
+       "Related agreement",
+       "Agreement date",
+       "Agreement contract no.",
+       "Parent",
+       "Merger Sub"
+      ],
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=4"
+      }
+     },
+     {
+      "name": "05_Vote_Tabulation_by_Class",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Proposal no.",
+       "Security class",
+       "Shares outstanding and entitled to vote",
+       "Votes FOR",
+       "Votes AGAINST",
+       "Abstentions",
+       "Broker non-votes",
+       "Total vote categories accounted (formula/number)"
+      ],
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=5"
+      }
+     },
+     {
+      "name": "06_Class_B_Vote_Detail",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Proposal no.",
+       "Security class",
+       "Vote category",
+       "Votes or shares",
+       "% of Class B entitled shares (formula/percentage)",
+       "Included in total vote categories accounted",
+       "Meeting held date"
+      ],
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=6"
+      }
+     },
+     {
+      "name": "07_Consolidated_Summary",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Proposal no.",
+       "Vote category",
+       "Class A votes or shares",
+       "Class B votes or shares",
+       "Combined total (formula/number)",
+       "% of total entitled shares (formula/percentage)",
+       "Calculation basis"
+      ],
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=7"
+      }
+     },
+     {
+      "name": "08_Certification",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Certification line no.",
+       "Certifying party",
+       "Capacity",
+       "Certification text",
+       "Meeting held date",
+       "Effective date"
+      ],
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=8"
+      }
+     },
+     {
+      "name": "09_Source_Records",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Source record category",
+       "Maintained for meeting",
+       "Used in certified tabulation",
+       "Covered security classes",
+       "Related proposal no.",
+       "Certification reference"
+      ],
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=9"
+      }
+     },
+     {
+      "name": "10_Population_Reconciliation",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Line no.",
+       "Security class",
+       "Shares outstanding and entitled to vote",
+       "Votes FOR",
+       "Votes AGAINST",
+       "Abstentions",
+       "Broker non-votes",
+       "Total vote categories accounted (formula/number)"
+      ],
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=10"
+      }
+     },
+     {
+      "name": "11_Broker_Nonvote_Summary",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "Proposal no.",
+       "Security class",
+       "Shares outstanding and entitled to vote",
+       "Broker non-votes",
+       "% of class entitled shares (formula/percentage)",
+       "Source sheet"
+      ],
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 13,
+     "error": 15,
+     "ok": 21
+    },
+    "formulas": [
+     {
+      "sheet": "03_Record_Date_Population",
+      "sheet_index": 3,
+      "cell": "G2",
+      "formula": "=SUM('05_Vote_Tabulation_by_Class'!D2:G2)",
+      "status": "ok",
+      "result": "41000000 (41,000,000)",
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=3"
+      }
+     },
+     {
+      "sheet": "03_Record_Date_Population",
+      "sheet_index": 3,
+      "cell": "G3",
+      "formula": "=SUM('05_Vote_Tabulation_by_Class'!D3:G3)",
+      "status": "ok",
+      "result": "646250000 (646,250,000)",
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=3"
+      }
+     },
+     {
+      "sheet": "05_Vote_Tabulation_by_Class",
+      "sheet_index": 5,
+      "cell": "H2",
+      "formula": "=SUM(D2:G2)",
+      "status": "ok",
+      "result": "41000000 (41,000,000)",
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=5"
+      }
+     },
+     {
+      "sheet": "05_Vote_Tabulation_by_Class",
+      "sheet_index": 5,
+      "cell": "H3",
+      "formula": "=SUM(D3:G3)",
+      "status": "ok",
+      "result": "646250000 (646,250,000)",
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=5"
+      }
+     },
+     {
+      "sheet": "05_Vote_Tabulation_by_Class",
+      "sheet_index": 5,
+      "cell": "H4",
+      "formula": "=SUM(D4:G4)",
+      "status": "ok",
+      "result": "687250000 (687,250,000)",
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=5"
+      }
+     },
+     {
+      "sheet": "06_Class_B_Vote_Detail",
+      "sheet_index": 6,
+      "cell": "E2",
+      "formula": "=D2/$D$2",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 16768,
+       "preview": "http://localhost:8765/view/16768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16768&idx=6"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 16769,
+    "file_name": "inspector-of-election-report-2023-annual-meeting-of-stockholders-may-2.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "00_Cover",
+      "rows": 17,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 16769,
+       "preview": "http://localhost:8765/view/16769",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16769&idx=0"
+      }
+     },
+     {
+      "name": "01_Parties_Meeting_Parameters",
+      "rows": 10,
+      "columns": 8,
+      "headers": [
+       "Role",
+       "Name",
+       "Capacity",
+       "Jurisdiction or place",
+       "Identifier type",
+       "Identifier value",
+       "Meeting date",
+       "Record date"
+      ],
+      "link": {
+       "doc_id": 16769,
+       "preview": "http://localhost:8765/view/16769",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16769&idx=1"
+      }
+     },
+     {
+      "name": "02_Record_Date_Share_Counts",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Security class",
+       "Ticker",
+       "CUSIP",
+       "Record date",
+       "Shares outstanding",
+       "Shares entitled to vote",
+       "Voting entitlement status",
+       "Calculation basis"
+      ],
+      "link": {
+       "doc_id": 16769,
+       "preview": "http://localhost:8765/view/16769",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16769&idx=2"
+      }
+     },
+     {
+      "name": "03_Proposal_Master",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Proposal no.",
+       "Proposal title",
+       "Proposal category",
+       "Tabulation method",
+       "Vote choices",
+       "Related name or item",
+       "Tabulation sheet"
+      ],
+      "link": {
+       "doc_id": 16769,
+       "preview": "http://localhost:8765/view/16769",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16769&idx=3"
+      }
+     },
+     {
+      "name": "04_Director_Election_Tabulation",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Proposal no.",
+       "Nominee",
+       "FOR votes",
+       "WITHHELD votes",
+       "Broker non-votes",
+       "FOR + WITHHELD votes (formula/number)",
+       "Total represented for nominee (formula/number)",
+       "FOR % of FOR + WITHHELD (formula/percentage)"
+      ],
+      "link": {
+       "doc_id": 16769,
+       "preview": "http://localhost:8765/view/16769",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16769&idx=4"
+      }
+     },
+     {
+      "name": "05_Auditor_Ratification",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Proposal no.",
+       "Proposal title",
+       "Auditor",
+       "FOR votes",
+       "AGAINST votes",
+       "ABSTAIN votes",
+       "Broker non-votes",
+       "Total represented votes (formula/number)"
+      ],
+      "link": {
+       "doc_id": 16769,
+       "preview": "http://localhost:8765/view/16769",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16769&idx=5"
+      }
+     },
+     {
+      "name": "06_Say_On_Pay",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "Proposal no.",
+       "Proposal title",
+       "FOR votes",
+       "AGAINST votes",
+       "ABSTAIN votes",
+       "Broker non-votes (formula/number)",
+       "FOR + AGAINST + ABSTAIN votes (formula/number)",
+       "Total represented votes (formula/number)"
+      ],
+      "link": {
+       "doc_id": 16769,
+       "preview": "http://localhost:8765/view/16769",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16769&idx=6"
+      }
+     },
+     {
+      "name": "07_Say_On_Frequency",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Proposal no.",
+       "Proposal title",
+       "Frequency choice",
+       "Votes",
+       "Record date",
+       "Meeting date",
+       "Tabulation source"
+      ],
+      "link": {
+       "doc_id": 16769,
+       "preview": "http://localhost:8765/view/16769",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16769&idx=7"
+      }
+     },
+     {
+      "name": "08_Broker_Non_Votes",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Proposal no.",
+       "Proposal group or proposal title",
+       "Broker non-votes",
+       "Voting rows using amount",
+       "Source sheet",
+       "Meeting date"
+      ],
+      "link": {
+       "doc_id": 16769,
+       "preview": "http://localhost:8765/view/16769",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16769&idx=8"
+      }
+     },
+     {
+      "name": "09_Reconciliation_and_Control",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Control item",
+       "Class A shares",
+       "Class B shares",
+       "Total record-date shares (formula/number)",
+       "FOR votes",
+       "AGAINST or WITHHELD votes",
+       "ABSTAIN votes",
+       "Broker non-votes"
+      ],
+      "link": {
+       "doc_id": 16769,
+       "preview": "http://localhost:8765/view/16769",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16769&idx=9"
+      }
+     },
+     {
+      "name": "10_Certification",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Certification item",
+       "Certification statement",
+       "Certified by",
+       "Capacity",
+       "Issuer",
+       "Meeting date",
+       "Effective date",
+       "Source records"
+      ],
+      "link": {
+       "doc_id": 16769,
+       "preview": "http://localhost:8765/view/16769",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16769&idx=10"
+      }
+     },
+     {
+      "name": "11_Source_Records_Index",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Source record no.",
+       "Source record category",
+       "Description",
+       "Used for sheet(s)",
+       "Received for meeting",
+       "Meeting date"
+      ],
+      "link": {
+       "doc_id": 16769,
+       "preview": "http://localhost:8765/view/16769",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16769&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 16770,
+    "file_name": "inspector-of-election-report-2024-annual-meeting-of-stockholders-june-.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "00_Cover",
+      "rows": 18,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 16770,
+       "preview": "http://localhost:8765/view/16770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16770&idx=0"
+      }
+     },
+     {
+      "name": "01_Parties_and_Roles",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Role",
+       "Name",
+       "Entity type or capacity",
+       "Jurisdiction",
+       "Identifier type",
+       "Identifier value",
+       "Effective date"
+      ],
+      "link": {
+       "doc_id": 16770,
+       "preview": "http://localhost:8765/view/16770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16770&idx=1"
+      }
+     },
+     {
+      "name": "02_Meeting_Parameters",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Parameter",
+       "Value",
+       "Source or use"
+      ],
+      "link": {
+       "doc_id": 16770,
+       "preview": "http://localhost:8765/view/16770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16770&idx=2"
+      }
+     },
+     {
+      "name": "03_Record_Date_Shares",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Line no.",
+       "Issuer",
+       "Security class",
+       "Ticker",
+       "CUSIP",
+       "Record date",
+       "Shares outstanding and entitled to vote",
+       "% of total outstanding and entitled (formula/percentage)"
+      ],
+      "link": {
+       "doc_id": 16770,
+       "preview": "http://localhost:8765/view/16770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16770&idx=3"
+      }
+     },
+     {
+      "name": "04_Proposal_Master",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Proposal no.",
+       "Proposal item",
+       "Proposal type",
+       "Nominee or firm",
+       "Voting choices tabulated",
+       "Broker non-vote treatment",
+       "Voting standard",
+       "Tabulation sheet"
+      ],
+      "link": {
+       "doc_id": 16770,
+       "preview": "http://localhost:8765/view/16770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16770&idx=4"
+      }
+     },
+     {
+      "name": "05_Director_Election_Tab",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Proposal no.",
+       "Director nominee",
+       "FOR votes",
+       "WITHHELD votes",
+       "Broker non-votes",
+       "Votes tabulated excluding broker non-votes (formula/number)",
+       "Total represented on proposal (formula/number)",
+       "FOR % of votes tabulated excluding broker non-votes (formula/percentage)"
+      ],
+      "link": {
+       "doc_id": 16770,
+       "preview": "http://localhost:8765/view/16770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16770&idx=5"
+      }
+     },
+     {
+      "name": "06_Auditor_Ratification",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Proposal no.",
+       "Proposal item",
+       "Firm",
+       "FOR votes",
+       "AGAINST votes",
+       "ABSTAIN votes",
+       "Broker non-votes",
+       "Total represented on proposal (formula/number)"
+      ],
+      "link": {
+       "doc_id": 16770,
+       "preview": "http://localhost:8765/view/16770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16770&idx=6"
+      }
+     },
+     {
+      "name": "07_Say_On_Pay",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Proposal no.",
+       "Proposal item",
+       "FOR votes",
+       "AGAINST votes",
+       "ABSTAIN votes",
+       "Broker non-votes",
+       "Votes tabulated excluding broker non-votes (formula/number)",
+       "Total represented on proposal (formula/number)"
+      ],
+      "link": {
+       "doc_id": 16770,
+       "preview": "http://localhost:8765/view/16770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16770&idx=7"
+      }
+     },
+     {
+      "name": "08_Proposal_Summary",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Proposal no.",
+       "Proposal item",
+       "FOR votes",
+       "AGAINST votes",
+       "WITHHELD votes",
+       "ABSTAIN votes",
+       "Broker non-votes",
+       "Votes tabulated excluding broker non-votes (formula/number)"
+      ],
+      "link": {
+       "doc_id": 16770,
+       "preview": "http://localhost:8765/view/16770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16770&idx=8"
+      }
+     },
+     {
+      "name": "09_Source_Population_Log",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Source category",
+       "Source description",
+       "Meeting",
+       "Meeting date",
+       "Record date",
+       "Received for tabulation",
+       "Included in certification",
+       "Inspector of election"
+      ],
+      "link": {
+       "doc_id": 16770,
+       "preview": "http://localhost:8765/view/16770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16770&idx=9"
+      }
+     },
+     {
+      "name": "10_Certification",
+      "rows": 12,
+      "columns": 2,
+      "headers": [
+       "Certification field",
+       "Certification value"
+      ],
+      "link": {
+       "doc_id": 16770,
+       "preview": "http://localhost:8765/view/16770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16770&idx=10"
+      }
+     },
+     {
+      "name": "11_Control_Checks",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Control item",
+       "Expected value",
+       "Calculated value (formula/number/text)",
+       "Variance (formula/number)",
+       "Control source"
+      ],
+      "link": {
+       "doc_id": 16770,
+       "preview": "http://localhost:8765/view/16770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16770&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 16768,
+   "file_name": "inspector-of-election-final-report-special-meeting-of-stockholders-aug.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/1.0 Corporate Organization and Governance/1.3 Stockholder Approvals and Voting Records/inspector-of-election-final-report-special-meeting-of-stockholders-aug.xlsx",
+   "preview": "http://localhost:8765/view/16768"
+  },
+  {
+   "doc_id": 16769,
+   "file_name": "inspector-of-election-report-2023-annual-meeting-of-stockholders-may-2.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/1.0 Corporate Organization and Governance/1.3 Stockholder Approvals and Voting Records/inspector-of-election-report-2023-annual-meeting-of-stockholders-may-2.xlsx",
+   "preview": "http://localhost:8765/view/16769"
+  },
+  {
+   "doc_id": 16770,
+   "file_name": "inspector-of-election-report-2024-annual-meeting-of-stockholders-june-.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/1.0 Corporate Organization and Governance/1.3 Stockholder Approvals and Voting Records/inspector-of-election-report-2024-annual-meeting-of-stockholders-june-.xlsx",
+   "preview": "http://localhost:8765/view/16770"
+  },
+  {
+   "doc_id": 16777,
+   "file_name": "meridian-special-meeting-of-stockholders-approval-packet-and-inspector.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/1.0 Corporate Organization and Governance/1.3 Stockholder Approvals and Voting Records/meridian-special-meeting-of-stockholders-approval-packet-and-inspector.docx",
+   "preview": "http://localhost:8765/view/16777"
+  }
+ ],
+ "search_text": "meeting of stockholders media-recap 1.0 Corporate Organization and Governance/1.3 Stockholder Approvals and Voting Records 4 documents (3 xlsx, 1 docx) in “1.0 Corporate Organization and Governance/1.3 Stockholder Approvals and Voting Records” share the phrase “meeting of stockholders”. They run from 2023 to 2024. Companies named in many of them: Meridian Media Group, Inc., Atlantic Trust Stock Transfer, LLC, Halcyon Pictures Holdings, LLC, Halcyon Merger Sub, Inc. They contain 36 dollar amounts, from $8 to $2.8B, and 6 percentages. 28 tables in 1 document. Sheets they share: 00_Cover, 12_Data_Dictionary, 10_Certification, 04_Proposal_Master, 02_Meeting_Parameters. 3 workbooks with 49 formulas (21 agree with the number beside them, 0 differ). They differ in their subject matter: for example inspector-of-election-final-report-special-meeting-of-stockh stands out for merger, number, population, halcyon. cover field text value date report title inspector election effective Meridian Media Group, Inc. Atlantic Trust Stock Transfer, LLC Halcyon Pictures Holdings, LLC Halcyon Merger Sub, Inc."
+}

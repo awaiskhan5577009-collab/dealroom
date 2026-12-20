@@ -1,0 +1,836 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/4-0-financial-information-4-5-treasury-cash-and-debt-like-items/retention",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "4.0 Financial Information/4.5 Treasury Cash and Debt-Like Items",
+ "cluster_phrase": "retention",
+ "cluster_slug": "retention",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Information/4.5 Treasury Cash and Debt-Like Items” share the phrase “retention”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC, Confetti Mobile Ltd. Sheets they share: 00_Cover_Metadata. 2 workbooks with 555 formulas (76 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-retention-bonus-accrual-support-schedule.xlsx stands out for expense, support, employers, ebitda.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "metadata",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "data",
+   "type",
+   "source"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Vermillion Publishing LLC",
+    "documents": 2
+   },
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Studios LLC",
+    "documents": 2
+   },
+   {
+    "name": "Confetti Mobile Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "00_Cover_Metadata",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source / Cross-Reference",
+    "workbooks": 2
+   },
+   {
+    "name": "Reporting View",
+    "workbooks": 2
+   },
+   {
+    "name": "Participating Employer",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula / Source",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula / Link",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Control Check",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 84621,
+   "largest": 204273
+  },
+  "per_document": [
+   {
+    "doc_id": 12226,
+    "file_name": "fy2022-retention-bonus-accrual-support-schedule.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "expense",
+     "support",
+     "employers",
+     "ebitda",
+     "adjusted",
+     "cohort",
+     "addback",
+     "condition"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "01_Entity_CostCenter_Map",
+      "02_Program_Register",
+      "03_Accrual_Detail",
+      "04_Employer_Rollup"
+     ]
+    }
+   },
+   {
+    "doc_id": 12232,
+    "file_name": "live-service-critical-talent-retention-coverage-schedule-june-30-and-j.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "equity",
+     "plsd",
+     "closing",
+     "critical",
+     "outstanding",
+     "post",
+     "production",
+     "frontline"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "01_Source_Map_Definitions",
+      "02_Workstream_Source_Counts",
+      "03_Critical_Talent_Crosswalk",
+      "04_Retention_Award_Matches"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 555,
+  "formula_status": {
+   "ok": 76,
+   "text": 368,
+   "unsupported": 109,
+   "computed": 2
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 10034,
+    "refs": 3,
+    "link": {
+     "doc_id": 10034,
+     "preview": "http://localhost:8765/view/10034"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 12226,
+    "file_name": "fy2022-retention-bonus-accrual-support-schedule.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00_Cover_Metadata",
+      "rows": 33,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Data Type",
+       "Source / Cross-Reference",
+       "Formula / Link"
+      ],
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=0"
+      }
+     },
+     {
+      "name": "01_Entity_CostCenter_Map",
+      "rows": 23,
+      "columns": 12,
+      "headers": [
+       "Mapping Type",
+       "Reporting Entity",
+       "Participating Employer",
+       "Short Name",
+       "Program Name",
+       "Cost Center",
+       "GL Account",
+       "Account Description"
+      ],
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=1"
+      }
+     },
+     {
+      "name": "02_Program_Register",
+      "rows": 14,
+      "columns": 14,
+      "headers": [
+       "Fiscal Year",
+       "Program Name",
+       "Reporting Entity",
+       "Participating Employer",
+       "Program Status as of 2023-08-22",
+       "Eligible Population",
+       "Cost Center",
+       "GL Account"
+      ],
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=2"
+      }
+     },
+     {
+      "name": "03_Accrual_Detail",
+      "rows": 29,
+      "columns": 18,
+      "headers": [
+       "Fiscal Year",
+       "Posting Date",
+       "Journal ID",
+       "Participant ID",
+       "Program Name",
+       "Reporting Entity",
+       "Participating Employer",
+       "Cost Center"
+      ],
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=3"
+      }
+     },
+     {
+      "name": "04_Employer_Rollup",
+      "rows": 6,
+      "columns": 14,
+      "headers": [
+       "Reporting View",
+       "Reporting Entity",
+       "Participating Employer",
+       "Program Name",
+       "Cost Center",
+       "GL Account",
+       "Accrual Amount USD",
+       "Accrual Amount USD mm"
+      ],
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=4"
+      }
+     },
+     {
+      "name": "05_Installment_Vesting_Schedule",
+      "rows": 53,
+      "columns": 15,
+      "headers": [
+       "Participant ID",
+       "Program Name",
+       "Reporting Entity",
+       "Participating Employer",
+       "Grant / Accrual Date",
+       "Installment Number",
+       "Vesting Date / Framework",
+       "Scheduled Cash Payment USD"
+      ],
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=5"
+      }
+     },
+     {
+      "name": "06_GL_Journal_Support",
+      "rows": 26,
+      "columns": 16,
+      "headers": [
+       "Record Type",
+       "Fiscal Year",
+       "Posting Date",
+       "Journal ID",
+       "Reporting Entity",
+       "Participating Employer",
+       "Cost Center",
+       "GL Account"
+      ],
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=6"
+      }
+     },
+     {
+      "name": "07_Addback_Tieout",
+      "rows": 11,
+      "columns": 12,
+      "headers": [
+       "Line Type",
+       "Non-GAAP Add-Back Label",
+       "Reporting Entity",
+       "Participating Employer Scope",
+       "Accrual Amount USD",
+       "Amount USD mm",
+       "Included in FY2022 Adjusted EBITDA Add-Backs",
+       "Expense Classification"
+      ],
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=7"
+      }
+     },
+     {
+      "name": "08_Payment_Condition_Control",
+      "rows": 15,
+      "columns": 7,
+      "headers": [
+       "Control Item",
+       "Controlled Value",
+       "Applies To",
+       "Expected Row Count / Program Count",
+       "Computed Row Count / Program Count",
+       "Variance",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=8"
+      }
+     },
+     {
+      "name": "09_Control_Checks",
+      "rows": 30,
+      "columns": 7,
+      "headers": [
+       "Control Check",
+       "Source Sheet",
+       "Computed Amount USD",
+       "Control Amount USD",
+       "Variance USD",
+       "Status",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 66,
+     "text": 36,
+     "unsupported": 85
+    },
+    "formulas": [
+     {
+      "sheet": "00_Cover_Metadata",
+      "sheet_index": 0,
+      "cell": "E22",
+      "formula": "=ROUND(46800000/1000000,1)",
+      "status": "ok",
+      "result": "46.8",
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=0"
+      }
+     },
+     {
+      "sheet": "02_Program_Register",
+      "sheet_index": 2,
+      "cell": "N4",
+      "formula": "=18720000-6240000-7500000",
+      "status": "ok",
+      "result": "4980000 (4,980,000)",
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Program_Register",
+      "sheet_index": 2,
+      "cell": "N8",
+      "formula": "=15210000-5100000-6210000",
+      "status": "ok",
+      "result": "3900000 (3,900,000)",
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Program_Register",
+      "sheet_index": 2,
+      "cell": "N12",
+      "formula": "=12870000-4320000-5250000",
+      "status": "ok",
+      "result": "3300000 (3,300,000)",
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Program_Register",
+      "sheet_index": 2,
+      "cell": "N14",
+      "formula": "=18720000+15210000+12870000",
+      "status": "ok",
+      "result": "46800000 (46,800,000)",
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=2"
+      }
+     },
+     {
+      "sheet": "03_Accrual_Detail",
+      "sheet_index": 3,
+      "cell": "R29",
+      "formula": "=18720000+15210000+12870000",
+      "status": "ok",
+      "result": "46800000 (46,800,000)",
+      "link": {
+       "doc_id": 12226,
+       "preview": "http://localhost:8765/view/12226",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12226&idx=3"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 12232,
+    "file_name": "live-service-critical-talent-retention-coverage-schedule-june-30-and-j.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00_Cover_Metadata",
+      "rows": 37,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Data Type",
+       "Source / Cross-Reference",
+       "Formula / Link"
+      ],
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=0"
+      }
+     },
+     {
+      "name": "01_Source_Map_Definitions",
+      "rows": 54,
+      "columns": 7,
+      "headers": [
+       "Definition Type",
+       "Field / Mapping Item",
+       "Allowed Value / Source Value",
+       "Mapped Workbook Field",
+       "Source Workbook / Sheet",
+       "Applies To Sheet",
+       "Formula / Link"
+      ],
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=1"
+      }
+     },
+     {
+      "name": "02_Workstream_Source_Counts",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Critical Talent Review Date",
+       "Workstream",
+       "Function",
+       "Product",
+       "Studio / Participating Employer Scope",
+       "Level Scope",
+       "Talent_Status",
+       "Critical-Talent Review Count"
+      ],
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=2"
+      }
+     },
+     {
+      "name": "03_Critical_Talent_Crosswalk",
+      "rows": 138,
+      "columns": 28,
+      "headers": [
+       "Crosswalk Record ID",
+       "Critical Talent Review ID",
+       "Employee ID",
+       "Workstream",
+       "Function",
+       "Product",
+       "Studio",
+       "Participating Employer"
+      ],
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=3"
+      }
+     },
+     {
+      "name": "04_Retention_Award_Matches",
+      "rows": 91,
+      "columns": 23,
+      "headers": [
+       "Award Match Record ID",
+       "Employee ID",
+       "Critical Talent Review ID",
+       "Workstream",
+       "Function",
+       "Product",
+       "Participating Employer",
+       "Retention Award Status"
+      ],
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=4"
+      }
+     },
+     {
+      "name": "05_NonRetention_Equity_Settleme",
+      "rows": 58,
+      "columns": 23,
+      "headers": [
+       "Equity Match Record ID",
+       "Employee ID",
+       "Critical Talent Review ID",
+       "Workstream",
+       "Function",
+       "Product",
+       "Studio",
+       "Participating Employer"
+      ],
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=5"
+      }
+     },
+     {
+      "name": "06_Workstream_Reconciliation",
+      "rows": 6,
+      "columns": 15,
+      "headers": [
+       "Workstream",
+       "Function",
+       "Product",
+       "Studio / Participating Employer Scope",
+       "Critical Talent Review Date",
+       "Level Scope",
+       "Talent_Status",
+       "Critical-Talent Review Count"
+      ],
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=6"
+      }
+     },
+     {
+      "name": "07_Employer_Product_Function",
+      "rows": 15,
+      "columns": 14,
+      "headers": [
+       "Reporting View",
+       "Participating Employer",
+       "Product",
+       "Function",
+       "Workstream",
+       "Critical-Talent Review Count",
+       "Included on Retention-Award Schedule Count",
+       "Not on Retention-Award Schedule Count"
+      ],
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=7"
+      }
+     },
+     {
+      "name": "08_Award_ID_Status_Tieout",
+      "rows": 11,
+      "columns": 16,
+      "headers": [
+       "Tieout Line",
+       "Program ID",
+       "Award Prefix",
+       "Award Type",
+       "Participating Employer",
+       "Workstream Scope",
+       "Matched Employee Count",
+       "Award Status as of 2023-07-31"
+      ],
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=8"
+      }
+     },
+     {
+      "name": "09_Equity_Ledger_Tieout",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "Tieout Line",
+       "Workstream",
+       "Function",
+       "Product",
+       "Not on Retention-Award Schedule Count",
+       "Equity Ledger Holder Count",
+       "Outstanding Company RSU Count",
+       "Remaining Equity Status"
+      ],
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=9"
+      }
+     },
+     {
+      "name": "10_Source_Index",
+      "rows": 16,
+      "columns": 8,
+      "headers": [
+       "Source Type",
+       "Source Name",
+       "Source Date",
+       "Owner / Party",
+       "Workbook Sheet(s) Used",
+       "Data Elements Used",
+       "Used In Sheet(s)",
+       "Formula / Link"
+      ],
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=10"
+      }
+     },
+     {
+      "name": "11_Control_Checks",
+      "rows": 37,
+      "columns": 6,
+      "headers": [
+       "Control Check",
+       "Source Sheet(s)",
+       "Computed Value",
+       "Control Value",
+       "Variance / Match Flag",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 2,
+     "ok": 10,
+     "text": 332,
+     "unsupported": 24
+    },
+    "formulas": [
+     {
+      "sheet": "02_Workstream_Source_Counts",
+      "sheet_index": 2,
+      "cell": "J6",
+      "formula": "=38+41+27+31",
+      "status": "ok",
+      "result": "137",
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=2"
+      }
+     },
+     {
+      "sheet": "06_Workstream_Reconciliation",
+      "sheet_index": 6,
+      "cell": "O2",
+      "formula": "=38-25",
+      "status": "ok",
+      "result": "13",
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=6"
+      }
+     },
+     {
+      "sheet": "06_Workstream_Reconciliation",
+      "sheet_index": 6,
+      "cell": "O3",
+      "formula": "=41-28",
+      "status": "ok",
+      "result": "13",
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=6"
+      }
+     },
+     {
+      "sheet": "06_Workstream_Reconciliation",
+      "sheet_index": 6,
+      "cell": "O4",
+      "formula": "=27-17",
+      "status": "ok",
+      "result": "10",
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=6"
+      }
+     },
+     {
+      "sheet": "06_Workstream_Reconciliation",
+      "sheet_index": 6,
+      "cell": "O5",
+      "formula": "=31-15",
+      "status": "ok",
+      "result": "16",
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=6"
+      }
+     },
+     {
+      "sheet": "06_Workstream_Reconciliation",
+      "sheet_index": 6,
+      "cell": "O6",
+      "formula": "=137-85",
+      "status": "ok",
+      "result": "52",
+      "link": {
+       "doc_id": 12232,
+       "preview": "http://localhost:8765/view/12232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12232&idx=6"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 12226,
+   "file_name": "fy2022-retention-bonus-accrual-support-schedule.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.5 Treasury Cash and Debt-Like Items/fy2022-retention-bonus-accrual-support-schedule.xlsx",
+   "preview": "http://localhost:8765/view/12226"
+  },
+  {
+   "doc_id": 12232,
+   "file_name": "live-service-critical-talent-retention-coverage-schedule-june-30-and-j.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.5 Treasury Cash and Debt-Like Items/live-service-critical-talent-retention-coverage-schedule-june-30-and-j.xlsx",
+   "preview": "http://localhost:8765/view/12232"
+  }
+ ],
+ "search_text": "retention gaming-strategic-acquisition 4.0 Financial Information/4.5 Treasury Cash and Debt-Like Items 2 documents (2 xlsx) in “4.0 Financial Information/4.5 Treasury Cash and Debt-Like Items” share the phrase “retention”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC, Confetti Mobile Ltd. Sheets they share: 00_Cover_Metadata. 2 workbooks with 555 formulas (76 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-retention-bonus-accrual-support-schedule.xlsx stands out for expense, support, employers, ebitda. cover metadata field text value number date data type source Vermillion Publishing LLC Palisade Interactive, Inc. Meridian Studios LLC Confetti Mobile Ltd."
+}

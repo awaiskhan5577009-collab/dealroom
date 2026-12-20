@@ -1,0 +1,587 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/8-0-pharmacy-healthcare-and-regulated-operations-8-2-pbm-340b-and-pharmacy-reimb/recoupment",
+ "deal": "grocery-horizontal-merger",
+ "folder": "8.0 Pharmacy Healthcare and Regulated Operations/8.2 PBM 340B and Pharmacy Reimbursement",
+ "cluster_phrase": "recoupment",
+ "cluster_slug": "recoupment",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “8.0 Pharmacy Healthcare and Regulated Operations/8.2 PBM 340B and Pharmacy Reimbursement” share the phrase “recoupment”. Companies named in many of them: Cottonwood Specialty Rx, LLC, Cottonwood Retail Operations, LLC. Wording they share: “14200 E Cherry Creek Parkway, Aurora, CO 80014” They contain 398 dollar amounts, from $21,000 to $66.4M, and 0 percentages. 31 tables in 2 documents. They differ in their subject matter: for example cobaltcare-pbm-network-recoupment-notice-q2-2024.docx stands out for cobaltcare, network, provider, dispute.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "notice",
+   "cottonwood",
+   "pharmacy",
+   "legal",
+   "file",
+   "confidential",
+   "reimbursement",
+   "audit",
+   "payer",
+   "demand"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "14200 E Cherry Creek Parkway, Aurora, CO 80014",
+    "documents": 2,
+    "link": {
+     "doc_id": 16046,
+     "preview": "http://localhost:8765/view/16046?q=%2214200+E+Cherry+Creek+Parkway+Aurora+CO+80014%22",
+     "line": 115
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Cottonwood Specialty Rx, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 54387,
+   "largest": 68146
+  },
+  "per_document": [
+   {
+    "doc_id": 16046,
+    "file_name": "cobaltcare-pbm-network-recoupment-notice-q2-2024.docx",
+    "date": "2024",
+    "distinct_terms": [
+     "cobaltcare",
+     "network",
+     "provider",
+     "dispute",
+     "accepted",
+     "lines",
+     "participation",
+     "appendix"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Cottonwood Pharmacy Legal File Cover Sheet and VDR Metadata",
+      "Recipient providers",
+      "Primary attachments",
+      "Cottonwood routing"
+     ],
+     "numbers": [
+      "$11,600,000",
+      "$2,900,000",
+      "$11,600,000,",
+      "$2,900,000"
+     ],
+     "companies": [
+      "CobaltCare Pharmacy Benefit Services, Inc.",
+      "Identifies Cottonwood Retail Operations, LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 16076,
+    "file_name": "desert-valley-community-clinics-340b-recoupment-demand-may-2024.docx",
+    "date": "2024",
+    "distinct_terms": [
+     "valley",
+     "desert",
+     "replenishment",
+     "supplied",
+     "discount",
+     "clawbacks",
+     "attachment",
+     "month"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "May 22, 2024",
+      "Attention: Legal Department / Pharmacy Legal",
+      "Desert Valley Community Clinics as Covered Entity",
+      "Cottonwood Retail Operations, LLC as Contract Pharmacy Operator"
+     ],
+     "numbers": [
+      "$3,850,000",
+      "$940,000",
+      "$3,850,000",
+      "$940,000"
+     ],
+     "companies": [
+      "Cottonwood Companies, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 398
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$66,444,000",
+    "context": "$66,444,000",
+    "link": {
+     "doc_id": 16076,
+     "preview": "http://localhost:8765/view/16076?q=%2266444000%22",
+     "line": 777
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$63,634,000",
+    "context": "$63,634,000",
+    "link": {
+     "doc_id": 16076,
+     "preview": "http://localhost:8765/view/16076?q=%2263634000%22",
+     "line": 786
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$59,784,000",
+    "context": "$59,784,000",
+    "link": {
+     "doc_id": 16076,
+     "preview": "http://localhost:8765/view/16076?q=%2259784000%22",
+     "line": 785
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$11,600,000",
+    "context": "$11,600,000",
+    "link": {
+     "doc_id": 16046,
+     "preview": "http://localhost:8765/view/16046?q=%2211600000%22",
+     "line": 23
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$11,600,000,",
+    "context": "This file cover sheet is maintained as part of the Cottonwood Pharmacy Legal record for receipt, routing, and response coordination. The attached notice packet records the June 28, 2024 CobaltCare Pharmacy Benefit Servic",
+    "link": {
+     "doc_id": 16046,
+     "preview": "http://localhost:8765/view/16046?q=%2211600000%22",
+     "line": 36
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$11,600,000",
+    "context": "This notice concerns retail and specialty pharmacy claim adjustments identified in the Q2 2024 network audit cycle. The asserted network recoupment is $11,600,000. CobaltCare proposes to recover the asserted amount throu",
+    "link": {
+     "doc_id": 16046,
+     "preview": "http://localhost:8765/view/16046?q=%2211600000%22",
+     "line": 71
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$11,600,000",
+    "context": "The claim-level schedules supporting this notice are identified in Appendix B and are maintained in the accompanying encrypted spreadsheet or secure provider portal export titled CobaltCare_Q2_2024_Cottonwood_Network_Rec",
+    "link": {
+     "doc_id": 16046,
+     "preview": "http://localhost:8765/view/16046?q=%2211600000%22",
+     "line": 76
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$11,600,000",
+    "context": "CobaltCare proposes four monthly offsets of $2,900,000 each, for a total proposed offset amount of $11,600,000. Undisputed amounts may be applied as offsets against future remittances in accordance with the applicable Co",
+    "link": {
+     "doc_id": 16046,
+     "preview": "http://localhost:8765/view/16046?q=%2211600000%22",
+     "line": 129
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$11,600,000",
+    "context": "The claim review population is limited to the Q2 2024 network audit cycle identified in this notice. No offset schedule may exceed the asserted network recoupment of $11,600,000 without a separate written notice.",
+    "link": {
+     "doc_id": 16046,
+     "preview": "http://localhost:8765/view/16046?q=%2211600000%22",
+     "line": 168
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$11,600,000",
+    "context": "CobaltCare asserts a total network recoupment of $11,600,000 for the Q2 2024 network audit cycle. The asserted recoupment is allocated by claim review category and provider as shown below.",
+    "link": {
+     "doc_id": 16046,
+     "preview": "http://localhost:8765/view/16046?q=%2211600000%22",
+     "line": 170
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$11,600,000",
+    "context": "CobaltCare proposes four monthly offsets of $2,900,000 each against future network remittances. Four offsets of $2,900,000 each equal the total asserted network recoupment of $11,600,000.",
+    "link": {
+     "doc_id": 16046,
+     "preview": "http://localhost:8765/view/16046?q=%2211600000%22",
+     "line": 322
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$11,600,000",
+    "context": "No offset schedule may exceed the asserted network recoupment of $11,600,000 without a separate written notice.",
+    "link": {
+     "doc_id": 16046,
+     "preview": "http://localhost:8765/view/16046?q=%2211600000%22",
+     "line": 344
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$21,000",
+   "$66.4M"
+  ]
+ },
+ "tables": {
+  "count": 31,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 16076,
+    "file_name": "desert-valley-community-clinics-340b-recoupment-demand-may-2024.docx",
+    "table_index": 5,
+    "rows": 26,
+    "columns": 13,
+    "header": [
+     "Month",
+     "Gross Third-Party Reimbursement",
+     "Patient Collections",
+     "Reversals",
+     "Payer Clawbacks",
+     "Duplicate Discount Reversals",
+     "Replenishment Adjustments",
+     "Dispensing Fees",
+     "Administrative Fees",
+     "Net Amount Remitted"
+    ],
+    "first_rows": [
+     [
+      "January 2022",
+      "$2,410,000",
+      "$168,000",
+      "$122,000",
+      "$48,000",
+      "$21,000",
+      "$36,000",
+      "$96,000"
+     ],
+     [
+      "February 2022",
+      "$2,455,000",
+      "$171,000",
+      "$130,000",
+      "$52,000",
+      "$23,000",
+      "$38,000",
+      "$98,000"
+     ]
+    ],
+    "introduced_by": "This Attachment C provides the monthly reconciliation matrix for January 2022 through December 2023. The matrix is intended to tie Cottonwoo",
+    "summary": "26 rows x 13 columns: Month, Gross Third-Party Reimbursement, Patient Collections, Reversals, Payer Clawbacks, Duplicate Discount Reversals",
+    "link": {
+     "doc_id": 16076,
+     "preview": "http://localhost:8765/view/16076?q=%22Month%22"
+    }
+   },
+   {
+    "doc_id": 16076,
+    "file_name": "desert-valley-community-clinics-340b-recoupment-demand-may-2024.docx",
+    "table_index": 4,
+    "rows": 32,
+    "columns": 4,
+    "header": [
+     "Required Data Field",
+     "Required Content",
+     "Applies To",
+     "Tie-Out Requirement"
+    ],
+    "first_rows": [
+     [
+      "Prescription number",
+      "Cottonwood prescription number for the claim",
+      "All claims",
+      "Must tie to dispensing record and reversal/rebill "
+     ],
+     [
+      "Fill number",
+      "Fill sequence for the prescription",
+      "All claims",
+      "Must identify original fill and any refill affecte"
+     ]
+    ],
+    "introduced_by": "Cottonwood should produce Excel or CSV files with separate tabs or files for 2022 and 2023. Retail claims and Cottonwood Specialty Rx, LLC s",
+    "summary": "32 rows x 4 columns: Required Data Field, Required Content, Applies To, Tie-Out Requirement",
+    "link": {
+     "doc_id": 16076,
+     "preview": "http://localhost:8765/view/16076?q=%22Required+Data+Field%22"
+    }
+   },
+   {
+    "doc_id": 16046,
+    "file_name": "cobaltcare-pbm-network-recoupment-notice-q2-2024.docx",
+    "table_index": 10,
+    "rows": 32,
+    "columns": 2,
+    "header": [
+     "Data field",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Provider legal entity",
+      "Cottonwood Retail Operations, LLC or Cottonwood Sp"
+     ],
+     [
+      "Network type",
+      "Retail pharmacy network or specialty pharmacy netw"
+     ]
+    ],
+    "introduced_by": "The electronic schedule should include the following data fields or substantially similar fields sufficient to support claim-line review:",
+    "summary": "32 rows x 2 columns: Data field, Description",
+    "link": {
+     "doc_id": 16046,
+     "preview": "http://localhost:8765/view/16046?q=%22Data+field%22"
+    }
+   },
+   {
+    "doc_id": 16046,
+    "file_name": "cobaltcare-pbm-network-recoupment-notice-q2-2024.docx",
+    "table_index": 16,
+    "rows": 32,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Purpose"
+    ],
+    "first_rows": [
+     [
+      "Provider legal entity",
+      "Identifies Cottonwood Retail Operations, LLC or Co"
+     ],
+     [
+      "Network type",
+      "Identifies retail pharmacy network or specialty ph"
+     ]
+    ],
+    "introduced_by": "The claim-level detail file should include fields consistent with the following list:",
+    "summary": "32 rows x 2 columns: Field, Purpose",
+    "link": {
+     "doc_id": 16046,
+     "preview": "http://localhost:8765/view/16046?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 16076,
+    "file_name": "desert-valley-community-clinics-340b-recoupment-demand-may-2024.docx",
+    "table_index": 7,
+    "rows": 6,
+    "columns": 9,
+    "header": [
+     "Claim Month",
+     "NDC / Drug",
+     "Payer Type",
+     "Gross Reimbursement",
+     "Patient Collection",
+     "Reversal or Clawback Amount",
+     "Replenishment Adjustment",
+     "Net Remittance Impact",
+     "Cottonwood Support Reference"
+    ],
+    "first_rows": [
+     [
+      "2022 specialty claim population",
+      "To be supplied in Cottonwood’s June 21 response",
+      "To be supplied in Cottonwood’s June 21 response",
+      "To be supplied in Cottonwood’s June 21 response",
+      "To be supplied in Cottonwood’s June 21 response",
+      "To be supplied in Cottonwood’s June 21 response",
+      "To be supplied in Cottonwood’s June 21 response",
+      "To be supplied in Cottonwood’s June 21 response"
+     ],
+     [
+      "2023 specialty claim population",
+      "To be supplied in Cottonwood’s June 21 response",
+      "To be supplied in Cottonwood’s June 21 response",
+      "To be supplied in Cottonwood’s June 21 response",
+      "To be supplied in Cottonwood’s June 21 response",
+      "To be supplied in Cottonwood’s June 21 response",
+      "To be supplied in Cottonwood’s June 21 response",
+      "To be supplied in Cottonwood’s June 21 response"
+     ]
+    ],
+    "introduced_by": "Cottonwood’s specialty-claim file must identify whether each claim was included in a Cottonwood Specialty Rx monthly reconciliation file or ",
+    "summary": "6 rows x 9 columns: Claim Month, NDC / Drug, Payer Type, Gross Reimbursement, Patient Collection, Reversal or Clawback Amount",
+    "link": {
+     "doc_id": 16076,
+     "preview": "http://localhost:8765/view/16076?q=%22Claim+Month%22"
+    }
+   },
+   {
+    "doc_id": 16076,
+    "file_name": "desert-valley-community-clinics-340b-recoupment-demand-may-2024.docx",
+    "table_index": 1,
+    "rows": 6,
+    "columns": 6,
+    "header": [
+     "Period",
+     "Dispensing Channel",
+     "Primary Variance Category",
+     "Asserted Recoupment Amount",
+     "Cottonwood Preliminary Undisputed Amount",
+     "Amount Requiring Support"
+    ],
+    "first_rows": [
+     [
+      "2022",
+      "Cottonwood retail pharmacy claims",
+      "Reversals, remittance variances, and payer clawbac",
+      "$1,285,000",
+      "$315,000",
+      "$970,000"
+     ],
+     [
+      "2022",
+      "Cottonwood Specialty Rx, LLC specialty claims",
+      "Specialty claim reversals, payer clawbacks, and re",
+      "$305,000",
+      "$70,000",
+      "$235,000"
+     ]
+    ],
+    "introduced_by": "Desert Valley asserts a total recoupment demand of $3,850,000 for the 2022 and 2023 claim populations described in this notice. Cottonwood’s",
+    "summary": "6 rows x 6 columns: Period, Dispensing Channel, Primary Variance Category, Asserted Recoupment Amount, Cottonwood Preliminary Undisputed Amount, Amount Requiring Support",
+    "link": {
+     "doc_id": 16076,
+     "preview": "http://localhost:8765/view/16076?q=%22Period%22"
+    }
+   },
+   {
+    "doc_id": 16076,
+    "file_name": "desert-valley-community-clinics-340b-recoupment-demand-may-2024.docx",
+    "table_index": 3,
+    "rows": 6,
+    "columns": 6,
+    "header": [
+     "Period",
+     "Claim Population",
+     "Primary Variance Categories",
+     "Asserted Recoupment Amount",
+     "Cottonwood Preliminary Undisputed Amount",
+     "Amount Requiring Claim-Level Support"
+    ],
+    "first_rows": [
+     [
+      "2022",
+      "Cottonwood retail pharmacy claims",
+      "Reversals, remittance variances, payer clawbacks, ",
+      "$1,285,000",
+      "$315,000",
+      "$970,000"
+     ],
+     [
+      "2022",
+      "Cottonwood Specialty Rx, LLC specialty claims",
+      "Specialty claim reversals, payer clawbacks, remitt",
+      "$305,000",
+      "$70,000",
+      "$235,000"
+     ]
+    ],
+    "introduced_by": "This Attachment A summarizes Desert Valley Community Clinics’ asserted recoupment demand for 2022 and 2023 claim reversals and remittance re",
+    "summary": "6 rows x 6 columns: Period, Claim Population, Primary Variance Categories, Asserted Recoupment Amount, Cottonwood Preliminary Undisputed Amount, Amount Requiring Claim-Level Support",
+    "link": {
+     "doc_id": 16076,
+     "preview": "http://localhost:8765/view/16076?q=%22Period%22"
+    }
+   },
+   {
+    "doc_id": 16046,
+    "file_name": "cobaltcare-pbm-network-recoupment-notice-q2-2024.docx",
+    "table_index": 0,
+    "rows": 16,
+    "columns": 2,
+    "header": [
+     "Field",
+     "File Information"
+    ],
+    "first_rows": [
+     [
+      "Document title",
+      "CobaltCare PBM Network Recoupment Notice - Q2 2024"
+     ],
+     [
+      "Document kind",
+      "Pharmacy audit and recoupment notice"
+     ]
+    ],
+    "introduced_by": "Confidential Pharmacy Reimbursement / PBM Network Audit Notice. Maintained by Cottonwood Pharmacy Legal for PBM, payer, PSAO, network audit,",
+    "summary": "16 rows x 2 columns: Field, File Information",
+    "link": {
+     "doc_id": 16046,
+     "preview": "http://localhost:8765/view/16046?q=%22Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 16046,
+   "file_name": "cobaltcare-pbm-network-recoupment-notice-q2-2024.docx",
+   "type": "docx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/8.0 Pharmacy Healthcare and Regulated Operations/8.2 PBM 340B and Pharmacy Reimbursement/cobaltcare-pbm-network-recoupment-notice-q2-2024.docx",
+   "preview": "http://localhost:8765/view/16046"
+  },
+  {
+   "doc_id": 16076,
+   "file_name": "desert-valley-community-clinics-340b-recoupment-demand-may-2024.docx",
+   "type": "docx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/8.0 Pharmacy Healthcare and Regulated Operations/8.2 PBM 340B and Pharmacy Reimbursement/desert-valley-community-clinics-340b-recoupment-demand-may-2024.docx",
+   "preview": "http://localhost:8765/view/16076"
+  }
+ ],
+ "search_text": "recoupment grocery-horizontal-merger 8.0 Pharmacy Healthcare and Regulated Operations/8.2 PBM 340B and Pharmacy Reimbursement 2 documents (2 docx) in “8.0 Pharmacy Healthcare and Regulated Operations/8.2 PBM 340B and Pharmacy Reimbursement” share the phrase “recoupment”. Companies named in many of them: Cottonwood Specialty Rx, LLC, Cottonwood Retail Operations, LLC. Wording they share: “14200 E Cherry Creek Parkway, Aurora, CO 80014” They contain 398 dollar amounts, from $21,000 to $66.4M, and 0 percentages. 31 tables in 2 documents. They differ in their subject matter: for example cobaltcare-pbm-network-recoupment-notice-q2-2024.docx stands out for cobaltcare, network, provider, dispute. notice cottonwood pharmacy legal file confidential reimbursement audit payer demand Cottonwood Specialty Rx, LLC Cottonwood Retail Operations, LLC"
+}

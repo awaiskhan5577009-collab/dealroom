@@ -1,0 +1,262 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/1-0-transaction-1-3-consents-notices-and-interim-covenant-tracking/lease-consent",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking",
+ "cluster_phrase": "lease consent",
+ "cluster_slug": "lease-consent",
+ "parent_cluster": "consent",
+ "subclusters": [],
+ "member_count": 4,
+ "document_types": {
+  "eml": 4
+ },
+ "summary": {
+  "text": "4 documents (4 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “lease consent”. They run from 2023-05-02 to 2023-08-10. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Pharmaceuticals, Inc., Corvantis Ridgeline Sub Inc. They contain 2 dollar amounts, from $228 to $18.6M, and 1 percentages. They differ in their subject matter: for example 2023-07-14-bayerische-grundwert-munich-lease-consent-and-est stands out for gmbh, grundwert, bayerische, germany.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "request",
+   "corvantis",
+   "transaction",
+   "message",
+   "kestrel",
+   "biotherapeutics",
+   "tenant",
+   "premises",
+   "landlord"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 4
+   },
+   {
+    "name": "Corvantis Pharmaceuticals, Inc.",
+    "documents": 4
+   },
+   {
+    "name": "Corvantis Ridgeline Sub Inc.",
+    "documents": 3
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 4,
+  "date_range": [
+   "2023-05-02",
+   "2023-08-10"
+  ],
+  "size_chars": {
+   "smallest": 3158,
+   "largest": 7883
+  },
+  "per_document": [
+   {
+    "doc_id": 23066,
+    "file_name": "2023-07-14-bayerische-grundwert-munich-lease-consent-and-estoppel-requ.eml",
+    "date": "2023-07-14",
+    "distinct_terms": [
+     "gmbh",
+     "grundwert",
+     "bayerische",
+     "germany",
+     "certificate",
+     "material",
+     "estoppel",
+     "prinzregentenplatz"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Munich Lease Consent and Acknowledgment Request - Bayerische Grundwert GmbH - 2023-07-14.pdf",
+      "2. Material Lease Estoppel Certificate - Prinzregentenplatz 9 - Bayerische Grundwert GmbH.pdf",
+      "3. Corvantis-Kestrel Transaction Summary for Landlord Notices.pdf"
+     ],
+     "numbers": [
+      "$228.00",
+      "100%"
+     ],
+     "companies": [
+      "Bayerische Grundwert GmbH",
+      "Kestrel Biotherapeutics Germany GmbH"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23075,
+    "file_name": "2023-08-01-pacific-crown-realty-supplemental-lease-consent-corresponde.eml",
+    "date": "2023-08-01",
+    "distinct_terms": [
+     "bellevue",
+     "pacific",
+     "crown",
+     "closing",
+     "realty",
+     "kestrelbiotherapeutics",
+     "headquarters",
+     "coordination"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$18,600,000,"
+     ],
+     "companies": [
+      "Pacific Crown Realty LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23080,
+    "file_name": "alpvista-immobilien-zug-lease-consent-correspondence-2023-08-10.eml",
+    "date": "2023-08-10",
+    "distinct_terms": [
+     "alpvista",
+     "international",
+     "immobilien",
+     "response",
+     "transfer",
+     "gmbh",
+     "switzerland",
+     "control"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Date: Fri, 28 Jul 2023 10:34:06 +0200",
+      "Switzerland",
+      "1. Request acknowledged",
+      "2. Lease and premises information"
+     ],
+     "numbers": [],
+     "companies": [
+      "Alpvista Immobilien AG",
+      "Kestrel Biotherapeutics International GmbH"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23118,
+    "file_name": "threadneedle-estates-london-lease-consent-letter-2023-05-02.eml",
+    "date": "2023-05-02",
+    "distinct_terms": [
+     "threadneedle",
+     "estates",
+     "london",
+     "change",
+     "ludgate",
+     "completion",
+     "letter",
+     "control"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "THREADNEEDLE ESTATES PLC",
+      "United Kingdom",
+      "Authorised signatory"
+     ],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics UK Ltd."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 2,
+   "percent": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$18,600,000,",
+    "context": "The relevant lease covers Kestrel’s Bellevue headquarters premises at Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, Washington. As noted in the April 3 correspondence, the lease is between Kestrel Biotherapeutics, ",
+    "link": {
+     "doc_id": 23075,
+     "preview": "http://localhost:8765/view/23075?q=%2218600000%22",
+     "line": 8
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "Kestrel Biotherapeutics, Inc. has entered into the Agreement and Plan of Merger dated as of March 12, 2023, by and among Corvantis Pharmaceuticals, Inc., as Parent, Corvantis Ridgeline Sub Inc., as Merger Sub, and Kestre",
+    "link": {
+     "doc_id": 23066,
+     "preview": "http://localhost:8765/view/23066?q=%22228.00%22",
+     "line": 11
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "100%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$228",
+   "$18.6M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 23066,
+   "file_name": "2023-07-14-bayerische-grundwert-munich-lease-consent-and-estoppel-requ.eml",
+   "type": "eml",
+   "date": "2023-07-14",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-07-14-bayerische-grundwert-munich-lease-consent-and-estoppel-requ.eml",
+   "preview": "http://localhost:8765/view/23066"
+  },
+  {
+   "doc_id": 23075,
+   "file_name": "2023-08-01-pacific-crown-realty-supplemental-lease-consent-corresponde.eml",
+   "type": "eml",
+   "date": "2023-08-01",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-08-01-pacific-crown-realty-supplemental-lease-consent-corresponde.eml",
+   "preview": "http://localhost:8765/view/23075"
+  },
+  {
+   "doc_id": 23080,
+   "file_name": "alpvista-immobilien-zug-lease-consent-correspondence-2023-08-10.eml",
+   "type": "eml",
+   "date": "2023-08-10",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/alpvista-immobilien-zug-lease-consent-correspondence-2023-08-10.eml",
+   "preview": "http://localhost:8765/view/23080"
+  },
+  {
+   "doc_id": 23118,
+   "file_name": "threadneedle-estates-london-lease-consent-letter-2023-05-02.eml",
+   "type": "eml",
+   "date": "2023-05-02",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/threadneedle-estates-london-lease-consent-letter-2023-05-02.eml",
+   "preview": "http://localhost:8765/view/23118"
+  }
+ ],
+ "search_text": "lease consent pharma-pipeline-acquisition 1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking 4 documents (4 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “lease consent”. They run from 2023-05-02 to 2023-08-10. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Pharmaceuticals, Inc., Corvantis Ridgeline Sub Inc. They contain 2 dollar amounts, from $228 to $18.6M, and 1 percentages. They differ in their subject matter: for example 2023-07-14-bayerische-grundwert-munich-lease-consent-and-est stands out for gmbh, grundwert, bayerische, germany. subject request corvantis transaction message kestrel biotherapeutics tenant premises landlord Kestrel Biotherapeutics, Inc. Corvantis Pharmaceuticals, Inc. Corvantis Ridgeline Sub Inc."
+}

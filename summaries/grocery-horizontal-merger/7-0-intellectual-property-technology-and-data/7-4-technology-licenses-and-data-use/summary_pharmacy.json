@@ -1,0 +1,672 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/7-0-intellectual-property-technology-and-data-7-4-technology-licenses-and-data-u/pharmacy",
+ "deal": "grocery-horizontal-merger",
+ "folder": "7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use",
+ "cluster_phrase": "pharmacy",
+ "cluster_slug": "pharmacy",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 xlsx) in “7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use” share the phrase “pharmacy”. 7 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example medisure-analytics-specialty-pharmacy-predictive-fill-data-l stands out for medisure, fill, predictive, workflow.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "specialty",
+   "data",
+   "addendum",
+   "technology",
+   "effective",
+   "date",
+   "cottonwood",
+   "reference",
+   "intellectual",
+   "property"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2021"
+  ],
+  "size_chars": {
+   "smallest": 65398,
+   "largest": 83500
+  },
+  "per_document": [
+   {
+    "doc_id": 15949,
+    "file_name": "medisure-analytics-specialty-pharmacy-predictive-fill-data-license-add.docx",
+    "date": null,
+    "distinct_terms": [
+     "medisure",
+     "fill",
+     "predictive",
+     "workflow",
+     "support",
+     "permitted",
+     "patient",
+     "must"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: June 1, 2023",
+      "Confidential and Proprietary — Pharmacy Technology and Data Use",
+      "Section 1",
+      "Section 2"
+     ],
+     "numbers": [
+      "99.5%"
+     ],
+     "companies": [
+      "MediSure Analytics, Inc.",
+      "Cottonwood Specialty Rx, LLC",
+      "Cottonwood Companies, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 15953,
+    "file_name": "psao-alliance-divested-pharmacy-dir-open-balance-extract-2021-2023.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "balance",
+     "text",
+     "alliance",
+     "participating",
+     "population",
+     "cooperative",
+     "merrimack",
+     "load"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Retail Operations, LLC",
+      "PSAO Alliance Cooperative, Inc."
+     ],
+     "sheets": [
+      "00_ReadMe_Control",
+      "01_Source_Map",
+      "02_Data_Dictionary",
+      "03_Merrimack_Transferred_Stores"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 1
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [
+   {
+    "text": "99.5%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 7,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 15949,
+    "file_name": "medisure-analytics-specialty-pharmacy-predictive-fill-data-license-add.docx",
+    "table_index": 0,
+    "rows": 18,
+    "columns": 3,
+    "header": [
+     "Section",
+     "Title",
+     "Page"
+    ],
+    "first_rows": [
+     [
+      "Cover Page",
+      "MediSure Analytics Specialty Pharmacy Predictive F",
+      "1"
+     ],
+     [
+      "Table of Contents",
+      "Table of Contents",
+      "2"
+     ]
+    ],
+    "introduced_by": "Table of Contents",
+    "summary": "18 rows x 3 columns: Section, Title, Page",
+    "link": {
+     "doc_id": 15949,
+     "preview": "http://localhost:8765/view/15949?q=%22Section%22"
+    }
+   },
+   {
+    "doc_id": 15949,
+    "file_name": "medisure-analytics-specialty-pharmacy-predictive-fill-data-license-add.docx",
+    "table_index": 3,
+    "rows": 8,
+    "columns": 6,
+    "header": [
+     "Field name",
+     "Description",
+     "Source",
+     "Permitted use",
+     "Display/output treatment",
+     "Notes/limitations"
+    ],
+    "first_rows": [
+     [
+      "patient token",
+      "Pseudonymous or tokenized patient-level identifier",
+      "Cottonwood Specialty Rx feed or approved tokenizat",
+      "Match fills and workflow records; generate predict",
+      "May be displayed in authorized workflow dashboards",
+      "Not to be reidentified; not to be linked to extern"
+     ],
+     [
+      "therapy class",
+      "Specialty-drug or medication therapy category asso",
+      "Cottonwood Specialty Rx pharmacy workflow or dispe",
+      "Analytics segmentation; refill workflow prioritiza",
+      "May be displayed in Cottonwood Specialty Rx workfl",
+      "May not be used outside permitted Cottonwood Speci"
+     ]
+    ],
+    "introduced_by": "Section 1.2 — Licensed Input Data Table",
+    "summary": "8 rows x 6 columns: Field name, Description, Source, Permitted use, Display/output treatment, Notes/limitations",
+    "link": {
+     "doc_id": 15949,
+     "preview": "http://localhost:8765/view/15949?q=%22Field+name%22"
+    }
+   },
+   {
+    "doc_id": 15949,
+    "file_name": "medisure-analytics-specialty-pharmacy-predictive-fill-data-license-add.docx",
+    "table_index": 1,
+    "rows": 15,
+    "columns": 3,
+    "header": [
+     "Section",
+     "Title",
+     "Page"
+    ],
+    "first_rows": [
+     [
+      "Section 13",
+      "Term; Suspension; Termination",
+      "65"
+     ],
+     [
+      "Section 14",
+      "Return and Deletion of Cottonwood Data",
+      "69"
+     ]
+    ],
+    "introduced_by": "Table of Contents Continued",
+    "summary": "15 rows x 3 columns: Section, Title, Page",
+    "link": {
+     "doc_id": 15949,
+     "preview": "http://localhost:8765/view/15949?q=%22Section%22"
+    }
+   },
+   {
+    "doc_id": 15949,
+    "file_name": "medisure-analytics-specialty-pharmacy-predictive-fill-data-license-add.docx",
+    "table_index": 4,
+    "rows": 4,
+    "columns": 5,
+    "header": [
+     "Output",
+     "Description",
+     "Recipient",
+     "Permitted use",
+     "Export controls"
+    ],
+    "first_rows": [
+     [
+      "predictive-fill scores",
+      "Scores or workflow indicators supporting refill ti",
+      "Cottonwood Specialty Rx.",
+      "Refill timing support; workflow prioritization; op",
+      "Exportable only to authorized Cottonwood Specialty"
+     ],
+     [
+      "adherence-risk scores",
+      "Scores, categories or indicators supporting adhere",
+      "Cottonwood Specialty Rx.",
+      "Adherence workflow triage; intervention prioritiza",
+      "Exportable only to authorized Cottonwood Specialty"
+     ]
+    ],
+    "introduced_by": "Section 1.3 — Permitted Output Data",
+    "summary": "4 rows x 5 columns: Output, Description, Recipient, Permitted use, Export controls",
+    "link": {
+     "doc_id": 15949,
+     "preview": "http://localhost:8765/view/15949?q=%22Output%22"
+    }
+   },
+   {
+    "doc_id": 15949,
+    "file_name": "medisure-analytics-specialty-pharmacy-predictive-fill-data-license-add.docx",
+    "table_index": 6,
+    "rows": 5,
+    "columns": 3,
+    "header": [
+     "Severity",
+     "Description",
+     "Examples"
+    ],
+    "first_rows": [
+     [
+      "Severity 1",
+      "Critical outage, security event or scoring interru",
+      "Complete dashboard outage; inability to generate s"
+     ],
+     [
+      "Severity 2",
+      "Major functional impairment affecting multiple use",
+      "Delayed scoring; major dashboard module unavailabl"
+     ]
+    ],
+    "introduced_by": "Section 3.3 — Incident Severity Table",
+    "summary": "5 rows x 3 columns: Severity, Description, Examples",
+    "link": {
+     "doc_id": 15949,
+     "preview": "http://localhost:8765/view/15949?q=%22Severity%22"
+    }
+   },
+   {
+    "doc_id": 15949,
+    "file_name": "medisure-analytics-specialty-pharmacy-predictive-fill-data-license-add.docx",
+    "table_index": 5,
+    "rows": 7,
+    "columns": 2,
+    "header": [
+     "Service item",
+     "Target or standard"
+    ],
+    "first_rows": [
+     [
+      "Hosted dashboard availability target",
+      "99.5% monthly availability, excluding scheduled ma"
+     ],
+     [
+      "Data-feed ingestion window",
+      "Standard feeds processed within 6 hours after succ"
+     ]
+    ],
+    "introduced_by": "Service levels apply to the MediSure Predictive Fill Engine for Cottonwood Specialty Rx.",
+    "summary": "7 rows x 2 columns: Service item, Target or standard",
+    "link": {
+     "doc_id": 15949,
+     "preview": "http://localhost:8765/view/15949?q=%22Service+item%22"
+    }
+   },
+   {
+    "doc_id": 15949,
+    "file_name": "medisure-analytics-specialty-pharmacy-predictive-fill-data-license-add.docx",
+    "table_index": 2,
+    "rows": 5,
+    "columns": 2,
+    "header": [
+     "Schedule or Exhibit",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Schedule 1 — Licensed Input Data, Permitted Output",
+      "Identifies the Licensed Input Data that MediSure m"
+     ],
+     [
+      "Schedule 2 — Data Security Controls and Data Flow",
+      "Describes the operational data flow for ingestion,"
+     ]
+    ],
+    "introduced_by": "Index of Schedules and Exhibits",
+    "summary": "5 rows x 2 columns: Schedule or Exhibit, Description",
+    "link": {
+     "doc_id": 15949,
+     "preview": "http://localhost:8765/view/15949?q=%22Schedule+or+Exhibit%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 13490,
+    "refs": 54,
+    "link": {
+     "doc_id": 13490,
+     "preview": "http://localhost:8765/view/13490"
+    }
+   },
+   {
+    "doc_id": 15947,
+    "refs": 17,
+    "link": {
+     "doc_id": 15947,
+     "preview": "http://localhost:8765/view/15947"
+    }
+   },
+   {
+    "doc_id": 13549,
+    "refs": 2,
+    "link": {
+     "doc_id": 13549,
+     "preview": "http://localhost:8765/view/13549"
+    }
+   },
+   {
+    "doc_id": 15605,
+    "refs": 1,
+    "link": {
+     "doc_id": 15605,
+     "preview": "http://localhost:8765/view/15605"
+    }
+   },
+   {
+    "doc_id": 15431,
+    "refs": 1,
+    "link": {
+     "doc_id": 15431,
+     "preview": "http://localhost:8765/view/15431"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 15953,
+    "file_name": "psao-alliance-divested-pharmacy-dir-open-balance-extract-2021-2023.xlsx",
+    "sheet_count": 15,
+    "sheets": [
+     {
+      "name": "00_ReadMe_Control",
+      "rows": 21,
+      "columns": 4,
+      "headers": [
+       "control_item",
+       "value",
+       "source_or_reference",
+       "notes"
+      ],
+      "link": {
+       "doc_id": 15953,
+       "preview": "http://localhost:8765/view/15953",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15953&idx=0"
+      }
+     },
+     {
+      "name": "01_Source_Map",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "source_id",
+       "source_name",
+       "source_party_or_owner",
+       "source_grain",
+       "key_fields",
+       "covered_period_or_version",
+       "expected_record_count",
+       "workbook_use"
+      ],
+      "link": {
+       "doc_id": 15953,
+       "preview": "http://localhost:8765/view/15953",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15953&idx=1"
+      }
+     },
+     {
+      "name": "02_Data_Dictionary",
+      "rows": 94,
+      "columns": 8,
+      "headers": [
+       "field_name",
+       "data_type",
+       "nullable",
+       "primary_or_foreign_key",
+       "valid_values_or_format",
+       "definition",
+       "source_reference",
+       "used_in_sheets"
+      ],
+      "link": {
+       "doc_id": 15953,
+       "preview": "http://localhost:8765/view/15953",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15953&idx=2"
+      }
+     },
+     {
+      "name": "03_Merrimack_Transferred_Stores",
+      "rows": 16,
+      "columns": 15,
+      "headers": [
+       "store_number",
+       "banner",
+       "state",
+       "street_address",
+       "city",
+       "ZIP",
+       "asset_owner",
+       "pharmacy_indicator"
+      ],
+      "link": {
+       "doc_id": 15953,
+       "preview": "http://localhost:8765/view/15953",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15953&idx=3"
+      }
+     },
+     {
+      "name": "04_PSAO_Participating_Addendum",
+      "rows": 17,
+      "columns": 12,
+      "headers": [
+       "PSAO_addendum_row_id",
+       "store_number",
+       "NCPDP_number",
+       "state",
+       "effective_date",
+       "payer_network_package",
+       "pharmacy_provider",
+       "PSAO_counterparty"
+      ],
+      "link": {
+       "doc_id": 15953,
+       "preview": "http://localhost:8765/view/15953",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15953&idx=4"
+      }
+     },
+     {
+      "name": "05_Source_Population_Intersecti",
+      "rows": 16,
+      "columns": 12,
+      "headers": [
+       "store_number",
+       "NCPDP_number",
+       "state",
+       "merrimack_transferred_store_flag",
+       "merrimack_pharmacy_indicator",
+       "PSAO_participating_flag",
+       "PSAO_effective_date",
+       "payer_network_package"
+      ],
+      "link": {
+       "doc_id": 15953,
+       "preview": "http://localhost:8765/view/15953",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15953&idx=5"
+      }
+     },
+     {
+      "name": "06_Divested_PSAO_Pharmacy_Popul",
+      "rows": 20,
+      "columns": 14,
+      "headers": [
+       "population_id",
+       "store_number",
+       "NCPDP_number",
+       "state",
+       "banner",
+       "PSAO_effective_date",
+       "payer_network_package",
+       "pharmacy_provider"
+      ],
+      "link": {
+       "doc_id": 15953,
+       "preview": "http://localhost:8765/view/15953",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15953&idx=6"
+      }
+     },
+     {
+      "name": "07_Open_Balance_Report_2021_202",
+      "rows": 25,
+      "columns": 16,
+      "headers": [
+       "open_balance_record_id",
+       "store_number",
+       "NCPDP_number",
+       "state",
+       "plan_year",
+       "payer_network_package",
+       "DIR_balance_USD",
+       "GER_BER_balance_USD"
+      ],
+      "link": {
+       "doc_id": 15953,
+       "preview": "http://localhost:8765/view/15953",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15953&idx=7"
+      }
+     },
+     {
+      "name": "08_Open_Balance_Summary",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "plan_year_or_total",
+       "divested_PSAO_pharmacy_count",
+       "open_balance_record_count",
+       "DIR_balance_USD",
+       "GER_BER_balance_USD",
+       "audit_balance_USD",
+       "net_open_recoupment_or_receivable_USD",
+       "coverage_start_plan_year"
+      ],
+      "link": {
+       "doc_id": 15953,
+       "preview": "http://localhost:8765/view/15953",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15953&idx=8"
+      }
+     },
+     {
+      "name": "09_Payer_Network_Package_Summar",
+      "rows": 10,
+      "columns": 9,
+      "headers": [
+       "payer_network_package",
+       "participating_pharmacy_count",
+       "open_balance_record_count",
+       "DIR_balance_USD",
+       "GER_BER_balance_USD",
+       "audit_balance_USD",
+       "net_open_recoupment_or_receivable_USD",
+       "plan_years_included"
+      ],
+      "link": {
+       "doc_id": 15953,
+       "preview": "http://localhost:8765/view/15953",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15953&idx=9"
+      }
+     },
+     {
+      "name": "10_Export_Layout",
+      "rows": 25,
+      "columns": 8,
+      "headers": [
+       "field_sequence",
+       "export_field_name",
+       "data_type",
+       "required_flag",
+       "source_sheet",
+       "source_field",
+       "transformation_rule",
+       "example_value_or_formula"
+      ],
+      "link": {
+       "doc_id": 15953,
+       "preview": "http://localhost:8765/view/15953",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15953&idx=10"
+      }
+     },
+     {
+      "name": "11_Control_Totals",
+      "rows": 31,
+      "columns": 10,
+      "headers": [
+       "control_id",
+       "control_description",
+       "source_sheet",
+       "target_sheet",
+       "control_scope",
+       "expected_value",
+       "calculated_value",
+       "equality_flag"
+      ],
+      "link": {
+       "doc_id": 15953,
+       "preview": "http://localhost:8765/view/15953",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15953&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15949,
+   "file_name": "medisure-analytics-specialty-pharmacy-predictive-fill-data-license-add.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use/medisure-analytics-specialty-pharmacy-predictive-fill-data-license-add.docx",
+   "preview": "http://localhost:8765/view/15949"
+  },
+  {
+   "doc_id": 15953,
+   "file_name": "psao-alliance-divested-pharmacy-dir-open-balance-extract-2021-2023.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use/psao-alliance-divested-pharmacy-dir-open-balance-extract-2021-2023.xlsx",
+   "preview": "http://localhost:8765/view/15953"
+  }
+ ],
+ "search_text": "pharmacy grocery-horizontal-merger 7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use 2 documents (1 docx, 1 xlsx) in “7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use” share the phrase “pharmacy”. 7 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example medisure-analytics-specialty-pharmacy-predictive-fill-data-l stands out for medisure, fill, predictive, workflow. specialty data addendum technology effective date cottonwood reference intellectual property"
+}

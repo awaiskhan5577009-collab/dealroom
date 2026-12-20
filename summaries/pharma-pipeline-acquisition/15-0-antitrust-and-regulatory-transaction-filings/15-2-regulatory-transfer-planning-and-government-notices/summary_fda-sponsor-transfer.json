@@ -1,0 +1,377 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/15-0-antitrust-and-regulatory-transaction-filings-15-2-regulatory-transfer-plann/fda-sponsor-transfer",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "15.0 Antitrust and Regulatory Transaction Filings/15.2 Regulatory Transfer Planning and Government Notices",
+ "cluster_phrase": "fda sponsor transfer",
+ "cluster_slug": "fda-sponsor-transfer",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 xlsx) in “15.0 Antitrust and Regulatory Transaction Filings/15.2 Regulatory Transfer Planning and Government Notices” share the phrase “fda sponsor transfer”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Ridgeline Sub Inc., Corvantis Pharmaceuticals, Inc., Cascadia Oncology Corp. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fda-sponsor-transfer-planning-correspondence-kestrel-inds-bl stands out for correspondence, submissions, health, beltwayhealthlaw.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "closing",
+   "planning",
+   "post",
+   "mechanics",
+   "kestrel",
+   "kesb",
+   "regulatory",
+   "corvantis",
+   "merger"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Corvantis Ridgeline Sub Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Corvantis Pharmaceuticals, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Cascadia Oncology Corp.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 8739,
+   "largest": 58007
+  },
+  "per_document": [
+   {
+    "doc_id": 24599,
+    "file_name": "fda-sponsor-transfer-planning-correspondence-kestrel-inds-blas-and-her.eml",
+    "date": null,
+    "distinct_terms": [
+     "correspondence",
+     "submissions",
+     "health",
+     "beltwayhealthlaw",
+     "beltway",
+     "pllc",
+     "group",
+     "specific"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "In-Reply-To: <20230803135622.kesb-transfer-planning@fda.gov>"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 24608,
+    "file_name": "us-fda-sponsor-transfer-readiness-matrix-inds-blas-and-nda-august-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "bothell",
+     "clinical",
+     "notice",
+     "readiness",
+     "reference",
+     "text",
+     "workstreams",
+     "establishment"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentara Diagnostics Corp.",
+      "Verdana Diagnostics GmbH",
+      "Lyric Biosciences, Inc."
+     ],
+     "sheets": [
+      "Cover & Scope",
+      "Scope Metrics",
+      "IND Workstreams",
+      "Marketed Applications"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 24607,
+    "refs": 51,
+    "link": {
+     "doc_id": 24607,
+     "preview": "http://localhost:8765/view/24607"
+    }
+   },
+   {
+    "doc_id": 24602,
+    "refs": 4,
+    "link": {
+     "doc_id": 24602,
+     "preview": "http://localhost:8765/view/24602"
+    }
+   },
+   {
+    "doc_id": 26800,
+    "refs": 3,
+    "link": {
+     "doc_id": 26800,
+     "preview": "http://localhost:8765/view/26800"
+    }
+   },
+   {
+    "doc_id": 22985,
+    "refs": 1,
+    "link": {
+     "doc_id": 22985,
+     "preview": "http://localhost:8765/view/22985"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 24608,
+    "file_name": "us-fda-sponsor-transfer-readiness-matrix-inds-blas-and-nda-august-2023.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover & Scope",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Control Reference"
+      ],
+      "link": {
+       "doc_id": 24608,
+       "preview": "http://localhost:8765/view/24608",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24608&idx=0"
+      }
+     },
+     {
+      "name": "Scope Metrics",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Value",
+       "Calculation / Source",
+       "Linked Sheet",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 24608,
+       "preview": "http://localhost:8765/view/24608",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24608&idx=1"
+      }
+     },
+     {
+      "name": "IND Workstreams",
+      "rows": 48,
+      "columns": 14,
+      "headers": [
+       "Workstream ID",
+       "Application Type",
+       "IND No.",
+       "Product / Program",
+       "Current FDA Sponsor for Transfer Workstream",
+       "Status",
+       "Clinical Study Linkage",
+       "FDA Sponsor-Signatory Oversight (person)"
+      ],
+      "link": {
+       "doc_id": 24608,
+       "preview": "http://localhost:8765/view/24608",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24608&idx=2"
+      }
+     },
+     {
+      "name": "Marketed Applications",
+      "rows": 5,
+      "columns": 16,
+      "headers": [
+       "Workstream ID",
+       "Application Type",
+       "Application No.",
+       "Product",
+       "Current FDA Sponsor / Holder",
+       "Sponsor / Holder Role",
+       "Marketed Application Row Included",
+       "REMS"
+      ],
+      "link": {
+       "doc_id": 24608,
+       "preview": "http://localhost:8765/view/24608",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24608&idx=3"
+      }
+     },
+     {
+      "name": "Notice Package Tracker",
+      "rows": 52,
+      "columns": 13,
+      "headers": [
+       "Package ID",
+       "Workstream Source",
+       "Application Type",
+       "Application No.",
+       "Product / Program",
+       "Current Sponsor / Holder",
+       "Notice Document",
+       "Required Internal Review"
+      ],
+      "link": {
+       "doc_id": 24608,
+       "preview": "http://localhost:8765/view/24608",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24608&idx=4"
+      }
+     },
+     {
+      "name": "Roles & Signatories",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "Role ID",
+       "Person / Entity",
+       "Title / Entity Role",
+       "Employer / Organization",
+       "Assignment",
+       "Applies To",
+       "Deliverables"
+      ],
+      "link": {
+       "doc_id": 24608,
+       "preview": "http://localhost:8765/view/24608",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24608&idx=5"
+      }
+     },
+     {
+      "name": "Establishment & CMC",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Reference ID",
+       "Entity / Facility",
+       "Address / Location",
+       "FDA / Permit Identifier",
+       "Facility or Activity",
+       "Products / Programs Supported",
+       "CMC Transfer Alignment Use",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 24608,
+       "preview": "http://localhost:8765/view/24608",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24608&idx=6"
+      }
+     },
+     {
+      "name": "Milestones & Timing",
+      "rows": 18,
+      "columns": 7,
+      "headers": [
+       "Milestone ID",
+       "Milestone",
+       "Date / Timing",
+       "Responsible Person / Entity",
+       "Applies To",
+       "Source Reference",
+       "Formula / Dependency"
+      ],
+      "link": {
+       "doc_id": 24608,
+       "preview": "http://localhost:8765/view/24608",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24608&idx=7"
+      }
+     },
+     {
+      "name": "Regulatory Cross-Refs",
+      "rows": 23,
+      "columns": 5,
+      "headers": [
+       "Reference ID",
+       "Reference Type",
+       "Exact Reference",
+       "Referenced Fact",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 24608,
+       "preview": "http://localhost:8765/view/24608",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24608&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 24599,
+   "file_name": "fda-sponsor-transfer-planning-correspondence-kestrel-inds-blas-and-her.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/15.0 Antitrust and Regulatory Transaction Filings/15.2 Regulatory Transfer Planning and Government Notices/fda-sponsor-transfer-planning-correspondence-kestrel-inds-blas-and-her.eml",
+   "preview": "http://localhost:8765/view/24599"
+  },
+  {
+   "doc_id": 24608,
+   "file_name": "us-fda-sponsor-transfer-readiness-matrix-inds-blas-and-nda-august-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/15.0 Antitrust and Regulatory Transaction Filings/15.2 Regulatory Transfer Planning and Government Notices/us-fda-sponsor-transfer-readiness-matrix-inds-blas-and-nda-august-2023.xlsx",
+   "preview": "http://localhost:8765/view/24608"
+  }
+ ],
+ "search_text": "fda sponsor transfer pharma-pipeline-acquisition 15.0 Antitrust and Regulatory Transaction Filings/15.2 Regulatory Transfer Planning and Government Notices 2 documents (1 eml, 1 xlsx) in “15.0 Antitrust and Regulatory Transaction Filings/15.2 Regulatory Transfer Planning and Government Notices” share the phrase “fda sponsor transfer”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Ridgeline Sub Inc., Corvantis Pharmaceuticals, Inc., Cascadia Oncology Corp. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fda-sponsor-transfer-planning-correspondence-kestrel-inds-bl stands out for correspondence, submissions, health, beltwayhealthlaw. subject closing planning post mechanics kestrel kesb regulatory corvantis merger Kestrel Biotherapeutics, Inc. Corvantis Ridgeline Sub Inc. Corvantis Pharmaceuticals, Inc. Cascadia Oncology Corp."
+}

@@ -1,0 +1,648 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/3-0-capitalization-securities-and-incentive-equity-3-2-equity-plans-award-forms/ledger",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "3.0 Capitalization Securities and Incentive Equity/3.2 Equity Plans Award Forms and Stock Administration",
+ "cluster_phrase": "ledger",
+ "cluster_slug": "ledger",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Capitalization Securities and Incentive Equity/3.2 Equity Plans Award Forms and Stock Administration” share the phrase “ledger”. They run from 2020 to 2024-04-30. Companies named in many of them: Kestrel Petroleum Corporation. 2 workbooks with 30 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2020-psu-forfeiture-and-share-recycling-ledger-administrator stands out for recycled, approved, pending, review.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "source",
+   "plan",
+   "reference",
+   "workbook"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Plan Reference",
+    "workbooks": 2
+   },
+   {
+    "name": "Linked Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Grant ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Grant Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Exercise Price per Share",
+    "workbooks": 2
+   },
+   {
+    "name": "Exercise Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Award Type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2020",
+   "2024-04-30"
+  ],
+  "size_chars": {
+   "smallest": 58723,
+   "largest": 77408
+  },
+  "per_document": [
+   {
+    "doc_id": 21305,
+    "file_name": "2020-psu-forfeiture-and-share-recycling-ledger-administrator-review-co.xlsx",
+    "date": "2020",
+    "distinct_terms": [
+     "recycled",
+     "approved",
+     "pending",
+     "review",
+     "settlement",
+     "nonrecycled",
+     "cause",
+     "terminated"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Control_Totals",
+      "Approved_Forfeitures_2023",
+      "Pending_Admin_Review"
+     ]
+    }
+   },
+   {
+    "doc_id": 21338,
+    "file_name": "incentive-stock-option-cohort-grant-and-exercise-ledger-april-30-2024.xlsx",
+    "date": "2024-04-30",
+    "distinct_terms": [
+     "monthly",
+     "technical",
+     "operating",
+     "thereafter",
+     "personnel",
+     "ptarmigan",
+     "cohort",
+     "reports"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel E&P Operating LLC"
+     ],
+     "sheets": [
+      "00 Cover and Workbook Control",
+      "01 Plan and Form References",
+      "02 Cohort Summary",
+      "03 Active Grantee Grant Ledger"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 30,
+  "formula_status": {
+   "ok": 8,
+   "text": 21,
+   "unsupported": 1
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 21305,
+    "file_name": "2020-psu-forfeiture-and-share-recycling-ledger-administrator-review-co.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 14,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Plan Reference"
+      ],
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=0"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Category",
+       "Administrator Approval Status",
+       "Share Recycling Treatment",
+       "Shares",
+       "Included in 2023 Reserve Roll-Forward",
+       "Plan Reference",
+       "Linked Sheet",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=1"
+      }
+     },
+     {
+      "name": "Approved_Forfeitures_2023",
+      "rows": 62,
+      "columns": 18,
+      "headers": [
+       "Grant ID",
+       "Award Type",
+       "Grant Date",
+       "Participant ID",
+       "Participant Status",
+       "Termination Date",
+       "Forfeiture Date",
+       "Original Target Shares"
+      ],
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=2"
+      }
+     },
+     {
+      "name": "Pending_Admin_Review",
+      "rows": 17,
+      "columns": 19,
+      "headers": [
+       "Grant ID",
+       "Award Type",
+       "Grant Date",
+       "Participant ID",
+       "Participant Status",
+       "Termination Date",
+       "Forfeiture Date",
+       "Original Target Shares"
+      ],
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=3"
+      }
+     },
+     {
+      "name": "Tax_Withholding_Nonrecycled",
+      "rows": 92,
+      "columns": 15,
+      "headers": [
+       "Grant ID",
+       "Award Type",
+       "Settlement / Vesting Date",
+       "Participant ID",
+       "Participant Status",
+       "Tax Withholding Event Type",
+       "Gross Shares Settled",
+       "Shares Withheld for Taxes"
+      ],
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=4"
+      }
+     },
+     {
+      "name": "Exercise_Price_Nonrecycled",
+      "rows": 12,
+      "columns": 16,
+      "headers": [
+       "Grant ID",
+       "Award Type",
+       "Exercise Date",
+       "Participant ID",
+       "Participant Status",
+       "Exercise Method",
+       "Options / SARs Exercised",
+       "Exercise Price per Share"
+      ],
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=5"
+      }
+     },
+     {
+      "name": "Reserve_Rollforward_2023",
+      "rows": 21,
+      "columns": 8,
+      "headers": [
+       "Line No.",
+       "Roll-Forward Line Item",
+       "Plan Reference",
+       "Shares Increase / (Decrease)",
+       "Cumulative Available Reserve",
+       "Included in Reserve Availability",
+       "Source Sheet",
+       "Formula / Link"
+      ],
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=6"
+      }
+     },
+     {
+      "name": "Award_Status_Codes",
+      "rows": 31,
+      "columns": 4,
+      "headers": [
+       "Code Set",
+       "Code Value",
+       "Description",
+       "Applies To Sheets"
+      ],
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=7"
+      }
+     },
+     {
+      "name": "Plan_References",
+      "rows": 12,
+      "columns": 3,
+      "headers": [
+       "Plan Provision",
+       "Provision Topic",
+       "Ledger Application"
+      ],
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 8,
+     "text": 21,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 1,
+      "cell": "H7",
+      "formula": "=312880+45220",
+      "status": "ok",
+      "result": "358100 (358,100)",
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=1"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 1,
+      "cell": "H10",
+      "formula": "=421375-421375",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=1"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 1,
+      "cell": "H11",
+      "formula": "=358100-(312880+45220)",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=1"
+      }
+     },
+     {
+      "sheet": "Reserve_Rollforward_2023",
+      "sheet_index": 6,
+      "cell": "H17",
+      "formula": "=312880+45220",
+      "status": "ok",
+      "result": "358100 (358,100)",
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=6"
+      }
+     },
+     {
+      "sheet": "Reserve_Rollforward_2023",
+      "sheet_index": 6,
+      "cell": "H18",
+      "formula": "=421375+67240+358100",
+      "status": "ok",
+      "result": "846715 (846,715)",
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=6"
+      }
+     },
+     {
+      "sheet": "Reserve_Rollforward_2023",
+      "sheet_index": 6,
+      "cell": "H19",
+      "formula": "=421375-421375",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 21305,
+       "preview": "http://localhost:8765/view/21305",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21305&idx=6"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 21338,
+    "file_name": "incentive-stock-option-cohort-grant-and-exercise-ledger-april-30-2024.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00 Cover and Workbook Control",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Format",
+       "Source or Workbook Link",
+       "Administrative Notes"
+      ],
+      "link": {
+       "doc_id": 21338,
+       "preview": "http://localhost:8765/view/21338",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21338&idx=0"
+      }
+     },
+     {
+      "name": "01 Plan and Form References",
+      "rows": 12,
+      "columns": 5,
+      "headers": [
+       "Reference ID",
+       "Document or Form",
+       "Article / Section / Field",
+       "Reference Value or Text",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 21338,
+       "preview": "http://localhost:8765/view/21338",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21338&idx=1"
+      }
+     },
+     {
+      "name": "02 Cohort Summary",
+      "rows": 4,
+      "columns": 22,
+      "headers": [
+       "Cohort ID",
+       "Cohort Name",
+       "Participant Group",
+       "Employing Subsidiary",
+       "Active Grantee Count",
+       "Options per Active Grantee",
+       "Total Grant Options (formula number)",
+       "Option Agreement Cover Page Award Type"
+      ],
+      "link": {
+       "doc_id": 21338,
+       "preview": "http://localhost:8765/view/21338",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21338&idx=2"
+      }
+     },
+     {
+      "name": "03 Active Grantee Grant Ledger",
+      "rows": 124,
+      "columns": 21,
+      "headers": [
+       "Grant ID",
+       "Cohort ID",
+       "Grantee Key",
+       "Employing Subsidiary",
+       "Participant Group",
+       "Active Status",
+       "Option Agreement Cover Page Award Type",
+       "Stock Administration Designation"
+      ],
+      "link": {
+       "doc_id": 21338,
+       "preview": "http://localhost:8765/view/21338",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21338&idx=3"
+      }
+     },
+     {
+      "name": "04 Vesting Schedule Detail",
+      "rows": 41,
+      "columns": 11,
+      "headers": [
+       "Grant ID",
+       "Cohort ID",
+       "Grantee Key",
+       "Installment Number",
+       "Vesting Date",
+       "Vesting Fraction of Total Award",
+       "Scheduled Vesting Shares (formula number)",
+       "Cumulative Vested Shares (formula number)"
+      ],
+      "link": {
+       "doc_id": 21338,
+       "preview": "http://localhost:8765/view/21338",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21338&idx=4"
+      }
+     },
+     {
+      "name": "05 Exercise Transaction Ledger",
+      "rows": 66,
+      "columns": 15,
+      "headers": [
+       "Exercise ID",
+       "Grant ID",
+       "Cohort ID",
+       "Grantee Key",
+       "Exercise Date",
+       "Exercise Period Label",
+       "Exercise Shares",
+       "Exercise Price per Share"
+      ],
+      "link": {
+       "doc_id": 21338,
+       "preview": "http://localhost:8765/view/21338",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21338&idx=5"
+      }
+     },
+     {
+      "name": "06 Exercise Period Totals",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Cohort ID",
+       "Cohort Name",
+       "Exercise Period Start Date",
+       "Exercise Period End Date",
+       "Exercise Period Label",
+       "Exercise Shares",
+       "Tax Code",
+       "Exercise Price per Share"
+      ],
+      "link": {
+       "doc_id": 21338,
+       "preview": "http://localhost:8765/view/21338",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21338&idx=6"
+      }
+     },
+     {
+      "name": "07 Payroll Withholding Reconcil",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "Cohort ID",
+       "Cohort Name",
+       "Exercise Period Label",
+       "Exercise Shares (linked number)",
+       "Tax Code",
+       "Payroll Report Federal Income-Tax Withholding",
+       "Payroll Report Employee FICA Withholding",
+       "Payroll Report Employer FICA Accrual"
+      ],
+      "link": {
+       "doc_id": 21338,
+       "preview": "http://localhost:8765/view/21338",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21338&idx=7"
+      }
+     },
+     {
+      "name": "08 Share Reserve and Outstandin",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "Rollforward Line ID",
+       "Cohort ID",
+       "Cohort Name",
+       "Plan Reference",
+       "Grant Date",
+       "Award Type",
+       "ISO Designation",
+       "Beginning Plan Share Reserve"
+      ],
+      "link": {
+       "doc_id": 21338,
+       "preview": "http://localhost:8765/view/21338",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21338&idx=8"
+      }
+     },
+     {
+      "name": "09 Data Validation and Reconcil",
+      "rows": 29,
+      "columns": 6,
+      "headers": [
+       "Validation or Reconciliation ID",
+       "Workbook Field or Formula",
+       "Permitted Value or Ledger Amount",
+       "Linked Sheet",
+       "Formula Logic",
+       "Result"
+      ],
+      "link": {
+       "doc_id": 21338,
+       "preview": "http://localhost:8765/view/21338",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21338&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 21305,
+   "file_name": "2020-psu-forfeiture-and-share-recycling-ledger-administrator-review-co.xlsx",
+   "type": "xlsx",
+   "date": "2020",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/3.0 Capitalization Securities and Incentive Equity/3.2 Equity Plans Award Forms and Stock Administration/2020-psu-forfeiture-and-share-recycling-ledger-administrator-review-co.xlsx",
+   "preview": "http://localhost:8765/view/21305"
+  },
+  {
+   "doc_id": 21338,
+   "file_name": "incentive-stock-option-cohort-grant-and-exercise-ledger-april-30-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024-04-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/3.0 Capitalization Securities and Incentive Equity/3.2 Equity Plans Award Forms and Stock Administration/incentive-stock-option-cohort-grant-and-exercise-ledger-april-30-2024.xlsx",
+   "preview": "http://localhost:8765/view/21338"
+  }
+ ],
+ "search_text": "ledger oil-gas-horizontal-merger 3.0 Capitalization Securities and Incentive Equity/3.2 Equity Plans Award Forms and Stock Administration 2 documents (2 xlsx) in “3.0 Capitalization Securities and Incentive Equity/3.2 Equity Plans Award Forms and Stock Administration” share the phrase “ledger”. They run from 2020 to 2024-04-30. Companies named in many of them: Kestrel Petroleum Corporation. 2 workbooks with 30 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2020-psu-forfeiture-and-share-recycling-ledger-administrator stands out for recycled, approved, pending, review. cover field text value date number source plan reference workbook Kestrel Petroleum Corporation"
+}

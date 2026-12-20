@@ -1,0 +1,345 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/1-0-transaction-and-signing-record-1-3-public-disclosure-and-regulatory-filings/request",
+ "deal": "sports-media-consolidation",
+ "folder": "1.0 Transaction and Signing Record/1.3 Public Disclosure and Regulatory Filings",
+ "cluster_phrase": "request",
+ "cluster_slug": "request",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 docx) in “1.0 Transaction and Signing Record/1.3 Public Disclosure and Regulatory Filings” share the phrase “request”. Companies named in many of them: Zenith Combat Holdings, LLC, Ironclad Wrestling Enterprises, Inc. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example iwe-government-inquiry-request-tracker-sec-usao-doj-and-nlrb stands out for region, text, nlrb, production.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "title",
+   "matters",
+   "response",
+   "transaction",
+   "requests",
+   "date",
+   "securities",
+   "exchange",
+   "commission",
+   "office"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Zenith Combat Holdings, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 4442,
+   "largest": 54550
+  },
+  "per_document": [
+   {
+    "doc_id": 34384,
+    "file_name": "iwe-government-inquiry-request-tracker-sec-usao-doj-and-nlrb-matters-a.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "region",
+     "text",
+     "nlrb",
+     "production",
+     "usao",
+     "tracker",
+     "rolling",
+     "subpoena"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Apex Combat League, LLC",
+      "MarSand Holdings, LLC",
+      "Ironclad Productions, LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Tracker",
+      "Request Detail Matrix",
+      "Owner Matrix"
+     ]
+    }
+   },
+   {
+    "doc_id": 34398,
+    "file_name": "sec-acceleration-request-for-form-s-4-effectiveness.docx",
+    "date": null,
+    "distinct_terms": [
+     "group",
+     "sports",
+     "registrant",
+     "entertainment",
+     "colossus",
+     "registration",
+     "staff",
+     "effectiveness"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Via EDGAR",
+      "COLOSSUS SPORTS & ENTERTAINMENT GROUP, INC.",
+      "Title: Authorized Signatory",
+      "WHITFIELD & CRANE LLP"
+     ],
+     "numbers": [],
+     "companies": [
+      "Colossus Sports & Entertainment Group, Inc.",
+      "Meridian Group Holdings, Inc.",
+      "Colossus Merger Sub, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 34281,
+    "refs": 9,
+    "link": {
+     "doc_id": 34281,
+     "preview": "http://localhost:8765/view/34281"
+    }
+   },
+   {
+    "doc_id": 34483,
+    "refs": 4,
+    "link": {
+     "doc_id": 34483,
+     "preview": "http://localhost:8765/view/34483"
+    }
+   },
+   {
+    "doc_id": 34558,
+    "refs": 3,
+    "link": {
+     "doc_id": 34558,
+     "preview": "http://localhost:8765/view/34558"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 34384,
+    "file_name": "iwe-government-inquiry-request-tracker-sec-usao-doj-and-nlrb-matters-a.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes (long text)"
+      ],
+      "link": {
+       "doc_id": 34384,
+       "preview": "http://localhost:8765/view/34384",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34384&idx=0"
+      }
+     },
+     {
+      "name": "Tracker",
+      "rows": 6,
+      "columns": 27,
+      "headers": [
+       "Workstream ID",
+       "Agency",
+       "Matter type",
+       "Matter name",
+       "Matter number",
+       "Respondent entity",
+       "Other named respondent or operating business",
+       "Charging party"
+      ],
+      "link": {
+       "doc_id": 34384,
+       "preview": "http://localhost:8765/view/34384",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34384&idx=1"
+      }
+     },
+     {
+      "name": "Request Detail Matrix",
+      "rows": 29,
+      "columns": 14,
+      "headers": [
+       "Workstream ID",
+       "Agency",
+       "Matter number",
+       "Request or section",
+       "Request category",
+       "Primary respondent / business",
+       "Company owner",
+       "Internal data owner"
+      ],
+      "link": {
+       "doc_id": 34384,
+       "preview": "http://localhost:8765/view/34384",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34384&idx=2"
+      }
+     },
+     {
+      "name": "Owner Matrix",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Owner / firm",
+       "Role category",
+       "Employer / affiliation",
+       "Primary responsibility (long text)",
+       "Workstreams covered",
+       "Primary data sources (long text)",
+       "Escalation or coordination notes (long text)"
+      ],
+      "link": {
+       "doc_id": 34384,
+       "preview": "http://localhost:8765/view/34384",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34384&idx=3"
+      }
+     },
+     {
+      "name": "Deadline Calendar",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Workstream ID",
+       "Matter number",
+       "Agency",
+       "Deadline or milestone",
+       "Date",
+       "Original / current / rolling",
+       "Owner",
+       "Outside counsel"
+      ],
+      "link": {
+       "doc_id": 34384,
+       "preview": "http://localhost:8765/view/34384",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34384&idx=4"
+      }
+     },
+     {
+      "name": "VDR Source Index",
+      "rows": 10,
+      "columns": 10,
+      "headers": [
+       "Source ID",
+       "VDR source document",
+       "Document type",
+       "Document date",
+       "Related workstream ID",
+       "Matter number",
+       "Maintained VDR folder/path",
+       "Key tracker fields supported (long text)"
+      ],
+      "link": {
+       "doc_id": 34384,
+       "preview": "http://localhost:8765/view/34384",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34384&idx=5"
+      }
+     },
+     {
+      "name": "Status Legend",
+      "rows": 14,
+      "columns": 5,
+      "headers": [
+       "Legend category",
+       "Status or flag",
+       "Definition / use in workbook (long text)",
+       "Applies to workstreams",
+       "Master tracker cross-reference"
+      ],
+      "link": {
+       "doc_id": 34384,
+       "preview": "http://localhost:8765/view/34384",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34384&idx=6"
+      }
+     },
+     {
+      "name": "Summary Dashboard",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Value (formula/number/text)",
+       "Formula or source",
+       "Notes (long text)"
+      ],
+      "link": {
+       "doc_id": 34384,
+       "preview": "http://localhost:8765/view/34384",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34384&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 34384,
+   "file_name": "iwe-government-inquiry-request-tracker-sec-usao-doj-and-nlrb-matters-a.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/1.0 Transaction and Signing Record/1.3 Public Disclosure and Regulatory Filings/iwe-government-inquiry-request-tracker-sec-usao-doj-and-nlrb-matters-a.xlsx",
+   "preview": "http://localhost:8765/view/34384"
+  },
+  {
+   "doc_id": 34398,
+   "file_name": "sec-acceleration-request-for-form-s-4-effectiveness.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/1.0 Transaction and Signing Record/1.3 Public Disclosure and Regulatory Filings/sec-acceleration-request-for-form-s-4-effectiveness.docx",
+   "preview": "http://localhost:8765/view/34398"
+  }
+ ],
+ "search_text": "request sports-media-consolidation 1.0 Transaction and Signing Record/1.3 Public Disclosure and Regulatory Filings 2 documents (1 xlsx, 1 docx) in “1.0 Transaction and Signing Record/1.3 Public Disclosure and Regulatory Filings” share the phrase “request”. Companies named in many of them: Zenith Combat Holdings, LLC, Ironclad Wrestling Enterprises, Inc. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example iwe-government-inquiry-request-tracker-sec-usao-doj-and-nlrb stands out for region, text, nlrb, production. title matters response transaction requests date securities exchange commission office Zenith Combat Holdings, LLC Ironclad Wrestling Enterprises, Inc."
+}

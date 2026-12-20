@@ -1,0 +1,622 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/12-0-operations-assets-and-store-network-12-1-store-dc-and-facility-master-data/service-territory",
+ "deal": "grocery-horizontal-merger",
+ "folder": "12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data",
+ "cluster_phrase": "service territory",
+ "cluster_slug": "service-territory",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data” share the phrase “service territory”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. Sheets they share: Data_Validation, Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example combined-dc-network-service-territory-master-july-2024.xlsx stands out for meritline, grocers, pharmacies, text.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "value",
+   "date",
+   "reference",
+   "workbook",
+   "title",
+   "combined",
+   "network",
+   "master"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data_Validation",
+    "workbooks": 2
+   },
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Workbook value",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Store state",
+    "workbooks": 2
+   },
+   {
+    "name": "State",
+    "workbooks": 2
+   },
+   {
+    "name": "Reference",
+    "workbooks": 2
+   },
+   {
+    "name": "Primary banner served",
+    "workbooks": 2
+   },
+   {
+    "name": "Ownership status",
+    "workbooks": 2
+   },
+   {
+    "name": "Frozen lane flag",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Facility name",
+    "workbooks": 2
+   },
+   {
+    "name": "Expected value",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 30181,
+   "largest": 68081
+  },
+  "per_document": [
+   {
+    "doc_id": 14199,
+    "file_name": "combined-dc-network-service-territory-master-july-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "meritline",
+     "grocers",
+     "pharmacies",
+     "text",
+     "minutes",
+     "foods",
+     "lakes",
+     "great"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meritline Grocers, Inc.",
+      "Cottonwood IP Holdings, LLC"
+     ],
+     "sheets": [
+      "Baseline_Network_Counts",
+      "DC_Roster",
+      "Store_Service_Assignment",
+      "Route_Lanes"
+     ]
+    }
+   },
+   {
+    "doc_id": 14232,
+    "file_name": "vernon-southern-california-dc-service-territory-schedule-july-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "socal",
+     "county",
+     "profile",
+     "consolidation",
+     "workforce",
+     "ambient",
+     "ventura",
+     "inland"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Facility_Profile",
+      "Service_Lanes",
+      "Store_Service_Groups",
+      "Route_Cadence_By_Temperature"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 14199,
+    "file_name": "combined-dc-network-service-territory-master-july-2024.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 21,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 14199,
+       "preview": "http://localhost:8765/view/14199",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14199&idx=0"
+      }
+     },
+     {
+      "name": "Baseline_Network_Counts",
+      "rows": 16,
+      "columns": 7,
+      "headers": [
+       "Metric",
+       "Meritline Grocers, Inc. baseline",
+       "Cottonwood Companies, Inc. baseline",
+       "Combined at signing",
+       "Merrimack divestiture package impact",
+       "Post-divestiture combined",
+       "Derivation"
+      ],
+      "link": {
+       "doc_id": 14199,
+       "preview": "http://localhost:8765/view/14199",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14199&idx=1"
+      }
+     },
+     {
+      "name": "DC_Roster",
+      "rows": 63,
+      "columns": 14,
+      "headers": [
+       "Company",
+       "DC ID",
+       "Facility name",
+       "City",
+       "State",
+       "Street address",
+       "Ownership status",
+       "Temperature zone"
+      ],
+      "link": {
+       "doc_id": 14199,
+       "preview": "http://localhost:8765/view/14199",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14199&idx=2"
+      }
+     },
+     {
+      "name": "Store_Service_Assignment",
+      "rows": 77,
+      "columns": 11,
+      "headers": [
+       "Store ID",
+       "Company",
+       "Banner",
+       "State",
+       "Assigned primary DC",
+       "Assigned backup DC",
+       "Drive-time band",
+       "Pharmacy-replenishment flag"
+      ],
+      "link": {
+       "doc_id": 14199,
+       "preview": "http://localhost:8765/view/14199",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14199&idx=3"
+      }
+     },
+     {
+      "name": "Route_Lanes",
+      "rows": 64,
+      "columns": 10,
+      "headers": [
+       "DC ID",
+       "Store state",
+       "Outbound lane type",
+       "Dry-grocery lane flag",
+       "Chilled-perishable lane flag",
+       "Frozen lane flag",
+       "Average delivery frequency (deliveries per week, number)",
+       "Service-territory market code"
+      ],
+      "link": {
+       "doc_id": 14199,
+       "preview": "http://localhost:8765/view/14199",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14199&idx=4"
+      }
+     },
+     {
+      "name": "Service_Territory_Market_Codes",
+      "rows": 46,
+      "columns": 11,
+      "headers": [
+       "Service-territory market code",
+       "Market name",
+       "States covered",
+       "Primary network owner",
+       "Core DC IDs",
+       "Primary banners served",
+       "Antitrust overlap schedule flag",
+       "Divestiture schedule flag"
+      ],
+      "link": {
+       "doc_id": 14199,
+       "preview": "http://localhost:8765/view/14199",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14199&idx=5"
+      }
+     },
+     {
+      "name": "Antitrust_Overlap_Crosswalk",
+      "rows": 12,
+      "columns": 10,
+      "headers": [
+       "Service-territory market code",
+       "Market name",
+       "Meritline DC IDs in market",
+       "Cottonwood DC IDs in market",
+       "Combined DC count in market",
+       "Meritline store count in market",
+       "Cottonwood store count in market",
+       "Combined store count at signing"
+      ],
+      "link": {
+       "doc_id": 14199,
+       "preview": "http://localhost:8765/view/14199",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14199&idx=6"
+      }
+     },
+     {
+      "name": "Divestiture_Service_Map",
+      "rows": 19,
+      "columns": 9,
+      "headers": [
+       "Asset category",
+       "Asset count",
+       "Asset detail",
+       "Current company",
+       "Receiving counterparty",
+       "Associated DC IDs",
+       "Associated service-territory market codes",
+       "TSA term"
+      ],
+      "link": {
+       "doc_id": 14199,
+       "preview": "http://localhost:8765/view/14199",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14199&idx=7"
+      }
+     },
+     {
+      "name": "Western_Dairy_Service_Map",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Service-territory market code",
+       "Market name",
+       "Relevant DC IDs",
+       "Relevant facility reference",
+       "States covered",
+       "Chilled-perishable lane flag",
+       "Primary banners served",
+       "Average chilled delivery frequency (deliveries per week, number)"
+      ],
+      "link": {
+       "doc_id": 14199,
+       "preview": "http://localhost:8765/view/14199",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14199&idx=8"
+      }
+     },
+     {
+      "name": "CO_WY_Service_Map",
+      "rows": 3,
+      "columns": 8,
+      "headers": [
+       "Service-territory market code",
+       "State",
+       "Primary DC ID",
+       "Backup DC ID",
+       "Primary banner served",
+       "Store count at signing",
+       "Pharmacy-replenishment store count",
+       "Average delivery frequency (deliveries per week, number)"
+      ],
+      "link": {
+       "doc_id": 14199,
+       "preview": "http://localhost:8765/view/14199",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14199&idx=9"
+      }
+     },
+     {
+      "name": "Vernon_Service_Territory",
+      "rows": 6,
+      "columns": 14,
+      "headers": [
+       "DC ID",
+       "Facility name",
+       "Street address",
+       "City",
+       "State",
+       "Service-territory market code",
+       "Primary banner served",
+       "Store state"
+      ],
+      "link": {
+       "doc_id": 14199,
+       "preview": "http://localhost:8765/view/14199",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14199&idx=10"
+      }
+     },
+     {
+      "name": "ID_Code_Crosswalk",
+      "rows": 63,
+      "columns": 10,
+      "headers": [
+       "DC ID",
+       "Service-territory market code",
+       "DC_Roster reference",
+       "Store_Service_Assignment reference",
+       "Route_Lanes reference",
+       "Antitrust overlap schedule reference flag",
+       "Divestiture schedule reference flag",
+       "Western dairy schedule reference flag"
+      ],
+      "link": {
+       "doc_id": 14199,
+       "preview": "http://localhost:8765/view/14199",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14199&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 14232,
+    "file_name": "vernon-southern-california-dc-service-territory-schedule-july-2024.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 30,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 14232,
+       "preview": "http://localhost:8765/view/14232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14232&idx=0"
+      }
+     },
+     {
+      "name": "Facility_Profile",
+      "rows": 2,
+      "columns": 16,
+      "headers": [
+       "DC ID",
+       "Facility name",
+       "Operator",
+       "Address",
+       "City",
+       "State",
+       "Ownership status",
+       "Square footage"
+      ],
+      "link": {
+       "doc_id": 14232,
+       "preview": "http://localhost:8765/view/14232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14232&idx=1"
+      }
+     },
+     {
+      "name": "Service_Lanes",
+      "rows": 31,
+      "columns": 13,
+      "headers": [
+       "Lane ID",
+       "DC ID",
+       "Service-territory code",
+       "Destination service area",
+       "Product temperature zone",
+       "Store-service group",
+       "Pharmacy-front-end replenishment flag",
+       "Delivery cadence"
+      ],
+      "link": {
+       "doc_id": 14232,
+       "preview": "http://localhost:8765/view/14232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14232&idx=2"
+      }
+     },
+     {
+      "name": "Store_Service_Groups",
+      "rows": 13,
+      "columns": 13,
+      "headers": [
+       "Service-territory code",
+       "Destination service area",
+       "Store state",
+       "Assigned primary DC",
+       "Facility name",
+       "Primary banner served",
+       "Store-service group",
+       "Product flow coverage"
+      ],
+      "link": {
+       "doc_id": 14232,
+       "preview": "http://localhost:8765/view/14232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14232&idx=3"
+      }
+     },
+     {
+      "name": "Route_Cadence_By_Temperature",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "DC ID",
+       "Service-territory code",
+       "Destination service area",
+       "Product temperature zone",
+       "Dry-grocery lane flag",
+       "Chilled-perishable lane flag",
+       "Frozen lane flag",
+       "Pharmacy-front-end replenishment flag"
+      ],
+      "link": {
+       "doc_id": 14232,
+       "preview": "http://localhost:8765/view/14232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14232&idx=4"
+      }
+     },
+     {
+      "name": "Workforce_Union",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "DC ID",
+       "Facility name",
+       "Operator",
+       "Facility address",
+       "Workforce category",
+       "Employee count note",
+       "Represented workforce label",
+       "Union"
+      ],
+      "link": {
+       "doc_id": 14232,
+       "preview": "http://localhost:8765/view/14232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14232&idx=5"
+      }
+     },
+     {
+      "name": "Source_ID_Crosswalk",
+      "rows": 15,
+      "columns": 7,
+      "headers": [
+       "Workbook field",
+       "Workbook value",
+       "Master workbook",
+       "Master tab",
+       "Master field",
+       "Master value",
+       "Match flag"
+      ],
+      "link": {
+       "doc_id": 14232,
+       "preview": "http://localhost:8765/view/14232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14232&idx=6"
+      }
+     },
+     {
+      "name": "Data_Validation",
+      "rows": 31,
+      "columns": 5,
+      "headers": [
+       "Control item",
+       "Expected value",
+       "Workbook value or formula",
+       "Formula",
+       "Result"
+      ],
+      "link": {
+       "doc_id": 14232,
+       "preview": "http://localhost:8765/view/14232",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14232&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14199,
+   "file_name": "combined-dc-network-service-territory-master-july-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data/combined-dc-network-service-territory-master-july-2024.xlsx",
+   "preview": "http://localhost:8765/view/14199"
+  },
+  {
+   "doc_id": 14232,
+   "file_name": "vernon-southern-california-dc-service-territory-schedule-july-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data/vernon-southern-california-dc-service-territory-schedule-july-2024.xlsx",
+   "preview": "http://localhost:8765/view/14232"
+  }
+ ],
+ "search_text": "service territory grocery-horizontal-merger 12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data 2 documents (2 xlsx) in “12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data” share the phrase “service territory”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. Sheets they share: Data_Validation, Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example combined-dc-network-service-territory-master-july-2024.xlsx stands out for meritline, grocers, pharmacies, text. cover field value date reference workbook title combined network master Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

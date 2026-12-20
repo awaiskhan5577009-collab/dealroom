@@ -1,0 +1,564 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/10-0-litigation-disputes-and-insurance-10-1-active-litigation-and-proceedings/compliance",
+ "deal": "restaurant-pe-buyout",
+ "folder": "10.0 Litigation Disputes and Insurance/10.1 Active Litigation and Proceedings",
+ "cluster_phrase": "compliance",
+ "cluster_slug": "compliance",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “10.0 Litigation Disputes and Insurance/10.1 Active Litigation and Proceedings” share the phrase “compliance”. Companies named in many of them: Franchise World Headquarters, LLC, Boardwalk Subs, Inc. They contain 60 dollar amounts, from $183,775 to $47.6M, and 17 percentages. 28 tables in 2 documents. They differ in their subject matter: for example interim-stipulation-compliance-correspondence-packet.docx stands out for loyalty, partner, plaintiffs, export.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "interim",
+   "supporting",
+   "concerning",
+   "advertising",
+   "data",
+   "behalf",
+   "boardwalk",
+   "subs",
+   "franchise",
+   "world"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Franchise World Headquarters, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Boardwalk Subs, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 36797,
+   "largest": 60213
+  },
+  "per_document": [
+   {
+    "doc_id": 31168,
+    "file_name": "interim-stipulation-compliance-correspondence-packet.docx",
+    "date": null,
+    "distinct_terms": [
+     "loyalty",
+     "partner",
+     "plaintiffs",
+     "export",
+     "production",
+     "configuration",
+     "events",
+     "boardwalknext"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Interim Stipulation Compliance Correspondence Packet",
+      "August 3, 2023",
+      "August 3, 2023",
+      "Tab 4"
+     ],
+     "numbers": [],
+     "companies": [
+      "BSC Technologies, LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 31191,
+    "file_name": "october-2023-rebate-remittance-and-escrow-compliance-statement.docx",
+    "date": "2023",
+    "distinct_terms": [
+     "escrow",
+     "rebate",
+     "deposit",
+     "october",
+     "ifpc",
+     "november",
+     "share",
+     "remittance"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "UNITED STATES DISTRICT COURT FOR THE DISTRICT OF CONNECTICUT",
+      "OCTOBER 2023 REBATE REMITTANCE AND ESCROW COMPLIANCE STATEMENT",
+      "Introductory Statement",
+      "Reference to May 5, 2023 Interim Escrow Order"
+     ],
+     "numbers": [
+      "$15,600,000",
+      "$7,800,000",
+      "50%",
+      "50%"
+     ],
+     "companies": [
+      "Talgrove Foods, Inc.",
+      "Cornhaven Milling LLC",
+      "Verdegrande Produce Distributors, LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 60,
+   "percent": 17
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$47,575,017.51",
+    "context": "$47,575,017.51",
+    "link": {
+     "doc_id": 31191,
+     "preview": "http://localhost:8765/view/31191?q=%2247575017.51%22",
+     "line": 170
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$47,575,017.51",
+    "context": "Exhibit A confirms that the account is open and active, interest-bearing, and segregated. It shows no October 2023 escrow deposit for the statement period ending November 10, 2023. It also reports interest credited of $1",
+    "link": {
+     "doc_id": 31191,
+     "preview": "http://localhost:8765/view/31191?q=%2247575017.51%22",
+     "line": 212
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$47,575,017.51",
+    "context": "The ending balance shown for the statement period ending November 10, 2023 is $47,575,017.51. The activity excerpt reflects interest credited during the account activity period through November 10, 2023 in the amount of ",
+    "link": {
+     "doc_id": 31191,
+     "preview": "http://localhost:8765/view/31191?q=%2247575017.51%22",
+     "line": 289
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$47,391,242.59",
+    "context": "$47,391,242.59",
+    "link": {
+     "doc_id": 31191,
+     "preview": "http://localhost:8765/view/31191?q=%2247391242.59%22",
+     "line": 162
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,600,000",
+    "context": "The IFPC October 2023 rebate remittance statement shows a Vendor Rebate Share remitted to FWH of $15,600,000. The IFPC remittance date was November 3, 2023. Applying the Deposit Percentage of fifty percent (50%) stated i",
+    "link": {
+     "doc_id": 31191,
+     "preview": "http://localhost:8765/view/31191?q=%2215600000%22",
+     "line": 38
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,600,000",
+    "context": "The IFPC October 2023 rebate remittance statement shows Vendor Rebate Share remitted to FWH of $15,600,000. The remittance statement relates to IFPC-negotiated vendor rebates and supplier economics connected with Boardwa",
+    "link": {
+     "doc_id": 31191,
+     "preview": "http://localhost:8765/view/31191?q=%2215600000%22",
+     "line": 86
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,600,000",
+    "context": "$15,600,000",
+    "link": {
+     "doc_id": 31191,
+     "preview": "http://localhost:8765/view/31191?q=%2215600000%22",
+     "line": 101
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,600,000",
+    "context": "The IFPC remittance statement is attached or summarized as Exhibit B. The remittance-category breakdown included in Exhibit B totals $15,600,000 and is used for the October 2023 required escrow deposit calculation below.",
+    "link": {
+     "doc_id": 31191,
+     "preview": "http://localhost:8765/view/31191?q=%2215600000%22",
+     "line": 104
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,600,000,",
+    "context": "Under Section 2 of the May 5, 2023 interim escrow order, the Deposit Percentage is fifty percent (50%) of each monthly Vendor Rebate Share received from IFPC. The IFPC October 2023 rebate remittance statement shows a Ven",
+    "link": {
+     "doc_id": 31191,
+     "preview": "http://localhost:8765/view/31191?q=%2215600000%22",
+     "line": 106
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,600,000",
+    "context": "$15,600,000 × 50% = $7,800,000",
+    "link": {
+     "doc_id": 31191,
+     "preview": "http://localhost:8765/view/31191?q=%2215600000%22",
+     "line": 108
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,600,000",
+    "context": "Exhibit B is issued by Independent Franchisee Purchasing Cooperative to Franchise World Headquarters, LLC. It references the 1988 Purchasing Cooperation Agreement, Contract No. PCA-IFPC-1988-01. The remittance statement ",
+    "link": {
+     "doc_id": 31191,
+     "preview": "http://localhost:8765/view/31191?q=%2215600000%22",
+     "line": 214
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,600,000",
+    "context": "The statement month is October 2023. The IFPC October 2023 rebate remittance statement shows Vendor Rebate Share remitted to FWH of $15,600,000. The IFPC remittance date was November 3, 2023. The required October 2023 es",
+    "link": {
+     "doc_id": 31191,
+     "preview": "http://localhost:8765/view/31191?q=%2215600000%22",
+     "line": 234
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "50%",
+    "occurrences": 17
+   }
+  ],
+  "dollar_range": [
+   "$183,775",
+   "$47.6M"
+  ]
+ },
+ "tables": {
+  "count": 28,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 31168,
+    "file_name": "interim-stipulation-compliance-correspondence-packet.docx",
+    "table_index": 0,
+    "rows": 8,
+    "columns": 5,
+    "header": [
+     "Tab",
+     "Document",
+     "Date",
+     "Description",
+     "Page Range"
+    ],
+    "first_rows": [
+     [
+      "Preliminary",
+      "Case and Order Background Summary",
+      "August 3, 2023",
+      "Summary of the case, the Court-entered interim sti",
+      "pp. 1-3"
+     ],
+     [
+      "Tab 1",
+      "Transmittal Correspondence",
+      "August 3, 2023",
+      "Letter/email from Meyer & Kwan LLP to Mercer Vale ",
+      "pp. 4-5"
+     ]
+    ],
+    "introduced_by": "Packet Index / Table of Contents",
+    "summary": "8 rows x 5 columns: Tab, Document, Date, Description, Page Range",
+    "link": {
+     "doc_id": 31168,
+     "preview": "http://localhost:8765/view/31168?q=%22Document%22"
+    }
+   },
+   {
+    "doc_id": 31168,
+    "file_name": "interim-stipulation-compliance-correspondence-packet.docx",
+    "table_index": 13,
+    "rows": 6,
+    "columns": 6,
+    "header": [
+     "Date",
+     "Sender",
+     "Recipient",
+     "Subject",
+     "Description",
+     "Attachment / Tab"
+    ],
+    "first_rows": [
+     [
+      "May 12, 2023",
+      "Parties",
+      "Court / counsel",
+      "Interim Data Sharing Stipulation",
+      "N.D. Cal. interim stipulation dated May 12, 2023",
+      "Tab 3"
+     ],
+     [
+      "May 15, 2023",
+      "Court",
+      "Parties",
+      "Order Entering Interim Stipulation",
+      "N.D. Cal. interim stipulation entered as order on ",
+      "Tab 3"
+     ]
+    ],
+    "introduced_by": "Correspondence Log Table",
+    "summary": "6 rows x 6 columns: Date, Sender, Recipient, Subject, Description, Attachment / Tab",
+    "link": {
+     "doc_id": 31168,
+     "preview": "http://localhost:8765/view/31168?q=%22Date%22"
+    }
+   },
+   {
+    "doc_id": 31191,
+    "file_name": "october-2023-rebate-remittance-and-escrow-compliance-statement.docx",
+    "table_index": 6,
+    "rows": 16,
+    "columns": 2,
+    "header": [
+     "Required Certification Item",
+     "October 2023 Statement"
+    ],
+    "first_rows": [
+     [
+      "Calendar month covered",
+      "October 2023"
+     ],
+     [
+      "Amount of Vendor Rebate Share remitted to FWH by I",
+      "$15,600,000"
+     ]
+    ],
+    "introduced_by": "The following table provides the monthly certification information required by Section 5 of the May 5, 2023 order for the October 2023 state",
+    "summary": "16 rows x 2 columns: Required Certification Item, October 2023 Statement",
+    "link": {
+     "doc_id": 31191,
+     "preview": "http://localhost:8765/view/31191?q=%22Required+Certification+Item%22"
+    }
+   },
+   {
+    "doc_id": 31168,
+    "file_name": "interim-stipulation-compliance-correspondence-packet.docx",
+    "table_index": 3,
+    "rows": 6,
+    "columns": 5,
+    "header": [
+     "Configuration Item",
+     "Field Name",
+     "Transmitted While Enabled",
+     "Source Context",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "`loyalty_app_ad_partner_events`",
+      "`session_id`",
+      "yes",
+      "BoardwalkNext loyalty app production event payload",
+      "app session identifier"
+     ],
+     [
+      "`loyalty_app_ad_partner_events`",
+      "`order_id`",
+      "yes",
+      "BoardwalkNext loyalty app production event payload",
+      "loyalty order identifier"
+     ]
+    ],
+    "introduced_by": "21.  The transmitted-field inventory reflected in the export is as follows:",
+    "summary": "6 rows x 5 columns: Configuration Item, Field Name, Transmitted While Enabled, Source Context, Description",
+    "link": {
+     "doc_id": 31168,
+     "preview": "http://localhost:8765/view/31168?q=%22Configuration+Item%22"
+    }
+   },
+   {
+    "doc_id": 31168,
+    "file_name": "interim-stipulation-compliance-correspondence-packet.docx",
+    "table_index": 12,
+    "rows": 6,
+    "columns": 5,
+    "header": [
+     "configuration_item",
+     "field_name",
+     "transmittedwhileenabled",
+     "source_context",
+     "field_description"
+    ],
+    "first_rows": [
+     [
+      "loyaltyappadpartnerevents",
+      "session_id",
+      "yes",
+      "BoardwalkNext loyalty app production event payload",
+      "app session identifier transmitted while configura"
+     ],
+     [
+      "loyaltyappadpartnerevents",
+      "order_id",
+      "yes",
+      "BoardwalkNext loyalty app production event payload",
+      "loyalty order identifier transmitted while configu"
+     ]
+    ],
+    "introduced_by": "The export states that the following fields were transmitted while `loyalty_app_ad_partner_events` was enabled:",
+    "summary": "6 rows x 5 columns: configuration_item, field_name, transmittedwhileenabled, source_context, field_description",
+    "link": {
+     "doc_id": 31168,
+     "preview": "http://localhost:8765/view/31168?q=%22configuration_item%22"
+    }
+   },
+   {
+    "doc_id": 31168,
+    "file_name": "interim-stipulation-compliance-correspondence-packet.docx",
+    "table_index": 10,
+    "rows": 4,
+    "columns": 7,
+    "header": [
+     "timestamp_utc",
+     "date_label",
+     "configuration_item",
+     "container_id",
+     "status",
+     "event_type",
+     "notes"
+    ],
+    "first_rows": [
+     [
+      "2023-06-01T00:00:00Z",
+      "June 1, 2023 status snapshot",
+      "loyaltyappadpartnerevents",
+      "BTM-BNX-LAPP-PROD",
+      "enabled",
+      "status snapshot",
+      "item enabled in production container"
+     ],
+     [
+      "2023-07-11T22:14:00Z",
+      "disable timestamp",
+      "loyaltyappadpartnerevents",
+      "BTM-BNX-LAPP-PROD",
+      "disabled",
+      "disable action",
+      "advertising-partner event tag disabled"
+     ]
+    ],
+    "introduced_by": "The following chronological timeline is excerpted from the export and normalized for review:",
+    "summary": "4 rows x 7 columns: timestamp_utc, date_label, configuration_item, container_id, status, event_type",
+    "link": {
+     "doc_id": 31168,
+     "preview": "http://localhost:8765/view/31168?q=%22timestamp_utc%22"
+    }
+   },
+   {
+    "doc_id": 31191,
+    "file_name": "october-2023-rebate-remittance-and-escrow-compliance-statement.docx",
+    "table_index": 0,
+    "rows": 12,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "Court",
+      "United States District Court for the District of C"
+     ],
+     [
+      "Case",
+      "North American Association of Boardwalk Franchisee"
+     ]
+    ],
+    "introduced_by": "October 2023 Rebate Remittance and Escrow Compliance Statement",
+    "summary": "12 rows x 2 columns: Item, Information",
+    "link": {
+     "doc_id": 31191,
+     "preview": "http://localhost:8765/view/31191?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 31168,
+    "file_name": "interim-stipulation-compliance-correspondence-packet.docx",
+    "table_index": 7,
+    "rows": 10,
+    "columns": 2,
+    "header": [
+     "Key",
+     "Value"
+    ],
+    "first_rows": [
+     [
+      "tagmanagementproperty",
+      "BoardwalkNext Loyalty App - Production"
+     ],
+     [
+      "property_key",
+      "boardwalknextloyaltyapp_prod"
+     ]
+    ],
+    "introduced_by": "The source environment and container block in the export identifies the production tag-management property used for BoardwalkNext loyalty-ap",
+    "summary": "10 rows x 2 columns: Key, Value",
+    "link": {
+     "doc_id": 31168,
+     "preview": "http://localhost:8765/view/31168?q=%22Value%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 31168,
+   "file_name": "interim-stipulation-compliance-correspondence-packet.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/10.0 Litigation Disputes and Insurance/10.1 Active Litigation and Proceedings/interim-stipulation-compliance-correspondence-packet.docx",
+   "preview": "http://localhost:8765/view/31168"
+  },
+  {
+   "doc_id": 31191,
+   "file_name": "october-2023-rebate-remittance-and-escrow-compliance-statement.docx",
+   "type": "docx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/10.0 Litigation Disputes and Insurance/10.1 Active Litigation and Proceedings/october-2023-rebate-remittance-and-escrow-compliance-statement.docx",
+   "preview": "http://localhost:8765/view/31191"
+  }
+ ],
+ "search_text": "compliance restaurant-pe-buyout 10.0 Litigation Disputes and Insurance/10.1 Active Litigation and Proceedings 2 documents (2 docx) in “10.0 Litigation Disputes and Insurance/10.1 Active Litigation and Proceedings” share the phrase “compliance”. Companies named in many of them: Franchise World Headquarters, LLC, Boardwalk Subs, Inc. They contain 60 dollar amounts, from $183,775 to $47.6M, and 17 percentages. 28 tables in 2 documents. They differ in their subject matter: for example interim-stipulation-compliance-correspondence-packet.docx stands out for loyalty, partner, plaintiffs, export. interim supporting concerning advertising data behalf boardwalk subs franchise world Franchise World Headquarters, LLC Boardwalk Subs, Inc."
+}

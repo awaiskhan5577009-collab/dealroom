@@ -1,0 +1,583 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/1-0-transaction-documents-1-3-antitrust-and-regulatory-deal-filings/manufacturing",
+ "deal": "grocery-horizontal-merger",
+ "folder": "1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings",
+ "cluster_phrase": "manufacturing",
+ "cluster_slug": "manufacturing",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "pptx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 pptx) in “1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings” share the phrase “manufacturing”. Companies named in many of them: Meritline Manufacturing Holdings, LLC, Cottonwood Companies, Inc. They contain 11 dollar amounts, from $34 to $2.9B, and 4 percentages. 27 tables in 1 document. They differ in their subject matter: for example hsr-item-4-c-deck-dairy-manufacturing-and-western-dc-integra stands out for year, volume, receiving, reroute.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "item",
+   "dairy",
+   "western",
+   "integration",
+   "meritline",
+   "grocers",
+   "cottonwood",
+   "companies",
+   "transaction",
+   "delaware"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meritline Manufacturing Holdings, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "413 stores",
+    "kind": "quantity",
+    "documents": 2,
+    "context": "As of February 15, 2024, integration planning is being coordinated with divestiture planning then in process. Merrimack Provisions Wholesale Company is the prop",
+    "link": {
+     "doc_id": 13645,
+     "preview": "http://localhost:8765/view/13645?q=%22413+stores%22",
+     "line": 849
+    }
+   },
+   {
+    "text": "340,000 square feet",
+    "kind": "quantity",
+    "documents": 2,
+    "context": "Approximately 340,000 square feet",
+    "link": {
+     "doc_id": 13645,
+     "preview": "http://localhost:8765/view/13645?q=%22340000+square+feet%22",
+     "line": 266
+    }
+   },
+   {
+    "text": "$34.10",
+    "kind": "money",
+    "documents": 2,
+    "context": "Under the merger structure, Monarch Merger Sub, Inc. will merge with and into Cottonwood Companies, Inc., and Cottonwood Companies, Inc. will survive the merger",
+    "link": {
+     "doc_id": 13645,
+     "preview": "http://localhost:8765/view/13645?q=%2234.10%22",
+     "line": 188
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 8637,
+   "largest": 80850
+  },
+  "per_document": [
+   {
+    "doc_id": 13645,
+    "file_name": "hsr-item-4-c-deck-dairy-manufacturing-and-western-dc-integration-oppor.docx",
+    "date": null,
+    "distinct_terms": [
+     "year",
+     "volume",
+     "receiving",
+     "reroute",
+     "case",
+     "deck",
+     "ctwd",
+     "pilot"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Transaction Party: Meritline Grocers, Inc., an Ohio corporation",
+      "HSR Classification: HSR Item 4(c) documentary material",
+      "CONFIDENTIAL HSR SUBMISSION",
+      "Item 4(c) Identification"
+     ],
+     "numbers": [
+      "26.4%",
+      "26.4%",
+      "67%",
+      "83%"
+     ],
+     "companies": [
+      "Meritline Grocers, Inc.",
+      "Monarch Merger Sub, Inc.",
+      "Chief Legal Officer Cottonwood Companies, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 13679,
+    "file_name": "private-label-supply-and-manufacturing-continuity-plan.pptx",
+    "date": null,
+    "distinct_terms": [
+     "transferred",
+     "months",
+     "verdant",
+     "prairie",
+     "organics",
+     "brands",
+     "exit",
+     "vendor"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Amended Schedule 2.1(h) lists transferred brand IP",
+      "Schedule D Section D.2 covers Prairie Table supply and sales",
+      "Schedule D Section D.3 covers Verdant Organics supply and sales",
+      "Schedule D private-label transition term is 36 months after Closing"
+     ],
+     "numbers": [
+      "$2.9 billion",
+      "$42.7 million",
+      "$42.7 million",
+      "$31.9 million"
+     ],
+     "companies": [
+      "Cottonwood Retail Operations, LLC",
+      "Cottonwood IP Holdings, LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 11,
+   "quantity": 14,
+   "percent": 4
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$2.9 billion",
+    "context": "Expanded package consideration is approximately $2.9 billion cash",
+    "link": {
+     "doc_id": 13679,
+     "preview": "http://localhost:8765/view/13679?q=%222.9+billion%22",
+     "line": 24
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.5 billion",
+    "context": "The dairy manufacturing and western DC integration workstream contributes to broader transaction planning through manufacturing allocation, transportation optimization, procurement alignment, DC execution, and private-la",
+    "link": {
+     "doc_id": 13645,
+     "preview": "http://localhost:8765/view/13645?q=%221.5+billion%22",
+     "line": 783
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.0 billion",
+    "context": "The dairy manufacturing and western DC integration workstream contributes to broader transaction planning through manufacturing allocation, transportation optimization, procurement alignment, DC execution, and private-la",
+    "link": {
+     "doc_id": 13645,
+     "preview": "http://localhost:8765/view/13645?q=%221.0+billion%22",
+     "line": 783
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$83.2 million",
+    "context": "Total one-time setup costs: $83.2 million",
+    "link": {
+     "doc_id": 13679,
+     "preview": "http://localhost:8765/view/13679?q=%2283.2+million%22",
+     "line": 139
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$42.7 million",
+    "context": "Cost line: $42.7 million under Schedule G",
+    "link": {
+     "doc_id": 13679,
+     "preview": "http://localhost:8765/view/13679?q=%2242.7+million%22",
+     "line": 96
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$42.7 million",
+    "context": "Private-label packaging, artwork and vendor setup: $42.7 million",
+    "link": {
+     "doc_id": 13679,
+     "preview": "http://localhost:8765/view/13679?q=%2242.7+million%22",
+     "line": 136
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$38.6 million",
+    "context": "Average monthly service fees during months 1 through 36: $38.6 million",
+    "link": {
+     "doc_id": 13679,
+     "preview": "http://localhost:8765/view/13679?q=%2238.6+million%22",
+     "line": 140
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$31.9 million",
+    "context": "DC and store systems integration: $31.9 million",
+    "link": {
+     "doc_id": 13679,
+     "preview": "http://localhost:8765/view/13679?q=%2231.9+million%22",
+     "line": 137
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$8.6 million",
+    "context": "Pharmacy adjudication and payer interface: $8.6 million",
+    "link": {
+     "doc_id": 13679,
+     "preview": "http://localhost:8765/view/13679?q=%228.6+million%22",
+     "line": 138
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34.10",
+    "context": "Under the merger structure, Monarch Merger Sub, Inc. will merge with and into Cottonwood Companies, Inc., and Cottonwood Companies, Inc. will survive the merger as a wholly owned subsidiary of Meritline Grocers, Inc. The",
+    "link": {
+     "doc_id": 13645,
+     "preview": "http://localhost:8765/view/13645?q=%2234.10%22",
+     "line": 188
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34.10",
+    "context": "Meritline is acquiring Cottonwood for $34.10 per share, post-dividend",
+    "link": {
+     "doc_id": 13679,
+     "preview": "http://localhost:8765/view/13679?q=%2234.10%22",
+     "line": 20
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "26.4%",
+    "occurrences": 2
+   },
+   {
+    "text": "67%",
+    "occurrences": 1
+   },
+   {
+    "text": "83%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$34",
+   "$2.9B"
+  ]
+ },
+ "tables": {
+  "count": 27,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 13645,
+    "file_name": "hsr-item-4-c-deck-dairy-manufacturing-and-western-dc-integration-oppor.docx",
+    "table_index": 1,
+    "rows": 41,
+    "columns": 2,
+    "header": [
+     "Slide",
+     "Title"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Cover — Dairy Manufacturing and Western DC Integra"
+     ],
+     [
+      "2",
+      "Executive Summary"
+     ]
+    ],
+    "introduced_by": "Deck Table of Contents / Slide Index",
+    "summary": "41 rows x 2 columns: Slide, Title",
+    "link": {
+     "doc_id": 13645,
+     "preview": "http://localhost:8765/view/13645?q=%22Slide%22"
+    }
+   },
+   {
+    "doc_id": 13645,
+    "file_name": "hsr-item-4-c-deck-dairy-manufacturing-and-western-dc-integration-oppor.docx",
+    "table_index": 26,
+    "rows": 23,
+    "columns": 2,
+    "header": [
+     "Administrative Field",
+     "Record"
+    ],
+    "first_rows": [
+     [
+      "Document title",
+      "HSR Item 4(c) Deck - Dairy Manufacturing and Weste"
+     ],
+     [
+      "Deck title",
+      "Dairy Manufacturing and Western DC Integration Opp"
+     ]
+    ],
+    "introduced_by": "HSR Production Control Record",
+    "summary": "23 rows x 2 columns: Administrative Field, Record",
+    "link": {
+     "doc_id": 13645,
+     "preview": "http://localhost:8765/view/13645?q=%22Administrative+Field%22"
+    }
+   },
+   {
+    "doc_id": 13645,
+    "file_name": "hsr-item-4-c-deck-dairy-manufacturing-and-western-dc-integration-oppor.docx",
+    "table_index": 6,
+    "rows": 6,
+    "columns": 5,
+    "header": [
+     "DC Region",
+     "Primary Dairy Flow",
+     "Store Service Area",
+     "Current Supplier / Manufacturer",
+     "Potential Integration Touchpoint"
+    ],
+    "first_rows": [
+     [
+      "Northern California / Central Valley group",
+      "Fluid milk and selected cultured dairy",
+      "High-density western store clusters",
+      "Cottonwood western dairy supply flows",
+      "Manteca-origin pilot lanes and high-velocity SKU r"
+     ],
+     [
+      "Pacific Northwest group",
+      "Fluid milk, cultured dairy, and store-brand dairy",
+      "Regional store network with longer inbound lanes",
+      "Cottonwood western dairy supply flows",
+      "Refrigerated lane feasibility and inventory-day pl"
+     ]
+    ],
+    "introduced_by": "The western dairy workstream uses region-based DC groupings for planning purposes. Final DC routing remains subject to store footprint, dive",
+    "summary": "6 rows x 5 columns: DC Region, Primary Dairy Flow, Store Service Area, Current Supplier / Manufacturer, Potential Integration Touchpoint",
+    "link": {
+     "doc_id": 13645,
+     "preview": "http://localhost:8765/view/13645?q=%22DC+Region%22"
+    }
+   },
+   {
+    "doc_id": 13645,
+    "file_name": "hsr-item-4-c-deck-dairy-manufacturing-and-western-dc-integration-oppor.docx",
+    "table_index": 12,
+    "rows": 6,
+    "columns": 5,
+    "header": [
+     "DC Group",
+     "Product Group",
+     "Current Receive Cadence",
+     "Proposed Manteca-Origin Cadence",
+     "Store Service Note"
+    ],
+    "first_rows": [
+     [
+      "Northern California / Central Valley group",
+      "Fluid milk and selected cultured dairy",
+      "Frequent refrigerated inbound deliveries aligned t",
+      "Initial pilot cadence with direct or short-haul Ma",
+      "Candidate for early pilot; maintain current store-"
+     ],
+     [
+      "Coastal West group",
+      "Store-brand dairy and fluid milk",
+      "Scheduled refrigerated receipt tied to urban store",
+      "Manteca-origin cadence after pilot performance rev",
+      "Preserve shelf-life standards and avoid store-bann"
+     ]
+    ],
+    "introduced_by": "The DC receiving model assumes that changes will be phased by route group. Each group will be evaluated for receiving labor, dock schedule, ",
+    "summary": "6 rows x 5 columns: DC Group, Product Group, Current Receive Cadence, Proposed Manteca-Origin Cadence, Store Service Note",
+    "link": {
+     "doc_id": 13645,
+     "preview": "http://localhost:8765/view/13645?q=%22DC+Group%22"
+    }
+   },
+   {
+    "doc_id": 13645,
+    "file_name": "hsr-item-4-c-deck-dairy-manufacturing-and-western-dc-integration-oppor.docx",
+    "table_index": 0,
+    "rows": 14,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Deck title",
+      "Dairy Manufacturing and Western DC Integration Opp"
+     ],
+     [
+      "Document title",
+      "HSR Item 4(c) Deck - Dairy Manufacturing and Weste"
+     ]
+    ],
+    "introduced_by": "Document Metadata Table",
+    "summary": "14 rows x 2 columns: Field, Entry",
+    "link": {
+     "doc_id": 13645,
+     "preview": "http://localhost:8765/view/13645?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 13645,
+    "file_name": "hsr-item-4-c-deck-dairy-manufacturing-and-western-dc-integration-oppor.docx",
+    "table_index": 3,
+    "rows": 6,
+    "columns": 4,
+    "header": [
+     "Current-State Bucket",
+     "Product Scope",
+     "Current Flow Characteristics",
+     "Integration Reference"
+    ],
+    "first_rows": [
+     [
+      "Fluid milk",
+      "Gallons, half-gallons, and related high-velocity f",
+      "Frequent replenishment; short shelf-life profile; ",
+      "Primary volume category for Year 2 Manteca reroute"
+     ],
+     [
+      "Cultured dairy",
+      "Yogurt, cultured products, and related store-brand",
+      "SKU-specific production and receiving patterns",
+      "Selected volume eligible for manufacturing compati"
+     ]
+    ],
+    "introduced_by": "Representative current-state flow buckets are summarized below.",
+    "summary": "6 rows x 4 columns: Current-State Bucket, Product Scope, Current Flow Characteristics, Integration Reference",
+    "link": {
+     "doc_id": 13645,
+     "preview": "http://localhost:8765/view/13645?q=%22Current-State+Bucket%22"
+    }
+   },
+   {
+    "doc_id": 13645,
+    "file_name": "hsr-item-4-c-deck-dairy-manufacturing-and-western-dc-integration-oppor.docx",
+    "table_index": 7,
+    "rows": 6,
+    "columns": 4,
+    "header": [
+     "Category",
+     "Current Cottonwood Western Demand",
+     "Planning Treatment",
+     "Year 2 Reroute Relevance"
+    ],
+    "first_rows": [
+     [
+      "Fluid milk",
+      "Largest volume category",
+      "Core baseline for manufacturing allocation",
+      "Primary contributor to Year 2 reroute volume"
+     ],
+     [
+      "Cultured dairy",
+      "Meaningful selected SKU volume",
+      "Screened for line compatibility",
+      "Included where product and packaging fit are valid"
+     ]
+    ],
+    "introduced_by": "The planning model distinguishes between total western dairy demand and the addressable volume that could be evaluated for rerouting to the ",
+    "summary": "6 rows x 4 columns: Category, Current Cottonwood Western Demand, Planning Treatment, Year 2 Reroute Relevance",
+    "link": {
+     "doc_id": 13645,
+     "preview": "http://localhost:8765/view/13645?q=%22Category%22"
+    }
+   },
+   {
+    "doc_id": 13645,
+    "file_name": "hsr-item-4-c-deck-dairy-manufacturing-and-western-dc-integration-oppor.docx",
+    "table_index": 8,
+    "rows": 6,
+    "columns": 4,
+    "header": [
+     "Screening Factor",
+     "Planning Rating",
+     "Review Basis",
+     "Follow-Up Required"
+    ],
+    "first_rows": [
+     [
+      "Capacity",
+      "Favorable subject to validation",
+      "Facility profile and western dairy manufacturing r",
+      "Confirm available line hours and product mix under"
+     ],
+     [
+      "Line compatibility",
+      "Favorable for fluid milk; SKU-specific for culture",
+      "Manteca produces fluid milk and cultured products ",
+      "Map Cottonwood SKUs to line formats and packaging "
+     ]
+    ],
+    "introduced_by": "Planning ratings below are directional and intended to guide the validation workstream.",
+    "summary": "6 rows x 4 columns: Screening Factor, Planning Rating, Review Basis, Follow-Up Required",
+    "link": {
+     "doc_id": 13645,
+     "preview": "http://localhost:8765/view/13645?q=%22Screening+Factor%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 13645,
+   "file_name": "hsr-item-4-c-deck-dairy-manufacturing-and-western-dc-integration-oppor.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings/hsr-item-4-c-deck-dairy-manufacturing-and-western-dc-integration-oppor.docx",
+   "preview": "http://localhost:8765/view/13645"
+  },
+  {
+   "doc_id": 13679,
+   "file_name": "private-label-supply-and-manufacturing-continuity-plan.pptx",
+   "type": "pptx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings/private-label-supply-and-manufacturing-continuity-plan.pptx",
+   "preview": "http://localhost:8765/view/13679"
+  }
+ ],
+ "search_text": "manufacturing grocery-horizontal-merger 1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings 2 documents (1 docx, 1 pptx) in “1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings” share the phrase “manufacturing”. Companies named in many of them: Meritline Manufacturing Holdings, LLC, Cottonwood Companies, Inc. They contain 11 dollar amounts, from $34 to $2.9B, and 4 percentages. 27 tables in 1 document. They differ in their subject matter: for example hsr-item-4-c-deck-dairy-manufacturing-and-western-dc-integra stands out for year, volume, receiving, reroute. item dairy western integration meritline grocers cottonwood companies transaction delaware Meritline Manufacturing Holdings, LLC Cottonwood Companies, Inc."
+}

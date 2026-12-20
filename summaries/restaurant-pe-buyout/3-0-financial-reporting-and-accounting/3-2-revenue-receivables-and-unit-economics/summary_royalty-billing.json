@@ -1,0 +1,1089 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/3-0-financial-reporting-and-accounting-3-2-revenue-receivables-and-unit-economic/royalty-billing",
+ "deal": "restaurant-pe-buyout",
+ "folder": "3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics",
+ "cluster_phrase": "royalty billing",
+ "cluster_slug": "royalty-billing",
+ "parent_cluster": "billing",
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "xlsx": 3
+ },
+ "summary": {
+  "text": "3 documents (3 xlsx) in “3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics” share the phrase “royalty billing”. They run from 2021 to 2023. Companies named in many of them: Franchise World Headquarters, LLC, Boardwalk Subs, Inc. 3 workbooks with 518 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2023-year-to-date-international-royalty-billing-by-country.x stands out for boardwalk, rest, country, licensing.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "workbook",
+   "title",
+   "year",
+   "ledger"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Franchise World Headquarters, LLC",
+    "documents": 3
+   },
+   {
+    "name": "Boardwalk Subs, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 3
+   },
+   {
+    "name": "Field",
+    "workbooks": 3
+   },
+   {
+    "name": "Billing Entity",
+    "workbooks": 3
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Country",
+    "workbooks": 2
+   },
+   {
+    "name": "Cash Applied",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2021",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 9170,
+   "largest": 84679
+  },
+  "per_document": [
+   {
+    "doc_id": 32400,
+    "file_name": "2023-year-to-date-international-royalty-billing-by-country.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "boardwalk",
+     "rest",
+     "country",
+     "licensing",
+     "international",
+     "canada",
+     "treasury",
+     "partner"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Boardwalk UK Franchising Ltd.",
+      "Boardwalk Brasil Empreendimentos S.A.",
+      "Boardwalk Asia Pacific Licensing Pte. Ltd."
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Country_Royalty_Ledger",
+      "Monthly_Billing_Detail",
+      "Invoice_Register"
+     ]
+    }
+   },
+   {
+    "doc_id": 32401,
+    "file_name": "9m-fy2022-9m-fy2023-u-s-royalty-billing-comparison.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "rollup",
+     "account",
+     "comparison",
+     "credits",
+     "geography",
+     "restaurant",
+     "closed",
+     "equal"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Report_Control",
+      "Parties",
+      "Definitions_Rates",
+      "Billing_Comparison"
+     ]
+    }
+   },
+   {
+    "doc_id": 32439,
+    "file_name": "fy2021-u-s-royalty-billing-by-state.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "index",
+     "formula",
+     "state",
+     "gross",
+     "cash",
+     "sumifs",
+     "billed",
+     "cred"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook_Info",
+      "Rate_Table",
+      "State_Month_Index",
+      "Restaurant_Master"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 3,
+  "formulas": 518,
+  "formula_status": {
+   "computed": 427,
+   "error": 77,
+   "unsupported": 14
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 32400,
+    "file_name": "2023-year-to-date-international-royalty-billing-by-country.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Placement"
+      ],
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=0"
+      }
+     },
+     {
+      "name": "Country_Royalty_Ledger",
+      "rows": 106,
+      "columns": 21,
+      "headers": [
+       "Period End",
+       "Country",
+       "Master Franchise Territory",
+       "Country Group",
+       "Master Franchisee",
+       "Billing Entity",
+       "Reporting Currency",
+       "Units at Signing"
+      ],
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=1"
+      }
+     },
+     {
+      "name": "Monthly_Billing_Detail",
+      "rows": 37,
+      "columns": 18,
+      "headers": [
+       "Month End",
+       "Country",
+       "Master Franchise Territory",
+       "Country Group",
+       "Master Franchisee",
+       "Billing Entity",
+       "Reporting Currency",
+       "Units at Signing"
+      ],
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=2"
+      }
+     },
+     {
+      "name": "Invoice_Register",
+      "rows": 37,
+      "columns": 17,
+      "headers": [
+       "Invoice Date",
+       "Month End",
+       "Country",
+       "Master Franchise Territory",
+       "Master Franchisee",
+       "Billing Entity",
+       "Reporting Currency",
+       "Units at Signing"
+      ],
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=3"
+      }
+     },
+     {
+      "name": "Cash_Applications_and_Credit_No",
+      "rows": 73,
+      "columns": 13,
+      "headers": [
+       "Posting Date",
+       "Country",
+       "Master Franchisee",
+       "Billing Entity",
+       "Reporting Currency",
+       "Transaction Type",
+       "Source Document Number",
+       "Credit Notes"
+      ],
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=4"
+      }
+     },
+     {
+      "name": "FX_Rates",
+      "rows": 113,
+      "columns": 7,
+      "headers": [
+       "Month End",
+       "Reporting Currency",
+       "Rate Type",
+       "Currency Basis",
+       "FX Rate to USD",
+       "Currency Month Key",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=5"
+      }
+     },
+     {
+      "name": "Opening_AR_and_AR_Aging",
+      "rows": 6,
+      "columns": 14,
+      "headers": [
+       "Country",
+       "Master Franchisee",
+       "Billing Entity",
+       "Reporting Currency",
+       "Opening Balance USD",
+       "YTD USD Translation",
+       "Credit Notes USD",
+       "Cash Applied USD"
+      ],
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=6"
+      }
+     },
+     {
+      "name": "Unit_Reconciliation",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Geographic Line",
+       "Country / Territory Scope",
+       "Units at Signing",
+       "Formula / Link",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=7"
+      }
+     },
+     {
+      "name": "Entity_and_Contract_Reference",
+      "rows": 16,
+      "columns": 10,
+      "headers": [
+       "Entity",
+       "Role",
+       "Country / Territory",
+       "Jurisdiction",
+       "Reporting Currency",
+       "Billing Entity Flag",
+       "Master Franchisee Flag",
+       "Royalty Rate / Mechanic"
+      ],
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=8"
+      }
+     },
+     {
+      "name": "Ledger_Summaries",
+      "rows": 22,
+      "columns": 10,
+      "headers": [
+       "Summary View",
+       "Grouping Field",
+       "Grouping Value",
+       "Units at Signing",
+       "Local-Currency Royalties",
+       "USD Translation",
+       "Credit Notes",
+       "Cash Applied"
+      ],
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 325,
+     "error": 73
+    },
+    "formulas": [
+     {
+      "sheet": "Country_Royalty_Ledger",
+      "sheet_index": 1,
+      "cell": "J2",
+      "formula": "=L2/K2",
+      "status": "computed",
+      "result": "4226315.79",
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=1"
+      }
+     },
+     {
+      "sheet": "Country_Royalty_Ledger",
+      "sheet_index": 1,
+      "cell": "J3",
+      "formula": "=L3/K3",
+      "status": "computed",
+      "result": "2143000.80",
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=1"
+      }
+     },
+     {
+      "sheet": "Country_Royalty_Ledger",
+      "sheet_index": 1,
+      "cell": "J4",
+      "formula": "=L4/K4",
+      "status": "computed",
+      "result": "5992462.31",
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=1"
+      }
+     },
+     {
+      "sheet": "Country_Royalty_Ledger",
+      "sheet_index": 1,
+      "cell": "J5",
+      "formula": "=L5/K5",
+      "status": "computed",
+      "result": "6460714.29",
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=1"
+      }
+     },
+     {
+      "sheet": "Country_Royalty_Ledger",
+      "sheet_index": 1,
+      "cell": "J6",
+      "formula": "=L6/K6",
+      "status": "computed",
+      "result": "465517",
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=1"
+      }
+     },
+     {
+      "sheet": "Country_Royalty_Ledger",
+      "sheet_index": 1,
+      "cell": "J7",
+      "formula": "=L7/K7",
+      "status": "computed",
+      "result": "282810",
+      "link": {
+       "doc_id": 32400,
+       "preview": "http://localhost:8765/view/32400",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32400&idx=1"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 32401,
+    "file_name": "9m-fy2022-9m-fy2023-u-s-royalty-billing-comparison.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Report_Control",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=0"
+      }
+     },
+     {
+      "name": "Parties",
+      "rows": 3,
+      "columns": 5,
+      "headers": [
+       "Legal name",
+       "Short name",
+       "Role in report",
+       "Jurisdiction",
+       "Side"
+      ],
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=1"
+      }
+     },
+     {
+      "name": "Definitions_Rates",
+      "rows": 10,
+      "columns": 5,
+      "headers": [
+       "Definition item",
+       "Definition value",
+       "Effective date",
+       "Related entity",
+       "Workbook application"
+      ],
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=2"
+      }
+     },
+     {
+      "name": "Billing_Comparison",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Period",
+       "Billing entity",
+       "Restaurant account count",
+       "Gross royalty billings (USD mm)",
+       "Credits (USD mm)",
+       "Net royalty billings (USD mm)",
+       "U.S. royalty billing variance vs 9M FY2022 (USD mm)",
+       "U.S. royalty billing variance vs 9M FY2022 (%)"
+      ],
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=3"
+      }
+     },
+     {
+      "name": "Monthly_Rollup",
+      "rows": 19,
+      "columns": 9,
+      "headers": [
+       "Billing month",
+       "Month end date",
+       "Comparison period",
+       "Billing entity",
+       "Restaurant account count",
+       "Gross royalty billings (USD mm)",
+       "Credits (USD mm)",
+       "Net royalty billings (USD mm)"
+      ],
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=4"
+      }
+     },
+     {
+      "name": "Quarterly_Rollup",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Quarter",
+       "Comparison period",
+       "Billing entity",
+       "Restaurant account count",
+       "Gross royalty billings (USD mm)",
+       "Credits (USD mm)",
+       "Net royalty billings (USD mm)",
+       "Quarter sequence"
+      ],
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=5"
+      }
+     },
+     {
+      "name": "Account_Month_Ledger",
+      "rows": 19,
+      "columns": 15,
+      "headers": [
+       "Period",
+       "Billing entity",
+       "Restaurant account count",
+       "Gross royalty billings (USD)",
+       "Credits (USD)",
+       "Net royalty billings (USD)",
+       "Comparison period",
+       "Billing month end date"
+      ],
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=6"
+      }
+     },
+     {
+      "name": "Account_9M_Rollup",
+      "rows": 3,
+      "columns": 12,
+      "headers": [
+       "Period",
+       "Billing entity",
+       "Restaurant account count",
+       "Gross royalty billings (USD)",
+       "Credits (USD)",
+       "Net royalty billings (USD)",
+       "Restaurant account ID",
+       "Franchisee billing account ID"
+      ],
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=7"
+      }
+     },
+     {
+      "name": "Geography_Rollup",
+      "rows": 105,
+      "columns": 8,
+      "headers": [
+       "Period",
+       "Billing entity",
+       "U.S. geography code",
+       "Restaurant account count",
+       "Gross royalty billings (USD mm)",
+       "Credits (USD mm)",
+       "Net royalty billings (USD mm)",
+       "Share of period net royalty billings (%)"
+      ],
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=8"
+      }
+     },
+     {
+      "name": "Credits_Register",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Period",
+       "Billing entity",
+       "Credit register level",
+       "Posting cutoff date",
+       "Restaurant account count",
+       "Gross royalty billings before credits (USD mm)",
+       "Credits (USD mm)",
+       "Net royalty billings after credits (USD mm)"
+      ],
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=9"
+      }
+     },
+     {
+      "name": "Reconciliation_Checks",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Check item",
+       "Period",
+       "Ledger amount (USD mm/number)",
+       "Comparison amount (USD mm/number)",
+       "Difference (USD mm/number)",
+       "Result"
+      ],
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=10"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 23,
+      "columns": 4,
+      "headers": [
+       "Column name",
+       "Data type",
+       "Definition",
+       "Sheets using column"
+      ],
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 102
+    },
+    "formulas": [
+     {
+      "sheet": "Geography_Rollup",
+      "sheet_index": 8,
+      "cell": "H3",
+      "formula": "=8.4/704.2",
+      "status": "computed",
+      "result": "0.0119284",
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=8"
+      }
+     },
+     {
+      "sheet": "Geography_Rollup",
+      "sheet_index": 8,
+      "cell": "H4",
+      "formula": "=1.4/704.2",
+      "status": "computed",
+      "result": "0.00198807",
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=8"
+      }
+     },
+     {
+      "sheet": "Geography_Rollup",
+      "sheet_index": 8,
+      "cell": "H5",
+      "formula": "=16.2/704.2",
+      "status": "computed",
+      "result": "0.0230048",
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=8"
+      }
+     },
+     {
+      "sheet": "Geography_Rollup",
+      "sheet_index": 8,
+      "cell": "H6",
+      "formula": "=5.2/704.2",
+      "status": "computed",
+      "result": "0.00738427",
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=8"
+      }
+     },
+     {
+      "sheet": "Geography_Rollup",
+      "sheet_index": 8,
+      "cell": "H7",
+      "formula": "=71.4/704.2",
+      "status": "computed",
+      "result": "0.101392",
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=8"
+      }
+     },
+     {
+      "sheet": "Geography_Rollup",
+      "sheet_index": 8,
+      "cell": "H8",
+      "formula": "=14.3/704.2",
+      "status": "computed",
+      "result": "0.0203067",
+      "link": {
+       "doc_id": 32401,
+       "preview": "http://localhost:8765/view/32401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32401&idx=8"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 32439,
+    "file_name": "fy2021-u-s-royalty-billing-by-state.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Workbook_Info",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=0"
+      }
+     },
+     {
+      "name": "Rate_Table",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Rate Code",
+       "Billing Entity",
+       "Country",
+       "Fiscal Year",
+       "Effective Start Date",
+       "Effective End Date",
+       "Royalty Base",
+       "Standard U.S. Royalty Rate"
+      ],
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=1"
+      }
+     },
+     {
+      "name": "State_Month_Index",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "Fiscal Year",
+       "State",
+       "Month",
+       "Month Number",
+       "Month Name",
+       "Period Start Date",
+       "Period End Date",
+       "State-Month Key"
+      ],
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=2"
+      }
+     },
+     {
+      "name": "Restaurant_Master",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Restaurant ID",
+       "Franchisee Account",
+       "Billing Entity",
+       "Country",
+       "State",
+       "Active Start Date",
+       "Active End Date",
+       "Franchised Flag"
+      ],
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=3"
+      }
+     },
+     {
+      "name": "Billing_Detail",
+      "rows": 2,
+      "columns": 17,
+      "headers": [
+       "Fiscal Year",
+       "Billing Entity",
+       "State",
+       "Month",
+       "Franchisee Account",
+       "Restaurant ID",
+       "Invoice Number",
+       "Invoice Date"
+      ],
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=4"
+      }
+     },
+     {
+      "name": "State_Month_Summary",
+      "rows": 2,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "State",
+       "Month",
+       "Restaurant-Month Count",
+       "Net Franchise Sales",
+       "Gross Royalty Billed",
+       "Credits",
+       "Net Royalty Billed"
+      ],
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=5"
+      }
+     },
+     {
+      "name": "Monthly_US_Summary",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Fiscal Year",
+       "Month",
+       "Restaurant-Month Count",
+       "Net Franchise Sales",
+       "Gross Royalty Billed",
+       "Credits",
+       "Net Royalty Billed",
+       "Cash Applied"
+      ],
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=6"
+      }
+     },
+     {
+      "name": "Annual_State_Summary",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Fiscal Year",
+       "State",
+       "Restaurant-Month Count",
+       "Net Franchise Sales",
+       "Gross Royalty Billed",
+       "Credits",
+       "Net Royalty Billed",
+       "Cash Applied"
+      ],
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=7"
+      }
+     },
+     {
+      "name": "GL_Control",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Control Line",
+       "Billing Entity",
+       "Fiscal Year",
+       "Source Sheet",
+       "Source Measure",
+       "Mapped General-Ledger Account",
+       "Account Classification",
+       "Journal Direction"
+      ],
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "error": 4,
+     "unsupported": 14
+    },
+    "formulas": [
+     {
+      "sheet": "State_Month_Index",
+      "sheet_index": 2,
+      "cell": "A2",
+      "formula": "=LET(states,{\"AL\";\"AK\";\"AZ\";\"AR\";\"CA\";\"CO\";\"CT\";\"DC\";\"DE\";\"FL\";\"GA\";\"HI\";\"ID\";\"IL\";\"IN\";\"IA\";\"KS\";\"KY\";\"LA\";\"ME\";\"MD\";\"MA\";\"MI\";\"MN\";\"MS\";\"MO\";\"MT\";\"NE\";\"NV\";\"NH\";\"NJ\";\"NM\";\"NY\";\"NC\";\"ND\";\"OH\";\"OK\";\"O",
+      "status": "unsupported",
+      "result": "cannot read '{\"AL\";\"AK\";\"'",
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=2"
+      }
+     },
+     {
+      "sheet": "Restaurant_Master",
+      "sheet_index": 3,
+      "cell": "A2",
+      "formula": "=LET(states,{\"AL\";\"AK\";\"AZ\";\"AR\";\"CA\";\"CO\";\"CT\";\"DC\";\"DE\";\"FL\";\"GA\";\"HI\";\"ID\";\"IL\";\"IN\";\"IA\";\"KS\";\"KY\";\"LA\";\"ME\";\"MD\";\"MA\";\"MI\";\"MN\";\"MS\";\"MO\";\"MT\";\"NE\";\"NV\";\"NH\";\"NJ\";\"NM\";\"NY\";\"NC\";\"ND\";\"OH\";\"OK\";\"O",
+      "status": "unsupported",
+      "result": "cannot read '{\"AL\";\"AK\";\"'",
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=3"
+      }
+     },
+     {
+      "sheet": "Billing_Detail",
+      "sheet_index": 4,
+      "cell": "A2",
+      "formula": "=LET(master,Restaurant_Master!A2#,n,ROWS(master),MAKEARRAY(n*12,17,LAMBDA(r,c,LET(i,1+QUOTIENT(r-1,12),m,1+MOD(r-1,12),st,INDEX(master,i,5),acct,INDEX(master,i,2),rid,INDEX(master,i,1),d,DATE(2021,m,1",
+      "status": "unsupported",
+      "result": "cannot read '#,n,ROWS(mas'",
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=4"
+      }
+     },
+     {
+      "sheet": "State_Month_Summary",
+      "sheet_index": 5,
+      "cell": "A2",
+      "formula": "=LET(idx,State_Month_Index!A2#,bd,Billing_Detail!A2#,MAKEARRAY(ROWS(idx),12,LAMBDA(r,c,LET(st,INDEX(idx,r,2),mo,INDEX(idx,r,3),cnt,COUNTIFS(INDEX(bd,,3),st,INDEX(bd,,4),mo),sales,SUMIFS(INDEX(bd,,9),I",
+      "status": "unsupported",
+      "result": "cannot read '#,bd,Billing'",
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=5"
+      }
+     },
+     {
+      "sheet": "Monthly_US_Summary",
+      "sheet_index": 6,
+      "cell": "A2",
+      "formula": "=LET(s,State_Month_Summary!A2#,months,DATE(2021,SEQUENCE(12),1),MAKEARRAY(12,11,LAMBDA(r,c,LET(mo,INDEX(months,r),cnt,SUMIFS(INDEX(s,,4),INDEX(s,,3),mo),sales,SUMIFS(INDEX(s,,5),INDEX(s,,3),mo),gross,",
+      "status": "unsupported",
+      "result": "cannot read '#,months,DAT'",
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=6"
+      }
+     },
+     {
+      "sheet": "Annual_State_Summary",
+      "sheet_index": 7,
+      "cell": "A2",
+      "formula": "=LET(s,State_Month_Summary!A2#,states,UNIQUE(INDEX(s,,2)),total,SUM(INDEX(s,,8)),MAKEARRAY(ROWS(states),10,LAMBDA(r,c,LET(st,INDEX(states,r),cnt,SUMIFS(INDEX(s,,4),INDEX(s,,2),st),sales,SUMIFS(INDEX(s",
+      "status": "unsupported",
+      "result": "cannot read '#,states,UNI'",
+      "link": {
+       "doc_id": 32439,
+       "preview": "http://localhost:8765/view/32439",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32439&idx=7"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 32400,
+   "file_name": "2023-year-to-date-international-royalty-billing-by-country.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics/2023-year-to-date-international-royalty-billing-by-country.xlsx",
+   "preview": "http://localhost:8765/view/32400"
+  },
+  {
+   "doc_id": 32401,
+   "file_name": "9m-fy2022-9m-fy2023-u-s-royalty-billing-comparison.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics/9m-fy2022-9m-fy2023-u-s-royalty-billing-comparison.xlsx",
+   "preview": "http://localhost:8765/view/32401"
+  },
+  {
+   "doc_id": 32439,
+   "file_name": "fy2021-u-s-royalty-billing-by-state.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics/fy2021-u-s-royalty-billing-by-state.xlsx",
+   "preview": "http://localhost:8765/view/32439"
+  }
+ ],
+ "search_text": "royalty billing restaurant-pe-buyout 3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics 3 documents (3 xlsx) in “3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics” share the phrase “royalty billing”. They run from 2021 to 2023. Companies named in many of them: Franchise World Headquarters, LLC, Boardwalk Subs, Inc. 3 workbooks with 518 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2023-year-to-date-international-royalty-billing-by-country.x stands out for boardwalk, rest, country, licensing. control field text value date number workbook title year ledger Franchise World Headquarters, LLC Boardwalk Subs, Inc."
+}

@@ -1,0 +1,405 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/9-0-real-property-and-facilities-9-1-property-schedule-owned-sites-and-occupancy/occupancy",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "9.0 Real Property and Facilities/9.1 Property Schedule Owned Sites and Occupancy",
+ "cluster_phrase": "occupancy",
+ "cluster_slug": "occupancy",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "pptx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 pptx, 1 xlsx) in “9.0 Real Property and Facilities/9.1 Property Schedule Owned Sites and Occupancy” share the phrase “occupancy”. Companies named in many of them: Kestrel Sulawan Pte. Ltd. They contain 1 dollar amounts, from $1.7M to $1.7M, and 0 percentages. 1 workbooks with 20 formulas (5 agree with the number beside them, 0 differ). They differ in their subject matter: for example marina-bay-financial-centre-singapore-office-floor-maps-and- stands out for support, seats, planned, visitor.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "marina",
+   "financial",
+   "centre",
+   "singapore",
+   "office",
+   "floor",
+   "april",
+   "kestrel",
+   "sulawan",
+   "premises"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Sulawan Pte. Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 4103,
+   "largest": 30589
+  },
+  "per_document": [
+   {
+    "doc_id": 22859,
+    "file_name": "marina-bay-financial-centre-singapore-office-floor-maps-and-occupancy-.pptx",
+    "date": null,
+    "distinct_terms": [
+     "support",
+     "seats",
+     "planned",
+     "visitor",
+     "shared",
+     "seating",
+     "scheduling",
+     "rooms"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$1,700,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 22861,
+    "file_name": "supplemental-occupancy-abstracts-temporary-space-and-serviced-offices-.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "temporary",
+     "suite",
+     "text",
+     "zuidas",
+     "monthly",
+     "serviced",
+     "holdover",
+     "poydras"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Petroleum Corporation",
+      "Kestrel E&P Operating LLC",
+      "Poydras Centre Owner LLC"
+     ],
+     "sheets": [
+      "Cover & Scope",
+      "Current Property Schedule Cross",
+      "Temporary Space Abstracts",
+      "Serviced Office Licenses"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$1,700,000",
+    "context": "Annual base rent reference: SG$1,700,000",
+    "link": {
+     "doc_id": 22859,
+     "preview": "http://localhost:8765/view/22859?q=%221700000%22",
+     "line": 90
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$1.7M",
+   "$1.7M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 20,
+  "formula_status": {
+   "computed": 8,
+   "ok": 5,
+   "text": 2,
+   "unsupported": 5
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 19790,
+    "refs": 1,
+    "link": {
+     "doc_id": 19790,
+     "preview": "http://localhost:8765/view/19790"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 22861,
+    "file_name": "supplemental-occupancy-abstracts-temporary-space-and-serviced-offices-.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Cover & Scope",
+      "rows": 10,
+      "columns": 4,
+      "headers": [
+       "Control Item",
+       "Value",
+       "Effective Date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 22861,
+       "preview": "http://localhost:8765/view/22861",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22861&idx=0"
+      }
+     },
+     {
+      "name": "Current Property Schedule Cross",
+      "rows": 11,
+      "columns": 12,
+      "headers": [
+       "Cross-Reference Row",
+       "Source Schedule Date",
+       "Ordinary-Course Schedule Name",
+       "Property / Item",
+       "Property Type on March 31 Schedule",
+       "Schedule Listing Status",
+       "Facility ID / Reference",
+       "Tenant / Affiliate"
+      ],
+      "link": {
+       "doc_id": 22861,
+       "preview": "http://localhost:8765/view/22861",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22861&idx=1"
+      }
+     },
+     {
+      "name": "Temporary Space Abstracts",
+      "rows": 13,
+      "columns": 25,
+      "headers": [
+       "Temporary Abstract Row",
+       "Row Type",
+       "Agreement Title",
+       "Effective Date",
+       "Facility / Related Premises Reference",
+       "Landlord / Licensor",
+       "Tenant / Licensee",
+       "Temporary Premises"
+      ],
+      "link": {
+       "doc_id": 22861,
+       "preview": "http://localhost:8765/view/22861",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22861&idx=2"
+      }
+     },
+     {
+      "name": "Serviced Office Licenses",
+      "rows": 9,
+      "columns": 21,
+      "headers": [
+       "License Abstract Row",
+       "Row Type",
+       "Agreement Title",
+       "Effective Date",
+       "Licensee / Client",
+       "Provider",
+       "Workspace / Service Address",
+       "Dutch KvK Number"
+      ],
+      "link": {
+       "doc_id": 22861,
+       "preview": "http://localhost:8765/view/22861",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22861&idx=3"
+      }
+     },
+     {
+      "name": "Supplemental Economics Summary",
+      "rows": 19,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Value / Formula",
+       "Currency / Unit",
+       "Rows Included",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 22861,
+       "preview": "http://localhost:8765/view/22861",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22861&idx=4"
+      }
+     },
+     {
+      "name": "Source Cross-Reference",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Source Row",
+       "Workbook Tab",
+       "Related Row(s)",
+       "Source Document / Schedule",
+       "Source Date",
+       "Source Field / Section",
+       "Value Carried to Workbook",
+       "Workbook Field(s) Updated"
+      ],
+      "link": {
+       "doc_id": 22861,
+       "preview": "http://localhost:8765/view/22861",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22861&idx=5"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies To",
+       "Definition / Calculation"
+      ],
+      "link": {
+       "doc_id": 22861,
+       "preview": "http://localhost:8765/view/22861",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22861&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 8,
+     "ok": 5,
+     "text": 2,
+     "unsupported": 5
+    },
+    "formulas": [
+     {
+      "sheet": "Temporary Space Abstracts",
+      "sheet_index": 2,
+      "cell": "V5",
+      "formula": "=86450*200%",
+      "status": "ok",
+      "result": "172900 (172,900)",
+      "link": {
+       "doc_id": 22861,
+       "preview": "http://localhost:8765/view/22861",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22861&idx=2"
+      }
+     },
+     {
+      "sheet": "Temporary Space Abstracts",
+      "sheet_index": 2,
+      "cell": "V6",
+      "formula": "=86450*200%",
+      "status": "ok",
+      "result": "172900 (172,900)",
+      "link": {
+       "doc_id": 22861,
+       "preview": "http://localhost:8765/view/22861",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22861&idx=2"
+      }
+     },
+     {
+      "sheet": "Temporary Space Abstracts",
+      "sheet_index": 2,
+      "cell": "V7",
+      "formula": "=86450*200%",
+      "status": "ok",
+      "result": "172900 (172,900)",
+      "link": {
+       "doc_id": 22861,
+       "preview": "http://localhost:8765/view/22861",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22861&idx=2"
+      }
+     },
+     {
+      "sheet": "Temporary Space Abstracts",
+      "sheet_index": 2,
+      "cell": "V8",
+      "formula": "=86450*200%",
+      "status": "ok",
+      "result": "172900 (172,900)",
+      "link": {
+       "doc_id": 22861,
+       "preview": "http://localhost:8765/view/22861",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22861&idx=2"
+      }
+     },
+     {
+      "sheet": "Temporary Space Abstracts",
+      "sheet_index": 2,
+      "cell": "V9",
+      "formula": "=86450*200%",
+      "status": "ok",
+      "result": "172900 (172,900)",
+      "link": {
+       "doc_id": 22861,
+       "preview": "http://localhost:8765/view/22861",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22861&idx=2"
+      }
+     },
+     {
+      "sheet": "Temporary Space Abstracts",
+      "sheet_index": 2,
+      "cell": "V3",
+      "formula": "=[@[Monthly Charge Amount]]*200%",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 22861,
+       "preview": "http://localhost:8765/view/22861",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22861&idx=2"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 22859,
+   "file_name": "marina-bay-financial-centre-singapore-office-floor-maps-and-occupancy-.pptx",
+   "type": "pptx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/9.0 Real Property and Facilities/9.1 Property Schedule Owned Sites and Occupancy/marina-bay-financial-centre-singapore-office-floor-maps-and-occupancy-.pptx",
+   "preview": "http://localhost:8765/view/22859"
+  },
+  {
+   "doc_id": 22861,
+   "file_name": "supplemental-occupancy-abstracts-temporary-space-and-serviced-offices-.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/9.0 Real Property and Facilities/9.1 Property Schedule Owned Sites and Occupancy/supplemental-occupancy-abstracts-temporary-space-and-serviced-offices-.xlsx",
+   "preview": "http://localhost:8765/view/22861"
+  }
+ ],
+ "search_text": "occupancy oil-gas-horizontal-merger 9.0 Real Property and Facilities/9.1 Property Schedule Owned Sites and Occupancy 2 documents (1 pptx, 1 xlsx) in “9.0 Real Property and Facilities/9.1 Property Schedule Owned Sites and Occupancy” share the phrase “occupancy”. Companies named in many of them: Kestrel Sulawan Pte. Ltd. They contain 1 dollar amounts, from $1.7M to $1.7M, and 0 percentages. 1 workbooks with 20 formulas (5 agree with the number beside them, 0 differ). They differ in their subject matter: for example marina-bay-financial-centre-singapore-office-floor-maps-and- stands out for support, seats, planned, visitor. marina financial centre singapore office floor april kestrel sulawan premises Kestrel Sulawan Pte. Ltd."
+}

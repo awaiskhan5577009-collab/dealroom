@@ -1,0 +1,480 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/3-0-financial-statements-and-performance-3-3-revenue-backlog-and-program-account/trentwood-renton-sales-by-destination",
+ "deal": "aerospace-vertical-integration",
+ "folder": "3.0 Financial Statements and Performance/3.3 Revenue Backlog and Program Accounting",
+ "cluster_phrase": "trentwood renton sales by destination",
+ "cluster_slug": "trentwood-renton-sales-by-destination",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Statements and Performance/3.3 Revenue Backlog and Program Accounting” share the phrase “trentwood renton sales by destination”. Companies named in many of them: Trentwood Aerospace Corporation, Prairie Aerostructures Operating LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example trentwood-renton-sales-by-destination-revenue-schedule-fy202 stands out for delivery, block, billings, posting.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "title",
+   "effective",
+   "date",
+   "folder",
+   "financial"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Trentwood Aerospace Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Prairie Aerostructures Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Ship-To Destination",
+    "workbooks": 2
+   },
+   {
+    "name": "Ship-To Address",
+    "workbooks": 2
+   },
+   {
+    "name": "Program",
+    "workbooks": 2
+   },
+   {
+    "name": "Customer",
+    "workbooks": 2
+   },
+   {
+    "name": "Contract Reference",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 39711,
+   "largest": 62503
+  },
+  "per_document": [
+   {
+    "doc_id": 1460,
+    "file_name": "trentwood-renton-sales-by-destination-journal-fy2023-and-h1-2024.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "washington",
+     "recognized",
+     "numeric",
+     "seller",
+     "journal",
+     "booking"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Control",
+      "Sales-by-Destination",
+      "Monthly Receipts",
+      "Recognized Invoice Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 1461,
+    "file_name": "trentwood-renton-sales-by-destination-revenue-schedule-fy2023-and-h1-2.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "delivery",
+     "block",
+     "billings",
+     "posting",
+     "rows",
+     "amount",
+     "subtotal",
+     "rollup"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Revenue Schedule",
+      "Period Rollup",
+      "Receipts Detail",
+      "Rework Billings"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 1460,
+    "file_name": "trentwood-renton-sales-by-destination-journal-fy2023-and-h1-2024.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "Workbook Field",
+       "Workbook Value"
+      ],
+      "link": {
+       "doc_id": 1460,
+       "preview": "http://localhost:8765/view/1460",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1460&idx=0"
+      }
+     },
+     {
+      "name": "Sales-by-Destination",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "Fiscal Period",
+       "Period Start",
+       "Period End",
+       "Seller",
+       "Customer",
+       "Ship-To Destination",
+       "Ship-To Address",
+       "Program"
+      ],
+      "link": {
+       "doc_id": 1460,
+       "preview": "http://localhost:8765/view/1460",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1460&idx=1"
+      }
+     },
+     {
+      "name": "Monthly Receipts",
+      "rows": 37,
+      "columns": 11,
+      "headers": [
+       "Month End",
+       "Fiscal Period",
+       "Seller",
+       "Customer",
+       "Ship-To Address",
+       "Ship-To Destination",
+       "Program",
+       "Receipt Category"
+      ],
+      "link": {
+       "doc_id": 1460,
+       "preview": "http://localhost:8765/view/1460",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1460&idx=2"
+      }
+     },
+     {
+      "name": "Recognized Invoice Detail",
+      "rows": 73,
+      "columns": 16,
+      "headers": [
+       "Journal Line ID",
+       "Invoice Date",
+       "Recognition Date",
+       "Fiscal Period",
+       "Month End",
+       "Seller",
+       "Customer",
+       "Ship-To Address"
+      ],
+      "link": {
+       "doc_id": 1460,
+       "preview": "http://localhost:8765/view/1460",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1460&idx=3"
+      }
+     },
+     {
+      "name": "Customer Ship-To Master",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "Seller Legal Name",
+       "Seller Role",
+       "Customer Legal Name",
+       "Customer Role",
+       "Ship-To Destination",
+       "Ship-To Address",
+       "Program",
+       "Receipt Category"
+      ],
+      "link": {
+       "doc_id": 1460,
+       "preview": "http://localhost:8765/view/1460",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1460&idx=4"
+      }
+     },
+     {
+      "name": "Receipt Category Map",
+      "rows": 3,
+      "columns": 7,
+      "headers": [
+       "Receipt Category",
+       "Program",
+       "Seller",
+       "Customer",
+       "Contract Reference",
+       "Billing Description",
+       "Recognized Receipts Source Tab"
+      ],
+      "link": {
+       "doc_id": 1460,
+       "preview": "http://localhost:8765/view/1460",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1460&idx=5"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Fiscal Period",
+       "Shipset Receipts ($M numeric)",
+       "Renton Rework Charges Billed Under SBA-M9 ($M numeric)",
+       "Total Recognized Receipts ($M numeric)",
+       "Sales-by-Destination Total ($M numeric)",
+       "Difference ($M numeric)",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 1460,
+       "preview": "http://localhost:8765/view/1460",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1460&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 1461,
+    "file_name": "trentwood-renton-sales-by-destination-revenue-schedule-fy2023-and-h1-2.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Revenue Schedule",
+      "rows": 20,
+      "columns": 18,
+      "headers": [
+       "Row Type",
+       "Customer",
+       "Supplier / Revenue Reporting Entity",
+       "Program",
+       "Contract ID",
+       "Contract Reference",
+       "Ship-to Destination",
+       "Ship-to Address"
+      ],
+      "link": {
+       "doc_id": 1461,
+       "preview": "http://localhost:8765/view/1461",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1461&idx=0"
+      }
+     },
+     {
+      "name": "Period Rollup",
+      "rows": 44,
+      "columns": 16,
+      "headers": [
+       "Rollup Type",
+       "Customer",
+       "Supplier / Revenue Reporting Entity",
+       "Program",
+       "Contract ID",
+       "Ship-to Destination",
+       "Ship-to Address",
+       "Revenue Type"
+      ],
+      "link": {
+       "doc_id": 1461,
+       "preview": "http://localhost:8765/view/1461",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1461&idx=1"
+      }
+     },
+     {
+      "name": "Receipts Detail",
+      "rows": 21,
+      "columns": 19,
+      "headers": [
+       "Receipt Row ID",
+       "Customer",
+       "Supplier / Revenue Reporting Entity",
+       "Program",
+       "Contract ID",
+       "Contract Section Reference",
+       "Revenue Type",
+       "Ship-to Destination"
+      ],
+      "link": {
+       "doc_id": 1461,
+       "preview": "http://localhost:8765/view/1461",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1461&idx=2"
+      }
+     },
+     {
+      "name": "Rework Billings",
+      "rows": 21,
+      "columns": 19,
+      "headers": [
+       "Billing Row ID",
+       "Customer",
+       "Supplier / Revenue Reporting Entity",
+       "Program",
+       "Contract ID",
+       "Contract Section Reference",
+       "Revenue Type",
+       "Ship-to Destination"
+      ],
+      "link": {
+       "doc_id": 1461,
+       "preview": "http://localhost:8765/view/1461",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1461&idx=3"
+      }
+     },
+     {
+      "name": "Destination Matrix",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "Customer",
+       "Supplier / Revenue Reporting Entity",
+       "Program",
+       "Contract ID",
+       "Ship-to Destination",
+       "Ship-to Address",
+       "Destination Role",
+       "Revenue Type"
+      ],
+      "link": {
+       "doc_id": 1461,
+       "preview": "http://localhost:8765/view/1461",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1461&idx=4"
+      }
+     },
+     {
+      "name": "Contract Reference & Controls",
+      "rows": 28,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Workbook Location",
+       "Contract / Source Reference"
+      ],
+      "link": {
+       "doc_id": 1461,
+       "preview": "http://localhost:8765/view/1461",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1461&idx=5"
+      }
+     },
+     {
+      "name": "Tie-Out Summary",
+      "rows": 8,
+      "columns": 14,
+      "headers": [
+       "Tie-Out Item",
+       "Customer",
+       "Supplier / Revenue Reporting Entity",
+       "Program",
+       "Ship-to Destination",
+       "Ship-to Address",
+       "Revenue Type",
+       "Period Start Date"
+      ],
+      "link": {
+       "doc_id": 1461,
+       "preview": "http://localhost:8765/view/1461",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1461&idx=6"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 61,
+      "columns": 5,
+      "headers": [
+       "Sheet",
+       "Column",
+       "Data Type",
+       "Allowed / Expected Values",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 1461,
+       "preview": "http://localhost:8765/view/1461",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1461&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 1460,
+   "file_name": "trentwood-renton-sales-by-destination-journal-fy2023-and-h1-2024.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/3.0 Financial Statements and Performance/3.3 Revenue Backlog and Program Accounting/trentwood-renton-sales-by-destination-journal-fy2023-and-h1-2024.xlsx",
+   "preview": "http://localhost:8765/view/1460"
+  },
+  {
+   "doc_id": 1461,
+   "file_name": "trentwood-renton-sales-by-destination-revenue-schedule-fy2023-and-h1-2.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/3.0 Financial Statements and Performance/3.3 Revenue Backlog and Program Accounting/trentwood-renton-sales-by-destination-revenue-schedule-fy2023-and-h1-2.xlsx",
+   "preview": "http://localhost:8765/view/1461"
+  }
+ ],
+ "search_text": "trentwood renton sales by destination aerospace-vertical-integration 3.0 Financial Statements and Performance/3.3 Revenue Backlog and Program Accounting 2 documents (2 xlsx) in “3.0 Financial Statements and Performance/3.3 Revenue Backlog and Program Accounting” share the phrase “trentwood renton sales by destination”. Companies named in many of them: Trentwood Aerospace Corporation, Prairie Aerostructures Operating LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example trentwood-renton-sales-by-destination-revenue-schedule-fy202 stands out for delivery, block, billings, posting. workbook control field text value title effective date folder financial Trentwood Aerospace Corporation Prairie Aerostructures Operating LLC"
+}

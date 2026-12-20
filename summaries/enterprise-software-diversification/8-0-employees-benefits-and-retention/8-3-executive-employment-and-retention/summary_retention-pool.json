@@ -1,0 +1,494 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/8-0-employees-benefits-and-retention-8-3-executive-employment-and-retention/retention-pool",
+ "deal": "enterprise-software-diversification",
+ "folder": "8.0 Employees Benefits and Retention/8.3 Executive Employment and Retention",
+ "cluster_phrase": "retention pool",
+ "cluster_slug": "retention-pool",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “8.0 Employees Benefits and Retention/8.3 Executive Employment and Retention” share the phrase “retention pool”. They run from 2022 to 2023-05-31. Companies named in many of them: Novavault Systems, Inc., Aurelion Semiconductor Holdings, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example retention-pool-approval-summary-cash-and-equity-mix-may-2022 stands out for plan, incentive, engineering, engineers.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "approval",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "title",
+   "summary",
+   "cash",
+   "equity"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Aurelion Semiconductor Holdings, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2023-05-31"
+  ],
+  "size_chars": {
+   "smallest": 26584,
+   "largest": 105631
+  },
+  "per_document": [
+   {
+    "doc_id": 9635,
+    "file_name": "retention-pool-approval-summary-cash-and-equity-mix-may-2022.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "plan",
+     "incentive",
+     "engineering",
+     "engineers",
+     "leadership",
+     "sales",
+     "exec",
+     "success"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Approval Context",
+      "Pool Summary",
+      "Recipient Populations",
+      "Recipient Detail Template"
+     ]
+    }
+   },
+   {
+    "doc_id": 9636,
+    "file_name": "retention-pool-funding-status-update-may-31-2023.xlsx",
+    "date": "2023-05-31",
+    "distinct_terms": [
+     "status",
+     "installment",
+     "funding",
+     "unpaid",
+     "through",
+     "ledger",
+     "source",
+     "engineer"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault India Technology Pvt. Ltd.",
+      "Novavault Ireland Ltd.",
+      "Novavault Federal Systems, Inc."
+     ],
+     "sheets": [
+      "Workbook Control",
+      "Funding Dashboard",
+      "Program Authority",
+      "Population Funding Status"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 6607,
+    "refs": 8,
+    "link": {
+     "doc_id": 6607,
+     "preview": "http://localhost:8765/view/6607"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 9635,
+    "file_name": "retention-pool-approval-summary-cash-and-equity-mix-may-2022.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "Cover & Approval Context",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Use in Exhibit"
+      ],
+      "link": {
+       "doc_id": 9635,
+       "preview": "http://localhost:8765/view/9635",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9635&idx=0"
+      }
+     },
+     {
+      "name": "Pool Summary",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Component",
+       "Instrument / Form",
+       "Approved Amount USD",
+       "Units / Shares",
+       "Percent of Total Pool",
+       "Sponsor / Issuer",
+       "Plan / Authority",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 9635,
+       "preview": "http://localhost:8765/view/9635",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9635&idx=1"
+      }
+     },
+     {
+      "name": "Recipient Populations",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Population",
+       "Recipient Count",
+       "Program Component Eligibility",
+       "Functional Group",
+       "Sponsor / Employer",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 9635,
+       "preview": "http://localhost:8765/view/9635",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9635&idx=2"
+      }
+     },
+     {
+      "name": "Recipient Detail Template",
+      "rows": 402,
+      "columns": 15,
+      "headers": [
+       "Recipient ID",
+       "Population Category",
+       "Functional Area",
+       "Cash Award USD",
+       "Tranche 1 Percent",
+       "Tranche 1 Cash Amount USD",
+       "Tranche 1 Payment Trigger",
+       "Tranche 2 Percent"
+      ],
+      "link": {
+       "doc_id": 9635,
+       "preview": "http://localhost:8765/view/9635",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9635&idx=3"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 9636,
+    "file_name": "retention-pool-funding-status-update-may-31-2023.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Role or Use"
+      ],
+      "link": {
+       "doc_id": 9636,
+       "preview": "http://localhost:8765/view/9636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9636&idx=0"
+      }
+     },
+     {
+      "name": "Funding Dashboard",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Line ID",
+       "Funding Status Metric",
+       "Amount or Rate",
+       "Currency or Unit",
+       "Formula / Basis",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 9636,
+       "preview": "http://localhost:8765/view/9636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9636&idx=1"
+      }
+     },
+     {
+      "name": "Program Authority",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Term ID",
+       "Program Term",
+       "Value",
+       "Currency or Unit",
+       "Source / Reference",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 9636,
+       "preview": "http://localhost:8765/view/9636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9636&idx=2"
+      }
+     },
+     {
+      "name": "Population Funding Status",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Population Code",
+       "Retention Population",
+       "Participant Count",
+       "Approved Cash Award Pool USD",
+       "First-Tranche Rate",
+       "Cash Retention Paid Through 2023-05-31 USD",
+       "Remaining Unpaid Cash Retention Installment USD",
+       "Employer Payroll-Tax Rate"
+      ],
+      "link": {
+       "doc_id": 9636,
+       "preview": "http://localhost:8765/view/9636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9636&idx=3"
+      }
+     },
+     {
+      "name": "Employer Funding Status",
+      "rows": 9,
+      "columns": 11,
+      "headers": [
+       "Legal Employer",
+       "Employer Role",
+       "Population Code",
+       "Retention Population",
+       "Approved Cash Award Pool USD",
+       "Cash Retention Paid Through 2023-05-31 USD",
+       "Remaining Unpaid Cash Retention Installment USD",
+       "Employer Payroll-Tax Rate"
+      ],
+      "link": {
+       "doc_id": 9636,
+       "preview": "http://localhost:8765/view/9636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9636&idx=4"
+      }
+     },
+     {
+      "name": "Unpaid Installment",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Line ID",
+       "Population Code",
+       "Retention Population",
+       "Approved Cash Award Pool USD",
+       "Cash Paid Through 2023-05-31 USD",
+       "Unpaid Cash Retention Installment USD",
+       "Employer Payroll-Tax Rate",
+       "Estimated Employer Payroll Taxes on Unpaid Installment USD"
+      ],
+      "link": {
+       "doc_id": 9636,
+       "preview": "http://localhost:8765/view/9636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9636&idx=5"
+      }
+     },
+     {
+      "name": "Payment Timing",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Tranche ID",
+       "Tranche Description",
+       "Tranche Percentage",
+       "Applicable Population",
+       "Cash Amount USD",
+       "Payment Timing / Trigger",
+       "Status as of 2023-05-31",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 9636,
+       "preview": "http://localhost:8765/view/9636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9636&idx=6"
+      }
+     },
+     {
+      "name": "Payment Status by Date",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Payment Date",
+       "Payment Batch Range",
+       "Population Code",
+       "Retention Population",
+       "Legal Employers Included",
+       "Gross Cash Retention Paid USD",
+       "Currency",
+       "Payment Status"
+      ],
+      "link": {
+       "doc_id": 9636,
+       "preview": "http://localhost:8765/view/9636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9636&idx=7"
+      }
+     },
+     {
+      "name": "Approval Reconciliation",
+      "rows": 12,
+      "columns": 8,
+      "headers": [
+       "Reconciliation Line",
+       "May 26 2022 Approval Summary Value",
+       "May 31 2023 Funding Status Value",
+       "Difference",
+       "Currency or Unit",
+       "Approval Source",
+       "Funding Status Source",
+       "Reconciliation Formula"
+      ],
+      "link": {
+       "doc_id": 9636,
+       "preview": "http://localhost:8765/view/9636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9636&idx=8"
+      }
+     },
+     {
+      "name": "Source Ledger Tie-Out",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "Source Document",
+       "Effective Date",
+       "Parties / Entities",
+       "Population or Term",
+       "Source Value USD or Rate",
+       "Funding Status Workbook Value USD or Rate",
+       "Difference",
+       "Workbook Sheet"
+      ],
+      "link": {
+       "doc_id": 9636,
+       "preview": "http://localhost:8765/view/9636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9636&idx=9"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 12,
+      "columns": 7,
+      "headers": [
+       "Control ID",
+       "Control Item",
+       "Expected Value",
+       "Calculated Value",
+       "Difference",
+       "Formula / Calculation",
+       "Control Date"
+      ],
+      "link": {
+       "doc_id": 9636,
+       "preview": "http://localhost:8765/view/9636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9636&idx=10"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 21,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Definition",
+       "Used On Sheets",
+       "Allowed Values or Rule"
+      ],
+      "link": {
+       "doc_id": 9636,
+       "preview": "http://localhost:8765/view/9636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9636&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 9635,
+   "file_name": "retention-pool-approval-summary-cash-and-equity-mix-may-2022.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/8.0 Employees Benefits and Retention/8.3 Executive Employment and Retention/retention-pool-approval-summary-cash-and-equity-mix-may-2022.xlsx",
+   "preview": "http://localhost:8765/view/9635"
+  },
+  {
+   "doc_id": 9636,
+   "file_name": "retention-pool-funding-status-update-may-31-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023-05-31",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/8.0 Employees Benefits and Retention/8.3 Executive Employment and Retention/retention-pool-funding-status-update-may-31-2023.xlsx",
+   "preview": "http://localhost:8765/view/9636"
+  }
+ ],
+ "search_text": "retention pool enterprise-software-diversification 8.0 Employees Benefits and Retention/8.3 Executive Employment and Retention 2 documents (2 xlsx) in “8.0 Employees Benefits and Retention/8.3 Executive Employment and Retention” share the phrase “retention pool”. They run from 2022 to 2023-05-31. Companies named in many of them: Novavault Systems, Inc., Aurelion Semiconductor Holdings, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example retention-pool-approval-summary-cash-and-equity-mix-may-2022 stands out for plan, incentive, engineering, engineers. approval field text value date number title summary cash equity Novavault Systems, Inc. Aurelion Semiconductor Holdings, Inc."
+}

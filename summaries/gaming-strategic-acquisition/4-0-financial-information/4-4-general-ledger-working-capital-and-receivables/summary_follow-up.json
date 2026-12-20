@@ -1,0 +1,291 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/4-0-financial-information-4-4-general-ledger-working-capital-and-receivables/follow-up",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "4.0 Financial Information/4.4 General Ledger Working Capital and Receivables",
+ "cluster_phrase": "follow up",
+ "cluster_slug": "follow-up",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “4.0 Financial Information/4.4 General Ledger Working Capital and Receivables” share the phrase “follow up”. Companies named in many of them: Palisade Interactive, Inc. Common headings: Content-Transfer-Encoding: base64. They contain 19 dollar amounts, from $1.2M to $77.3M, and 0 percentages. They differ in their subject matter: for example aged-platform-receivables-follow-up-yamato-photon-grid-ubite stands out for yamato, ubitex, june, receivables.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "message",
+   "palisadeinteractive",
+   "reply",
+   "references",
+   "mime",
+   "version",
+   "content",
+   "type",
+   "multipart"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [
+   {
+    "heading": "Content-Transfer-Encoding: base64",
+    "documents": 2,
+    "link": {
+     "doc_id": 12121,
+     "preview": "http://localhost:8765/view/12121?q=%22Content-Transfer-Encoding+base64%22",
+     "line": 59
+    }
+   }
+  ],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 5827,
+   "largest": 7275
+  },
+  "per_document": [
+   {
+    "doc_id": 12121,
+    "file_name": "aged-platform-receivables-follow-up-yamato-photon-grid-ubitex.eml",
+    "date": null,
+    "distinct_terms": [
+     "yamato",
+     "ubitex",
+     "june",
+     "receivables",
+     "photon",
+     "grid",
+     "platform",
+     "status"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Yolanda / Colin —",
+      "$47.5M + $18.2M + $11.6M = $77.3M.",
+      "Yamato — May 11, 2023 email re YAM-2023-041",
+      "Photon Grid — June 2, 2023 letter re PHG-2023-022"
+     ],
+     "numbers": [
+      "$47.5M",
+      "$0.0M",
+      "$18.2M",
+      "$0.0M"
+     ],
+     "companies": [
+      "Yamato Interactive Corporation",
+      "Photon Grid Play, Inc.",
+      "Ubitex Cloud Ltd."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 12123,
+    "file_name": "atlas-payment-services-chargeback-reserve-release-follow-up.eml",
+    "date": null,
+    "distinct_terms": [
+     "reserve",
+     "atlas",
+     "chargeback",
+     "release",
+     "store",
+     "account",
+     "support",
+     "request"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$4.75M",
+      "$1.25M",
+      "$1.25M",
+      "$1.25M"
+     ],
+     "companies": [
+      "Atlas Payment Services Ltd."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 19,
+   "quantity": 3
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$77.3M",
+    "context": "The three open Yamato, Photon Grid and Ubitex items total $77.3M.",
+    "link": {
+     "doc_id": 12121,
+     "preview": "http://localhost:8765/view/12121?q=%2277.3M%22",
+     "line": 19
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$77.3M",
+    "context": "$47.5M + $18.2M + $11.6M = $77.3M.",
+    "link": {
+     "doc_id": 12121,
+     "preview": "http://localhost:8765/view/12121?q=%2277.3M%22",
+     "line": 20
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$47.5M",
+    "context": "Yamato Interactive Corporation | platform partner | YAM-2023-041 | $47.5M | 126 days | $0.0M | Yamato May 11, 2023 email | Item remains open and held by Yamato per its written position: “Yamato is withholding payment of ",
+    "link": {
+     "doc_id": 12121,
+     "preview": "http://localhost:8765/view/12121?q=%2247.5M%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$47.5M",
+    "context": "$47.5M + $18.2M + $11.6M = $77.3M.",
+    "link": {
+     "doc_id": 12121,
+     "preview": "http://localhost:8765/view/12121?q=%2247.5M%22",
+     "line": 20
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$18.2M",
+    "context": "Photon Grid Play, Inc. | cloud-gaming partner | PHG-2023-022 | $18.2M | 98 days | $0.0M | Photon Grid June 2, 2023 letter | Item remains open and disputed by Photon Grid per that letter: “Photon Grid disputes invoice PHG",
+    "link": {
+     "doc_id": 12121,
+     "preview": "http://localhost:8765/view/12121?q=%2218.2M%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$18.2M",
+    "context": "$47.5M + $18.2M + $11.6M = $77.3M.",
+    "link": {
+     "doc_id": 12121,
+     "preview": "http://localhost:8765/view/12121?q=%2218.2M%22",
+     "line": 20
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$11.6M",
+    "context": "Ubitex Cloud Ltd. | cloud-gaming partner | UBT-2023-017 | $11.6M | 112 days | $0.0M | Ubitex June 19, 2023 email | Item remains open and held by Ubitex pending tax documentation / withholding position: “Ubitex will hold ",
+    "link": {
+     "doc_id": 12121,
+     "preview": "http://localhost:8765/view/12121?q=%2211.6M%22",
+     "line": 18
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$11.6M",
+    "context": "$47.5M + $18.2M + $11.6M = $77.3M.",
+    "link": {
+     "doc_id": 12121,
+     "preview": "http://localhost:8765/view/12121?q=%2211.6M%22",
+     "line": 20
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.75M",
+    "context": "As reflected below, Palisade requested release of $4.75M. We understand Atlas’s proposed position is to retain $1.25M as a continuing chargeback reserve.",
+    "link": {
+     "doc_id": 12123,
+     "preview": "http://localhost:8765/view/12123?q=%224.75M%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.75M",
+    "context": "> Atlas has reviewed Palisade’s request to release $4.75M in chargeback reserves held in connection with Palisade Account Store transactions. Based on our current review, Atlas’s proposal is to maintain a continuing rese",
+    "link": {
+     "doc_id": 12123,
+     "preview": "http://localhost:8765/view/12123?q=%224.75M%22",
+     "line": 32
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.75M",
+    "context": ">> In connection with the Q2 2023 close, Palisade requests release of $4.75M in chargeback reserves held by Atlas Payment Services Ltd. for Palisade Account Store transactions.",
+    "link": {
+     "doc_id": 12123,
+     "preview": "http://localhost:8765/view/12123?q=%224.75M%22",
+     "line": 50
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.75M",
+    "context": "Content-Description: Copy of Palisade’s July 10, 2023 request to Atlas Payment Services Ltd. for release of $4.75M in chargeback reserves.",
+    "link": {
+     "doc_id": 12123,
+     "preview": "http://localhost:8765/view/12123?q=%224.75M%22",
+     "line": 84
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$1.2M",
+   "$77.3M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 12121,
+   "file_name": "aged-platform-receivables-follow-up-yamato-photon-grid-ubitex.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/aged-platform-receivables-follow-up-yamato-photon-grid-ubitex.eml",
+   "preview": "http://localhost:8765/view/12121"
+  },
+  {
+   "doc_id": 12123,
+   "file_name": "atlas-payment-services-chargeback-reserve-release-follow-up.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/atlas-payment-services-chargeback-reserve-release-follow-up.eml",
+   "preview": "http://localhost:8765/view/12123"
+  }
+ ],
+ "search_text": "follow up gaming-strategic-acquisition 4.0 Financial Information/4.4 General Ledger Working Capital and Receivables 2 documents (2 eml) in “4.0 Financial Information/4.4 General Ledger Working Capital and Receivables” share the phrase “follow up”. Companies named in many of them: Palisade Interactive, Inc. Common headings: Content-Transfer-Encoding: base64. They contain 19 dollar amounts, from $1.2M to $77.3M, and 0 percentages. They differ in their subject matter: for example aged-platform-receivables-follow-up-yamato-photon-grid-ubite stands out for yamato, ubitex, june, receivables. subject message palisadeinteractive reply references mime version content type multipart Palisade Interactive, Inc. Content-Transfer-Encoding: base64"
+}

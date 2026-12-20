@@ -1,0 +1,1120 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/5-0-product-technology-and-intellectual-property-5-4-product-architecture-releas/access",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment",
+ "cluster_phrase": "access",
+ "cluster_slug": "access",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "xlsx": 2,
+  "docx": 1
+ },
+ "summary": {
+  "text": "3 documents (2 xlsx, 1 docx) in “5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment” share the phrase “access”. They run from 2024 to 2025. Companies named in many of them: Sentinel Cloud Security, Inc. 27 tables in 1 document. Sheets they share: Validation Plan, Approvals. 2 workbooks with 2 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example chg-2025-0128-self-service-access-country-denylist-update.xl stands out for text, country, blocked, trial.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "value",
+   "notes",
+   "document",
+   "title",
+   "service",
+   "update",
+   "change",
+   "ticket"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 3
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Validation Plan",
+    "workbooks": 2
+   },
+   {
+    "name": "Approvals",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Repository Folder",
+    "workbooks": 2
+   },
+   {
+    "name": "Owner Function",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Expected Result",
+    "workbooks": 2
+   },
+   {
+    "name": "Evidence Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Evidence ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Component Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Change Owner",
+    "workbooks": 2
+   },
+   {
+    "name": "Approver Title",
+    "workbooks": 2
+   },
+   {
+    "name": "Approver Name",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2024",
+   "2025"
+  ],
+  "size_chars": {
+   "smallest": 18811,
+   "largest": 142052
+  },
+  "per_document": [
+   {
+    "doc_id": 5012,
+    "file_name": "chg-2025-0128-self-service-access-country-denylist-update.xlsx",
+    "date": "2025",
+    "distinct_terms": [
+     "text",
+     "country",
+     "blocked",
+     "trial",
+     "self",
+     "package",
+     "signal",
+     "denylist"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Control",
+      "Change Ticket Register",
+      "Configuration Versions",
+      "Country Denylist Delta"
+     ]
+    }
+   },
+   {
+    "doc_id": 5019,
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "date": null,
+    "distinct_terms": [
+     "customer",
+     "support",
+     "tenant",
+     "vulnerability",
+     "finding",
+     "database",
+     "resource",
+     "logs"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Subject",
+      "Repository Location",
+      "Engineering Architecture Purpose",
+      "Document Control"
+     ],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud Israel Ltd.",
+      "Sentinel Cloud UK Ltd.",
+      "Sentinel Cloud Singapore Pte. Ltd."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5052,
+    "file_name": "secops-2024-1121-object-store-access-policy-update.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "principal",
+     "text",
+     "secops",
+     "public",
+     "designated",
+     "tenant",
+     "read",
+     "principals"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "CloudForge Infrastructure, Inc."
+     ],
+     "sheets": [
+      "Document Control",
+      "Ticket Register",
+      "Affected Systems",
+      "Policy Change Detail"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 4
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 27,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 5019,
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "table_index": 12,
+    "rows": 11,
+    "columns": 9,
+    "header": [
+     "Production access entity",
+     "Role",
+     "Accessed systems",
+     "Accessible data fields",
+     "Access mode",
+     "Authorized purposes",
+     "Approval requirement",
+     "Logging / evidence source",
+     "Review cadence"
+    ],
+    "first_rows": [
+     [
+      "Sentinel Cloud Security, Inc.",
+      "Customer Success",
+      "customer tenant console; support ticketing; custom",
+      "administrator email, user ID, IP address where nee",
+      "Read-only tenant view; support case view; limited ",
+      "Customer tenant administration, support coordinati",
+      "Manager approval and access-control group assignme",
+      "customer tenant console access logs; support ticke"
+     ],
+     [
+      "Sentinel Cloud Security, Inc.",
+      "L2 Support",
+      "customer tenant console; support ticketing; vulner",
+      "administrator email, user ID, IP address, cloud ac",
+      "Diagnostic read; ticket-linked query; limited reme",
+      "Technical support escalation, troubleshooting, dia",
+      "Manager approval; Security Engineering review for ",
+      "support ticketing records; customer tenant console"
+     ]
+    ],
+    "introduced_by": "6.2 Table 6: Customer Tenant Access Control Matrix",
+    "summary": "11 rows x 9 columns: Production access entity, Role, Accessed systems, Accessible data fields, Access mode, Authorized purposes",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Production+access+entity%22"
+    }
+   },
+   {
+    "doc_id": 5019,
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "table_index": 10,
+    "rows": 10,
+    "columns": 9,
+    "header": [
+     "Accessed system",
+     "administrator email",
+     "user ID",
+     "IP address",
+     "cloud account ID",
+     "resource name",
+     "resource tag",
+     "vulnerability finding",
+     "Related fields"
+    ],
+    "first_rows": [
+     [
+      "customer tenant console",
+      "Yes",
+      "Yes",
+      "Yes, where activity records are displayed",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes, as summaries or customer-facing findings"
+     ],
+     [
+      "support ticketing",
+      "Yes",
+      "Yes",
+      "Yes, where included in diagnostics",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes, where included in customer support cases"
+     ]
+    ],
+    "introduced_by": "The following matrix maps accessible data fields to the production tenant systems that may contain them. A field marked “Yes” may be visible",
+    "summary": "10 rows x 9 columns: Accessed system, administrator email, user ID, IP address, cloud account ID, resource name",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Accessed+system%22"
+    }
+   },
+   {
+    "doc_id": 5019,
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "table_index": 7,
+    "rows": 10,
+    "columns": 7,
+    "header": [
+     "Accessed system",
+     "System description",
+     "Production owner / operator",
+     "Primary data available",
+     "Typical roles with access",
+     "Typical entities with access",
+     "Logging / evidence source"
+    ],
+    "first_rows": [
+     [
+      "customer tenant console",
+      "Administrative and support view of customer tenant",
+      "Sentinel Cloud Security, Inc.; Product Engineering",
+      "administrator email, user ID, IP address where sho",
+      "Customer Success, L2 Support, SRE",
+      "Sentinel, Sentinel Israel, Sentinel UK, Sentinel S",
+      "customer tenant console access logs; identity logs"
+     ],
+     [
+      "support ticketing",
+      "Support case and escalation system for customer su",
+      "Support Operations; Customer Success; Security Eng",
+      "administrator email, business email, user ID, IP a",
+      "Customer Success, L2 Support, Security Research, S",
+      "Sentinel, Sentinel Israel, Sentinel UK, Sentinel S",
+      "support ticket records; escalation history; resolv"
+     ]
+    ],
+    "introduced_by": "3.3 Table 3: Accessed Production Tenant Systems",
+    "summary": "10 rows x 7 columns: Accessed system, System description, Production owner / operator, Primary data available, Typical roles with access, Typical entities with access",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Accessed+system%22"
+    }
+   },
+   {
+    "doc_id": 5019,
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "table_index": 13,
+    "rows": 6,
+    "columns": 10,
+    "header": [
+     "Entity",
+     "customer tenant console",
+     "support ticketing",
+     "vulnerability-finding database",
+     "audit-log viewer",
+     "Sentinel risk database",
+     "SentinelGraph graph store",
+     "Orion telemetry queue",
+     "CloudForge object storage",
+     "object metadata indexes"
+    ],
+    "first_rows": [
+     [
+      "Sentinel Cloud Security, Inc.",
+      "Access according to approved role",
+      "Access according to approved role",
+      "Access according to approved role",
+      "Access according to approved role",
+      "Access according to approved role",
+      "Access according to approved role",
+      "Access according to approved SRE role"
+     ],
+     [
+      "Sentinel Cloud Israel Ltd.",
+      "Access according to engineering, Security Research",
+      "Access according to engineering, Security Research",
+      "Access according to engineering, Security Research",
+      "Access according to approved engineering, Security",
+      "Access according to engineering, Security Research",
+      "Access according to engineering, Security Research",
+      "Access according to approved SRE and engineering r"
+     ]
+    ],
+    "introduced_by": "6.3 Table 7: Entity-by-System Access Matrix",
+    "summary": "6 rows x 10 columns: Entity, customer tenant console, support ticketing, vulnerability-finding database, audit-log viewer, Sentinel risk database",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Entity%22"
+    }
+   },
+   {
+    "doc_id": 5019,
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "table_index": 9,
+    "rows": 8,
+    "columns": 7,
+    "header": [
+     "Accessible data field",
+     "Field description",
+     "Source / system context",
+     "Typical accessed systems",
+     "ROPA category alignment",
+     "SentinelGraph architecture alignment",
+     "Typical roles with access"
+    ],
+    "first_rows": [
+     [
+      "administrator email",
+      "Email address associated with customer tenant admi",
+      "Tenant administration records, support requests, i",
+      "customer tenant console; support ticketing; audit-",
+      "business email; audit log identifiers where captur",
+      "administrator metadata in audit and access flows; ",
+      "Customer Success, L2 Support, Security Research, S"
+     ],
+     [
+      "user ID",
+      "User ID or account identifier assigned to a tenant",
+      "Tenant user records, authentication events, suppor",
+      "customer tenant console; support ticketing; audit-",
+      "user ID",
+      "user identifiers in access logs and administrator ",
+      "Customer Success, L2 Support, Security Research, S"
+     ]
+    ],
+    "introduced_by": "4.3 Table 4: Accessible Data Field Catalog",
+    "summary": "8 rows x 7 columns: Accessible data field, Field description, Source / system context, Typical accessed systems, ROPA category alignment, SentinelGraph architecture alignment",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Accessible+data+field%22"
+    }
+   },
+   {
+    "doc_id": 5019,
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "table_index": 19,
+    "rows": 11,
+    "columns": 5,
+    "header": [
+     "Evidence source",
+     "System / process",
+     "Evidence content",
+     "Owner",
+     "Review use"
+    ],
+    "first_rows": [
+     [
+      "Access request records",
+      "Identity and access management",
+      "requester, entity, role, systems, data fields, pur",
+      "Security Engineering",
+      "Access review"
+     ],
+     [
+      "Customer tenant console access logs",
+      "customer tenant console",
+      "user ID, administrator email where applicable, IP ",
+      "Security Engineering / SRE",
+      "Access monitoring"
+     ]
+    ],
+    "introduced_by": "12.2 Table 11: Operational Evidence and Monitoring Sources",
+    "summary": "11 rows x 5 columns: Evidence source, System / process, Evidence content, Owner, Review use",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Evidence+source%22"
+    }
+   },
+   {
+    "doc_id": 5019,
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "table_index": 23,
+    "rows": 10,
+    "columns": 5,
+    "header": [
+     "Accessed system",
+     "System purpose",
+     "Primary accessible fields",
+     "Typical roles with access",
+     "Logging source"
+    ],
+    "first_rows": [
+     [
+      "customer tenant console",
+      "Administrative and support view of tenant configur",
+      "administrator email, user ID, IP address where act",
+      "Customer Success, L2 Support, SRE",
+      "customer tenant console access logs; production lo"
+     ],
+     [
+      "support ticketing",
+      "Support case and escalation system for support req",
+      "administrator email, business email, user ID, IP a",
+      "Customer Success, L2 Support, Security Research, S",
+      "support ticket records; identity logs"
+     ]
+    ],
+    "introduced_by": "Appendix C. Accessed Systems Quick Reference",
+    "summary": "10 rows x 5 columns: Accessed system, System purpose, Primary accessible fields, Typical roles with access, Logging source",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Accessed+system%22"
+    }
+   },
+   {
+    "doc_id": 5019,
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "table_index": 5,
+    "rows": 6,
+    "columns": 8,
+    "header": [
+     "Entity legal name",
+     "Short name",
+     "Jurisdiction",
+     "Role in this document",
+     "Production tenant access status",
+     "Typical access functions",
+     "Primary systems accessed",
+     "Address / identifier"
+    ],
+    "first_rows": [
+     [
+      "Sentinel Cloud Security, Inc.",
+      "Sentinel",
+      "Delaware, USA",
+      "Product owner and production access entity",
+      "Has production tenant access",
+      "Product operations, Customer Success, SRE, Securit",
+      "customer tenant console; support ticketing; vulner",
+      "38 West 26th Street, 14th Floor, New York, NY 1001"
+     ],
+     [
+      "Sentinel Cloud Israel Ltd.",
+      "Sentinel Israel",
+      "Israel",
+      "Production access entity; engineering owner for Se",
+      "Has production tenant access",
+      "Core R&D, product development, security research, ",
+      "vulnerability-finding database; Sentinel risk data",
+      "14 Derech HaShalom, Tel Aviv, 6789120, Israel; Isr"
+     ]
+    ],
+    "introduced_by": "2.3 Table 2: Production Tenant Access Entities",
+    "summary": "6 rows x 8 columns: Entity legal name, Short name, Jurisdiction, Role in this document, Production tenant access status, Typical access functions",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Entity+legal+name%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": [
+   {
+    "caption": "Figure 1: Customer Tenant Access Control Architecture",
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Figure+1+Customer+Tenant+Access+Control%22",
+     "line": 370
+    }
+   },
+   {
+    "caption": "Figure 1 shows the logical flow from Sentinel affiliates and operational roles through the identity and access management layer, approval workflow and Sentinel ",
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Figure+1+shows+the+logical+flow+from+Sen%22",
+     "line": 371
+    }
+   },
+   {
+    "caption": "Figure 2: Affiliate Production Tenant Access Boundary",
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Figure+2+Affiliate+Production+Tenant+Ac%22",
+     "line": 476
+    }
+   },
+   {
+    "caption": "Figure 3: Accessed Systems and Data Field Flow",
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Figure+3+Accessed+Systems+and+Data+Fiel%22",
+     "line": 656
+    }
+   },
+   {
+    "caption": "Figure 3 shows that the customer tenant console contains administrator email, user ID, IP address where activity records are displayed, cloud account ID, resour",
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Figure+3+shows+that+the+customer+tenant%22",
+     "line": 657
+    }
+   },
+   {
+    "caption": "Figure 4: Production Access Approval, Logging and Review Flow",
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Figure+4+Production+Access+Approval+Lo%22",
+     "line": 1068
+    }
+   },
+   {
+    "caption": "Figure 4 reflects the lifecycle of production access from request through approval, implementation, use, logging, review and deprovisioning. The workflow is use",
+    "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+    "link": {
+     "doc_id": 5019,
+     "preview": "http://localhost:8765/view/5019?q=%22Figure+4+reflects+the+lifecycle+of+produ%22",
+     "line": 1069
+    }
+   }
+  ]
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 2,
+  "formula_status": {
+   "computed": 2
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 5012,
+    "file_name": "chg-2025-0128-self-service-access-country-denylist-update.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 12,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 5012,
+       "preview": "http://localhost:8765/view/5012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5012&idx=0"
+      }
+     },
+     {
+      "name": "Change Ticket Register",
+      "rows": 2,
+      "columns": 16,
+      "headers": [
+       "Change Ticket ID",
+       "Change Ticket Date",
+       "Change Owner",
+       "Change Type",
+       "Environment",
+       "Configuration From Version",
+       "Configuration To Version",
+       "Change Ticket Description"
+      ],
+      "link": {
+       "doc_id": 5012,
+       "preview": "http://localhost:8765/view/5012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5012&idx=1"
+      }
+     },
+     {
+      "name": "Configuration Versions",
+      "rows": 3,
+      "columns": 10,
+      "headers": [
+       "Change Ticket ID",
+       "Configuration Version",
+       "Environment",
+       "Configuration State",
+       "Country Denylist Field",
+       "Country Denylist Code Count",
+       "Field State",
+       "Applies To Access Channels"
+      ],
+      "link": {
+       "doc_id": 5012,
+       "preview": "http://localhost:8765/view/5012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5012&idx=2"
+      }
+     },
+     {
+      "name": "Country Denylist Delta",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Change Ticket ID",
+       "From Configuration Version",
+       "To Configuration Version",
+       "Country Code",
+       "Country Name",
+       "Prior Version Included",
+       "New Version Included",
+       "Delta Action"
+      ],
+      "link": {
+       "doc_id": 5012,
+       "preview": "http://localhost:8765/view/5012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5012&idx=3"
+      }
+     },
+     {
+      "name": "Access Channel Scope",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Change Ticket ID",
+       "Access Channel",
+       "In Scope",
+       "Source System or Gateway",
+       "Configuration Version Applied",
+       "Country Denylist Applied",
+       "Production Enforcement Point",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 5012,
+       "preview": "http://localhost:8765/view/5012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5012&idx=4"
+      }
+     },
+     {
+      "name": "System Components",
+      "rows": 8,
+      "columns": 10,
+      "headers": [
+       "Change Ticket ID",
+       "Component Name",
+       "Component Type",
+       "Access Channel",
+       "Production Environment",
+       "Configuration Object",
+       "Pre-Change Version",
+       "Post-Change Version"
+      ],
+      "link": {
+       "doc_id": 5012,
+       "preview": "http://localhost:8765/view/5012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5012&idx=5"
+      }
+     },
+     {
+      "name": "Deployment Tasks",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Task ID",
+       "Change Ticket ID",
+       "Task Phase",
+       "Task Description",
+       "Owner Function",
+       "Planned Start UTC",
+       "Planned Finish UTC",
+       "Actual Finish UTC"
+      ],
+      "link": {
+       "doc_id": 5012,
+       "preview": "http://localhost:8765/view/5012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5012&idx=6"
+      }
+     },
+     {
+      "name": "Validation Plan",
+      "rows": 17,
+      "columns": 10,
+      "headers": [
+       "Validation Step ID",
+       "Change Ticket ID",
+       "Validation Requirement",
+       "Access Channel",
+       "Test Input Country Code",
+       "Expected Result",
+       "Owner Function",
+       "Execution Date"
+      ],
+      "link": {
+       "doc_id": 5012,
+       "preview": "http://localhost:8765/view/5012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5012&idx=7"
+      }
+     },
+     {
+      "name": "Rule Test Matrix",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "Test Case ID",
+       "Change Ticket ID",
+       "Configuration Version",
+       "Access Channel",
+       "Country Code",
+       "Country Name",
+       "Expected Access Decision",
+       "Observed Access Decision"
+      ],
+      "link": {
+       "doc_id": 5012,
+       "preview": "http://localhost:8765/view/5012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5012&idx=8"
+      }
+     },
+     {
+      "name": "Production Verification Results",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Verification ID",
+       "Change Ticket ID",
+       "Verification Date UTC",
+       "Environment",
+       "Configuration Version Observed",
+       "Country Denylist Observed",
+       "Access Channel Verified",
+       "Verification Method"
+      ],
+      "link": {
+       "doc_id": 5012,
+       "preview": "http://localhost:8765/view/5012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5012&idx=9"
+      }
+     },
+     {
+      "name": "Approvals",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Approval ID",
+       "Change Ticket ID",
+       "Approval Role",
+       "Approver Name",
+       "Approver Title",
+       "Approver Employer",
+       "Approval Date",
+       "Approval Status"
+      ],
+      "link": {
+       "doc_id": 5012,
+       "preview": "http://localhost:8765/view/5012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5012&idx=10"
+      }
+     },
+     {
+      "name": "Evidence Index",
+      "rows": 21,
+      "columns": 10,
+      "headers": [
+       "Evidence ID",
+       "Change Ticket ID",
+       "Evidence Type",
+       "Evidence Description",
+       "Related Sheet",
+       "Related Row or Record ID",
+       "Repository Folder",
+       "File Naming Convention"
+      ],
+      "link": {
+       "doc_id": 5012,
+       "preview": "http://localhost:8765/view/5012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5012&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 5052,
+    "file_name": "secops-2024-1121-object-store-access-policy-update.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Document Control",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Date Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 5052,
+       "preview": "http://localhost:8765/view/5052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5052&idx=0"
+      }
+     },
+     {
+      "name": "Ticket Register",
+      "rows": 2,
+      "columns": 16,
+      "headers": [
+       "Ticket ID",
+       "Row Title",
+       "Change Owner",
+       "Object-Storage Platform Provider",
+       "Effective Date",
+       "Implementation Date",
+       "Subject",
+       "Affected Systems Summary"
+      ],
+      "link": {
+       "doc_id": 5052,
+       "preview": "http://localhost:8765/view/5052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5052&idx=1"
+      }
+     },
+     {
+      "name": "Affected Systems",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Ticket ID",
+       "Affected System",
+       "Component Type",
+       "Production Boundary",
+       "Provider / Account Context",
+       "Access Policy Role",
+       "Related Change Control",
+       "Implementation Date"
+      ],
+      "link": {
+       "doc_id": 5052,
+       "preview": "http://localhost:8765/view/5052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5052&idx=2"
+      }
+     },
+     {
+      "name": "Policy Change Detail",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Ticket ID",
+       "Policy Change ID",
+       "Control Area",
+       "Affected System",
+       "Updated Policy Statement",
+       "Permission Direction",
+       "Principal Scope",
+       "Implementation Date"
+      ],
+      "link": {
+       "doc_id": 5052,
+       "preview": "http://localhost:8765/view/5052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5052&idx=3"
+      }
+     },
+     {
+      "name": "Implementation Plan",
+      "rows": 8,
+      "columns": 10,
+      "headers": [
+       "Ticket ID",
+       "Step No.",
+       "Implementation Date",
+       "Phase",
+       "Action",
+       "Target System",
+       "Owner Function",
+       "Precondition"
+      ],
+      "link": {
+       "doc_id": 5052,
+       "preview": "http://localhost:8765/view/5052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5052&idx=4"
+      }
+     },
+     {
+      "name": "Validation Plan",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Ticket ID",
+       "Test ID",
+       "Test Type",
+       "Test Description",
+       "Principal Under Test",
+       "Target System",
+       "Required Test",
+       "Expected Result"
+      ],
+      "link": {
+       "doc_id": 5052,
+       "preview": "http://localhost:8765/view/5052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5052&idx=5"
+      }
+     },
+     {
+      "name": "Rollback Plan",
+      "rows": 3,
+      "columns": 9,
+      "headers": [
+       "Ticket ID",
+       "Rollback Condition",
+       "Rollback Action",
+       "Policy Baseline",
+       "Approval Requirement",
+       "Approver Role",
+       "Approver Name",
+       "Execution Owner Function"
+      ],
+      "link": {
+       "doc_id": 5052,
+       "preview": "http://localhost:8765/view/5052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5052&idx=6"
+      }
+     },
+     {
+      "name": "Approvals",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Ticket ID",
+       "Approval Function",
+       "Approver Name",
+       "Approver Title",
+       "Approver Employer",
+       "Approval Date",
+       "Approval Status / Listing",
+       "Approval Notes"
+      ],
+      "link": {
+       "doc_id": 5052,
+       "preview": "http://localhost:8765/view/5052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5052&idx=7"
+      }
+     },
+     {
+      "name": "Evidence Register",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Ticket ID",
+       "Evidence ID",
+       "Evidence Type",
+       "Related Sheet / Step",
+       "System or Component",
+       "Description",
+       "Owner Function",
+       "Repository / Folder"
+      ],
+      "link": {
+       "doc_id": 5052,
+       "preview": "http://localhost:8765/view/5052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5052&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 2
+    },
+    "formulas": [
+     {
+      "sheet": "Ticket Register",
+      "sheet_index": 1,
+      "cell": "N2",
+      "formula": "=COUNTIFS('Validation Plan'!A:A,A2,'Validation Plan'!G:G,\"Yes\")",
+      "status": "computed",
+      "result": "6",
+      "link": {
+       "doc_id": 5052,
+       "preview": "http://localhost:8765/view/5052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5052&idx=1"
+      }
+     },
+     {
+      "sheet": "Ticket Register",
+      "sheet_index": 1,
+      "cell": "O2",
+      "formula": "=COUNTIFS('Approvals'!A:A,A2,'Approvals'!B:B,\"Security Engineering Approver\")",
+      "status": "computed",
+      "result": "1",
+      "link": {
+       "doc_id": 5052,
+       "preview": "http://localhost:8765/view/5052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5052&idx=1"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 5012,
+   "file_name": "chg-2025-0128-self-service-access-country-denylist-update.xlsx",
+   "type": "xlsx",
+   "date": "2025",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/chg-2025-0128-self-service-access-country-denylist-update.xlsx",
+   "preview": "http://localhost:8765/view/5012"
+  },
+  {
+   "doc_id": 5019,
+   "file_name": "customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/customer-tenant-access-control-matrix-and-production-systems-architect.docx",
+   "preview": "http://localhost:8765/view/5019"
+  },
+  {
+   "doc_id": 5052,
+   "file_name": "secops-2024-1121-object-store-access-policy-update.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/secops-2024-1121-object-store-access-policy-update.xlsx",
+   "preview": "http://localhost:8765/view/5052"
+  }
+ ],
+ "search_text": "access cybersecurity-tuck-in 5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment 3 documents (2 xlsx, 1 docx) in “5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment” share the phrase “access”. They run from 2024 to 2025. Companies named in many of them: Sentinel Cloud Security, Inc. 27 tables in 1 document. Sheets they share: Validation Plan, Approvals. 2 workbooks with 2 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example chg-2025-0128-self-service-access-country-denylist-update.xl stands out for text, country, blocked, trial. control field value notes document title service update change ticket Sentinel Cloud Security, Inc."
+}

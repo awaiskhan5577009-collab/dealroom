@@ -1,0 +1,597 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/3-0-tax-3-5-payroll-tax-and-statutory-remittances/u-s-contractor",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "3.0 Tax/3.5 Payroll Tax and Statutory Remittances",
+ "cluster_phrase": "u s contractor",
+ "cluster_slug": "u-s-contractor",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Tax/3.5 Payroll Tax and Statutory Remittances” share the phrase “u s contractor”. They run from 2023 to 2025. Companies named in many of them: Sentinel Cloud Security, Inc. Sheets they share: Data_Dictionary, Control_Tie_Out. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example january-february-2025-u-s-contractor-payment-register-form-1 stands out for vend, vendor, insurance, code.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "summary",
+   "text",
+   "metric",
+   "value",
+   "number",
+   "date",
+   "currency",
+   "source",
+   "sheet",
+   "formula"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data_Dictionary",
+    "workbooks": 2
+   },
+   {
+    "name": "Control_Tie_Out",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Sheet Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Section",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula / Source",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula / Method",
+    "workbooks": 2
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Expected Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Difference USD",
+    "workbooks": 2
+   },
+   {
+    "name": "Difference / Result",
+    "workbooks": 2
+   },
+   {
+    "name": "Definition",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2025"
+  ],
+  "size_chars": {
+   "smallest": 40397,
+   "largest": 44241
+  },
+  "per_document": [
+   {
+    "doc_id": 4122,
+    "file_name": "january-february-2025-u-s-contractor-payment-register-form-1099-popula.xlsx",
+    "date": "2025",
+    "distinct_terms": [
+     "vend",
+     "vendor",
+     "insurance",
+     "code",
+     "software",
+     "infrastructure",
+     "finance",
+     "default"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "CloudForge Infrastructure, Inc.",
+      "Orion Web Services LLC",
+      "Driftwood Data Centers LLC"
+     ],
+     "sheets": [
+      "Summary",
+      "Payee_Register",
+      "AP_Payment_Ledger",
+      "Reconciliation"
+     ]
+    }
+   },
+   {
+    "doc_id": 4152,
+    "file_name": "u-s-contractor-payments-by-function-2023-through-february-2025.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "cohort",
+     "roster",
+     "work",
+     "census",
+     "active",
+     "definitions",
+     "location",
+     "tieout"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover_Control",
+      "Cohort_Definitions",
+      "Payments_By_Function",
+      "Year_Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 4122,
+    "file_name": "january-february-2025-u-s-contractor-payment-register-form-1099-popula.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Summary",
+      "rows": 35,
+      "columns": 6,
+      "headers": [
+       "Section",
+       "Metric",
+       "Value",
+       "Currency",
+       "Source Sheet",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 4122,
+       "preview": "http://localhost:8765/view/4122",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4122&idx=0"
+      }
+     },
+     {
+      "name": "Payee_Register",
+      "rows": 13,
+      "columns": 20,
+      "headers": [
+       "AP Vendor ID",
+       "Payee Legal Name",
+       "Payee Short Name",
+       "Masked TIN",
+       "TIN Type",
+       "TIN Status",
+       "Payee Address State",
+       "Payee Address Country"
+      ],
+      "link": {
+       "doc_id": 4122,
+       "preview": "http://localhost:8765/view/4122",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4122&idx=1"
+      }
+     },
+     {
+      "name": "AP_Payment_Ledger",
+      "rows": 33,
+      "columns": 20,
+      "headers": [
+       "Payment Ledger ID",
+       "Payment Date",
+       "AP Vendor ID",
+       "Payee Legal Name",
+       "Payer Legal Name",
+       "Payer EIN",
+       "Payment Method",
+       "Payment Reference"
+      ],
+      "link": {
+       "doc_id": 4122,
+       "preview": "http://localhost:8765/view/4122",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4122&idx=2"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 10,
+      "columns": 8,
+      "headers": [
+       "Reconciliation Level",
+       "AP Vendor ID",
+       "Payee Legal Name",
+       "Source Amount USD",
+       "Register Amount USD",
+       "Difference USD",
+       "Source Sheet",
+       "Formula / Method"
+      ],
+      "link": {
+       "doc_id": 4122,
+       "preview": "http://localhost:8765/view/4122",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4122&idx=3"
+      }
+     },
+     {
+      "name": "Box_Summary",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Form 1099 Form",
+       "Box Number",
+       "Form 1099 Box Classification",
+       "Function / Cost-Center Grouping",
+       "Included Payee Count",
+       "Included Payment Count",
+       "Included Amount USD",
+       "Percent of Total Reportable Contractor Payments"
+      ],
+      "link": {
+       "doc_id": 4122,
+       "preview": "http://localhost:8765/view/4122",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4122&idx=4"
+      }
+     },
+     {
+      "name": "Payee_Master_1099",
+      "rows": 13,
+      "columns": 17,
+      "headers": [
+       "AP Vendor ID",
+       "Payee Legal Name",
+       "Payee Short Name",
+       "Vendor Classification",
+       "Masked TIN",
+       "TIN Type",
+       "TIN Status",
+       "W-9 Status"
+      ],
+      "link": {
+       "doc_id": 4122,
+       "preview": "http://localhost:8765/view/4122",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4122&idx=5"
+      }
+     },
+     {
+      "name": "Function_Cost_Centers",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Cost Center Code",
+       "Function / Cost-Center Grouping",
+       "Cost Center Description",
+       "Default GL Account",
+       "Included Payee Count",
+       "Included Payment Count",
+       "Included Amount USD",
+       "Source Formula"
+      ],
+      "link": {
+       "doc_id": 4122,
+       "preview": "http://localhost:8765/view/4122",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4122&idx=6"
+      }
+     },
+     {
+      "name": "Control_Tie_Out",
+      "rows": 24,
+      "columns": 7,
+      "headers": [
+       "Control Area",
+       "Control Description",
+       "Expected Value",
+       "Calculated Value",
+       "Difference / Result",
+       "Source Sheet",
+       "Formula / Method"
+      ],
+      "link": {
+       "doc_id": 4122,
+       "preview": "http://localhost:8765/view/4122",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4122&idx=7"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 95,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Field Name",
+       "Data Type",
+       "Definition",
+       "Allowed Values / Format"
+      ],
+      "link": {
+       "doc_id": 4122,
+       "preview": "http://localhost:8765/view/4122",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4122&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 4152,
+    "file_name": "u-s-contractor-payments-by-function-2023-through-february-2025.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 31,
+      "columns": 6,
+      "headers": [
+       "Section",
+       "Field / Metric",
+       "Value",
+       "Currency / Format",
+       "Source Sheet",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 4152,
+       "preview": "http://localhost:8765/view/4152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4152&idx=0"
+      }
+     },
+     {
+      "name": "Cohort_Definitions",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Cohort ID",
+       "Function",
+       "Work Location",
+       "Work City",
+       "Work State(s)",
+       "Services Category",
+       "Contractor Population Count",
+       "Register Classification"
+      ],
+      "link": {
+       "doc_id": 4152,
+       "preview": "http://localhost:8765/view/4152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4152&idx=1"
+      }
+     },
+     {
+      "name": "Payments_By_Function",
+      "rows": 14,
+      "columns": 13,
+      "headers": [
+       "Year",
+       "Reporting Period Label",
+       "Function",
+       "Work Location",
+       "Work State(s)",
+       "Contractor Population Count",
+       "Register Classification",
+       "AP Payment Total USD"
+      ],
+      "link": {
+       "doc_id": 4152,
+       "preview": "http://localhost:8765/view/4152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4152&idx=2"
+      }
+     },
+     {
+      "name": "Year_Summary",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Year / Period",
+       "Period Start Date",
+       "Period End Date",
+       "Summarized Cohort Count",
+       "AP Payment Total USD",
+       "Source Register Total USD",
+       "Difference USD",
+       "Form 1099 Reportability Status"
+      ],
+      "link": {
+       "doc_id": 4152,
+       "preview": "http://localhost:8765/view/4152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4152&idx=3"
+      }
+     },
+     {
+      "name": "Function_Summary",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "Function",
+       "Work Location",
+       "Work State(s)",
+       "Contractor Population Count",
+       "Register Classification",
+       "2023 AP Payment Total USD",
+       "2024 AP Payment Total USD",
+       "Jan-Feb 2025 AP Payment Total USD"
+      ],
+      "link": {
+       "doc_id": 4152,
+       "preview": "http://localhost:8765/view/4152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4152&idx=4"
+      }
+     },
+     {
+      "name": "Source_Register_TieOut",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Source Register Title",
+       "Source Sheet(s)",
+       "Reporting Period",
+       "Source Register Reportable Total USD",
+       "Workbook Summarized Total USD",
+       "Difference USD",
+       "Form 1099 Reportability Status",
+       "Source Register Formula / Reference"
+      ],
+      "link": {
+       "doc_id": 4152,
+       "preview": "http://localhost:8765/view/4152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4152&idx=5"
+      }
+     },
+     {
+      "name": "Census_Count_TieOut",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Source Census Workbook",
+       "Source Sheet",
+       "As-Of Date",
+       "Function",
+       "Work Location",
+       "Work State(s)",
+       "Register Classification",
+       "SOW Status"
+      ],
+      "link": {
+       "doc_id": 4152,
+       "preview": "http://localhost:8765/view/4152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4152&idx=6"
+      }
+     },
+     {
+      "name": "Validation_Lists",
+      "rows": 31,
+      "columns": 3,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Applies To (cell range/text)"
+      ],
+      "link": {
+       "doc_id": 4152,
+       "preview": "http://localhost:8765/view/4152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4152&idx=7"
+      }
+     },
+     {
+      "name": "Control_Tie_Out",
+      "rows": 26,
+      "columns": 7,
+      "headers": [
+       "Control Area",
+       "Control Description",
+       "Expected Value",
+       "Calculated Value",
+       "Difference / Result",
+       "Source Sheet",
+       "Formula / Method"
+      ],
+      "link": {
+       "doc_id": 4152,
+       "preview": "http://localhost:8765/view/4152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4152&idx=8"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 66,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Field Name",
+       "Data Type",
+       "Definition",
+       "Allowed Values / Format"
+      ],
+      "link": {
+       "doc_id": 4152,
+       "preview": "http://localhost:8765/view/4152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4152&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 4122,
+   "file_name": "january-february-2025-u-s-contractor-payment-register-form-1099-popula.xlsx",
+   "type": "xlsx",
+   "date": "2025",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/3.0 Tax/3.5 Payroll Tax and Statutory Remittances/january-february-2025-u-s-contractor-payment-register-form-1099-popula.xlsx",
+   "preview": "http://localhost:8765/view/4122"
+  },
+  {
+   "doc_id": 4152,
+   "file_name": "u-s-contractor-payments-by-function-2023-through-february-2025.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/3.0 Tax/3.5 Payroll Tax and Statutory Remittances/u-s-contractor-payments-by-function-2023-through-february-2025.xlsx",
+   "preview": "http://localhost:8765/view/4152"
+  }
+ ],
+ "search_text": "u s contractor cybersecurity-tuck-in 3.0 Tax/3.5 Payroll Tax and Statutory Remittances 2 documents (2 xlsx) in “3.0 Tax/3.5 Payroll Tax and Statutory Remittances” share the phrase “u s contractor”. They run from 2023 to 2025. Companies named in many of them: Sentinel Cloud Security, Inc. Sheets they share: Data_Dictionary, Control_Tie_Out. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example january-february-2025-u-s-contractor-payment-register-form-1 stands out for vend, vendor, insurance, code. summary text metric value number date currency source sheet formula Sentinel Cloud Security, Inc."
+}

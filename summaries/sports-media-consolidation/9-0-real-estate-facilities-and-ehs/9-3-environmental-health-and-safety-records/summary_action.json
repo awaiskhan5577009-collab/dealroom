@@ -1,0 +1,527 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/9-0-real-estate-facilities-and-ehs-9-3-environmental-health-and-safety-records/action",
+ "deal": "sports-media-consolidation",
+ "folder": "9.0 Real Estate Facilities and EHS/9.3 Environmental Health and Safety Records",
+ "cluster_phrase": "action",
+ "cluster_slug": "action",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “9.0 Real Estate Facilities and EHS/9.3 Environmental Health and Safety Records” share the phrase “action”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc., Ironclad Productions, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example iwe-and-acl-facilities-ehs-corrective-action-master-log-h1-2 stands out for tower, audit, apex, performance.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "workbook",
+   "title",
+   "facilities",
+   "corrective",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Ironclad Productions, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 53464,
+   "largest": 103381
+  },
+  "per_document": [
+   {
+    "doc_id": 37541,
+    "file_name": "iwe-and-acl-facilities-ehs-corrective-action-master-log-h1-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "tower",
+     "audit",
+     "apex",
+     "performance",
+     "center",
+     "road",
+     "inspection",
+     "bardstown"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Apex Combat League, LLC",
+      "Meridian Group Holdings, Inc.",
+      "Performance Center Kentucky, LLC"
+     ],
+     "sheets": [
+      "00_Cover_Control",
+      "01_Party_Role_Register",
+      "02_Source_Audit_Register",
+      "03_Facility_Program_Rollup"
+     ]
+    }
+   },
+   {
+    "doc_id": 37543,
+    "file_name": "live-event-pyrotechnics-and-special-effects-storage-controls-action-lo.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "https",
+     "example",
+     "permit",
+     "custody",
+     "flame",
+     "confetti",
+     "plan",
+     "during"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Workbook_Profile",
+      "01_Production_Coverage",
+      "02_Control_References",
+      "03_Inventory_Template"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 37541,
+    "file_name": "iwe-and-acl-facilities-ehs-corrective-action-master-log-h1-2023.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "00_Cover_Control",
+      "rows": 25,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 37541,
+       "preview": "http://localhost:8765/view/37541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37541&idx=0"
+      }
+     },
+     {
+      "name": "01_Party_Role_Register",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Party ID",
+       "Legal Name",
+       "Workbook Role",
+       "Action Population Covered",
+       "Primary Facility / Program",
+       "Jurisdiction",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 37541,
+       "preview": "http://localhost:8765/view/37541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37541&idx=1"
+      }
+     },
+     {
+      "name": "02_Source_Audit_Register",
+      "rows": 12,
+      "columns": 12,
+      "headers": [
+       "Source Audit ID",
+       "Source Audit Title",
+       "Source Effective Date",
+       "Source Workbook Sheet(s) Used",
+       "Facility / Program Group",
+       "Facility / Program Operator",
+       "Roll-Up Coordinator",
+       "Address / Scope"
+      ],
+      "link": {
+       "doc_id": 37541,
+       "preview": "http://localhost:8765/view/37541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37541&idx=2"
+      }
+     },
+     {
+      "name": "03_Facility_Program_Rollup",
+      "rows": 12,
+      "columns": 12,
+      "headers": [
+       "Rollup ID",
+       "Rollup Type",
+       "Facility / Program Group",
+       "Source Audit ID(s)",
+       "Facility / Program Operator",
+       "Roll-Up Coordinator",
+       "Address / Scope",
+       "Open Action Items"
+      ],
+      "link": {
+       "doc_id": 37541,
+       "preview": "http://localhost:8765/view/37541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37541&idx=3"
+      }
+     },
+     {
+      "name": "04_Master_Action_Log",
+      "rows": 75,
+      "columns": 24,
+      "headers": [
+       "Master Action ID",
+       "Source Audit ID",
+       "Source Audit",
+       "Source Sheet",
+       "Source Action ID",
+       "Action Type",
+       "Facility / Program Group",
+       "Facility"
+      ],
+      "link": {
+       "doc_id": 37541,
+       "preview": "http://localhost:8765/view/37541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37541&idx=4"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 37543,
+    "file_name": "live-event-pyrotechnics-and-special-effects-storage-controls-action-lo.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "00_Workbook_Profile",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 37543,
+       "preview": "http://localhost:8765/view/37543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37543&idx=0"
+      }
+     },
+     {
+      "name": "01_Production_Coverage",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Event Name",
+       "Production Type",
+       "Production Operator",
+       "Parent Company",
+       "Touring Scope",
+       "Inventory Controls Apply?",
+       "Event Safety Pack Required?",
+       "Off-Site Storage Rule Applies?"
+      ],
+      "link": {
+       "doc_id": 37543,
+       "preview": "http://localhost:8765/view/37543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37543&idx=1"
+      }
+     },
+     {
+      "name": "02_Control_References",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Source Document",
+       "Source Effective Date",
+       "Section or Exhibit",
+       "Control Topic",
+       "Workbook Sheet",
+       "Workbook Field or Column",
+       "Control Use"
+      ],
+      "link": {
+       "doc_id": 37543,
+       "preview": "http://localhost:8765/view/37543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37543&idx=2"
+      }
+     },
+     {
+      "name": "03_Inventory_Template",
+      "rows": 22,
+      "columns": 20,
+      "headers": [
+       "Inventory Record ID",
+       "Event Name",
+       "Production Name",
+       "Inventory Category",
+       "Inventory Description",
+       "Storage Location",
+       "Active Venue Load-In?",
+       "Permit Link (hyperlink)"
+      ],
+      "link": {
+       "doc_id": 37543,
+       "preview": "http://localhost:8765/view/37543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37543&idx=3"
+      }
+     },
+     {
+      "name": "04_Event_Safety_Packs",
+      "rows": 19,
+      "columns": 20,
+      "headers": [
+       "Event Safety Pack ID",
+       "Event Name",
+       "Production Name",
+       "Pack Date",
+       "Inventory Category",
+       "Permit Link (hyperlink)",
+       "Fire Marshal Permit Link (hyperlink)",
+       "SDS Link (hyperlink)"
+      ],
+      "link": {
+       "doc_id": 37543,
+       "preview": "http://localhost:8765/view/37543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37543&idx=4"
+      }
+     },
+     {
+      "name": "05_Storage_Locations",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "Storage Location",
+       "Location Type",
+       "Use Condition",
+       "Inventory Categories Allowed",
+       "Permit or License Evidence Link (hyperlink)",
+       "SDS Binder Link (hyperlink)",
+       "Chain-of-Custody Owner",
+       "Monthly Receipt Required?"
+      ],
+      "link": {
+       "doc_id": 37543,
+       "preview": "http://localhost:8765/view/37543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37543&idx=5"
+      }
+     },
+     {
+      "name": "06_Chain_of_Custody",
+      "rows": 76,
+      "columns": 18,
+      "headers": [
+       "Custody Record ID",
+       "Event Name",
+       "Production Name",
+       "Inventory Category",
+       "Storage Location",
+       "Custody Transfer Date",
+       "From Owner",
+       "To Owner"
+      ],
+      "link": {
+       "doc_id": 37543,
+       "preview": "http://localhost:8765/view/37543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37543&idx=6"
+      }
+     },
+     {
+      "name": "07_Corrective_Action_Log",
+      "rows": 5,
+      "columns": 19,
+      "headers": [
+       "Corrective Action ID",
+       "Effective Date",
+       "Event Name",
+       "Production Name",
+       "Inventory Category",
+       "Storage Location",
+       "Permit Link (hyperlink)",
+       "SDS Link (hyperlink)"
+      ],
+      "link": {
+       "doc_id": 37543,
+       "preview": "http://localhost:8765/view/37543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37543&idx=7"
+      }
+     },
+     {
+      "name": "08_Monthly_Reconciliation",
+      "rows": 19,
+      "columns": 19,
+      "headers": [
+       "Reconciliation ID",
+       "Reconciliation Month (month/text)",
+       "Reconciliation Date",
+       "Event Name",
+       "Production Name",
+       "Inventory Category",
+       "Production Inventory Quantity",
+       "Off-Site Storage Receipt Quantity"
+      ],
+      "link": {
+       "doc_id": 37543,
+       "preview": "http://localhost:8765/view/37543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37543&idx=8"
+      }
+     },
+     {
+      "name": "09_Receipts_and_Evidence",
+      "rows": 21,
+      "columns": 14,
+      "headers": [
+       "Evidence ID",
+       "Corrective Action ID",
+       "Event Name",
+       "Production Name",
+       "Evidence Type",
+       "Evidence Title",
+       "Evidence Link (hyperlink)",
+       "Document Date"
+      ],
+      "link": {
+       "doc_id": 37543,
+       "preview": "http://localhost:8765/view/37543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37543&idx=9"
+      }
+     },
+     {
+      "name": "10_Clearance_Requests",
+      "rows": 31,
+      "columns": 18,
+      "headers": [
+       "Clearance Request ID",
+       "Event Name",
+       "Production Name",
+       "Inventory Category",
+       "Requested Effect Type",
+       "Active Venue Load-In Start",
+       "Active Venue Load-In End",
+       "Storage Location Before Load-In"
+      ],
+      "link": {
+       "doc_id": 37543,
+       "preview": "http://localhost:8765/view/37543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37543&idx=10"
+      }
+     },
+     {
+      "name": "11_Dashboard",
+      "rows": 16,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Source Sheet",
+       "Formula or Source",
+       "Value",
+       "Timing",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 37543,
+       "preview": "http://localhost:8765/view/37543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37543&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 37541,
+   "file_name": "iwe-and-acl-facilities-ehs-corrective-action-master-log-h1-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/9.0 Real Estate Facilities and EHS/9.3 Environmental Health and Safety Records/iwe-and-acl-facilities-ehs-corrective-action-master-log-h1-2023.xlsx",
+   "preview": "http://localhost:8765/view/37541"
+  },
+  {
+   "doc_id": 37543,
+   "file_name": "live-event-pyrotechnics-and-special-effects-storage-controls-action-lo.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/9.0 Real Estate Facilities and EHS/9.3 Environmental Health and Safety Records/live-event-pyrotechnics-and-special-effects-storage-controls-action-lo.xlsx",
+   "preview": "http://localhost:8765/view/37543"
+  }
+ ],
+ "search_text": "action sports-media-consolidation 9.0 Real Estate Facilities and EHS/9.3 Environmental Health and Safety Records 2 documents (2 xlsx) in “9.0 Real Estate Facilities and EHS/9.3 Environmental Health and Safety Records” share the phrase “action”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc., Ironclad Productions, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example iwe-and-acl-facilities-ehs-corrective-action-master-log-h1-2 stands out for tower, audit, apex, performance. control field text value date workbook title facilities corrective effective Ironclad Wrestling Enterprises, Inc. Ironclad Productions, LLC"
+}

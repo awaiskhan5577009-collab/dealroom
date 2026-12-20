@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "gaming-strategic-acquisition",
+ "company": "Borealis Kids Media LLC",
+ "company_names_in_group": ["Borealis Kids Media LLC"],
+ "year": 2023,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 3, "rows": 154, "formulas": 0, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 0, "most_common_sheet_names": [["00 Package Summary", 1], ["01 Title Package Manifest", 1], ["02 Component Inventory", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":12957,"file_name":"palisade-back-catalog-cloud-enablement-content-package-manifest.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/7.0 Intellectual Property and Technology/7.5 Content Performer and User-Generated Rights/palisade-back-catalog-cloud-enablement-content-package-manifest.xlsx","sheet_count":3,"formulas":0,"formulas_that_differ":0,"sheets":[{"index":0,"name":"00 Package Summary","rows":23,"columns":4,"column_headers":["Field","Value","Source / Reference","Effective Date"],"formulas":0,"formulas_that_differ":0},{"index":1,"name":"01 Title Package Manifest","rows":10,"columns":19,"column_headers":["Title Package ID","Covered Title","Franchise / Title Family","Publishing Label","Back Catalog Scope","Build Reference","Package Component","Component Summary","Localization Set","Artwork Pack","SDK / Documentation Reference","Rights Owner","Package Provider","Recipient Counterparty","Delivery Status (enum)"],"formulas":0,"formulas_that_differ":0},{"index":2,"name":"02 Component Inventory","rows":121,"columns":20,"column_headers":["Component Inventory ID","Title Package ID","Covered Title","Package Component (enum)","Component Category (enum)","Build Reference","Component Description","Format / Container","Version / Release Label","Size Estimate","Source Entity","Rights Owner","Repository / Folder Reference","SDK / Documentation Reference","Localization Set"],"formulas":0,"formulas_that_differ":0}],"sheet_links":[]}
+ ]
+}

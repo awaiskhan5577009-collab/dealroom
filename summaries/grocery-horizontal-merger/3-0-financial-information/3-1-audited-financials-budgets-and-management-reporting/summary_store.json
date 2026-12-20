@@ -1,0 +1,634 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/3-0-financial-information-3-1-audited-financials-budgets-and-management-reportin/store",
+ "deal": "grocery-horizontal-merger",
+ "folder": "3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting",
+ "cluster_phrase": "store",
+ "cluster_slug": "store",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting” share the phrase “store”. They run from 2023 to 2024. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. Sheets they share: 00 Cover & Control. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2024-store-operations-labor-and-field-expense-budget.xlsx stands out for hours, budget, controllable, premium.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "source",
+   "link",
+   "formula"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "00 Cover & Control",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Line Item",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 64928,
+   "largest": 80033
+  },
+  "per_document": [
+   {
+    "doc_id": 14688,
+    "file_name": "fy2024-store-operations-labor-and-field-expense-budget.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "hours",
+     "budget",
+     "controllable",
+     "premium",
+     "union",
+     "ufcw",
+     "headcount",
+     "division"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "01 Fiscal Calendar",
+      "02 Executive Summary",
+      "03 Controllable Expense Roll-Up",
+      "04 Store Wages Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 14693,
+    "file_name": "merrimack-divestiture-perimeter-fy2023-held-for-sale-store-and-dc-p-l.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "expanded",
+     "merrimack",
+     "profit",
+     "gross",
+     "ebitda",
+     "revenue",
+     "expenses",
+     "adjusted"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "01 Perimeter Summary",
+      "02 EBITDA Roll-Forward",
+      "03 Management 413-Store Model",
+      "04 Expanded Component P&L Summa"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 13490,
+    "refs": 7,
+    "link": {
+     "doc_id": 13490,
+     "preview": "http://localhost:8765/view/13490"
+    }
+   },
+   {
+    "doc_id": 13491,
+    "refs": 4,
+    "link": {
+     "doc_id": 13491,
+     "preview": "http://localhost:8765/view/13491"
+    }
+   },
+   {
+    "doc_id": 15605,
+    "refs": 3,
+    "link": {
+     "doc_id": 15605,
+     "preview": "http://localhost:8765/view/15605"
+    }
+   },
+   {
+    "doc_id": 13484,
+    "refs": 2,
+    "link": {
+     "doc_id": 13484,
+     "preview": "http://localhost:8765/view/13484"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 14688,
+    "file_name": "fy2024-store-operations-labor-and-field-expense-budget.xlsx",
+    "sheet_count": 17,
+    "sheets": [
+     {
+      "name": "00 Cover & Control",
+      "rows": 29,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Unit",
+       "Source or Link",
+       "Responsible Party"
+      ],
+      "link": {
+       "doc_id": 14688,
+       "preview": "http://localhost:8765/view/14688",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14688&idx=0"
+      }
+     },
+     {
+      "name": "01 Fiscal Calendar",
+      "rows": 14,
+      "columns": 8,
+      "headers": [
+       "Fiscal Period",
+       "Quarter",
+       "Period Start Date",
+       "Period End Date",
+       "Weeks",
+       "Labor Budget Column",
+       "Field Expense Column",
+       "Calendar Formula"
+      ],
+      "link": {
+       "doc_id": 14688,
+       "preview": "http://localhost:8765/view/14688",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14688&idx=1"
+      }
+     },
+     {
+      "name": "02 Executive Summary",
+      "rows": 31,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "FY2024 Budget Value",
+       "Unit",
+       "Formula or Source",
+       "Responsible Party"
+      ],
+      "link": {
+       "doc_id": 14688,
+       "preview": "http://localhost:8765/view/14688",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14688&idx=2"
+      }
+     },
+     {
+      "name": "03 Controllable Expense Roll-Up",
+      "rows": 26,
+      "columns": 17,
+      "headers": [
+       "Line Item",
+       "Expense Category",
+       "P01 $B",
+       "P02 $B",
+       "P03 $B",
+       "P04 $B",
+       "P05 $B",
+       "P06 $B"
+      ],
+      "link": {
+       "doc_id": 14688,
+       "preview": "http://localhost:8765/view/14688",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14688&idx=3"
+      }
+     },
+     {
+      "name": "04 Store Wages Detail",
+      "rows": 30,
+      "columns": 8,
+      "headers": [
+       "Wage Class",
+       "Employment Category",
+       "Union-Represented Indicator",
+       "Scheduled Labor Hours M",
+       "FY2024 Wage Budget $B",
+       "Wage Dollars per Scheduled Hour",
+       "Source Sheet",
+       "Formula or Notes"
+      ],
+      "link": {
+       "doc_id": 14688,
+       "preview": "http://localhost:8765/view/14688",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14688&idx=4"
+      }
+     },
+     {
+      "name": "05 Labor Hours Schedule",
+      "rows": 23,
+      "columns": 15,
+      "headers": [
+       "Department or Grouping",
+       "P01 Hours M",
+       "P02 Hours M",
+       "P03 Hours M",
+       "P04 Hours M",
+       "P05 Hours M",
+       "P06 Hours M",
+       "P07 Hours M"
+      ],
+      "link": {
+       "doc_id": 14688,
+       "preview": "http://localhost:8765/view/14688",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14688&idx=5"
+      }
+     },
+     {
+      "name": "06 State Labor Budget",
+      "rows": 20,
+      "columns": 8,
+      "headers": [
+       "Jurisdiction",
+       "Primary Labor Counterparty or Reference",
+       "Scheduled Labor Hours M",
+       "Store Wages $B",
+       "Overtime and Premium Pay $B",
+       "Union H&W Contributions $B",
+       "Total Store Labor Budget $B",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 14688,
+       "preview": "http://localhost:8765/view/14688",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14688&idx=6"
+      }
+     },
+     {
+      "name": "07 California Labor Detail",
+      "rows": 19,
+      "columns": 6,
+      "headers": [
+       "Cost Component",
+       "Labor Counterparty or Reference",
+       "Scheduled Labor Hours M",
+       "FY2024 Budget Value",
+       "Unit",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 14688,
+       "preview": "http://localhost:8765/view/14688",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14688&idx=7"
+      }
+     },
+     {
+      "name": "08 Colorado Labor Detail",
+      "rows": 19,
+      "columns": 6,
+      "headers": [
+       "Cost Component",
+       "Labor Counterparty or Reference",
+       "Scheduled Labor Hours M",
+       "FY2024 Budget Value",
+       "Unit",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 14688,
+       "preview": "http://localhost:8765/view/14688",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14688&idx=8"
+      }
+     },
+     {
+      "name": "09 Washington Labor Detail",
+      "rows": 19,
+      "columns": 6,
+      "headers": [
+       "Cost Component",
+       "Labor Counterparty or Reference",
+       "Scheduled Labor Hours M",
+       "FY2024 Budget Value",
+       "Unit",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 14688,
+       "preview": "http://localhost:8765/view/14688",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14688&idx=9"
+      }
+     },
+     {
+      "name": "10 Overtime & Premium Pay",
+      "rows": 29,
+      "columns": 6,
+      "headers": [
+       "Premium Pay Type",
+       "Driver",
+       "FY2024 Budget $M",
+       "Share of Overtime and Premium Pay",
+       "Related Labor Hours M",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 14688,
+       "preview": "http://localhost:8765/view/14688",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14688&idx=10"
+      }
+     },
+     {
+      "name": "11 Union H&W Contributions",
+      "rows": 33,
+      "columns": 6,
+      "headers": [
+       "Jurisdiction or Grouping",
+       "Labor Counterparty or Reference",
+       "Contribution Basis",
+       "Covered Labor Hours M",
+       "FY2024 Contribution Budget $M",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 14688,
+       "preview": "http://localhost:8765/view/14688",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14688&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 14693,
+    "file_name": "merrimack-divestiture-perimeter-fy2023-held-for-sale-store-and-dc-p-l.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00 Cover & Control",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Workbook Value",
+       "Date / Amount Format",
+       "Reference / Location"
+      ],
+      "link": {
+       "doc_id": 14693,
+       "preview": "http://localhost:8765/view/14693",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14693&idx=0"
+      }
+     },
+     {
+      "name": "01 Perimeter Summary",
+      "rows": 16,
+      "columns": 7,
+      "headers": [
+       "Perimeter Category",
+       "Perimeter Item",
+       "Count",
+       "Reporting Entity / Asset Owner",
+       "Buyer Reference",
+       "Reference Schedule",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 14693,
+       "preview": "http://localhost:8765/view/14693",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14693&idx=1"
+      }
+     },
+     {
+      "name": "02 EBITDA Roll-Forward",
+      "rows": 21,
+      "columns": 8,
+      "headers": [
+       "Step",
+       "Line Item",
+       "Perimeter / Basis",
+       "Amount $M",
+       "Display Amount",
+       "Add / Deduct",
+       "Formula / Source",
+       "Footnote ID"
+      ],
+      "link": {
+       "doc_id": 14693,
+       "preview": "http://localhost:8765/view/14693",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14693&idx=2"
+      }
+     },
+     {
+      "name": "03 Management 413-Store Model",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Model Line",
+       "Perimeter Basis",
+       "FY2023 Adjusted EBITDA $M",
+       "Display Amount",
+       "Formula (formula/text)",
+       "Footnote ID"
+      ],
+      "link": {
+       "doc_id": 14693,
+       "preview": "http://localhost:8765/view/14693",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14693&idx=3"
+      }
+     },
+     {
+      "name": "04 Expanded Component P&L Summa",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Component ID",
+       "Component",
+       "Asset Type",
+       "Store Count",
+       "DC Count",
+       "Regional Office Count",
+       "FY2023 Adjusted EBITDA $M",
+       "Display Amount"
+      ],
+      "link": {
+       "doc_id": 14693,
+       "preview": "http://localhost:8765/view/14693",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14693&idx=4"
+      }
+     },
+     {
+      "name": "05 Trailhead Market P&L",
+      "rows": 38,
+      "columns": 7,
+      "headers": [
+       "P&L Section",
+       "P&L Line Item",
+       "Amount $M",
+       "Display Amount",
+       "Formula / Source",
+       "Store Count",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 14693,
+       "preview": "http://localhost:8765/view/14693",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14693&idx=5"
+      }
+     },
+     {
+      "name": "06 Northgate Cascade P&L",
+      "rows": 38,
+      "columns": 8,
+      "headers": [
+       "P&L Section",
+       "Banner Group",
+       "P&L Line Item",
+       "Amount $M",
+       "Display Amount",
+       "Formula / Source",
+       "Store Count",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 14693,
+       "preview": "http://localhost:8765/view/14693",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14693&idx=6"
+      }
+     },
+     {
+      "name": "07 RiverBend P&L",
+      "rows": 33,
+      "columns": 7,
+      "headers": [
+       "P&L Section",
+       "P&L Line Item",
+       "Amount $M",
+       "Display Amount",
+       "Formula / Source",
+       "Perimeter Basis",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 14693,
+       "preview": "http://localhost:8765/view/14693",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14693&idx=7"
+      }
+     },
+     {
+      "name": "08 DC & Office P&L",
+      "rows": 14,
+      "columns": 8,
+      "headers": [
+       "Facility / Office",
+       "Facility Type",
+       "Location",
+       "Asset Owner / Tenant",
+       "Count Included",
+       "FY2023 Adjusted EBITDA $M",
+       "Display Amount",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 14693,
+       "preview": "http://localhost:8765/view/14693",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14693&idx=8"
+      }
+     },
+     {
+      "name": "09 Store-Level HFS Detail",
+      "rows": 294,
+      "columns": 16,
+      "headers": [
+       "Store ID",
+       "Banner",
+       "Banner Group",
+       "State",
+       "Owner",
+       "Perimeter Source",
+       "Original 413-Store Flag",
+       "April 2024 Added Store Flag"
+      ],
+      "link": {
+       "doc_id": 14693,
+       "preview": "http://localhost:8765/view/14693",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14693&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14688,
+   "file_name": "fy2024-store-operations-labor-and-field-expense-budget.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting/fy2024-store-operations-labor-and-field-expense-budget.xlsx",
+   "preview": "http://localhost:8765/view/14688"
+  },
+  {
+   "doc_id": 14693,
+   "file_name": "merrimack-divestiture-perimeter-fy2023-held-for-sale-store-and-dc-p-l.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting/merrimack-divestiture-perimeter-fy2023-held-for-sale-store-and-dc-p-l.xlsx",
+   "preview": "http://localhost:8765/view/14693"
+  }
+ ],
+ "search_text": "store grocery-horizontal-merger 3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting 2 documents (2 xlsx) in “3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting” share the phrase “store”. They run from 2023 to 2024. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. Sheets they share: 00 Cover & Control. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2024-store-operations-labor-and-field-expense-budget.xlsx stands out for hours, budget, controllable, premium. cover control field text value number date source link formula Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

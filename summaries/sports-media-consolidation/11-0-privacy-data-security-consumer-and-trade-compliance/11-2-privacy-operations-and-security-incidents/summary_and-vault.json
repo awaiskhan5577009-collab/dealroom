@@ -1,0 +1,815 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/11-0-privacy-data-security-consumer-and-trade-compliance-11-2-privacy-operations/and-vault",
+ "deal": "sports-media-consolidation",
+ "folder": "11.0 Privacy Data Security Consumer and Trade Compliance/11.2 Privacy Operations and Security Incidents",
+ "cluster_phrase": "and vault",
+ "cluster_slug": "and-vault",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “11.0 Privacy Data Security Consumer and Trade Compliance/11.2 Privacy Operations and Security Incidents” share the phrase “and vault”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc., Ironclad Productions, LLC, ConsentAxis, Inc., AdSphere Marketing Technologies, Inc. 2 workbooks with 41 formulas (1 agree with the number beside them, 0 differ). They differ in their subject matter: for example iwe-and-vault-targeted-advertising-audience-activation-log-j stands out for targeted, retargeting, ticket, ironcladvault.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "title",
+   "advertising",
+   "audience",
+   "june",
+   "kind",
+   "marketing"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Ironclad Productions, LLC",
+    "documents": 2
+   },
+   {
+    "name": "ConsentAxis, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "AdSphere Marketing Technologies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Short name",
+    "workbooks": 2
+   },
+   {
+    "name": "Payload field",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula or source",
+    "workbooks": 2
+   },
+   {
+    "name": "Data type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 101883,
+   "largest": 104830
+  },
+  "per_document": [
+   {
+    "doc_id": 34826,
+    "file_name": "iwe-and-vault-targeted-advertising-audience-activation-log-january-jun.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "targeted",
+     "retargeting",
+     "ticket",
+     "ironcladvault",
+     "activation",
+     "ticketing",
+     "merchandise",
+     "shop"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "SignalForge Advertising Technologies, Inc.",
+      "ArenaPass Ticketing Services, LLC",
+      "MerchForge Commerce Cloud, Inc."
+     ],
+     "sheets": [
+      "00 Cover",
+      "01 Parties and Systems",
+      "02 Campaign Activation Log",
+      "03 Audience Source Taxonomy"
+     ]
+    }
+   },
+   {
+    "doc_id": 34827,
+    "file_name": "iwe-mobile-app-and-vault-app-sdk-tracking-configuration-export-q2-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "apptelemetry",
+     "analytics",
+     "playback",
+     "android",
+     "version",
+     "timestamp",
+     "labs",
+     "screen"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "AppTelemetry Labs, Inc."
+     ],
+     "sheets": [
+      "Export_Metadata",
+      "Parties_and_Roles",
+      "App_Properties",
+      "SDK_Event_Configuration"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 41,
+  "formula_status": {
+   "ok": 1,
+   "text": 9,
+   "unsupported": 31
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 34826,
+    "file_name": "iwe-and-vault-targeted-advertising-audience-activation-log-january-jun.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "00 Cover",
+      "rows": 16,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=0"
+      }
+     },
+     {
+      "name": "01 Parties and Systems",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Party or system legal name",
+       "Short name",
+       "Role",
+       "System or site",
+       "Campaign responsibility",
+       "Covered property scope",
+       "Reference terminology"
+      ],
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=1"
+      }
+     },
+     {
+      "name": "02 Campaign Activation Log",
+      "rows": 37,
+      "columns": 21,
+      "headers": [
+       "Campaign ID",
+       "Campaign name",
+       "Campaign category",
+       "Channel",
+       "Audience source",
+       "Activation platform",
+       "Launch date",
+       "End date"
+      ],
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=2"
+      }
+     },
+     {
+      "name": "03 Audience Source Taxonomy",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Audience source",
+       "Source description",
+       "Customer site",
+       "Service area",
+       "Primary payload fields",
+       "Audience type supported",
+       "Activation use case",
+       "Suppression use case"
+      ],
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=3"
+      }
+     },
+     {
+      "name": "04 Channel Platform Matrix",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Channel",
+       "Activation platform",
+       "Channel description",
+       "Primary campaign categories",
+       "Audience type",
+       "Optimization signals",
+       "Destination landing page pattern",
+       "Reporting cadence"
+      ],
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=4"
+      }
+     },
+     {
+      "name": "05 Destination Landing Pages",
+      "rows": 28,
+      "columns": 13,
+      "headers": [
+       "Destination landing page",
+       "Customer site",
+       "Landing page category",
+       "Campaign category",
+       "Approved page owner",
+       "Primary call to action",
+       "Campaign tag",
+       "UTM source"
+      ],
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=5"
+      }
+     },
+     {
+      "name": "06 Suppression Categories",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Suppression category",
+       "Suppression description",
+       "Applies to campaign categories",
+       "Source field or file",
+       "Customer site or system",
+       "Suppression timing",
+       "Activation platform",
+       "Example campaign IDs"
+      ],
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=6"
+      }
+     },
+     {
+      "name": "07 Monthly Activation Summary",
+      "rows": 37,
+      "columns": 10,
+      "headers": [
+       "Month",
+       "Month label",
+       "Campaign category",
+       "Channel",
+       "Customer site",
+       "Campaign count",
+       "Activated audience count",
+       "Average activated audience count"
+      ],
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=7"
+      }
+     },
+     {
+      "name": "08 Payload Field Mapping",
+      "rows": 144,
+      "columns": 10,
+      "headers": [
+       "Campaign ID",
+       "Campaign name",
+       "Payload field",
+       "Data type",
+       "Transformation",
+       "Source flow",
+       "Site domain",
+       "Use in campaign"
+      ],
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=8"
+      }
+     },
+     {
+      "name": "09 Sender and Approval Log",
+      "rows": 37,
+      "columns": 16,
+      "headers": [
+       "Campaign ID",
+       "Campaign name",
+       "Campaign category",
+       "Marketing owner",
+       "Operator entity",
+       "Sender or buying account",
+       "Approval date",
+       "Approval reference"
+      ],
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=9"
+      }
+     },
+     {
+      "name": "10 Reconciliation",
+      "rows": 27,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Formula or source",
+       "Value",
+       "Related sheet"
+      ],
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 1,
+     "text": 8,
+     "unsupported": 15
+    },
+    "formulas": [
+     {
+      "sheet": "10 Reconciliation",
+      "sheet_index": 10,
+      "cell": "B13",
+      "formula": "=SUM(2180000,1475000,936400,1126300)",
+      "status": "ok",
+      "result": "5717700 (5,717,700)",
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=10"
+      }
+     },
+     {
+      "sheet": "10 Reconciliation",
+      "sheet_index": 10,
+      "cell": "B4",
+      "formula": "=DATE(2023,6,30)-DATE(2023,1,1)+1",
+      "status": "unsupported",
+      "result": "function DATE",
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=10"
+      }
+     },
+     {
+      "sheet": "10 Reconciliation",
+      "sheet_index": 10,
+      "cell": "B5",
+      "formula": "=COUNTA('01 Parties and Systems'![Party or system legal name])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=10"
+      }
+     },
+     {
+      "sheet": "10 Reconciliation",
+      "sheet_index": 10,
+      "cell": "B6",
+      "formula": "=COUNTA('02 Campaign Activation Log'![Campaign ID])",
+      "status": "unsupported",
+      "result": "cannot read \"'02 Campaign\"",
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=10"
+      }
+     },
+     {
+      "sheet": "10 Reconciliation",
+      "sheet_index": 10,
+      "cell": "B7",
+      "formula": "=COUNTIF('02 Campaign Activation Log'![Status],\"completed\")",
+      "status": "unsupported",
+      "result": "cannot read \"'02 Campaign\"",
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=10"
+      }
+     },
+     {
+      "sheet": "10 Reconciliation",
+      "sheet_index": 10,
+      "cell": "B8",
+      "formula": "=SUM('02 Campaign Activation Log'![Activated audience count])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 34826,
+       "preview": "http://localhost:8765/view/34826",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34826&idx=10"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 34827,
+    "file_name": "iwe-mobile-app-and-vault-app-sdk-tracking-configuration-export-q2-2023.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Export_Metadata",
+      "rows": 15,
+      "columns": 4,
+      "headers": [
+       "Metadata field",
+       "Metadata value",
+       "Data type",
+       "Applies to"
+      ],
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=0"
+      }
+     },
+     {
+      "name": "Parties_and_Roles",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Legal name",
+       "Short name",
+       "Role in export",
+       "Data role",
+       "App scope",
+       "Q2 2023 coverage"
+      ],
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=1"
+      }
+     },
+     {
+      "name": "App_Properties",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "App property",
+       "Operating entity",
+       "Platform",
+       "Identifier type",
+       "Bundle or package value",
+       "Publisher",
+       "Q2 2023 coverage start",
+       "Q2 2023 coverage end"
+      ],
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=2"
+      }
+     },
+     {
+      "name": "SDK_Event_Configuration",
+      "rows": 49,
+      "columns": 14,
+      "headers": [
+       "SDK name",
+       "Vendor",
+       "App property",
+       "Event trigger",
+       "Consent flag",
+       "Region scope",
+       "Platform",
+       "Payload fields (semicolon-delimited text)"
+      ],
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=3"
+      }
+     },
+     {
+      "name": "Event_Trigger_Catalog",
+      "rows": 19,
+      "columns": 10,
+      "headers": [
+       "Event trigger",
+       "Event label",
+       "SDK name",
+       "Vendor",
+       "Trigger condition",
+       "App property",
+       "Platform",
+       "Consent flag"
+      ],
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=4"
+      }
+     },
+     {
+      "name": "Payload_Field_Dictionary",
+      "rows": 33,
+      "columns": 9,
+      "headers": [
+       "Payload field",
+       "Data type",
+       "Field description",
+       "Applicable SDK name",
+       "Applicable event triggers",
+       "Platform",
+       "Consent flag dependency",
+       "Region scope"
+      ],
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=5"
+      }
+     },
+     {
+      "name": "Consent_Flags_Region_Scope",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Consent flag",
+       "Consent category",
+       "ConsentAxis preference key",
+       "Default state",
+       "Applies to SDK name",
+       "Vendor",
+       "Region scope",
+       "Platform"
+      ],
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=6"
+      }
+     },
+     {
+      "name": "SDK_Vendor_Inventory",
+      "rows": 9,
+      "columns": 11,
+      "headers": [
+       "SDK name",
+       "Vendor",
+       "SDK purpose",
+       "App property",
+       "Platform",
+       "Consent flag",
+       "Region scope",
+       "Event triggers"
+      ],
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=7"
+      }
+     },
+     {
+      "name": "Platform_Identifier_Settings",
+      "rows": 17,
+      "columns": 11,
+      "headers": [
+       "App property",
+       "Platform",
+       "Bundle or package value",
+       "SDK name",
+       "Vendor",
+       "Identifier type",
+       "Identifier access state",
+       "Consent flag"
+      ],
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=8"
+      }
+     },
+     {
+      "name": "Q2_Release_Config_Map",
+      "rows": 37,
+      "columns": 12,
+      "headers": [
+       "Release window",
+       "Release date",
+       "App property",
+       "Platform",
+       "Bundle or package value",
+       "SDK name",
+       "Vendor",
+       "Configuration version"
+      ],
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=9"
+      }
+     },
+     {
+      "name": "Raw_Configuration_Export",
+      "rows": 97,
+      "columns": 17,
+      "headers": [
+       "Export row ID",
+       "Export quarter",
+       "Coverage start",
+       "Coverage end",
+       "App property",
+       "Platform",
+       "Bundle or package value",
+       "SDK name"
+      ],
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=10"
+      }
+     },
+     {
+      "name": "Summary_Counts",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Summary metric",
+       "Formula or source",
+       "Q2 2023 value",
+       "Applies to sheet"
+      ],
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 1,
+     "unsupported": 16
+    },
+    "formulas": [
+     {
+      "sheet": "Summary_Counts",
+      "sheet_index": 11,
+      "cell": "B3",
+      "formula": "=DATEDIF(DATE(2023,4,1),DATE(2023,6,30),\"d\")+1",
+      "status": "unsupported",
+      "result": "function DATEDIF",
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=11"
+      }
+     },
+     {
+      "sheet": "Summary_Counts",
+      "sheet_index": 11,
+      "cell": "B4",
+      "formula": "=ROWS(Export_Metadata[Metadata field])",
+      "status": "unsupported",
+      "result": "function ROWS",
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=11"
+      }
+     },
+     {
+      "sheet": "Summary_Counts",
+      "sheet_index": 11,
+      "cell": "B5",
+      "formula": "=COUNTA(UNIQUE(Parties_and_Roles[Legal name]))",
+      "status": "unsupported",
+      "result": "function UNIQUE",
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=11"
+      }
+     },
+     {
+      "sheet": "Summary_Counts",
+      "sheet_index": 11,
+      "cell": "B6",
+      "formula": "=ROWS(App_Properties[App property])",
+      "status": "unsupported",
+      "result": "function ROWS",
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=11"
+      }
+     },
+     {
+      "sheet": "Summary_Counts",
+      "sheet_index": 11,
+      "cell": "B7",
+      "formula": "=COUNTA(UNIQUE(App_Properties[App property]))",
+      "status": "unsupported",
+      "result": "function UNIQUE",
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=11"
+      }
+     },
+     {
+      "sheet": "Summary_Counts",
+      "sheet_index": 11,
+      "cell": "B8",
+      "formula": "=COUNTA(UNIQUE(SDK_Event_Configuration[Vendor]))",
+      "status": "unsupported",
+      "result": "function UNIQUE",
+      "link": {
+       "doc_id": 34827,
+       "preview": "http://localhost:8765/view/34827",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34827&idx=11"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 34826,
+   "file_name": "iwe-and-vault-targeted-advertising-audience-activation-log-january-jun.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/11.0 Privacy Data Security Consumer and Trade Compliance/11.2 Privacy Operations and Security Incidents/iwe-and-vault-targeted-advertising-audience-activation-log-january-jun.xlsx",
+   "preview": "http://localhost:8765/view/34826"
+  },
+  {
+   "doc_id": 34827,
+   "file_name": "iwe-mobile-app-and-vault-app-sdk-tracking-configuration-export-q2-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/11.0 Privacy Data Security Consumer and Trade Compliance/11.2 Privacy Operations and Security Incidents/iwe-mobile-app-and-vault-app-sdk-tracking-configuration-export-q2-2023.xlsx",
+   "preview": "http://localhost:8765/view/34827"
+  }
+ ],
+ "search_text": "and vault sports-media-consolidation 11.0 Privacy Data Security Consumer and Trade Compliance/11.2 Privacy Operations and Security Incidents 2 documents (2 xlsx) in “11.0 Privacy Data Security Consumer and Trade Compliance/11.2 Privacy Operations and Security Incidents” share the phrase “and vault”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc., Ironclad Productions, LLC, ConsentAxis, Inc., AdSphere Marketing Technologies, Inc. 2 workbooks with 41 formulas (1 agree with the number beside them, 0 differ). They differ in their subject matter: for example iwe-and-vault-targeted-advertising-audience-activation-log-j stands out for targeted, retargeting, ticket, ironcladvault. field text value workbook title advertising audience june kind marketing Ironclad Wrestling Enterprises, Inc. Ironclad Productions, LLC ConsentAxis, Inc. AdSphere Marketing Technologies, Inc."
+}

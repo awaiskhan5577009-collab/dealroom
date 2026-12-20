@@ -1,0 +1,879 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-1-financial-statements-audit-and-management-accounts/kestrel",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts",
+ "cluster_phrase": "kestrel",
+ "cluster_slug": "kestrel",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “kestrel”. They run from 2023 to 2023-06-30. Companies named in many of them: Kestrel Biotherapeutics, Inc. They contain 99 dollar amounts, from $200,000 to $4.4B, and 0 percentages. 7 tables in 1 document. 1 workbooks with 25 formulas (2 agree with the number beside them, 0 differ). They differ in their subject matter: for example kestrel-internal-legal-contingency-certification-june-30-202 stands out for response, june, matters, certification.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "biotherapeutics",
+   "emerald",
+   "ridge",
+   "tower",
+   "bellevue",
+   "internal",
+   "legal",
+   "audit",
+   "work",
+   "product"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023-06-30"
+  ],
+  "size_chars": {
+   "smallest": 32008,
+   "largest": 43649
+  },
+  "per_document": [
+   {
+    "doc_id": 25010,
+    "file_name": "kestrel-internal-legal-contingency-certification-june-30-2023.docx",
+    "date": "2023-06-30",
+    "distinct_terms": [
+     "response",
+     "june",
+     "matters",
+     "certification",
+     "outside",
+     "population",
+     "letter",
+     "pierce"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Kestrel Internal Legal Contingency Certification - June 30 2023",
+      "Attention: Kestrel Biotherapeutics, Inc. Audit Engagement Team",
+      "1. Introduction and Purpose of Certification",
+      "2. Certifying Officers and Capacities"
+     ],
+     "numbers": [
+      "$5.0 million",
+      "$5.0 million",
+      "$5.0 million",
+      "$4.375 billion"
+     ],
+     "companies": [
+      "Homburg Meier AG",
+      "Kestrel Biotherapeutics International GmbH",
+      "Hokusan Pharmaceuticals Ltd."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25011,
+    "file_name": "kestrel-july-2023-flash-financial-package.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "flash",
+     "expense",
+     "text",
+     "operating",
+     "revenue",
+     "gross",
+     "close",
+     "subtotal"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cascadia Oncology Corp.",
+      "Pacific Crown Realty LLC",
+      "Alpvista Immobilien AG"
+     ],
+     "sheets": [
+      "Cover",
+      "Workbook Index",
+      "Executive Flash Summary",
+      "Revenue Summary - July 2023"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 99
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$4.375 billion",
+    "context": "Tax controversy audit response covering U.S. federal tax controversy matters and state income, franchise, sales and use tax controversy matters handled by Nordbridge for Kestrel; includes federal NOL carryforward context",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%224.375+billion%22",
+     "line": 149
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.375 billion",
+    "context": "Federal NOL carryforwards of $4.375 billion at December 31, 2022; federal general business/R&D credit carryforwards of $336.8 million at December 31, 2022; U.S. federal tax controversy matters; state income, franchise, s",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%224.375+billion%22",
+     "line": 182
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$650 million",
+    "context": "Kestrel corporate and securities matters; Craig Sedgwick departure on May 16, 2022; consulting fee of $1.2 million per year and non-compete through May 2025; Rakuyo Uroventix cost-allocation mediation over $185 million C",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22650+million%22",
+     "line": 167
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$621 million",
+    "context": "Kestrel corporate and securities matters; Craig Sedgwick departure on May 16, 2022; consulting fee of $1.2 million per year and non-compete through May 2025; Rakuyo Uroventix cost-allocation mediation over $185 million C",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22621+million%22",
+     "line": 167
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$336.8 million",
+    "context": "Tax controversy audit response covering U.S. federal tax controversy matters and state income, franchise, sales and use tax controversy matters handled by Nordbridge for Kestrel; includes federal NOL carryforward context",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22336.8+million%22",
+     "line": 149
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$336.8 million",
+    "context": "Federal NOL carryforwards of $4.375 billion at December 31, 2022; federal general business/R&D credit carryforwards of $336.8 million at December 31, 2022; U.S. federal tax controversy matters; state income, franchise, s",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22336.8+million%22",
+     "line": 182
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$250 million",
+    "context": "In re Lymvedan Products Liability Litigation, MDL No. 2986 in the Northern District of California; 47 actions consolidated; products-liability insurance tower of $250 million per occurrence with $10 million self-insured ",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22250+million%22",
+     "line": 176
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$220 million",
+    "context": "Employment and benefits matters; senior executive change-in-control severance pool of approximately $185 million for approximately 12 individuals on double-trigger arrangements; unvested equity subject to change-in-contr",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22220+million%22",
+     "line": 179
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$190 million",
+    "context": "Kestrel corporate and securities matters; Craig Sedgwick departure on May 16, 2022; consulting fee of $1.2 million per year and non-compete through May 2025; Rakuyo Uroventix cost-allocation mediation over $185 million C",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22190+million%22",
+     "line": 167
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$185 million",
+    "context": "Kestrel corporate and securities matters; Craig Sedgwick departure on May 16, 2022; consulting fee of $1.2 million per year and non-compete through May 2025; Rakuyo Uroventix cost-allocation mediation over $185 million C",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22185+million%22",
+     "line": 167
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$185 million",
+    "context": "Employment and benefits matters; senior executive change-in-control severance pool of approximately $185 million for approximately 12 individuals on double-trigger arrangements; unvested equity subject to change-in-contr",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22185+million%22",
+     "line": 179
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$74,000,000",
+    "context": "$74,000,000",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%2274000000%22",
+     "line": 298
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$200,000",
+   "$4.4B"
+  ]
+ },
+ "tables": {
+  "count": 7,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 25010,
+    "file_name": "kestrel-internal-legal-contingency-certification-june-30-2023.docx",
+    "table_index": 3,
+    "rows": 10,
+    "columns": 11,
+    "header": [
+     "Matter category",
+     "Primary outside counsel response",
+     "Opening balance",
+     "Current-period additions",
+     "Current-period reductions / payments",
+     "Foreign exchange or reclassification adjustments",
+     "Ending balance at June 30, 2023",
+     "General ledger account",
+     "General ledger balance at June 30, 2023",
+     "Reconciliation difference"
+    ],
+    "first_rows": [
+     [
+      "Corporate / commercial / governance matters",
+      "Marchetti & Vandenburg LLP",
+      "$4,600,000",
+      "$700,000",
+      "$(900,000)",
+      "$0",
+      "$4,400,000",
+      "2305-100 Legal Contingency Accrual"
+     ],
+     [
+      "Patent litigation and ADC platform IP matters",
+      "Redwood & Cass LLP",
+      "$12,800,000",
+      "$4,200,000",
+      "$(3,000,000)",
+      "$0",
+      "$14,000,000",
+      "2305-120 IP Litigation Accrual"
+     ]
+    ],
+    "introduced_by": "The table below reflects the structure of the Finance reconciliation maintained for the June 30, 2023 quarterly review. Amounts are stated i",
+    "summary": "10 rows x 11 columns: Matter category, Primary outside counsel response, Opening balance, Current-period additions, Current-period reductions / payments, Foreign exchange or reclassification adjustments",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22Matter+category%22"
+    }
+   },
+   {
+    "doc_id": 25010,
+    "file_name": "kestrel-internal-legal-contingency-certification-june-30-2023.docx",
+    "table_index": 6,
+    "rows": 10,
+    "columns": 8,
+    "header": [
+     "Matter category",
+     "Outside counsel response reference",
+     "Rollforward ending balance at June 30, 2023",
+     "General ledger account",
+     "General ledger balance at June 30, 2023",
+     "Difference",
+     "Finance review status",
+     "CFO oversight"
+    ],
+    "first_rows": [
+     [
+      "Corporate / commercial / governance matters",
+      "Marchetti & Vandenburg LLP",
+      "$4,400,000",
+      "2305-100 Legal Contingency Accrual",
+      "$4,400,000",
+      "$0",
+      "Reviewed and tied to general ledger",
+      "Toby E. Sinclair, Chief Financial Officer"
+     ],
+     [
+      "Patent litigation and ADC platform IP matters",
+      "Redwood & Cass LLP",
+      "$14,000,000",
+      "2305-120 IP Litigation Accrual",
+      "$14,000,000",
+      "$0",
+      "Reviewed and tied to general ledger",
+      "Toby E. Sinclair, Chief Financial Officer"
+     ]
+    ],
+    "introduced_by": "The following summary supports Finance’s certification that the Legal Contingency Rollforward was reconciled to the general ledger as of Jun",
+    "summary": "10 rows x 8 columns: Matter category, Outside counsel response reference, Rollforward ending balance at June 30, 2023, General ledger account, General ledger balance at June 30, 2023, Difference",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22Matter+category%22"
+    }
+   },
+   {
+    "doc_id": 25010,
+    "file_name": "kestrel-internal-legal-contingency-certification-june-30-2023.docx",
+    "table_index": 4,
+    "rows": 9,
+    "columns": 8,
+    "header": [
+     "Response no.",
+     "Outside counsel firm",
+     "Exact response title",
+     "Date / effective date",
+     "Recipient",
+     "Primary subject matter",
+     "Status",
+     "Folder location or control reference"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Marchetti & Vandenburg LLP",
+      "Marchetti & Vandenburg LLP Audit Response Letter -",
+      "March 3, 2023",
+      "Alderwick & Pierce LLP",
+      "Corporate, securities, governance, M&A and general",
+      "Included in the Audit-Response Population",
+      "4.0 Finance and Reporting/4.1 Financial Statements"
+     ],
+     [
+      "2",
+      "Redwood & Cass LLP",
+      "Redwood & Cass LLP Audit Response Letter - FY2022 ",
+      "February 24, 2023",
+      "Alderwick & Pierce LLP",
+      "Hokusan patent litigation and patent-related proce",
+      "Included in the Audit-Response Population",
+      "4.0 Finance and Reporting/4.1 Financial Statements"
+     ]
+    ],
+    "introduced_by": "The following matrix identifies the outside counsel audit-response population maintained by Kestrel Legal and Finance for Alderwick & Pierce",
+    "summary": "9 rows x 8 columns: Response no., Outside counsel firm, Exact response title, Date / effective date, Recipient, Primary subject matter",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22Response+no.%22"
+    }
+   },
+   {
+    "doc_id": 25010,
+    "file_name": "kestrel-internal-legal-contingency-certification-june-30-2023.docx",
+    "table_index": 1,
+    "rows": 9,
+    "columns": 6,
+    "header": [
+     "No.",
+     "Outside Counsel Response",
+     "Date / Effective Date",
+     "Counsel",
+     "Subject Matter Covered",
+     "Population Status"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Marchetti & Vandenburg LLP Audit Response Letter -",
+      "March 3, 2023",
+      "Marchetti & Vandenburg LLP",
+      "Kestrel corporate, securities, governance, M&A and",
+      "Included in the Audit-Response Population"
+     ],
+     [
+      "2",
+      "Redwood & Cass LLP Audit Response Letter - FY2022 ",
+      "February 24, 2023",
+      "Redwood & Cass LLP",
+      "FY2022 annual audit legal response covering Kestre",
+      "Included in the Audit-Response Population"
+     ]
+    ],
+    "introduced_by": "7.1 Audit-Response Population Table",
+    "summary": "9 rows x 6 columns: No., Outside Counsel Response, Date / Effective Date, Counsel, Subject Matter Covered, Population Status",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22Outside+Counsel+Response%22"
+    }
+   },
+   {
+    "doc_id": 25010,
+    "file_name": "kestrel-internal-legal-contingency-certification-june-30-2023.docx",
+    "table_index": 5,
+    "rows": 9,
+    "columns": 6,
+    "header": [
+     "Outside counsel firm",
+     "Legal Inquiry circulated by Kestrel Legal",
+     "Response title",
+     "Response date / effective date",
+     "Response received / maintained in audit-response folder",
+     "Kestrel Legal owner"
+    ],
+    "first_rows": [
+     [
+      "Marchetti & Vandenburg LLP",
+      "Yes — Alderwick & Pierce LLP legal inquiry circula",
+      "Marchetti & Vandenburg LLP Audit Response Letter -",
+      "March 3, 2023",
+      "Yes — maintained in 4.0 Finance and Reporting/4.1 ",
+      "Susanna B. Whitfield, General Counsel"
+     ],
+     [
+      "Redwood & Cass LLP",
+      "Yes — Alderwick & Pierce LLP legal inquiry circula",
+      "Redwood & Cass LLP Audit Response Letter - FY2022 ",
+      "February 24, 2023",
+      "Yes — maintained in 4.0 Finance and Reporting/4.1 ",
+      "Kestrel Legal under supervision of Susanna B. Whit"
+     ]
+    ],
+    "introduced_by": "The following tracking schedule records the circulation of Alderwick & Pierce LLP’s Legal Inquiry to the outside counsel firms listed in thi",
+    "summary": "9 rows x 6 columns: Outside counsel firm, Legal Inquiry circulated by Kestrel Legal, Response title, Response date / effective date, Response received / maintained in audit-response folder, Kestrel Legal owner",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22Outside+counsel+firm%22"
+    }
+   },
+   {
+    "doc_id": 25010,
+    "file_name": "kestrel-internal-legal-contingency-certification-june-30-2023.docx",
+    "table_index": 0,
+    "rows": 9,
+    "columns": 3,
+    "header": [
+     "Outside Counsel Firm",
+     "Response Included in Audit-Response Population",
+     "Principal Coverage Area"
+    ],
+    "first_rows": [
+     [
+      "Marchetti & Vandenburg LLP",
+      "FY2022 annual audit response",
+      "Corporate, securities, governance, M&A and general"
+     ],
+     [
+      "Redwood & Cass LLP",
+      "FY2022 annual audit response",
+      "Hokusan patent litigation and patent-related proce"
+     ]
+    ],
+    "introduced_by": "6.2 Outside Counsel Firms Receiving the Legal Inquiry",
+    "summary": "9 rows x 3 columns: Outside Counsel Firm, Response Included in Audit-Response Population, Principal Coverage Area",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22Outside+Counsel+Firm%22"
+    }
+   },
+   {
+    "doc_id": 25010,
+    "file_name": "kestrel-internal-legal-contingency-certification-june-30-2023.docx",
+    "table_index": 2,
+    "rows": 8,
+    "columns": 3,
+    "header": [
+     "Legal Category",
+     "Outside Counsel Response(s)",
+     "Key Matter References"
+    ],
+    "first_rows": [
+     [
+      "Corporate, securities, governance, M&A and general",
+      "Marchetti & Vandenburg LLP Audit Response Letter -",
+      "Kestrel corporate and securities matters; Craig Se"
+     ],
+     [
+      "Patent litigation and ADC platform IP matters",
+      "Redwood & Cass LLP Audit Response Letter - FY2022 ",
+      "Kestrel Biotherapeutics, Inc. v. Hokusan Pharmaceu"
+     ]
+    ],
+    "introduced_by": "Kestrel Legal grouped the Audit-Response Population by legal category for purposes of the June 30, 2023 quarterly review and to support Fina",
+    "summary": "8 rows x 3 columns: Legal Category, Outside Counsel Response(s), Key Matter References",
+    "link": {
+     "doc_id": 25010,
+     "preview": "http://localhost:8765/view/25010?q=%22Legal+Category%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 25,
+  "formula_status": {
+   "ok": 2,
+   "text": 17,
+   "unsupported": 6
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 25011,
+    "file_name": "kestrel-july-2023-flash-financial-package.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Format or Unit"
+      ],
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=0"
+      }
+     },
+     {
+      "name": "Workbook Index",
+      "rows": 14,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Content",
+       "Primary Date or Period",
+       "Primary Unit",
+       "Linked Output"
+      ],
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=1"
+      }
+     },
+     {
+      "name": "Executive Flash Summary",
+      "rows": 17,
+      "columns": 6,
+      "headers": [
+       "Section",
+       "Metric",
+       "July 2023 Flash Amount or Count",
+       "Unit",
+       "Source Sheet",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=2"
+      }
+     },
+     {
+      "name": "Revenue Summary - July 2023",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Line Type",
+       "Product or Category",
+       "July 2023 Flash Amount ($mm)",
+       "Formula or Source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=3"
+      }
+     },
+     {
+      "name": "Flash Income Statement",
+      "rows": 20,
+      "columns": 6,
+      "headers": [
+       "Line Item",
+       "Category",
+       "July 2023 Flash Amount ($mm)",
+       "Sign Convention",
+       "Source Sheet or Input",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=4"
+      }
+     },
+     {
+      "name": "Operating Expense Detail",
+      "rows": 25,
+      "columns": 6,
+      "headers": [
+       "Expense Area",
+       "Expense Category",
+       "July 2023 Flash Amount ($mm)",
+       "Income Statement Mapping",
+       "Source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=5"
+      }
+     },
+     {
+      "name": "Working Capital - Jul 31",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Line Item",
+       "Balance Sheet Category",
+       "July 31, 2023 Amount ($mm)",
+       "Display Amount ($mm)",
+       "Formula or Source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=6"
+      }
+     },
+     {
+      "name": "Debt Snapshot",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Instrument",
+       "Principal or Drawn Amount ($mm)",
+       "Commitment ($mm)",
+       "Coupon or Rate",
+       "Maturity Date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=7"
+      }
+     },
+     {
+      "name": "Commercial Products and Metrics",
+      "rows": 15,
+      "columns": 7,
+      "headers": [
+       "Product or Metric",
+       "Type",
+       "Authorization or Identifier",
+       "Partner or Counterparty",
+       "July 2023 Metric",
+       "Unit",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=8"
+      }
+     },
+     {
+      "name": "Headcount by Geography",
+      "rows": 14,
+      "columns": 6,
+      "headers": [
+       "Geography",
+       "Primary Site",
+       "Entity or Affiliate",
+       "FTEs",
+       "Physical Presence Type",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=9"
+      }
+     },
+     {
+      "name": "Facilities and Lease Data",
+      "rows": 17,
+      "columns": 11,
+      "headers": [
+       "Location",
+       "Country",
+       "Facility Type",
+       "Occupancy or Ownership",
+       "Address",
+       "Size",
+       "Lease Expiry",
+       "Annual Base Rent"
+      ],
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=10"
+      }
+     },
+     {
+      "name": "Month-End Close Status",
+      "rows": 12,
+      "columns": 5,
+      "headers": [
+       "Area",
+       "Flash Treatment",
+       "Linked Sheet",
+       "Adjustment Mechanism",
+       "Status Label"
+      ],
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 2,
+     "text": 17,
+     "unsupported": 6
+    },
+    "formulas": [
+     {
+      "sheet": "Revenue Summary - July 2023",
+      "sheet_index": 3,
+      "cell": "D15",
+      "formula": "=199.0 + (-47.8) - 151.2",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=3"
+      }
+     },
+     {
+      "sheet": "Working Capital - Jul 31",
+      "sheet_index": 6,
+      "cell": "E11",
+      "formula": "=SUM(432.6,615.8,92.1,-287.4,-301.6,-226.2,-111.5)",
+      "status": "ok",
+      "result": "213.8",
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=6"
+      }
+     },
+     {
+      "sheet": "Revenue Summary - July 2023",
+      "sheet_index": 3,
+      "cell": "D6",
+      "formula": "=SUM(Lymvedan gross product revenue,Uroventix gross product revenue,Cerviax gross product revenue,Herantib gross product revenue)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=3"
+      }
+     },
+     {
+      "sheet": "Revenue Summary - July 2023",
+      "sheet_index": 3,
+      "cell": "D11",
+      "formula": "=SUM(Product discounts and distribution fees,Medicaid Medicare and statutory rebates / chargebacks,Commercial rebates and payer access fees,Returns reserve co-pay and other revenue deductions)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=3"
+      }
+     },
+     {
+      "sheet": "Revenue Summary - July 2023",
+      "sheet_index": 3,
+      "cell": "D12",
+      "formula": "=Gross product revenue + Total gross-to-net deductions",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=3"
+      }
+     },
+     {
+      "sheet": "Flash Income Statement",
+      "sheet_index": 4,
+      "cell": "E6",
+      "formula": "=SUM(Cost of product sales,Royalty and profit-share cost of sales,Inventory reserves freight and obsolescence)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25011,
+       "preview": "http://localhost:8765/view/25011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25011&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25010,
+   "file_name": "kestrel-internal-legal-contingency-certification-june-30-2023.docx",
+   "type": "docx",
+   "date": "2023-06-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/kestrel-internal-legal-contingency-certification-june-30-2023.docx",
+   "preview": "http://localhost:8765/view/25010"
+  },
+  {
+   "doc_id": 25011,
+   "file_name": "kestrel-july-2023-flash-financial-package.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/kestrel-july-2023-flash-financial-package.xlsx",
+   "preview": "http://localhost:8765/view/25011"
+  }
+ ],
+ "search_text": "kestrel pharma-pipeline-acquisition 4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts 2 documents (1 docx, 1 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “kestrel”. They run from 2023 to 2023-06-30. Companies named in many of them: Kestrel Biotherapeutics, Inc. They contain 99 dollar amounts, from $200,000 to $4.4B, and 0 percentages. 7 tables in 1 document. 1 workbooks with 25 formulas (2 agree with the number beside them, 0 differ). They differ in their subject matter: for example kestrel-internal-legal-contingency-certification-june-30-202 stands out for response, june, matters, certification. biotherapeutics emerald ridge tower bellevue internal legal audit work product Kestrel Biotherapeutics, Inc."
+}

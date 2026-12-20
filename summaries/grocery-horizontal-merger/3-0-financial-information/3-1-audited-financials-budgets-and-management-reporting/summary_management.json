@@ -1,0 +1,845 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/3-0-financial-information-3-1-audited-financials-budgets-and-management-reportin/management",
+ "deal": "grocery-horizontal-merger",
+ "folder": "3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting",
+ "cluster_phrase": "management",
+ "cluster_slug": "management",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting” share the phrase “management”. They run from 2023 to 2024. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 2 workbooks with 209 formulas (3 agree with the number beside them, 1 differ). They differ in their subject matter: for example blue-ridge-grocers-fy2023-and-fy2024-ytd-private-label-manag stands out for sales, earnout, period, calculated.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "reference",
+   "basis",
+   "workbook"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Line Item",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula / Source",
+    "workbooks": 2
+   },
+   {
+    "name": "Expected Value",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 49763,
+   "largest": 68738
+  },
+  "per_document": [
+   {
+    "doc_id": 14614,
+    "file_name": "blue-ridge-grocers-fy2023-and-fy2024-ytd-private-label-management-acco.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "sales",
+     "earnout",
+     "period",
+     "calculated",
+     "gross",
+     "fiscal",
+     "year",
+     "items"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood IP Holdings, LLC"
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Brand_Register",
+      "Fiscal_Calendar",
+      "Net_Sales_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 14692,
+    "file_name": "merrimack-divestco-july-2024-working-capital-management-estimate.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "reserve",
+     "stores",
+     "transferred",
+     "merrimack",
+     "estimate",
+     "riverbend",
+     "perimeter",
+     "northgate"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00 Cover & Control",
+      "01 Merrimack Perimeter",
+      "02 APA Target & Exhibit F",
+      "03 Treasury Estimate Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 209,
+  "formula_status": {
+   "computed": 1,
+   "differs": 1,
+   "error": 2,
+   "ok": 3,
+   "text": 75,
+   "unsupported": 127
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 13498,
+    "refs": 53,
+    "link": {
+     "doc_id": 13498,
+     "preview": "http://localhost:8765/view/13498"
+    }
+   },
+   {
+    "doc_id": 13490,
+    "refs": 11,
+    "link": {
+     "doc_id": 13490,
+     "preview": "http://localhost:8765/view/13490"
+    }
+   },
+   {
+    "doc_id": 13491,
+    "refs": 8,
+    "link": {
+     "doc_id": 13491,
+     "preview": "http://localhost:8765/view/13491"
+    }
+   },
+   {
+    "doc_id": 13484,
+    "refs": 2,
+    "link": {
+     "doc_id": 13484,
+     "preview": "http://localhost:8765/view/13484"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 14614,
+    "file_name": "blue-ridge-grocers-fy2023-and-fy2024-ytd-private-label-management-acco.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 22,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference / Basis"
+      ],
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=0"
+      }
+     },
+     {
+      "name": "Brand_Register",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "Brand Name",
+       "Brand Type",
+       "Brand Owner Referenced",
+       "Brand Operator",
+       "Reporting Company",
+       "Management Account Scope",
+       "Included in Brand P&L",
+       "Included in Earnout Support"
+      ],
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=1"
+      }
+     },
+     {
+      "name": "Fiscal_Calendar",
+      "rows": 22,
+      "columns": 8,
+      "headers": [
+       "Fiscal Year",
+       "Period Label",
+       "Period Start Date",
+       "Period End Date",
+       "YTD Cutoff Flag",
+       "Included in FY2023 Net Sales",
+       "Included in FY2024 YTD Net Sales",
+       "Comments"
+      ],
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=2"
+      }
+     },
+     {
+      "name": "Net_Sales_Summary",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Line Item",
+       "Brand Name",
+       "Fiscal Period",
+       "Period End / Cutoff Date",
+       "Net Sales ($)",
+       "Net Sales ($B)",
+       "Source Sheet",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=3"
+      }
+     },
+     {
+      "name": "Period_Sales_Detail",
+      "rows": 32,
+      "columns": 10,
+      "headers": [
+       "Brand Name",
+       "Fiscal Year",
+       "Period Label",
+       "Period End Date",
+       "Gross Sales ($)",
+       "Returns and Allowances ($)",
+       "Promotional Deductions ($)",
+       "Other Net Sales Deductions ($)"
+      ],
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=4"
+      }
+     },
+     {
+      "name": "Category_Sales_Detail",
+      "rows": 52,
+      "columns": 11,
+      "headers": [
+       "Brand Name",
+       "Fiscal Year",
+       "Period Label",
+       "Product Category",
+       "Gross Sales ($)",
+       "Returns and Allowances ($)",
+       "Promotional Deductions ($)",
+       "Other Net Sales Deductions ($)"
+      ],
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=5"
+      }
+     },
+     {
+      "name": "FY2023_Brand_PL",
+      "rows": 70,
+      "columns": 6,
+      "headers": [
+       "P&L Line Item",
+       "Brand Name",
+       "Amount ($)",
+       "% of Net Sales",
+       "Source / Mapping",
+       "Formula"
+      ],
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=6"
+      }
+     },
+     {
+      "name": "FY2024_YTD_Brand_PL",
+      "rows": 70,
+      "columns": 6,
+      "headers": [
+       "P&L Line Item",
+       "Brand Name",
+       "Amount ($)",
+       "% of Net Sales",
+       "Source / Mapping",
+       "Formula"
+      ],
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=7"
+      }
+     },
+     {
+      "name": "Earnout_Support_COC",
+      "rows": 15,
+      "columns": 11,
+      "headers": [
+       "Line Item",
+       "Brand Name",
+       "Sales Period",
+       "Sales Base ($)",
+       "Change-of-Control Earnout Percentage",
+       "Gross Implied Earnout ($)",
+       "Offset Applied ($)",
+       "Setoff Applied ($)"
+      ],
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=8"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 25,
+      "columns": 8,
+      "headers": [
+       "Reconciliation Item",
+       "Brand Name",
+       "Fiscal Period",
+       "Source Amount ($)",
+       "Adjustment Amount ($)",
+       "Reconciled Amount ($)",
+       "Destination Sheet",
+       "Tie-Out Formula"
+      ],
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=9"
+      }
+     },
+     {
+      "name": "Controls_Checks",
+      "rows": 25,
+      "columns": 6,
+      "headers": [
+       "Check ID",
+       "Control Check",
+       "Expected Value",
+       "Calculated Value",
+       "Status Formula",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 1,
+     "differs": 1,
+     "error": 2,
+     "ok": 2,
+     "text": 75,
+     "unsupported": 68
+    },
+    "formulas": [
+     {
+      "sheet": "Earnout_Support_COC",
+      "sheet_index": 8,
+      "cell": "K5",
+      "formula": "=SUM(J2:J3)",
+      "status": "differs",
+      "result": "27250000 (27,250,000)",
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=8"
+      }
+     },
+     {
+      "sheet": "Earnout_Support_COC",
+      "sheet_index": 8,
+      "cell": "K9",
+      "formula": "=SUM(G2:I3)",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=8"
+      }
+     },
+     {
+      "sheet": "Earnout_Support_COC",
+      "sheet_index": 8,
+      "cell": "K15",
+      "formula": "=3600000000*1.25%",
+      "status": "ok",
+      "result": "45000000 (45,000,000)",
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=8"
+      }
+     },
+     {
+      "sheet": "Net_Sales_Summary",
+      "sheet_index": 3,
+      "cell": "H4",
+      "formula": "=SUM(E1:E2)",
+      "status": "computed",
+      "result": "2180000000 (2,180,000,000)",
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=3"
+      }
+     },
+     {
+      "sheet": "Net_Sales_Summary",
+      "sheet_index": 3,
+      "cell": "H5",
+      "formula": "=SUMIFS(Period_Sales_Detail Net Sales, FY2023, Included TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=3"
+      }
+     },
+     {
+      "sheet": "Net_Sales_Summary",
+      "sheet_index": 3,
+      "cell": "H6",
+      "formula": "=SUMIFS(Period_Sales_Detail Net Sales, FY2024, Included TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 14614,
+       "preview": "http://localhost:8765/view/14614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14614&idx=3"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 14692,
+    "file_name": "merrimack-divestco-july-2024-working-capital-management-estimate.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "00 Cover & Control",
+      "rows": 21,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Workbook Value",
+       "Date / Amount Format",
+       "Reference / Location"
+      ],
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=0"
+      }
+     },
+     {
+      "name": "01 Merrimack Perimeter",
+      "rows": 28,
+      "columns": 7,
+      "headers": [
+       "Perimeter Category",
+       "Perimeter Item",
+       "Count / Value",
+       "Reporting Entity / Asset Owner",
+       "Buyer Reference",
+       "Reference Schedule",
+       "Working-Capital Use"
+      ],
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=1"
+      }
+     },
+     {
+      "name": "02 APA Target & Exhibit F",
+      "rows": 19,
+      "columns": 7,
+      "headers": [
+       "Reference",
+       "Working-Capital Element",
+       "Treatment",
+       "Sign Convention",
+       "Amount $M",
+       "Display Amount",
+       "Definition / Notes"
+      ],
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=2"
+      }
+     },
+     {
+      "name": "03 Treasury Estimate Summary",
+      "rows": 36,
+      "columns": 8,
+      "headers": [
+       "Line No.",
+       "Category",
+       "Estimate Line Item",
+       "Treatment",
+       "Amount $M",
+       "Display Amount",
+       "Formula / Source",
+       "Counterparty / Direction"
+      ],
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=3"
+      }
+     },
+     {
+      "name": "04 Inventory Reserve Matrix",
+      "rows": 40,
+      "columns": 8,
+      "headers": [
+       "Inventory Reserve Line",
+       "Perimeter / Basis",
+       "Inventory Balance $M",
+       "Reserve Required $M",
+       "Treasury Estimate Reserve $M",
+       "NWC Effect $M",
+       "Formula / Source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=4"
+      }
+     },
+     {
+      "name": "05 Gift Cards & Customer Credit",
+      "rows": 25,
+      "columns": 9,
+      "headers": [
+       "Banner Group",
+       "Liability Category",
+       "Amount $M",
+       "Display Amount",
+       "Treasury Estimate Line $M",
+       "NWC Effect $M",
+       "Formula / Source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=5"
+      }
+     },
+     {
+      "name": "06 Recomputed WC Adjustment",
+      "rows": 19,
+      "columns": 8,
+      "headers": [
+       "Step",
+       "Line Item",
+       "Amount $M",
+       "Display Amount",
+       "Add / Deduct",
+       "Formula / Source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=6"
+      }
+     },
+     {
+      "name": "07 NWC Ledger Detail",
+      "rows": 47,
+      "columns": 9,
+      "headers": [
+       "Account Category",
+       "Subcategory",
+       "Exhibit F Treatment",
+       "Asset / Liability",
+       "July 31, 2024 Estimate $M",
+       "Recomputed Update $M",
+       "NWC Amount $M",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=7"
+      }
+     },
+     {
+      "name": "08 Store-Level WC Detail",
+      "rows": 40,
+      "columns": 17,
+      "headers": [
+       "Store ID",
+       "Banner",
+       "Banner Group",
+       "State",
+       "Owner",
+       "Perimeter Source",
+       "Original 413-Store Flag",
+       "April 2024 Added Store Flag"
+      ],
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=8"
+      }
+     },
+     {
+      "name": "09 Inventory Aging Detail",
+      "rows": 37,
+      "columns": 9,
+      "headers": [
+       "Store ID / Subtotal",
+       "Banner Group",
+       "Inventory Age Bucket",
+       "Inventory Balance $M",
+       "Reserve Matrix Category",
+       "Reserve Required $M",
+       "Treasury Estimate Reserve $M",
+       "NWC Effect $M"
+      ],
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=9"
+      }
+     },
+     {
+      "name": "10 Banner & Brand P&L Linkage",
+      "rows": 19,
+      "columns": 8,
+      "headers": [
+       "Banner / Brand",
+       "Grouping Type",
+       "Store Count",
+       "FY2023 Adjusted EBITDA $M",
+       "Gift Card and Customer-Credit Liability $M",
+       "Inventory Reserve Link",
+       "Working-Capital Source Sheet",
+       "Reference Schedule"
+      ],
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=10"
+      }
+     },
+     {
+      "name": "11 DC & Office WC Detail",
+      "rows": 19,
+      "columns": 12,
+      "headers": [
+       "Facility / Office",
+       "Facility Type",
+       "Location",
+       "Asset Owner / Tenant",
+       "Included in Perimeter",
+       "Inventory $M",
+       "Trade Accounts Receivable $M",
+       "Trade Accounts Payable $M"
+      ],
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 1,
+     "unsupported": 59
+    },
+    "formulas": [
+     {
+      "sheet": "05 Gift Cards & Customer Credit",
+      "sheet_index": 5,
+      "cell": "G23",
+      "formula": "=104 + 139 + 336",
+      "status": "ok",
+      "result": "579",
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=5"
+      }
+     },
+     {
+      "sheet": "03 Treasury Estimate Summary",
+      "sheet_index": 3,
+      "cell": "G4",
+      "formula": "=$902.0M - $825.0M",
+      "status": "unsupported",
+      "result": "cannot read '$902.0M - $8'",
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=3"
+      }
+     },
+     {
+      "sheet": "03 Treasury Estimate Summary",
+      "sheet_index": 3,
+      "cell": "G7",
+      "formula": "=$1,000.0M + $150.0M",
+      "status": "unsupported",
+      "result": "cannot read '$1,000.0M + '",
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=3"
+      }
+     },
+     {
+      "sheet": "03 Treasury Estimate Summary",
+      "sheet_index": 3,
+      "cell": "G10",
+      "formula": "=$108.0M + $24.0M",
+      "status": "unsupported",
+      "result": "cannot read '$108.0M + $2'",
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=3"
+      }
+     },
+     {
+      "sheet": "03 Treasury Estimate Summary",
+      "sheet_index": 3,
+      "cell": "G13",
+      "formula": "=($210.0M) + ($40.0M)",
+      "status": "unsupported",
+      "result": "cannot read '$210.0M) + ('",
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=3"
+      }
+     },
+     {
+      "sheet": "03 Treasury Estimate Summary",
+      "sheet_index": 3,
+      "cell": "G16",
+      "formula": "=($105.0M) + ($25.0M)",
+      "status": "unsupported",
+      "result": "cannot read '$105.0M) + ('",
+      "link": {
+       "doc_id": 14692,
+       "preview": "http://localhost:8765/view/14692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14692&idx=3"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14614,
+   "file_name": "blue-ridge-grocers-fy2023-and-fy2024-ytd-private-label-management-acco.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting/blue-ridge-grocers-fy2023-and-fy2024-ytd-private-label-management-acco.xlsx",
+   "preview": "http://localhost:8765/view/14614"
+  },
+  {
+   "doc_id": 14692,
+   "file_name": "merrimack-divestco-july-2024-working-capital-management-estimate.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting/merrimack-divestco-july-2024-working-capital-management-estimate.xlsx",
+   "preview": "http://localhost:8765/view/14692"
+  }
+ ],
+ "search_text": "management grocery-horizontal-merger 3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting 2 documents (2 xlsx) in “3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting” share the phrase “management”. They run from 2023 to 2024. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 2 workbooks with 209 formulas (3 agree with the number beside them, 1 differ). They differ in their subject matter: for example blue-ridge-grocers-fy2023-and-fy2024-ytd-private-label-manag stands out for sales, earnout, period, calculated. cover control field text value date number reference basis workbook Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

@@ -1,0 +1,264 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/2-0-transaction-documents-and-signing-records-2-3-advisor-engagements-and-deal-p/settlement",
+ "deal": "media-recap",
+ "folder": "2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials",
+ "cluster_phrase": "settlement",
+ "cluster_slug": "settlement",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials” share the phrase “settlement”. They contain 10 dollar amounts, from $2.3M to $31.5M, and 0 percentages. They differ in their subject matter: for example cavalry-toys-settlement-correspondence-marketing-support.eml stands out for cavalry, marketing, spend, ledger.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "correspondence",
+   "support",
+   "message",
+   "meridian",
+   "attached",
+   "dated",
+   "requires",
+   "lists",
+   "does"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [
+   {
+    "text": "$22,000,000",
+    "kind": "money",
+    "documents": 2,
+    "context": "As set out in the attached letter, the Cavalry Toys settlement agreement is dated February 14, 2024, and the settlement agreement parties are Meridian IP Holdin",
+    "link": {
+     "doc_id": 17618,
+     "preview": "http://localhost:8765/view/17618?q=%2222000000%22",
+     "line": 7
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 3003,
+   "largest": 3749
+  },
+  "per_document": [
+   {
+    "doc_id": 17618,
+    "file_name": "cavalry-toys-settlement-correspondence-marketing-support.eml",
+    "date": null,
+    "distinct_terms": [
+     "cavalry",
+     "marketing",
+     "spend",
+     "ledger",
+     "august",
+     "toys",
+     "qualifying",
+     "orders"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$3,800,000",
+      "$2,300,000",
+      "$6,100,000"
+     ],
+     "companies": [
+      "Cavalry Toys & Consumer Products, Inc.",
+      "Meridian IP Holdings, LLC",
+      "Meridian Media Group, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 17631,
+    "file_name": "guild-residual-settlement-term-sheet-transmittal-wga-sag-aftra-dga.eml",
+    "date": null,
+    "distinct_terms": [
+     "term",
+     "residual",
+     "sheet",
+     "corrected",
+     "aftra",
+     "residuals",
+     "accrual",
+     "tracking"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. WGA Residuals Settlement Term Sheet - 2021-2023 Streaming Reports, dated July 18, 2024.",
+      "2. SAG-AFTRA Residuals Settlement Term Sheet - Performer Residual Data, dated July 24, 2024.",
+      "3. DGA Residuals Settlement Term Sheet - Director Residual Claims, dated July 26, 2024.",
+      "4. Q2 2024 Legal Accrual Schedule - Finance and Legal Close, dated June 30, 2024."
+     ],
+     "numbers": [
+      "$31,500,000",
+      "$18,700,000",
+      "$2,500,000",
+      "$14,000,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 10
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$31,500,000",
+    "context": "- WGA Section 2 requires Meridian to pay $31,500,000 to the WGA residuals escrow account no later than September 30, 2024.",
+    "link": {
+     "doc_id": 17631,
+     "preview": "http://localhost:8765/view/17631?q=%2231500000%22",
+     "line": 11
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$22,000,000",
+    "context": "As set out in the attached letter, the Cavalry Toys settlement agreement is dated February 14, 2024, and the settlement agreement parties are Meridian IP Holdings, LLC and Cavalry Toys & Consumer Products, Inc. Section 2",
+    "link": {
+     "doc_id": 17618,
+     "preview": "http://localhost:8765/view/17618?q=%2222000000%22",
+     "line": 7
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$22,000,000",
+    "context": "Meridian IP’s August 15, 2024 marketing spend ledger lists Cavalry settlement qualifying support — Kaiju Legion of $3,800,000. Meridian IP’s August 15, 2024 marketing spend ledger lists Cavalry settlement qualifying supp",
+    "link": {
+     "doc_id": 17618,
+     "preview": "http://localhost:8765/view/17618?q=%2222000000%22",
+     "line": 8
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$22,000,000",
+    "context": "The Q2 2024 legal accrual schedule is dated June 30, 2024. Meridian’s Q2 2024 legal accrual schedule line item “Guild residual settlement accrual — WGA/SAG-AFTRA/DGA” lists $22,000,000. The Q2 2024 legal accrual schedule",
+    "link": {
+     "doc_id": 17631,
+     "preview": "http://localhost:8765/view/17631?q=%2222000000%22",
+     "line": 24
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$18,700,000",
+    "context": "- SAG-AFTRA Section 2 requires Meridian to pay $18,700,000 no later than September 30, 2024.",
+    "link": {
+     "doc_id": 17631,
+     "preview": "http://localhost:8765/view/17631?q=%2218700000%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$14,000,000",
+    "context": "- DGA Section 2 requires Meridian to pay $14,000,000 no later than October 31, 2024.",
+    "link": {
+     "doc_id": 17631,
+     "preview": "http://localhost:8765/view/17631?q=%2214000000%22",
+     "line": 21
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,100,000",
+    "context": "Meridian IP’s August 15, 2024 marketing spend ledger lists Cavalry settlement qualifying support — Kaiju Legion of $3,800,000. Meridian IP’s August 15, 2024 marketing spend ledger lists Cavalry settlement qualifying supp",
+    "link": {
+     "doc_id": 17618,
+     "preview": "http://localhost:8765/view/17618?q=%226100000%22",
+     "line": 8
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,800,000",
+    "context": "Meridian IP’s August 15, 2024 marketing spend ledger lists Cavalry settlement qualifying support — Kaiju Legion of $3,800,000. Meridian IP’s August 15, 2024 marketing spend ledger lists Cavalry settlement qualifying supp",
+    "link": {
+     "doc_id": 17618,
+     "preview": "http://localhost:8765/view/17618?q=%223800000%22",
+     "line": 8
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,500,000",
+    "context": "- SAG-AFTRA Section 4 reserves audit rights for underpayments exceeding $2,500,000 in the corrected data set.",
+    "link": {
+     "doc_id": 17631,
+     "preview": "http://localhost:8765/view/17631?q=%222500000%22",
+     "line": 18
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,300,000",
+    "context": "Meridian IP’s August 15, 2024 marketing spend ledger lists Cavalry settlement qualifying support — Kaiju Legion of $3,800,000. Meridian IP’s August 15, 2024 marketing spend ledger lists Cavalry settlement qualifying supp",
+    "link": {
+     "doc_id": 17618,
+     "preview": "http://localhost:8765/view/17618?q=%222300000%22",
+     "line": 8
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$2.3M",
+   "$31.5M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 17618,
+   "file_name": "cavalry-toys-settlement-correspondence-marketing-support.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials/cavalry-toys-settlement-correspondence-marketing-support.eml",
+   "preview": "http://localhost:8765/view/17618"
+  },
+  {
+   "doc_id": 17631,
+   "file_name": "guild-residual-settlement-term-sheet-transmittal-wga-sag-aftra-dga.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials/guild-residual-settlement-term-sheet-transmittal-wga-sag-aftra-dga.eml",
+   "preview": "http://localhost:8765/view/17631"
+  }
+ ],
+ "search_text": "settlement media-recap 2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials 2 documents (2 eml) in “2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials” share the phrase “settlement”. They contain 10 dollar amounts, from $2.3M to $31.5M, and 0 percentages. They differ in their subject matter: for example cavalry-toys-settlement-correspondence-marketing-support.eml stands out for cavalry, marketing, spend, ledger. subject correspondence support message meridian attached dated requires lists does"
+}

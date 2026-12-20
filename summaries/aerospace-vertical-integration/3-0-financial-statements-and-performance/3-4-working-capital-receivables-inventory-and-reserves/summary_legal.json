@@ -1,0 +1,701 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/3-0-financial-statements-and-performance-3-4-working-capital-receivables-invento/legal",
+ "deal": "aerospace-vertical-integration",
+ "folder": "3.0 Financial Statements and Performance/3.4 Working Capital Receivables Inventory and Reserves",
+ "cluster_phrase": "legal",
+ "cluster_slug": "legal",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Statements and Performance/3.4 Working Capital Receivables Inventory and Reserves” share the phrase “legal”. Companies named in many of them: Trentwood Aerospace Corporation, Prairie Aerostructures Operating LLC, Prairie Aerostructures Holdings, Inc. 2 workbooks with 38 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example q2-2024-employment-legal-accrual-schedule.xlsx stands out for worker, roster, shift, countifs.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "reference",
+   "formula",
+   "prairie",
+   "employment"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Trentwood Aerospace Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Prairie Aerostructures Operating LLC",
+    "documents": 2
+   },
+   {
+    "name": "Prairie Aerostructures Holdings, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Document",
+    "workbooks": 2
+   },
+   {
+    "name": "Matter ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 14093,
+   "largest": 49862
+  },
+  "per_document": [
+   {
+    "doc_id": 1499,
+    "file_name": "q2-2024-employment-legal-accrual-schedule.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "worker",
+     "roster",
+     "shift",
+     "countifs",
+     "timekeeping",
+     "time",
+     "badge",
+     "weekly"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Workbook Control",
+      "Accrual Schedule",
+      "Schedule Inclusion Map",
+      "RQI WQI Worker Roster"
+     ]
+    }
+   },
+   {
+    "doc_id": 1501,
+    "file_name": "q2-2024-legal-contingency-accrual-summary.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "demand",
+     "cascade",
+     "claim",
+     "matters",
+     "supplier",
+     "june",
+     "ridgeback",
+     "letter"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cascade Air Holdings, Inc.",
+      "Great Meridian Airlines Corporation",
+      "FastenCore Industries, Inc."
+     ],
+     "sheets": [
+      "00 Cover",
+      "01 Workbook Control",
+      "02 Parties and Roles",
+      "03 Accrual Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 38,
+  "formula_status": {
+   "computed": 31,
+   "unsupported": 7
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 1499,
+    "file_name": "q2-2024-employment-legal-accrual-schedule.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover & Workbook Control",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference / Formula"
+      ],
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=0"
+      }
+     },
+     {
+      "name": "Accrual Schedule",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Matter ID",
+       "Accrual Line Item Name",
+       "Matter Type",
+       "Counterparty / Forum",
+       "Employer Entity",
+       "Beginning Accrual USD",
+       "Q2 Additions USD",
+       "Q2 Releases USD"
+      ],
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=1"
+      }
+     },
+     {
+      "name": "Schedule Inclusion Map",
+      "rows": 7,
+      "columns": 5,
+      "headers": [
+       "Category / Matter",
+       "Present in Accrual Schedule (Y/N)",
+       "Accrual Schedule Matter ID",
+       "Schedule Treatment",
+       "Related Sheet"
+      ],
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=2"
+      }
+     },
+     {
+      "name": "RQI WQI Worker Roster",
+      "rows": 2,
+      "columns": 14,
+      "headers": [
+       "Worker ID",
+       "Worker Group",
+       "Work Location Address",
+       "Work Location Site",
+       "Role Code",
+       "Classification",
+       "Benefits Eligible (Y/N)",
+       "Payroll Withholding (Y/N)"
+      ],
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=3"
+      }
+     },
+     {
+      "name": "SOW Rider Terms",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Source Document",
+       "Section",
+       "Term Topic",
+       "Requirement Text",
+       "Applicable Worker IDs",
+       "Applied Workbook Fields"
+      ],
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=4"
+      }
+     },
+     {
+      "name": "AP Detail Weekly Lines",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "Week Start Date",
+       "Week End Date",
+       "Worker ID",
+       "Worker Group",
+       "Work Location Address",
+       "Role Code",
+       "Classification",
+       "Fixed Shift Code"
+      ],
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=5"
+      }
+     },
+     {
+      "name": "AP Weekly Summary",
+      "rows": 2,
+      "columns": 7,
+      "headers": [
+       "Week Start Date",
+       "Week End Date",
+       "Worker Group",
+       "Work Location Address",
+       "Worker Count",
+       "Total Hours",
+       "Straight-Time Invoice Amount USD"
+      ],
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=6"
+      }
+     },
+     {
+      "name": "Badge Timekeeping Extract",
+      "rows": 2,
+      "columns": 14,
+      "headers": [
+       "Work Date",
+       "Worker ID",
+       "Worker Group",
+       "Work Location Address",
+       "Fixed Shift Code",
+       "Gate-In Time (time)",
+       "Gate-Out Time (time)",
+       "Production Cell ID"
+      ],
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=7"
+      }
+     },
+     {
+      "name": "Timekeeping Weekly Rollup",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Week Start Date",
+       "Week End Date",
+       "Worker ID",
+       "Worker Group",
+       "Work Location Address",
+       "Fixed Shift Code",
+       "Badge Days",
+       "Elapsed On-Site Hours"
+      ],
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=8"
+      }
+     },
+     {
+      "name": "Roster Count Summary",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Count Description",
+       "Expected Count",
+       "Workbook Formula (formula)",
+       "Calculated Count"
+      ],
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 31,
+     "unsupported": 7
+    },
+    "formulas": [
+     {
+      "sheet": "Cover & Workbook Control",
+      "sheet_index": 0,
+      "cell": "B14",
+      "formula": "=TEXT('Accrual Schedule'!J4,\"$#,##0\")",
+      "status": "unsupported",
+      "result": "function TEXT",
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover & Workbook Control",
+      "sheet_index": 0,
+      "cell": "B15",
+      "formula": "=TEXT(SUM('AP Detail Weekly Lines'!K:K),\"$#,##0.00\")",
+      "status": "unsupported",
+      "result": "function TEXT",
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=0"
+      }
+     },
+     {
+      "sheet": "Accrual Schedule",
+      "sheet_index": 1,
+      "cell": "J2",
+      "formula": "=F2+G2-H2-I2",
+      "status": "computed",
+      "result": "1495000 (1,495,000)",
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=1"
+      }
+     },
+     {
+      "sheet": "Accrual Schedule",
+      "sheet_index": 1,
+      "cell": "J3",
+      "formula": "=F3+G3-H3-I3",
+      "status": "computed",
+      "result": "305000 (305,000)",
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=1"
+      }
+     },
+     {
+      "sheet": "Accrual Schedule",
+      "sheet_index": 1,
+      "cell": "F4",
+      "formula": "=SUM(F2:F3)",
+      "status": "computed",
+      "result": "1560000 (1,560,000)",
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=1"
+      }
+     },
+     {
+      "sheet": "Accrual Schedule",
+      "sheet_index": 1,
+      "cell": "G4",
+      "formula": "=SUM(G2:G3)",
+      "status": "computed",
+      "result": "520000 (520,000)",
+      "link": {
+       "doc_id": 1499,
+       "preview": "http://localhost:8765/view/1499",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1499&idx=1"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 1501,
+    "file_name": "q2-2024-legal-contingency-accrual-summary.xlsx",
+    "sheet_count": 18,
+    "sheets": [
+     {
+      "name": "00 Cover",
+      "rows": 24,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 1501,
+       "preview": "http://localhost:8765/view/1501",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1501&idx=0"
+      }
+     },
+     {
+      "name": "01 Workbook Control",
+      "rows": 32,
+      "columns": 5,
+      "headers": [
+       "Control Item",
+       "Control Value",
+       "Source / Reference",
+       "Effective Date",
+       "Named Range"
+      ],
+      "link": {
+       "doc_id": 1501,
+       "preview": "http://localhost:8765/view/1501",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1501&idx=1"
+      }
+     },
+     {
+      "name": "02 Parties and Roles",
+      "rows": 15,
+      "columns": 7,
+      "headers": [
+       "Full Legal Name",
+       "Short Name",
+       "Role in Workbook",
+       "Entity Type / Matter Role",
+       "Jurisdiction",
+       "Address / Location",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 1501,
+       "preview": "http://localhost:8765/view/1501",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1501&idx=2"
+      }
+     },
+     {
+      "name": "03 Accrual Summary",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Accrual Line ID",
+       "GL Account",
+       "GL Account Description",
+       "Accrual Category",
+       "Matter Group / Description",
+       "Accrual at 2024-06-30 USD",
+       "Source Memorandum / Schedule",
+       "Linked Detail Sheet"
+      ],
+      "link": {
+       "doc_id": 1501,
+       "preview": "http://localhost:8765/view/1501",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1501&idx=3"
+      }
+     },
+     {
+      "name": "04 GL Tie-Out",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Tie-Out Line ID",
+       "GL Account",
+       "Account Description",
+       "Ledger Balance at 2024-06-30 USD",
+       "Accrual Summary Amount USD",
+       "Difference USD",
+       "Tie-Out Status",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 1501,
+       "preview": "http://localhost:8765/view/1501",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1501&idx=4"
+      }
+     },
+     {
+      "name": "05 Written Demand Rollup",
+      "rows": 14,
+      "columns": 11,
+      "headers": [
+       "Demand ID",
+       "Matter Category",
+       "Claimant / Counterparty",
+       "Source Document",
+       "Source Date",
+       "Matter Description",
+       "Demand Amount USD Included in VDR Rollup",
+       "Included in $906.8M VDR Rollup?"
+      ],
+      "link": {
+       "doc_id": 1501,
+       "preview": "http://localhost:8765/view/1501",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1501&idx=5"
+      }
+     },
+     {
+      "name": "06 Product Customer Detail",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "Matter ID",
+       "Claimant / Customer",
+       "Source Date",
+       "Source Document",
+       "Aircraft / Program",
+       "Matter Description",
+       "Written Demand Amount USD",
+       "Non-USD Amount"
+      ],
+      "link": {
+       "doc_id": 1501,
+       "preview": "http://localhost:8765/view/1501",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1501&idx=6"
+      }
+     },
+     {
+      "name": "07 Cascade Claim Insurance",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Line ID",
+       "Line Type",
+       "Claimant / Reference",
+       "Source Date",
+       "Aircraft / Event Identifier",
+       "Claim Component / Insurance Metric",
+       "Amount USD",
+       "Matter Description / Statement"
+      ],
+      "link": {
+       "doc_id": 1501,
+       "preview": "http://localhost:8765/view/1501",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1501&idx=7"
+      }
+     },
+     {
+      "name": "08 Supplier Take-or-Pay Detail",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Supplier Claim ID",
+       "Supplier Claimant",
+       "Supplier Role",
+       "Buyer Entity",
+       "Claim Letter Date",
+       "Matter Description",
+       "Legal-Contingency Written Demand Amount USD",
+       "Q2 Supplier Reserve Rollforward Claim ID"
+      ],
+      "link": {
+       "doc_id": 1501,
+       "preview": "http://localhost:8765/view/1501",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1501&idx=8"
+      }
+     },
+     {
+      "name": "09 Employment Matters Detail",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Employment Line ID",
+       "Matter / Claimant",
+       "Case / Matter Reference",
+       "Source Date",
+       "Demand Component",
+       "Demand Amount USD",
+       "Accrual Category",
+       "Accrual Category Total at 2024-06-30 USD"
+      ],
+      "link": {
+       "doc_id": 1501,
+       "preview": "http://localhost:8765/view/1501",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1501&idx=9"
+      }
+     },
+     {
+      "name": "10 Securities Other Litigation",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "Litigation Line ID",
+       "Matter / Claimant",
+       "Case / Matter Reference",
+       "Source Date",
+       "Demand Description",
+       "Demand Amount USD",
+       "Cash Demand?",
+       "Included Components"
+      ],
+      "link": {
+       "doc_id": 1501,
+       "preview": "http://localhost:8765/view/1501",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1501&idx=10"
+      }
+     },
+     {
+      "name": "11 Ridgeback Demand Crosscheck",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Ridgeback Line ID",
+       "Claimant / Reference",
+       "Source Date",
+       "Demand / Reference Description",
+       "Enterprise Value USD",
+       "Demand Rate",
+       "Calculated Demand USD",
+       "Demand Letter Amount USD"
+      ],
+      "link": {
+       "doc_id": 1501,
+       "preview": "http://localhost:8765/view/1501",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1501&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 1499,
+   "file_name": "q2-2024-employment-legal-accrual-schedule.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/3.0 Financial Statements and Performance/3.4 Working Capital Receivables Inventory and Reserves/q2-2024-employment-legal-accrual-schedule.xlsx",
+   "preview": "http://localhost:8765/view/1499"
+  },
+  {
+   "doc_id": 1501,
+   "file_name": "q2-2024-legal-contingency-accrual-summary.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/3.0 Financial Statements and Performance/3.4 Working Capital Receivables Inventory and Reserves/q2-2024-legal-contingency-accrual-summary.xlsx",
+   "preview": "http://localhost:8765/view/1501"
+  }
+ ],
+ "search_text": "legal aerospace-vertical-integration 3.0 Financial Statements and Performance/3.4 Working Capital Receivables Inventory and Reserves 2 documents (2 xlsx) in “3.0 Financial Statements and Performance/3.4 Working Capital Receivables Inventory and Reserves” share the phrase “legal”. Companies named in many of them: Trentwood Aerospace Corporation, Prairie Aerostructures Operating LLC, Prairie Aerostructures Holdings, Inc. 2 workbooks with 38 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example q2-2024-employment-legal-accrual-schedule.xlsx stands out for worker, roster, shift, countifs. cover workbook control field text value reference formula prairie employment Trentwood Aerospace Corporation Prairie Aerostructures Operating LLC Prairie Aerostructures Holdings, Inc."
+}

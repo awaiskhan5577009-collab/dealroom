@@ -1,0 +1,575 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/4-0-tax-4-3-indirect-tax-sales-tax-vat-and-gst-hst/customer-billing-tax-code-matrix",
+ "deal": "restaurant-pe-buyout",
+ "folder": "4.0 Tax/4.3 Indirect Tax Sales Tax VAT and GST/HST",
+ "cluster_phrase": "customer billing tax code matrix",
+ "cluster_slug": "customer-billing-tax-code-matrix",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Tax/4.3 Indirect Tax Sales Tax VAT and GST/HST” share the phrase “customer billing tax code matrix”. 2 workbooks with 6 formulas (5 agree with the number beside them, 0 differ). They differ in their subject matter: for example boardwalk-canada-customer-billing-tax-code-matrix-franchise- stands out for canada, franchising, province, initial.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "scope",
+   "field",
+   "text",
+   "value",
+   "date",
+   "workbook",
+   "title",
+   "boardwalk",
+   "franchise"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Workbook Use",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Tax Code",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Billing Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Applies To",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2020",
+   "2020"
+  ],
+  "size_chars": {
+   "smallest": 8328,
+   "largest": 13653
+  },
+  "per_document": [
+   {
+    "doc_id": 32701,
+    "file_name": "boardwalk-canada-customer-billing-tax-code-matrix-franchise-and-pos-fe.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "canada",
+     "franchising",
+     "province",
+     "initial",
+     "million",
+     "formula",
+     "columbia",
+     "british"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Scope",
+      "Billing Entity Profile",
+      "Province Fee Tax Code Matrix",
+      "Province Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 32760,
+    "file_name": "boardwalknext-customer-billing-tax-code-matrix-us-saas-fees-2020-2022.xlsx",
+    "date": "2020",
+    "distinct_terms": [
+     "saas",
+     "nontax",
+     "subscription",
+     "technologies",
+     "world",
+     "headquarters",
+     "package",
+     "outputs"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "BSC Technologies, LLC",
+      "Franchise World Headquarters, LLC"
+     ],
+     "sheets": [
+      "Workbook_Cover",
+      "Invoice_Config",
+      "Tax_Code_Mapping",
+      "Annual_SaaS_Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 6,
+  "formula_status": {
+   "ok": 5,
+   "unsupported": 1
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 32701,
+    "file_name": "boardwalk-canada-customer-billing-tax-code-matrix-franchise-and-pos-fe.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover & Scope",
+      "rows": 10,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 32701,
+       "preview": "http://localhost:8765/view/32701",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32701&idx=0"
+      }
+     },
+     {
+      "name": "Billing Entity Profile",
+      "rows": 9,
+      "columns": 4,
+      "headers": [
+       "Attribute",
+       "Value",
+       "Effective Date",
+       "Applies To"
+      ],
+      "link": {
+       "doc_id": 32701,
+       "preview": "http://localhost:8765/view/32701",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32701&idx=1"
+      }
+     },
+     {
+      "name": "Province Fee Tax Code Matrix",
+      "rows": 9,
+      "columns": 12,
+      "headers": [
+       "Mapping Key",
+       "Fiscal Year",
+       "Effective Date",
+       "Billing Entity",
+       "Country",
+       "Province",
+       "Province Code",
+       "Fee Category"
+      ],
+      "link": {
+       "doc_id": 32701,
+       "preview": "http://localhost:8765/view/32701",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32701&idx=2"
+      }
+     },
+     {
+      "name": "Province Summary",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Fiscal Year",
+       "Billing Entity",
+       "Province",
+       "Province Code",
+       "BoardwalkNext POS Fees CAD",
+       "Initial Franchise Fees CAD",
+       "Total Billed Receipts CAD",
+       "BoardwalkNext POS Invoice Tax Code"
+      ],
+      "link": {
+       "doc_id": 32701,
+       "preview": "http://localhost:8765/view/32701",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32701&idx=3"
+      }
+     },
+     {
+      "name": "Fee Category Summary",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Fiscal Year",
+       "Billing Entity",
+       "Fee Category",
+       "Province Count",
+       "Invoice Tax Code(s)",
+       "Currency",
+       "Billed Receipts CAD",
+       "Billed Receipts Display"
+      ],
+      "link": {
+       "doc_id": 32701,
+       "preview": "http://localhost:8765/view/32701",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32701&idx=4"
+      }
+     },
+     {
+      "name": "Tax Code Register",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "Invoice Tax Code",
+       "Billing Entity",
+       "Effective Date",
+       "Fiscal Year",
+       "Country",
+       "Province Scope",
+       "Fee Category Scope",
+       "Customer Invoice Line Use"
+      ],
+      "link": {
+       "doc_id": 32701,
+       "preview": "http://localhost:8765/view/32701",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32701&idx=5"
+      }
+     },
+     {
+      "name": "Billing Upload Register",
+      "rows": 9,
+      "columns": 12,
+      "headers": [
+       "Upload Row ID",
+       "Billing Entity",
+       "Effective Date",
+       "Fiscal Year",
+       "Country",
+       "Province Code",
+       "Province",
+       "Fee Category"
+      ],
+      "link": {
+       "doc_id": 32701,
+       "preview": "http://localhost:8765/view/32701",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32701&idx=6"
+      }
+     },
+     {
+      "name": "Workbook Totals",
+      "rows": 7,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Formula",
+       "Calculated Value",
+       "Display Value",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 32701,
+       "preview": "http://localhost:8765/view/32701",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32701&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 5,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Workbook Totals",
+      "sheet_index": 7,
+      "cell": "B2",
+      "formula": "=COUNTA('Province Fee Tax Code Matrix'!A2:A9)",
+      "status": "ok",
+      "result": "8",
+      "link": {
+       "doc_id": 32701,
+       "preview": "http://localhost:8765/view/32701",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32701&idx=7"
+      }
+     },
+     {
+      "sheet": "Workbook Totals",
+      "sheet_index": 7,
+      "cell": "B3",
+      "formula": "=COUNTIF('Province Fee Tax Code Matrix'!I2:I9,\"NO GST/HST\")",
+      "status": "ok",
+      "result": "8",
+      "link": {
+       "doc_id": 32701,
+       "preview": "http://localhost:8765/view/32701",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32701&idx=7"
+      }
+     },
+     {
+      "sheet": "Workbook Totals",
+      "sheet_index": 7,
+      "cell": "B4",
+      "formula": "=SUMIFS('Province Fee Tax Code Matrix'!K:K,'Province Fee Tax Code Matrix'!H:H,\"BoardwalkNext POS fees\")",
+      "status": "ok",
+      "result": "17700000 (17,700,000)",
+      "link": {
+       "doc_id": 32701,
+       "preview": "http://localhost:8765/view/32701",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32701&idx=7"
+      }
+     },
+     {
+      "sheet": "Workbook Totals",
+      "sheet_index": 7,
+      "cell": "B5",
+      "formula": "=SUMIFS('Province Fee Tax Code Matrix'!K:K,'Province Fee Tax Code Matrix'!H:H,\"Initial franchise fees\")",
+      "status": "ok",
+      "result": "3800000 (3,800,000)",
+      "link": {
+       "doc_id": 32701,
+       "preview": "http://localhost:8765/view/32701",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32701&idx=7"
+      }
+     },
+     {
+      "sheet": "Workbook Totals",
+      "sheet_index": 7,
+      "cell": "B6",
+      "formula": "=SUM('Province Fee Tax Code Matrix'!K2:K9)",
+      "status": "ok",
+      "result": "21500000 (21,500,000)",
+      "link": {
+       "doc_id": 32701,
+       "preview": "http://localhost:8765/view/32701",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32701&idx=7"
+      }
+     },
+     {
+      "sheet": "Workbook Totals",
+      "sheet_index": 7,
+      "cell": "B7",
+      "formula": "=COUNTA(UNIQUE('Province Fee Tax Code Matrix'!G2:G9))",
+      "status": "unsupported",
+      "result": "function UNIQUE",
+      "link": {
+       "doc_id": 32701,
+       "preview": "http://localhost:8765/view/32701",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32701&idx=7"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 32760,
+    "file_name": "boardwalknext-customer-billing-tax-code-matrix-us-saas-fees-2020-2022.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Workbook_Cover",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Configured / Stated Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 32760,
+       "preview": "http://localhost:8765/view/32760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32760&idx=0"
+      }
+     },
+     {
+      "name": "Invoice_Config",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Configuration Item",
+       "Invoice Field / Object",
+       "Configured Value",
+       "Effective Date",
+       "End Date",
+       "Applies To"
+      ],
+      "link": {
+       "doc_id": 32760,
+       "preview": "http://localhost:8765/view/32760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32760&idx=1"
+      }
+     },
+     {
+      "name": "Tax_Code_Mapping",
+      "rows": 19,
+      "columns": 10,
+      "headers": [
+       "Mapping ID",
+       "Charge Type",
+       "Customer Jurisdiction",
+       "Calendar Year",
+       "Billing Entity",
+       "Related Boardwalk Franchise-System Operating Affiliate",
+       "Invoice Tax Code",
+       "Tax-Charged Output (USD millions, numeric)"
+      ],
+      "link": {
+       "doc_id": 32760,
+       "preview": "http://localhost:8765/view/32760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32760&idx=2"
+      }
+     },
+     {
+      "name": "Annual_SaaS_Summary",
+      "rows": 23,
+      "columns": 9,
+      "headers": [
+       "Calendar Year",
+       "Customer Jurisdiction",
+       "Billing Entity",
+       "Related Boardwalk Franchise-System Operating Affiliate",
+       "Charge Type",
+       "Invoice Tax Code",
+       "BoardwalkNext SaaS Receipts (USD millions, numeric)",
+       "Sales Tax Charged (USD millions, numeric)"
+      ],
+      "link": {
+       "doc_id": 32760,
+       "preview": "http://localhost:8765/view/32760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32760&idx=3"
+      }
+     },
+     {
+      "name": "Return_Package_Index",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Calendar Year",
+       "Jurisdiction",
+       "Entity",
+       "Package Description",
+       "Inclusion Status",
+       "Period Covered",
+       "Folder",
+       "Index Note"
+      ],
+      "link": {
+       "doc_id": 32760,
+       "preview": "http://localhost:8765/view/32760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32760&idx=4"
+      }
+     },
+     {
+      "name": "Jurisdiction_Totals",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "Customer Jurisdiction",
+       "2020 Receipts (USD millions, numeric)",
+       "2021 Receipts (USD millions, numeric)",
+       "2022 Receipts (USD millions, numeric)",
+       "Three-Year Receipts (USD millions, numeric)",
+       "Three-Year Sales Tax Charged (USD millions, numeric)",
+       "Three-Year Tax Charged Rate",
+       "Invoice Tax Code"
+      ],
+      "link": {
+       "doc_id": 32760,
+       "preview": "http://localhost:8765/view/32760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32760&idx=5"
+      }
+     },
+     {
+      "name": "Year_Totals",
+      "rows": 5,
+      "columns": 5,
+      "headers": [
+       "Calendar Year / Total Line",
+       "BoardwalkNext SaaS Receipts (USD millions, numeric)",
+       "Sales Tax Charged (USD millions, numeric)",
+       "Customer Jurisdiction Count",
+       "Tax Charged Rate"
+      ],
+      "link": {
+       "doc_id": 32760,
+       "preview": "http://localhost:8765/view/32760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32760&idx=6"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 10,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Definition",
+       "Primary Sheet",
+       "Format"
+      ],
+      "link": {
+       "doc_id": 32760,
+       "preview": "http://localhost:8765/view/32760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32760&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 32701,
+   "file_name": "boardwalk-canada-customer-billing-tax-code-matrix-franchise-and-pos-fe.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/4.0 Tax/4.3 Indirect Tax Sales Tax VAT and GST/HST/boardwalk-canada-customer-billing-tax-code-matrix-franchise-and-pos-fe.xlsx",
+   "preview": "http://localhost:8765/view/32701"
+  },
+  {
+   "doc_id": 32760,
+   "file_name": "boardwalknext-customer-billing-tax-code-matrix-us-saas-fees-2020-2022.xlsx",
+   "type": "xlsx",
+   "date": "2020",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/4.0 Tax/4.3 Indirect Tax Sales Tax VAT and GST/HST/boardwalknext-customer-billing-tax-code-matrix-us-saas-fees-2020-2022.xlsx",
+   "preview": "http://localhost:8765/view/32760"
+  }
+ ],
+ "search_text": "customer billing tax code matrix restaurant-pe-buyout 4.0 Tax/4.3 Indirect Tax Sales Tax VAT and GST/HST 2 documents (2 xlsx) in “4.0 Tax/4.3 Indirect Tax Sales Tax VAT and GST/HST” share the phrase “customer billing tax code matrix”. 2 workbooks with 6 formulas (5 agree with the number beside them, 0 differ). They differ in their subject matter: for example boardwalk-canada-customer-billing-tax-code-matrix-franchise- stands out for canada, franchising, province, initial. cover scope field text value date workbook title boardwalk franchise"
+}

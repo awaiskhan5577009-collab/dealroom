@@ -1,0 +1,919 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/10-0-real-estate-and-facilities-10-4-estoppels-landlord-consents-and-default-not/facilities",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "10.0 Real Estate and Facilities/10.4 Estoppels Landlord Consents and Default Notices",
+ "cluster_phrase": "facilities",
+ "cluster_slug": "facilities",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "xlsx": 2,
+  "eml": 1
+ },
+ "summary": {
+  "text": "3 documents (2 xlsx, 1 eml) in “10.0 Real Estate and Facilities/10.4 Estoppels Landlord Consents and Default Notices” share the phrase “facilities”. Companies named in many of them: Sentinel Cloud Security, Inc., Sentinel Cloud Israel Ltd., Helios Cloud Holdings, Inc., Gardenia Acquisition Sub, Inc. They contain 7 dollar amounts, from $500 to $2.3M, and 1 percentages. 2 workbooks with 30 formulas (12 agree with the number beside them, 0 differ). They differ in their subject matter: for example azrieli-tel-aviv-r-d-hq-facilities-charge-and-equipment-regi stands out for text, israel, azrieli, consent.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "date",
+   "charge",
+   "equipment",
+   "register",
+   "landlord",
+   "charges",
+   "status",
+   "real",
+   "estate"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 3
+   },
+   {
+    "name": "Sentinel Cloud Israel Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Helios Cloud Holdings, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Gardenia Acquisition Sub, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Embarcadero Tower Associates LP",
+    "documents": 2
+   },
+   {
+    "name": "Azrieli Group Properties Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Topic",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Document",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Lease Section",
+    "workbooks": 2
+   },
+   {
+    "name": "Document Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Amount",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 9928,
+   "largest": 31735
+  },
+  "per_document": [
+   {
+    "doc_id": 3416,
+    "file_name": "azrieli-tel-aviv-r-d-hq-facilities-charge-and-equipment-register.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "text",
+     "israel",
+     "azrieli",
+     "consent",
+     "accounting",
+     "guarantee",
+     "request",
+     "dated"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Cover",
+      "Premises and Parties",
+      "Lease Reference Matrix",
+      "Transaction and Parent Chain"
+     ]
+    }
+   },
+   {
+    "doc_id": 3424,
+    "file_name": "embarcadero-suite-1400-facilities-charges-and-restoration-worksheet.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "estoppel",
+     "certificate",
+     "embarcadero",
+     "text",
+     "transfer",
+     "tower",
+     "suite",
+     "associates"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Control",
+      "Lease Profile",
+      "Lease Section Map",
+      "Source Documents"
+     ]
+    }
+   },
+   {
+    "doc_id": 3433,
+    "file_name": "facilities-lease-notices-counsel-transmittal.eml",
+    "date": null,
+    "distinct_terms": [
+     "driftwood",
+     "gramercy",
+     "december",
+     "room",
+     "january",
+     "work",
+     "telecom",
+     "reminder"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Disclosure Schedule Section 3.15(b)",
+      "Section 3.15(b) currently states:",
+      "1. Gramercy Realty Partners LLC — New York Headquarters",
+      "Premises: 38 West 26th Street, 14th Floor, New York, NY 10010"
+     ],
+     "numbers": [
+      "$286,000",
+      "15%",
+      "$1,100,000",
+      "$34,750,"
+     ],
+     "companies": [
+      "Gramercy Realty Partners LLC",
+      "Driftwood Data Centers LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 7,
+   "percent": 1,
+   "quantity": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$2,280,000",
+    "context": "Lease / site context: Premises consist of 28,500 rentable square feet; annual base rent $2,280,000.",
+    "link": {
+     "doc_id": 3433,
+     "preview": "http://localhost:8765/view/3433?q=%222280000%22",
+     "line": 60
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,100,000",
+    "context": "Service Schedule 1 context: Sentinel dedicated FedRAMP enclave at Driftwood’s Ashburn facility; 4 racks; 20 kW reserved power allocation; annual recurring charges of $1,100,000.",
+    "link": {
+     "doc_id": 3433,
+     "preview": "http://localhost:8765/view/3433?q=%221100000%22",
+     "line": 41
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$286,000",
+    "context": "- The notice included or referenced an estimated $286,000 for containment, encapsulation, air monitoring and consultant oversight.",
+    "link": {
+     "doc_id": 3433,
+     "preview": "http://localhost:8765/view/3433?q=%22286000%22",
+     "line": 21
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$156,380",
+    "context": "- The February 12, 2025 Embarcadero demand says Sentinel is delinquent in payment of after-hours HVAC and supplemental electric charges in the amount of $156,380 through January 31, 2025.",
+    "link": {
+     "doc_id": 3433,
+     "preview": "http://localhost:8765/view/3433?q=%22156380%22",
+     "line": 62
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34,750,",
+    "context": "- Driftwood issued or attached a cleanup invoice for $34,750, due January 15, 2025.",
+    "link": {
+     "doc_id": 3433,
+     "preview": "http://localhost:8765/view/3433?q=%2234750%22",
+     "line": 48
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34,750",
+    "context": "- The January 27, 2025 Driftwood reminder says the $34,750 cleanup invoice remains unpaid.",
+    "link": {
+     "doc_id": 3433,
+     "preview": "http://localhost:8765/view/3433?q=%2234750%22",
+     "line": 52
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$500",
+    "context": "- The January 27, 2025 Driftwood reminder says Provider is assessing a $500 per day default fee under Facility Rule 4.6 beginning January 16, 2025.",
+    "link": {
+     "doc_id": 3433,
+     "preview": "http://localhost:8765/view/3433?q=%22500%22",
+     "line": 54
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "15%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$500",
+   "$2.3M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 30,
+  "formula_status": {
+   "computed": 9,
+   "ok": 12,
+   "unsupported": 4,
+   "text": 5
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 3080,
+    "refs": 4,
+    "link": {
+     "doc_id": 3080,
+     "preview": "http://localhost:8765/view/3080"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 3416,
+    "file_name": "azrieli-tel-aviv-r-d-hq-facilities-charge-and-equipment-register.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Workbook Cover",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=0"
+      }
+     },
+     {
+      "name": "Premises and Parties",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Premises ID",
+       "Tenant",
+       "Direct Parent of Tenant",
+       "Landlord",
+       "Street Address",
+       "Floors",
+       "City",
+       "Country"
+      ],
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=1"
+      }
+     },
+     {
+      "name": "Lease Reference Matrix",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Lease Section",
+       "Topic",
+       "Provision Summary",
+       "Applies To",
+       "Timing or Cure Period",
+       "Referenced Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=2"
+      }
+     },
+     {
+      "name": "Transaction and Parent Chain",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Transaction Fact ID",
+       "Date",
+       "Party or Entity",
+       "Related Party or Entity",
+       "Fact Type",
+       "Fact Statement",
+       "Contractual Reference",
+       "Current Status"
+      ],
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=3"
+      }
+     },
+     {
+      "name": "Consent Tracker",
+      "rows": 8,
+      "columns": 15,
+      "headers": [
+       "Consent Item ID",
+       "Issue Type",
+       "Source Document",
+       "Document Date",
+       "Request Date",
+       "Tenant",
+       "Landlord",
+       "Contractual Reference"
+      ],
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=4"
+      }
+     },
+     {
+      "name": "Charge Schedule",
+      "rows": 10,
+      "columns": 19,
+      "headers": [
+       "Charge ID",
+       "Issue Type",
+       "Source Document",
+       "Amount",
+       "Currency",
+       "Due Date",
+       "Contractual Reference",
+       "Current Status"
+      ],
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=5"
+      }
+     },
+     {
+      "name": "Equipment Register",
+      "rows": 2,
+      "columns": 18,
+      "headers": [
+       "Equipment ID",
+       "Tenant",
+       "Landlord",
+       "Premises",
+       "Equipment Location",
+       "Equipment Category",
+       "Equipment Description",
+       "Number of Modules"
+      ],
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=6"
+      }
+     },
+     {
+      "name": "Notice Log",
+      "rows": 10,
+      "columns": 16,
+      "headers": [
+       "Notice ID",
+       "Notice Date",
+       "Source Document",
+       "Sender",
+       "Recipient",
+       "Issue Type",
+       "Contractual Reference",
+       "Notice Statement"
+      ],
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=7"
+      }
+     },
+     {
+      "name": "Summary Dashboard",
+      "rows": 23,
+      "columns": 6,
+      "headers": [
+       "Summary Metric",
+       "Value",
+       "Currency",
+       "Source Sheet",
+       "Formula or Source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=8"
+      }
+     },
+     {
+      "name": "Data Validation",
+      "rows": 23,
+      "columns": 6,
+      "headers": [
+       "Field or Column",
+       "Data Type",
+       "Required (yes/no)",
+       "Allowed Values or Format",
+       "Default or Source",
+       "Validation Notes"
+      ],
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=9"
+      }
+     },
+     {
+      "name": "Workbook History",
+      "rows": 2,
+      "columns": 6,
+      "headers": [
+       "Version",
+       "Effective Date",
+       "Change Date",
+       "Register Owner",
+       "Change Description",
+       "Affected Sheets"
+      ],
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 5,
+     "ok": 12,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Summary Dashboard",
+      "sheet_index": 8,
+      "cell": "E6",
+      "formula": "=XLOOKUP(\"TLV-RD-HQ-22-25\",'Premises and Parties'!A:A,'Premises and Parties'!I:I)",
+      "status": "ok",
+      "result": "58000 (58,000)",
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=8"
+      }
+     },
+     {
+      "sheet": "Summary Dashboard",
+      "sheet_index": 8,
+      "cell": "E7",
+      "formula": "=XLOOKUP(\"TLV-RD-HQ-22-25\",'Premises and Parties'!A:A,'Premises and Parties'!J:J)",
+      "status": "ok",
+      "result": "14500000 (14,500,000)",
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=8"
+      }
+     },
+     {
+      "sheet": "Summary Dashboard",
+      "sheet_index": 8,
+      "cell": "E8",
+      "formula": "=14500000/58000",
+      "status": "ok",
+      "result": "250",
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=8"
+      }
+     },
+     {
+      "sheet": "Summary Dashboard",
+      "sheet_index": 8,
+      "cell": "E11",
+      "formula": "=SUMIFS('Charge Schedule'!D:D,'Charge Schedule'!B:B,\"Replacement bank guarantee\",'Charge Schedule'!E:E,\"ILS\")",
+      "status": "ok",
+      "result": "18850000 (18,850,000)",
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=8"
+      }
+     },
+     {
+      "sheet": "Summary Dashboard",
+      "sheet_index": 8,
+      "cell": "E12",
+      "formula": "=SUMIFS('Charge Schedule'!D:D,'Charge Schedule'!B:B,\"Service-charge reconciliation\",'Charge Schedule'!E:E,\"ILS\")",
+      "status": "ok",
+      "result": "1126400 (1,126,400)",
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=8"
+      }
+     },
+     {
+      "sheet": "Summary Dashboard",
+      "sheet_index": 8,
+      "cell": "E13",
+      "formula": "=18850000+1126400",
+      "status": "ok",
+      "result": "19976400 (19,976,400)",
+      "link": {
+       "doc_id": 3416,
+       "preview": "http://localhost:8765/view/3416",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3416&idx=8"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 3424,
+    "file_name": "embarcadero-suite-1400-facilities-charges-and-restoration-worksheet.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 7,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Source or Basis"
+      ],
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=0"
+      }
+     },
+     {
+      "name": "Lease Profile",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Lease Data Item",
+       "Value",
+       "Source Document",
+       "Reference",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=1"
+      }
+     },
+     {
+      "name": "Lease Section Map",
+      "rows": 7,
+      "columns": 5,
+      "headers": [
+       "Lease Section",
+       "Topic",
+       "Referenced Clause Text",
+       "Worksheet Use",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=2"
+      }
+     },
+     {
+      "name": "Source Documents",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Source Document",
+       "Document Date",
+       "Document Type",
+       "Parties or Sender/Recipient",
+       "Subject or Reference",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=3"
+      }
+     },
+     {
+      "name": "Transfer Notice Timeline",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Event",
+       "Source Document",
+       "Event Date",
+       "Lease Section",
+       "Business-Day Basis",
+       "Calculated Deadline",
+       "Detail",
+       "Response or Status"
+      ],
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=4"
+      }
+     },
+     {
+      "name": "Estoppel Exceptions",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Exception Item",
+       "Source Document",
+       "Certificate Date",
+       "Reference",
+       "Amount",
+       "Detail",
+       "Lease Section Cross-Reference",
+       "Letter of Credit / Draw Status"
+      ],
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=5"
+      }
+     },
+     {
+      "name": "Charge Register",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Source Document",
+       "Charge Category",
+       "Amount",
+       "Due or Reference Date",
+       "Cure Owner",
+       "Reserve Status",
+       "Landlord Draw or Waiver Status",
+       "Lease Section"
+      ],
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=6"
+      }
+     },
+     {
+      "name": "Cure Calendar",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Source Document",
+       "Matter",
+       "Charge Category",
+       "Amount",
+       "Due or Reference Date",
+       "Written Notice Date",
+       "Section 22.1 Cure Deadline",
+       "Cure Owner"
+      ],
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=7"
+      }
+     },
+     {
+      "name": "Reserve Rollforward",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Line Item",
+       "Opening Reserve",
+       "Additions",
+       "Payments or Releases",
+       "Ending Reserve",
+       "Source Document",
+       "Reference Date",
+       "Landlord Draw or Waiver Status"
+      ],
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=8"
+      }
+     },
+     {
+      "name": "Summary",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Summary Category",
+       "Summary Item",
+       "Value",
+       "Source Sheet",
+       "Source Document"
+      ],
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 4,
+     "text": 5,
+     "unsupported": 3
+    },
+    "formulas": [
+     {
+      "sheet": "Transfer Notice Timeline",
+      "sheet_index": 4,
+      "cell": "J2",
+      "formula": "=WORKDAY(DATE(2025,3,14),10)",
+      "status": "unsupported",
+      "result": "function WORKDAY",
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=4"
+      }
+     },
+     {
+      "sheet": "Transfer Notice Timeline",
+      "sheet_index": 4,
+      "cell": "J4",
+      "formula": "=WORKDAY(DATE(2025,3,14),10)",
+      "status": "unsupported",
+      "result": "function WORKDAY",
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=4"
+      }
+     },
+     {
+      "sheet": "Transfer Notice Timeline",
+      "sheet_index": 4,
+      "cell": "J5",
+      "formula": "=NETWORKDAYS(DATE(2025,3,31),DATE(2025,4,11))",
+      "status": "unsupported",
+      "result": "function NETWORKDAYS",
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=4"
+      }
+     },
+     {
+      "sheet": "Charge Register",
+      "sheet_index": 6,
+      "cell": "K2",
+      "formula": "=IF([@[Include in Tracked Subtotal?]],[@Amount],0)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=6"
+      }
+     },
+     {
+      "sheet": "Charge Register",
+      "sheet_index": 6,
+      "cell": "K3",
+      "formula": "=IF([@[Include in Tracked Subtotal?]],[@Amount],0)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=6"
+      }
+     },
+     {
+      "sheet": "Charge Register",
+      "sheet_index": 6,
+      "cell": "K4",
+      "formula": "=IF([@[Include in Tracked Subtotal?]],[@Amount],0)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 3424,
+       "preview": "http://localhost:8765/view/3424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3424&idx=6"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3416,
+   "file_name": "azrieli-tel-aviv-r-d-hq-facilities-charge-and-equipment-register.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/10.0 Real Estate and Facilities/10.4 Estoppels Landlord Consents and Default Notices/azrieli-tel-aviv-r-d-hq-facilities-charge-and-equipment-register.xlsx",
+   "preview": "http://localhost:8765/view/3416"
+  },
+  {
+   "doc_id": 3424,
+   "file_name": "embarcadero-suite-1400-facilities-charges-and-restoration-worksheet.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/10.0 Real Estate and Facilities/10.4 Estoppels Landlord Consents and Default Notices/embarcadero-suite-1400-facilities-charges-and-restoration-worksheet.xlsx",
+   "preview": "http://localhost:8765/view/3424"
+  },
+  {
+   "doc_id": 3433,
+   "file_name": "facilities-lease-notices-counsel-transmittal.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/10.0 Real Estate and Facilities/10.4 Estoppels Landlord Consents and Default Notices/facilities-lease-notices-counsel-transmittal.eml",
+   "preview": "http://localhost:8765/view/3433"
+  }
+ ],
+ "search_text": "facilities cybersecurity-tuck-in 10.0 Real Estate and Facilities/10.4 Estoppels Landlord Consents and Default Notices 3 documents (2 xlsx, 1 eml) in “10.0 Real Estate and Facilities/10.4 Estoppels Landlord Consents and Default Notices” share the phrase “facilities”. Companies named in many of them: Sentinel Cloud Security, Inc., Sentinel Cloud Israel Ltd., Helios Cloud Holdings, Inc., Gardenia Acquisition Sub, Inc. They contain 7 dollar amounts, from $500 to $2.3M, and 1 percentages. 2 workbooks with 30 formulas (12 agree with the number beside them, 0 differ). They differ in their subject matter: for example azrieli-tel-aviv-r-d-hq-facilities-charge-and-equipment-regi stands out for text, israel, azrieli, consent. field date charge equipment register landlord charges status real estate Sentinel Cloud Security, Inc. Sentinel Cloud Israel Ltd. Helios Cloud Holdings, Inc. Gardenia Acquisition Sub, Inc. Embarcadero Tower Associates LP Azrieli Group Properties Ltd."
+}

@@ -1,0 +1,505 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/8-0-intellectual-property-8-4-software-data-and-digital-ip-rights/dataset-permission",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "8.0 Intellectual Property/8.4 Software Data and Digital IP Rights",
+ "cluster_phrase": "dataset permission",
+ "cluster_slug": "dataset-permission",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “8.0 Intellectual Property/8.4 Software Data and Digital IP Rights” share the phrase “dataset permission”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Cascadia Oncology Corp. Wording they share: “Emerald Ridge Tower 900 Bellevue Way NE Bellevue, WA 98004, USA” 55 tables in 2 documents. They differ in their subject matter: for example cascadia-her2-metastatic-archive-dataset-permission-and-tran stands out for lyric, assay, slide, renewed.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cascadia",
+   "archive",
+   "transfer",
+   "record",
+   "controlled",
+   "permitted",
+   "file",
+   "supporting",
+   "herantib",
+   "diagnostic"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Emerald Ridge Tower 900 Bellevue Way NE Bellevue, WA 98004, USA",
+    "documents": 2,
+    "link": {
+     "doc_id": 26226,
+     "preview": "http://localhost:8765/view/26226?q=%22Emerald+Ridge+Tower+900+Bellevue+Way+NE+Bellevue%22",
+     "line": 579
+    }
+   },
+   {
+    "text": "8.0 Intellectual Property/8.4 Software, Data and Digital IP Rights",
+    "documents": 2,
+    "link": {
+     "doc_id": 26226,
+     "preview": "http://localhost:8765/view/26226?q=%228.0+Intellectual+Property8.4+Software+Data+and+Digital+IP%22",
+     "line": 49
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Cascadia Oncology Corp.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 100670,
+   "largest": 130958
+  },
+  "per_document": [
+   {
+    "doc_id": 26226,
+    "file_name": "cascadia-her2-metastatic-archive-dataset-permission-and-transfer-recor.docx",
+    "date": null,
+    "distinct_terms": [
+     "lyric",
+     "assay",
+     "slide",
+     "renewed",
+     "score",
+     "metastatic",
+     "companion",
+     "arch"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: September 30, 2020",
+      "Cascadia Oncology Corp., a Delaware corporation, as source data owner",
+      "CAS-HER2-MET-ARCH-v2020.09 Cascadia HER2 metastatic archive",
+      "Document Control and File Profile"
+     ],
+     "numbers": [],
+     "companies": [
+      "Lyric Biosciences, Inc.",
+      "Lyric Limited"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26258,
+    "file_name": "kestrellink-de-identified-registry-analytics-dataset-permission-file.docx",
+    "date": null,
+    "distinct_terms": [
+     "registry",
+     "rems",
+     "kestrellink",
+     "workflow",
+     "uroventix",
+     "anon",
+     "lymvedan",
+     "adverse"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Dataset Identification and Roles",
+      "Repository purpose",
+      "Classification for this dataset",
+      "KESB-DATA-PERM-KLINK-2023-01"
+     ],
+     "numbers": [],
+     "companies": [
+      "Verdana Diagnostics GmbH"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 55,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 26258,
+    "file_name": "kestrellink-de-identified-registry-analytics-dataset-permission-file.docx",
+    "table_index": 15,
+    "rows": 22,
+    "columns": 7,
+    "header": [
+     "Field name",
+     "Description",
+     "Source product registry",
+     "Source category",
+     "Transformation",
+     "Permitted use",
+     "Exclusion notes"
+    ],
+    "first_rows": [
+     [
+      "dataset_id",
+      "Fixed dataset identifier.",
+      "Lymvedan, Uroventix, Herantib",
+      "Dataset control metadata",
+      "Fixed value KESTRELLINK-REG-ANON-v2023.01",
+      "All Permitted Uses and audit",
+      "Contains no patient-level content."
+     ],
+     [
+      "source_registry_lineage_key",
+      "Restricted lineage key used to support controlled ",
+      "Lymvedan, Uroventix, Herantib",
+      "Source registry lineage",
+      "Pseudonymous lineage key generated for approved op",
+      "Lineage verification, audit, data quality",
+      "Access restricted; not a patient identifier for an"
+     ]
+    ],
+    "introduced_by": "This Appendix B contains the approved representative data dictionary for KESTRELLINK-REG-ANON-v2023.01. Fields listed in this Appendix are a",
+    "summary": "22 rows x 7 columns: Field name, Description, Source product registry, Source category, Transformation, Permitted use",
+    "link": {
+     "doc_id": 26258,
+     "preview": "http://localhost:8765/view/26258?q=%22Field+name%22"
+    }
+   },
+   {
+    "doc_id": 26226,
+    "file_name": "cascadia-her2-metastatic-archive-dataset-permission-and-transfer-recor.docx",
+    "table_index": 7,
+    "rows": 10,
+    "columns": 10,
+    "header": [
+     "File Group",
+     "File Name or File Pattern",
+     "File Type",
+     "Count",
+     "Size",
+     "Checksum",
+     "Description",
+     "Repository Destination",
+     "Access Level",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Slide image files",
+      "casher2metarchv2020_09/images/CAS-HER2-MET-*.svs",
+      "Whole-slide image files",
+      "9,875",
+      "Approximately 28.6 TB aggregate",
+      "SHA-256 manifest file",
+      "Coded metastatic HER2 IHC slide images",
+      "Controlled image object store"
+     ],
+     [
+      "HER2 score table",
+      "casher2metarchv202009/tables/her2scoresv202009.csv",
+      "CSV table",
+      "1 table",
+      "Approximately 18 MB",
+      "SHA-256 recorded",
+      "Pathologist HER2 score records and review status f",
+      "Controlled metadata table store"
+     ]
+    ],
+    "introduced_by": "The following manifest table describes the expected Transfer Package file groups. Specific file names may vary according to repository stagi",
+    "summary": "10 rows x 10 columns: File Group, File Name or File Pattern, File Type, Count, Size, Checksum",
+    "link": {
+     "doc_id": 26226,
+     "preview": "http://localhost:8765/view/26226?q=%22File+Group%22"
+    }
+   },
+   {
+    "doc_id": 26226,
+    "file_name": "cascadia-her2-metastatic-archive-dataset-permission-and-transfer-recor.docx",
+    "table_index": 3,
+    "rows": 12,
+    "columns": 7,
+    "header": [
+     "Tab / Exhibit",
+     "Document Name",
+     "Date",
+     "Parties or Responsible Owner",
+     "Purpose",
+     "Status",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Main",
+      "Main Dataset Permission and Transfer Record",
+      "September 30, 2020",
+      "Cascadia, Kestrel and Lyric",
+      "Sets forth dataset permission, transfer, repositor",
+      "Active controlled record",
+      "Governs Dataset-specific restrictions and use righ"
+     ],
+     [
+      "Exhibit A",
+      "Dataset Manifest and Data Dictionary",
+      "September 30, 2020",
+      "Legal and Data Science",
+      "Identifies Dataset contents, counts, file groups, ",
+      "Attached",
+      "Confirms 9,875 coded metastatic HER2 IHC slide ima"
+     ]
+    ],
+    "introduced_by": "This file is maintained as the full legal and Data Science record for permission to use CAS-HER2-MET-ARCH-v2020.09. The binder records the p",
+    "summary": "12 rows x 7 columns: Tab / Exhibit, Document Name, Date, Parties or Responsible Owner, Purpose, Status",
+    "link": {
+     "doc_id": 26226,
+     "preview": "http://localhost:8765/view/26226?q=%22Tab++Exhibit%22"
+    }
+   },
+   {
+    "doc_id": 26226,
+    "file_name": "cascadia-her2-metastatic-archive-dataset-permission-and-transfer-recor.docx",
+    "table_index": 8,
+    "rows": 21,
+    "columns": 4,
+    "header": [
+     "Field Name",
+     "Field Description",
+     "Data Type",
+     "Permitted Use Notes"
+    ],
+    "first_rows": [
+     [
+      "dataset_id",
+      "Dataset identifier fixed as CAS-HER2-MET-ARCH-v202",
+      "Text",
+      "Required for traceability"
+     ],
+     [
+      "imagefileid",
+      "Coded image file identifier assigned to each slide",
+      "Text",
+      "Used to link image files to metadata and scores"
+     ]
+    ],
+    "introduced_by": "The Dataset fields are coded and do not include Direct Patient Identifiers. The following data dictionary provides the controlled field defi",
+    "summary": "21 rows x 4 columns: Field Name, Field Description, Data Type, Permitted Use Notes",
+    "link": {
+     "doc_id": 26226,
+     "preview": "http://localhost:8765/view/26226?q=%22Field+Name%22"
+    }
+   },
+   {
+    "doc_id": 26226,
+    "file_name": "cascadia-her2-metastatic-archive-dataset-permission-and-transfer-recor.docx",
+    "table_index": 14,
+    "rows": 7,
+    "columns": 10,
+    "header": [
+     "Step Number",
+     "Date/Time",
+     "Sending Custodian",
+     "Receiving Custodian",
+     "Transfer Method",
+     "Encryption Status",
+     "File Group",
+     "Checksum Confirmation",
+     "Repository Destination",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "September 30, 2020, 09:00 Pacific Time",
+      "Cascadia Data Steward",
+      "Kestrel Data Science Intake Lead",
+      "Controlled encrypted transfer staging",
+      "Encryption in transit enabled",
+      "Manifest and checksum file",
+      "Pending intake verification"
+     ],
+     [
+      "2",
+      "September 30, 2020, 10:30 Pacific Time",
+      "Cascadia Data Steward",
+      "Kestrel Repository Administrator",
+      "Controlled encrypted transfer staging",
+      "Encryption in transit enabled",
+      "Slide image files",
+      "SHA-256 verification initiated"
+     ]
+    ],
+    "introduced_by": "B.2 Chain-of-Custody Table",
+    "summary": "7 rows x 10 columns: Step Number, Date/Time, Sending Custodian, Receiving Custodian, Transfer Method, Encryption Status",
+    "link": {
+     "doc_id": 26226,
+     "preview": "http://localhost:8765/view/26226?q=%22Step+Number%22"
+    }
+   },
+   {
+    "doc_id": 26258,
+    "file_name": "kestrellink-de-identified-registry-analytics-dataset-permission-file.docx",
+    "table_index": 17,
+    "rows": 11,
+    "columns": 6,
+    "header": [
+     "Source program / registry",
+     "Source document or authorization basis",
+     "Relevant section",
+     "Source category",
+     "Derived feature category",
+     "Included or excluded"
+    ],
+    "first_rows": [
+     [
+      "Herantib Connect",
+      "Herantib Connect and Uroventix Together Patient En",
+      "Section 1.3",
+      "HER2 status, diagnosis, therapy line, treatment st",
+      "Biomarker status category, diagnosis group categor",
+      "Included only as de-identified derived categories."
+     ],
+     [
+      "Herantib Connect",
+      "Herantib Connect and Uroventix Together Patient En",
+      "Section 1.3",
+      "Treating oncologist",
+      "No approved Derived Feature",
+      "Excluded. Treating-physician names are not approve"
+     ]
+    ],
+    "introduced_by": "“I authorize Kestrel and service providers to use my information to provide support services and educational materials.”",
+    "summary": "11 rows x 6 columns: Source program / registry, Source document or authorization basis, Relevant section, Source category, Derived feature category, Included or excluded",
+    "link": {
+     "doc_id": 26258,
+     "preview": "http://localhost:8765/view/26258?q=%22Source+program++registry%22"
+    }
+   },
+   {
+    "doc_id": 26258,
+    "file_name": "kestrellink-de-identified-registry-analytics-dataset-permission-file.docx",
+    "table_index": 14,
+    "rows": 4,
+    "columns": 15,
+    "header": [
+     "Dataset ID",
+     "Dataset name",
+     "Product registry",
+     "Source platform",
+     "Source entity",
+     "Product regulatory identifier",
+     "De-identification status",
+     "Record count",
+     "Feature count",
+     "Source cut-off date"
+    ],
+    "first_rows": [
+     [
+      "KESTRELLINK-REG-ANON-v2023.01",
+      "KestrelLink De-Identified Registry Analytics Datas",
+      "Lymvedan registry",
+      "KestrelLink",
+      "Kestrel Biotherapeutics, Inc.",
+      "FDA BLA 125538",
+      "De-identified derived features only",
+      "18,742"
+     ],
+     [
+      "KESTRELLINK-REG-ANON-v2023.01",
+      "KestrelLink De-Identified Registry Analytics Datas",
+      "Uroventix registry",
+      "KestrelLink",
+      "Kestrel Biotherapeutics, Inc.",
+      "FDA BLA 761139",
+      "De-identified derived features only",
+      "12,386"
+     ]
+    ],
+    "introduced_by": "This Appendix A is the controlled manifest for KESTRELLINK-REG-ANON-v2023.01. Manifest rows contain de-identified Derived Features only. Raw",
+    "summary": "4 rows x 15 columns: Dataset ID, Dataset name, Product registry, Source platform, Source entity, Product regulatory identifier",
+    "link": {
+     "doc_id": 26258,
+     "preview": "http://localhost:8765/view/26258?q=%22Dataset+ID%22"
+    }
+   },
+   {
+    "doc_id": 26226,
+    "file_name": "cascadia-her2-metastatic-archive-dataset-permission-and-transfer-recor.docx",
+    "table_index": 11,
+    "rows": 11,
+    "columns": 5,
+    "header": [
+     "Reconciliation Item",
+     "Expected Result",
+     "Actual Result",
+     "Reviewer Initials",
+     "Date"
+    ],
+    "first_rows": [
+     [
+      "Slide image file count",
+      "9,875",
+      "9,875",
+      "__",
+      "__"
+     ],
+     [
+      "HER2 score table present",
+      "Yes",
+      "Yes",
+      "__",
+      "__"
+     ]
+    ],
+    "introduced_by": "File integrity must be verified using SHA-256 checksums or another approved cryptographic checksum method. Kestrel Data Science must reconci",
+    "summary": "11 rows x 5 columns: Reconciliation Item, Expected Result, Actual Result, Reviewer Initials, Date",
+    "link": {
+     "doc_id": 26226,
+     "preview": "http://localhost:8765/view/26226?q=%22Reconciliation+Item%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 26226,
+   "file_name": "cascadia-her2-metastatic-archive-dataset-permission-and-transfer-recor.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/8.0 Intellectual Property/8.4 Software Data and Digital IP Rights/cascadia-her2-metastatic-archive-dataset-permission-and-transfer-recor.docx",
+   "preview": "http://localhost:8765/view/26226"
+  },
+  {
+   "doc_id": 26258,
+   "file_name": "kestrellink-de-identified-registry-analytics-dataset-permission-file.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/8.0 Intellectual Property/8.4 Software Data and Digital IP Rights/kestrellink-de-identified-registry-analytics-dataset-permission-file.docx",
+   "preview": "http://localhost:8765/view/26258"
+  }
+ ],
+ "search_text": "dataset permission pharma-pipeline-acquisition 8.0 Intellectual Property/8.4 Software Data and Digital IP Rights 2 documents (2 docx) in “8.0 Intellectual Property/8.4 Software Data and Digital IP Rights” share the phrase “dataset permission”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Cascadia Oncology Corp. Wording they share: “Emerald Ridge Tower 900 Bellevue Way NE Bellevue, WA 98004, USA” 55 tables in 2 documents. They differ in their subject matter: for example cascadia-her2-metastatic-archive-dataset-permission-and-tran stands out for lyric, assay, slide, renewed. cascadia archive transfer record controlled permitted file supporting herantib diagnostic Kestrel Biotherapeutics, Inc. Cascadia Oncology Corp."
+}

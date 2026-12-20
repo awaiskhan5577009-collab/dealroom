@@ -1,0 +1,703 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/8-0-employment-labor-and-benefits-8-1-workforce-employment-and-retention/workforce-census",
+ "deal": "media-recap",
+ "folder": "8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention",
+ "cluster_phrase": "workforce census",
+ "cluster_slug": "workforce-census",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention” share the phrase “workforce census”. Companies named in many of them: StreamOne Media Services, LLC, Meridian Pictures, Inc., Meridian Media Group, Inc., Meridian Broadcast Network, LLC. Sheets they share: Data_Dictionary. 2 workbooks with 99 formulas (3 agree with the number beside them, 10 differ). They differ in their subject matter: for example california-workforce-census-and-covenant-template-coverage-2 stands out for active, form, covenants, time.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "formula",
+   "title",
+   "california",
+   "report",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "StreamOne Media Services, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Pictures, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Broadcast Network, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data_Dictionary",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Legal Employer",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Employee Count",
+    "workbooks": 2
+   },
+   {
+    "name": "Definition",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Column Name",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-06-30",
+   "2024-06-30"
+  ],
+  "size_chars": {
+   "smallest": 15982,
+   "largest": 45113
+  },
+  "per_document": [
+   {
+    "doc_id": 18795,
+    "file_name": "california-workforce-census-and-covenant-template-coverage-2024-06-30.xlsx",
+    "date": "2024-06-30",
+    "distinct_terms": [
+     "active",
+     "form",
+     "covenants",
+     "time",
+     "full",
+     "burbank",
+     "detail",
+     "professional"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Census_Detail",
+      "Location_Summary",
+      "Employer_BU_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 18890,
+    "file_name": "u-s-remote-only-workforce-census-by-home-state-and-manager-worksite-20.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "remote",
+     "countifs",
+     "colorado",
+     "beaumont",
+     "aisha",
+     "york",
+     "sixth",
+     "miriam"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Cable Networks Group, LLC"
+     ],
+     "sheets": [
+      "Report Info",
+      "Census Runs",
+      "Remote Census",
+      "Home State Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 99,
+  "formula_status": {
+   "ok": 3,
+   "text": 10,
+   "unsupported": 13,
+   "computed": 63,
+   "differs": 10
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 19078,
+    "refs": 4,
+    "link": {
+     "doc_id": 19078,
+     "preview": "http://localhost:8765/view/19078"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 18795,
+    "file_name": "california-workforce-census-and-covenant-template-coverage-2024-06-30.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 10,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 18795,
+       "preview": "http://localhost:8765/view/18795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18795&idx=0"
+      }
+     },
+     {
+      "name": "Census_Detail",
+      "rows": 88,
+      "columns": 19,
+      "headers": [
+       "Employee Record ID",
+       "Report Date",
+       "Employee Status",
+       "Primary Work State",
+       "Worksite City",
+       "Worksite",
+       "Legal Employer",
+       "Business Unit"
+      ],
+      "link": {
+       "doc_id": 18795,
+       "preview": "http://localhost:8765/view/18795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18795&idx=1"
+      }
+     },
+     {
+      "name": "Location_Summary",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Report Date",
+       "Employee Status",
+       "Primary Work State",
+       "Worksite City",
+       "Worksite",
+       "Legal Employer",
+       "Business Unit",
+       "Employee Count"
+      ],
+      "link": {
+       "doc_id": 18795,
+       "preview": "http://localhost:8765/view/18795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18795&idx=2"
+      }
+     },
+     {
+      "name": "Employer_BU_Summary",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Report Date",
+       "Employee Status",
+       "Primary Work State",
+       "Legal Employer",
+       "Business Unit",
+       "Worksite Cities",
+       "Employee Count",
+       "Covenant-Template Field"
+      ],
+      "link": {
+       "doc_id": 18795,
+       "preview": "http://localhost:8765/view/18795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18795&idx=3"
+      }
+     },
+     {
+      "name": "Template_Coverage",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Population",
+       "Legal Employer",
+       "Worksite City Set",
+       "Covenant-Template Field",
+       "Template Effective Date",
+       "Template Form Title",
+       "Template Applicability",
+       "Template Section Reference"
+      ],
+      "link": {
+       "doc_id": 18795,
+       "preview": "http://localhost:8765/view/18795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18795&idx=4"
+      }
+     },
+     {
+      "name": "Compensation_Bands",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Report Date",
+       "Population",
+       "Annual Compensation Band",
+       "Band Minimum USD",
+       "Band Maximum USD",
+       "Employee Count Formula (formula text)",
+       "Employee Count"
+      ],
+      "link": {
+       "doc_id": 18795,
+       "preview": "http://localhost:8765/view/18795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18795&idx=5"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Control Metric",
+       "Workbook Formula (formula text)",
+       "Required Output",
+       "Result Output"
+      ],
+      "link": {
+       "doc_id": 18795,
+       "preview": "http://localhost:8765/view/18795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18795&idx=6"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 34,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Column Name",
+       "Data Type",
+       "Allowed / Example Values",
+       "Definition"
+      ],
+      "link": {
+       "doc_id": 18795,
+       "preview": "http://localhost:8765/view/18795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18795&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 1,
+     "text": 10,
+     "unsupported": 12
+    },
+    "formulas": [
+     {
+      "sheet": "Compensation_Bands",
+      "sheet_index": 5,
+      "cell": "F8",
+      "formula": "=SUM(G2:G7)",
+      "status": "ok",
+      "result": "6850",
+      "link": {
+       "doc_id": 18795,
+       "preview": "http://localhost:8765/view/18795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18795&idx=5"
+      }
+     },
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "C8",
+      "formula": "=SUMIFS(Location_Summary[Employee Count],Location_Summary[Worksite],\"All listed California worksites\")",
+      "status": "unsupported",
+      "result": "table Location_Summary[Employee Count]",
+      "link": {
+       "doc_id": 18795,
+       "preview": "http://localhost:8765/view/18795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18795&idx=0"
+      }
+     },
+     {
+      "sheet": "Compensation_Bands",
+      "sheet_index": 5,
+      "cell": "F2",
+      "formula": "=SUMIFS(Census_Detail[Employee Count],Census_Detail[Annual Compensation Band],C2,Census_Detail[Employee Status],\"Active\",Census_Detail[Primary Work State],\"CA\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 18795,
+       "preview": "http://localhost:8765/view/18795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18795&idx=5"
+      }
+     },
+     {
+      "sheet": "Compensation_Bands",
+      "sheet_index": 5,
+      "cell": "F3",
+      "formula": "=SUMIFS(Census_Detail[Employee Count],Census_Detail[Annual Compensation Band],C3,Census_Detail[Employee Status],\"Active\",Census_Detail[Primary Work State],\"CA\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 18795,
+       "preview": "http://localhost:8765/view/18795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18795&idx=5"
+      }
+     },
+     {
+      "sheet": "Compensation_Bands",
+      "sheet_index": 5,
+      "cell": "F4",
+      "formula": "=SUMIFS(Census_Detail[Employee Count],Census_Detail[Annual Compensation Band],C4,Census_Detail[Employee Status],\"Active\",Census_Detail[Primary Work State],\"CA\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 18795,
+       "preview": "http://localhost:8765/view/18795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18795&idx=5"
+      }
+     },
+     {
+      "sheet": "Compensation_Bands",
+      "sheet_index": 5,
+      "cell": "F5",
+      "formula": "=SUMIFS(Census_Detail[Employee Count],Census_Detail[Annual Compensation Band],C5,Census_Detail[Employee Status],\"Active\",Census_Detail[Primary Work State],\"CA\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 18795,
+       "preview": "http://localhost:8765/view/18795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18795&idx=5"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 18890,
+    "file_name": "u-s-remote-only-workforce-census-by-home-state-and-manager-worksite-20.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Report Info",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=0"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 10,
+      "columns": 4,
+      "headers": [
+       "Column Name",
+       "Data Type",
+       "Definition",
+       "Example Value"
+      ],
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=1"
+      }
+     },
+     {
+      "name": "Census Runs",
+      "rows": 53,
+      "columns": 8,
+      "headers": [
+       "Start Employee Number",
+       "End Employee Number",
+       "Home State",
+       "Home State Code",
+       "Legal Employer",
+       "Function",
+       "Manager Name",
+       "Manager Worksite"
+      ],
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=2"
+      }
+     },
+     {
+      "name": "Remote Census",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "Employee ID",
+       "Home State",
+       "Legal Employer",
+       "Function",
+       "Manager Name",
+       "Manager Worksite",
+       "Payroll Tax State",
+       "Primary Office Address"
+      ],
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=3"
+      }
+     },
+     {
+      "name": "Home State Summary",
+      "rows": 25,
+      "columns": 5,
+      "headers": [
+       "Home State",
+       "Home State Code",
+       "Remote-only Employee Count",
+       "Share of U.S. Remote-only Workforce",
+       "Payroll Tax State Match Count"
+      ],
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=4"
+      }
+     },
+     {
+      "name": "Colorado Function Split",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Home State",
+       "Primary Employing Entity",
+       "Payroll Tax State",
+       "Function",
+       "Employee Count",
+       "Manager Worksite Allocation",
+       "Formula (formula)"
+      ],
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=5"
+      }
+     },
+     {
+      "name": "Manager Worksites",
+      "rows": 8,
+      "columns": 5,
+      "headers": [
+       "Manager Worksite",
+       "Worksite Entity",
+       "Manager Names Included",
+       "Remote-only Employee Count",
+       "Share of Total"
+      ],
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=6"
+      }
+     },
+     {
+      "name": "Legal Employer Summary",
+      "rows": 5,
+      "columns": 4,
+      "headers": [
+       "Legal Employer",
+       "Remote-only Employee Count",
+       "Share of Total",
+       "Colorado Home State Count"
+      ],
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=7"
+      }
+     },
+     {
+      "name": "Report Totals",
+      "rows": 12,
+      "columns": 3,
+      "headers": [
+       "Metric",
+       "Value",
+       "Formula (formula)"
+      ],
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 63,
+     "differs": 10,
+     "ok": 2,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Report Totals",
+      "sheet_index": 8,
+      "cell": "C2",
+      "formula": "=COUNTA('Remote Census'!A2:A1021)",
+      "status": "differs",
+      "result": "1",
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=8"
+      }
+     },
+     {
+      "sheet": "Report Totals",
+      "sheet_index": 8,
+      "cell": "C3",
+      "formula": "=COUNTIF('Remote Census'!I2:I1021,\"Yes\")",
+      "status": "differs",
+      "result": "0",
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=8"
+      }
+     },
+     {
+      "sheet": "Report Totals",
+      "sheet_index": 8,
+      "cell": "C4",
+      "formula": "=COUNTIFS('Remote Census'!I2:I1021,\"Yes\",'Remote Census'!H2:H1021,\"\")",
+      "status": "differs",
+      "result": "0",
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=8"
+      }
+     },
+     {
+      "sheet": "Report Totals",
+      "sheet_index": 8,
+      "cell": "C6",
+      "formula": "=COUNTIF('Remote Census'!B2:B1021,\"Colorado\")",
+      "status": "differs",
+      "result": "0",
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=8"
+      }
+     },
+     {
+      "sheet": "Report Totals",
+      "sheet_index": 8,
+      "cell": "C7",
+      "formula": "=COUNTIFS('Remote Census'!B2:B1021,\"Colorado\",'Remote Census'!G2:G1021,\"CO\")",
+      "status": "differs",
+      "result": "0",
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=8"
+      }
+     },
+     {
+      "sheet": "Report Totals",
+      "sheet_index": 8,
+      "cell": "C8",
+      "formula": "=COUNTIFS('Remote Census'!B2:B1021,\"Colorado\",'Remote Census'!C2:C1021,\"StreamOne Media Services, LLC\")",
+      "status": "differs",
+      "result": "0",
+      "link": {
+       "doc_id": 18890,
+       "preview": "http://localhost:8765/view/18890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18890&idx=8"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 18795,
+   "file_name": "california-workforce-census-and-covenant-template-coverage-2024-06-30.xlsx",
+   "type": "xlsx",
+   "date": "2024-06-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention/california-workforce-census-and-covenant-template-coverage-2024-06-30.xlsx",
+   "preview": "http://localhost:8765/view/18795"
+  },
+  {
+   "doc_id": 18890,
+   "file_name": "u-s-remote-only-workforce-census-by-home-state-and-manager-worksite-20.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention/u-s-remote-only-workforce-census-by-home-state-and-manager-worksite-20.xlsx",
+   "preview": "http://localhost:8765/view/18890"
+  }
+ ],
+ "search_text": "workforce census media-recap 8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention 2 documents (2 xlsx) in “8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention” share the phrase “workforce census”. Companies named in many of them: StreamOne Media Services, LLC, Meridian Pictures, Inc., Meridian Media Group, Inc., Meridian Broadcast Network, LLC. Sheets they share: Data_Dictionary. 2 workbooks with 99 formulas (3 agree with the number beside them, 10 differ). They differ in their subject matter: for example california-workforce-census-and-covenant-template-coverage-2 stands out for active, form, covenants, time. field text value date number formula title california report effective StreamOne Media Services, LLC Meridian Pictures, Inc. Meridian Media Group, Inc. Meridian Broadcast Network, LLC"
+}

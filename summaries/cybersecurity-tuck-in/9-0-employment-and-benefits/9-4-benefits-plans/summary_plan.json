@@ -1,0 +1,841 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/9-0-employment-and-benefits-9-4-benefits-plans/plan",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "9.0 Employment and Benefits/9.4 Benefits Plans",
+ "cluster_phrase": "plan",
+ "cluster_slug": "plan",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 xlsx) in “9.0 Employment and Benefits/9.4 Benefits Plans” share the phrase “plan”. Companies named in many of them: Sentinel Cloud Security, Inc. They contain 26 dollar amounts, from $20 to $6,000, and 0 percentages. 10 tables in 1 document. 1 workbooks with 34 formulas (14 agree with the number beside them, 0 differ). They differ in their subject matter: for example baycare-california-hmo-evidence-of-coverage-and-summary-plan stands out for baycare, care, services, network.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "coverage",
+   "summary",
+   "description",
+   "sentinel",
+   "cloud",
+   "security",
+   "benefits",
+   "effective",
+   "date",
+   "year"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 34799,
+   "largest": 142223
+  },
+  "per_document": [
+   {
+    "doc_id": 6321,
+    "file_name": "baycare-california-hmo-evidence-of-coverage-and-summary-plan-descripti.docx",
+    "date": null,
+    "distinct_terms": [
+     "baycare",
+     "care",
+     "services",
+     "network",
+     "member",
+     "medical",
+     "provider",
+     "health"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Document Control and Benefits File Information",
+      "Important Notice About This Evidence of Coverage and SPD",
+      "California Managed Care Notice and Member Assistance",
+      "1.  Introduction and Purpose"
+     ],
+     "numbers": [
+      "$3,000",
+      "$6,000",
+      "$20",
+      "$40"
+     ],
+     "companies": [
+      "California, Inc.",
+      "BenefitBridge Administrators, LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 6349,
+    "file_name": "u-s-401-k-eligibility-participation-and-match-register-2024-plan-year.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "text",
+     "register",
+     "loan",
+     "match",
+     "deferral",
+     "withdrawal",
+     "hardship",
+     "rollover"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Plan Information",
+      "Eligibility",
+      "Participation"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 12,
+   "money": 26
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$6,000",
+    "context": "$6,000",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%226000%22",
+     "line": 462
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,000",
+    "context": "$3,000",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%223000%22",
+     "line": 460
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$500",
+    "context": "$500 copay per admission",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%22500%22",
+     "line": 477
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$500",
+    "context": "An inpatient hospital admission is subject to a $500 copay per admission. Inpatient admissions generally require prior authorization except emergency admissions. For emergency admissions, BayCare should be notified as so",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%22500%22",
+     "line": 688
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$250",
+    "context": "$250 copay",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%22250%22",
+     "line": 475
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$250",
+    "context": "An emergency room visit is subject to a $250 copay. The copay applies to covered emergency room services, subject to applicable law and plan terms. If a member is admitted as an inpatient directly from the emergency room",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%22250%22",
+     "line": 677
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$50",
+    "context": "$50 copay",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%2250%22",
+     "line": 473
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$50",
+    "context": "An urgent care visit is subject to a $50 copay. Members should use BayCare network urgent care centers when available. If a member is temporarily outside the BayCare service area and needs urgent care before returning to",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%2250%22",
+     "line": 672
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$40",
+    "context": "$40 copay",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%2240%22",
+     "line": 471
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$40",
+    "context": "A specialist office visit is subject to a $40 copay. A PCP referral is generally required for specialist visits unless an exception applies. Members should obtain the referral before receiving specialist services and sho",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%2240%22",
+     "line": 665
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$40",
+    "context": "Copay means a fixed dollar amount a member pays for a covered service, such as a $20 primary care copay or $40 specialist copay.",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%2240%22",
+     "line": 1095
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$20",
+    "context": "$20 copay",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%2220%22",
+     "line": 469
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$20",
+   "$6,000"
+  ]
+ },
+ "tables": {
+  "count": 10,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 6321,
+    "file_name": "baycare-california-hmo-evidence-of-coverage-and-summary-plan-descripti.docx",
+    "table_index": 7,
+    "rows": 29,
+    "columns": 5,
+    "header": [
+     "Benefit or Service",
+     "Referral Required",
+     "Prior Authorization Required",
+     "Network Requirement",
+     "Cost Sharing"
+    ],
+    "first_rows": [
+     [
+      "Individual out-of-pocket maximum",
+      "Not applicable",
+      "Not applicable",
+      "Applies to eligible in-network cost sharing",
+      "$3,000"
+     ],
+     [
+      "Family out-of-pocket maximum",
+      "Not applicable",
+      "Not applicable",
+      "Applies to eligible in-network cost sharing",
+      "$6,000"
+     ]
+    ],
+    "introduced_by": "This Appendix summarizes major BayCare California HMO benefits and cost sharing. It is not a substitute for the full Evidence of Coverage. A",
+    "summary": "29 rows x 5 columns: Benefit or Service, Referral Required, Prior Authorization Required, Network Requirement, Cost Sharing",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%22Benefit+or+Service%22"
+    }
+   },
+   {
+    "doc_id": 6321,
+    "file_name": "baycare-california-hmo-evidence-of-coverage-and-summary-plan-descripti.docx",
+    "table_index": 4,
+    "rows": 28,
+    "columns": 5,
+    "header": [
+     "Service",
+     "Network Requirement",
+     "Referral Requirement",
+     "Prior Authorization Requirement",
+     "Member Cost Sharing"
+    ],
+    "first_rows": [
+     [
+      "PCP services",
+      "BayCare network PCP required",
+      "No referral for assigned PCP",
+      "Not usually for routine visits",
+      "$20 copay"
+     ],
+     [
+      "Specialist services",
+      "BayCare network specialist required",
+      "Generally required unless direct access applies",
+      "May be required for procedures or ongoing care",
+      "$40 copay"
+     ]
+    ],
+    "introduced_by": "9.5 Additional Benefit Categories",
+    "summary": "28 rows x 5 columns: Service, Network Requirement, Referral Requirement, Prior Authorization Requirement, Member Cost Sharing",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%22Service%22"
+    }
+   },
+   {
+    "doc_id": 6321,
+    "file_name": "baycare-california-hmo-evidence-of-coverage-and-summary-plan-descripti.docx",
+    "table_index": 8,
+    "rows": 22,
+    "columns": 4,
+    "header": [
+     "Service Category",
+     "PCP Referral",
+     "BayCare Prior Authorization",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Primary care with assigned PCP",
+      "No",
+      "No, for routine visits",
+      "PCP coordinates routine care."
+     ],
+     [
+      "Specialty care",
+      "Generally yes",
+      "May be required",
+      "Some direct-access services may not require referr"
+     ]
+    ],
+    "introduced_by": "This Appendix is a general reference list. BayCare may update referral and prior authorization requirements during the year. Members should ",
+    "summary": "22 rows x 4 columns: Service Category, PCP Referral, BayCare Prior Authorization, Notes",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%22Service+Category%22"
+    }
+   },
+   {
+    "doc_id": 6321,
+    "file_name": "baycare-california-hmo-evidence-of-coverage-and-summary-plan-descripti.docx",
+    "table_index": 1,
+    "rows": 17,
+    "columns": 3,
+    "header": [
+     "Service Category",
+     "Prior Authorization Requirement",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Inpatient hospital admissions",
+      "Yes",
+      "Emergency admissions do not require advance author"
+     ],
+     [
+      "Inpatient mental health admissions",
+      "Yes",
+      "Crisis and emergency services are covered without "
+     ]
+    ],
+    "introduced_by": "The following table lists services that commonly require prior authorization. The list is a reference guide and may be updated by BayCare. M",
+    "summary": "17 rows x 3 columns: Service Category, Prior Authorization Requirement, Notes",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%22Service+Category%22"
+    }
+   },
+   {
+    "doc_id": 6321,
+    "file_name": "baycare-california-hmo-evidence-of-coverage-and-summary-plan-descripti.docx",
+    "table_index": 9,
+    "rows": 13,
+    "columns": 3,
+    "header": [
+     "Notice or Cross-Reference",
+     "Maintained By",
+     "How to Request or Locate"
+    ],
+    "first_rows": [
+     [
+      "HIPAA special enrollment notice",
+      "Sentinel",
+      "Sentinel enrollment materials and Wrap SPD Section"
+     ],
+     [
+      "HIPAA Notice of Privacy Practices",
+      "BayCare and Sentinel, as applicable",
+      "BayCare privacy materials, Sentinel benefits mater"
+     ]
+    ],
+    "introduced_by": "The following notices and cross-references may apply to the BayCare California HMO Plan or the Sentinel Cloud Security, Inc. U.S. Health and",
+    "summary": "13 rows x 3 columns: Notice or Cross-Reference, Maintained By, How to Request or Locate",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%22Notice+or+Cross-Reference%22"
+    }
+   },
+   {
+    "doc_id": 6321,
+    "file_name": "baycare-california-hmo-evidence-of-coverage-and-summary-plan-descripti.docx",
+    "table_index": 0,
+    "rows": 10,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "Official ERISA plan name",
+      "Sentinel Cloud Security, Inc. U.S. Health and Welf"
+     ],
+     [
+      "Component benefit",
+      "BayCare California HMO Plan"
+     ]
+    ],
+    "introduced_by": "3.1 Official ERISA Plan Information",
+    "summary": "10 rows x 2 columns: Item, Information",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 6321,
+    "file_name": "baycare-california-hmo-evidence-of-coverage-and-summary-plan-descripti.docx",
+    "table_index": 6,
+    "rows": 4,
+    "columns": 5,
+    "header": [
+     "Issue",
+     "Contact",
+     "Role",
+     "Submission Method",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Eligibility, payroll deductions, employment status",
+      "Sentinel Cloud Security, Inc., 38 West 26th Street",
+      "Participating employer, plan sponsor, Plan Adminis",
+      "Sentinel benefits enrollment system, People / Bene",
+      "Sentinel determines employment status, eligibility"
+     ],
+     [
+      "PCP selection, provider directory, HMO network acc",
+      "BayCare HMO of California, Inc.",
+      "HMO insurer and claims administrator for the BayCa",
+      "BayCare Member Services, member portal, mail, phon",
+      "Use the current contact information on the BayCare"
+     ]
+    ],
+    "introduced_by": "Current phone numbers, mailing addresses, websites, portals, ID-card contact information, and forms are provided in BayCare and Sentinel enr",
+    "summary": "4 rows x 5 columns: Issue, Contact, Role, Submission Method, Notes",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%22Issue%22"
+    }
+   },
+   {
+    "doc_id": 6321,
+    "file_name": "baycare-california-hmo-evidence-of-coverage-and-summary-plan-descripti.docx",
+    "table_index": 3,
+    "rows": 6,
+    "columns": 2,
+    "header": [
+     "Covered Service",
+     "Member Cost Sharing"
+    ],
+    "first_rows": [
+     [
+      "Primary care office visit",
+      "$20 copay"
+     ],
+     [
+      "Specialist office visit",
+      "$40 copay"
+     ]
+    ],
+    "introduced_by": "9.3 Required Copayments",
+    "summary": "6 rows x 2 columns: Covered Service, Member Cost Sharing",
+    "link": {
+     "doc_id": 6321,
+     "preview": "http://localhost:8765/view/6321?q=%22Covered+Service%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 34,
+  "formula_status": {
+   "computed": 18,
+   "ok": 14,
+   "unsupported": 2
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 6349,
+    "file_name": "u-s-401-k-eligibility-participation-and-match-register-2024-plan-year.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 19,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=0"
+      }
+     },
+     {
+      "name": "Plan Information",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Plan Field",
+       "Value",
+       "Source Reference",
+       "Effective / As-of Date"
+      ],
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=1"
+      }
+     },
+     {
+      "name": "Eligibility",
+      "rows": 15,
+      "columns": 19,
+      "headers": [
+       "Employee ID",
+       "Legal Name",
+       "Employer",
+       "Work Location",
+       "Work State",
+       "Department",
+       "Job Function",
+       "Hire Date"
+      ],
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=2"
+      }
+     },
+     {
+      "name": "Participation",
+      "rows": 10,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Population",
+       "Value",
+       "As-of / Period",
+       "Formula / Derivation (formula/text)",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=3"
+      }
+     },
+     {
+      "name": "Participant Register",
+      "rows": 12,
+      "columns": 29,
+      "headers": [
+       "Recordkeeper Participant ID",
+       "Employee ID",
+       "Legal Name",
+       "Employer",
+       "Work Location",
+       "Work State",
+       "Hire Date",
+       "Termination Date"
+      ],
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=4"
+      }
+     },
+     {
+      "name": "Match Formula",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Plan Year",
+       "Contribution Source",
+       "Employee Deferral Type",
+       "Employer Match Rate",
+       "Deferral Cap for Match",
+       "Effective Maximum Employer Match",
+       "Employer Match Formula (formula/text)",
+       "Vesting Treatment"
+      ],
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=5"
+      }
+     },
+     {
+      "name": "Employer Contributions",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Contribution Category",
+       "Population / Segment",
+       "Plan Year Start",
+       "Plan Year End",
+       "Currency",
+       "Amount",
+       "Formula / Derivation (formula/text)",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=6"
+      }
+     },
+     {
+      "name": "Loan Withdrawal Distribution St",
+      "rows": 8,
+      "columns": 21,
+      "headers": [
+       "Recordkeeper Participant ID",
+       "Employee ID",
+       "Legal Name",
+       "Participant Employment Status",
+       "Active Participant Flag",
+       "Terminated Participant Flag",
+       "Plan Loan Status",
+       "Loan Origination Date"
+      ],
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=7"
+      }
+     },
+     {
+      "name": "Rules Reference",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Rule Area",
+       "Register Field(s)",
+       "Rule / Treatment",
+       "Plan Reference"
+      ],
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=8"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 26,
+      "columns": 5,
+      "headers": [
+       "Control Total",
+       "Expected Value",
+       "Workbook Formula (formula/text)",
+       "Displayed Result",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=9"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 30,
+      "columns": 6,
+      "headers": [
+       "Sheet",
+       "Field",
+       "Column",
+       "Data Type",
+       "Allowed Values / Definition",
+       "Source / Population Rule"
+      ],
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 18,
+     "ok": 14,
+     "unsupported": 2
+    },
+    "formulas": [
+     {
+      "sheet": "Participation",
+      "sheet_index": 3,
+      "cell": "E4",
+      "formula": "=C2-C3",
+      "status": "ok",
+      "result": "95",
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=3"
+      }
+     },
+     {
+      "sheet": "Employer Contributions",
+      "sheet_index": 6,
+      "cell": "G2",
+      "formula": "=SUM('Participant Register'!$S:$S)",
+      "status": "ok",
+      "result": "3850000 (3,850,000)",
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=6"
+      }
+     },
+     {
+      "sheet": "Employer Contributions",
+      "sheet_index": 6,
+      "cell": "G3",
+      "formula": "=SUMIFS('Participant Register'!$S:$S,'Participant Register'!$E:$E,\"New York headquarters\")",
+      "status": "ok",
+      "result": "2232950 (2,232,950)",
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=6"
+      }
+     },
+     {
+      "sheet": "Employer Contributions",
+      "sheet_index": 6,
+      "cell": "G4",
+      "formula": "=SUMIFS('Participant Register'!$S:$S,'Participant Register'!$E:$E,\"San Francisco office\")",
+      "status": "ok",
+      "result": "1132200 (1,132,200)",
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=6"
+      }
+     },
+     {
+      "sheet": "Employer Contributions",
+      "sheet_index": 6,
+      "cell": "G5",
+      "formula": "=SUMIFS('Participant Register'!$S:$S,'Participant Register'!$E:$E,\"Austin workspace\")",
+      "status": "ok",
+      "result": "452880 (452,880)",
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=6"
+      }
+     },
+     {
+      "sheet": "Employer Contributions",
+      "sheet_index": 6,
+      "cell": "G6",
+      "formula": "=SUMIFS('Participant Register'!$S:$S,'Participant Register'!$E:$E,\"Remote-only U.S.\")",
+      "status": "ok",
+      "result": "31970 (31,970)",
+      "link": {
+       "doc_id": 6349,
+       "preview": "http://localhost:8765/view/6349",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6349&idx=6"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 6321,
+   "file_name": "baycare-california-hmo-evidence-of-coverage-and-summary-plan-descripti.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/9.0 Employment and Benefits/9.4 Benefits Plans/baycare-california-hmo-evidence-of-coverage-and-summary-plan-descripti.docx",
+   "preview": "http://localhost:8765/view/6321"
+  },
+  {
+   "doc_id": 6349,
+   "file_name": "u-s-401-k-eligibility-participation-and-match-register-2024-plan-year.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/9.0 Employment and Benefits/9.4 Benefits Plans/u-s-401-k-eligibility-participation-and-match-register-2024-plan-year.xlsx",
+   "preview": "http://localhost:8765/view/6349"
+  }
+ ],
+ "search_text": "plan cybersecurity-tuck-in 9.0 Employment and Benefits/9.4 Benefits Plans 2 documents (1 docx, 1 xlsx) in “9.0 Employment and Benefits/9.4 Benefits Plans” share the phrase “plan”. Companies named in many of them: Sentinel Cloud Security, Inc. They contain 26 dollar amounts, from $20 to $6,000, and 0 percentages. 10 tables in 1 document. 1 workbooks with 34 formulas (14 agree with the number beside them, 0 differ). They differ in their subject matter: for example baycare-california-hmo-evidence-of-coverage-and-summary-plan stands out for baycare, care, services, network. coverage summary description sentinel cloud security benefits effective date year Sentinel Cloud Security, Inc."
+}

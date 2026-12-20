@@ -1,0 +1,732 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/4-0-financial-statements-accounting-and-forecasts-4-3-accruals-aro-net-debt-and/asset",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "4.0 Financial Statements Accounting and Forecasts/4.3 Accruals ARO Net Debt and Debt-Like Schedules",
+ "cluster_phrase": "asset",
+ "cluster_slug": "asset",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Statements Accounting and Forecasts/4.3 Accruals ARO Net Debt and Debt-Like Schedules” share the phrase “asset”. Companies named in many of them: Kestrel Ptarmigan Midstream LP, Kestrel Petroleum Corporation, Kestrel E&P Operating LLC. 2 workbooks with 39 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-consolidated-asset-retirement-obligation-rollforward. stands out for consolidated, segment, liability, level.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "source",
+   "workbook",
+   "reference"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Ptarmigan Midstream LP",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel E&P Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 40733,
+   "largest": 74224
+  },
+  "per_document": [
+   {
+    "doc_id": 21544,
+    "file_name": "fy2023-consolidated-asset-retirement-obligation-rollforward.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "consolidated",
+     "segment",
+     "liability",
+     "level",
+     "platform",
+     "mexico",
+     "gulf",
+     "estimate"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Suriveña Exploration Ltd.",
+      "Kestrel Sulawan Pte. Ltd.",
+      "Torrent Global Energy Corp."
+     ],
+     "sheets": [
+      "00_Cover_Control",
+      "01_Consolidated_Rollforward",
+      "02_Segment_Ending_Tie_Out",
+      "03_GoM_Support_Reference"
+     ]
+    }
+   },
+   {
+    "doc_id": 21576,
+    "file_name": "kpm-balfour-gas-plant-fixed-asset-register-and-additions-rollforward-2.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "north",
+     "dakota",
+     "fixed",
+     "processing",
+     "ridgewell",
+     "account",
+     "revenue",
+     "utilities"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Workbook_Parameters",
+      "Party_and_Entity_Master",
+      "Location_Master"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 39,
+  "formula_status": {
+   "text": 14,
+   "unsupported": 25
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 21544,
+    "file_name": "fy2023-consolidated-asset-retirement-obligation-rollforward.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00_Cover_Control",
+      "rows": 28,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / workbook reference"
+      ],
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=0"
+      }
+     },
+     {
+      "name": "01_Consolidated_Rollforward",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Rollforward line ID",
+       "Rollforward line item",
+       "Amount USD",
+       "Amount USD millions",
+       "Sign convention",
+       "Formula / source (formula/text)",
+       "Financial statement caption reference"
+      ],
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=1"
+      }
+     },
+     {
+      "name": "02_Segment_Ending_Tie_Out",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Segment line ID",
+       "Business unit / segment",
+       "Responsible Kestrel entity",
+       "Supporting ARO schedule",
+       "Support reference tab / section",
+       "Ending ARO liability at 2023-12-31 USD",
+       "Ending ARO liability USD millions",
+       "Formula / source (formula/text)"
+      ],
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=2"
+      }
+     },
+     {
+      "name": "03_GoM_Support_Reference",
+      "rows": 15,
+      "columns": 10,
+      "headers": [
+       "Reference ID",
+       "Reference type",
+       "Source workbook / schedule",
+       "Source sheet / line",
+       "Field / line item",
+       "Amount USD",
+       "Amount USD millions",
+       "Discount rate"
+      ],
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=3"
+      }
+     },
+     {
+      "name": "04_Ptarmigan_Support_Reference",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "Reference ID",
+       "Reference type",
+       "Source schedule",
+       "Source scope / category",
+       "Responsible Kestrel entity",
+       "Regulatory / consultation authority",
+       "Ending ARO liability at 2023-12-31 USD",
+       "Ending ARO liability USD millions"
+      ],
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=4"
+      }
+     },
+     {
+      "name": "05_Intl_Midstream_Support",
+      "rows": 13,
+      "columns": 13,
+      "headers": [
+       "Reference ID",
+       "Reference type",
+       "Source workbook / sheet",
+       "Asset / line group",
+       "Responsible Kestrel entity",
+       "Operator / owner",
+       "Opening ARO liability USD",
+       "FY2023 liabilities incurred USD"
+      ],
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=5"
+      }
+     },
+     {
+      "name": "06_Consolidated_By_Segment",
+      "rows": 10,
+      "columns": 6,
+      "headers": [
+       "Rollforward line item",
+       "Gulf of Mexico USD",
+       "Ptarmigan USD",
+       "International and midstream USD",
+       "Consolidated USD",
+       "Formula / source (formula/text)"
+      ],
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=6"
+      }
+     },
+     {
+      "name": "07_FS_ARO_Caption_Tie_Out",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Tie-out ID",
+       "Financial statement / source",
+       "Caption / note reference",
+       "Date",
+       "Workbook amount USD",
+       "Workbook amount USD millions",
+       "Source amount / reference",
+       "Difference USD"
+      ],
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=7"
+      }
+     },
+     {
+      "name": "08_Source_Document_Index",
+      "rows": 15,
+      "columns": 9,
+      "headers": [
+       "Source ID",
+       "Source title",
+       "Document kind / source type",
+       "Effective date / estimate date",
+       "Relevant sheet / section",
+       "Relevant field / amount",
+       "Amount USD",
+       "Linked workbook tab"
+      ],
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=8"
+      }
+     },
+     {
+      "name": "09_Tie_Out_Checks",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Check ID",
+       "Check name",
+       "Reference A USD",
+       "Reference B USD",
+       "Difference USD",
+       "Formula (formula/text)",
+       "Linked sheets"
+      ],
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=9"
+      }
+     },
+     {
+      "name": "10_Parties_Responsibilities",
+      "rows": 16,
+      "columns": 6,
+      "headers": [
+       "Party / person",
+       "Type",
+       "Employer / entity",
+       "Role in workbook",
+       "Title / capacity",
+       "Workbook section"
+      ],
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=10"
+      }
+     },
+     {
+      "name": "11_Data_Dictionary",
+      "rows": 33,
+      "columns": 4,
+      "headers": [
+       "Field / term",
+       "Definition",
+       "Unit",
+       "Primary sheet(s)"
+      ],
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 14,
+     "unsupported": 25
+    },
+    "formulas": [
+     {
+      "sheet": "01_Consolidated_Rollforward",
+      "sheet_index": 1,
+      "cell": "F6",
+      "formula": "=CONS-ARO-001+CONS-ARO-002+CONS-ARO-003+CONS-ARO-004",
+      "status": "unsupported",
+      "result": "name CONS",
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=1"
+      }
+     },
+     {
+      "sheet": "01_Consolidated_Rollforward",
+      "sheet_index": 1,
+      "cell": "F7",
+      "formula": "=02_Segment_Ending_Tie_Out SEG-004",
+      "status": "unsupported",
+      "result": "unexpected text after the formula",
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=1"
+      }
+     },
+     {
+      "sheet": "01_Consolidated_Rollforward",
+      "sheet_index": 1,
+      "cell": "F8",
+      "formula": "=CONS-ARO-005-CONS-ARO-006",
+      "status": "unsupported",
+      "result": "name CONS",
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=1"
+      }
+     },
+     {
+      "sheet": "01_Consolidated_Rollforward",
+      "sheet_index": 1,
+      "cell": "F9",
+      "formula": "=07_FS_ARO_Caption_Tie_Out FS-ARO-001",
+      "status": "unsupported",
+      "result": "unexpected text after the formula",
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=1"
+      }
+     },
+     {
+      "sheet": "02_Segment_Ending_Tie_Out",
+      "sheet_index": 2,
+      "cell": "H5",
+      "formula": "=SUM(SEG-001:SEG-003)",
+      "status": "unsupported",
+      "result": "cannot read ':SEG-003)'",
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Segment_Ending_Tie_Out",
+      "sheet_index": 2,
+      "cell": "H7",
+      "formula": "=SEG-004-SEG-005",
+      "status": "unsupported",
+      "result": "name SEG",
+      "link": {
+       "doc_id": 21544,
+       "preview": "http://localhost:8765/view/21544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21544&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 21576,
+    "file_name": "kpm-balfour-gas-plant-fixed-asset-register-and-additions-rollforward-2.xlsx",
+    "sheet_count": 15,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 22,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 21576,
+       "preview": "http://localhost:8765/view/21576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21576&idx=0"
+      }
+     },
+     {
+      "name": "Workbook_Parameters",
+      "rows": 28,
+      "columns": 3,
+      "headers": [
+       "Parameter",
+       "Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 21576,
+       "preview": "http://localhost:8765/view/21576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21576&idx=1"
+      }
+     },
+     {
+      "name": "Party_and_Entity_Master",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Full Legal Name",
+       "Short Name",
+       "Entity Type",
+       "Jurisdiction",
+       "Parent Entity",
+       "Workbook Role",
+       "Balfour Gas Plant Fixed-Asset Owner (Y/N)",
+       "North Dakota Property Support Entity (Y/N)"
+      ],
+      "link": {
+       "doc_id": 21576,
+       "preview": "http://localhost:8765/view/21576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21576&idx=2"
+      }
+     },
+     {
+      "name": "Location_Master",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Facility Name",
+       "Asset Owner Legal Name",
+       "Facility Type",
+       "North Dakota Location Flag (Y/N)",
+       "State",
+       "County / Parish Field",
+       "Site / Field",
+       "Address / Facility Description"
+      ],
+      "link": {
+       "doc_id": 21576,
+       "preview": "http://localhost:8765/view/21576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21576&idx=3"
+      }
+     },
+     {
+      "name": "Asset_Register",
+      "rows": 56,
+      "columns": 30,
+      "headers": [
+       "Asset ID",
+       "Asset Description",
+       "Asset Owner Legal Name",
+       "Asset Owner Short Name",
+       "Consolidating Parent",
+       "Facility Name",
+       "Asset Class",
+       "Plant Area"
+      ],
+      "link": {
+       "doc_id": 21576,
+       "preview": "http://localhost:8765/view/21576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21576&idx=4"
+      }
+     },
+     {
+      "name": "Additions_Detail",
+      "rows": 22,
+      "columns": 19,
+      "headers": [
+       "Addition ID",
+       "Asset ID",
+       "Asset Owner Legal Name",
+       "Facility Name",
+       "Asset Class",
+       "Plant Area",
+       "Capital Project / Work Order",
+       "Capitalization Date"
+      ],
+      "link": {
+       "doc_id": 21576,
+       "preview": "http://localhost:8765/view/21576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21576&idx=5"
+      }
+     },
+     {
+      "name": "Retirements_Detail",
+      "rows": 19,
+      "columns": 17,
+      "headers": [
+       "Retirement ID",
+       "Asset ID",
+       "Asset Owner Legal Name",
+       "Facility Name",
+       "Asset Class",
+       "Plant Area",
+       "Retired Component Description",
+       "Retirement Date"
+      ],
+      "link": {
+       "doc_id": 21576,
+       "preview": "http://localhost:8765/view/21576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21576&idx=6"
+      }
+     },
+     {
+      "name": "Annual_Rollforward",
+      "rows": 4,
+      "columns": 16,
+      "headers": [
+       "Year",
+       "Asset Owner Legal Name",
+       "Facility Name",
+       "Beginning Gross Cost USD",
+       "Additions USD",
+       "Retirements Original Cost USD",
+       "Ending Gross Cost USD",
+       "Beginning Accumulated Depreciation USD"
+      ],
+      "link": {
+       "doc_id": 21576,
+       "preview": "http://localhost:8765/view/21576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21576&idx=7"
+      }
+     },
+     {
+      "name": "Asset_Class_Summary",
+      "rows": 8,
+      "columns": 13,
+      "headers": [
+       "Asset Owner Legal Name",
+       "Facility Name",
+       "Asset Class",
+       "Primary Plant Area",
+       "Asset Count",
+       "Gross Cost at 2023-12-31 USD",
+       "Accumulated Depreciation at 2023-12-31 USD",
+       "Net Book Value at 2023-12-31 USD"
+      ],
+      "link": {
+       "doc_id": 21576,
+       "preview": "http://localhost:8765/view/21576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21576&idx=8"
+      }
+     },
+     {
+      "name": "Annual_ND_Property_Support",
+      "rows": 4,
+      "columns": 15,
+      "headers": [
+       "Year",
+       "Asset Owner Legal Name",
+       "Asset Owner Short Name",
+       "Facility Name",
+       "North Dakota Location Flag (Y/N)",
+       "State",
+       "Property-Factor Location Code",
+       "Fixed Asset Register Ending Gross Cost USD"
+      ],
+      "link": {
+       "doc_id": 21576,
+       "preview": "http://localhost:8765/view/21576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21576&idx=9"
+      }
+     },
+     {
+      "name": "Ridgewell_Revenue_Support",
+      "rows": 16,
+      "columns": 12,
+      "headers": [
+       "Year",
+       "Period",
+       "Period Start",
+       "Period End",
+       "Revenue Entity Legal Name",
+       "Customer Legal Name",
+       "Service Category",
+       "Revenue Account / Mapping"
+      ],
+      "link": {
+       "doc_id": 21576,
+       "preview": "http://localhost:8765/view/21576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21576&idx=10"
+      }
+     },
+     {
+      "name": "KPM_ND_Payroll_Support",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Year",
+       "Payroll Entity Legal Name",
+       "Facility / Location",
+       "North Dakota Location Flag (Y/N)",
+       "State",
+       "Payroll Account / Mapping",
+       "North Dakota Payroll USD",
+       "Payroll Period Start"
+      ],
+      "link": {
+       "doc_id": 21576,
+       "preview": "http://localhost:8765/view/21576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21576&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 21544,
+   "file_name": "fy2023-consolidated-asset-retirement-obligation-rollforward.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/4.0 Financial Statements Accounting and Forecasts/4.3 Accruals ARO Net Debt and Debt-Like Schedules/fy2023-consolidated-asset-retirement-obligation-rollforward.xlsx",
+   "preview": "http://localhost:8765/view/21544"
+  },
+  {
+   "doc_id": 21576,
+   "file_name": "kpm-balfour-gas-plant-fixed-asset-register-and-additions-rollforward-2.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/4.0 Financial Statements Accounting and Forecasts/4.3 Accruals ARO Net Debt and Debt-Like Schedules/kpm-balfour-gas-plant-fixed-asset-register-and-additions-rollforward-2.xlsx",
+   "preview": "http://localhost:8765/view/21576"
+  }
+ ],
+ "search_text": "asset oil-gas-horizontal-merger 4.0 Financial Statements Accounting and Forecasts/4.3 Accruals ARO Net Debt and Debt-Like Schedules 2 documents (2 xlsx) in “4.0 Financial Statements Accounting and Forecasts/4.3 Accruals ARO Net Debt and Debt-Like Schedules” share the phrase “asset”. Companies named in many of them: Kestrel Ptarmigan Midstream LP, Kestrel Petroleum Corporation, Kestrel E&P Operating LLC. 2 workbooks with 39 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-consolidated-asset-retirement-obligation-rollforward. stands out for consolidated, segment, liability, level. cover control field text value number date source workbook reference Kestrel Ptarmigan Midstream LP Kestrel Petroleum Corporation Kestrel E&P Operating LLC"
+}

@@ -1,0 +1,308 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/3-0-financial-results-and-forecasts-3-5-treasury-debt-and-financing/s-p-global-ratings",
+ "deal": "enterprise-software-diversification",
+ "folder": "3.0 Financial Results and Forecasts/3.5 Treasury Debt and Financing",
+ "cluster_phrase": "s p global ratings",
+ "cluster_slug": "s-p-global-ratings",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “3.0 Financial Results and Forecasts/3.5 Treasury Debt and Financing” share the phrase “s p global ratings”. Companies named in many of them: Vault Merger Sub, Inc., Novavault Systems, Inc., Aurelion Semiconductor Holdings, Inc. They contain 15 dollar amounts, from $142 to $32.0B, and 16 percentages. They differ in their subject matter: for example s-p-global-ratings-creditwatch-update-regulatory-timing-and- stands out for regulatory, financing, referenced, open.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "update",
+   "novavault",
+   "creditwatch",
+   "status",
+   "timing",
+   "message",
+   "nvlt",
+   "spglobal",
+   "serena"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Vault Merger Sub, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Aurelion Semiconductor Holdings, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 6298,
+   "largest": 7734
+  },
+  "per_document": [
+   {
+    "doc_id": 7992,
+    "file_name": "s-p-global-ratings-creditwatch-update-regulatory-timing-and-financing-.eml",
+    "date": null,
+    "distinct_terms": [
+     "regulatory",
+     "financing",
+     "referenced",
+     "open",
+     "approvals",
+     "reference",
+     "comp",
+     "termination"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "CreditWatch Status: CreditWatch with negative implications",
+      "Prior CreditWatch Placement Referenced",
+      "Current CreditWatch Status",
+      "Merger Agreement Terms Referenced"
+     ],
+     "numbers": [
+      "$1.5 billion",
+      "$750.0 million",
+      "$450.0 million",
+      "$32.0 billion"
+     ],
+     "companies": [
+      "Vellichor Escrow Services Ltd."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 7993,
+    "file_name": "s-p-global-ratings-supplemental-ratings-questionnaire-notes-and-change.eml",
+    "date": null,
+    "distinct_terms": [
+     "notes",
+     "change",
+     "liquidity",
+     "provide",
+     "outstanding",
+     "treatment",
+     "confirm",
+     "available"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. S&P_Global_Ratings_Novavault_Supplemental_Questionnaire_2023-06-15.docx",
+      "2. Novavault_Notes_Liquidity_Response_Template_2023-06-15.xlsx",
+      "Questionnaire date: June 15, 2023",
+      "1. Rated issuer identity"
+     ],
+     "numbers": [
+      "$3.250 billion",
+      "4.375%",
+      "4.375%",
+      "$2.750 billion"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 2,
+   "money": 15,
+   "percent": 16
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$32.0 billion",
+    "context": "The transaction financing referenced in this update includes the $32.0 billion committed secured term-loan financing for Aurelion’s acquisition of Novavault. The financing consists of a new $32.0 billion secured term-loa",
+    "link": {
+     "doc_id": 7992,
+     "preview": "http://localhost:8765/view/7992?q=%2232.0+billion%22",
+     "line": 30
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$32.0 billion",
+    "context": "The attachment is a PDF copy of the June 13, 2023 CreditWatch update concerning Novavault Systems, Inc. It states that Novavault’s BBB issuer credit rating remains on CreditWatch with negative implications and references",
+    "link": {
+     "doc_id": 7992,
+     "preview": "http://localhost:8765/view/7992?q=%2232.0+billion%22",
+     "line": 37
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3.8 billion",
+    "context": "Please provide an update beginning with cash and marketable securities of $3.8 billion as of FY2023 year-end. Please include a bridge from the FY2023 year-end cash and marketable securities balance to the latest availabl",
+    "link": {
+     "doc_id": 7993,
+     "preview": "http://localhost:8765/view/7993?q=%223.8+billion%22",
+     "line": 48
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3.250 billion",
+    "context": "| Novavault 4.375% Notes due 2024 | $3.250 billion | 66989KAB4 | 2024 | Please confirm whether the Novavault 4.375% Notes due 2024 are expected to remain outstanding, be repurchased, be redeemed, be defeased, be subject ",
+    "link": {
+     "doc_id": 7993,
+     "preview": "http://localhost:8765/view/7993?q=%223.250+billion%22",
+     "line": 27
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3.250 billion",
+    "context": "- Novavault 4.375% Notes due 2024, CUSIP 66989KAB4, principal amount $3.250 billion.",
+    "link": {
+     "doc_id": 7993,
+     "preview": "http://localhost:8765/view/7993?q=%223.250+billion%22",
+     "line": 34
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.750 billion",
+    "context": "| Novavault 3.900% Notes due 2027 | $2.750 billion | 66989KAF5 | 2027 | Please confirm whether the Novavault 3.900% Notes due 2027 are expected to remain outstanding, be repurchased, be redeemed, be defeased, be subject ",
+    "link": {
+     "doc_id": 7993,
+     "preview": "http://localhost:8765/view/7993?q=%222.750+billion%22",
+     "line": 28
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.750 billion",
+    "context": "- Novavault 3.900% Notes due 2027, CUSIP 66989KAF5, principal amount $2.750 billion.",
+    "link": {
+     "doc_id": 7993,
+     "preview": "http://localhost:8765/view/7993?q=%222.750+billion%22",
+     "line": 35
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.5 billion",
+    "context": "The Merger Agreement provides for a $1.5 billion reverse termination fee payable by Aurelion under Section 8.3(b) — Parent Reverse Termination Fee upon termination for failure to obtain required antitrust approvals, subj",
+    "link": {
+     "doc_id": 7992,
+     "preview": "http://localhost:8765/view/7992?q=%221.5+billion%22",
+     "line": 26
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.5 billion",
+    "context": "The attachment is a PDF copy of the June 13, 2023 CreditWatch update concerning Novavault Systems, Inc. It states that Novavault’s BBB issuer credit rating remains on CreditWatch with negative implications and references",
+    "link": {
+     "doc_id": 7992,
+     "preview": "http://localhost:8765/view/7992?q=%221.5+billion%22",
+     "line": 37
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$750.0 million",
+    "context": "Under Section 6.5(d) — Regulatory Remedy Caps, Aurelion is not required to divest or hold separate assets or businesses generating more than $750.0 million of annual revenue. Under the same section, Aurelion is not requi",
+    "link": {
+     "doc_id": 7992,
+     "preview": "http://localhost:8765/view/7992?q=%22750.0+million%22",
+     "line": 27
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$750.0 million",
+    "context": "The attachment is a PDF copy of the June 13, 2023 CreditWatch update concerning Novavault Systems, Inc. It states that Novavault’s BBB issuer credit rating remains on CreditWatch with negative implications and references",
+    "link": {
+     "doc_id": 7992,
+     "preview": "http://localhost:8765/view/7992?q=%22750.0+million%22",
+     "line": 37
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$450.0 million",
+    "context": "Under Section 6.5(d) — Regulatory Remedy Caps, Aurelion is not required to divest or hold separate assets or businesses generating more than $750.0 million of annual revenue. Under the same section, Aurelion is not requi",
+    "link": {
+     "doc_id": 7992,
+     "preview": "http://localhost:8765/view/7992?q=%22450.0+million%22",
+     "line": 27
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "101%",
+    "occurrences": 6
+   },
+   {
+    "text": "4.375%",
+    "occurrences": 4
+   },
+   {
+    "text": "3.900%",
+    "occurrences": 4
+   },
+   {
+    "text": "50%",
+    "occurrences": 2
+   }
+  ],
+  "dollar_range": [
+   "$142",
+   "$32.0B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 7992,
+   "file_name": "s-p-global-ratings-creditwatch-update-regulatory-timing-and-financing-.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.5 Treasury Debt and Financing/s-p-global-ratings-creditwatch-update-regulatory-timing-and-financing-.eml",
+   "preview": "http://localhost:8765/view/7992"
+  },
+  {
+   "doc_id": 7993,
+   "file_name": "s-p-global-ratings-supplemental-ratings-questionnaire-notes-and-change.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.5 Treasury Debt and Financing/s-p-global-ratings-supplemental-ratings-questionnaire-notes-and-change.eml",
+   "preview": "http://localhost:8765/view/7993"
+  }
+ ],
+ "search_text": "s p global ratings enterprise-software-diversification 3.0 Financial Results and Forecasts/3.5 Treasury Debt and Financing 2 documents (2 eml) in “3.0 Financial Results and Forecasts/3.5 Treasury Debt and Financing” share the phrase “s p global ratings”. Companies named in many of them: Vault Merger Sub, Inc., Novavault Systems, Inc., Aurelion Semiconductor Holdings, Inc. They contain 15 dollar amounts, from $142 to $32.0B, and 16 percentages. They differ in their subject matter: for example s-p-global-ratings-creditwatch-update-regulatory-timing-and- stands out for regulatory, financing, referenced, open. subject update novavault creditwatch status timing message nvlt spglobal serena Vault Merger Sub, Inc. Novavault Systems, Inc. Aurelion Semiconductor Holdings, Inc."
+}

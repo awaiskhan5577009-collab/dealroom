@@ -1,0 +1,728 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/8-0-employees-benefits-and-retention-8-5-benefits-payroll-and-employment-tax/cobra",
+ "deal": "enterprise-software-diversification",
+ "folder": "8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax",
+ "cluster_phrase": "cobra",
+ "cluster_slug": "cobra",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax” share the phrase “cobra”. Companies named in many of them: TriVista Benefits Administration LLC, Novavault Systems, Inc. 2 workbooks with 76 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-executive-severance-cobra-rate-assumptions.xlsx stands out for executive, gross, withholding, exec.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "notes",
+   "title",
+   "severance",
+   "rate",
+   "workbook"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "TriVista Benefits Administration LLC",
+    "documents": 2
+   },
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Coverage Tier",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 16375,
+   "largest": 19177
+  },
+  "per_document": [
+   {
+    "doc_id": 9743,
+    "file_name": "fy2023-executive-severance-cobra-rate-assumptions.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "executive",
+     "gross",
+     "withholding",
+     "exec",
+     "does",
+     "calculated",
+     "reference",
+     "review"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Summit Actuarial & Benefits Consulting LLC"
+     ],
+     "sheets": [
+      "00_Control",
+      "01_Parties",
+      "02_Source_Rate_Reference",
+      "03_Executive_Family_Rate"
+     ]
+    }
+   },
+   {
+    "doc_id": 9747,
+    "file_name": "fy2023-u-s-cobra-premium-rate-schedule.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "input",
+     "percentage",
+     "federal",
+     "through",
+     "february",
+     "january",
+     "core",
+     "factor"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault Federal Systems, Inc.",
+      "Pacific Horizon Health Plan, Inc.",
+      "ClearView Vision Benefits, Inc."
+     ],
+     "sheets": [
+      "00 Document Control",
+      "01 Parties and Roles",
+      "02 Plan Year Constants",
+      "03 COBRA Rate Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 76,
+  "formula_status": {
+   "computed": 20,
+   "ok": 8,
+   "text": 48
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 9432,
+    "refs": 29,
+    "link": {
+     "doc_id": 9432,
+     "preview": "http://localhost:8765/view/9432"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 9743,
+    "file_name": "fy2023-executive-severance-cobra-rate-assumptions.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "00_Control",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 9743,
+       "preview": "http://localhost:8765/view/9743",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9743&idx=0"
+      }
+     },
+     {
+      "name": "01_Parties",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "Party Short Name",
+       "Full Legal Name",
+       "Role in Schedule",
+       "Entity Type / Function",
+       "Side / Capacity",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 9743,
+       "preview": "http://localhost:8765/view/9743",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9743&idx=1"
+      }
+     },
+     {
+      "name": "02_Source_Rate_Reference",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Benefit Line",
+       "Source Schedule",
+       "Source Schedule Effective Date",
+       "Covered Sponsor Entity",
+       "Plan / Program Name",
+       "Coverage Tier",
+       "Source Rate Field / Named Range",
+       "Monthly COBRA Rate USD"
+      ],
+      "link": {
+       "doc_id": 9743,
+       "preview": "http://localhost:8765/view/9743",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9743&idx=2"
+      }
+     },
+     {
+      "name": "03_Executive_Family_Rate",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Rate Code",
+       "Application",
+       "Medical Assumption",
+       "Dental Assumption",
+       "Vision Assumption",
+       "Monthly Premium USD",
+       "Premium Calculation Basis",
+       "Employee Tax Withholding Treatment"
+      ],
+      "link": {
+       "doc_id": 9743,
+       "preview": "http://localhost:8765/view/9743",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9743&idx=3"
+      }
+     },
+     {
+      "name": "04_Severance_Scenarios",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Scenario Code",
+       "Scenario Name",
+       "Agreement Reference",
+       "Qualifying Event",
+       "COBRA Reimbursement Months",
+       "Monthly Premium USD",
+       "Modeled COBRA Reimbursement USD",
+       "Premium Tax Basis"
+      ],
+      "link": {
+       "doc_id": 9743,
+       "preview": "http://localhost:8765/view/9743",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9743&idx=4"
+      }
+     },
+     {
+      "name": "05_Tax_Basis",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "Assumption Code",
+       "Coverage Package",
+       "Monthly Premium USD",
+       "Before Employee Tax Withholding",
+       "Employee Tax Withholding Description",
+       "Tax Gross-Up Included",
+       "Tax Gross-Up Description",
+       "Applies To Scenario Codes"
+      ],
+      "link": {
+       "doc_id": 9743,
+       "preview": "http://localhost:8765/view/9743",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9743&idx=5"
+      }
+     },
+     {
+      "name": "06_Model_Output_Template",
+      "rows": 26,
+      "columns": 10,
+      "headers": [
+       "Executive Name",
+       "Employer",
+       "Scenario Code",
+       "Coverage Package",
+       "Monthly Premium USD",
+       "COBRA Reimbursement Months",
+       "Total COBRA Reimbursement USD",
+       "Premium Tax Basis"
+      ],
+      "link": {
+       "doc_id": 9743,
+       "preview": "http://localhost:8765/view/9743",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9743&idx=6"
+      }
+     },
+     {
+      "name": "07_Reconciliation_Checks",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Expected Value",
+       "Actual Value Formula",
+       "Result Formula",
+       "Related Sheet"
+      ],
+      "link": {
+       "doc_id": 9743,
+       "preview": "http://localhost:8765/view/9743",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9743&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 20,
+     "ok": 8
+    },
+    "formulas": [
+     {
+      "sheet": "03_Executive_Family_Rate",
+      "sheet_index": 3,
+      "cell": "L2",
+      "formula": "=ROUND(SUMIFS('02_Source_Rate_Reference'!H:H,'02_Source_Rate_Reference'!I:I,TRUE),2)",
+      "status": "ok",
+      "result": "2850",
+      "link": {
+       "doc_id": 9743,
+       "preview": "http://localhost:8765/view/9743",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9743&idx=3"
+      }
+     },
+     {
+      "sheet": "03_Executive_Family_Rate",
+      "sheet_index": 3,
+      "cell": "L3",
+      "formula": "='02_Source_Rate_Reference'!H5",
+      "status": "ok",
+      "result": "2850",
+      "link": {
+       "doc_id": 9743,
+       "preview": "http://localhost:8765/view/9743",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9743&idx=3"
+      }
+     },
+     {
+      "sheet": "07_Reconciliation_Checks",
+      "sheet_index": 7,
+      "cell": "D3",
+      "formula": "=ROUND(SUMIFS('02_Source_Rate_Reference'!H:H,'02_Source_Rate_Reference'!I:I,TRUE),2)",
+      "status": "ok",
+      "result": "2850",
+      "link": {
+       "doc_id": 9743,
+       "preview": "http://localhost:8765/view/9743",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9743&idx=7"
+      }
+     },
+     {
+      "sheet": "07_Reconciliation_Checks",
+      "sheet_index": 7,
+      "cell": "D4",
+      "formula": "=XLOOKUP(\"EXEC_FAMILY_MDV_2023\",'03_Executive_Family_Rate'!A:A,'03_Executive_Family_Rate'!F:F)",
+      "status": "ok",
+      "result": "2850",
+      "link": {
+       "doc_id": 9743,
+       "preview": "http://localhost:8765/view/9743",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9743&idx=7"
+      }
+     },
+     {
+      "sheet": "07_Reconciliation_Checks",
+      "sheet_index": 7,
+      "cell": "D8",
+      "formula": "=XLOOKUP(\"CIC_QT\",'04_Severance_Scenarios'!A:A,'04_Severance_Scenarios'!E:E)",
+      "status": "ok",
+      "result": "24",
+      "link": {
+       "doc_id": 9743,
+       "preview": "http://localhost:8765/view/9743",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9743&idx=7"
+      }
+     },
+     {
+      "sheet": "07_Reconciliation_Checks",
+      "sheet_index": 7,
+      "cell": "D9",
+      "formula": "=XLOOKUP(\"CIC_QT\",'04_Severance_Scenarios'!A:A,'04_Severance_Scenarios'!G:G)",
+      "status": "ok",
+      "result": "68400 (68,400)",
+      "link": {
+       "doc_id": 9743,
+       "preview": "http://localhost:8765/view/9743",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9743&idx=7"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 9747,
+    "file_name": "fy2023-u-s-cobra-premium-rate-schedule.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "00 Document Control",
+      "rows": 14,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Detail"
+      ],
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=0"
+      }
+     },
+     {
+      "name": "01 Parties and Roles",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Entity Legal Name",
+       "Short Name",
+       "Role",
+       "Coverage / Plan Relationship",
+       "Plan Year",
+       "COBRA Notice / Administration Responsibility"
+      ],
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=1"
+      }
+     },
+     {
+      "name": "02 Plan Year Constants",
+      "rows": 12,
+      "columns": 6,
+      "headers": [
+       "Constant Name",
+       "Value",
+       "Value Type",
+       "Named Range",
+       "Applies To",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=2"
+      }
+     },
+     {
+      "name": "03 COBRA Rate Register",
+      "rows": 7,
+      "columns": 17,
+      "headers": [
+       "Rate ID",
+       "Coverage Line",
+       "Carrier",
+       "Plan Name",
+       "Coverage Tier",
+       "COBRA Premium Factor",
+       "COBRA Monthly Premium",
+       "Implied Monthly Plan Cost Before 102% Factor"
+      ],
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=3"
+      }
+     },
+     {
+      "name": "04 Medical Rates",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Medical Rate ID",
+       "Carrier",
+       "Medical Plan",
+       "Coverage Tier",
+       "COBRA Premium Factor",
+       "Monthly COBRA Premium",
+       "Pre-Factor Applicable Premium",
+       "2% Administrative Component"
+      ],
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=4"
+      }
+     },
+     {
+      "name": "05 Dental Vision Rates",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "Rate ID",
+       "Coverage Line",
+       "Carrier",
+       "Plan Name",
+       "Coverage Tier",
+       "COBRA Premium Factor",
+       "Monthly COBRA Premium",
+       "Pre-Factor Applicable Premium"
+      ],
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=5"
+      }
+     },
+     {
+      "name": "06 COBRA Notice Rates",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Notice Rate ID",
+       "Plan Sponsor",
+       "Participating Employer",
+       "COBRA Administrator",
+       "Coverage Line",
+       "Carrier",
+       "Plan Name",
+       "Coverage Tier"
+      ],
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=6"
+      }
+     },
+     {
+      "name": "07 Severance Estimate Inputs",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Estimate Rate ID",
+       "Plan Sponsor",
+       "Participating Employer",
+       "Coverage Line",
+       "Plan Name",
+       "Coverage Tier",
+       "Monthly COBRA Premium",
+       "COBRA Subsidy Months (input number)"
+      ],
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=7"
+      }
+     },
+     {
+      "name": "08 Payroll Deduction Admin",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Deduction Rate ID",
+       "Plan Sponsor",
+       "Participating Employer",
+       "Coverage Line",
+       "Plan Name",
+       "Coverage Tier",
+       "Monthly COBRA Premium",
+       "Pay Frequency (input text)"
+      ],
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=8"
+      }
+     },
+     {
+      "name": "09 Control Totals",
+      "rows": 9,
+      "columns": 4,
+      "headers": [
+       "Control Item",
+       "Formula / Source (formula/text)",
+       "Displayed Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=9"
+      }
+     },
+     {
+      "name": "10 Lookup Lists",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "List Name",
+       "Value",
+       "Applies To"
+      ],
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 48
+    },
+    "formulas": [
+     {
+      "sheet": "03 COBRA Rate Register",
+      "sheet_index": 3,
+      "cell": "H2",
+      "formula": "=[@[COBRA Monthly Premium (currency)]]/COBRAFactor",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=3"
+      }
+     },
+     {
+      "sheet": "03 COBRA Rate Register",
+      "sheet_index": 3,
+      "cell": "I2",
+      "formula": "=[@[COBRA Monthly Premium (currency)]]-[@[Implied Monthly Plan Cost Before 102% Factor (currency/formula)]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=3"
+      }
+     },
+     {
+      "sheet": "03 COBRA Rate Register",
+      "sheet_index": 3,
+      "cell": "J2",
+      "formula": "=[@[COBRA Monthly Premium (currency)]]*12",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=3"
+      }
+     },
+     {
+      "sheet": "03 COBRA Rate Register",
+      "sheet_index": 3,
+      "cell": "H3",
+      "formula": "=[@[COBRA Monthly Premium (currency)]]/COBRAFactor",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=3"
+      }
+     },
+     {
+      "sheet": "03 COBRA Rate Register",
+      "sheet_index": 3,
+      "cell": "I3",
+      "formula": "=[@[COBRA Monthly Premium (currency)]]-[@[Implied Monthly Plan Cost Before 102% Factor (currency/formula)]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=3"
+      }
+     },
+     {
+      "sheet": "03 COBRA Rate Register",
+      "sheet_index": 3,
+      "cell": "J3",
+      "formula": "=[@[COBRA Monthly Premium (currency)]]*12",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 9747,
+       "preview": "http://localhost:8765/view/9747",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9747&idx=3"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 9743,
+   "file_name": "fy2023-executive-severance-cobra-rate-assumptions.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax/fy2023-executive-severance-cobra-rate-assumptions.xlsx",
+   "preview": "http://localhost:8765/view/9743"
+  },
+  {
+   "doc_id": 9747,
+   "file_name": "fy2023-u-s-cobra-premium-rate-schedule.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax/fy2023-u-s-cobra-premium-rate-schedule.xlsx",
+   "preview": "http://localhost:8765/view/9747"
+  }
+ ],
+ "search_text": "cobra enterprise-software-diversification 8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax 2 documents (2 xlsx) in “8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax” share the phrase “cobra”. Companies named in many of them: TriVista Benefits Administration LLC, Novavault Systems, Inc. 2 workbooks with 76 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-executive-severance-cobra-rate-assumptions.xlsx stands out for executive, gross, withholding, exec. control field text value date notes title severance rate workbook TriVista Benefits Administration LLC Novavault Systems, Inc."
+}

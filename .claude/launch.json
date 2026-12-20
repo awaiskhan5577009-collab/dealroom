@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "review-app", "runtimeExecutable": "python3", "runtimeArgs": ["review-app/server.py"], "port": 8765 },
+    { "name": "review-app-queries", "runtimeExecutable": "env", "runtimeArgs": ["PORT=8766", "python3", "review-app/server.py"], "port": 8766 }
+  ]
+}

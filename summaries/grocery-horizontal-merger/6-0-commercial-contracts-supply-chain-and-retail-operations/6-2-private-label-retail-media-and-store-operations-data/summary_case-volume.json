@@ -1,0 +1,579 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/6-0-commercial-contracts-supply-chain-and-retail-operations-6-2-private-label-re/case-volume",
+ "deal": "grocery-horizontal-merger",
+ "folder": "6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data",
+ "cluster_phrase": "case volume",
+ "cluster_slug": "case-volume",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data” share the phrase “case volume”. They run from 2021 to 2023. Companies named in many of them: Cottonwood Retail Operations, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example california-carbonated-beverage-sales-and-case-volume-summary stands out for california, carbonated, energy, soft.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "report",
+   "header",
+   "field",
+   "text",
+   "value",
+   "title",
+   "beverage",
+   "summary",
+   "workbook",
+   "reporting"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "SKU Family",
+    "workbooks": 2
+   },
+   {
+    "name": "Reporting Period",
+    "workbooks": 2
+   },
+   {
+    "name": "Header Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Header Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Case Volume",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 21724,
+   "largest": 37932
+  },
+  "per_document": [
+   {
+    "doc_id": 15495,
+    "file_name": "california-carbonated-beverage-sales-and-case-volume-summary-2021-jul-.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "california",
+     "carbonated",
+     "energy",
+     "soft",
+     "families",
+     "sales",
+     "drink",
+     "gross"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Companies, Inc."
+     ],
+     "sheets": [
+      "Report Header",
+      "Source Index",
+      "SKU Family Scope",
+      "Period Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 15573,
+    "file_name": "trailhead-market-craft-soda-fy2023-case-volume-and-dsd-merchandising-s.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "product",
+     "division",
+     "mountain",
+     "february",
+     "ended",
+     "trailhead",
+     "northwind",
+     "market"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Northwind Beverages Bottling, Inc."
+     ],
+     "sheets": [
+      "00_Cover_Index",
+      "01_Report_Header",
+      "02_Product_Detail",
+      "03_Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 15495,
+    "file_name": "california-carbonated-beverage-sales-and-case-volume-summary-2021-jul-.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Report Header",
+      "rows": 15,
+      "columns": 4,
+      "headers": [
+       "Header Field",
+       "Header Value",
+       "Display Area",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 15495,
+       "preview": "http://localhost:8765/view/15495",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15495&idx=0"
+      }
+     },
+     {
+      "name": "Source Index",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "Source ID",
+       "Source Name",
+       "Source Owner",
+       "Date Coverage",
+       "Data Elements",
+       "Primary Join Keys",
+       "Refresh or Effective Date",
+       "Used In Sheets"
+      ],
+      "link": {
+       "doc_id": 15495,
+       "preview": "http://localhost:8765/view/15495",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15495&idx=1"
+      }
+     },
+     {
+      "name": "SKU Family Scope",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "SKU Family Code",
+       "SKU Family",
+       "Beverage Category Assignment",
+       "Jurisdiction",
+       "Jurisdiction Code",
+       "Active SKU Status",
+       "Included in Report",
+       "Gross Sales Source"
+      ],
+      "link": {
+       "doc_id": 15495,
+       "preview": "http://localhost:8765/view/15495",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15495&idx=2"
+      }
+     },
+     {
+      "name": "Period Summary",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Period",
+       "Period Start Date",
+       "Period End Date",
+       "Jurisdiction",
+       "SKU Family",
+       "Gross Sales",
+       "Case Volume",
+       "Weighted-Average Combined Rate"
+      ],
+      "link": {
+       "doc_id": 15495,
+       "preview": "http://localhost:8765/view/15495",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15495&idx=3"
+      }
+     },
+     {
+      "name": "Weighted Rate Inputs",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Period",
+       "Period Start Date",
+       "Period End Date",
+       "Jurisdiction",
+       "SKU Family",
+       "Gross Sales Weight",
+       "Combined Rate Basis Amount",
+       "Weighted-Average Combined Rate"
+      ],
+      "link": {
+       "doc_id": 15495,
+       "preview": "http://localhost:8765/view/15495",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15495&idx=4"
+      }
+     },
+     {
+      "name": "Gross Sales Detail",
+      "rows": 9,
+      "columns": 16,
+      "headers": [
+       "Gross Sales Source",
+       "Transaction Date",
+       "Calendar Year",
+       "Reporting Period",
+       "Store ID",
+       "Store State",
+       "Jurisdiction Code",
+       "SKU ID"
+      ],
+      "link": {
+       "doc_id": 15495,
+       "preview": "http://localhost:8765/view/15495",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15495&idx=5"
+      }
+     },
+     {
+      "name": "Case Volume Detail",
+      "rows": 9,
+      "columns": 15,
+      "headers": [
+       "Case Volume Source",
+       "Transaction Date",
+       "Calendar Year",
+       "Reporting Period",
+       "Store ID",
+       "Store State",
+       "Jurisdiction Code",
+       "SKU ID"
+      ],
+      "link": {
+       "doc_id": 15495,
+       "preview": "http://localhost:8765/view/15495",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15495&idx=6"
+      }
+     },
+     {
+      "name": "Monthly Roll-Up",
+      "rows": 130,
+      "columns": 10,
+      "headers": [
+       "Month",
+       "Month Start Date",
+       "Month End Date",
+       "Reporting Period",
+       "Jurisdiction",
+       "SKU Family",
+       "Gross Sales",
+       "Case Volume (decimal cases)"
+      ],
+      "link": {
+       "doc_id": 15495,
+       "preview": "http://localhost:8765/view/15495",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15495&idx=7"
+      }
+     },
+     {
+      "name": "Store State Mapping",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Mapping Source",
+       "Store ID",
+       "Store State",
+       "Jurisdiction Code",
+       "Reporting Retailer",
+       "Effective Start Date",
+       "Effective End Date",
+       "Included in California Report"
+      ],
+      "link": {
+       "doc_id": 15495,
+       "preview": "http://localhost:8765/view/15495",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15495&idx=8"
+      }
+     },
+     {
+      "name": "Report Presentation",
+      "rows": 5,
+      "columns": 5,
+      "headers": [
+       "Period",
+       "SKU Family",
+       "Gross Sales",
+       "Case Volume",
+       "Weighted-Average Combined Rate"
+      ],
+      "link": {
+       "doc_id": 15495,
+       "preview": "http://localhost:8765/view/15495",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15495&idx=9"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 16,
+      "columns": 7,
+      "headers": [
+       "Control ID",
+       "Control Area",
+       "Period",
+       "Period Summary Value",
+       "Source Aggregation Formula",
+       "Difference",
+       "Footing Logic"
+      ],
+      "link": {
+       "doc_id": 15495,
+       "preview": "http://localhost:8765/view/15495",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15495&idx=10"
+      }
+     },
+     {
+      "name": "Change Log",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Change ID",
+       "Change Date",
+       "Sheet Name",
+       "Field or Area",
+       "Period",
+       "Prior Value",
+       "New Value",
+       "Change Source"
+      ],
+      "link": {
+       "doc_id": 15495,
+       "preview": "http://localhost:8765/view/15495",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15495&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15573,
+    "file_name": "trailhead-market-craft-soda-fy2023-case-volume-and-dsd-merchandising-s.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 21,
+      "columns": 5,
+      "headers": [
+       "Index Item",
+       "Field",
+       "Value",
+       "Workbook Reference",
+       "Folder Path"
+      ],
+      "link": {
+       "doc_id": 15573,
+       "preview": "http://localhost:8765/view/15573",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15573&idx=0"
+      }
+     },
+     {
+      "name": "01_Report_Header",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Header ID",
+       "Header Field",
+       "Header Value",
+       "Applies To",
+       "Source / Reference"
+      ],
+      "link": {
+       "doc_id": 15573,
+       "preview": "http://localhost:8765/view/15573",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15573&idx=1"
+      }
+     },
+     {
+      "name": "02_Product_Detail",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Product ID",
+       "Retailer",
+       "Supplier",
+       "Reporting Period",
+       "Product Name",
+       "SKU Family",
+       "Case Volume",
+       "Merchandising Support"
+      ],
+      "link": {
+       "doc_id": 15573,
+       "preview": "http://localhost:8765/view/15573",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15573&idx=2"
+      }
+     },
+     {
+      "name": "03_Summary",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Summary ID",
+       "Metric / Statement",
+       "Value",
+       "Reporting Period",
+       "Retailer",
+       "Supplier",
+       "Division",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 15573,
+       "preview": "http://localhost:8765/view/15573",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15573&idx=3"
+      }
+     },
+     {
+      "name": "04_Division_Rollup",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "Rollup ID",
+       "Division",
+       "SKU Family",
+       "Product Count",
+       "Case Volume",
+       "Merchandising Support",
+       "Support per Case",
+       "Reporting Period"
+      ],
+      "link": {
+       "doc_id": 15573,
+       "preview": "http://localhost:8765/view/15573",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15573&idx=4"
+      }
+     },
+     {
+      "name": "05_Reconciliation",
+      "rows": 16,
+      "columns": 8,
+      "headers": [
+       "Reconciliation ID",
+       "Reconciliation Item",
+       "Expected Value",
+       "Calculated Value (formula/number/currency/text)",
+       "Status",
+       "Reporting Period",
+       "Workbook Tab",
+       "Formula / Method"
+      ],
+      "link": {
+       "doc_id": 15573,
+       "preview": "http://localhost:8765/view/15573",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15573&idx=5"
+      }
+     },
+     {
+      "name": "06_Data_Dictionary",
+      "rows": 25,
+      "columns": 7,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Required Field",
+       "Accepted Format / Values",
+       "Primary Sheet",
+       "Population Rule",
+       "Validation Rule"
+      ],
+      "link": {
+       "doc_id": 15573,
+       "preview": "http://localhost:8765/view/15573",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15573&idx=6"
+      }
+     },
+     {
+      "name": "07_Validation_Lists",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Used In Sheet",
+       "Source / Reference",
+       "Sort Order"
+      ],
+      "link": {
+       "doc_id": 15573,
+       "preview": "http://localhost:8765/view/15573",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15573&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15495,
+   "file_name": "california-carbonated-beverage-sales-and-case-volume-summary-2021-jul-.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data/california-carbonated-beverage-sales-and-case-volume-summary-2021-jul-.xlsx",
+   "preview": "http://localhost:8765/view/15495"
+  },
+  {
+   "doc_id": 15573,
+   "file_name": "trailhead-market-craft-soda-fy2023-case-volume-and-dsd-merchandising-s.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data/trailhead-market-craft-soda-fy2023-case-volume-and-dsd-merchandising-s.xlsx",
+   "preview": "http://localhost:8765/view/15573"
+  }
+ ],
+ "search_text": "case volume grocery-horizontal-merger 6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data 2 documents (2 xlsx) in “6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data” share the phrase “case volume”. They run from 2021 to 2023. Companies named in many of them: Cottonwood Retail Operations, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example california-carbonated-beverage-sales-and-case-volume-summary stands out for california, carbonated, energy, soft. report header field text value title beverage summary workbook reporting Cottonwood Retail Operations, LLC"
+}

@@ -1,0 +1,448 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/10-0-real-estate-and-facilities-10-5-facilities-equipment-environmental-and-safe/fire-and-environmental",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety",
+ "cluster_phrase": "fire and environmental",
+ "cluster_slug": "fire-and-environmental",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety” share the phrase “fire and environmental”. Companies named in many of them: Sentinel Cloud Security, Inc. They contain 1 dollar amounts, from $2.7M to $2.7M, and 0 percentages. 21 tables in 2 documents. They differ in their subject matter: for example austin-techrange-govcloud-lab-fire-and-environmental-safety- stands out for techrange, govcloud, licensed, demo.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "austin",
+   "safety",
+   "plan",
+   "effective",
+   "date",
+   "version",
+   "prepared",
+   "operational",
+   "facilities",
+   "compliance"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 94143,
+   "largest": 114879
+  },
+  "per_document": [
+   {
+    "doc_id": 3471,
+    "file_name": "austin-techrange-govcloud-lab-fire-and-environmental-safety-plan.docx",
+    "date": null,
+    "distinct_terms": [
+     "techrange",
+     "govcloud",
+     "licensed",
+     "demo",
+     "racks",
+     "packing",
+     "credentials",
+     "gear"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Version 1.0",
+      "Covered Operations",
+      "Confidential / Internal Facilities Use",
+      "Document Control"
+     ],
+     "numbers": [],
+     "companies": [
+      "TechRange Workspace Solutions, Inc.",
+      "Lone Star Workplace Safety Advisors LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 3490,
+    "file_name": "new-york-hq-fire-and-environmental-compliance-plan.docx",
+    "date": null,
+    "distinct_terms": [
+     "warden",
+     "landlord",
+     "realty",
+     "partners",
+     "gramercy",
+     "wardens",
+     "toner",
+     "elevator"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Site Covered",
+      "Landlord and Building Coordination Party: Gramercy Realty Partners LLC",
+      "Document Control and Revision History",
+      "Sentinel Facilities Leadership"
+     ],
+     "numbers": [
+      "$2,730,000"
+     ],
+     "companies": [
+      "Gramercy Realty Partners LLC",
+      "Coordination With Gramercy Realty Partners LLC",
+      "Emergency Instructions Sentinel Cloud Security, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 12,
+   "money": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$2,730,000",
+    "context": "Facility Profile: Sentinel Cloud Security, Inc. leases approximately 42,000 square feet of office premises on the 14th floor of 38 West 26th Street, New York, NY 10010. The premises are used as Sentinel’s New York headqu",
+    "link": {
+     "doc_id": 3490,
+     "preview": "http://localhost:8765/view/3490?q=%222730000%22",
+     "line": 9
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$2.7M",
+   "$2.7M"
+  ]
+ },
+ "tables": {
+  "count": 21,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 3471,
+    "file_name": "austin-techrange-govcloud-lab-fire-and-environmental-safety-plan.docx",
+    "table_index": 5,
+    "rows": 9,
+    "columns": 12,
+    "header": [
+     "Item ID",
+     "Description",
+     "Owner / Team",
+     "Quantity",
+     "Location",
+     "Serial Number or Asset Tag",
+     "Power Requirement",
+     "Battery Type and Quantity, if Applicable",
+     "Date Placed in Licensed Area",
+     "Facilities Review Status"
+    ],
+    "first_rows": [
+     [
+      "__",
+      "Demo rack",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__"
+     ],
+     [
+      "__",
+      "Network gear",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__"
+     ]
+    ],
+    "introduced_by": "This inventory template is used to track demo racks, network gear, test equipment, UPS units, small batteries, battery-containing devices, p",
+    "summary": "9 rows x 12 columns: Item ID, Description, Owner / Team, Quantity, Location, Serial Number or Asset Tag",
+    "link": {
+     "doc_id": 3471,
+     "preview": "http://localhost:8765/view/3471?q=%22Item+ID%22"
+    }
+   },
+   {
+    "doc_id": 3471,
+    "file_name": "austin-techrange-govcloud-lab-fire-and-environmental-safety-plan.docx",
+    "table_index": 6,
+    "rows": 20,
+    "columns": 5,
+    "header": [
+     "Checklist Item",
+     "Daily Check",
+     "Weekly Check",
+     "Status",
+     "Corrective Action / Notes"
+    ],
+    "first_rows": [
+     [
+      "Exits and aisles are clear.",
+      "Yes / No",
+      "Yes / No",
+      "Pass / Action Needed",
+      "______"
+     ],
+     [
+      "Fire extinguishers and alarm devices are unobstruc",
+      "Yes / No",
+      "Yes / No",
+      "Pass / Action Needed",
+      "______"
+     ]
+    ],
+    "introduced_by": "This checklist supports daily and weekly verification of fire-safety, environmental housekeeping, and equipment-staging controls in the GovC",
+    "summary": "20 rows x 5 columns: Checklist Item, Daily Check, Weekly Check, Status, Corrective Action / Notes",
+    "link": {
+     "doc_id": 3471,
+     "preview": "http://localhost:8765/view/3471?q=%22Checklist+Item%22"
+    }
+   },
+   {
+    "doc_id": 3471,
+    "file_name": "austin-techrange-govcloud-lab-fire-and-environmental-safety-plan.docx",
+    "table_index": 4,
+    "rows": 12,
+    "columns": 6,
+    "header": [
+     "Role / Function",
+     "Organization",
+     "Primary Contact Method",
+     "After-Hours Contact Method",
+     "When to Contact",
+     "Backup Contact"
+    ],
+    "first_rows": [
+     [
+      "Emergency services",
+      "911",
+      "Call 911",
+      "Call 911",
+      "Fire, smoke, medical emergency, active threat, imm",
+      "Emergency responders through 911 dispatch"
+     ],
+     [
+      "TechRange Member Services / building security",
+      "TechRange Workspace Solutions, Inc.",
+      "Posted TechRange Member Services or building secur",
+      "Posted TechRange after-hours building/security con",
+      "Alarm coordination, access issues, building emerge",
+      "TechRange building management or lobby security de"
+     ]
+    ],
+    "introduced_by": "This matrix supports emergency communications for the Austin Licensed Area. Emergency response takes priority over internal notification. Fo",
+    "summary": "12 rows x 6 columns: Role / Function, Organization, Primary Contact Method, After-Hours Contact Method, When to Contact, Backup Contact",
+    "link": {
+     "doc_id": 3471,
+     "preview": "http://localhost:8765/view/3471?q=%22Role++Function%22"
+    }
+   },
+   {
+    "doc_id": 3490,
+    "file_name": "new-york-hq-fire-and-environmental-compliance-plan.docx",
+    "table_index": 2,
+    "rows": 10,
+    "columns": 7,
+    "header": [
+     "Role",
+     "Assigned Area",
+     "Primary Employee",
+     "Backup Employee",
+     "Mobile Number",
+     "Email",
+     "Training Date"
+    ],
+    "first_rows": [
+     [
+      "Lead Floor Warden",
+      "Full 14th floor coordination",
+      "______",
+      "______",
+      "______",
+      "______",
+      "______"
+     ],
+     [
+      "Deputy Floor Warden",
+      "Full 14th floor backup coordination",
+      "______",
+      "______",
+      "______",
+      "______",
+      "______"
+     ]
+    ],
+    "introduced_by": "Sentinel Facilities maintains the current floor warden roster for the 14th floor New York headquarters. The roster is updated when seating, ",
+    "summary": "10 rows x 7 columns: Role, Assigned Area, Primary Employee, Backup Employee, Mobile Number, Email",
+    "link": {
+     "doc_id": 3490,
+     "preview": "http://localhost:8765/view/3490?q=%22Role%22"
+    }
+   },
+   {
+    "doc_id": 3471,
+    "file_name": "austin-techrange-govcloud-lab-fire-and-environmental-safety-plan.docx",
+    "table_index": 10,
+    "rows": 32,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Response"
+    ],
+    "first_rows": [
+     [
+      "Incident date/time",
+      "________"
+     ],
+     [
+      "Reporter",
+      "________"
+     ]
+    ],
+    "introduced_by": "This form is used for reportable incidents, near misses, emergency events, after-hours escalations, and incidents involving fire-safety, env",
+    "summary": "32 rows x 2 columns: Field, Response",
+    "link": {
+     "doc_id": 3471,
+     "preview": "http://localhost:8765/view/3471?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 3490,
+    "file_name": "new-york-hq-fire-and-environmental-compliance-plan.docx",
+    "table_index": 6,
+    "rows": 28,
+    "columns": 2,
+    "header": [
+     "Request Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Requestor",
+      "__________"
+     ],
+     [
+      "Department",
+      "__________"
+     ]
+    ],
+    "introduced_by": "Mandatory Review Statement: Review is required before any work penetrates or affects walls, ceilings, risers, fireproofing, firestopping, or",
+    "summary": "28 rows x 2 columns: Request Field, Entry",
+    "link": {
+     "doc_id": 3490,
+     "preview": "http://localhost:8765/view/3490?q=%22Request+Field%22"
+    }
+   },
+   {
+    "doc_id": 3471,
+    "file_name": "austin-techrange-govcloud-lab-fire-and-environmental-safety-plan.docx",
+    "table_index": 11,
+    "rows": 13,
+    "columns": 4,
+    "header": [
+     "Attendee Name",
+     "Team",
+     "Signature or Electronic Acknowledgement",
+     "Notes / Follow-Up Required"
+    ],
+    "first_rows": [
+     [
+      "________",
+      "____",
+      "________",
+      "______"
+     ],
+     [
+      "________",
+      "____",
+      "________",
+      "______"
+     ]
+    ],
+    "introduced_by": "•  Facilities Review requirements.",
+    "summary": "13 rows x 4 columns: Attendee Name, Team, Signature or Electronic Acknowledgement, Notes / Follow-Up Required",
+    "link": {
+     "doc_id": 3471,
+     "preview": "http://localhost:8765/view/3471?q=%22Attendee+Name%22"
+    }
+   },
+   {
+    "doc_id": 3471,
+    "file_name": "austin-techrange-govcloud-lab-fire-and-environmental-safety-plan.docx",
+    "table_index": 8,
+    "rows": 25,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Response"
+    ],
+    "first_rows": [
+     [
+      "Dimensions",
+      "________"
+     ],
+     [
+      "Weight",
+      "________"
+     ]
+    ],
+    "introduced_by": "Equipment and Safety Information",
+    "summary": "25 rows x 2 columns: Field, Response",
+    "link": {
+     "doc_id": 3471,
+     "preview": "http://localhost:8765/view/3471?q=%22Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 3471,
+   "file_name": "austin-techrange-govcloud-lab-fire-and-environmental-safety-plan.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety/austin-techrange-govcloud-lab-fire-and-environmental-safety-plan.docx",
+   "preview": "http://localhost:8765/view/3471"
+  },
+  {
+   "doc_id": 3490,
+   "file_name": "new-york-hq-fire-and-environmental-compliance-plan.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety/new-york-hq-fire-and-environmental-compliance-plan.docx",
+   "preview": "http://localhost:8765/view/3490"
+  }
+ ],
+ "search_text": "fire and environmental cybersecurity-tuck-in 10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety 2 documents (2 docx) in “10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety” share the phrase “fire and environmental”. Companies named in many of them: Sentinel Cloud Security, Inc. They contain 1 dollar amounts, from $2.7M to $2.7M, and 0 percentages. 21 tables in 2 documents. They differ in their subject matter: for example austin-techrange-govcloud-lab-fire-and-environmental-safety- stands out for techrange, govcloud, licensed, demo. austin safety plan effective date version prepared operational facilities compliance Sentinel Cloud Security, Inc."
+}

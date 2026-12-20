@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "pharma-pipeline-acquisition",
+ "company": "Arbitration Against Kestrel Biotherapeutics Inc",
+ "company_names_in_group": ["Arbitration Against Kestrel Biotherapeutics Inc"],
+ "year": 2023,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 3, "rows": 143, "formulas": 0, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 0, "most_common_sheet_names": [["Workbook Control", 1], ["Custodians and Owners", 1], ["Evidence Index", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":24208,"file_name":"selkirk-arbitration-evidence-index-technical-collection-wave-1.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/14.0 Litigation Investigations and Insurance/14.3 Selkirk Arbitration and Rakuyo Mediation/selkirk-arbitration-evidence-index-technical-collection-wave-1.xlsx","sheet_count":3,"formulas":0,"formulas_that_differ":0,"sheets":[{"index":0,"name":"Workbook Control","rows":31,"columns":4,"column_headers":["Control Field","Control Value","Applies To","Notes"],"formulas":0,"formulas_that_differ":0},{"index":1,"name":"Custodians and Owners","rows":11,"columns":9,"column_headers":["Person or Group","Employer / Organization","Role Type","Workbook Role","Evidence Scope","Primary Programs","Source Systems","Collection Status (enum)","Notes"],"formulas":0,"formulas_that_differ":0},{"index":2,"name":"Evidence Index","rows":101,"columns":16,"column_headers":["Evidence Source ID","Bates Range","Custodian","Source System","Program Code","Document Category (enum)","Issue Tag (enum)","Document Date","Excerpt or Notes (long text)","Privilege Status (enum)","Collection Status (enum)","Source Title","Section / Paragraph Reference","Collection Wave","Indexed Through Date"],"formulas":0,"formulas_that_differ":0}],"sheet_links":[]}
+ ]
+}

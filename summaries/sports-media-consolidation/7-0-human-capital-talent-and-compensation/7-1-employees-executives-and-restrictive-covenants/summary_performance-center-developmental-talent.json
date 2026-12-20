@@ -1,0 +1,459 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/7-0-human-capital-talent-and-compensation-7-1-employees-executives-and-restricti/performance-center-developmental-talent",
+ "deal": "sports-media-consolidation",
+ "folder": "7.0 Human Capital Talent and Compensation/7.1 Employees Executives and Restrictive Covenants",
+ "cluster_phrase": "performance center developmental talent",
+ "cluster_slug": "performance-center-developmental-talent",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “7.0 Human Capital Talent and Compensation/7.1 Employees Executives and Restrictive Covenants” share the phrase “performance center developmental talent”. Companies named in many of them: Performance Center Kentucky, LLC, Ironclad Wrestling Enterprises, Inc. Sheets they share: Data Validation. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example performance-center-developmental-talent-housing-and-site-cen stands out for bunk, site, integer, roster.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "text",
+   "value",
+   "workbook",
+   "title",
+   "housing",
+   "effective",
+   "date",
+   "facility",
+   "entity",
+   "kentucky"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Performance Center Kentucky, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data Validation",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 29312,
+   "largest": 35752
+  },
+  "per_document": [
+   {
+    "doc_id": 36613,
+    "file_name": "performance-center-developmental-talent-housing-and-site-census-2023-0.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "bunk",
+     "site",
+     "integer",
+     "roster",
+     "census",
+     "worker",
+     "flag",
+     "state"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Site Census Summary",
+      "Developmental Talent Roster",
+      "Housing Status Counts"
+     ]
+    }
+   },
+   {
+    "doc_id": 36614,
+    "file_name": "performance-center-developmental-talent-onboarding-acknowledgment-log-.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "cohort",
+     "productions",
+     "residential",
+     "acknowledgment",
+     "document",
+     "rows",
+     "number",
+     "completion"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Ironclad Productions, LLC"
+     ],
+     "sheets": [
+      "Workbook Metadata",
+      "Tracked Documents",
+      "Talent Population",
+      "Acknowledgment Log"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 36613,
+    "file_name": "performance-center-developmental-talent-housing-and-site-census-2023-0.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 10,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 36613,
+       "preview": "http://localhost:8765/view/36613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36613&idx=0"
+      }
+     },
+     {
+      "name": "Site Census Summary",
+      "rows": 2,
+      "columns": 17,
+      "headers": [
+       "Campus Name",
+       "Facility Operator",
+       "Parent Report Recipient",
+       "Site Type",
+       "Ownership Type",
+       "Street Address",
+       "City",
+       "State"
+      ],
+      "link": {
+       "doc_id": 36613,
+       "preview": "http://localhost:8765/view/36613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36613&idx=1"
+      }
+     },
+     {
+      "name": "Developmental Talent Roster",
+      "rows": 121,
+      "columns": 18,
+      "headers": [
+       "Roster Line No.",
+       "Talent ID",
+       "Worker Category",
+       "Contract Status",
+       "Facility Operator",
+       "Parent Report Recipient",
+       "Campus Name",
+       "Campus Street Address"
+      ],
+      "link": {
+       "doc_id": 36613,
+       "preview": "http://localhost:8765/view/36613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36613&idx=2"
+      }
+     },
+     {
+      "name": "Housing Status Counts",
+      "rows": 2,
+      "columns": 6,
+      "headers": [
+       "Campus Name",
+       "Campus Housing Assigned",
+       "Housing Status",
+       "Count of Developmental-Contract Talent",
+       "Share of Developmental Talent",
+       "Effective Date"
+      ],
+      "link": {
+       "doc_id": 36613,
+       "preview": "http://localhost:8765/view/36613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36613&idx=3"
+      }
+     },
+     {
+      "name": "Site Population Reconciliation",
+      "rows": 4,
+      "columns": 5,
+      "headers": [
+       "Population Category",
+       "Count",
+       "Included in Housing Roster",
+       "Campus Name",
+       "Effective Date"
+      ],
+      "link": {
+       "doc_id": 36613,
+       "preview": "http://localhost:8765/view/36613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36613&idx=4"
+      }
+     },
+     {
+      "name": "Data Validation",
+      "rows": 8,
+      "columns": 2,
+      "headers": [
+       "Field Name",
+       "Permitted Value"
+      ],
+      "link": {
+       "doc_id": 36613,
+       "preview": "http://localhost:8765/view/36613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36613&idx=5"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 36614,
+    "file_name": "performance-center-developmental-talent-onboarding-acknowledgment-log-.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Workbook Metadata",
+      "rows": 17,
+      "columns": 4,
+      "headers": [
+       "metadata_key",
+       "metadata_value",
+       "metadata_category",
+       "maintained_by"
+      ],
+      "link": {
+       "doc_id": 36614,
+       "preview": "http://localhost:8765/view/36614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36614&idx=0"
+      }
+     },
+     {
+      "name": "Tracked Documents",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "document_id",
+       "document_name",
+       "document_version",
+       "source_form_title",
+       "effective_date",
+       "issuing_entity",
+       "acknowledgment_scope",
+       "standard_assigned_date"
+      ],
+      "link": {
+       "doc_id": 36614,
+       "preview": "http://localhost:8765/view/36614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36614&idx=1"
+      }
+     },
+     {
+      "name": "Talent Population",
+      "rows": 121,
+      "columns": 10,
+      "headers": [
+       "talent_identifier",
+       "active_population_as_of",
+       "program_cohort",
+       "development_contract_status (enum)",
+       "housing_status (enum)",
+       "assigned_campus",
+       "campus_address",
+       "record_owner"
+      ],
+      "link": {
+       "doc_id": 36614,
+       "preview": "http://localhost:8765/view/36614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36614&idx=2"
+      }
+     },
+     {
+      "name": "Acknowledgment Log",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "talent_identifier",
+       "program_cohort",
+       "housing_status (enum)",
+       "document_name",
+       "document_version",
+       "assigned_date",
+       "acknowledgment_date",
+       "acknowledgment_status (enum)"
+      ],
+      "link": {
+       "doc_id": 36614,
+       "preview": "http://localhost:8765/view/36614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36614&idx=3"
+      }
+     },
+     {
+      "name": "Population Summary",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "summary_metric",
+       "summary_value",
+       "as_of_date",
+       "calculation_basis",
+       "campus",
+       "campus_address"
+      ],
+      "link": {
+       "doc_id": 36614,
+       "preview": "http://localhost:8765/view/36614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36614&idx=4"
+      }
+     },
+     {
+      "name": "Document Completion Summary",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "document_name",
+       "document_version",
+       "assigned_count",
+       "acknowledged_count",
+       "pending_count",
+       "not_applicable_count",
+       "completion_rate",
+       "earliest_assigned_date"
+      ],
+      "link": {
+       "doc_id": 36614,
+       "preview": "http://localhost:8765/view/36614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36614&idx=5"
+      }
+     },
+     {
+      "name": "Cohort Housing Summary",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "program_cohort",
+       "housing_status (enum)",
+       "active_talent_count",
+       "assigned_document_rows",
+       "acknowledged_rows",
+       "pending_rows",
+       "not_applicable_rows",
+       "completion_rate"
+      ],
+      "link": {
+       "doc_id": 36614,
+       "preview": "http://localhost:8765/view/36614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36614&idx=6"
+      }
+     },
+     {
+      "name": "Data Validation",
+      "rows": 26,
+      "columns": 5,
+      "headers": [
+       "validation_list",
+       "allowed_value",
+       "sort_order",
+       "applies_to_sheet",
+       "applies_to_column"
+      ],
+      "link": {
+       "doc_id": 36614,
+       "preview": "http://localhost:8765/view/36614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36614&idx=7"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 11,
+      "columns": 5,
+      "headers": [
+       "reconciliation_item",
+       "expected_value",
+       "actual_value_formula (formula/text)",
+       "match_status_formula (formula/text)",
+       "as_of_date"
+      ],
+      "link": {
+       "doc_id": 36614,
+       "preview": "http://localhost:8765/view/36614",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36614&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 36613,
+   "file_name": "performance-center-developmental-talent-housing-and-site-census-2023-0.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/7.0 Human Capital Talent and Compensation/7.1 Employees Executives and Restrictive Covenants/performance-center-developmental-talent-housing-and-site-census-2023-0.xlsx",
+   "preview": "http://localhost:8765/view/36613"
+  },
+  {
+   "doc_id": 36614,
+   "file_name": "performance-center-developmental-talent-onboarding-acknowledgment-log-.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/7.0 Human Capital Talent and Compensation/7.1 Employees Executives and Restrictive Covenants/performance-center-developmental-talent-onboarding-acknowledgment-log-.xlsx",
+   "preview": "http://localhost:8765/view/36614"
+  }
+ ],
+ "search_text": "performance center developmental talent sports-media-consolidation 7.0 Human Capital Talent and Compensation/7.1 Employees Executives and Restrictive Covenants 2 documents (2 xlsx) in “7.0 Human Capital Talent and Compensation/7.1 Employees Executives and Restrictive Covenants” share the phrase “performance center developmental talent”. Companies named in many of them: Performance Center Kentucky, LLC, Ironclad Wrestling Enterprises, Inc. Sheets they share: Data Validation. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example performance-center-developmental-talent-housing-and-site-cen stands out for bunk, site, integer, roster. text value workbook title housing effective date facility entity kentucky Performance Center Kentucky, LLC Ironclad Wrestling Enterprises, Inc."
+}

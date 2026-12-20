@@ -1,0 +1,215 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/5-0-tax-5-2-tax-provision-reserves-and-tax-elections/audit-correspondence",
+ "deal": "sports-media-consolidation",
+ "folder": "5.0 Tax/5.2 Tax Provision Reserves and Tax Elections",
+ "cluster_phrase": "audit correspondence",
+ "cluster_slug": "audit-correspondence",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “5.0 Tax/5.2 Tax Provision Reserves and Tax Elections” share the phrase “audit correspondence”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc., Ironclad Productions, LLC. They contain 5 dollar amounts, from $7.2M to $41.8M, and 2 percentages. They differ in their subject matter: for example connecticut-drs-combined-return-audit-correspondence-tax-yea stands out for connecticut, royalty, return, holdings.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "request",
+   "message",
+   "mime",
+   "version",
+   "content",
+   "type",
+   "department",
+   "regarding",
+   "matter"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Ironclad Productions, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 4551,
+   "largest": 5604
+  },
+  "per_document": [
+   {
+    "doc_id": 35900,
+    "file_name": "connecticut-drs-combined-return-audit-correspondence-tax-year-2022.eml",
+    "date": "2022",
+    "distinct_terms": [
+     "connecticut",
+     "royalty",
+     "return",
+     "holdings",
+     "combined",
+     "income",
+     "year",
+     "classification"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "2. Ironclad IP Holdings, LLC entity classification and Form 8832 support.",
+      "3. Connecticut filing treatment of Ironclad IP Holdings, LLC.",
+      "4. Royalty income workpapers supporting $41,800,000.",
+      "5. Intercompany royalty invoice details."
+     ],
+     "numbers": [
+      "$41,800,000",
+      "$41,800,000",
+      "$41,800,000",
+      "$41,800,000"
+     ],
+     "companies": [
+      "Combined Unitary Corporation",
+      "Performance Center Kentucky, LLC",
+      "Ironclad IP Holdings, LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 35934,
+    "file_name": "new-york-state-sales-tax-desk-audit-correspondence-iwe-vault-and-merch.eml",
+    "date": null,
+    "distinct_terms": [
+     "york",
+     "vault",
+     "taxability",
+     "merchandise",
+     "subscription",
+     "product",
+     "transaction",
+     "format"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Transaction-level sales reports",
+      "2. Taxability matrix",
+      "3. New York receipts and rate reconciliation",
+      "4. Sample documents and system support"
+     ],
+     "numbers": [
+      "$7,200,000",
+      "8.875%",
+      "8.875%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 5,
+   "percent": 2
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$41,800,000",
+    "context": "The Department requests support for Ironclad IP Holdings, LLC’s 2022 royalty income of $41,800,000. Please provide royalty income workpapers showing the source of the $41,800,000 royalty income amount, monthly royalty in",
+    "link": {
+     "doc_id": 35900,
+     "preview": "http://localhost:8765/view/35900?q=%2241800000%22",
+     "line": 11
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$41,800,000",
+    "context": "Please also provide intercompany royalty invoice details for royalty activity between Ironclad IP Holdings, LLC as invoice issuer / licensor and Ironclad Productions, LLC as invoice recipient / licensee. The invoice-leve",
+    "link": {
+     "doc_id": 35900,
+     "preview": "http://localhost:8765/view/35900?q=%2241800000%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$41,800,000",
+    "context": "4. Royalty income workpapers supporting $41,800,000.",
+    "link": {
+     "doc_id": 35900,
+     "preview": "http://localhost:8765/view/35900?q=%2241800000%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$7,200,000",
+    "context": "The Department’s preliminary review references 2022 New York IWE Vault subscription receipts of $7,200,000 and a New York sales tax rate of 8.875% for the reviewed items.",
+    "link": {
+     "doc_id": 35934,
+     "preview": "http://localhost:8765/view/35934?q=%227200000%22",
+     "line": 49
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "8.875%",
+    "occurrences": 2
+   }
+  ],
+  "dollar_range": [
+   "$7.2M",
+   "$41.8M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 35900,
+   "file_name": "connecticut-drs-combined-return-audit-correspondence-tax-year-2022.eml",
+   "type": "eml",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/5.0 Tax/5.2 Tax Provision Reserves and Tax Elections/connecticut-drs-combined-return-audit-correspondence-tax-year-2022.eml",
+   "preview": "http://localhost:8765/view/35900"
+  },
+  {
+   "doc_id": 35934,
+   "file_name": "new-york-state-sales-tax-desk-audit-correspondence-iwe-vault-and-merch.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/5.0 Tax/5.2 Tax Provision Reserves and Tax Elections/new-york-state-sales-tax-desk-audit-correspondence-iwe-vault-and-merch.eml",
+   "preview": "http://localhost:8765/view/35934"
+  }
+ ],
+ "search_text": "audit correspondence sports-media-consolidation 5.0 Tax/5.2 Tax Provision Reserves and Tax Elections 2 documents (2 eml) in “5.0 Tax/5.2 Tax Provision Reserves and Tax Elections” share the phrase “audit correspondence”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc., Ironclad Productions, LLC. They contain 5 dollar amounts, from $7.2M to $41.8M, and 2 percentages. They differ in their subject matter: for example connecticut-drs-combined-return-audit-correspondence-tax-yea stands out for connecticut, royalty, return, holdings. subject request message mime version content type department regarding matter Ironclad Wrestling Enterprises, Inc. Ironclad Productions, LLC"
+}

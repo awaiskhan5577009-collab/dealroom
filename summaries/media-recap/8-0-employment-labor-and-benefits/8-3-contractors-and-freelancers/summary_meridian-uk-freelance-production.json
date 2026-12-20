@@ -1,0 +1,672 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/8-0-employment-labor-and-benefits-8-3-contractors-and-freelancers/meridian-uk-freelance-production",
+ "deal": "media-recap",
+ "folder": "8.0 Employment Labor and Benefits/8.3 Contractors and Freelancers",
+ "cluster_phrase": "meridian uk freelance production",
+ "cluster_slug": "meridian-uk-freelance-production",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “8.0 Employment Labor and Benefits/8.3 Contractors and Freelancers” share the phrase “meridian uk freelance production”. Companies named in many of them: Meridian Media UK Ltd. Sheets they share: Validation_Lists, Cover. 2 workbooks with 15 formulas (0 agree with the number beside them, 1 differ). They differ in their subject matter: for example meridian-uk-freelance-production-and-content-ops-ap-detail-m stands out for redacted, sched, cont, bedit.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "workbook",
+   "title",
+   "content",
+   "june",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meridian Media UK Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Validation_Lists",
+    "workbooks": 2
+   },
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "List Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Freelancer ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Applies To Column",
+    "workbooks": 2
+   },
+   {
+    "name": "Allowed Value",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 29034,
+   "largest": 76883
+  },
+  "per_document": [
+   {
+    "doc_id": 18958,
+    "file_name": "meridian-uk-freelance-production-and-content-ops-ap-detail-may-june-20.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "redacted",
+     "sched",
+     "cont",
+     "bedit",
+     "charged",
+     "detail",
+     "payment",
+     "gross"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Freelancer_Population",
+      "AP_Detail_May_June",
+      "Monthly_YTD_Summary",
+      "Role_CostCenter_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 18959,
+    "file_name": "meridian-uk-freelance-production-shift-rota-and-timecard-export-may-ju.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "index",
+     "rota",
+     "choosecols",
+     "weekday",
+     "assigned",
+     "shift",
+     "approver",
+     "recurring"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Freelancer_Master",
+      "Approver_Workflow",
+      "Shift_Calendar",
+      "May_Rota_Wk1_2024-05-01_05-05"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 15,
+  "formula_status": {
+   "differs": 1,
+   "unsupported": 14
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 18958,
+    "file_name": "meridian-uk-freelance-production-and-content-ops-ap-detail-may-june-20.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 16,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 18958,
+       "preview": "http://localhost:8765/view/18958",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18958&idx=0"
+      }
+     },
+     {
+      "name": "Freelancer_Population",
+      "rows": 97,
+      "columns": 10,
+      "headers": [
+       "Freelancer ID",
+       "Payor Entity",
+       "Role Category",
+       "Cost Center",
+       "Approving Production Manager Code",
+       "Active in May 2024",
+       "Active in June 2024",
+       "Freelancer Name (redacted text)"
+      ],
+      "link": {
+       "doc_id": 18958,
+       "preview": "http://localhost:8765/view/18958",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18958&idx=1"
+      }
+     },
+     {
+      "name": "AP_Detail_May_June",
+      "rows": 193,
+      "columns": 16,
+      "headers": [
+       "Payment Line ID",
+       "Payor Entity",
+       "Freelancer ID",
+       "Role Category",
+       "Service Date",
+       "Service Month",
+       "Invoice Number",
+       "Invoice Date"
+      ],
+      "link": {
+       "doc_id": 18958,
+       "preview": "http://localhost:8765/view/18958",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18958&idx=2"
+      }
+     },
+     {
+      "name": "Monthly_YTD_Summary",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Summary Row",
+       "Period Start",
+       "Period End",
+       "Payor Entity",
+       "Gross Payment Amount GBP",
+       "Detail Included in AP_Detail_May_June",
+       "Source or Formula"
+      ],
+      "link": {
+       "doc_id": 18958,
+       "preview": "http://localhost:8765/view/18958",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18958&idx=3"
+      }
+     },
+     {
+      "name": "Role_CostCenter_Summary",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Role Category",
+       "Payor Entity",
+       "Freelancer Count",
+       "Cost Center",
+       "Approving Production Manager Code",
+       "Jan-Apr 2024 Gross GBP",
+       "May 2024 Gross GBP",
+       "June 2024 Gross GBP"
+      ],
+      "link": {
+       "doc_id": 18958,
+       "preview": "http://localhost:8765/view/18958",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18958&idx=4"
+      }
+     },
+     {
+      "name": "YTD_By_Freelancer",
+      "rows": 97,
+      "columns": 10,
+      "headers": [
+       "Freelancer ID",
+       "Payor Entity",
+       "Role Category",
+       "Jan-Apr 2024 Gross GBP",
+       "May 2024 Gross GBP",
+       "June 2024 Gross GBP",
+       "YTD through 2024-06-30 Gross GBP",
+       "Freelancer Name (redacted text)"
+      ],
+      "link": {
+       "doc_id": 18958,
+       "preview": "http://localhost:8765/view/18958",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18958&idx=5"
+      }
+     },
+     {
+      "name": "VDR_Field_Treatment",
+      "rows": 6,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Workbook Location",
+       "Export Value",
+       "Rows Applied",
+       "Field Treatment"
+      ],
+      "link": {
+       "doc_id": 18958,
+       "preview": "http://localhost:8765/view/18958",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18958&idx=6"
+      }
+     },
+     {
+      "name": "Validation_Lists",
+      "rows": 20,
+      "columns": 4,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Applies To Column",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 18958,
+       "preview": "http://localhost:8765/view/18958",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18958&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 18959,
+    "file_name": "meridian-uk-freelance-production-shift-rota-and-timecard-export-may-ju.xlsx",
+    "sheet_count": 18,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 14,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=0"
+      }
+     },
+     {
+      "name": "Freelancer_Master",
+      "rows": 2,
+      "columns": 17,
+      "headers": [
+       "Freelancer ID",
+       "Active Status",
+       "Engaging Company",
+       "Agreement Form",
+       "Template Effective Date",
+       "Service Category",
+       "Role",
+       "Pay Type"
+      ],
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=1"
+      }
+     },
+     {
+      "name": "Approver_Workflow",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Service Category",
+       "Role",
+       "Rota Assigned By",
+       "Production Manager Approver",
+       "Timecard Approver",
+       "Weekday Assignment Basis",
+       "Weekend Assignment Source",
+       "Weekend Self-Selected Flag"
+      ],
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=2"
+      }
+     },
+     {
+      "name": "Shift_Calendar",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "Date",
+       "Month",
+       "Week Tab",
+       "Day of Week",
+       "Day Type",
+       "Weekday Freelancer Rows Required",
+       "Weekend Coverage Rows Required",
+       "Weekend Assignment Source"
+      ],
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=3"
+      }
+     },
+     {
+      "name": "May_Rota_Wk1_2024-05-01_05-05",
+      "rows": 2,
+      "columns": 23,
+      "headers": [
+       "Assignment ID",
+       "Date",
+       "Day",
+       "Freelancer ID",
+       "Active Status",
+       "Engaging Company",
+       "Service Category",
+       "Role"
+      ],
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=4"
+      }
+     },
+     {
+      "name": "May_Rota_Wk2_2024-05-06_05-12",
+      "rows": 2,
+      "columns": 23,
+      "headers": [
+       "Assignment ID",
+       "Date",
+       "Day",
+       "Freelancer ID",
+       "Active Status",
+       "Engaging Company",
+       "Service Category",
+       "Role"
+      ],
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=5"
+      }
+     },
+     {
+      "name": "May_Rota_Wk3_2024-05-13_05-19",
+      "rows": 2,
+      "columns": 23,
+      "headers": [
+       "Assignment ID",
+       "Date",
+       "Day",
+       "Freelancer ID",
+       "Active Status",
+       "Engaging Company",
+       "Service Category",
+       "Role"
+      ],
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=6"
+      }
+     },
+     {
+      "name": "May_Rota_Wk4_2024-05-20_05-26",
+      "rows": 2,
+      "columns": 23,
+      "headers": [
+       "Assignment ID",
+       "Date",
+       "Day",
+       "Freelancer ID",
+       "Active Status",
+       "Engaging Company",
+       "Service Category",
+       "Role"
+      ],
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=7"
+      }
+     },
+     {
+      "name": "May_Rota_Wk5_2024-05-27_05-31",
+      "rows": 2,
+      "columns": 23,
+      "headers": [
+       "Assignment ID",
+       "Date",
+       "Day",
+       "Freelancer ID",
+       "Active Status",
+       "Engaging Company",
+       "Service Category",
+       "Role"
+      ],
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=8"
+      }
+     },
+     {
+      "name": "Jun_Rota_Wk1_2024-06-01_06-02",
+      "rows": 2,
+      "columns": 23,
+      "headers": [
+       "Assignment ID",
+       "Date",
+       "Day",
+       "Freelancer ID",
+       "Active Status",
+       "Engaging Company",
+       "Service Category",
+       "Role"
+      ],
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=9"
+      }
+     },
+     {
+      "name": "Jun_Rota_Wk2_2024-06-03_06-09",
+      "rows": 2,
+      "columns": 23,
+      "headers": [
+       "Assignment ID",
+       "Date",
+       "Day",
+       "Freelancer ID",
+       "Active Status",
+       "Engaging Company",
+       "Service Category",
+       "Role"
+      ],
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=10"
+      }
+     },
+     {
+      "name": "Jun_Rota_Wk3_2024-06-10_06-16",
+      "rows": 2,
+      "columns": 23,
+      "headers": [
+       "Assignment ID",
+       "Date",
+       "Day",
+       "Freelancer ID",
+       "Active Status",
+       "Engaging Company",
+       "Service Category",
+       "Role"
+      ],
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "differs": 1,
+     "unsupported": 14
+    },
+    "formulas": [
+     {
+      "sheet": "Timecard_Summary",
+      "sheet_index": 16,
+      "cell": "C7",
+      "formula": "=COUNTA(Freelancer_Master!A2:A97)",
+      "status": "differs",
+      "result": "1",
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=16"
+      }
+     },
+     {
+      "sheet": "Freelancer_Master",
+      "sheet_index": 1,
+      "cell": "A2",
+      "formula": "=LET(n,SEQUENCE(96),id,\"UK-FL-\"&TEXT(n,\"000\"),svc,IF(n<=24,\"continuity\",IF(n<=48,\"broadcast-editing\",IF(n<=72,\"content-operations\",\"scheduling\"))),role,IF(n<=24,\"Continuity Producer\",IF(n<=48,\"Broadca",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=1"
+      }
+     },
+     {
+      "sheet": "Shift_Calendar",
+      "sheet_index": 3,
+      "cell": "A2",
+      "formula": "=LET(s,DATE(2024,5,1),e,DATE(2024,6,30),d,SEQUENCE(e-s+1,,s),tab,IFS(d<=DATE(2024,5,5),\"May_Rota_Wk1_2024-05-01_05-05\",d<=DATE(2024,5,12),\"May_Rota_Wk2_2024-05-06_05-12\",d<=DATE(2024,5,19),\"May_Rota_W",
+      "status": "unsupported",
+      "result": "name s",
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=3"
+      }
+     },
+     {
+      "sheet": "May_Rota_Wk1_2024-05-01_05-05",
+      "sheet_index": 4,
+      "cell": "A2",
+      "formula": "=LET(s,DATE(2024,5,1),e,DATE(2024,5,5),dts,SEQUENCE(e-s+1,,s),wd,FILTER(dts,WEEKDAY(dts,2)<=5),we,FILTER(dts,WEEKDAY(dts,2)>5),wids,{\"UK-FL-001\";\"UK-FL-002\";\"UK-FL-025\";\"UK-FL-026\";\"UK-FL-049\";\"UK-FL-",
+      "status": "unsupported",
+      "result": "cannot read '{\"UK-FL-001\"'",
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=4"
+      }
+     },
+     {
+      "sheet": "May_Rota_Wk2_2024-05-06_05-12",
+      "sheet_index": 5,
+      "cell": "A2",
+      "formula": "=LET(s,DATE(2024,5,6),e,DATE(2024,5,12),dts,SEQUENCE(e-s+1,,s),wd,FILTER(dts,WEEKDAY(dts,2)<=5),we,FILTER(dts,WEEKDAY(dts,2)>5),wids,{\"UK-FL-001\";\"UK-FL-002\";\"UK-FL-025\";\"UK-FL-026\";\"UK-FL-049\";\"UK-FL",
+      "status": "unsupported",
+      "result": "cannot read '{\"UK-FL-001\"'",
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=5"
+      }
+     },
+     {
+      "sheet": "May_Rota_Wk3_2024-05-13_05-19",
+      "sheet_index": 6,
+      "cell": "A2",
+      "formula": "=LET(s,DATE(2024,5,13),e,DATE(2024,5,19),dts,SEQUENCE(e-s+1,,s),wd,FILTER(dts,WEEKDAY(dts,2)<=5),we,FILTER(dts,WEEKDAY(dts,2)>5),wids,{\"UK-FL-001\";\"UK-FL-002\";\"UK-FL-025\";\"UK-FL-026\";\"UK-FL-049\";\"UK-F",
+      "status": "unsupported",
+      "result": "cannot read '{\"UK-FL-001\"'",
+      "link": {
+       "doc_id": 18959,
+       "preview": "http://localhost:8765/view/18959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18959&idx=6"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 18958,
+   "file_name": "meridian-uk-freelance-production-and-content-ops-ap-detail-may-june-20.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/8.0 Employment Labor and Benefits/8.3 Contractors and Freelancers/meridian-uk-freelance-production-and-content-ops-ap-detail-may-june-20.xlsx",
+   "preview": "http://localhost:8765/view/18958"
+  },
+  {
+   "doc_id": 18959,
+   "file_name": "meridian-uk-freelance-production-shift-rota-and-timecard-export-may-ju.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/8.0 Employment Labor and Benefits/8.3 Contractors and Freelancers/meridian-uk-freelance-production-shift-rota-and-timecard-export-may-ju.xlsx",
+   "preview": "http://localhost:8765/view/18959"
+  }
+ ],
+ "search_text": "meridian uk freelance production media-recap 8.0 Employment Labor and Benefits/8.3 Contractors and Freelancers 2 documents (2 xlsx) in “8.0 Employment Labor and Benefits/8.3 Contractors and Freelancers” share the phrase “meridian uk freelance production”. Companies named in many of them: Meridian Media UK Ltd. Sheets they share: Validation_Lists, Cover. 2 workbooks with 15 formulas (0 agree with the number beside them, 1 differ). They differ in their subject matter: for example meridian-uk-freelance-production-and-content-ops-ap-detail-m stands out for redacted, sched, cont, bedit. cover field text value date workbook title content june effective Meridian Media UK Ltd."
+}

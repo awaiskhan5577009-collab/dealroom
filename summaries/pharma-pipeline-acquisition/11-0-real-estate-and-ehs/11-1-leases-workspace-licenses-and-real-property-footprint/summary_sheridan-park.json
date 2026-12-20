@@ -1,0 +1,429 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/11-0-real-estate-and-ehs-11-1-leases-workspace-licenses-and-real-property-footpr/sheridan-park",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint",
+ "cluster_phrase": "sheridan park",
+ "cluster_slug": "sheridan-park",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "eml": 2,
+  "docx": 1
+ },
+ "summary": {
+  "text": "3 documents (2 eml, 1 docx) in “11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint” share the phrase “sheridan park”. They run from 2022 to 2023. Companies named in many of them: Kestrel Biotherapeutics Canada Inc., Kestrel Biotherapeutics, Inc. 9 tables in 1 document. They differ in their subject matter: for example sheridan-park-mississauga-lease-services-and-security-deposi stands out for building, tenant, landlord, side.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "mississauga",
+   "road",
+   "rent",
+   "sheridanparkholdings",
+   "premises",
+   "leased",
+   "kestrel",
+   "biotherapeutics",
+   "canada"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics Canada Inc.",
+    "documents": 3
+   },
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "18,000 square feet",
+    "kind": "quantity",
+    "documents": 2,
+    "context": "18,000 square feet",
+    "link": {
+     "doc_id": 23441,
+     "preview": "http://localhost:8765/view/23441?q=%2218000+square+feet%22",
+     "line": 21
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2022",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 1951,
+   "largest": 58243
+  },
+  "per_document": [
+   {
+    "doc_id": 23440,
+    "file_name": "sheridan-park-holdings-ulc-6733-mississauga-road-2022-additional-rent-.eml",
+    "date": "2022",
+    "distinct_terms": [
+     "reconciliation",
+     "additional",
+     "please",
+     "statement",
+     "attached",
+     "backup",
+     "accounts"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Canada",
+      "Balance due: CAD 238,400"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23441,
+    "file_name": "sheridan-park-mississauga-lease-services-and-security-deposit-side-let.docx",
+    "date": null,
+    "distinct_terms": [
+     "building",
+     "tenant",
+     "landlord",
+     "side",
+     "letter",
+     "security",
+     "access",
+     "service"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Administrative Filing Summary",
+      "Subject",
+      "Related lease",
+      "Introductory Clause"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23442,
+    "file_name": "sheridan-park-transaction-notice-acknowledgment-mississauga-road-2023-.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "transaction",
+     "notice",
+     "corvantis",
+     "closing",
+     "proposed",
+     "contacts",
+     "landlord",
+     "acknowledgment"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Corvantis Pharmaceuticals, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 8
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 9,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 23441,
+    "file_name": "sheridan-park-mississauga-lease-services-and-security-deposit-side-let.docx",
+    "table_index": 8,
+    "rows": 7,
+    "columns": 9,
+    "header": [
+     "Date",
+     "Invoice or service-request number",
+     "Description",
+     "Charge amount",
+     "Taxes",
+     "Amount applied against deposit",
+     "Replenishment received",
+     "Ending balance",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "March 1, 2023",
+      "Opening balance",
+      "Opening Building Services Deposit balance",
+      "CAD 0.00",
+      "CAD 0.00",
+      "CAD 0.00",
+      "CAD 82,500.00",
+      "CAD 82,500.00"
+     ],
+     [
+      "",
+      "",
+      "After-hours HVAC charges",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "introduced_by": "This ledger is for administrative tracking of the Building Services Deposit. It does not limit Landlord’s rights or Tenant’s obligations und",
+    "summary": "7 rows x 9 columns: Date, Invoice or service-request number, Description, Charge amount, Taxes, Amount applied against deposit",
+    "link": {
+     "doc_id": 23441,
+     "preview": "http://localhost:8765/view/23441?q=%22Date%22"
+    }
+   },
+   {
+    "doc_id": 23441,
+    "file_name": "sheridan-park-mississauga-lease-services-and-security-deposit-side-let.docx",
+    "table_index": 4,
+    "rows": 18,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Summary"
+    ],
+    "first_rows": [
+     [
+      "Document title",
+      "Sheridan Park Mississauga Lease Services and Secur"
+     ],
+     [
+      "Effective date",
+      "March 1, 2023"
+     ]
+    ],
+    "introduced_by": "Schedule A — Lease and Premises Commercial Summary",
+    "summary": "18 rows x 2 columns: Item, Summary",
+    "link": {
+     "doc_id": 23441,
+     "preview": "http://localhost:8765/view/23441?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 23441,
+    "file_name": "sheridan-park-mississauga-lease-services-and-security-deposit-side-let.docx",
+    "table_index": 0,
+    "rows": 13,
+    "columns": 2,
+    "header": [
+     "Administrative item",
+     "Summary"
+    ],
+    "first_rows": [
+     [
+      "Document title",
+      "Sheridan Park Mississauga Lease Services and Secur"
+     ],
+     [
+      "Effective date",
+      "March 1, 2023"
+     ]
+    ],
+    "introduced_by": "This Sheridan Park Mississauga Lease Services and Security Deposit Side Letter is maintained by Real Estate Legal with the active lease file",
+    "summary": "13 rows x 2 columns: Administrative item, Summary",
+    "link": {
+     "doc_id": 23441,
+     "preview": "http://localhost:8765/view/23441?q=%22Administrative+item%22"
+    }
+   },
+   {
+    "doc_id": 23441,
+    "file_name": "sheridan-park-mississauga-lease-services-and-security-deposit-side-let.docx",
+    "table_index": 6,
+    "rows": 12,
+    "columns": 2,
+    "header": [
+     "Information requested",
+     "Details"
+    ],
+    "first_rows": [
+     [
+      "Description of requested service",
+      ""
+     ],
+     [
+      "Routine, urgent or emergency",
+      ""
+     ]
+    ],
+    "introduced_by": "Provide a complete description of the requested service, including the business reason, timing requirements, operational considerations and ",
+    "summary": "12 rows x 2 columns: Information requested, Details",
+    "link": {
+     "doc_id": 23441,
+     "preview": "http://localhost:8765/view/23441?q=%22Information+requested%22"
+    }
+   },
+   {
+    "doc_id": 23441,
+    "file_name": "sheridan-park-mississauga-lease-services-and-security-deposit-side-let.docx",
+    "table_index": 5,
+    "rows": 10,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Required information"
+    ],
+    "first_rows": [
+     [
+      "Tenant",
+      "Kestrel Biotherapeutics Canada Inc."
+     ],
+     [
+      "Suite",
+      "Suite 700"
+     ]
+    ],
+    "introduced_by": "This form is a model for building-service requests. Landlord may require use of its tenant portal, email template or other service-request p",
+    "summary": "10 rows x 2 columns: Field, Required information",
+    "link": {
+     "doc_id": 23441,
+     "preview": "http://localhost:8765/view/23441?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 23441,
+    "file_name": "sheridan-park-mississauga-lease-services-and-security-deposit-side-let.docx",
+    "table_index": 7,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Landlord review item",
+     "Details"
+    ],
+    "first_rows": [
+     [
+      "Approved / conditionally approved / declined",
+      ""
+     ],
+     [
+      "Landlord approval name",
+      ""
+     ]
+    ],
+    "introduced_by": "Landlord Review.",
+    "summary": "9 rows x 2 columns: Landlord review item, Details",
+    "link": {
+     "doc_id": 23441,
+     "preview": "http://localhost:8765/view/23441?q=%22Landlord+review+item%22"
+    }
+   },
+   {
+    "doc_id": 23441,
+    "file_name": "sheridan-park-mississauga-lease-services-and-security-deposit-side-let.docx",
+    "table_index": 1,
+    "rows": 7,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Confirmed information"
+    ],
+    "first_rows": [
+     [
+      "Building address",
+      "6733 Mississauga Road, Mississauga, Ontario"
+     ],
+     [
+      "Suite",
+      "Suite 700"
+     ]
+    ],
+    "introduced_by": "1.2 Premises.  The Premises covered by the Lease and this side letter are Suite 700, 6733 Mississauga Road, Mississauga, Ontario. The Premis",
+    "summary": "7 rows x 2 columns: Item, Confirmed information",
+    "link": {
+     "doc_id": 23441,
+     "preview": "http://localhost:8765/view/23441?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 23441,
+    "file_name": "sheridan-park-mississauga-lease-services-and-security-deposit-side-let.docx",
+    "table_index": 3,
+    "rows": 7,
+    "columns": 2,
+    "header": [
+     "Operational matter",
+     "Landlord-designated channel"
+    ],
+    "first_rows": [
+     [
+      "After-hours access requests",
+      "buildingservices@sheridanparkholdings.com; +1 905 "
+     ],
+     [
+      "Access-card updates",
+      "accesscontrol@sheridanparkholdings.com"
+     ]
+    ],
+    "introduced_by": "The following contacts are for non-formal operational communications only. Landlord may update these contacts, service channels, portal inst",
+    "summary": "7 rows x 2 columns: Operational matter, Landlord-designated channel",
+    "link": {
+     "doc_id": 23441,
+     "preview": "http://localhost:8765/view/23441?q=%22Operational+matter%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 23440,
+   "file_name": "sheridan-park-holdings-ulc-6733-mississauga-road-2022-additional-rent-.eml",
+   "type": "eml",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint/sheridan-park-holdings-ulc-6733-mississauga-road-2022-additional-rent-.eml",
+   "preview": "http://localhost:8765/view/23440"
+  },
+  {
+   "doc_id": 23441,
+   "file_name": "sheridan-park-mississauga-lease-services-and-security-deposit-side-let.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint/sheridan-park-mississauga-lease-services-and-security-deposit-side-let.docx",
+   "preview": "http://localhost:8765/view/23441"
+  },
+  {
+   "doc_id": 23442,
+   "file_name": "sheridan-park-transaction-notice-acknowledgment-mississauga-road-2023-.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint/sheridan-park-transaction-notice-acknowledgment-mississauga-road-2023-.eml",
+   "preview": "http://localhost:8765/view/23442"
+  }
+ ],
+ "search_text": "sheridan park pharma-pipeline-acquisition 11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint 3 documents (2 eml, 1 docx) in “11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint” share the phrase “sheridan park”. They run from 2022 to 2023. Companies named in many of them: Kestrel Biotherapeutics Canada Inc., Kestrel Biotherapeutics, Inc. 9 tables in 1 document. They differ in their subject matter: for example sheridan-park-mississauga-lease-services-and-security-deposi stands out for building, tenant, landlord, side. subject mississauga road rent sheridanparkholdings premises leased kestrel biotherapeutics canada Kestrel Biotherapeutics Canada Inc. Kestrel Biotherapeutics, Inc."
+}

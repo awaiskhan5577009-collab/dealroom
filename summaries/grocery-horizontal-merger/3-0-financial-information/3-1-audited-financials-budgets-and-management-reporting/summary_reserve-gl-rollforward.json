@@ -1,0 +1,631 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/3-0-financial-information-3-1-audited-financials-budgets-and-management-reportin/reserve-gl-rollforward",
+ "deal": "grocery-horizontal-merger",
+ "folder": "3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting",
+ "cluster_phrase": "reserve gl rollforward",
+ "cluster_slug": "reserve-gl-rollforward",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting” share the phrase “reserve gl rollforward”. They run from 2021 to 2023. Companies named in many of them: Cottonwood Companies, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-fy2023-pharmacy-reimbursement-and-psao-reserve-gl-rol stands out for psao, alliance, pharmacy, retail.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "text",
+   "value",
+   "reference",
+   "workbook",
+   "location",
+   "title",
+   "effective",
+   "date",
+   "fiscal",
+   "period"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Posting date",
+    "workbooks": 2
+   },
+   {
+    "name": "Journal ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Fiscal year",
+    "workbooks": 2
+   },
+   {
+    "name": "Fiscal period",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 78514,
+   "largest": 81821
+  },
+  "per_document": [
+   {
+    "doc_id": 14658,
+    "file_name": "fy2021-fy2023-pharmacy-reimbursement-and-psao-reserve-gl-rollforward.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "psao",
+     "alliance",
+     "pharmacy",
+     "retail",
+     "reimbursement",
+     "cooperative",
+     "operations",
+     "open"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Retail Operations, LLC",
+      "Cottonwood Specialty Rx, LLC",
+      "PSAO Alliance Cooperative, Inc."
+     ],
+     "sheets": [
+      "00_Cover_Index",
+      "01_Entities_Accounts",
+      "02_GL_Detail_Export",
+      "03_PSAO_Annual_Reconciliation"
+     ]
+    }
+   },
+   {
+    "doc_id": 14676,
+    "file_name": "fy2023-self-insurance-reserve-gl-rollforward.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "workers",
+     "employee",
+     "compensation",
+     "ibnr",
+     "self",
+     "insurance",
+     "posted",
+     "recoveries"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Control",
+      "01_Reserve_Summary",
+      "02_GL_Rollforward",
+      "03_JE_Detail_All"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 13549,
+    "refs": 2,
+    "link": {
+     "doc_id": 13549,
+     "preview": "http://localhost:8765/view/13549"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 14658,
+    "file_name": "fy2021-fy2023-pharmacy-reimbursement-and-psao-reserve-gl-rollforward.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 26,
+      "columns": 3,
+      "headers": [
+       "Item",
+       "Value",
+       "Reference / workbook location"
+      ],
+      "link": {
+       "doc_id": 14658,
+       "preview": "http://localhost:8765/view/14658",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14658&idx=0"
+      }
+     },
+     {
+      "name": "01_Entities_Accounts",
+      "rows": 28,
+      "columns": 9,
+      "headers": [
+       "Full legal name",
+       "Short name",
+       "Workbook role",
+       "Agreement role",
+       "Jurisdiction",
+       "Parent / affiliation",
+       "Address or facility",
+       "Identifier / permit"
+      ],
+      "link": {
+       "doc_id": 14658,
+       "preview": "http://localhost:8765/view/14658",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14658&idx=1"
+      }
+     },
+     {
+      "name": "02_GL_Detail_Export",
+      "rows": 76,
+      "columns": 20,
+      "headers": [
+       "Fiscal year",
+       "Fiscal period",
+       "Posting date",
+       "Journal ID",
+       "Batch source",
+       "Legal entity",
+       "Counterparty",
+       "GL account number"
+      ],
+      "link": {
+       "doc_id": 14658,
+       "preview": "http://localhost:8765/view/14658",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14658&idx=2"
+      }
+     },
+     {
+      "name": "03_PSAO_Annual_Reconciliation",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Fiscal year",
+       "Reporting entity",
+       "Pharmacy affiliate included",
+       "Counterparty",
+       "Amount description",
+       "DIR-fee and reimbursement clawback amount USD mm",
+       "PSAO Alliance reconciliation status",
+       "Open DIR / GER / BER / audit recoupment balance USD mm"
+      ],
+      "link": {
+       "doc_id": 14658,
+       "preview": "http://localhost:8765/view/14658",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14658&idx=3"
+      }
+     },
+     {
+      "name": "04_Reserve_Rollforward",
+      "rows": 17,
+      "columns": 12,
+      "headers": [
+       "Fiscal year",
+       "Rollforward line",
+       "Reserve description",
+       "Reporting entity",
+       "Counterparty",
+       "Beginning reserve USD mm",
+       "Current-year provision / activity USD mm",
+       "Settlements / offsets USD mm"
+      ],
+      "link": {
+       "doc_id": 14658,
+       "preview": "http://localhost:8765/view/14658",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14658&idx=4"
+      }
+     },
+     {
+      "name": "05_340B_Contract_Pharmacy",
+      "rows": 21,
+      "columns": 11,
+      "headers": [
+       "Fiscal year",
+       "Contract pharmacy party",
+       "Specialty dispensing location / affiliate",
+       "Reconciliation population",
+       "Reconciliation category",
+       "Unreconciled DIR clawback / reversal amount USD mm",
+       "Monthly covered-entity statement status",
+       "Pending true-up parties"
+      ],
+      "link": {
+       "doc_id": 14658,
+       "preview": "http://localhost:8765/view/14658",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14658&idx=5"
+      }
+     },
+     {
+      "name": "06_340B_BS_Reserve_Presentation",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Category",
+       "Applicable entity",
+       "Affiliate / location",
+       "Balance sheet reserve line item",
+       "Recorded reserve status",
+       "Recorded reserve USD mm",
+       "Period end",
+       "Related workbook sheet"
+      ],
+      "link": {
+       "doc_id": 14658,
+       "preview": "http://localhost:8765/view/14658",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14658&idx=6"
+      }
+     },
+     {
+      "name": "07_Open_Balance_Aging",
+      "rows": 16,
+      "columns": 11,
+      "headers": [
+       "Fiscal year",
+       "Reporting entity",
+       "Counterparty",
+       "Balance category",
+       "Open balance USD mm",
+       "DIR component USD mm",
+       "GER component USD mm",
+       "BER component USD mm"
+      ],
+      "link": {
+       "doc_id": 14658,
+       "preview": "http://localhost:8765/view/14658",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14658&idx=7"
+      }
+     },
+     {
+      "name": "08_Reconciliation_Formulas",
+      "rows": 31,
+      "columns": 6,
+      "headers": [
+       "Formula area",
+       "Metric",
+       "Formula / calculation",
+       "Expected result USD mm",
+       "Source sheet",
+       "Destination sheet"
+      ],
+      "link": {
+       "doc_id": 14658,
+       "preview": "http://localhost:8765/view/14658",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14658&idx=8"
+      }
+     },
+     {
+      "name": "09_Source_Terms",
+      "rows": 29,
+      "columns": 5,
+      "headers": [
+       "Term / category",
+       "Source document",
+       "Source section / schedule",
+       "Workbook usage",
+       "Related sheet"
+      ],
+      "link": {
+       "doc_id": 14658,
+       "preview": "http://localhost:8765/view/14658",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14658&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 14676,
+    "file_name": "fy2023-self-insurance-reserve-gl-rollforward.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "00_Control",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Named Range or Workbook Cell",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 14676,
+       "preview": "http://localhost:8765/view/14676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14676&idx=0"
+      }
+     },
+     {
+      "name": "01_Reserve_Summary",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Reporting Company",
+       "Fiscal Year-End",
+       "Program",
+       "Program Category",
+       "Actuarial Central Estimate USD M",
+       "Recorded Reserve at Fiscal Year-End USD M",
+       "Difference Actuarial Less Recorded USD M (formula)",
+       "Recorded Reserve as % of Actuarial Central Estimate (formula percentage)"
+      ],
+      "link": {
+       "doc_id": 14676,
+       "preview": "http://localhost:8765/view/14676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14676&idx=1"
+      }
+     },
+     {
+      "name": "02_GL_Rollforward",
+      "rows": 43,
+      "columns": 15,
+      "headers": [
+       "Reporting Company",
+       "Fiscal Year-End",
+       "Program",
+       "Fiscal Period",
+       "Period Start Date",
+       "Period End Date",
+       "Reserve Account",
+       "Opening Reserve Balance USD M"
+      ],
+      "link": {
+       "doc_id": 14676,
+       "preview": "http://localhost:8765/view/14676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14676&idx=2"
+      }
+     },
+     {
+      "name": "03_JE_Detail_All",
+      "rows": 115,
+      "columns": 20,
+      "headers": [
+       "Journal ID",
+       "Journal Line Number",
+       "Posting Date",
+       "Fiscal Period",
+       "Reporting Company",
+       "Program",
+       "Account Number",
+       "Account Name"
+      ],
+      "link": {
+       "doc_id": 14676,
+       "preview": "http://localhost:8765/view/14676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14676&idx=3"
+      }
+     },
+     {
+      "name": "04_Workers_Comp",
+      "rows": 15,
+      "columns": 15,
+      "headers": [
+       "Fiscal Period",
+       "Posting Date",
+       "Journal ID",
+       "Journal Line Number",
+       "Reporting Company",
+       "Program",
+       "Account Number",
+       "Account Name"
+      ],
+      "link": {
+       "doc_id": 14676,
+       "preview": "http://localhost:8765/view/14676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14676&idx=4"
+      }
+     },
+     {
+      "name": "05_General_Liability",
+      "rows": 15,
+      "columns": 15,
+      "headers": [
+       "Fiscal Period",
+       "Posting Date",
+       "Journal ID",
+       "Journal Line Number",
+       "Reporting Company",
+       "Program",
+       "Account Number",
+       "Account Name"
+      ],
+      "link": {
+       "doc_id": 14676,
+       "preview": "http://localhost:8765/view/14676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14676&idx=5"
+      }
+     },
+     {
+      "name": "06_Employee_Health_IBNR",
+      "rows": 15,
+      "columns": 15,
+      "headers": [
+       "Fiscal Period",
+       "Posting Date",
+       "Journal ID",
+       "Journal Line Number",
+       "Reporting Company",
+       "Program",
+       "Account Number",
+       "Account Name"
+      ],
+      "link": {
+       "doc_id": 14676,
+       "preview": "http://localhost:8765/view/14676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14676&idx=6"
+      }
+     },
+     {
+      "name": "07_Q4_Adjustment_JEs",
+      "rows": 8,
+      "columns": 15,
+      "headers": [
+       "Journal ID",
+       "Posting Date",
+       "Fiscal Period",
+       "Reporting Company",
+       "Program",
+       "Line Type",
+       "Account Number",
+       "Account Name"
+      ],
+      "link": {
+       "doc_id": 14676,
+       "preview": "http://localhost:8765/view/14676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14676&idx=7"
+      }
+     },
+     {
+      "name": "08_Actuarial_Tie_Out",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Reporting Company",
+       "Fiscal Year-End",
+       "Program",
+       "Actuarial Central Estimate USD M",
+       "Recorded Reserve at Fiscal Year-End USD M",
+       "Difference USD M (formula)",
+       "Consolidated Review Reference",
+       "Supporting Exhibit Reference"
+      ],
+      "link": {
+       "doc_id": 14676,
+       "preview": "http://localhost:8765/view/14676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14676&idx=8"
+      }
+     },
+     {
+      "name": "09_Account_Mapping",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Program",
+       "Account Number",
+       "Account Name",
+       "Account Type",
+       "Normal Balance",
+       "Rollforward Category",
+       "Included in Recorded Reserve",
+       "Summary Mapping"
+      ],
+      "link": {
+       "doc_id": 14676,
+       "preview": "http://localhost:8765/view/14676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14676&idx=9"
+      }
+     },
+     {
+      "name": "10_Fiscal_Periods",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Period",
+       "Quarter",
+       "Period Start Date",
+       "Period End Date",
+       "Fiscal Year-End",
+       "Close Status"
+      ],
+      "link": {
+       "doc_id": 14676,
+       "preview": "http://localhost:8765/view/14676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14676&idx=10"
+      }
+     },
+     {
+      "name": "11_Reconciliation_Checks",
+      "rows": 28,
+      "columns": 8,
+      "headers": [
+       "Check ID",
+       "Reporting Company",
+       "Fiscal Year-End",
+       "Check Description",
+       "Formula or Source",
+       "Expected Result USD M",
+       "Actual Result USD M",
+       "Check Difference USD M (formula)"
+      ],
+      "link": {
+       "doc_id": 14676,
+       "preview": "http://localhost:8765/view/14676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14676&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14658,
+   "file_name": "fy2021-fy2023-pharmacy-reimbursement-and-psao-reserve-gl-rollforward.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting/fy2021-fy2023-pharmacy-reimbursement-and-psao-reserve-gl-rollforward.xlsx",
+   "preview": "http://localhost:8765/view/14658"
+  },
+  {
+   "doc_id": 14676,
+   "file_name": "fy2023-self-insurance-reserve-gl-rollforward.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting/fy2023-self-insurance-reserve-gl-rollforward.xlsx",
+   "preview": "http://localhost:8765/view/14676"
+  }
+ ],
+ "search_text": "reserve gl rollforward grocery-horizontal-merger 3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting 2 documents (2 xlsx) in “3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting” share the phrase “reserve gl rollforward”. They run from 2021 to 2023. Companies named in many of them: Cottonwood Companies, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-fy2023-pharmacy-reimbursement-and-psao-reserve-gl-rol stands out for psao, alliance, pharmacy, retail. text value reference workbook location title effective date fiscal period Cottonwood Companies, Inc."
+}

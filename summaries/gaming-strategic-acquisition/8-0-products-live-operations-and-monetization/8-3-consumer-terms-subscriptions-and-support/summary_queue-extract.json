@@ -1,0 +1,698 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/8-0-products-live-operations-and-monetization-8-3-consumer-terms-subscriptions-a/queue-extract",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "8.0 Products Live Operations and Monetization/8.3 Consumer Terms Subscriptions and Support",
+ "cluster_phrase": "queue extract",
+ "cluster_slug": "queue-extract",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “8.0 Products Live Operations and Monetization/8.3 Consumer Terms Subscriptions and Support” share the phrase “queue extract”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC, Confetti Mobile Ltd. 2 workbooks with 2 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example palisade-store-chargeback-support-queue-extract-q2-2023.xlsx stands out for reason, store, sumifs, representment.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "source",
+   "reference",
+   "count"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Vermillion Publishing LLC",
+    "documents": 2
+   },
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Studios LLC",
+    "documents": 2
+   },
+   {
+    "name": "Confetti Mobile Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Product",
+    "workbooks": 2
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 29798,
+   "largest": 84969
+  },
+  "per_document": [
+   {
+    "doc_id": 13150,
+    "file_name": "palisade-store-chargeback-support-queue-extract-q2-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "reason",
+     "store",
+     "sumifs",
+     "representment",
+     "sample",
+     "chargeback",
+     "xlookup",
+     "duplicate"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover_Control",
+      "01_Queue_Summary",
+      "02_Product_Summary",
+      "03_Reason_Code_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 13156,
+    "file_name": "player-support-goodwill-credit-queue-extract-h1-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "credit",
+     "goodwill",
+     "wallet",
+     "platform",
+     "adjustment",
+     "supervisor",
+     "lead",
+     "linkage"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook_Control",
+      "Parties_Products",
+      "Goodwill_Block_Source",
+      "Goodwill_Credit_Extract"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 2,
+  "formula_status": {
+   "unsupported": 2
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 13126,
+    "refs": 5,
+    "link": {
+     "doc_id": 13126,
+     "preview": "http://localhost:8765/view/13126"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 13150,
+    "file_name": "palisade-store-chargeback-support-queue-extract-q2-2023.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00_Cover_Control",
+      "rows": 26,
+      "columns": 6,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Cross-Reference",
+       "Control Count",
+       "Control Amount USD",
+       "Formula / Link"
+      ],
+      "link": {
+       "doc_id": 13150,
+       "preview": "http://localhost:8765/view/13150",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13150&idx=0"
+      }
+     },
+     {
+      "name": "01_Queue_Summary",
+      "rows": 25,
+      "columns": 10,
+      "headers": [
+       "Section",
+       "Metric / Grouping",
+       "Product / Reason / Status",
+       "Responsible Legal Entity",
+       "Ticket Count",
+       "Disputed Amount USD",
+       "Share of Total Count",
+       "Share of Total Amount"
+      ],
+      "link": {
+       "doc_id": 13150,
+       "preview": "http://localhost:8765/view/13150",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13150&idx=1"
+      }
+     },
+     {
+      "name": "02_Product_Summary",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Product",
+       "Product Owner Legal Entity",
+       "Product Family / Store Description",
+       "Ticket Count",
+       "Disputed Amount USD",
+       "Average Disputed Amount USD",
+       "Count Share of Total",
+       "Amount Share of Total"
+      ],
+      "link": {
+       "doc_id": 13150,
+       "preview": "http://localhost:8765/view/13150",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13150&idx=2"
+      }
+     },
+     {
+      "name": "03_Reason_Code_Summary",
+      "rows": 10,
+      "columns": 9,
+      "headers": [
+       "Reason Code Category",
+       "Reason Code Group",
+       "Ticket Count",
+       "Disputed Amount USD",
+       "Average Disputed Amount USD",
+       "Count Share of Total",
+       "Amount Share of Total",
+       "Q1 2022 Reason Category Alignment"
+      ],
+      "link": {
+       "doc_id": 13150,
+       "preview": "http://localhost:8765/view/13150",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13150&idx=3"
+      }
+     },
+     {
+      "name": "04_Product_Reason_Matrix",
+      "rows": 46,
+      "columns": 11,
+      "headers": [
+       "Product",
+       "Product Owner Legal Entity",
+       "Reason Code Category",
+       "Ticket Count",
+       "Disputed Amount USD",
+       "Average Disputed Amount USD",
+       "Product Total Count",
+       "Reason Total Count"
+      ],
+      "link": {
+       "doc_id": 13150,
+       "preview": "http://localhost:8765/view/13150",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13150&idx=4"
+      }
+     },
+     {
+      "name": "05_Status_Disposition_Summary",
+      "rows": 21,
+      "columns": 8,
+      "headers": [
+       "Summary Type",
+       "Status / Disposition",
+       "Ticket Count",
+       "Disputed Amount USD",
+       "Count Share of Total",
+       "Amount Share of Total",
+       "Source Field",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 13150,
+       "preview": "http://localhost:8765/view/13150",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13150&idx=5"
+      }
+     },
+     {
+      "name": "06_Ticket_Register",
+      "rows": 33,
+      "columns": 26,
+      "headers": [
+       "Extract Row ID",
+       "Queue Period",
+       "Ticket Created Date",
+       "Chargeback Open Date",
+       "Status Cutoff Date",
+       "Support Program Owner",
+       "Product",
+       "Product Owner Legal Entity"
+      ],
+      "link": {
+       "doc_id": 13150,
+       "preview": "http://localhost:8765/view/13150",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13150&idx=6"
+      }
+     },
+     {
+      "name": "07_Representative_Samples",
+      "rows": 61,
+      "columns": 12,
+      "headers": [
+       "Sample Group",
+       "Extract Row ID",
+       "Reason Code Category",
+       "Payment Processor Case ID",
+       "Linked Support Ticket ID",
+       "Product",
+       "Product Owner Legal Entity",
+       "Disputed Amount USD"
+      ],
+      "link": {
+       "doc_id": 13150,
+       "preview": "http://localhost:8765/view/13150",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13150&idx=7"
+      }
+     },
+     {
+      "name": "08_Party_Product_Map",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Mapping Type",
+       "Support Program Owner",
+       "Product Owner Legal Entity",
+       "Product",
+       "Product Family / Description",
+       "Short Name",
+       "Included in Q2 2023 Extract",
+       "Ticket Count"
+      ],
+      "link": {
+       "doc_id": 13150,
+       "preview": "http://localhost:8765/view/13150",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13150&idx=8"
+      }
+     },
+     {
+      "name": "09_Workflow_TOS_Routing",
+      "rows": 15,
+      "columns": 9,
+      "headers": [
+       "Routing Topic",
+       "Reason Code / Issue Type",
+       "Product Scope",
+       "Terms / Workflow Reference",
+       "Support Routing",
+       "Support Disposition Values",
+       "Chargeback Status Values",
+       "Required Extract Fields"
+      ],
+      "link": {
+       "doc_id": 13150,
+       "preview": "http://localhost:8765/view/13150",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13150&idx=9"
+      }
+     },
+     {
+      "name": "10_Control_Checks",
+      "rows": 36,
+      "columns": 9,
+      "headers": [
+       "Control Check",
+       "Source Sheet",
+       "Computed Count",
+       "Control Count",
+       "Count Variance",
+       "Computed Amount USD",
+       "Control Amount USD",
+       "Amount Variance USD"
+      ],
+      "link": {
+       "doc_id": 13150,
+       "preview": "http://localhost:8765/view/13150",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13150&idx=10"
+      }
+     },
+     {
+      "name": "11_Data_Dictionary",
+      "rows": 81,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Appears On Sheet(s)",
+       "Data Type",
+       "Allowed Values / Definition",
+       "Source / Calculation"
+      ],
+      "link": {
+       "doc_id": 13150,
+       "preview": "http://localhost:8765/view/13150",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13150&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 13156,
+    "file_name": "player-support-goodwill-credit-queue-extract-h1-2023.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Workbook Location / Source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 13156,
+       "preview": "http://localhost:8765/view/13156",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13156&idx=0"
+      }
+     },
+     {
+      "name": "Parties_Products",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Legal Name",
+       "Short Name",
+       "Workbook Role",
+       "Product Value",
+       "Product Owner Flag",
+       "Side / Relationship"
+      ],
+      "link": {
+       "doc_id": 13156,
+       "preview": "http://localhost:8765/view/13156",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13156&idx=1"
+      }
+     },
+     {
+      "name": "Goodwill_Block_Source",
+      "rows": 78,
+      "columns": 7,
+      "headers": [
+       "Row Count",
+       "Product",
+       "Product Owner",
+       "Incident Category",
+       "Credit Type",
+       "Equivalent Value",
+       "Approver Level"
+      ],
+      "link": {
+       "doc_id": 13156,
+       "preview": "http://localhost:8765/view/13156",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13156&idx=2"
+      }
+     },
+     {
+      "name": "Goodwill_Credit_Extract",
+      "rows": 2,
+      "columns": 22,
+      "headers": [
+       "Disposition ID",
+       "Disposition Date",
+       "Extract Period Start",
+       "Extract Period End",
+       "Product",
+       "Product Owner",
+       "Incident Category",
+       "Credit Type"
+      ],
+      "link": {
+       "doc_id": 13156,
+       "preview": "http://localhost:8765/view/13156",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13156&idx=3"
+      }
+     },
+     {
+      "name": "Summary_By_Product",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Product",
+       "Product Owner",
+       "Disposition Count",
+       "Equivalent Value",
+       "Cash Refund Override Amount",
+       "% of Dispositions",
+       "% of Equivalent Value",
+       "Average Equivalent Value"
+      ],
+      "link": {
+       "doc_id": 13156,
+       "preview": "http://localhost:8765/view/13156",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13156&idx=4"
+      }
+     },
+     {
+      "name": "Summary_By_Incident",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Incident Category",
+       "Disposition Count",
+       "Equivalent Value",
+       "Cash Refund Override Amount",
+       "Average Equivalent Value",
+       "Product Values Present"
+      ],
+      "link": {
+       "doc_id": 13156,
+       "preview": "http://localhost:8765/view/13156",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13156&idx=5"
+      }
+     },
+     {
+      "name": "Summary_By_Credit_Type",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Credit Type",
+       "Disposition Count",
+       "Equivalent Value",
+       "Cash Refund Override Amount",
+       "Average Equivalent Value",
+       "Product Values Present"
+      ],
+      "link": {
+       "doc_id": 13156,
+       "preview": "http://localhost:8765/view/13156",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13156&idx=6"
+      }
+     },
+     {
+      "name": "Approval_Matrix",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Approver Level",
+       "Approver Role / Queue",
+       "Equivalent Value Threshold",
+       "Disposition Count",
+       "Equivalent Value",
+       "Cash Refund Override Amount",
+       "Representative Credit Types"
+      ],
+      "link": {
+       "doc_id": 13156,
+       "preview": "http://localhost:8765/view/13156",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13156&idx=7"
+      }
+     },
+     {
+      "name": "Support_Status_Codes",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Support Status Code",
+       "Status Meaning",
+       "Related Workflow / Macro",
+       "Disposition Count",
+       "Equivalent Value",
+       "Cash Refund Override Amount",
+       "Included in Issued Credit Total"
+      ],
+      "link": {
+       "doc_id": 13156,
+       "preview": "http://localhost:8765/view/13156",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13156&idx=8"
+      }
+     },
+     {
+      "name": "Ticket_Linkage",
+      "rows": 2,
+      "columns": 19,
+      "headers": [
+       "Disposition ID",
+       "Linked Original Support Ticket",
+       "Original Ticket Date",
+       "Product",
+       "Incident Category",
+       "Original Ticket Channel",
+       "Source Queue",
+       "Related Workflow / Macro"
+      ],
+      "link": {
+       "doc_id": 13156,
+       "preview": "http://localhost:8765/view/13156",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13156&idx=9"
+      }
+     },
+     {
+      "name": "SR_Workflow_Crosswalk",
+      "rows": 10,
+      "columns": 4,
+      "headers": [
+       "Workbook Field / Concept",
+       "SR-CANCEL-CHAT Reference",
+       "Referenced Requirement / Value",
+       "Extract Usage"
+      ],
+      "link": {
+       "doc_id": 13156,
+       "preview": "http://localhost:8765/view/13156",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13156&idx=10"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 32,
+      "columns": 7,
+      "headers": [
+       "Field Name",
+       "Primary Sheet",
+       "Data Type",
+       "Required Field",
+       "Valid Values / Format",
+       "Source / Formula",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 13156,
+       "preview": "http://localhost:8765/view/13156",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13156&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 2
+    },
+    "formulas": [
+     {
+      "sheet": "Goodwill_Credit_Extract",
+      "sheet_index": 3,
+      "cell": "A2",
+      "formula": "=LET(g,Goodwill_Block_Source!A2:G78,cnt,CHOOSECOLS(g,1),cum,SCAN(0,cnt,LAMBDA(a,b,a+b)),MAKEARRAY(SUM(cnt),22,LAMBDA(r,c,LET(b,XMATCH(r,cum,1),p,IF(b=1,0,INDEX(cum,b-1)),prod,INDEX(g,b,2),owner,INDEX(",
+      "status": "unsupported",
+      "result": "name g",
+      "link": {
+       "doc_id": 13156,
+       "preview": "http://localhost:8765/view/13156",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13156&idx=3"
+      }
+     },
+     {
+      "sheet": "Ticket_Linkage",
+      "sheet_index": 9,
+      "cell": "A2",
+      "formula": "=LET(g,Goodwill_Credit_Extract!A2#,MAKEARRAY(ROWS(g),19,LAMBDA(r,c,LET(id,INDEX(g,r,1),dt,INDEX(g,r,2),prod,INDEX(g,r,5),inc,INDEX(g,r,7),typ,INDEX(g,r,8),ticket,INDEX(g,r,15),ch,INDEX(g,r,16),sq,INDE",
+      "status": "unsupported",
+      "result": "cannot read '#,MAKEARRAY('",
+      "link": {
+       "doc_id": 13156,
+       "preview": "http://localhost:8765/view/13156",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13156&idx=9"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 13150,
+   "file_name": "palisade-store-chargeback-support-queue-extract-q2-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/8.0 Products Live Operations and Monetization/8.3 Consumer Terms Subscriptions and Support/palisade-store-chargeback-support-queue-extract-q2-2023.xlsx",
+   "preview": "http://localhost:8765/view/13150"
+  },
+  {
+   "doc_id": 13156,
+   "file_name": "player-support-goodwill-credit-queue-extract-h1-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/8.0 Products Live Operations and Monetization/8.3 Consumer Terms Subscriptions and Support/player-support-goodwill-credit-queue-extract-h1-2023.xlsx",
+   "preview": "http://localhost:8765/view/13156"
+  }
+ ],
+ "search_text": "queue extract gaming-strategic-acquisition 8.0 Products Live Operations and Monetization/8.3 Consumer Terms Subscriptions and Support 2 documents (2 xlsx) in “8.0 Products Live Operations and Monetization/8.3 Consumer Terms Subscriptions and Support” share the phrase “queue extract”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC, Confetti Mobile Ltd. 2 workbooks with 2 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example palisade-store-chargeback-support-queue-extract-q2-2023.xlsx stands out for reason, store, sumifs, representment. cover control field text value number date source reference count Vermillion Publishing LLC Palisade Interactive, Inc. Meridian Studios LLC Confetti Mobile Ltd."
+}

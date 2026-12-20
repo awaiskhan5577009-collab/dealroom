@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "restaurant-pe-buyout",
+ "company": "Northstar Image Works LLC",
+ "company_names_in_group": ["Northstar Image Works LLC"],
+ "year": 2021,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 3, "rows": 36, "formulas": 0, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 0, "most_common_sheet_names": [["Cover_Register_Control", 1], ["Asset_Family_Index", 1], ["Asset_Register", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":31666,"file_name":"2021-brand-photography-and-menu-board-asset-register.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/12.0 Marketing Advertising Funds and Consumer Product Compliance/12.1 Advertising Funds and Campaign Assets/2021-brand-photography-and-menu-board-asset-register.xlsx","sheet_count":3,"formulas":0,"formulas_that_differ":0,"sheets":[{"index":0,"name":"Cover_Register_Control","rows":19,"columns":3,"column_headers":["Field","Value","Source / Control"],"formulas":0,"formulas_that_differ":0},{"index":1,"name":"Asset_Family_Index","rows":6,"columns":13,"column_headers":["Asset Family","Asset Family Description","Asset Type","Primary Photographer or Vendor","Expected Asset Count","Actual Asset Count (formula number)","Funding Source","Campaign Use","Menu-Board Placement Range","Primary Mark Used","Asset Library Owner","Approval Status","Storage Root Path"],"formulas":0,"formulas_that_differ":0},{"index":2,"name":"Asset_Register","rows":11,"columns":29,"column_headers":["Asset ID","Asset Family","Asset Family Description","Asset Type","Shoot Date","Artwork Final Date","Photographer or Vendor","Campaign Use","Menu-Board Placement","Mark Used","Recognizable Individuals","Model Release Reference","Franchisee Location Shoot","Property Release Reference","Release Reference (formula text)"],"formulas":0,"formulas_that_differ":0}],"sheet_links":[]}
+ ]
+}

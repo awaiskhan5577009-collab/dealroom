@@ -1,0 +1,1577 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/9-0-r-d-clinical-and-regulatory-9-3-clinical-operations-and-trial-records/transfer-manifest",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records",
+ "cluster_phrase": "transfer manifest",
+ "cluster_slug": "transfer-manifest",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 5,
+ "document_types": {
+  "xlsx": 5
+ },
+ "summary": {
+  "text": "5 documents (5 xlsx) in “9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records” share the phrase “transfer manifest”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Kestrel Biotherapeutics International GmbH. Sheets they share: Cover, Transfer Summary, Specimen Manifest, Sample_Manifest, Document_Control. 5 workbooks with 174 formulas (2 agree with the number beside them, 0 differ). They differ in their subject matter: for example cvx-archived-tumor-blocks-and-matched-dataset-transfer-manif stands out for country, matched, sample, dataset.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "workbook",
+   "location",
+   "title",
+   "clinical"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 5
+   },
+   {
+    "name": "Kestrel Biotherapeutics International GmbH",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 5
+   },
+   {
+    "name": "Transfer Summary",
+    "workbooks": 4
+   },
+   {
+    "name": "Specimen Manifest",
+    "workbooks": 3
+   },
+   {
+    "name": "Sample_Manifest",
+    "workbooks": 2
+   },
+   {
+    "name": "Document_Control",
+    "workbooks": 2
+   },
+   {
+    "name": "Chain_of_Custody",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 5
+   },
+   {
+    "name": "Notes",
+    "workbooks": 4
+   },
+   {
+    "name": "Manifest Date",
+    "workbooks": 4
+   },
+   {
+    "name": "Field",
+    "workbooks": 4
+   },
+   {
+    "name": "Metric",
+    "workbooks": 3
+   },
+   {
+    "name": "Manifest Line No",
+    "workbooks": 3
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 3
+   },
+   {
+    "name": "Description",
+    "workbooks": 3
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 3
+   },
+   {
+    "name": "Coded Subject ID",
+    "workbooks": 3
+   },
+   {
+    "name": "Allowed Value",
+    "workbooks": 3
+   },
+   {
+    "name": "Workbook Use",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 5,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 18699,
+   "largest": 114415
+  },
+  "per_document": [
+   {
+    "doc_id": 26591,
+    "file_name": "cvx-archived-tumor-blocks-and-matched-dataset-transfer-manifest-bellev.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "country",
+     "matched",
+     "sample",
+     "dataset",
+     "pass",
+     "custody",
+     "collection",
+     "trop"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Source_Country_Summary",
+      "Matched_Dataset_Fields",
+      "Shipment_Batches",
+      "Accession_Reconciliation"
+     ]
+    }
+   },
+   {
+    "doc_id": 26599,
+    "file_name": "herantib-her2-archive-transfer-manifest-cascadia-to-bellevue-2022-11-1.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "specimen",
+     "archive",
+     "lyric",
+     "export",
+     "bellevue",
+     "cascadia",
+     "outcome",
+     "intact"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cascadia Oncology Corp.",
+      "Lyric Biosciences, Inc."
+     ],
+     "sheets": [
+      "Subject Coding Index",
+      "Cohort Outcome Score Dictionary",
+      "Shipment Lots & Chain of Custod",
+      "Bellevue Accession Log"
+     ]
+    }
+   },
+   {
+    "doc_id": 26613,
+    "file_name": "kb-6091-pharmacodynamic-sample-transfer-manifest-selkirk-joint-program.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "panel",
+     "sample",
+     "plasma",
+     "aliquot",
+     "serum",
+     "international",
+     "dose",
+     "gmbh"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Selkirk Pharmaceuticals AG"
+     ],
+     "sheets": [
+      "Program_References",
+      "Timepoint_Definitions",
+      "Analyte_Panels",
+      "Subject_Site_Index"
+     ]
+    }
+   },
+   {
+    "doc_id": 26705,
+    "file_name": "uroventix-dermatologic-safety-biomarker-sample-transfer-manifest-bothe.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "bothell",
+     "campus",
+     "uroventix",
+     "right",
+     "left",
+     "lesion",
+     "aliquot",
+     "frozen"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26708,
+    "file_name": "uroventix-nectin-4-concordance-sample-transfer-manifest-sentara-to-bel.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "assay",
+     "specimen",
+     "score",
+     "sentara",
+     "nectin",
+     "file",
+     "diagnostics",
+     "uroventix"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentara Diagnostics Corp."
+     ],
+     "sheets": [
+      "Reference Documents",
+      "Assay Score Data Extract",
+      "Assay Score Files",
+      "Batch Reconciliation"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 5,
+  "formulas": 174,
+  "formula_status": {
+   "unsupported": 91,
+   "computed": 57,
+   "error": 24,
+   "ok": 2
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 24578,
+    "refs": 13,
+    "link": {
+     "doc_id": 24578,
+     "preview": "http://localhost:8765/view/24578"
+    }
+   },
+   {
+    "doc_id": 26619,
+    "refs": 3,
+    "link": {
+     "doc_id": 26619,
+     "preview": "http://localhost:8765/view/26619"
+    }
+   },
+   {
+    "doc_id": 26583,
+    "refs": 1,
+    "link": {
+     "doc_id": 26583,
+     "preview": "http://localhost:8765/view/26583"
+    }
+   },
+   {
+    "doc_id": 25600,
+    "refs": 1,
+    "link": {
+     "doc_id": 25600,
+     "preview": "http://localhost:8765/view/25600"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 26591,
+    "file_name": "cvx-archived-tumor-blocks-and-matched-dataset-transfer-manifest-bellev.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 22,
+      "columns": 3,
+      "headers": [
+       "Metadata Field",
+       "Value",
+       "Workbook Location / Notes"
+      ],
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=0"
+      }
+     },
+     {
+      "name": "Source_Country_Summary",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Source Country",
+       "Sample Count",
+       "Percent of Total",
+       "Manifest Lines Present",
+       "Chain-of-Custody Lines Present",
+       "Country Reconciliation Status"
+      ],
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=1"
+      }
+     },
+     {
+      "name": "Sample_Manifest",
+      "rows": 2,
+      "columns": 17,
+      "headers": [
+       "Manifest Line No",
+       "Coded Subject ID",
+       "Tumor Block ID",
+       "Sample Material Type",
+       "Source Program",
+       "Project Code",
+       "Diagnosis",
+       "Tissue-Factor Score"
+      ],
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=2"
+      }
+     },
+     {
+      "name": "Matched_Dataset_Fields",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Data Field Name",
+       "Data Type",
+       "Transfer Format",
+       "Source / Derivation",
+       "Required in Transfer",
+       "Destination Use",
+       "Privacy Handling"
+      ],
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=3"
+      }
+     },
+     {
+      "name": "Chain_of_Custody",
+      "rows": 2,
+      "columns": 16,
+      "headers": [
+       "Custody Line No",
+       "Tumor Block ID",
+       "Coded Subject ID",
+       "Collection Country",
+       "Sample Material Type",
+       "Project Code",
+       "Releasing Custodian",
+       "Handoff Date"
+      ],
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=4"
+      }
+     },
+     {
+      "name": "Shipment_Batches",
+      "rows": 7,
+      "columns": 12,
+      "headers": [
+       "Batch ID",
+       "Source Country",
+       "Project Code",
+       "Manifest Date",
+       "Handoff Date",
+       "Releasing Custodian",
+       "Destination",
+       "Batch Sample Count"
+      ],
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=5"
+      }
+     },
+     {
+      "name": "Accession_Reconciliation",
+      "rows": 19,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Expected Value",
+       "Calculated Value (formula/text/number)",
+       "Source Sheet / Range",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=6"
+      }
+     },
+     {
+      "name": "Transfer_Framework",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Control Area",
+       "Workbook Value",
+       "Reference / Alignment",
+       "Applicable Sheet / Column"
+      ],
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=7"
+      }
+     },
+     {
+      "name": "Data_Validation_Lists",
+      "rows": 31,
+      "columns": 4,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Applies To",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=8"
+      }
+     },
+     {
+      "name": "Document_Control",
+      "rows": 4,
+      "columns": 5,
+      "headers": [
+       "Version",
+       "Date",
+       "Description",
+       "Owner Function",
+       "Repository Folder"
+      ],
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 33
+    },
+    "formulas": [
+     {
+      "sheet": "Sample_Manifest",
+      "sheet_index": 2,
+      "cell": "A2",
+      "formula": "=SEQUENCE(1248)",
+      "status": "unsupported",
+      "result": "function SEQUENCE",
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=2"
+      }
+     },
+     {
+      "sheet": "Sample_Manifest",
+      "sheet_index": 2,
+      "cell": "B2",
+      "formula": "=LET(n,SEQUENCE(1248),cc,LOOKUP(n,{1,279,511,730,941,1113},{\"DE\",\"FR\",\"IT\",\"ES\",\"NL\",\"DK\"}),off,LOOKUP(n,{1,279,511,730,941,1113},{0,278,510,729,940,1112}),\"CVX-\"&cc&\"-\"&TEXT(n-off,\"0000\"))",
+      "status": "unsupported",
+      "result": "cannot read '{1,279,511,7'",
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=2"
+      }
+     },
+     {
+      "sheet": "Sample_Manifest",
+      "sheet_index": 2,
+      "cell": "C2",
+      "formula": "=LET(n,SEQUENCE(1248),cc,LOOKUP(n,{1,279,511,730,941,1113},{\"DE\",\"FR\",\"IT\",\"ES\",\"NL\",\"DK\"}),off,LOOKUP(n,{1,279,511,730,941,1113},{0,278,510,729,940,1112}),\"CVX-TB-\"&cc&\"-\"&TEXT(n-off,\"0000\"))",
+      "status": "unsupported",
+      "result": "cannot read '{1,279,511,7'",
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=2"
+      }
+     },
+     {
+      "sheet": "Sample_Manifest",
+      "sheet_index": 2,
+      "cell": "D2",
+      "formula": "=IF(SEQUENCE(1248),\"Archived tumor block\")",
+      "status": "unsupported",
+      "result": "function SEQUENCE",
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=2"
+      }
+     },
+     {
+      "sheet": "Sample_Manifest",
+      "sheet_index": 2,
+      "cell": "E2",
+      "formula": "=IF(SEQUENCE(1248),\"Cerviax\")",
+      "status": "unsupported",
+      "result": "function SEQUENCE",
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=2"
+      }
+     },
+     {
+      "sheet": "Sample_Manifest",
+      "sheet_index": 2,
+      "cell": "F2",
+      "formula": "=IF(SEQUENCE(1248),\"KB-9905 TROP-2 exploratory biomarker analysis\")",
+      "status": "unsupported",
+      "result": "function SEQUENCE",
+      "link": {
+       "doc_id": 26591,
+       "preview": "http://localhost:8765/view/26591",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26591&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 26599,
+    "file_name": "herantib-her2-archive-transfer-manifest-cascadia-to-bellevue-2022-11-1.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=0"
+      }
+     },
+     {
+      "name": "Transfer Summary",
+      "rows": 31,
+      "columns": 6,
+      "headers": [
+       "Summary Group",
+       "Item",
+       "Count",
+       "Percent of Total",
+       "Formula (formula text)",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=1"
+      }
+     },
+     {
+      "name": "Specimen Manifest",
+      "rows": 2,
+      "columns": 21,
+      "headers": [
+       "Manifest Row No.",
+       "Coded Subject ID",
+       "Block ID",
+       "Specimen Container ID",
+       "Material Format (enum: FFPE tumor block; FFPE slide set)",
+       "Source Archive Custodian",
+       "Receiving Translational Medicine Team",
+       "Assay Readout Partner"
+      ],
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=2"
+      }
+     },
+     {
+      "name": "Subject Coding Index",
+      "rows": 2,
+      "columns": 6,
+      "headers": [
+       "Coded Subject ID",
+       "Specimen Row Count",
+       "Manifest Row References",
+       "Cohort Flag(s)",
+       "Outcome Status(es)",
+       "HER2 IHC Score(s)"
+      ],
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=3"
+      }
+     },
+     {
+      "name": "Cohort Outcome Score Dictionary",
+      "rows": 25,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Allowed Value",
+       "Definition",
+       "Applied Sheet/Column",
+       "Sort Order"
+      ],
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=4"
+      }
+     },
+     {
+      "name": "Shipment Lots & Chain of Custod",
+      "rows": 15,
+      "columns": 12,
+      "headers": [
+       "Shipment Lot ID",
+       "Carton No.",
+       "Source Archive Custodian",
+       "Release Date",
+       "Release Record Location",
+       "Receiving Translational Medicine Team",
+       "Receiving Location",
+       "Expected Specimen Count"
+      ],
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=5"
+      }
+     },
+     {
+      "name": "Bellevue Accession Log",
+      "rows": 2,
+      "columns": 12,
+      "headers": [
+       "Bellevue Accession ID",
+       "Manifest Row No.",
+       "Coded Subject ID",
+       "Block ID",
+       "Received Date",
+       "Receiving Translational Medicine Team",
+       "Accession Status",
+       "Accessioned Material Format"
+      ],
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=6"
+      }
+     },
+     {
+      "name": "Specimen Use Controls",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Manifest Row No.",
+       "Coded Subject ID",
+       "Block ID",
+       "Permitted Archival Specimen Use",
+       "Specimen Inclusion Category",
+       "Matched Outcome Data Included",
+       "Direct Identifier Status",
+       "Assay Readout Partner"
+      ],
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=7"
+      }
+     },
+     {
+      "name": "Lyric Readout Export Map",
+      "rows": 19,
+      "columns": 9,
+      "headers": [
+       "Export Field Name",
+       "Source Sheet",
+       "Source Column",
+       "Data Type",
+       "Included in Lyric Export",
+       "Coded/De-identified Rule",
+       "Allowed Values/Format",
+       "Recipient"
+      ],
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=8"
+      }
+     },
+     {
+      "name": "Reconciliation Checks",
+      "rows": 21,
+      "columns": 5,
+      "headers": [
+       "Reconciliation Item",
+       "Expected Value",
+       "Actual Formula (formula)",
+       "Variance Formula (formula)",
+       "Reference Range"
+      ],
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=9"
+      }
+     },
+     {
+      "name": "Version History",
+      "rows": 2,
+      "columns": 6,
+      "headers": [
+       "Version",
+       "Effective Date",
+       "Description",
+       "Workbook Title",
+       "Controlled Folder",
+       "Controlled By"
+      ],
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 48,
+     "error": 24,
+     "unsupported": 5
+    },
+    "formulas": [
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "C15",
+      "formula": "=COUNTA('Specimen Manifest'!A2:A613)",
+      "status": "computed",
+      "result": "1",
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "C16",
+      "formula": "=COUNTIF('Specimen Manifest'!P2:P613,\"Accessioned\")",
+      "status": "computed",
+      "result": "0",
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "C17",
+      "formula": "='Reconciliation Checks'!D2",
+      "status": "computed",
+      "result": "=C2-B2",
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=0"
+      }
+     },
+     {
+      "sheet": "Transfer Summary",
+      "sheet_index": 1,
+      "cell": "E2",
+      "formula": "=COUNTA('Specimen Manifest'!A2:A613)",
+      "status": "computed",
+      "result": "1",
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=1"
+      }
+     },
+     {
+      "sheet": "Transfer Summary",
+      "sheet_index": 1,
+      "cell": "E3",
+      "formula": "=COUNTIF('Specimen Manifest'!F2:F613,\"Cascadia Oncology Corp.\")",
+      "status": "computed",
+      "result": "0",
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=1"
+      }
+     },
+     {
+      "sheet": "Transfer Summary",
+      "sheet_index": 1,
+      "cell": "E4",
+      "formula": "=COUNTIF('Specimen Manifest'!G2:G613,\"Kestrel Biotherapeutics, Inc. Translational Medicine — Bellevue, Washington\")",
+      "status": "computed",
+      "result": "0",
+      "link": {
+       "doc_id": 26599,
+       "preview": "http://localhost:8765/view/26599",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26599&idx=1"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 26613,
+    "file_name": "kb-6091-pharmacodynamic-sample-transfer-manifest-selkirk-joint-program.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference or Source",
+       "Workbook Cell Link"
+      ],
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=0"
+      }
+     },
+     {
+      "name": "Program_References",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Reference Category",
+       "Instrument or Record",
+       "Contract or Document ID",
+       "Effective Date",
+       "Section, Schedule, or Article",
+       "Reference Detail",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=1"
+      }
+     },
+     {
+      "name": "Transfer_Summary",
+      "rows": 27,
+      "columns": 6,
+      "headers": [
+       "Summary Section",
+       "Metric",
+       "Value or Formula",
+       "Unit",
+       "Source Sheet",
+       "Reconciliation Status"
+      ],
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=2"
+      }
+     },
+     {
+      "name": "Sample_Manifest",
+      "rows": 2,
+      "columns": 25,
+      "headers": [
+       "Manifest Row ID",
+       "Manifest Date",
+       "Sample ID",
+       "Coded Subject ID",
+       "Trial Site Code",
+       "Cycle",
+       "Day",
+       "Cycle and Day Timepoint"
+      ],
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=3"
+      }
+     },
+     {
+      "name": "Timepoint_Definitions",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Timepoint Code",
+       "Cycle",
+       "Day",
+       "Nominal Event",
+       "Collection Window",
+       "Applicable Sample Types",
+       "Sort Order"
+      ],
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=4"
+      }
+     },
+     {
+      "name": "Analyte_Panels",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Analyte Panel Code",
+       "Panel Name",
+       "Compatible Sample Type (controlled text)",
+       "Measurement Classes",
+       "Minimum Volume or Material Amount",
+       "Unit",
+       "Receiving Analytics Function",
+       "Output File Prefix"
+      ],
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=5"
+      }
+     },
+     {
+      "name": "Subject_Site_Index",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "Coded Subject ID",
+       "Trial Site Code",
+       "Subject Code Format",
+       "Country or Region",
+       "First Manifest Row ID",
+       "Last Manifest Row ID",
+       "Number of Manifest Rows",
+       "Clinical Dataset Linkage Status (controlled text)"
+      ],
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=6"
+      }
+     },
+     {
+      "name": "Consent_Retention_Index",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Coded Subject ID",
+       "Trial Site Code",
+       "Biospecimen Use Permission (controlled text)",
+       "Clinical Data Linkage Permission (controlled text)",
+       "Authorization Signature Date",
+       "Authorization Revocation Status (controlled text)",
+       "Sample Retention Period",
+       "Calculated Retention End Date"
+      ],
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=7"
+      }
+     },
+     {
+      "name": "Clinical_Data_Package",
+      "rows": 11,
+      "columns": 12,
+      "headers": [
+       "Dataset File ID",
+       "Manifest Row ID or Range",
+       "Coded Subject ID",
+       "Trial Site Code",
+       "Cycle and Day Timepoint",
+       "Clinical Data Domains Included",
+       "Data Cut Date",
+       "Source Extract Timestamp"
+      ],
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=8"
+      }
+     },
+     {
+      "name": "Container_Map",
+      "rows": 9,
+      "columns": 13,
+      "headers": [
+       "Container ID",
+       "Container Type",
+       "Box ID",
+       "Position Range",
+       "Sample Type (controlled text)",
+       "Manifest Row ID Range",
+       "Sample Count",
+       "Temperature Condition"
+      ],
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=9"
+      }
+     },
+     {
+      "name": "Chain_of_Custody_Log",
+      "rows": 16,
+      "columns": 13,
+      "headers": [
+       "Custody Event ID",
+       "Event Sequence",
+       "Manifest Row ID or Range",
+       "Sample ID or Range",
+       "Event Type (controlled text)",
+       "Event Timestamp",
+       "Location",
+       "Custodian Entity"
+      ],
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=10"
+      }
+     },
+     {
+      "name": "QC_Reconciliation",
+      "rows": 17,
+      "columns": 8,
+      "headers": [
+       "Check ID",
+       "Check Name",
+       "Formula or Logic",
+       "Expected Result",
+       "Actual Result",
+       "Exception Count",
+       "Resolution Status (controlled text)",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 3
+    },
+    "formulas": [
+     {
+      "sheet": "Sample_Manifest",
+      "sheet_index": 3,
+      "cell": "A2",
+      "formula": "=LET(m,SEQUENCE(742),subj,IF(m<=190,m,IF(m<=380,m-190,IF(m<=570,m-380,IF(m<=670,m-570,m-570)))),idx,1+INT((subj-1)/19),site,INDEX({\"101\";\"102\";\"103\";\"104\";\"105\";\"201\";\"202\";\"203\";\"204\";\"205\"},idx),seq",
+      "status": "unsupported",
+      "result": "cannot read '{\"101\";\"102\"'",
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=3"
+      }
+     },
+     {
+      "sheet": "Subject_Site_Index",
+      "sheet_index": 6,
+      "cell": "A2",
+      "formula": "=LET(s,SEQUENCE(190),idx,1+INT((s-1)/19),site,INDEX({\"101\";\"102\";\"103\";\"104\";\"105\";\"201\";\"202\";\"203\";\"204\";\"205\"},idx),country,INDEX({\"United States\";\"United States\";\"United States\";\"United States\";\"C",
+      "status": "unsupported",
+      "result": "cannot read '{\"101\";\"102\"'",
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=6"
+      }
+     },
+     {
+      "sheet": "Consent_Retention_Index",
+      "sheet_index": 7,
+      "cell": "A2",
+      "formula": "=LET(s,SEQUENCE(190),idx,1+INT((s-1)/19),site,INDEX({\"101\";\"102\";\"103\";\"104\";\"105\";\"201\";\"202\";\"203\";\"204\";\"205\"},idx),code,\"KB6091-\"&site&\"-\"&TEXT(MOD(s-1,19)+1,\"0000\"),auth,DATE(2023,4,19)+INT((s-1)",
+      "status": "unsupported",
+      "result": "cannot read '{\"101\";\"102\"'",
+      "link": {
+       "doc_id": 26613,
+       "preview": "http://localhost:8765/view/26613",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26613&idx=7"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 26705,
+    "file_name": "uroventix-dermatologic-safety-biomarker-sample-transfer-manifest-bothe.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26705,
+       "preview": "http://localhost:8765/view/26705",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26705&idx=0"
+      }
+     },
+     {
+      "name": "Document_Control",
+      "rows": 14,
+      "columns": 4,
+      "headers": [
+       "Control Item",
+       "Value",
+       "Format / Data Type",
+       "Cross-Reference"
+      ],
+      "link": {
+       "doc_id": 26705,
+       "preview": "http://localhost:8765/view/26705",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26705&idx=1"
+      }
+     },
+     {
+      "name": "Transfer_Summary",
+      "rows": 22,
+      "columns": 6,
+      "headers": [
+       "Summary Line No.",
+       "Category",
+       "Metric",
+       "Value",
+       "Unit / Format",
+       "Linked Source or Formula"
+      ],
+      "link": {
+       "doc_id": 26705,
+       "preview": "http://localhost:8765/view/26705",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26705&idx=2"
+      }
+     },
+     {
+      "name": "Specimen_Manifest",
+      "rows": 289,
+      "columns": 25,
+      "headers": [
+       "Manifest Line No.",
+       "Manifest Date",
+       "Coded Case ID",
+       "Specimen ID",
+       "Aliquot / Slide Set Sequence",
+       "Program",
+       "Sample Type (enum: Serum aliquot; Plasma aliquot; Dermatology biopsy slide set)",
+       "Collection Date"
+      ],
+      "link": {
+       "doc_id": 26705,
+       "preview": "http://localhost:8765/view/26705",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26705&idx=3"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 26708,
+    "file_name": "uroventix-nectin-4-concordance-sample-transfer-manifest-sentara-to-bel.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=0"
+      }
+     },
+     {
+      "name": "Reference Documents",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Reference Type",
+       "Title / Contract",
+       "Effective Date",
+       "Parties",
+       "Exact Reference",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=1"
+      }
+     },
+     {
+      "name": "Transfer Summary",
+      "rows": 19,
+      "columns": 5,
+      "headers": [
+       "Summary Item",
+       "Value",
+       "Unit",
+       "Source / Formula",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=2"
+      }
+     },
+     {
+      "name": "Specimen Manifest",
+      "rows": 2,
+      "columns": 22,
+      "headers": [
+       "Manifest Line No.",
+       "Manifest Date",
+       "Transfer Name",
+       "Source Diagnostic Laboratory",
+       "Receiving Sponsor",
+       "Receiving Site",
+       "Assay",
+       "Material Type"
+      ],
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=3"
+      }
+     },
+     {
+      "name": "Assay Score Data Extract",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "Score Row No.",
+       "Assay Score File ID",
+       "Coded Specimen ID",
+       "Specimen Accession Number",
+       "Diagnosis Class",
+       "ICD-10 Diagnosis Code",
+       "Nectin-4 IHC Score",
+       "Assay Run Date"
+      ],
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=4"
+      }
+     },
+     {
+      "name": "Assay Score Files",
+      "rows": 10,
+      "columns": 15,
+      "headers": [
+       "Assay Score File ID",
+       "File Name",
+       "File Date",
+       "Source Diagnostic Laboratory",
+       "Receiving Sponsor",
+       "Assay",
+       "Related Agreement",
+       "Agreement Section"
+      ],
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=5"
+      }
+     },
+     {
+      "name": "Batch Reconciliation",
+      "rows": 10,
+      "columns": 14,
+      "headers": [
+       "Central-Lab Batch",
+       "Assay Run Date Range",
+       "Assay",
+       "Source Diagnostic Laboratory",
+       "Receiving Sponsor",
+       "Manifest Lines",
+       "FFPE Slide Sets",
+       "Assay Score File ID(s)"
+      ],
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=6"
+      }
+     },
+     {
+      "name": "Chain of Custody",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Event Sequence",
+       "Event Date",
+       "Event Type",
+       "From",
+       "To",
+       "Location",
+       "Material / File Covered",
+       "Quantity"
+      ],
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=7"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 40,
+      "columns": 6,
+      "headers": [
+       "Sheet",
+       "Column / Field",
+       "Data Type",
+       "Allowed Values / Format",
+       "Population Rule",
+       "Source / Link"
+      ],
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=8"
+      }
+     },
+     {
+      "name": "Validation Controls",
+      "rows": 19,
+      "columns": 7,
+      "headers": [
+       "Control ID",
+       "Control Area",
+       "Formula / Calculation",
+       "Control Value",
+       "Target Value",
+       "Control Status",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 9,
+     "ok": 2,
+     "unsupported": 50
+    },
+    "formulas": [
+     {
+      "sheet": "Transfer Summary",
+      "sheet_index": 2,
+      "cell": "D12",
+      "formula": "=COUNTA('Assay Score Files'!A2:A9)",
+      "status": "ok",
+      "result": "8",
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=2"
+      }
+     },
+     {
+      "sheet": "Validation Controls",
+      "sheet_index": 9,
+      "cell": "C18",
+      "formula": "=SUM('Assay Score Files'!K2:K9)",
+      "status": "ok",
+      "result": "384",
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=9"
+      }
+     },
+     {
+      "sheet": "Transfer Summary",
+      "sheet_index": 2,
+      "cell": "D9",
+      "formula": "=SUM('Specimen Manifest'!I2:I385)",
+      "status": "computed",
+      "result": "0",
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=2"
+      }
+     },
+     {
+      "sheet": "Transfer Summary",
+      "sheet_index": 2,
+      "cell": "D10",
+      "formula": "=IF(SUM('Assay Score Files'!K2:K9)=384,\"Included\",\"Review\")",
+      "status": "computed",
+      "result": "Included",
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=2"
+      }
+     },
+     {
+      "sheet": "Transfer Summary",
+      "sheet_index": 2,
+      "cell": "D11",
+      "formula": "=COUNTA('Assay Score Data Extract'!C2:C385)",
+      "status": "computed",
+      "result": "1",
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=2"
+      }
+     },
+     {
+      "sheet": "Transfer Summary",
+      "sheet_index": 2,
+      "cell": "D13",
+      "formula": "=COUNTA(UNIQUE('Specimen Manifest'!O2:O385))",
+      "status": "unsupported",
+      "result": "function UNIQUE",
+      "link": {
+       "doc_id": 26708,
+       "preview": "http://localhost:8765/view/26708",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26708&idx=2"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 26591,
+   "file_name": "cvx-archived-tumor-blocks-and-matched-dataset-transfer-manifest-bellev.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records/cvx-archived-tumor-blocks-and-matched-dataset-transfer-manifest-bellev.xlsx",
+   "preview": "http://localhost:8765/view/26591"
+  },
+  {
+   "doc_id": 26599,
+   "file_name": "herantib-her2-archive-transfer-manifest-cascadia-to-bellevue-2022-11-1.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records/herantib-her2-archive-transfer-manifest-cascadia-to-bellevue-2022-11-1.xlsx",
+   "preview": "http://localhost:8765/view/26599"
+  },
+  {
+   "doc_id": 26613,
+   "file_name": "kb-6091-pharmacodynamic-sample-transfer-manifest-selkirk-joint-program.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records/kb-6091-pharmacodynamic-sample-transfer-manifest-selkirk-joint-program.xlsx",
+   "preview": "http://localhost:8765/view/26613"
+  },
+  {
+   "doc_id": 26705,
+   "file_name": "uroventix-dermatologic-safety-biomarker-sample-transfer-manifest-bothe.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records/uroventix-dermatologic-safety-biomarker-sample-transfer-manifest-bothe.xlsx",
+   "preview": "http://localhost:8765/view/26705"
+  },
+  {
+   "doc_id": 26708,
+   "file_name": "uroventix-nectin-4-concordance-sample-transfer-manifest-sentara-to-bel.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records/uroventix-nectin-4-concordance-sample-transfer-manifest-sentara-to-bel.xlsx",
+   "preview": "http://localhost:8765/view/26708"
+  }
+ ],
+ "search_text": "transfer manifest pharma-pipeline-acquisition 9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records 5 documents (5 xlsx) in “9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records” share the phrase “transfer manifest”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Kestrel Biotherapeutics International GmbH. Sheets they share: Cover, Transfer Summary, Specimen Manifest, Sample_Manifest, Document_Control. 5 workbooks with 174 formulas (2 agree with the number beside them, 0 differ). They differ in their subject matter: for example cvx-archived-tumor-blocks-and-matched-dataset-transfer-manif stands out for country, matched, sample, dataset. cover field text value number date workbook location title clinical Kestrel Biotherapeutics, Inc. Kestrel Biotherapeutics International GmbH"
+}

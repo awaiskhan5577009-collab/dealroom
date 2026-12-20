@@ -1,0 +1,225 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/7-0-commercial-contracts-and-market-access-7-2-gpo-payer-and-rebate-contracts/transaction-notice",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts",
+ "cluster_phrase": "transaction notice",
+ "cluster_slug": "transaction-notice",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts” share the phrase “transaction notice”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Ridgeline Sub Inc., Corvantis Pharmaceuticals, Inc. Wording they share: “Thank you for confirming receipt of Kestrel’s transaction notice.” They contain 3 dollar amounts, from $228 to $228, and 1 percentages. They differ in their subject matter: for example commonwealth-blueshield-of-new-england-transaction-notice-ac stands out for commonwealth, blueshield, kestrelbio, contracting.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "oncology",
+   "rebate",
+   "message",
+   "reply",
+   "references",
+   "access",
+   "team",
+   "thank",
+   "confirming"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Thank you for confirming receipt of Kestrel’s transaction notice.",
+    "documents": 2,
+    "link": {
+     "doc_id": 25637,
+     "preview": "http://localhost:8765/view/25637?q=%22Thank+you+for+confirming+receipt+of+Kestrels+transaction%22",
+     "line": 6
+    }
+   },
+   {
+    "text": "Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, WA 98004",
+    "documents": 2,
+    "link": {
+     "doc_id": 25637,
+     "preview": "http://localhost:8765/view/25637?q=%22Emerald+Ridge+Tower+900+Bellevue+Way+NE+Bellevue%22",
+     "line": 14
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Corvantis Ridgeline Sub Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Corvantis Pharmaceuticals, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "$228.00",
+    "kind": "money",
+    "documents": 2,
+    "context": "Each issued and outstanding Kestrel common share will be converted into the right to receive $228.00 in cash, without interest, subject to the terms and conditi",
+    "link": {
+     "doc_id": 25637,
+     "preview": "http://localhost:8765/view/25637?q=%22228.00%22",
+     "line": 41
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 4935,
+   "largest": 6377
+  },
+  "per_document": [
+   {
+    "doc_id": 25637,
+    "file_name": "commonwealth-blueshield-of-new-england-transaction-notice-acknowledgme.eml",
+    "date": null,
+    "distinct_terms": [
+     "commonwealth",
+     "blueshield",
+     "kestrelbio",
+     "contracting",
+     "cbsne",
+     "market",
+     "commonwealthblueshieldne",
+     "account"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "In-Reply-To: <20230427111418.CBSNE-ack@commonwealthblueshieldne.com>",
+      "Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, WA 98004",
+      "From: Susanna B. Whitfield <susanna.whitfield@kestrelbio.com>"
+     ],
+     "numbers": [],
+     "companies": [
+      "New England, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25643,
+    "file_name": "granite-ridge-oncology-purchasing-cooperative-transaction-notice-ackno.eml",
+    "date": null,
+    "distinct_terms": [
+     "granite",
+     "administration",
+     "member",
+     "kestrelbiotherapeutics",
+     "contract",
+     "graniteridgeoncology",
+     "acknowledgment",
+     "purchasing"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Corvantis_Kestrel_Public_Transaction_Announcement_2023-03-12.pdf",
+      "Contract Administration / Legal Notices mailbox"
+     ],
+     "numbers": [
+      "100%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 3,
+   "percent": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "Each issued and outstanding Kestrel common share will be converted into the right to receive $228.00 in cash, without interest, subject to the terms and conditions of the Agreement and Plan of Merger.",
+    "link": {
+     "doc_id": 25637,
+     "preview": "http://localhost:8765/view/25637?q=%22228.00%22",
+     "line": 41
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "For reference, as described in the notice and the public transaction announcement, Kestrel entered into the Agreement and Plan of Merger dated March 12, 2023 with Corvantis Pharmaceuticals, Inc. and Corvantis Ridgeline S",
+    "link": {
+     "doc_id": 25643,
+     "preview": "http://localhost:8765/view/25643?q=%22228.00%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "Kestrel entered into the Agreement and Plan of Merger dated March 12, 2023 with Corvantis Pharmaceuticals, Inc. and Corvantis Ridgeline Sub Inc. Pursuant to that agreement, Corvantis Ridgeline Sub Inc. will merge with an",
+    "link": {
+     "doc_id": 25643,
+     "preview": "http://localhost:8765/view/25643?q=%22228.00%22",
+     "line": 48
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "100%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$228",
+   "$228"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 25637,
+   "file_name": "commonwealth-blueshield-of-new-england-transaction-notice-acknowledgme.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts/commonwealth-blueshield-of-new-england-transaction-notice-acknowledgme.eml",
+   "preview": "http://localhost:8765/view/25637"
+  },
+  {
+   "doc_id": 25643,
+   "file_name": "granite-ridge-oncology-purchasing-cooperative-transaction-notice-ackno.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts/granite-ridge-oncology-purchasing-cooperative-transaction-notice-ackno.eml",
+   "preview": "http://localhost:8765/view/25643"
+  }
+ ],
+ "search_text": "transaction notice pharma-pipeline-acquisition 7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts 2 documents (2 eml) in “7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts” share the phrase “transaction notice”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Ridgeline Sub Inc., Corvantis Pharmaceuticals, Inc. Wording they share: “Thank you for confirming receipt of Kestrel’s transaction notice.” They contain 3 dollar amounts, from $228 to $228, and 1 percentages. They differ in their subject matter: for example commonwealth-blueshield-of-new-england-transaction-notice-ac stands out for commonwealth, blueshield, kestrelbio, contracting. subject oncology rebate message reply references access team thank confirming Kestrel Biotherapeutics, Inc. Corvantis Ridgeline Sub Inc. Corvantis Pharmaceuticals, Inc."
+}

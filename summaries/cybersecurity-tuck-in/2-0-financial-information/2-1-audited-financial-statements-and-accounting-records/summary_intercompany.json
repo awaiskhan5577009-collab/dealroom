@@ -1,0 +1,688 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/2-0-financial-information-2-1-audited-financial-statements-and-accounting-record/intercompany",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "2.0 Financial Information/2.1 Audited Financial Statements and Accounting Records",
+ "cluster_phrase": "intercompany",
+ "cluster_slug": "intercompany",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “2.0 Financial Information/2.1 Audited Financial Statements and Accounting Records” share the phrase “intercompany”. Companies named in many of them: Sentinel Cloud Security, Inc., Sentinel Cloud Israel Ltd. Sheets they share: Workbook_Index. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example intercompany-royalty-and-withholding-support-fy2024.xlsx stands out for royalty, technology, sentinelgraph, licensed.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "index",
+   "text",
+   "field",
+   "value",
+   "related",
+   "sheet",
+   "effective",
+   "date",
+   "period"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Sentinel Cloud Israel Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Workbook_Index",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Workbook Use",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Document",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Recipient",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Issuer",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula / Tie-Out",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Counterparty",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 33643,
+   "largest": 52896
+  },
+  "per_document": [
+   {
+    "doc_id": 3617,
+    "file_name": "intercompany-royalty-and-withholding-support-fy2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "royalty",
+     "technology",
+     "sentinelgraph",
+     "licensed",
+     "form",
+     "withholding",
+     "bridge",
+     "legacy"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "FY2024 Sentinel Cloud Security, Inc."
+     ],
+     "sheets": [
+      "Parties_Agreement",
+      "Agreement_Extracts",
+      "Revenue_Bridge_FY2024",
+      "Product_Module_Tags"
+     ]
+    }
+   },
+   {
+    "doc_id": 3618,
+    "file_name": "intercompany-services-and-transfer-pricing-true-up-support-fy2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "india",
+     "local",
+     "singapore",
+     "limited",
+     "accounts",
+     "cost",
+     "operating",
+     "costs"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud India Private Limited",
+      "Sentinel Cloud UK Ltd.",
+      "Sentinel Cloud Singapore Pte. Ltd."
+     ],
+     "sheets": [
+      "Workbook_Metadata",
+      "ISA_Terms",
+      "India_Cost_Ledger",
+      "India_Billing_Folder"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 3617,
+    "file_name": "intercompany-royalty-and-withholding-support-fy2024.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Workbook_Index",
+      "rows": 20,
+      "columns": 6,
+      "headers": [
+       "Section",
+       "Field",
+       "Value",
+       "Related Sheet",
+       "Effective Date or Period",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3617,
+       "preview": "http://localhost:8765/view/3617",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3617&idx=0"
+      }
+     },
+     {
+      "name": "Parties_Agreement",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Role",
+       "Legal Name",
+       "Short Name",
+       "Jurisdiction",
+       "Address",
+       "Identifier",
+       "Workbook Function",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 3617,
+       "preview": "http://localhost:8765/view/3617",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3617&idx=1"
+      }
+     },
+     {
+      "name": "Agreement_Extracts",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+       "Source Document",
+       "Effective Date",
+       "Agreement Section or Definition",
+       "Support Topic",
+       "Licensor",
+       "Licensee",
+       "Extracted Text or Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 3617,
+       "preview": "http://localhost:8765/view/3617",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3617&idx=2"
+      }
+     },
+     {
+      "name": "Revenue_Bridge_FY2024",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Line Item",
+       "Revenue Category",
+       "Amount USD",
+       "Sign",
+       "Included in GAAP Revenue",
+       "Included in Subscription Revenue",
+       "Royalty Base Treatment",
+       "Formula Link"
+      ],
+      "link": {
+       "doc_id": 3617,
+       "preview": "http://localhost:8765/view/3617",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3617&idx=3"
+      }
+     },
+     {
+      "name": "Product_Module_Tags",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Product or Revenue Tag",
+       "Revenue Classification",
+       "SentinelGraph Licensed Technology Reliance",
+       "Legacy Add-On Tag",
+       "Royalty Treatment",
+       "Revenue Bridge Note"
+      ],
+      "link": {
+       "doc_id": 3617,
+       "preview": "http://localhost:8765/view/3617",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3617&idx=4"
+      }
+     },
+     {
+      "name": "Royalty_Calc_FY2024",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Calculation Line",
+       "Royalty Period",
+       "Revenue Base USD",
+       "Royalty Rate",
+       "Calculated Royalty USD",
+       "Recorded Invoice Amount USD",
+       "Difference USD",
+       "Formula"
+      ],
+      "link": {
+       "doc_id": 3617,
+       "preview": "http://localhost:8765/view/3617",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3617&idx=5"
+      }
+     },
+     {
+      "name": "Invoice_Register_FY2024",
+      "rows": 6,
+      "columns": 14,
+      "headers": [
+       "Invoice Number",
+       "Royalty Period",
+       "Invoice Issuer",
+       "Invoice Recipient",
+       "Invoice Direction",
+       "Agreement Reference",
+       "Agreement Effective Date",
+       "Section Reference"
+      ],
+      "link": {
+       "doc_id": 3617,
+       "preview": "http://localhost:8765/view/3617",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3617&idx=6"
+      }
+     },
+     {
+      "name": "GL_7350_Royalty_Expense",
+      "rows": 7,
+      "columns": 12,
+      "headers": [
+       "Posting Period",
+       "Posting Date",
+       "Legal Entity",
+       "Counterparty",
+       "GL Account Number",
+       "GL Account Name",
+       "Source Invoice",
+       "Debit Amount USD"
+      ],
+      "link": {
+       "doc_id": 3617,
+       "preview": "http://localhost:8765/view/3617",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3617&idx=7"
+      }
+     },
+     {
+      "name": "Wire_Payments_FY2024",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Wire Date",
+       "Royalty Period",
+       "Payer",
+       "Payee Short Name",
+       "Payee Legal Name",
+       "Currency",
+       "Amount USD",
+       "Wire Memo"
+      ],
+      "link": {
+       "doc_id": 3617,
+       "preview": "http://localhost:8765/view/3617",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3617&idx=8"
+      }
+     },
+     {
+      "name": "Withholding_1042",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Tax Year",
+       "Withholding Agent",
+       "Foreign Payee",
+       "Form or Index",
+       "Line / Field",
+       "Amount USD",
+       "Status Value",
+       "Filing Package Date"
+      ],
+      "link": {
+       "doc_id": 3617,
+       "preview": "http://localhost:8765/view/3617",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3617&idx=9"
+      }
+     },
+     {
+      "name": "Treaty_Forms_W8BENE",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Payee",
+       "Country",
+       "Tax Provision File Folder Label",
+       "Form Type",
+       "Executed Form on File",
+       "Execution Date",
+       "Treaty Claim Fields",
+       "Related Agreement"
+      ],
+      "link": {
+       "doc_id": 3617,
+       "preview": "http://localhost:8765/view/3617",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3617&idx=10"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 17,
+      "columns": 8,
+      "headers": [
+       "Control Area",
+       "Source Sheets",
+       "Metric",
+       "Amount USD",
+       "Expected / Formula Amount USD",
+       "Difference USD",
+       "Formula / Tie-Out",
+       "Result Text"
+      ],
+      "link": {
+       "doc_id": 3617,
+       "preview": "http://localhost:8765/view/3617",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3617&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 3618,
+    "file_name": "intercompany-services-and-transfer-pricing-true-up-support-fy2024.xlsx",
+    "sheet_count": 15,
+    "sheets": [
+     {
+      "name": "Workbook_Metadata",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Notes"
+      ],
+      "link": {
+       "doc_id": 3618,
+       "preview": "http://localhost:8765/view/3618",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3618&idx=0"
+      }
+     },
+     {
+      "name": "Workbook_Index",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Section No.",
+       "Worksheet",
+       "Workpaper Area",
+       "Purpose",
+       "Primary Source"
+      ],
+      "link": {
+       "doc_id": 3618,
+       "preview": "http://localhost:8765/view/3618",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3618&idx=1"
+      }
+     },
+     {
+      "name": "ISA_Terms",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Term ID",
+       "Agreement / Source",
+       "Section / Field",
+       "Provider",
+       "Recipient",
+       "Value / Text",
+       "Effective Date",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 3618,
+       "preview": "http://localhost:8765/view/3618",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3618&idx=2"
+      }
+     },
+     {
+      "name": "India_Cost_Ledger",
+      "rows": 16,
+      "columns": 10,
+      "headers": [
+       "Cost Line ID",
+       "Entity",
+       "Service Category",
+       "Cost Category",
+       "FY2024 Amount USD",
+       "Currency Presentation",
+       "Shareholder Cost Tag",
+       "Excluded Pass-Through Item Tag"
+      ],
+      "link": {
+       "doc_id": 3618,
+       "preview": "http://localhost:8765/view/3618",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3618&idx=3"
+      }
+     },
+     {
+      "name": "India_Billing_Folder",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Billing Line ID",
+       "Quarter",
+       "Invoice Appears in Intercompany Billing Folder",
+       "Invoice Date",
+       "Invoice Number / Reference",
+       "Invoice Issuer",
+       "Invoice Recipient",
+       "Invoice Description"
+      ],
+      "link": {
+       "doc_id": 3618,
+       "preview": "http://localhost:8765/view/3618",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3618&idx=4"
+      }
+     },
+     {
+      "name": "India_Recharge_and_GL",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Line ID",
+       "Entity / Account",
+       "Measure",
+       "Source Amount USD",
+       "Markup Rate",
+       "Calculated Amount USD",
+       "Recorded Amount USD",
+       "Difference / Estimate USD"
+      ],
+      "link": {
+       "doc_id": 3618,
+       "preview": "http://localhost:8765/view/3618",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3618&idx=5"
+      }
+     },
+     {
+      "name": "Distributor_Study_Reference",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Reference ID",
+       "Source Document",
+       "Section / Location",
+       "Entity / Scope",
+       "Referenced Text / Value",
+       "Numeric Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 3618,
+       "preview": "http://localhost:8765/view/3618",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3618&idx=6"
+      }
+     },
+     {
+      "name": "UK_Local_Accounts",
+      "rows": 15,
+      "columns": 7,
+      "headers": [
+       "Line ID",
+       "Entity",
+       "Account / Caption",
+       "FY2024 Amount USD",
+       "Statement Area",
+       "Source / Statement",
+       "Formula / Notes"
+      ],
+      "link": {
+       "doc_id": 3618,
+       "preview": "http://localhost:8765/view/3618",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3618&idx=7"
+      }
+     },
+     {
+      "name": "Singapore_Local_Accounts",
+      "rows": 15,
+      "columns": 7,
+      "headers": [
+       "Line ID",
+       "Entity",
+       "Account / Caption",
+       "FY2024 Amount USD",
+       "Statement Area",
+       "Source / Statement",
+       "Formula / Notes"
+      ],
+      "link": {
+       "doc_id": 3618,
+       "preview": "http://localhost:8765/view/3618",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3618&idx=8"
+      }
+     },
+     {
+      "name": "Distributor_True_Up_Calc",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Calc ID",
+       "Entity",
+       "FY2024 Revenue USD",
+       "FY2024 Operating Expenses USD",
+       "Current Operating Income USD",
+       "Current Operating Margin",
+       "Target Margin",
+       "Required Operating Income USD"
+      ],
+      "link": {
+       "doc_id": 3618,
+       "preview": "http://localhost:8765/view/3618",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3618&idx=9"
+      }
+     },
+     {
+      "name": "Dec_2024_Consol_Search",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Search Line ID",
+       "Consolidation Period",
+       "Search Description",
+       "Entries with Exact Description",
+       "Total Amount USD",
+       "Entry List Statement",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 3618,
+       "preview": "http://localhost:8765/view/3618",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3618&idx=10"
+      }
+     },
+     {
+      "name": "Intercompany_Entries_Summary",
+      "rows": 14,
+      "columns": 9,
+      "headers": [
+       "Summary Line ID",
+       "Entity",
+       "Counterparty",
+       "Entry Category",
+       "Revenue / Invoice Amount USD",
+       "Operating Cost / Cost Base USD",
+       "True-Up Revenue Account USD",
+       "GL Account / Source"
+      ],
+      "link": {
+       "doc_id": 3618,
+       "preview": "http://localhost:8765/view/3618",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3618&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3617,
+   "file_name": "intercompany-royalty-and-withholding-support-fy2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.1 Audited Financial Statements and Accounting Records/intercompany-royalty-and-withholding-support-fy2024.xlsx",
+   "preview": "http://localhost:8765/view/3617"
+  },
+  {
+   "doc_id": 3618,
+   "file_name": "intercompany-services-and-transfer-pricing-true-up-support-fy2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.1 Audited Financial Statements and Accounting Records/intercompany-services-and-transfer-pricing-true-up-support-fy2024.xlsx",
+   "preview": "http://localhost:8765/view/3618"
+  }
+ ],
+ "search_text": "intercompany cybersecurity-tuck-in 2.0 Financial Information/2.1 Audited Financial Statements and Accounting Records 2 documents (2 xlsx) in “2.0 Financial Information/2.1 Audited Financial Statements and Accounting Records” share the phrase “intercompany”. Companies named in many of them: Sentinel Cloud Security, Inc., Sentinel Cloud Israel Ltd. Sheets they share: Workbook_Index. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example intercompany-royalty-and-withholding-support-fy2024.xlsx stands out for royalty, technology, sentinelgraph, licensed. workbook index text field value related sheet effective date period Sentinel Cloud Security, Inc. Sentinel Cloud Israel Ltd."
+}

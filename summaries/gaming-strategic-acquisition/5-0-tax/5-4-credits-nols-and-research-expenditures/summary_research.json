@@ -1,0 +1,681 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/5-0-tax-5-4-credits-nols-and-research-expenditures/research",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "5.0 Tax/5.4 Credits NOLs and Research Expenditures",
+ "cluster_phrase": "research",
+ "cluster_slug": "research",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “5.0 Tax/5.4 Credits NOLs and Research Expenditures” share the phrase “research”. They run from 2021 to 2022. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC, Confetti Mobile Ltd. 2 workbooks with 128 formulas (5 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2021-qualified-research-expenditures-master-rollforward.xlsx stands out for wage, contract, supplies, computation.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "workbook",
+   "named",
+   "range"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Vermillion Publishing LLC",
+    "documents": 2
+   },
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Studios LLC",
+    "documents": 2
+   },
+   {
+    "name": "Confetti Mobile Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 43518,
+   "largest": 108611
+  },
+  "per_document": [
+   {
+    "doc_id": 12486,
+    "file_name": "2021-qualified-research-expenditures-master-rollforward.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "wage",
+     "contract",
+     "supplies",
+     "computation",
+     "california",
+     "prototype",
+     "form",
+     "location"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Confetti Nordic AB",
+      "Palisade Entertainment UK Ltd.",
+      "Meridian Ireland Ltd."
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Source_Cross_References",
+      "Entity_Scope",
+      "Category_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 12508,
+    "file_name": "fy2022-research-expenditure-trial-balance-rollforward.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "acct",
+     "development",
+     "return",
+     "workpaper",
+     "engineering",
+     "indirect",
+     "compensation",
+     "treatment"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover_Index",
+      "01_TB_Rollforward_Scope",
+      "02_Source_GL_Account_Map",
+      "03_Payroll_Allocation_Inputs"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 128,
+  "formula_status": {
+   "ok": 5,
+   "text": 13,
+   "unsupported": 110
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 12486,
+    "file_name": "2021-qualified-research-expenditures-master-rollforward.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 34,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Cell / Named Range"
+      ],
+      "link": {
+       "doc_id": 12486,
+       "preview": "http://localhost:8765/view/12486",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12486&idx=0"
+      }
+     },
+     {
+      "name": "Source_Cross_References",
+      "rows": 29,
+      "columns": 10,
+      "headers": [
+       "Source Workbook / Schedule Title",
+       "Effective Date",
+       "Source Sheet",
+       "Source Field / Tie Line",
+       "Destination Sheet",
+       "Destination Field",
+       "QRE Category / Rollforward Item",
+       "Source Amount"
+      ],
+      "link": {
+       "doc_id": 12486,
+       "preview": "http://localhost:8765/view/12486",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12486&idx=1"
+      }
+     },
+     {
+      "name": "Entity_Scope",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Entity Short Name",
+       "Legal Entity Name",
+       "Role in Workbook",
+       "Jurisdiction",
+       "Identifier Type",
+       "Identifier",
+       "Principal Address / Service Location",
+       "Rollforward Category Use"
+      ],
+      "link": {
+       "doc_id": 12486,
+       "preview": "http://localhost:8765/view/12486",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12486&idx=2"
+      }
+     },
+     {
+      "name": "Category_Summary",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Rollforward Line",
+       "QRE Category",
+       "Category Components",
+       "Source Workbook / Schedule",
+       "Source Sheet",
+       "2021 Master Rollforward Amount",
+       "Share of 2021 Master Rollforward Federal QRE",
+       "Form 6765 / Credit Study Use"
+      ],
+      "link": {
+       "doc_id": 12486,
+       "preview": "http://localhost:8765/view/12486",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12486&idx=3"
+      }
+     },
+     {
+      "name": "Entity_Category_Rollforward",
+      "rows": 17,
+      "columns": 11,
+      "headers": [
+       "Entity Short Name",
+       "Legal Entity Name",
+       "Rollforward Row Type",
+       "QRE Category",
+       "Category Components",
+       "Source Workbook / Schedule",
+       "Source Sheet",
+       "Source Amount"
+      ],
+      "link": {
+       "doc_id": 12486,
+       "preview": "http://localhost:8765/view/12486",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12486&idx=4"
+      }
+     },
+     {
+      "name": "Federal_Project_Rollforward",
+      "rows": 12,
+      "columns": 9,
+      "headers": [
+       "Benefited Entity",
+       "Product Project Grouping",
+       "Project Code / Project ID",
+       "Wage QRE",
+       "Contract Research QRE",
+       "Supplies and Prototype QRE",
+       "Total Current-Year QRE",
+       "Share of 2021 Master Rollforward Federal QRE"
+      ],
+      "link": {
+       "doc_id": 12486,
+       "preview": "http://localhost:8765/view/12486",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12486&idx=5"
+      }
+     },
+     {
+      "name": "Wage_QRE_Rollforward",
+      "rows": 12,
+      "columns": 11,
+      "headers": [
+       "Entity Short Name",
+       "Legal Entity Name",
+       "Product Project Grouping",
+       "Source Workbook Title",
+       "Source Effective Date",
+       "Source Sheet",
+       "Source Field / Project ID",
+       "Source Wage QRE Amount"
+      ],
+      "link": {
+       "doc_id": 12486,
+       "preview": "http://localhost:8765/view/12486",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12486&idx=6"
+      }
+     },
+     {
+      "name": "Contract_Research_Rollforward",
+      "rows": 12,
+      "columns": 12,
+      "headers": [
+       "Benefited Entity",
+       "Project Code",
+       "Project / Workstream",
+       "Source Workbook Title",
+       "Source Effective Date",
+       "Source Sheet",
+       "Included Spend USD",
+       "Inclusion Percentage"
+      ],
+      "link": {
+       "doc_id": 12486,
+       "preview": "http://localhost:8765/view/12486",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12486&idx=7"
+      }
+     },
+     {
+      "name": "Supplies_Prototype_Rollforward",
+      "rows": 12,
+      "columns": 11,
+      "headers": [
+       "Benefited Entity",
+       "Product Project Grouping",
+       "Project Code",
+       "Supplies / Prototype Category",
+       "Source Workbook / Schedule",
+       "Source Sheet",
+       "Source Field",
+       "Source Supplies and Prototype QRE"
+      ],
+      "link": {
+       "doc_id": 12486,
+       "preview": "http://localhost:8765/view/12486",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12486&idx=8"
+      }
+     },
+     {
+      "name": "California_Wage_Location_Tie",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Legal Employer",
+       "Source Workbook Title",
+       "Source Effective Date",
+       "Source Sheet",
+       "Source Field / Summary Line",
+       "California Employee Rows",
+       "Included Wages USD",
+       "Weighted Allocation Percentage"
+      ],
+      "link": {
+       "doc_id": 12486,
+       "preview": "http://localhost:8765/view/12486",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12486&idx=9"
+      }
+     },
+     {
+      "name": "ASC_Computation_Tie",
+      "rows": 17,
+      "columns": 8,
+      "headers": [
+       "Tie-Out Line",
+       "ASC Source Sheet",
+       "ASC Source Line / Field",
+       "Master Rollforward Source Sheet",
+       "Master Rollforward Amount",
+       "ASC Workbook Amount",
+       "Difference",
+       "Form 6765 Section / Line"
+      ],
+      "link": {
+       "doc_id": 12486,
+       "preview": "http://localhost:8765/view/12486",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12486&idx=10"
+      }
+     },
+     {
+      "name": "Rollforward_Control_Totals",
+      "rows": 19,
+      "columns": 6,
+      "headers": [
+       "Control Name",
+       "Source Sheet",
+       "Workbook Formula / Source",
+       "Control Amount",
+       "Calculated Amount",
+       "Difference"
+      ],
+      "link": {
+       "doc_id": 12486,
+       "preview": "http://localhost:8765/view/12486",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12486&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 12508,
+    "file_name": "fy2022-research-expenditure-trial-balance-rollforward.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 40,
+      "columns": 6,
+      "headers": [
+       "Section",
+       "Field",
+       "Value",
+       "Data Type",
+       "Source / Cross-Reference",
+       "Formula / Link"
+      ],
+      "link": {
+       "doc_id": 12508,
+       "preview": "http://localhost:8765/view/12508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12508&idx=0"
+      }
+     },
+     {
+      "name": "01_TB_Rollforward_Scope",
+      "rows": 16,
+      "columns": 11,
+      "headers": [
+       "Scope Line ID",
+       "Legal Entity",
+       "Short Name",
+       "Jurisdiction",
+       "Parent",
+       "Trial-Balance Rollforward Status",
+       "Primary Source Workbook / Sheet",
+       "Included Source Account Range"
+      ],
+      "link": {
+       "doc_id": 12508,
+       "preview": "http://localhost:8765/view/12508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12508&idx=1"
+      }
+     },
+     {
+      "name": "02_Source_GL_Account_Map",
+      "rows": 41,
+      "columns": 12,
+      "headers": [
+       "Account Map ID",
+       "Source Workbook / Sheet",
+       "Legal Entity / Scope",
+       "Account Number / Range",
+       "Account Description",
+       "Natural Cost Category",
+       "Research Pool Category",
+       "Included in Ending Tax-Support Balance"
+      ],
+      "link": {
+       "doc_id": 12508,
+       "preview": "http://localhost:8765/view/12508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12508&idx=2"
+      }
+     },
+     {
+      "name": "03_Payroll_Allocation_Inputs",
+      "rows": 54,
+      "columns": 15,
+      "headers": [
+       "Payroll Input ID",
+       "Legal Entity",
+       "Cost Center / Project Group",
+       "Fiscal Period",
+       "Source Module",
+       "Allocation Driver",
+       "Gross Payroll and Benefits USD",
+       "Stock-Based Compensation USD"
+      ],
+      "link": {
+       "doc_id": 12508,
+       "preview": "http://localhost:8765/view/12508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12508&idx=3"
+      }
+     },
+     {
+      "name": "04_TB_Rollforward_FY2022",
+      "rows": 36,
+      "columns": 15,
+      "headers": [
+       "Rollforward Line ID",
+       "Legal Entity / Scope",
+       "Source Account Map ID",
+       "Account Number / Range",
+       "Cost Category",
+       "Research Pool Description",
+       "Opening Balance USD",
+       "Current-Year Debits USD"
+      ],
+      "link": {
+       "doc_id": 12508,
+       "preview": "http://localhost:8765/view/12508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12508&idx=4"
+      }
+     },
+     {
+      "name": "05_Detail_Extract_Support",
+      "rows": 91,
+      "columns": 21,
+      "headers": [
+       "Posting Date",
+       "Fiscal Period",
+       "Journal ID",
+       "Journal Line Number",
+       "Legal Entity",
+       "Cost Center",
+       "Account Map ID",
+       "Account Number"
+      ],
+      "link": {
+       "doc_id": 12508,
+       "preview": "http://localhost:8765/view/12508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12508&idx=5"
+      }
+     },
+     {
+      "name": "06_Master_174_Reconciliation",
+      "rows": 26,
+      "columns": 9,
+      "headers": [
+       "Reconciliation Line ID",
+       "Reconciliation Item",
+       "Rollforward Source Sheet / Line",
+       "Rollforward Amount USD",
+       "Master Workbook",
+       "Master Sheet / Line",
+       "Master Amount USD",
+       "Variance USD"
+      ],
+      "link": {
+       "doc_id": 12508,
+       "preview": "http://localhost:8765/view/12508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12508&idx=6"
+      }
+     },
+     {
+      "name": "07_Control_Checks",
+      "rows": 42,
+      "columns": 6,
+      "headers": [
+       "Control Check",
+       "Source Sheet",
+       "Computed Amount / Count",
+       "Control Amount / Count",
+       "Variance",
+       "Formula / Link"
+      ],
+      "link": {
+       "doc_id": 12508,
+       "preview": "http://localhost:8765/view/12508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12508&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 5,
+     "text": 13,
+     "unsupported": 110
+    },
+    "formulas": [
+     {
+      "sheet": "02_Source_GL_Account_Map",
+      "sheet_index": 2,
+      "cell": "L28",
+      "formula": "=612500000-612000000",
+      "status": "ok",
+      "result": "500000 (500,000)",
+      "link": {
+       "doc_id": 12508,
+       "preview": "http://localhost:8765/view/12508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12508&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Source_GL_Account_Map",
+      "sheet_index": 2,
+      "cell": "L34",
+      "formula": "=175600000+33800000+18600000+15200000+14800000",
+      "status": "ok",
+      "result": "258000000 (258,000,000)",
+      "link": {
+       "doc_id": 12508,
+       "preview": "http://localhost:8765/view/12508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12508&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Source_GL_Account_Map",
+      "sheet_index": 2,
+      "cell": "L35",
+      "formula": "=72400000+12100000+15700000+9800000+8100000",
+      "status": "ok",
+      "result": "118100000 (118,100,000)",
+      "link": {
+       "doc_id": 12508,
+       "preview": "http://localhost:8765/view/12508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12508&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Source_GL_Account_Map",
+      "sheet_index": 2,
+      "cell": "L36",
+      "formula": "=83200000+17200000+20400000+20500000+10900000",
+      "status": "ok",
+      "result": "152200000 (152,200,000)",
+      "link": {
+       "doc_id": 12508,
+       "preview": "http://localhost:8765/view/12508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12508&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Source_GL_Account_Map",
+      "sheet_index": 2,
+      "cell": "L37",
+      "formula": "=53500000+10400000+6600000+8500000+5200000",
+      "status": "ok",
+      "result": "84200000 (84,200,000)",
+      "link": {
+       "doc_id": 12508,
+       "preview": "http://localhost:8765/view/12508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12508&idx=2"
+      }
+     },
+     {
+      "sheet": "00_Cover_Index",
+      "sheet_index": 0,
+      "cell": "F16",
+      "formula": "=01_TB_Rollforward_Scope!Scope_Summary",
+      "status": "unsupported",
+      "result": "cannot read '!Scope_Summa'",
+      "link": {
+       "doc_id": 12508,
+       "preview": "http://localhost:8765/view/12508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12508&idx=0"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 12486,
+   "file_name": "2021-qualified-research-expenditures-master-rollforward.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/5.0 Tax/5.4 Credits NOLs and Research Expenditures/2021-qualified-research-expenditures-master-rollforward.xlsx",
+   "preview": "http://localhost:8765/view/12486"
+  },
+  {
+   "doc_id": 12508,
+   "file_name": "fy2022-research-expenditure-trial-balance-rollforward.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/5.0 Tax/5.4 Credits NOLs and Research Expenditures/fy2022-research-expenditure-trial-balance-rollforward.xlsx",
+   "preview": "http://localhost:8765/view/12508"
+  }
+ ],
+ "search_text": "research gaming-strategic-acquisition 5.0 Tax/5.4 Credits NOLs and Research Expenditures 2 documents (2 xlsx) in “5.0 Tax/5.4 Credits NOLs and Research Expenditures” share the phrase “research”. They run from 2021 to 2022. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC, Confetti Mobile Ltd. 2 workbooks with 128 formulas (5 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2021-qualified-research-expenditures-master-rollforward.xlsx stands out for wage, contract, supplies, computation. cover control field text value number date workbook named range Vermillion Publishing LLC Palisade Interactive, Inc. Meridian Studios LLC Confetti Mobile Ltd."
+}

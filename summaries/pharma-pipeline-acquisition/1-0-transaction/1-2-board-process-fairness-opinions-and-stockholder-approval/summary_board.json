@@ -1,0 +1,361 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/1-0-transaction-1-2-board-process-fairness-opinions-and-stockholder-approval/board",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "1.0 Transaction/1.2 Board Process Fairness Opinions and Stockholder Approval",
+ "cluster_phrase": "board",
+ "cluster_slug": "board",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "pptx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 pptx) in “1.0 Transaction/1.2 Board Process Fairness Opinions and Stockholder Approval” share the phrase “board”. They run from 2022 to 2023. Companies named in many of them: Kestrel Biotherapeutics, Inc. Wording they share: “REMS-encumbered products: Lymvedan and Uroventix” They contain 91 dollar amounts, from $228 to $42.6B, and 19 percentages. They differ in their subject matter: for example board-approved-management-case-and-long-range-forecast-decem stands out for revenue, hokusan, recovery, peak.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "title",
+   "page",
+   "review",
+   "approved",
+   "management",
+   "case",
+   "long",
+   "forecast",
+   "effective",
+   "date"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "REMS-encumbered products: Lymvedan and Uroventix",
+    "documents": 2,
+    "link": {
+     "doc_id": 23012,
+     "preview": "http://localhost:8765/view/23012?q=%22REMS-encumbered+products+Lymvedan+and+Uroventix%22",
+     "line": 134
+    }
+   },
+   {
+    "text": "Active clinical studies: approximately 82",
+    "documents": 2,
+    "link": {
+     "doc_id": 23012,
+     "preview": "http://localhost:8765/view/23012?q=%22Active+clinical+studies+approximately+82%22",
+     "line": 234
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "$2.20 billion",
+    "kind": "money",
+    "documents": 2,
+    "context": "FY2023 revenue guidance: $2.20 billion to $2.35 billion",
+    "link": {
+     "doc_id": 23012,
+     "preview": "http://localhost:8765/view/23012?q=%222.20+billion%22",
+     "line": 23
+    }
+   },
+   {
+    "text": "$185 million",
+    "kind": "money",
+    "documents": 2,
+    "context": "Rakuyo Uroventix dispute involves $185 million CMO-capacity payment",
+    "link": {
+     "doc_id": 23012,
+     "preview": "http://localhost:8765/view/23012?q=%22185+million%22",
+     "line": 151
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 12254,
+   "largest": 23514
+  },
+  "per_document": [
+   {
+    "doc_id": 23012,
+    "file_name": "board-approved-management-case-and-long-range-forecast-december-2022.pptx",
+    "date": "2022",
+    "distinct_terms": [
+     "revenue",
+     "hokusan",
+     "recovery",
+     "peak",
+     "model",
+     "litigation",
+     "cogs",
+     "reflects"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Appendix A: Product Collaboration Economics",
+      "Appendix B: Account-Level FY2024 Forecast Lines",
+      "Appendix C: Hokusan Litigation-Recovery Forecast Detail",
+      "Appendix D: Ex-US Entity and Country-Affiliate Structure"
+     ],
+     "numbers": [
+      "$1.94 billion",
+      "$2.35 billion",
+      "$4.5 billion",
+      "$6.0 billion"
+     ],
+     "companies": [
+      "Kestrel Biotherapeutics International GmbH",
+      "Includes Kestrel Biotherapeutics, Inc.",
+      "Cascadia Oncology Corp."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23039,
+    "file_name": "regulatory-review-and-antitrust-process-board-update-july-2023.pptx",
+    "date": "2023",
+    "distinct_terms": [
+     "specification",
+     "corvantis",
+     "contracting",
+     "workstream",
+     "antitrust",
+     "side",
+     "merger",
+     "samr"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "SAMR filing pending; clearance expected Q4 2023",
+      "Corvantis: acquirer and acquiring person for HSR purposes",
+      "Kestrel transaction counsel: Marchetti & Vandenburg LLP",
+      "Specification 6 — Corvantis Product Overlaps and Pipeline Interactions"
+     ],
+     "numbers": [
+      "$228.00",
+      "$41.8 billion",
+      "$42.6 billion",
+      "5.27%"
+     ],
+     "companies": [
+      "Corvantis Ridgeline Sub Inc.",
+      "Guggenmeier Partners LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 91,
+   "percent": 19
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$42.6 billion",
+    "context": "Implied enterprise value: approximately $42.6 billion",
+    "link": {
+     "doc_id": 23039,
+     "preview": "http://localhost:8765/view/23039?q=%2242.6+billion%22",
+     "line": 36
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$41.8 billion",
+    "context": "Implied equity value: approximately $41.8 billion",
+    "link": {
+     "doc_id": 23039,
+     "preview": "http://localhost:8765/view/23039?q=%2241.8+billion%22",
+     "line": 35
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$28.0 billion",
+    "context": "Committed bridge facility: $28.0 billion senior unsecured bridge facility",
+    "link": {
+     "doc_id": 23039,
+     "preview": "http://localhost:8765/view/23039?q=%2228.0+billion%22",
+     "line": 268
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6.0 billion",
+    "context": "Uroventix peak-sales expectation: $4.5 billion to $6.0 billion",
+    "link": {
+     "doc_id": 23012,
+     "preview": "http://localhost:8765/view/23012?q=%226.0+billion%22",
+     "line": 26
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6.0 billion",
+    "context": "Uroventix: peak-sales expectation of $4.5 billion to $6.0 billion",
+    "link": {
+     "doc_id": 23012,
+     "preview": "http://localhost:8765/view/23012?q=%226.0+billion%22",
+     "line": 50
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6.0 billion",
+    "context": "Peak-sales expectation: $4.5 billion to $6.0 billion",
+    "link": {
+     "doc_id": 23012,
+     "preview": "http://localhost:8765/view/23012?q=%226.0+billion%22",
+     "line": 59
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6.0 billion",
+    "context": "Uroventix peak-sales range: $4.5 billion to $6.0 billion",
+    "link": {
+     "doc_id": 23012,
+     "preview": "http://localhost:8765/view/23012?q=%226.0+billion%22",
+     "line": 184
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6.0 billion",
+    "context": "Uroventix peak sales: $4.5 billion to $6.0 billion",
+    "link": {
+     "doc_id": 23012,
+     "preview": "http://localhost:8765/view/23012?q=%226.0+billion%22",
+     "line": 248
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.5 billion",
+    "context": "Uroventix peak-sales expectation: $4.5 billion to $6.0 billion",
+    "link": {
+     "doc_id": 23012,
+     "preview": "http://localhost:8765/view/23012?q=%224.5+billion%22",
+     "line": 26
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.5 billion",
+    "context": "Uroventix: peak-sales expectation of $4.5 billion to $6.0 billion",
+    "link": {
+     "doc_id": 23012,
+     "preview": "http://localhost:8765/view/23012?q=%224.5+billion%22",
+     "line": 50
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.5 billion",
+    "context": "Peak-sales expectation: $4.5 billion to $6.0 billion",
+    "link": {
+     "doc_id": 23012,
+     "preview": "http://localhost:8765/view/23012?q=%224.5+billion%22",
+     "line": 59
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.5 billion",
+    "context": "Uroventix peak-sales range: $4.5 billion to $6.0 billion",
+    "link": {
+     "doc_id": 23012,
+     "preview": "http://localhost:8765/view/23012?q=%224.5+billion%22",
+     "line": 184
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "22.0%",
+    "occurrences": 7
+   },
+   {
+    "text": "27.5%",
+    "occurrences": 7
+   },
+   {
+    "text": "67%",
+    "occurrences": 1
+   },
+   {
+    "text": "1.375%",
+    "occurrences": 1
+   },
+   {
+    "text": "97%",
+    "occurrences": 1
+   },
+   {
+    "text": "3.1%",
+    "occurrences": 1
+   },
+   {
+    "text": "5.27%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$228",
+   "$42.6B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 23012,
+   "file_name": "board-approved-management-case-and-long-range-forecast-december-2022.pptx",
+   "type": "pptx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.2 Board Process Fairness Opinions and Stockholder Approval/board-approved-management-case-and-long-range-forecast-december-2022.pptx",
+   "preview": "http://localhost:8765/view/23012"
+  },
+  {
+   "doc_id": 23039,
+   "file_name": "regulatory-review-and-antitrust-process-board-update-july-2023.pptx",
+   "type": "pptx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.2 Board Process Fairness Opinions and Stockholder Approval/regulatory-review-and-antitrust-process-board-update-july-2023.pptx",
+   "preview": "http://localhost:8765/view/23039"
+  }
+ ],
+ "search_text": "board pharma-pipeline-acquisition 1.0 Transaction/1.2 Board Process Fairness Opinions and Stockholder Approval 2 documents (2 pptx) in “1.0 Transaction/1.2 Board Process Fairness Opinions and Stockholder Approval” share the phrase “board”. They run from 2022 to 2023. Companies named in many of them: Kestrel Biotherapeutics, Inc. Wording they share: “REMS-encumbered products: Lymvedan and Uroventix” They contain 91 dollar amounts, from $228 to $42.6B, and 19 percentages. They differ in their subject matter: for example board-approved-management-case-and-long-range-forecast-decem stands out for revenue, hokusan, recovery, peak. title page review approved management case long forecast effective date Kestrel Biotherapeutics, Inc."
+}

@@ -1,0 +1,25 @@
+{
+  "name": "search_sheets",
+  "description": "BM25 search across .xlsx workbooks in a data room. Weights sheet names (x10), column headers (x5), and 'Header: Value' rows (x1), returning Top-K matching sheets and their top matching rows.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "description": "BM25 search keywords (e.g. 'EBITDA add-backs asbestos' or 'Department of Energy ceiling')."
+      },
+      "k": {
+        "type": "integer",
+        "description": "Maximum number of matching sheets to return (default 8).",
+        "default": 8,
+        "minimum": 1,
+        "maximum": 50
+      },
+      "root": {
+        "type": "string",
+        "description": "Optional directory or single .xlsx file path to search. Defaults to the dealroom tasks directory."
+      }
+    },
+    "required": ["query"]
+  }
+}

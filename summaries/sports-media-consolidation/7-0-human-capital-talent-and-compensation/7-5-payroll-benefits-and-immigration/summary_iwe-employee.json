@@ -1,0 +1,472 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/7-0-human-capital-talent-and-compensation-7-5-payroll-benefits-and-immigration/iwe-employee",
+ "deal": "sports-media-consolidation",
+ "folder": "7.0 Human Capital Talent and Compensation/7.5 Payroll Benefits and Immigration",
+ "cluster_phrase": "iwe employee",
+ "cluster_slug": "iwe-employee",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “7.0 Human Capital Talent and Compensation/7.5 Payroll Benefits and Immigration” share the phrase “iwe employee”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example iwe-employee-census-by-work-state-compensation-band-and-hr-f stands out for band, piia, studios, stud.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "document",
+   "field",
+   "name",
+   "text",
+   "value",
+   "date",
+   "workbook",
+   "title",
+   "census",
+   "work"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "work_state",
+    "workbooks": 2
+   },
+   {
+    "name": "legal_employer",
+    "workbooks": 2
+   },
+   {
+    "name": "field_name",
+    "workbooks": 2
+   },
+   {
+    "name": "employee_identifier",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 11883,
+   "largest": 26673
+  },
+  "per_document": [
+   {
+    "doc_id": 36981,
+    "file_name": "iwe-employee-census-by-work-state-compensation-band-and-hr-form-code-2.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "band",
+     "piia",
+     "studios",
+     "stud",
+     "salary",
+     "restrictive",
+     "base",
+     "annual"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Ironclad Studios, LLC",
+      "Ironclad Productions, LLC"
+     ],
+     "sheets": [
+      "Document_Control",
+      "Employee_Census",
+      "State_Form_Totals",
+      "Compensation_Bands"
+     ]
+    }
+   },
+   {
+    "doc_id": 36982,
+    "file_name": "iwe-employee-headcount-by-primary-site-integration-planning-extract-20.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "biweekly",
+     "center",
+     "performance",
+     "titan",
+     "stamford",
+     "point",
+     "wages",
+     "road"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Performance Center Kentucky, LLC"
+     ],
+     "sheets": [
+      "Document Info",
+      "Active Employee Census",
+      "Site Headcount Summary",
+      "W-2 Wage Report YTD"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 36981,
+    "file_name": "iwe-employee-census-by-work-state-compensation-band-and-hr-form-code-2.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Document_Control",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "field_name",
+       "field_value"
+      ],
+      "link": {
+       "doc_id": 36981,
+       "preview": "http://localhost:8765/view/36981",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36981&idx=0"
+      }
+     },
+     {
+      "name": "Employee_Census",
+      "rows": 50,
+      "columns": 10,
+      "headers": [
+       "employee_identifier",
+       "legal_employer",
+       "active_status",
+       "employment_type",
+       "work_state",
+       "annual_base_salary",
+       "compensation_band",
+       "restrictive_covenant_form"
+      ],
+      "link": {
+       "doc_id": 36981,
+       "preview": "http://localhost:8765/view/36981",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36981&idx=1"
+      }
+     },
+     {
+      "name": "State_Form_Totals",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "work_state",
+       "legal_employer_scope",
+       "active_status",
+       "employment_type",
+       "employee_count",
+       "restrictive_covenant_form",
+       "form_count",
+       "salary_lt_112500_usd_count"
+      ],
+      "link": {
+       "doc_id": 36981,
+       "preview": "http://localhost:8765/view/36981",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36981&idx=2"
+      }
+     },
+     {
+      "name": "Compensation_Bands",
+      "rows": 6,
+      "columns": 4,
+      "headers": [
+       "compensation_band",
+       "lower_bound_usd",
+       "upper_bound_usd",
+       "sort_order"
+      ],
+      "link": {
+       "doc_id": 36981,
+       "preview": "http://localhost:8765/view/36981",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36981&idx=3"
+      }
+     },
+     {
+      "name": "HR_Form_Code_Crosswalk",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "restrictive_covenant_form",
+       "form_version_name",
+       "agreement_title",
+       "form_effective_date",
+       "company_party",
+       "operating_affiliate_coverage",
+       "source_repository_folder",
+       "source_format"
+      ],
+      "link": {
+       "doc_id": 36981,
+       "preview": "http://localhost:8765/view/36981",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36981&idx=4"
+      }
+     },
+     {
+      "name": "Wage_Aggregates",
+      "rows": 15,
+      "columns": 9,
+      "headers": [
+       "legal_employer",
+       "work_state",
+       "compensation_band",
+       "restrictive_covenant_form",
+       "employee_count",
+       "annual_base_salary_sum_usd",
+       "annual_base_salary_min_usd",
+       "annual_base_salary_max_usd"
+      ],
+      "link": {
+       "doc_id": 36981,
+       "preview": "http://localhost:8765/view/36981",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36981&idx=5"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 36982,
+    "file_name": "iwe-employee-headcount-by-primary-site-integration-planning-extract-20.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Document Info",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 36982,
+       "preview": "http://localhost:8765/view/36982",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36982&idx=0"
+      }
+     },
+     {
+      "name": "Active Employee Census",
+      "rows": 16,
+      "columns": 22,
+      "headers": [
+       "employee_identifier",
+       "as_of_date",
+       "primary_site",
+       "site_address",
+       "legal_employer",
+       "employment_status",
+       "headcount_inclusion_flag",
+       "employee_class"
+      ],
+      "link": {
+       "doc_id": 36982,
+       "preview": "http://localhost:8765/view/36982",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36982&idx=1"
+      }
+     },
+     {
+      "name": "Site Headcount Summary",
+      "rows": 3,
+      "columns": 10,
+      "headers": [
+       "as_of_date",
+       "primary_site",
+       "site_address",
+       "legal_employer",
+       "employment_status_included",
+       "active_employee_headcount",
+       "included_headcount",
+       "included_fte"
+      ],
+      "link": {
+       "doc_id": 36982,
+       "preview": "http://localhost:8765/view/36982",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36982&idx=2"
+      }
+     },
+     {
+      "name": "W-2 Wage Report YTD",
+      "rows": 16,
+      "columns": 27,
+      "headers": [
+       "employee_identifier",
+       "as_of_date",
+       "primary_site",
+       "legal_employer",
+       "employment_status",
+       "headcount_inclusion_flag",
+       "w2_wage_report_inclusion_flag",
+       "pay_group"
+      ],
+      "link": {
+       "doc_id": 36982,
+       "preview": "http://localhost:8765/view/36982",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36982&idx=3"
+      }
+     },
+     {
+      "name": "Payroll Location Taxes",
+      "rows": 3,
+      "columns": 15,
+      "headers": [
+       "as_of_date",
+       "primary_site",
+       "payroll_location_code",
+       "legal_employer",
+       "work_state",
+       "active_headcount",
+       "gross_wages_ytd",
+       "federal_taxable_wages_ytd"
+      ],
+      "link": {
+       "doc_id": 36982,
+       "preview": "http://localhost:8765/view/36982",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36982&idx=4"
+      }
+     },
+     {
+      "name": "Job Family Summary",
+      "rows": 16,
+      "columns": 11,
+      "headers": [
+       "as_of_date",
+       "primary_site",
+       "legal_employer",
+       "job_family",
+       "department",
+       "active_headcount",
+       "included_fte",
+       "gross_wages_ytd"
+      ],
+      "link": {
+       "doc_id": 36982,
+       "preview": "http://localhost:8765/view/36982",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36982&idx=5"
+      }
+     },
+     {
+      "name": "Project Code Summary",
+      "rows": 16,
+      "columns": 10,
+      "headers": [
+       "as_of_date",
+       "project_code",
+       "primary_site",
+       "legal_employer",
+       "active_headcount",
+       "included_fte",
+       "gross_wages_ytd",
+       "federal_taxable_wages_ytd"
+      ],
+      "link": {
+       "doc_id": 36982,
+       "preview": "http://localhost:8765/view/36982",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36982&idx=6"
+      }
+     },
+     {
+      "name": "1099-NEC Register",
+      "rows": 1,
+      "columns": 11,
+      "headers": [
+       "recipient_identifier",
+       "as_of_date",
+       "primary_site",
+       "legal_employer_or_payer",
+       "worker_type",
+       "employment_status",
+       "headcount_inclusion_flag",
+       "1099_nec_report_inclusion_flag"
+      ],
+      "link": {
+       "doc_id": 36982,
+       "preview": "http://localhost:8765/view/36982",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36982&idx=7"
+      }
+     },
+     {
+      "name": "Field Definitions",
+      "rows": 48,
+      "columns": 5,
+      "headers": [
+       "field_name",
+       "data_type",
+       "definition",
+       "allowed_values_or_format",
+       "sheet_usage"
+      ],
+      "link": {
+       "doc_id": 36982,
+       "preview": "http://localhost:8765/view/36982",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36982&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 36981,
+   "file_name": "iwe-employee-census-by-work-state-compensation-band-and-hr-form-code-2.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/7.0 Human Capital Talent and Compensation/7.5 Payroll Benefits and Immigration/iwe-employee-census-by-work-state-compensation-band-and-hr-form-code-2.xlsx",
+   "preview": "http://localhost:8765/view/36981"
+  },
+  {
+   "doc_id": 36982,
+   "file_name": "iwe-employee-headcount-by-primary-site-integration-planning-extract-20.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/7.0 Human Capital Talent and Compensation/7.5 Payroll Benefits and Immigration/iwe-employee-headcount-by-primary-site-integration-planning-extract-20.xlsx",
+   "preview": "http://localhost:8765/view/36982"
+  }
+ ],
+ "search_text": "iwe employee sports-media-consolidation 7.0 Human Capital Talent and Compensation/7.5 Payroll Benefits and Immigration 2 documents (2 xlsx) in “7.0 Human Capital Talent and Compensation/7.5 Payroll Benefits and Immigration” share the phrase “iwe employee”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example iwe-employee-census-by-work-state-compensation-band-and-hr-f stands out for band, piia, studios, stud. document field name text value date workbook title census work Ironclad Wrestling Enterprises, Inc."
+}

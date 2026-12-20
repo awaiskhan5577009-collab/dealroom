@@ -1,0 +1,799 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/11-0-regulatory-approvals-government-contracts-and-trade-11-3-cfius-fedramp-and/control",
+ "deal": "enterprise-software-diversification",
+ "folder": "11.0 Regulatory Approvals Government Contracts and Trade/11.3 CFIUS FedRAMP and DoD IL-5",
+ "cluster_phrase": "control",
+ "cluster_slug": "control",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 xlsx) in “11.0 Regulatory Approvals Government Contracts and Trade/11.3 CFIUS FedRAMP and DoD IL-5” share the phrase “control”. Companies named in many of them: Novavault Systems, Inc., Novavault Federal Systems, Inc., AtlasCloud Web Services, Inc. 37 tables in 1 document. 1 workbooks with 644 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example access-control-and-identification-authentication-implementat stands out for user, records, logs, revocation.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "access",
+   "identification",
+   "authentication",
+   "implementation",
+   "summary",
+   "vnexus",
+   "atlascloud",
+   "govcloud",
+   "system",
+   "name"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Novavault Federal Systems, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "AtlasCloud Web Services, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 98286,
+   "largest": 168287
+  },
+  "per_document": [
+   {
+    "doc_id": 7109,
+    "file_name": "access-control-and-identification-authentication-implementation-summar.docx",
+    "date": null,
+    "distinct_terms": [
+     "user",
+     "records",
+     "logs",
+     "revocation",
+     "required",
+     "emergency",
+     "reviewed",
+     "supports"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: March 31, 2023",
+      "Authorization Program: FedRAMP Joint Authorization Board",
+      "Related SSP",
+      "Primary SSP sections summarized"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 7129,
+    "file_name": "federal-authorization-boundary-and-control-inventory-may-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "disa",
+     "vantage",
+     "mode",
+     "text",
+     "plane",
+     "core",
+     "provisional",
+     "letter"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover_Index",
+      "FedRAMP_FR2200418_Boundary",
+      "DoD_IL5_DISA_PA_2022_0187_Bound",
+      "Shared_Controls"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 1
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 37,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 7109,
+    "file_name": "access-control-and-identification-authentication-implementation-summar.docx",
+    "table_index": 15,
+    "rows": 23,
+    "columns": 7,
+    "header": [
+     "Control ID",
+     "Control name",
+     "Implementation summary",
+     "Responsible party",
+     "Primary evidence",
+     "SSP cross-reference",
+     "Related section"
+    ],
+    "first_rows": [
+     [
+      "AC-1",
+      "Policy and Procedures",
+      "Access control policy and procedures define accoun",
+      "Novavault Federal Systems, Inc.",
+      "SSP Attachment C-01",
+      "SSP Section 7.2 Access Control Family",
+      "9.2"
+     ],
+     [
+      "AC-2",
+      "Account Management",
+      "Account lifecycle workflow covers creation, modifi",
+      "Novavault Federal Systems, Inc.",
+      "D-06; D-07; access request records",
+      "SSP Section 7.2 Access Control Family",
+      "9.3"
+     ]
+    ],
+    "introduced_by": "9.17 AC Control Cross-Reference Table",
+    "summary": "23 rows x 7 columns: Control ID, Control name, Implementation summary, Responsible party, Primary evidence, SSP cross-reference",
+    "link": {
+     "doc_id": 7109,
+     "preview": "http://localhost:8765/view/7109?q=%22Control+ID%22"
+    }
+   },
+   {
+    "doc_id": 7109,
+    "file_name": "access-control-and-identification-authentication-implementation-summar.docx",
+    "table_index": 34,
+    "rows": 21,
+    "columns": 7,
+    "header": [
+     "Control ID",
+     "Control name",
+     "Summary implementation",
+     "Evidence reference",
+     "Responsible party",
+     "SSP cross-reference",
+     "Summary section reference"
+    ],
+    "first_rows": [
+     [
+      "AC-1",
+      "Access Control Policy and Procedures",
+      "Policies and procedures govern access control life",
+      "SSP Attachment C-01",
+      "Novavault Federal Systems, Inc.",
+      "SSP Section 7.2 Access Control Family",
+      "9.2"
+     ],
+     [
+      "AC-2",
+      "Account Management",
+      "Accounts are provisioned, reviewed, modified, disa",
+      "D-06; D-07",
+      "Novavault Federal Systems, Inc.",
+      "SSP Section 7.2 Access Control Family",
+      "6; 9.3"
+     ]
+    ],
+    "introduced_by": "Appendix F.1 Access Control Cross-Reference",
+    "summary": "21 rows x 7 columns: Control ID, Control name, Summary implementation, Evidence reference, Responsible party, SSP cross-reference",
+    "link": {
+     "doc_id": 7109,
+     "preview": "http://localhost:8765/view/7109?q=%22Control+ID%22"
+    }
+   },
+   {
+    "doc_id": 7109,
+    "file_name": "access-control-and-identification-authentication-implementation-summar.docx",
+    "table_index": 11,
+    "rows": 15,
+    "columns": 9,
+    "header": [
+     "Event",
+     "Event source",
+     "User or service account identifier",
+     "Timestamp",
+     "Source network information where available",
+     "Tenant or environment context",
+     "Result",
+     "Log destination",
+     "Review cadence or alert condition"
+    ],
+    "first_rows": [
+     [
+      "Successful user login",
+      "Identity service; console",
+      "User identifier",
+      "Recorded",
+      "Source IP, device metadata where available",
+      "Tenant or admin environment",
+      "Success",
+      "NVF-LOG-STORE-001"
+     ],
+     [
+      "Failed user login",
+      "Identity service; console",
+      "User identifier or attempted identifier",
+      "Recorded",
+      "Source IP where available",
+      "Tenant or admin environment",
+      "Failure",
+      "NVF-LOG-STORE-001; NVF-LOG-ALERT-001 when threshol"
+     ]
+    ],
+    "introduced_by": "8.2 Authentication Events Logged",
+    "summary": "15 rows x 9 columns: Event, Event source, User or service account identifier, Timestamp, Source network information where available, Tenant or environment context",
+    "link": {
+     "doc_id": 7109,
+     "preview": "http://localhost:8765/view/7109?q=%22Event%22"
+    }
+   },
+   {
+    "doc_id": 7109,
+    "file_name": "access-control-and-identification-authentication-implementation-summar.docx",
+    "table_index": 27,
+    "rows": 10,
+    "columns": 12,
+    "header": [
+     "User population",
+     "Organization",
+     "Access path",
+     "Role category",
+     "Privilege level",
+     "MFA requirement",
+     "Approval requirement",
+     "Review requirement",
+     "Revocation trigger",
+     "Authentication events logged"
+    ],
+    "first_rows": [
+     [
+      "Agency administrator users",
+      "Federal customer tenants",
+      "Web console over HTTPS; TLS APIs; agency federatio",
+      "Tenant administrator",
+      "Tenant administrative",
+      "Agency federation MFA or service-level MFA where c",
+      "Tenant administrator designation and tenant role m",
+      "Tenant review and agency responsibility processes"
+     ],
+     [
+      "Agency security reviewers and auditors",
+      "Federal agencies and sponsors",
+      "Read-only console; package review access",
+      "Security reviewer; auditor",
+      "Read-only/reviewer",
+      "According to federation or package access method",
+      "Agency or sponsor authorization",
+      "Sponsor or tenant review"
+     ]
+    ],
+    "introduced_by": "Appendix C.1 User Population Table",
+    "summary": "10 rows x 12 columns: User population, Organization, Access path, Role category, Privilege level, MFA requirement",
+    "link": {
+     "doc_id": 7109,
+     "preview": "http://localhost:8765/view/7109?q=%22User+population%22"
+    }
+   },
+   {
+    "doc_id": 7109,
+    "file_name": "access-control-and-identification-authentication-implementation-summar.docx",
+    "table_index": 33,
+    "rows": 13,
+    "columns": 9,
+    "header": [
+     "Event",
+     "Source component",
+     "User or account identifier",
+     "Environment",
+     "Timestamp",
+     "Approval reference",
+     "Log destination",
+     "Alert condition",
+     "Evidence reference"
+    ],
+    "first_rows": [
+     [
+      "Privileged role assignment",
+      "NVF-ID-RBAC-001; identity service",
+      "User or service account ID",
+      "FedRAMP production or management environment",
+      "Recorded",
+      "Privileged access request",
+      "NVF-LOG-STORE-001",
+      "Assignment without approval record"
+     ],
+     [
+      "Privileged role removal",
+      "NVF-ID-RBAC-001; identity service",
+      "User or service account ID",
+      "FedRAMP environment",
+      "Recorded",
+      "Revocation or review record",
+      "NVF-LOG-STORE-001",
+      "Removal of critical role outside workflow"
+     ]
+    ],
+    "introduced_by": "Appendix E.2 Privileged Event Logging Matrix",
+    "summary": "13 rows x 9 columns: Event, Source component, User or account identifier, Environment, Timestamp, Approval reference",
+    "link": {
+     "doc_id": 7109,
+     "preview": "http://localhost:8765/view/7109?q=%22Event%22"
+    }
+   },
+   {
+    "doc_id": 7109,
+    "file_name": "access-control-and-identification-authentication-implementation-summar.docx",
+    "table_index": 14,
+    "rows": 16,
+    "columns": 7,
+    "header": [
+     "Control ID",
+     "Control name",
+     "Implementation summary",
+     "Responsible party",
+     "Primary evidence",
+     "SSP cross-reference",
+     "Related section in this summary"
+    ],
+    "first_rows": [
+     [
+      "AC-1",
+      "Access Control Policy and Procedures",
+      "Access control policy and procedures govern accoun",
+      "Novavault Federal Systems, Inc.",
+      "SSP Attachment C-01; rules of behavior records",
+      "SSP Section 7.2 Access Control Family",
+      "Section 9.2"
+     ],
+     [
+      "AC-2",
+      "Account Management",
+      "Unique user and service accounts are provisioned, ",
+      "Novavault Federal Systems, Inc.",
+      "Access request records; account review evidence; p",
+      "SSP Section 7.2 Access Control Family",
+      "Section 9.3"
+     ]
+    ],
+    "introduced_by": "This section summarizes AC controls implemented for FR2200418 and cross-references the SSP control implementation statements in SSP Section ",
+    "summary": "16 rows x 7 columns: Control ID, Control name, Implementation summary, Responsible party, Primary evidence, SSP cross-reference",
+    "link": {
+     "doc_id": 7109,
+     "preview": "http://localhost:8765/view/7109?q=%22Control+ID%22"
+    }
+   },
+   {
+    "doc_id": 7109,
+    "file_name": "access-control-and-identification-authentication-implementation-summar.docx",
+    "table_index": 17,
+    "rows": 16,
+    "columns": 7,
+    "header": [
+     "Control ID",
+     "Control name",
+     "Implementation summary",
+     "Responsible party",
+     "Primary evidence",
+     "SSP cross-reference",
+     "Related section"
+    ],
+    "first_rows": [
+     [
+      "IA-1",
+      "Policy and Procedures",
+      "IA standard governs unique IDs, MFA, federation, c",
+      "Novavault Federal Systems, Inc.",
+      "SSP Attachment C-02",
+      "SSP Section 7.8 Identification and Authentication ",
+      "10.2"
+     ],
+     [
+      "IA-2",
+      "Identification and Authentication for Organization",
+      "Organizational users authenticate uniquely; MFA is",
+      "Novavault Federal Systems, Inc.",
+      "Identity configuration; MFA configuration",
+      "SSP Section 7.8 Identification and Authentication ",
+      "10.3"
+     ]
+    ],
+    "introduced_by": "10.12 IA Control Cross-Reference Table",
+    "summary": "16 rows x 7 columns: Control ID, Control name, Implementation summary, Responsible party, Primary evidence, SSP cross-reference",
+    "link": {
+     "doc_id": 7109,
+     "preview": "http://localhost:8765/view/7109?q=%22Control+ID%22"
+    }
+   },
+   {
+    "doc_id": 7109,
+    "file_name": "access-control-and-identification-authentication-implementation-summar.docx",
+    "table_index": 13,
+    "rows": 18,
+    "columns": 6,
+    "header": [
+     "Privileged event",
+     "Event source",
+     "User or account identifier",
+     "Context",
+     "Log destination",
+     "Review or alert treatment"
+    ],
+    "first_rows": [
+     [
+      "Privileged access request submitted",
+      "NVF-ID-PAM-001; workflow system",
+      "Requesting user",
+      "Role, scope, purpose",
+      "NVF-LOG-STORE-001",
+      "Reviewed during approval and evidence collection"
+     ],
+     [
+      "Privileged access approved",
+      "NVF-ID-PAM-001",
+      "Approver and user",
+      "Approval decision",
+      "NVF-LOG-STORE-001",
+      "Evidence for provisioning"
+     ]
+    ],
+    "introduced_by": "8.4 Privileged Access Events Logged",
+    "summary": "18 rows x 6 columns: Privileged event, Event source, User or account identifier, Context, Log destination, Review or alert treatment",
+    "link": {
+     "doc_id": 7109,
+     "preview": "http://localhost:8765/view/7109?q=%22Privileged+event%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": [
+   {
+    "caption": "Figure 1: Account Lifecycle Workflow",
+    "file_name": "access-control-and-identification-authentication-implementation-summar.docx",
+    "link": {
+     "doc_id": 7109,
+     "preview": "http://localhost:8765/view/7109?q=%22Figure+1+Account+Lifecycle+Workflow%22",
+     "line": 696
+    }
+   },
+   {
+    "caption": "Figure 3: Authentication and Privileged Access Log Flow",
+    "file_name": "access-control-and-identification-authentication-implementation-summar.docx",
+    "link": {
+     "doc_id": 7109,
+     "preview": "http://localhost:8765/view/7109?q=%22Figure+3+Authentication+and+Privileged%22",
+     "line": 803
+    }
+   },
+   {
+    "caption": "Figure 4: AC and IA Continuous Monitoring Maintenance Cycle",
+    "file_name": "access-control-and-identification-authentication-implementation-summar.docx",
+    "link": {
+     "doc_id": 7109,
+     "preview": "http://localhost:8765/view/7109?q=%22Figure+4+AC+and+IA+Continuous+Monitorin%22",
+     "line": 2061
+    }
+   }
+  ]
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 644,
+  "formula_status": {
+   "computed": 437,
+   "unsupported": 207
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 7171,
+    "refs": 31,
+    "link": {
+     "doc_id": 7171,
+     "preview": "http://localhost:8765/view/7171"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 7129,
+    "file_name": "federal-authorization-boundary-and-control-inventory-may-2023.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover_Index",
+      "rows": 29,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Related Sheet",
+       "Source / Cross-Reference"
+      ],
+      "link": {
+       "doc_id": 7129,
+       "preview": "http://localhost:8765/view/7129",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7129&idx=0"
+      }
+     },
+     {
+      "name": "FedRAMP_FR2200418_Boundary",
+      "rows": 29,
+      "columns": 17,
+      "headers": [
+       "Component Name",
+       "Component Type",
+       "FedRAMP Package ID",
+       "Authorized System",
+       "Boundary Status (enum: In boundary / Interface / Shared / Excluded)",
+       "Authorization Source",
+       "Authorization Sponsors",
+       "Control Family"
+      ],
+      "link": {
+       "doc_id": 7129,
+       "preview": "http://localhost:8765/view/7129",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7129&idx=1"
+      }
+     },
+     {
+      "name": "DoD_IL5_DISA_PA_2022_0187_Bound",
+      "rows": 24,
+      "columns": 20,
+      "headers": [
+       "Component Name",
+       "Component Type",
+       "P-ATO ID",
+       "Authorized System",
+       "Deployment Mode",
+       "Authorization Level",
+       "Boundary Status (enum: In boundary / Shared / Excluded)",
+       "Authorization Source"
+      ],
+      "link": {
+       "doc_id": 7129,
+       "preview": "http://localhost:8765/view/7129",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7129&idx=2"
+      }
+     },
+     {
+      "name": "Shared_Controls",
+      "rows": 14,
+      "columns": 18,
+      "headers": [
+       "Control Family",
+       "Control Identifier Range",
+       "Component Name",
+       "Boundary Status (enum: Shared / Inherited / Supported / Tenant responsibility)",
+       "Authorization Source",
+       "FedRAMP Package ID",
+       "DoD IL-5 P-ATO ID",
+       "Control Owner"
+      ],
+      "link": {
+       "doc_id": 7129,
+       "preview": "http://localhost:8765/view/7129",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7129&idx=3"
+      }
+     },
+     {
+      "name": "Excluded_Components",
+      "rows": 10,
+      "columns": 12,
+      "headers": [
+       "Component Name",
+       "Boundary Status (enum: Excluded / Outside assessed boundary / Out of boundary)",
+       "Authorization Source",
+       "Package or P-ATO ID",
+       "Authorized System",
+       "Control Family",
+       "Control Owner",
+       "Evidence Location"
+      ],
+      "link": {
+       "doc_id": 7129,
+       "preview": "http://localhost:8765/view/7129",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7129&idx=4"
+      }
+     },
+     {
+      "name": "Evidence_POAM_Refresh",
+      "rows": 24,
+      "columns": 15,
+      "headers": [
+       "Evidence Item ID",
+       "Authorization Source",
+       "Package or P-ATO ID",
+       "Authorized System",
+       "Component Name",
+       "Control Family",
+       "Control Owner",
+       "Evidence Artifact Title"
+      ],
+      "link": {
+       "doc_id": 7129,
+       "preview": "http://localhost:8765/view/7129",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7129&idx=5"
+      }
+     },
+     {
+      "name": "Control_Family_Summary",
+      "rows": 22,
+      "columns": 9,
+      "headers": [
+       "Control Family",
+       "FedRAMP FR2200418 Component-Control Rows",
+       "DoD IL-5 DISA-PA-2022-0187 Component-Control Rows",
+       "Shared Control Rows",
+       "Excluded Component Rows",
+       "Primary Control Owner",
+       "Primary Supporting Party",
+       "Latest Evidence Refresh Date"
+      ],
+      "link": {
+       "doc_id": 7129,
+       "preview": "http://localhost:8765/view/7129",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7129&idx=6"
+      }
+     },
+     {
+      "name": "Inventory_Master",
+      "rows": 74,
+      "columns": 12,
+      "headers": [
+       "Inventory Row ID",
+       "Component Name",
+       "Boundary Status",
+       "Authorization Source",
+       "Package or P-ATO ID",
+       "Authorized System",
+       "Control Family",
+       "Control Owner"
+      ],
+      "link": {
+       "doc_id": 7129,
+       "preview": "http://localhost:8765/view/7129",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7129&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 437,
+     "unsupported": 207
+    },
+    "formulas": [
+     {
+      "sheet": "Inventory_Master",
+      "sheet_index": 7,
+      "cell": "B2",
+      "formula": "=FedRAMP_FR2200418_Boundary!A2",
+      "status": "computed",
+      "result": "Identity service",
+      "link": {
+       "doc_id": 7129,
+       "preview": "http://localhost:8765/view/7129",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7129&idx=7"
+      }
+     },
+     {
+      "sheet": "Inventory_Master",
+      "sheet_index": 7,
+      "cell": "C2",
+      "formula": "=FedRAMP_FR2200418_Boundary!E2",
+      "status": "computed",
+      "result": "In boundary",
+      "link": {
+       "doc_id": 7129,
+       "preview": "http://localhost:8765/view/7129",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7129&idx=7"
+      }
+     },
+     {
+      "sheet": "Inventory_Master",
+      "sheet_index": 7,
+      "cell": "D2",
+      "formula": "=FedRAMP_FR2200418_Boundary!F2",
+      "status": "computed",
+      "result": "FedRAMP High package FR2200418",
+      "link": {
+       "doc_id": 7129,
+       "preview": "http://localhost:8765/view/7129",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7129&idx=7"
+      }
+     },
+     {
+      "sheet": "Inventory_Master",
+      "sheet_index": 7,
+      "cell": "E2",
+      "formula": "=FedRAMP_FR2200418_Boundary!C2",
+      "status": "computed",
+      "result": "FR2200418",
+      "link": {
+       "doc_id": 7129,
+       "preview": "http://localhost:8765/view/7129",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7129&idx=7"
+      }
+     },
+     {
+      "sheet": "Inventory_Master",
+      "sheet_index": 7,
+      "cell": "F2",
+      "formula": "=FedRAMP_FR2200418_Boundary!D2",
+      "status": "computed",
+      "result": "vNexus-on-AtlasCloud GovCloud core control plane",
+      "link": {
+       "doc_id": 7129,
+       "preview": "http://localhost:8765/view/7129",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7129&idx=7"
+      }
+     },
+     {
+      "sheet": "Inventory_Master",
+      "sheet_index": 7,
+      "cell": "G2",
+      "formula": "=FedRAMP_FR2200418_Boundary!H2",
+      "status": "computed",
+      "result": "Access Control",
+      "link": {
+       "doc_id": 7129,
+       "preview": "http://localhost:8765/view/7129",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7129&idx=7"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7109,
+   "file_name": "access-control-and-identification-authentication-implementation-summar.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/11.0 Regulatory Approvals Government Contracts and Trade/11.3 CFIUS FedRAMP and DoD IL-5/access-control-and-identification-authentication-implementation-summar.docx",
+   "preview": "http://localhost:8765/view/7109"
+  },
+  {
+   "doc_id": 7129,
+   "file_name": "federal-authorization-boundary-and-control-inventory-may-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/11.0 Regulatory Approvals Government Contracts and Trade/11.3 CFIUS FedRAMP and DoD IL-5/federal-authorization-boundary-and-control-inventory-may-2023.xlsx",
+   "preview": "http://localhost:8765/view/7129"
+  }
+ ],
+ "search_text": "control enterprise-software-diversification 11.0 Regulatory Approvals Government Contracts and Trade/11.3 CFIUS FedRAMP and DoD IL-5 2 documents (1 docx, 1 xlsx) in “11.0 Regulatory Approvals Government Contracts and Trade/11.3 CFIUS FedRAMP and DoD IL-5” share the phrase “control”. Companies named in many of them: Novavault Systems, Inc., Novavault Federal Systems, Inc., AtlasCloud Web Services, Inc. 37 tables in 1 document. 1 workbooks with 644 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example access-control-and-identification-authentication-implementat stands out for user, records, logs, revocation. access identification authentication implementation summary vnexus atlascloud govcloud system name Novavault Systems, Inc. Novavault Federal Systems, Inc. AtlasCloud Web Services, Inc."
+}

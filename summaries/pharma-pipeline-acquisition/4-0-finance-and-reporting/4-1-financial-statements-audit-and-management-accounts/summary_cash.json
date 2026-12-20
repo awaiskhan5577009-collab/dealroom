@@ -1,0 +1,606 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-1-financial-statements-audit-and-management-accounts/cash",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts",
+ "cluster_phrase": "cash",
+ "cluster_slug": "cash",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “cash”. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example equity-award-cash-out-and-change-in-control-compensation-ext stands out for plan, equity, annual, incentive.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "currency",
+   "source",
+   "reference"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source / Reference",
+    "workbooks": 2
+   },
+   {
+    "name": "Line Item",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 44312,
+   "largest": 81181
+  },
+  "per_document": [
+   {
+    "doc_id": 24983,
+    "file_name": "equity-award-cash-out-and-change-in-control-compensation-extract.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "plan",
+     "equity",
+     "annual",
+     "incentive",
+     "grant",
+     "compensation",
+     "award",
+     "awards"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Control",
+      "CIC Cash-Out Summary",
+      "March 3 2023 Annual RSUs",
+      "Cascadia Rollover Awards"
+     ]
+    }
+   },
+   {
+    "doc_id": 25029,
+    "file_name": "signing-cash-and-restricted-cash-extract.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "account",
+     "restricted",
+     "detail",
+     "bank",
+     "presentation",
+     "liquidity",
+     "collateral",
+     "statutory"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cascadia Oncology Corp.",
+      "Kestrel Biotherapeutics International GmbH",
+      "Kestrel Biotherapeutics K.K."
+     ],
+     "sheets": [
+      "Cover",
+      "Extract Summary",
+      "Account Detail Extract",
+      "Restricted Balances Extract"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 24903,
+    "refs": 38,
+    "link": {
+     "doc_id": 24903,
+     "preview": "http://localhost:8765/view/24903"
+    }
+   },
+   {
+    "doc_id": 24539,
+    "refs": 21,
+    "link": {
+     "doc_id": 24539,
+     "preview": "http://localhost:8765/view/24539"
+    }
+   },
+   {
+    "doc_id": 24875,
+    "refs": 7,
+    "link": {
+     "doc_id": 24875,
+     "preview": "http://localhost:8765/view/24875"
+    }
+   },
+   {
+    "doc_id": 22985,
+    "refs": 4,
+    "link": {
+     "doc_id": 22985,
+     "preview": "http://localhost:8765/view/22985"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 24983,
+    "file_name": "equity-award-cash-out-and-change-in-control-compensation-extract.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 43,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Reference",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 24983,
+       "preview": "http://localhost:8765/view/24983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24983&idx=0"
+      }
+     },
+     {
+      "name": "CIC Cash-Out Summary",
+      "rows": 38,
+      "columns": 9,
+      "headers": [
+       "Line Item",
+       "Population / Caption",
+       "Measurement Date",
+       "Shares / Units",
+       "Per-Share Amount or Rate",
+       "Formula",
+       "Calculated Value",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 24983,
+       "preview": "http://localhost:8765/view/24983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24983&idx=1"
+      }
+     },
+     {
+      "name": "March 3 2023 Annual RSUs",
+      "rows": 69,
+      "columns": 15,
+      "headers": [
+       "Record Type",
+       "Approval Body",
+       "Approval Date",
+       "Grant ID / Batch",
+       "Plan",
+       "Award Type",
+       "Grant Date",
+       "Shares / Units"
+      ],
+      "link": {
+       "doc_id": 24983,
+       "preview": "http://localhost:8765/view/24983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24983&idx=2"
+      }
+     },
+     {
+      "name": "Cascadia Rollover Awards",
+      "rows": 9,
+      "columns": 19,
+      "headers": [
+       "Section",
+       "Holder Name",
+       "Employee ID",
+       "Job Level",
+       "Grant ID",
+       "Plan / Arrangement",
+       "Award Type",
+       "Award Source"
+      ],
+      "link": {
+       "doc_id": 24983,
+       "preview": "http://localhost:8765/view/24983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24983&idx=3"
+      }
+     },
+     {
+      "name": "2014 Plan Legacy Awards",
+      "rows": 13,
+      "columns": 20,
+      "headers": [
+       "Section",
+       "Holder Name",
+       "Employee ID",
+       "Job Level",
+       "Grant ID",
+       "Plan",
+       "Award Type",
+       "Award Source"
+      ],
+      "link": {
+       "doc_id": 24983,
+       "preview": "http://localhost:8765/view/24983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24983&idx=4"
+      }
+     },
+     {
+      "name": "PSU Relative TSR Cash-Out",
+      "rows": 28,
+      "columns": 12,
+      "headers": [
+       "PSU Cycle / Population",
+       "Grant ID / Row Type",
+       "Award Agreement Term or Calculation Input",
+       "Target Shares",
+       "Change in Control Price",
+       "Kestrel Cumulative TSR",
+       "Relative TSR Percentile",
+       "Payout Percentage"
+      ],
+      "link": {
+       "doc_id": 24983,
+       "preview": "http://localhost:8765/view/24983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24983&idx=5"
+      }
+     },
+     {
+      "name": "2021-2023 PSU Certification",
+      "rows": 19,
+      "columns": 14,
+      "headers": [
+       "Line Item",
+       "PSU Cycle / Population",
+       "Certification Date",
+       "Target PSUs",
+       "Payout Percentage",
+       "Uroventix Revenue Achievement",
+       "Herantib Revenue Achievement",
+       "Pipeline Milestone Achievement"
+      ],
+      "link": {
+       "doc_id": 24983,
+       "preview": "http://localhost:8765/view/24983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24983&idx=6"
+      }
+     },
+     {
+      "name": "Schedule 4.2(d) PSU Tie-Out",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Source",
+       "Schedule / Section",
+       "Line Item",
+       "Reported Shares",
+       "Reported Factor",
+       "Footnote / Text",
+       "Related Extract Sheet",
+       "Related Amount / Count"
+      ],
+      "link": {
+       "doc_id": 24983,
+       "preview": "http://localhost:8765/view/24983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24983&idx=7"
+      }
+     },
+     {
+      "name": "Reconciliation Totals",
+      "rows": 34,
+      "columns": 8,
+      "headers": [
+       "Reconciliation Item",
+       "Source Sheet",
+       "Population / Filter",
+       "Input 1",
+       "Input 2",
+       "Formula",
+       "Result",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 24983,
+       "preview": "http://localhost:8765/view/24983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24983&idx=8"
+      }
+     },
+     {
+      "name": "Source Index",
+      "rows": 19,
+      "columns": 6,
+      "headers": [
+       "Source ID",
+       "Source Document / Record",
+       "Source Date",
+       "Section / Caption / Schedule",
+       "Extract Sheet(s)",
+       "Key Data Point(s)"
+      ],
+      "link": {
+       "doc_id": 24983,
+       "preview": "http://localhost:8765/view/24983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24983&idx=9"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 87,
+      "columns": 7,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Required (yes/no)",
+       "Allowed Values / Format",
+       "Primary Sheet(s)",
+       "Validation Rule",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 24983,
+       "preview": "http://localhost:8765/view/24983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24983&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25029,
+    "file_name": "signing-cash-and-restricted-cash-extract.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 27,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference / Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 25029,
+       "preview": "http://localhost:8765/view/25029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25029&idx=0"
+      }
+     },
+     {
+      "name": "Extract Summary",
+      "rows": 19,
+      "columns": 13,
+      "headers": [
+       "Balance Date",
+       "Reporting Company",
+       "Line Item",
+       "Reported Cash and Equivalents USD",
+       "Unrestricted Operating Cash USD",
+       "Restricted Cash USD",
+       "Collateral USD",
+       "Statutory Deposits USD"
+      ],
+      "link": {
+       "doc_id": 25029,
+       "preview": "http://localhost:8765/view/25029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25029&idx=1"
+      }
+     },
+     {
+      "name": "Account Detail Extract",
+      "rows": 41,
+      "columns": 19,
+      "headers": [
+       "Row Type",
+       "Balance Date",
+       "Account Holder",
+       "Bank",
+       "Currency",
+       "Masked Account Number",
+       "Account Purpose",
+       "Book Balance Local"
+      ],
+      "link": {
+       "doc_id": 25029,
+       "preview": "http://localhost:8765/view/25029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25029&idx=2"
+      }
+     },
+     {
+      "name": "Restricted Balances Extract",
+      "rows": 13,
+      "columns": 18,
+      "headers": [
+       "Balance Date",
+       "Account Holder",
+       "Bank",
+       "Currency",
+       "Masked Account Number",
+       "Restriction Category",
+       "Restricted Balance Purpose",
+       "Legal Restriction Source"
+      ],
+      "link": {
+       "doc_id": 25029,
+       "preview": "http://localhost:8765/view/25029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25029&idx=3"
+      }
+     },
+     {
+      "name": "Liquidity Presentation Extract",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Liquidity Presentation Date",
+       "Source Presentation",
+       "Source Slide / Section",
+       "Extract Line",
+       "Amount USD",
+       "Text Extract",
+       "Related Cash Schedule Line",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 25029,
+       "preview": "http://localhost:8765/view/25029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25029&idx=4"
+      }
+     },
+     {
+      "name": "Source Tie-Out",
+      "rows": 17,
+      "columns": 8,
+      "headers": [
+       "Balance Date",
+       "Tie-Out Line",
+       "Extract Amount USD",
+       "Source Document",
+       "Source Sheet / Slide",
+       "Source Amount USD",
+       "Difference USD",
+       "Source Description"
+      ],
+      "link": {
+       "doc_id": 25029,
+       "preview": "http://localhost:8765/view/25029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25029&idx=5"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 25,
+      "columns": 12,
+      "headers": [
+       "Balance Date",
+       "Reconciliation Level",
+       "Account Holder / Category",
+       "GL Account / Caption",
+       "Extract Amount USD",
+       "Account Detail Extract USD",
+       "Bank Statement Support USD",
+       "Source Schedule Amount USD"
+      ],
+      "link": {
+       "doc_id": 25029,
+       "preview": "http://localhost:8765/view/25029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25029&idx=6"
+      }
+     },
+     {
+      "name": "FX Rates",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Balance Date",
+       "Currency",
+       "USD per Local Currency Unit",
+       "Rate Use",
+       "Used By Sheet"
+      ],
+      "link": {
+       "doc_id": 25029,
+       "preview": "http://localhost:8765/view/25029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25029&idx=7"
+      }
+     },
+     {
+      "name": "Lookups",
+      "rows": 61,
+      "columns": 6,
+      "headers": [
+       "Lookup Type",
+       "Code",
+       "Name / Description",
+       "Jurisdiction / Currency / Classification",
+       "Parent / Role / Source",
+       "Active for Extract"
+      ],
+      "link": {
+       "doc_id": 25029,
+       "preview": "http://localhost:8765/view/25029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25029&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 24983,
+   "file_name": "equity-award-cash-out-and-change-in-control-compensation-extract.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/equity-award-cash-out-and-change-in-control-compensation-extract.xlsx",
+   "preview": "http://localhost:8765/view/24983"
+  },
+  {
+   "doc_id": 25029,
+   "file_name": "signing-cash-and-restricted-cash-extract.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/signing-cash-and-restricted-cash-extract.xlsx",
+   "preview": "http://localhost:8765/view/25029"
+  }
+ ],
+ "search_text": "cash pharma-pipeline-acquisition 4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts 2 documents (2 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “cash”. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example equity-award-cash-out-and-change-in-control-compensation-ext stands out for plan, equity, annual, incentive. workbook control field text value date number currency source reference Kestrel Biotherapeutics, Inc."
+}

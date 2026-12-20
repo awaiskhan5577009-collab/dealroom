@@ -1,0 +1,357 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/9-0-employees-labor-benefits-and-compensation-9-2-executive-compensation-retenti/matrix",
+ "deal": "grocery-horizontal-merger",
+ "folder": "9.0 Employees Labor Benefits and Compensation/9.2 Executive Compensation Retention and Benefits",
+ "cluster_phrase": "matrix",
+ "cluster_slug": "matrix",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "pptx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 pptx, 1 xlsx) in “9.0 Employees Labor Benefits and Compensation/9.2 Executive Compensation Retention and Benefits” share the phrase “matrix”. Companies named in many of them: Cottonwood Retail Operations, LLC. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example healthcare-regulatory-filing-ownership-matrix-dea-state-boar stands out for regulatory, readiness, owner, meritline.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "effective",
+   "date",
+   "july",
+   "cottonwood",
+   "scope",
+   "pharmacy",
+   "covered",
+   "retail",
+   "operations",
+   "document"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-07-31",
+   "2024-07-31"
+  ],
+  "size_chars": {
+   "smallest": 7511,
+   "largest": 73057
+  },
+  "per_document": [
+   {
+    "doc_id": 16346,
+    "file_name": "healthcare-regulatory-filing-ownership-matrix-dea-state-boards-and-fns.pptx",
+    "date": null,
+    "distinct_terms": [
+     "regulatory",
+     "readiness",
+     "owner",
+     "meritline",
+     "lane",
+     "snap",
+     "state",
+     "legal"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "RACI Matrix by Regulatory Lane",
+      "Meritline Health & Wellness continuity: Dr. Karen Ho-Bergman",
+      "Meritline continuity counterpart: Dr. Karen Ho-Bergman",
+      "Executive legal governance: Gwendolyn Farr-Iverson"
+     ],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Companies, Inc.",
+      "Cottonwood Specialty Rx, LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 16370,
+    "file_name": "ufcw-remaining-locals-pension-contribution-matrix-2024-07-31.xlsx",
+    "date": "2024-07-31",
+    "distinct_terms": [
+     "ufcw",
+     "remaining",
+     "cluster",
+     "pension",
+     "fund",
+     "union",
+     "international",
+     "workers"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Title",
+      "01_Schedule_Summary",
+      "02_Remaining_Locals_Matrix",
+      "03_Market_Cluster_Rollup"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 1
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 16370,
+    "file_name": "ufcw-remaining-locals-pension-contribution-matrix-2024-07-31.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00_Title",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Placement"
+      ],
+      "link": {
+       "doc_id": 16370,
+       "preview": "http://localhost:8765/view/16370",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16370&idx=0"
+      }
+     },
+     {
+      "name": "01_Schedule_Summary",
+      "rows": 23,
+      "columns": 6,
+      "headers": [
+       "Summary Item",
+       "As-of / Period",
+       "Value",
+       "Unit",
+       "Linked Sheet / Range",
+       "Formula / Source Basis"
+      ],
+      "link": {
+       "doc_id": 16370,
+       "preview": "http://localhost:8765/view/16370",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16370&idx=1"
+      }
+     },
+     {
+      "name": "02_Remaining_Locals_Matrix",
+      "rows": 62,
+      "columns": 17,
+      "headers": [
+       "Market Cluster",
+       "Local Union Code",
+       "Labor Organization Parent",
+       "CBA Family",
+       "Fund",
+       "Contributing Employer",
+       "Covered Employee Count as of 2024-07-31",
+       "FY2023 Pensionable Hours"
+      ],
+      "link": {
+       "doc_id": 16370,
+       "preview": "http://localhost:8765/view/16370",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16370&idx=2"
+      }
+     },
+     {
+      "name": "03_Market_Cluster_Rollup",
+      "rows": 14,
+      "columns": 9,
+      "headers": [
+       "Market Cluster",
+       "Matrix Row Count",
+       "Local Union Code Count",
+       "Covered Employee Count as of 2024-07-31",
+       "FY2023 Pensionable Hours",
+       "Weighted Average Contribution Rate",
+       "FY2023 Employer Pension Contributions",
+       "FY2024 YTD Employer Pension Contributions through 2024-07-31"
+      ],
+      "link": {
+       "doc_id": 16370,
+       "preview": "http://localhost:8765/view/16370",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16370&idx=3"
+      }
+     },
+     {
+      "name": "04_FY2024_Monthly_Remittances",
+      "rows": 93,
+      "columns": 14,
+      "headers": [
+       "Remittance Month End",
+       "Market Cluster",
+       "Local Union Code",
+       "CBA Family",
+       "Fund",
+       "Contributing Employer",
+       "Labor Organization Parent",
+       "Covered Employee Count at Month End"
+      ],
+      "link": {
+       "doc_id": 16370,
+       "preview": "http://localhost:8765/view/16370",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16370&idx=4"
+      }
+     },
+     {
+      "name": "05_Contribution_History",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Fiscal Period",
+       "Period Start Date",
+       "Period End / Through Date",
+       "Covered Population",
+       "Pensionable Hours or Composite-Rate Equivalent Hours",
+       "Employer Pension Contributions",
+       "Composite Employer Pension Contribution Rate",
+       "Contribution at Composite Rate"
+      ],
+      "link": {
+       "doc_id": 16370,
+       "preview": "http://localhost:8765/view/16370",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16370&idx=5"
+      }
+     },
+     {
+      "name": "06_CBA_Rates_Codes",
+      "rows": 49,
+      "columns": 12,
+      "headers": [
+       "Market Cluster",
+       "Local Union Code",
+       "CBA Family",
+       "Contributing Employer",
+       "Labor Organization Parent",
+       "Fund",
+       "Contribution Rate",
+       "Rate Effective Date"
+      ],
+      "link": {
+       "doc_id": 16370,
+       "preview": "http://localhost:8765/view/16370",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16370&idx=6"
+      }
+     },
+     {
+      "name": "07_Scheduled_Exclusions",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Population / Schedule",
+       "Contributing Employer",
+       "Labor Organization Parent",
+       "Local / Representative",
+       "Fund",
+       "Population Boundary",
+       "Covered Active Employees as of 2024-07-31",
+       "FY2023 Pensionable Hours"
+      ],
+      "link": {
+       "doc_id": 16370,
+       "preview": "http://localhost:8765/view/16370",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16370&idx=7"
+      }
+     },
+     {
+      "name": "08_Reconciliation",
+      "rows": 17,
+      "columns": 6,
+      "headers": [
+       "Reconciliation Item",
+       "Schedule Value",
+       "Linked Source Value",
+       "Variance",
+       "Unit",
+       "Formula Basis"
+      ],
+      "link": {
+       "doc_id": 16370,
+       "preview": "http://localhost:8765/view/16370",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16370&idx=8"
+      }
+     },
+     {
+      "name": "09_Data_Dictionary",
+      "rows": 36,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Definition",
+       "Data Type",
+       "Validation / Allowed Values",
+       "Primary Sheet"
+      ],
+      "link": {
+       "doc_id": 16370,
+       "preview": "http://localhost:8765/view/16370",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16370&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 16346,
+   "file_name": "healthcare-regulatory-filing-ownership-matrix-dea-state-boards-and-fns.pptx",
+   "type": "pptx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/9.0 Employees Labor Benefits and Compensation/9.2 Executive Compensation Retention and Benefits/healthcare-regulatory-filing-ownership-matrix-dea-state-boards-and-fns.pptx",
+   "preview": "http://localhost:8765/view/16346"
+  },
+  {
+   "doc_id": 16370,
+   "file_name": "ufcw-remaining-locals-pension-contribution-matrix-2024-07-31.xlsx",
+   "type": "xlsx",
+   "date": "2024-07-31",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/9.0 Employees Labor Benefits and Compensation/9.2 Executive Compensation Retention and Benefits/ufcw-remaining-locals-pension-contribution-matrix-2024-07-31.xlsx",
+   "preview": "http://localhost:8765/view/16370"
+  }
+ ],
+ "search_text": "matrix grocery-horizontal-merger 9.0 Employees Labor Benefits and Compensation/9.2 Executive Compensation Retention and Benefits 2 documents (1 pptx, 1 xlsx) in “9.0 Employees Labor Benefits and Compensation/9.2 Executive Compensation Retention and Benefits” share the phrase “matrix”. Companies named in many of them: Cottonwood Retail Operations, LLC. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example healthcare-regulatory-filing-ownership-matrix-dea-state-boar stands out for regulatory, readiness, owner, meritline. effective date july cottonwood scope pharmacy covered retail operations document Cottonwood Retail Operations, LLC"
+}

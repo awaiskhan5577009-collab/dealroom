@@ -1,0 +1,510 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/4-0-tax-4-3-indirect-tax-and-r-d-credits/wage",
+ "deal": "grocery-horizontal-merger",
+ "folder": "4.0 Tax/4.3 Indirect Tax and R&D Credits",
+ "cluster_phrase": "wage",
+ "cluster_slug": "wage",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “wage”. Companies named in many of them: Cottonwood Companies, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example ty2023-omnicart-checkout-rewrite-project-and-wage-schedule.x stands out for million, omni, checkout, payroll.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "location",
+   "notes",
+   "title",
+   "project",
+   "tables"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Taxpayer",
+    "workbooks": 2
+   },
+   {
+    "name": "Tax Year",
+    "workbooks": 2
+   },
+   {
+    "name": "QRE Category",
+    "workbooks": 2
+   },
+   {
+    "name": "Project Owner",
+    "workbooks": 2
+   },
+   {
+    "name": "Project Name",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 69727,
+   "largest": 73899
+  },
+  "per_document": [
+   {
+    "doc_id": 15141,
+    "file_name": "ty2023-omnicart-checkout-rewrite-project-and-wage-schedule.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "million",
+     "omni",
+     "checkout",
+     "payroll",
+     "omnicart",
+     "rewrite",
+     "extract",
+     "register"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Retail Operations, LLC"
+     ],
+     "sheets": [
+      "00_Cover_Index",
+      "01_Taxpayer_Entity_Roles",
+      "02_Project_Master",
+      "03_Project_Table_Workstreams"
+     ]
+    }
+   },
+   {
+    "doc_id": 15142,
+    "file_name": "ty2023-specialtyrx-connect-r-d-wage-and-contractor-schedule.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "specialty",
+     "routing",
+     "specialtyrx",
+     "connect",
+     "module",
+     "aurora",
+     "ranjit",
+     "parkway"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Specialty Rx, LLC"
+     ],
+     "sheets": [
+      "00 Cover",
+      "01 Project Modules",
+      "02 QRE Summary",
+      "03 Wage Detail"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 15141,
+    "file_name": "ty2023-omnicart-checkout-rewrite-project-and-wage-schedule.xlsx",
+    "sheet_count": 18,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 48,
+      "columns": 3,
+      "headers": [
+       "Index / Field",
+       "Value",
+       "Workbook Location or Notes"
+      ],
+      "link": {
+       "doc_id": 15141,
+       "preview": "http://localhost:8765/view/15141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15141&idx=0"
+      }
+     },
+     {
+      "name": "01_Taxpayer_Entity_Roles",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Full Legal Name",
+       "Short Name",
+       "Entity Role",
+       "Jurisdiction",
+       "Identifier",
+       "Workbook Role",
+       "Primary Address / Location"
+      ],
+      "link": {
+       "doc_id": 15141,
+       "preview": "http://localhost:8765/view/15141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15141&idx=1"
+      }
+     },
+     {
+      "name": "02_Project_Master",
+      "rows": 7,
+      "columns": 14,
+      "headers": [
+       "Tax Year",
+       "Project Code",
+       "Upstream Project Group ID",
+       "Project Name",
+       "Project Owner",
+       "Taxpayer",
+       "Project Type",
+       "Active Development Start (month)"
+      ],
+      "link": {
+       "doc_id": 15141,
+       "preview": "http://localhost:8765/view/15141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15141&idx=2"
+      }
+     },
+     {
+      "name": "03_Project_Table_Workstreams",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Tax Year",
+       "Project Code",
+       "Workstream ID",
+       "Workstream Name",
+       "Workstream Description",
+       "Active Development Period",
+       "Project Owner",
+       "Primary Cost Center(s)"
+      ],
+      "link": {
+       "doc_id": 15141,
+       "preview": "http://localhost:8765/view/15141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15141&idx=3"
+      }
+     },
+     {
+      "name": "04_Development_Calendar",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Development Month (month)",
+       "Tax Year",
+       "Project Code",
+       "Active Development Month?",
+       "Basket-Pricing Refactor Active?",
+       "Checkout Tax Service Integration Active?",
+       "Loyalty Identity Tokenization Active?",
+       "Fraud-Control Rule Testing Active?"
+      ],
+      "link": {
+       "doc_id": 15141,
+       "preview": "http://localhost:8765/view/15141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15141&idx=4"
+      }
+     },
+     {
+      "name": "05_Cost_Center_Register",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Cost Center Code",
+       "Cost Center Name",
+       "Entity",
+       "Location",
+       "Address",
+       "Country Basis",
+       "Function",
+       "Project Applicability"
+      ],
+      "link": {
+       "doc_id": 15141,
+       "preview": "http://localhost:8765/view/15141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15141&idx=5"
+      }
+     },
+     {
+      "name": "06_Wage_Allocation_Summary",
+      "rows": 8,
+      "columns": 12,
+      "headers": [
+       "Tax Year",
+       "Project Code",
+       "Cost Center Code",
+       "Cost Center Name",
+       "Labor Pool / Function",
+       "Employing Entity",
+       "W-2 Wage Pool",
+       "Project Allocation Percentage"
+      ],
+      "link": {
+       "doc_id": 15141,
+       "preview": "http://localhost:8765/view/15141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15141&idx=6"
+      }
+     },
+     {
+      "name": "07_Employee_Wage_QRE_Detail",
+      "rows": 17,
+      "columns": 18,
+      "headers": [
+       "Tax Year",
+       "Project Code",
+       "Project Name",
+       "Workstream ID",
+       "Workstream Name",
+       "Employing Entity",
+       "Cost Center Code",
+       "Cost Center Name"
+      ],
+      "link": {
+       "doc_id": 15141,
+       "preview": "http://localhost:8765/view/15141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15141&idx=7"
+      }
+     },
+     {
+      "name": "08_Wage_By_Payroll_Period",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "Development Month (month)",
+       "Tax Year",
+       "Project Code",
+       "Payroll Periods Included",
+       "W-2 Wage Pool",
+       "Project Allocation Percentage",
+       "Research Activity Percentage",
+       "Employee Wage QRE"
+      ],
+      "link": {
+       "doc_id": 15141,
+       "preview": "http://localhost:8765/view/15141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15141&idx=8"
+      }
+     },
+     {
+      "name": "09_Contractor_Support_QRE",
+      "rows": 26,
+      "columns": 11,
+      "headers": [
+       "Tax Year",
+       "Project Code",
+       "Workstream ID",
+       "Workstream Name",
+       "Support Category",
+       "Service Location Basis",
+       "Invoice Cost Pool",
+       "Project Allocation Percentage"
+      ],
+      "link": {
+       "doc_id": 15141,
+       "preview": "http://localhost:8765/view/15141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15141&idx=9"
+      }
+     },
+     {
+      "name": "10_Cloud_Testing_Costs",
+      "rows": 22,
+      "columns": 12,
+      "headers": [
+       "Tax Year",
+       "Project Code",
+       "Workstream ID",
+       "Workstream Name",
+       "Cloud Testing Environment",
+       "Testing Activity",
+       "Service Location Basis",
+       "Cloud Testing Cost Pool"
+      ],
+      "link": {
+       "doc_id": 15141,
+       "preview": "http://localhost:8765/view/15141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15141&idx=10"
+      }
+     },
+     {
+      "name": "11_QRE_By_Workstream",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Tax Year",
+       "Project Code",
+       "Workstream ID",
+       "Workstream Name",
+       "Employee Wage QRE",
+       "Cloud Testing Costs",
+       "Contractor Support QREs",
+       "Total Selected QREs"
+      ],
+      "link": {
+       "doc_id": 15141,
+       "preview": "http://localhost:8765/view/15141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15141&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15142,
+    "file_name": "ty2023-specialtyrx-connect-r-d-wage-and-contractor-schedule.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "00 Cover",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 15142,
+       "preview": "http://localhost:8765/view/15142",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15142&idx=0"
+      }
+     },
+     {
+      "name": "01 Project Modules",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Module ID",
+       "Project Name",
+       "Technology Module",
+       "Project Owner",
+       "Taxpayer",
+       "Business Owner",
+       "Primary Project Location",
+       "Module Description"
+      ],
+      "link": {
+       "doc_id": 15142,
+       "preview": "http://localhost:8765/view/15142",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15142&idx=1"
+      }
+     },
+     {
+      "name": "02 QRE Summary",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Tax Year",
+       "Project Name",
+       "Project Owner",
+       "Taxpayer",
+       "QRE Category",
+       "Adherence Scoring Module USD",
+       "Prior Authorization Routing Module USD",
+       "Patient-Routing Rules Module USD"
+      ],
+      "link": {
+       "doc_id": 15142,
+       "preview": "http://localhost:8765/view/15142",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15142&idx=2"
+      }
+     },
+     {
+      "name": "03 Wage Detail",
+      "rows": 181,
+      "columns": 15,
+      "headers": [
+       "Tax Year",
+       "Employee ID",
+       "Employee Name / Role Placeholder",
+       "Employer Entity",
+       "Project Owner",
+       "Project Name",
+       "Technology Module",
+       "Cost Center"
+      ],
+      "link": {
+       "doc_id": 15142,
+       "preview": "http://localhost:8765/view/15142",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15142&idx=3"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15141,
+   "file_name": "ty2023-omnicart-checkout-rewrite-project-and-wage-schedule.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/ty2023-omnicart-checkout-rewrite-project-and-wage-schedule.xlsx",
+   "preview": "http://localhost:8765/view/15141"
+  },
+  {
+   "doc_id": 15142,
+   "file_name": "ty2023-specialtyrx-connect-r-d-wage-and-contractor-schedule.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/ty2023-specialtyrx-connect-r-d-wage-and-contractor-schedule.xlsx",
+   "preview": "http://localhost:8765/view/15142"
+  }
+ ],
+ "search_text": "wage grocery-horizontal-merger 4.0 Tax/4.3 Indirect Tax and R&D Credits 2 documents (2 xlsx) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “wage”. Companies named in many of them: Cottonwood Companies, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example ty2023-omnicart-checkout-rewrite-project-and-wage-schedule.x stands out for million, omni, checkout, payroll. cover field text value workbook location notes title project tables Cottonwood Companies, Inc."
+}

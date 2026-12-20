@@ -1,0 +1,289 @@
+{
+ "model": "z-ai/glm-5.3:free",
+ "price_per_million_tokens_usd": {
+  "input": 0.0,
+  "output": 0.0
+ },
+ "price_checked": "2026-12-15",
+ "provider": "OpenRouter",
+ "request_settings": {
+  "model": "z-ai/glm-5.3:free",
+  "reasoning": {
+   "effort": "low"
+  },
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "tokens_per_character": 0.2778,
+ "scenarios_context_chars": {
+  "lean": 30000,
+  "base": 60000,
+  "rich": 120000
+ },
+ "answer_tokens": {
+  "short": 700,
+  "long": 1500
+ },
+ "scopes": {
+  "all clusters": {
+   "lean context, short answer": {
+    "queries": 6824,
+    "tokens_in_millions": 46.5,
+    "tokens_out_millions": 4.78,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 137,
+     "10 or more credits bought": 7
+    }
+   },
+   "lean context, long answer": {
+    "queries": 6824,
+    "tokens_in_millions": 46.5,
+    "tokens_out_millions": 10.24,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 137,
+     "10 or more credits bought": 7
+    }
+   },
+   "base context, short answer": {
+    "queries": 6824,
+    "tokens_in_millions": 68.0,
+    "tokens_out_millions": 4.78,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 137,
+     "10 or more credits bought": 7
+    }
+   },
+   "base context, long answer": {
+    "queries": 6824,
+    "tokens_in_millions": 68.0,
+    "tokens_out_millions": 10.24,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 137,
+     "10 or more credits bought": 7
+    }
+   },
+   "rich context, short answer": {
+    "queries": 6824,
+    "tokens_in_millions": 85.3,
+    "tokens_out_millions": 4.78,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 137,
+     "10 or more credits bought": 7
+    }
+   },
+   "rich context, long answer": {
+    "queries": 6824,
+    "tokens_in_millions": 85.3,
+    "tokens_out_millions": 10.24,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 137,
+     "10 or more credits bought": 7
+    }
+   }
+  },
+  "top-level clusters only": {
+   "lean context, short answer": {
+    "queries": 5146,
+    "tokens_in_millions": 33.7,
+    "tokens_out_millions": 3.6,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 103,
+     "10 or more credits bought": 6
+    }
+   },
+   "lean context, long answer": {
+    "queries": 5146,
+    "tokens_in_millions": 33.7,
+    "tokens_out_millions": 7.72,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 103,
+     "10 or more credits bought": 6
+    }
+   },
+   "base context, short answer": {
+    "queries": 5146,
+    "tokens_in_millions": 48.1,
+    "tokens_out_millions": 3.6,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 103,
+     "10 or more credits bought": 6
+    }
+   },
+   "base context, long answer": {
+    "queries": 5146,
+    "tokens_in_millions": 48.1,
+    "tokens_out_millions": 7.72,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 103,
+     "10 or more credits bought": 6
+    }
+   },
+   "rich context, short answer": {
+    "queries": 5146,
+    "tokens_in_millions": 61.2,
+    "tokens_out_millions": 3.6,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 103,
+     "10 or more credits bought": 6
+    }
+   },
+   "rich context, long answer": {
+    "queries": 5146,
+    "tokens_in_millions": 61.2,
+    "tokens_out_millions": 7.72,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 103,
+     "10 or more credits bought": 6
+    }
+   }
+  },
+  "clusters of 3 or more files": {
+   "lean context, short answer": {
+    "queries": 4852,
+    "tokens_in_millions": 36.0,
+    "tokens_out_millions": 3.4,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 98,
+     "10 or more credits bought": 5
+    }
+   },
+   "lean context, long answer": {
+    "queries": 4852,
+    "tokens_in_millions": 36.0,
+    "tokens_out_millions": 7.28,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 98,
+     "10 or more credits bought": 5
+    }
+   },
+   "base context, short answer": {
+    "queries": 4852,
+    "tokens_in_millions": 57.6,
+    "tokens_out_millions": 3.4,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 98,
+     "10 or more credits bought": 5
+    }
+   },
+   "base context, long answer": {
+    "queries": 4852,
+    "tokens_in_millions": 57.6,
+    "tokens_out_millions": 7.28,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 98,
+     "10 or more credits bought": 5
+    }
+   },
+   "rich context, short answer": {
+    "queries": 4852,
+    "tokens_in_millions": 74.8,
+    "tokens_out_millions": 3.4,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 98,
+     "10 or more credits bought": 5
+    }
+   },
+   "rich context, long answer": {
+    "queries": 4852,
+    "tokens_in_millions": 74.8,
+    "tokens_out_millions": 7.28,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 98,
+     "10 or more credits bought": 5
+    }
+   }
+  },
+  "top-level of 3 or more files": {
+   "lean context, short answer": {
+    "queries": 3174,
+    "tokens_in_millions": 23.2,
+    "tokens_out_millions": 2.22,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 64,
+     "10 or more credits bought": 4
+    }
+   },
+   "lean context, long answer": {
+    "queries": 3174,
+    "tokens_in_millions": 23.2,
+    "tokens_out_millions": 4.76,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 64,
+     "10 or more credits bought": 4
+    }
+   },
+   "base context, short answer": {
+    "queries": 3174,
+    "tokens_in_millions": 37.6,
+    "tokens_out_millions": 2.22,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 64,
+     "10 or more credits bought": 4
+    }
+   },
+   "base context, long answer": {
+    "queries": 3174,
+    "tokens_in_millions": 37.6,
+    "tokens_out_millions": 4.76,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 64,
+     "10 or more credits bought": 4
+    }
+   },
+   "rich context, short answer": {
+    "queries": 3174,
+    "tokens_in_millions": 50.7,
+    "tokens_out_millions": 2.22,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 64,
+     "10 or more credits bought": 4
+    }
+   },
+   "rich context, long answer": {
+    "queries": 3174,
+    "tokens_in_millions": 50.7,
+    "tokens_out_millions": 4.76,
+    "usd": 0.0,
+    "days_at_free_limits": {
+     "under 10 credits bought": 64,
+     "10 or more credits bought": 4
+    }
+   }
+  }
+ },
+ "batches": {
+  "clusters_per_request": 10,
+  "requests": 683,
+  "tokens_in_millions": 65.3,
+  "median_tokens_in_per_request": 97206,
+  "largest_tokens_in_per_request": 169485,
+  "days_at_free_limits": {
+   "under 10 credits bought": 14,
+   "10 or more credits bought": 1
+  }
+ }
+}

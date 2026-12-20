@@ -1,0 +1,531 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/8-0-employees-benefits-and-retention-8-5-benefits-payroll-and-employment-tax/export-june",
+ "deal": "enterprise-software-diversification",
+ "folder": "8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax",
+ "cluster_phrase": "export june",
+ "cluster_slug": "export-june",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax” share the phrase “export june”. They run from 2023 to 2023-06-15. Companies named in many of them: Novavault Systems, Inc. Sheets they share: Data_Dictionary. 2 workbooks with 10 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example california-engineering-contingent-worker-hris-export-june-15 stands out for independent, contractor, vnexus, kernel.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "name",
+   "text",
+   "value",
+   "date",
+   "number",
+   "title",
+   "california",
+   "engineering"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data_Dictionary",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "work_state",
+    "workbooks": 2
+   },
+   {
+    "name": "work_city",
+    "workbooks": 2
+   },
+   {
+    "name": "employer_of_record",
+    "workbooks": 2
+   },
+   {
+    "name": "data_type",
+    "workbooks": 2
+   },
+   {
+    "name": "as_of_date",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023-06-15"
+  ],
+  "size_chars": {
+   "smallest": 13326,
+   "largest": 17020
+  },
+  "per_document": [
+   {
+    "doc_id": 9738,
+    "file_name": "california-engineering-contingent-worker-hris-export-june-15-2023.xlsx",
+    "date": "2023-06-15",
+    "distinct_terms": [
+     "independent",
+     "contractor",
+     "vnexus",
+     "kernel",
+     "plane",
+     "meshfabric",
+     "telemetry",
+     "onyxguard"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "README_Control",
+      "CW_HRIS_Export",
+      "Cost_Center_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 9766,
+    "file_name": "us-work-state-compensation-and-agreement-version-export-june-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "remote",
+     "version",
+     "middlefield",
+     "arrangement",
+     "index",
+     "credit",
+     "prefix",
+     "addendum"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Control",
+      "Employee_Export",
+      "Workstate_Summary",
+      "Remote_PA_Cohorts"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 10,
+  "formula_status": {
+   "unsupported": 10
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 9738,
+    "file_name": "california-engineering-contingent-worker-hris-export-june-15-2023.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "README_Control",
+      "rows": 15,
+      "columns": 2,
+      "headers": [
+       "field_name",
+       "field_value"
+      ],
+      "link": {
+       "doc_id": 9738,
+       "preview": "http://localhost:8765/view/9738",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9738&idx=0"
+      }
+     },
+     {
+      "name": "CW_HRIS_Export",
+      "rows": 63,
+      "columns": 18,
+      "headers": [
+       "as_of_date",
+       "worker_id",
+       "worker_type",
+       "employer_of_record",
+       "payroll_status",
+       "work_country",
+       "work_state",
+       "work_city"
+      ],
+      "link": {
+       "doc_id": 9738,
+       "preview": "http://localhost:8765/view/9738",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9738&idx=1"
+      }
+     },
+     {
+      "name": "Cost_Center_Summary",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "cost_center",
+       "team_name",
+       "worker_type",
+       "count_workers",
+       "work_state_ca_count",
+       "standard_hours_40_count",
+       "manager_employee_id_populated_count",
+       "company_asset_tag_populated_count"
+      ],
+      "link": {
+       "doc_id": 9738,
+       "preview": "http://localhost:8765/view/9738",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9738&idx=2"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 19,
+      "columns": 5,
+      "headers": [
+       "field_name",
+       "data_type",
+       "description",
+       "nullable",
+       "allowed_or_expected_values"
+      ],
+      "link": {
+       "doc_id": 9738,
+       "preview": "http://localhost:8765/view/9738",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9738&idx=3"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 9766,
+    "file_name": "us-work-state-compensation-and-agreement-version-export-june-2023.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Control",
+      "rows": 9,
+      "columns": 3,
+      "headers": [
+       "field",
+       "value",
+       "detail"
+      ],
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=0"
+      }
+     },
+     {
+      "name": "Employee_Export",
+      "rows": 2,
+      "columns": 23,
+      "headers": [
+       "employee_id",
+       "legal_name",
+       "employer_of_record",
+       "hris_data_owner",
+       "employee_status",
+       "work_location",
+       "facility_description",
+       "work_city"
+      ],
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=1"
+      }
+     },
+     {
+      "name": "Workstate_Summary",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "summary_key",
+       "employer_of_record",
+       "work_location",
+       "facility_description",
+       "work_state",
+       "work_arrangement",
+       "agreement_version",
+       "active_employee_count"
+      ],
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=2"
+      }
+     },
+     {
+      "name": "Remote_PA_Cohorts",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "cohort_name",
+       "included_work_states",
+       "work_arrangement",
+       "manager_location",
+       "cost_center_prefix",
+       "agreement_version",
+       "row_count_formula (formula text)",
+       "required_employee_export_values"
+      ],
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=3"
+      }
+     },
+     {
+      "name": "WA_Remote_Trend",
+      "rows": 5,
+      "columns": 5,
+      "headers": [
+       "as_of_date",
+       "work_state",
+       "work_arrangement",
+       "remote_employee_count",
+       "source_population"
+      ],
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=4"
+      }
+     },
+     {
+      "name": "WA_Job_Family",
+      "rows": 6,
+      "columns": 4,
+      "headers": [
+       "work_state",
+       "job_family",
+       "agreement_version",
+       "active_employee_count_formula (formula text)"
+      ],
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=5"
+      }
+     },
+     {
+      "name": "FY2022_CA_Credit_Pop",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "employee_id",
+       "legal_name",
+       "employer_of_record",
+       "work_state",
+       "work_arrangement",
+       "payroll_work_location_field",
+       "california_work_location (Yes/No)",
+       "included_in_fy2022_california_credit_study (Yes/No)"
+      ],
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=6"
+      }
+     },
+     {
+      "name": "FY2022_CA_Credit_Summary",
+      "rows": 5,
+      "columns": 5,
+      "headers": [
+       "work_state",
+       "remote_employee_count",
+       "payroll_work_location_field_population",
+       "california_work_location (Yes/No)",
+       "included_in_fy2022_california_credit_study (Yes/No)"
+      ],
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=7"
+      }
+     },
+     {
+      "name": "Agreement_Reference",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "agreement_version",
+       "agreement_title",
+       "agreement_effective_date",
+       "company_name",
+       "state_addendum_heading",
+       "state_noncompete_notice_date_field"
+      ],
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=8"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "column_name",
+       "data_type",
+       "sheet_usage",
+       "definition",
+       "allowed_values_or_format"
+      ],
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 10
+    },
+    "formulas": [
+     {
+      "sheet": "Employee_Export",
+      "sheet_index": 1,
+      "cell": "A2",
+      "formula": "=LET(n,12000,starts,{1;9613;10661;10778;10804;10954;11114;11294;11434;11564;11684;11784;11864;11934},states,{\"CA\";\"CA\";\"WA\";\"CO\";\"OR\";\"NV\";\"TX\";\"MA\";\"IL\";\"NY\";\"FL\";\"AZ\";\"GA\";\"NC\"},locs,{\"1600 Middlefi",
+      "status": "unsupported",
+      "result": "cannot read '{1;9613;1066'",
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=1"
+      }
+     },
+     {
+      "sheet": "Remote_PA_Cohorts",
+      "sheet_index": 3,
+      "cell": "G2",
+      "formula": "=COUNTIFS(Employee_Export[work_state],\"CA\",Employee_Export[work_arrangement],\"Remote-only\",Employee_Export[manager_location],\"1600 Middlefield Way, Palo Alto, CA\",Employee_Export[cost_center_prefix],\"",
+      "status": "unsupported",
+      "result": "table Employee_Export[work_state]",
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=3"
+      }
+     },
+     {
+      "sheet": "Remote_PA_Cohorts",
+      "sheet_index": 3,
+      "cell": "G3",
+      "formula": "=SUM(COUNTIFS(Employee_Export[work_state],{\"WA\",\"OR\",\"NV\"},Employee_Export[work_arrangement],\"Remote-only\",Employee_Export[manager_location],\"1600 Middlefield Way, Palo Alto, CA\",Employee_Export[cost_",
+      "status": "unsupported",
+      "result": "cannot read '{\"WA\",\"OR\",\"'",
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=3"
+      }
+     },
+     {
+      "sheet": "Remote_PA_Cohorts",
+      "sheet_index": 3,
+      "cell": "G4",
+      "formula": "=COUNTIFS(Employee_Export[work_country],\"USA\",Employee_Export[work_arrangement],\"Remote-only\",Employee_Export[manager_location],\"1600 Middlefield Way, Palo Alto, CA\",Employee_Export[cost_center_prefix",
+      "status": "unsupported",
+      "result": "cannot read '{\"CA\",\"WA\",\"'",
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=3"
+      }
+     },
+     {
+      "sheet": "WA_Job_Family",
+      "sheet_index": 5,
+      "cell": "D2",
+      "formula": "=COUNTIFS(Employee_Export[work_state],\"WA\",Employee_Export[job_family],\"sales engineering\",Employee_Export[agreement_version],\"RCA-2020.02\",Employee_Export[employee_status],\"Active\")",
+      "status": "unsupported",
+      "result": "table Employee_Export[work_state]",
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=5"
+      }
+     },
+     {
+      "sheet": "WA_Job_Family",
+      "sheet_index": 5,
+      "cell": "D3",
+      "formula": "=COUNTIFS(Employee_Export[work_state],\"WA\",Employee_Export[job_family],\"customer success\",Employee_Export[agreement_version],\"RCA-2020.02\",Employee_Export[employee_status],\"Active\")",
+      "status": "unsupported",
+      "result": "table Employee_Export[work_state]",
+      "link": {
+       "doc_id": 9766,
+       "preview": "http://localhost:8765/view/9766",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9766&idx=5"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 9738,
+   "file_name": "california-engineering-contingent-worker-hris-export-june-15-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023-06-15",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax/california-engineering-contingent-worker-hris-export-june-15-2023.xlsx",
+   "preview": "http://localhost:8765/view/9738"
+  },
+  {
+   "doc_id": 9766,
+   "file_name": "us-work-state-compensation-and-agreement-version-export-june-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax/us-work-state-compensation-and-agreement-version-export-june-2023.xlsx",
+   "preview": "http://localhost:8765/view/9766"
+  }
+ ],
+ "search_text": "export june enterprise-software-diversification 8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax 2 documents (2 xlsx) in “8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax” share the phrase “export june”. They run from 2023 to 2023-06-15. Companies named in many of them: Novavault Systems, Inc. Sheets they share: Data_Dictionary. 2 workbooks with 10 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example california-engineering-contingent-worker-hris-export-june-15 stands out for independent, contractor, vnexus, kernel. control field name text value date number title california engineering Novavault Systems, Inc."
+}

@@ -1,0 +1,608 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/4-0-financial-statements-accounting-and-forecasts-4-1-financial-statements-audit/ptarmigan",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances",
+ "cluster_phrase": "ptarmigan",
+ "cluster_slug": "ptarmigan",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances” share the phrase “ptarmigan”. Companies named in many of them: Kestrel Petroleum Corporation, Kestrel E&P Operating LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example ptarmigan-corvallis-workover-capitalization-support.xlsx stands out for threshold, additions, corvallis, proved.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "package",
+   "index",
+   "field",
+   "text",
+   "value",
+   "document",
+   "title",
+   "support",
+   "audit",
+   "workpapers"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel E&P Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Difference",
+    "workbooks": 2
+   },
+   {
+    "name": "Account Number",
+    "workbooks": 2
+   },
+   {
+    "name": "Account Description",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 32831,
+   "largest": 66998
+  },
+  "per_document": [
+   {
+    "doc_id": 21488,
+    "file_name": "ptarmigan-corvallis-workover-capitalization-support.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "threshold",
+     "additions",
+     "corvallis",
+     "proved",
+     "property",
+     "services",
+     "oilfield",
+     "policy"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Corvallis Oilfield Services, Inc."
+     ],
+     "sheets": [
+      "00 Package Index",
+      "01 Accounting Policy",
+      "02 Batch Summary",
+      "03 Invoice Description Matrix"
+     ]
+    }
+   },
+   {
+    "doc_id": 21489,
+    "file_name": "ptarmigan-production-imbalance-statement-support.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "tank",
+     "crude",
+     "notice",
+     "prod",
+     "settlement",
+     "cure",
+     "liability",
+     "price"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Workbook_Index",
+      "Source_Documents",
+      "Definitions"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 21424,
+    "refs": 1,
+    "link": {
+     "doc_id": 21424,
+     "preview": "http://localhost:8765/view/21424"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 21488,
+    "file_name": "ptarmigan-corvallis-workover-capitalization-support.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "00 Package Index",
+      "rows": 21,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 21488,
+       "preview": "http://localhost:8765/view/21488",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21488&idx=0"
+      }
+     },
+     {
+      "name": "01 Accounting Policy",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Policy Area",
+       "Policy Statement or Parameter",
+       "Threshold Amount",
+       "Applicable Account",
+       "Effective Date",
+       "Applies To"
+      ],
+      "link": {
+       "doc_id": 21488,
+       "preview": "http://localhost:8765/view/21488",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21488&idx=1"
+      }
+     },
+     {
+      "name": "02 Batch Summary",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Fiscal Year",
+       "Invoice Batch Period",
+       "Vendor",
+       "Operator",
+       "Accounting Preparer",
+       "Capitalized by Kestrel",
+       "Asset Ledger Account",
+       "Prior-Period Routine Workover Expense Account"
+      ],
+      "link": {
+       "doc_id": 21488,
+       "preview": "http://localhost:8765/view/21488",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21488&idx=2"
+      }
+     },
+     {
+      "name": "03 Invoice Description Matrix",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Description Category",
+       "Common Corvallis Invoice Description",
+       "Related Activity Type",
+       "Default Policy Account",
+       "Capitalized Batch Account Used in FY2023 Support"
+      ],
+      "link": {
+       "doc_id": 21488,
+       "preview": "http://localhost:8765/view/21488",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21488&idx=3"
+      }
+     },
+     {
+      "name": "04 AP Coding Reclass",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Fiscal Year",
+       "Batch Period",
+       "Vendor",
+       "AP Coding Source",
+       "Common Invoice Descriptions Included",
+       "Debit Account",
+       "Credit / Clearing Account",
+       "Amount Moved to Proved Property Additions"
+      ],
+      "link": {
+       "doc_id": 21488,
+       "preview": "http://localhost:8765/view/21488",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21488&idx=4"
+      }
+     },
+     {
+      "name": "05 Well AFE Threshold Support",
+      "rows": 72,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "Batch Period",
+       "Well / AFE Identifier",
+       "Vendor",
+       "Invoice Description",
+       "Project Type",
+       "Invoice Amount",
+       "Cumulative Project Amount per Well"
+      ],
+      "link": {
+       "doc_id": 21488,
+       "preview": "http://localhost:8765/view/21488",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21488&idx=5"
+      }
+     },
+     {
+      "name": "06 Fixed Asset Ledger Rollforwa",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Account Number",
+       "Account Description",
+       "Opening Balance 2023-01-01",
+       "Jan-Mar 2023 Additions",
+       "Apr-Jun 2023 Additions",
+       "Jul-Sep 2023 Additions",
+       "Oct-Dec 2023 Additions",
+       "FY2023 Corvallis Additions"
+      ],
+      "link": {
+       "doc_id": 21488,
+       "preview": "http://localhost:8765/view/21488",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21488&idx=6"
+      }
+     },
+     {
+      "name": "07 Account Crosswalk",
+      "rows": 8,
+      "columns": 5,
+      "headers": [
+       "Account Role",
+       "Account Number",
+       "Account Name",
+       "Use in Workbook",
+       "Related Policy"
+      ],
+      "link": {
+       "doc_id": 21488,
+       "preview": "http://localhost:8765/view/21488",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21488&idx=7"
+      }
+     },
+     {
+      "name": "08 Tie-Out Summary",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Tie-Out Area",
+       "Source Sheet",
+       "Source Amount",
+       "Comparison Sheet",
+       "Comparison Amount",
+       "Difference",
+       "Reference Account"
+      ],
+      "link": {
+       "doc_id": 21488,
+       "preview": "http://localhost:8765/view/21488",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21488&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 21489,
+    "file_name": "ptarmigan-production-imbalance-statement-support.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 27,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 21489,
+       "preview": "http://localhost:8765/view/21489",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21489&idx=0"
+      }
+     },
+     {
+      "name": "Workbook_Index",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Sheet Purpose",
+       "Primary Inputs",
+       "Primary Outputs",
+       "Linked Sheets"
+      ],
+      "link": {
+       "doc_id": 21489,
+       "preview": "http://localhost:8765/view/21489",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21489&idx=1"
+      }
+     },
+     {
+      "name": "Source_Documents",
+      "rows": 21,
+      "columns": 9,
+      "headers": [
+       "Source ID",
+       "Source Document / Data Set",
+       "Source Owner / Issuer",
+       "Date",
+       "Period Covered",
+       "Data Type",
+       "Key Field Used",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 21489,
+       "preview": "http://localhost:8765/view/21489",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21489&idx=2"
+      }
+     },
+     {
+      "name": "Definitions",
+      "rows": 29,
+      "columns": 5,
+      "headers": [
+       "Term",
+       "Definition / Value",
+       "Unit",
+       "Effective Date",
+       "Source ID"
+      ],
+      "link": {
+       "doc_id": 21489,
+       "preview": "http://localhost:8765/view/21489",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21489&idx=3"
+      }
+     },
+     {
+      "name": "Account_Tie_Out",
+      "rows": 13,
+      "columns": 17,
+      "headers": [
+       "Tie-Out Line ID",
+       "Source Workbook",
+       "Source Sheet",
+       "Legal Entity",
+       "Entity Short Name",
+       "Account Number",
+       "Account Description",
+       "Financial Statement"
+      ],
+      "link": {
+       "doc_id": 21489,
+       "preview": "http://localhost:8765/view/21489",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21489&idx=4"
+      }
+     },
+     {
+      "name": "Imbalance_Summary",
+      "rows": 9,
+      "columns": 15,
+      "headers": [
+       "Summary Line ID",
+       "Legal Entity",
+       "Operating Area",
+       "Imbalance Category",
+       "Position Type",
+       "Balance Sheet Date",
+       "Over-Lifted Balance Barrels",
+       "Physical Cure Barrels Delivered Before Settlement Notice"
+      ],
+      "link": {
+       "doc_id": 21489,
+       "preview": "http://localhost:8765/view/21489",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21489&idx=5"
+      }
+     },
+     {
+      "name": "Volume_Rollforward",
+      "rows": 19,
+      "columns": 13,
+      "headers": [
+       "Line ID",
+       "Legal Entity",
+       "Operating Area",
+       "Tank / Stream",
+       "Imbalance Category",
+       "Measurement Period",
+       "Opening Imbalance Barrels",
+       "Net Entitlement Barrels"
+      ],
+      "link": {
+       "doc_id": 21489,
+       "preview": "http://localhost:8765/view/21489",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21489&idx=6"
+      }
+     },
+     {
+      "name": "Pricing_and_Valuation",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Pricing Line ID",
+       "Price Type",
+       "Applicable Date / Period",
+       "Price Source",
+       "Price USD/bbl",
+       "Volume Barrels",
+       "Calculated Amount USD",
+       "Linked Liability / Memo Line"
+      ],
+      "link": {
+       "doc_id": 21489,
+       "preview": "http://localhost:8765/view/21489",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21489&idx=7"
+      }
+     },
+     {
+      "name": "Settlement_Notice",
+      "rows": 10,
+      "columns": 15,
+      "headers": [
+       "Notice Line ID",
+       "Notice Date",
+       "Legal Entity",
+       "Operating Area",
+       "Imbalance Category",
+       "Notice Position Type",
+       "Balance Sheet Over-Lifted Barrels",
+       "Physical Cure Barrels Delivered Before Notice"
+      ],
+      "link": {
+       "doc_id": 21489,
+       "preview": "http://localhost:8765/view/21489",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21489&idx=8"
+      }
+     },
+     {
+      "name": "Liability_Reconciliation",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "Reconciliation Line ID",
+       "Description",
+       "Volume Barrels",
+       "Price USD/bbl",
+       "Amount USD",
+       "General Ledger Ending Balance USD",
+       "Presentation Amount USD",
+       "Difference USD"
+      ],
+      "link": {
+       "doc_id": 21489,
+       "preview": "http://localhost:8765/view/21489",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21489&idx=9"
+      }
+     },
+     {
+      "name": "Journal_Entries",
+      "rows": 7,
+      "columns": 15,
+      "headers": [
+       "Journal Entry ID",
+       "Posting Date",
+       "Legal Entity",
+       "Account Number",
+       "Account Description",
+       "Financial Statement",
+       "Cost Center",
+       "Debit USD"
+      ],
+      "link": {
+       "doc_id": 21489,
+       "preview": "http://localhost:8765/view/21489",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21489&idx=10"
+      }
+     },
+     {
+      "name": "Subsequent_Cure_and_Settlement",
+      "rows": 16,
+      "columns": 13,
+      "headers": [
+       "Activity Line ID",
+       "Activity Date",
+       "Legal Entity",
+       "Operating Area",
+       "Imbalance Category",
+       "Activity Type",
+       "Physical Cure Barrels Delivered",
+       "Cash Settlement Barrels"
+      ],
+      "link": {
+       "doc_id": 21489,
+       "preview": "http://localhost:8765/view/21489",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21489&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 21488,
+   "file_name": "ptarmigan-corvallis-workover-capitalization-support.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances/ptarmigan-corvallis-workover-capitalization-support.xlsx",
+   "preview": "http://localhost:8765/view/21488"
+  },
+  {
+   "doc_id": 21489,
+   "file_name": "ptarmigan-production-imbalance-statement-support.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances/ptarmigan-production-imbalance-statement-support.xlsx",
+   "preview": "http://localhost:8765/view/21489"
+  }
+ ],
+ "search_text": "ptarmigan oil-gas-horizontal-merger 4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances 2 documents (2 xlsx) in “4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances” share the phrase “ptarmigan”. Companies named in many of them: Kestrel Petroleum Corporation, Kestrel E&P Operating LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example ptarmigan-corvallis-workover-capitalization-support.xlsx stands out for threshold, additions, corvallis, proved. package index field text value document title support audit workpapers Kestrel Petroleum Corporation Kestrel E&P Operating LLC"
+}

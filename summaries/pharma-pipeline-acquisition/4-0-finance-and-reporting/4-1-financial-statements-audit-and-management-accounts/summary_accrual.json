@@ -1,0 +1,821 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-1-financial-statements-audit-and-management-accounts/accrual",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts",
+ "cluster_phrase": "accrual",
+ "cluster_slug": "accrual",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “accrual”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Cover_Control. 2 workbooks with 80 formulas (14 agree with the number beside them, 0 differ). They differ in their subject matter: for example intercompany-royalty-and-r-d-services-accrual-extract.xlsx stands out for royalty, swiss, international, gmbh.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "reference",
+   "workbook",
+   "title",
+   "services",
+   "extract"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover_Control",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source sheet",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 22500,
+   "largest": 99691
+  },
+  "per_document": [
+   {
+    "doc_id": 24992,
+    "file_name": "intercompany-royalty-and-r-d-services-accrual-extract.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "royalty",
+     "swiss",
+     "international",
+     "gmbh",
+     "sales",
+     "benefit",
+     "switzerland",
+     "invoices"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics International GmbH",
+      "Kestrel Biotherapeutics K.K.",
+      "Kestrel Biotherapeutics UK Ltd."
+     ],
+     "sheets": [
+      "Entity_Role_Master",
+      "Agreement_Rate_References",
+      "ExUS_Net_Sales_FY2022",
+      "US_Swiss_Royalty_TAF"
+     ]
+    }
+   },
+   {
+    "doc_id": 24995,
+    "file_name": "june-2023-clinical-trial-accrual-close-extract.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "clinical",
+     "site",
+     "june",
+     "close",
+     "pass",
+     "operations",
+     "month",
+     "imaging"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "VistaCore Imaging LLC",
+      "Radiant Trial Reads Inc.",
+      "Sentara Diagnostics Corp."
+     ],
+     "sheets": [
+      "Extract_Index",
+      "Accrual_Category_Summary",
+      "Accrual_Detail_Lines",
+      "GL_Booked_Liability"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 80,
+  "formula_status": {
+   "computed": 27,
+   "error": 23,
+   "ok": 14,
+   "text": 16
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 25405,
+    "refs": 11,
+    "link": {
+     "doc_id": 25405,
+     "preview": "http://localhost:8765/view/25405"
+    }
+   },
+   {
+    "doc_id": 25559,
+    "refs": 3,
+    "link": {
+     "doc_id": 25559,
+     "preview": "http://localhost:8765/view/25559"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 24992,
+    "file_name": "intercompany-royalty-and-r-d-services-accrual-extract.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=0"
+      }
+     },
+     {
+      "name": "Entity_Role_Master",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Entity legal name",
+       "Short name",
+       "Jurisdiction",
+       "Primary address",
+       "Identifier",
+       "Workbook role",
+       "Default currency",
+       "Posting or reporting usage"
+      ],
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=1"
+      }
+     },
+     {
+      "name": "Agreement_Rate_References",
+      "rows": 10,
+      "columns": 8,
+      "headers": [
+       "Reference area",
+       "Agreement / arrangement",
+       "Section or clause",
+       "Payor / service recipient / licensee",
+       "Recipient / service provider / licensor",
+       "Rate, pricing clause or frequency",
+       "Base or covered items",
+       "Workbook application"
+      ],
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=2"
+      }
+     },
+     {
+      "name": "ExUS_Net_Sales_FY2022",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Fiscal year",
+       "Booking entity legal name",
+       "Short name",
+       "Sales geography / booking location",
+       "Product scope",
+       "Reporting currency",
+       "FY2022 ex-US net sales",
+       "Sales amount display"
+      ],
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=3"
+      }
+     },
+     {
+      "name": "US_Swiss_Royalty_TAF",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Fiscal year",
+       "Accrual reference",
+       "Licensor",
+       "Licensee",
+       "Product scope",
+       "Currency",
+       "Ex-US net sales workbook reference",
+       "Section 4.2 royalty rate"
+      ],
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=4"
+      }
+     },
+     {
+      "name": "R_D_Costs_Swiss_Benefit",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Fiscal year",
+       "Swiss-Benefit Program",
+       "Modality / platform",
+       "Service provider",
+       "Service recipient",
+       "Pricing clause",
+       "Currency",
+       "Swiss-benefit R&D costs"
+      ],
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=5"
+      }
+     },
+     {
+      "name": "R_D_Program_Invoices",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Fiscal year",
+       "Invoice tab",
+       "Swiss-Benefit Program",
+       "Modality / platform",
+       "Service provider",
+       "Service recipient",
+       "Currency",
+       "FY2022 intercompany invoices"
+      ],
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=6"
+      }
+     },
+     {
+      "name": "RDS_Quarterly_Invoices",
+      "rows": 6,
+      "columns": 16,
+      "headers": [
+       "Invoice number",
+       "Invoice date",
+       "Quarter ended",
+       "Bill-from entity",
+       "Bill-to entity",
+       "Service description",
+       "Currency",
+       "Amount"
+      ],
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=7"
+      }
+     },
+     {
+      "name": "R_D_Accrual_Calc",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Fiscal year",
+       "Swiss-Benefit Program",
+       "Currency",
+       "Swiss-benefit R&D costs (linked number)",
+       "Markup rate",
+       "Cost-plus service amount (formula)",
+       "FY2022 intercompany invoices (linked number)",
+       "Cost-plus amount less FY2022 invoices (formula)"
+      ],
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=8"
+      }
+     },
+     {
+      "name": "Japan_Royalty_Accrual",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Fiscal year",
+       "Sublicensee / payer",
+       "Royalty recipient",
+       "Product",
+       "Market",
+       "Currency",
+       "FY2022 Japan Net Sales",
+       "Kestrel Japan royalty clause rate"
+      ],
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=9"
+      }
+     },
+     {
+      "name": "Journal_Extract",
+      "rows": 6,
+      "columns": 14,
+      "headers": [
+       "Fiscal year",
+       "Posting date",
+       "Journal extract line",
+       "Posting entity",
+       "Counterparty entity",
+       "Product / stream",
+       "Currency",
+       "Debit / credit orientation"
+      ],
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=10"
+      }
+     },
+     {
+      "name": "Summary_Calculations",
+      "rows": 20,
+      "columns": 5,
+      "headers": [
+       "Calculation item",
+       "Formula or linked value",
+       "Currency",
+       "Value",
+       "Source sheet"
+      ],
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 27,
+     "error": 23,
+     "ok": 14
+    },
+    "formulas": [
+     {
+      "sheet": "Summary_Calculations",
+      "sheet_index": 11,
+      "cell": "B2",
+      "formula": "=ExUS_Net_Sales_FY2022!G2",
+      "status": "ok",
+      "result": "318000000 (318,000,000)",
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=11"
+      }
+     },
+     {
+      "sheet": "Summary_Calculations",
+      "sheet_index": 11,
+      "cell": "B3",
+      "formula": "=ExUS_Net_Sales_FY2022!G3",
+      "status": "ok",
+      "result": "264000000 (264,000,000)",
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=11"
+      }
+     },
+     {
+      "sheet": "Summary_Calculations",
+      "sheet_index": 11,
+      "cell": "B4",
+      "formula": "=ExUS_Net_Sales_FY2022!G4",
+      "status": "ok",
+      "result": "42000000 (42,000,000)",
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=11"
+      }
+     },
+     {
+      "sheet": "Summary_Calculations",
+      "sheet_index": 11,
+      "cell": "B5",
+      "formula": "=SUM(ExUS_Net_Sales_FY2022!G2:G4)",
+      "status": "ok",
+      "result": "624000000 (624,000,000)",
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=11"
+      }
+     },
+     {
+      "sheet": "Summary_Calculations",
+      "sheet_index": 11,
+      "cell": "B6",
+      "formula": "=US_Swiss_Royalty_TAF!M2",
+      "status": "ok",
+      "result": "48000000 (48,000,000)",
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=11"
+      }
+     },
+     {
+      "sheet": "Summary_Calculations",
+      "sheet_index": 11,
+      "cell": "B7",
+      "formula": "=SUM(R_D_Costs_Swiss_Benefit!H2:H5)",
+      "status": "ok",
+      "result": "472400000 (472,400,000)",
+      "link": {
+       "doc_id": 24992,
+       "preview": "http://localhost:8765/view/24992",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24992&idx=11"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 24995,
+    "file_name": "june-2023-clinical-trial-accrual-close-extract.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 23,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Source / Workbook Use"
+      ],
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=0"
+      }
+     },
+     {
+      "name": "Extract_Index",
+      "rows": 12,
+      "columns": 9,
+      "headers": [
+       "Extract ID",
+       "Sheet Name",
+       "Extract Area",
+       "Reporting Entity",
+       "Close Period",
+       "Effective Date",
+       "Source Workbook / Close Package Area",
+       "Primary Amount / Note"
+      ],
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=1"
+      }
+     },
+     {
+      "name": "Accrual_Category_Summary",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Accrual Category",
+       "Reporting Entity",
+       "Close Period",
+       "Service-Period Cutoff",
+       "Amount Classification",
+       "Unbooked Amount USDm",
+       "Workbook Status",
+       "Source Detail Area"
+      ],
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=2"
+      }
+     },
+     {
+      "name": "Accrual_Detail_Lines",
+      "rows": 102,
+      "columns": 17,
+      "headers": [
+       "Accrual Line ID",
+       "Accrual Category",
+       "Reporting Entity",
+       "Study / Protocol ID",
+       "Product or Program",
+       "Vendor or Site",
+       "PO or Contract Reference",
+       "Close Period"
+      ],
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=3"
+      }
+     },
+     {
+      "name": "GL_Booked_Liability",
+      "rows": 39,
+      "columns": 11,
+      "headers": [
+       "Row Type",
+       "Reporting Entity",
+       "Close Period",
+       "Service Period Through",
+       "GL Account / Tie-Out",
+       "Account Name",
+       "Financial Statement Line",
+       "Amount Classification"
+      ],
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=4"
+      }
+     },
+     {
+      "name": "Late_Accrual_Feed_Log",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Feed ID",
+       "Accrual Category",
+       "Reporting Entity",
+       "Close Period",
+       "Service-Period Cutoff",
+       "Unbooked Amount USDm",
+       "Workbook Status",
+       "Posted to GL"
+      ],
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=5"
+      }
+     },
+     {
+      "name": "Liability_Tieout",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Tie-Out Line",
+       "Reporting Entity",
+       "Close Period",
+       "Service-Period Cutoff",
+       "Amount Classification",
+       "Amount USDm",
+       "Source Sheet",
+       "Formula / Tie-Out (formula/text)"
+      ],
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=6"
+      }
+     },
+     {
+      "name": "Status_Extract",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Accrual Category",
+       "Source Sheet",
+       "Detail Line Count",
+       "Unbooked Amount USDm",
+       "Workbook Status",
+       "Service-Period Cutoff",
+       "Status Formula (formula/text)"
+      ],
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=7"
+      }
+     },
+     {
+      "name": "Program_Service_Rollup",
+      "rows": 38,
+      "columns": 9,
+      "headers": [
+       "Program / Product",
+       "Study / Protocol Grouping",
+       "Service Category",
+       "Service Period Through",
+       "Booked Liability USDm",
+       "Unbooked Amount USDm",
+       "Workbook Status",
+       "Primary Source Sheet"
+      ],
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=8"
+      }
+     },
+     {
+      "name": "Source_Mapping",
+      "rows": 32,
+      "columns": 6,
+      "headers": [
+       "Mapping Type",
+       "Source Title / Area",
+       "Source Sheet / Field",
+       "June 2023 Extract Field",
+       "Mapped Value",
+       "Used In Sheets"
+      ],
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=9"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 41,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Definition",
+       "Data Type",
+       "Allowed / Expected Values",
+       "Used In Sheets"
+      ],
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 16
+    },
+    "formulas": [
+     {
+      "sheet": "Accrual_Category_Summary",
+      "sheet_index": 2,
+      "cell": "L2",
+      "formula": "=SUMIFS(Accrual_Detail_Lines[Unbooked Amount USDm],Accrual_Detail_Lines[Accrual Category],[@[Accrual Category]])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=2"
+      }
+     },
+     {
+      "sheet": "Accrual_Category_Summary",
+      "sheet_index": 2,
+      "cell": "L3",
+      "formula": "=SUMIFS(Accrual_Detail_Lines[Unbooked Amount USDm],Accrual_Detail_Lines[Accrual Category],[@[Accrual Category]])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=2"
+      }
+     },
+     {
+      "sheet": "Accrual_Category_Summary",
+      "sheet_index": 2,
+      "cell": "L4",
+      "formula": "=SUMIFS(Accrual_Detail_Lines[Unbooked Amount USDm],Accrual_Detail_Lines[Accrual Category],[@[Accrual Category]])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=2"
+      }
+     },
+     {
+      "sheet": "Accrual_Category_Summary",
+      "sheet_index": 2,
+      "cell": "L5",
+      "formula": "=SUMIFS(Accrual_Detail_Lines[Unbooked Amount USDm],Accrual_Detail_Lines[Accrual Category],[@[Accrual Category]])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=2"
+      }
+     },
+     {
+      "sheet": "Accrual_Category_Summary",
+      "sheet_index": 2,
+      "cell": "L6",
+      "formula": "=SUM of four category rows = 27.3",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=2"
+      }
+     },
+     {
+      "sheet": "GL_Booked_Liability",
+      "sheet_index": 4,
+      "cell": "K2",
+      "formula": "=SUM of Booked Liability Detail rows",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 24995,
+       "preview": "http://localhost:8765/view/24995",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24995&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 24992,
+   "file_name": "intercompany-royalty-and-r-d-services-accrual-extract.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/intercompany-royalty-and-r-d-services-accrual-extract.xlsx",
+   "preview": "http://localhost:8765/view/24992"
+  },
+  {
+   "doc_id": 24995,
+   "file_name": "june-2023-clinical-trial-accrual-close-extract.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/june-2023-clinical-trial-accrual-close-extract.xlsx",
+   "preview": "http://localhost:8765/view/24995"
+  }
+ ],
+ "search_text": "accrual pharma-pipeline-acquisition 4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts 2 documents (2 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “accrual”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Cover_Control. 2 workbooks with 80 formulas (14 agree with the number beside them, 0 differ). They differ in their subject matter: for example intercompany-royalty-and-r-d-services-accrual-extract.xlsx stands out for royalty, swiss, international, gmbh. cover control field text value reference workbook title services extract Kestrel Biotherapeutics, Inc."
+}

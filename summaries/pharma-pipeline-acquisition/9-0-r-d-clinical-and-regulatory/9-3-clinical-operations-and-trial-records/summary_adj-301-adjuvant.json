@@ -1,0 +1,709 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/9-0-r-d-clinical-and-regulatory-9-3-clinical-operations-and-trial-records/adj-301-adjuvant",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records",
+ "cluster_phrase": "adj 301 adjuvant",
+ "cluster_slug": "adj-301-adjuvant",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 docx) in “9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records” share the phrase “adj 301 adjuvant”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Cascadia Oncology Corp. 18 tables in 1 document. 1 workbooks with 8 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example herantib-her-adj-301-adjuvant-enrollment-and-treatment-repor stands out for activated, text, screened, integer.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "effective",
+   "date",
+   "reference",
+   "report",
+   "identity",
+   "herantib",
+   "enrollment",
+   "treatment"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Cascadia Oncology Corp.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 18366,
+   "largest": 83106
+  },
+  "per_document": [
+   {
+    "doc_id": 26598,
+    "file_name": "herantib-her-adj-301-adjuvant-enrollment-and-treatment-report-2023-07-.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "activated",
+     "text",
+     "screened",
+     "integer",
+     "detail",
+     "tracking",
+     "percentage",
+     "input"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover_Control",
+      "01_Roles_and_Identifiers",
+      "02_Executive_Summary",
+      "03_Enrollment_Funnel"
+     ]
+    }
+   },
+   {
+    "doc_id": 26601,
+    "file_name": "herantib-hrtb-adj-301-adjuvant-her2-positive-breast-cancer-icf-us-v2-0.docx",
+    "date": null,
+    "distinct_terms": [
+     "information",
+     "doctor",
+     "safety",
+     "required",
+     "consent",
+     "data",
+     "blood",
+     "review"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "HRTB-ADJ-301",
+      "Controlled Copy Status",
+      "Template Subject",
+      "Site Completion Instructions"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 9
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 18,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 26601,
+    "file_name": "herantib-hrtb-adj-301-adjuvant-her2-positive-breast-cancer-icf-us-v2-0.docx",
+    "table_index": 13,
+    "rows": 10,
+    "columns": 9,
+    "header": [
+     "Study Period",
+     "Visit",
+     "Timing",
+     "Herantib Dosing",
+     "Infusion Procedures",
+     "Cardiac Monitoring",
+     "Laboratory Monitoring",
+     "Blood Samples",
+     "Treatment-Response and Safety Data"
+    ],
+    "first_rows": [
+     [
+      "Screening",
+      "Consent and eligibility review",
+      "During protocol-specified screening period before ",
+      "None",
+      "None",
+      "Echocardiogram or MUGA scan to measure baseline he",
+      "Screening blood and urine tests; pregnancy test if",
+      "Blood samples for screening and eligibility"
+     ],
+     [
+      "Screening",
+      "HER2-positive confirmation",
+      "Before enrollment",
+      "None",
+      "None",
+      "As required by protocol",
+      "As required by protocol",
+      "As required by protocol"
+     ]
+    ],
+    "introduced_by": "The table below summarizes common study periods, visits, timing, and procedures. The exact schedule will follow the study protocol and the s",
+    "summary": "10 rows x 9 columns: Study Period, Visit, Timing, Herantib Dosing, Infusion Procedures, Cardiac Monitoring",
+    "link": {
+     "doc_id": 26601,
+     "preview": "http://localhost:8765/view/26601?q=%22Study+Period%22"
+    }
+   },
+   {
+    "doc_id": 26601,
+    "file_name": "herantib-hrtb-adj-301-adjuvant-her2-positive-breast-cancer-icf-us-v2-0.docx",
+    "table_index": 14,
+    "rows": 8,
+    "columns": 5,
+    "header": [
+     "Item Collected",
+     "When Collected",
+     "Purpose",
+     "Required or Optional",
+     "Who May Review"
+    ],
+    "first_rows": [
+     [
+      "Treatment-response data",
+      "Screening, during treatment, end of treatment, saf",
+      "To evaluate recurrence status, disease-free surviv",
+      "Required",
+      "Study doctor and study staff; Cascadia Oncology Co"
+     ],
+     [
+      "Safety data",
+      "Screening, during treatment, end of treatment, and",
+      "To monitor side effects, serious adverse events, i",
+      "Required",
+      "Study doctor and study staff; Cascadia Oncology Co"
+     ]
+    ],
+    "introduced_by": "The table below summarizes sample and medical-record information that may be collected during HRTB-ADJ-301. Required items are needed for st",
+    "summary": "8 rows x 5 columns: Item Collected, When Collected, Purpose, Required or Optional, Who May Review",
+    "link": {
+     "doc_id": 26601,
+     "preview": "http://localhost:8765/view/26601?q=%22Item+Collected%22"
+    }
+   },
+   {
+    "doc_id": 26601,
+    "file_name": "herantib-hrtb-adj-301-adjuvant-her2-positive-breast-cancer-icf-us-v2-0.docx",
+    "table_index": 0,
+    "rows": 17,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Controlled Document Information"
+    ],
+    "first_rows": [
+     [
+      "Study / Protocol ID",
+      "HRTB-ADJ-301"
+     ],
+     [
+      "Study Title",
+      "Adjuvant Treatment of HER2-Positive Breast Cancer "
+     ]
+    ],
+    "introduced_by": "Controlled Document Header",
+    "summary": "17 rows x 2 columns: Field, Controlled Document Information",
+    "link": {
+     "doc_id": 26601,
+     "preview": "http://localhost:8765/view/26601?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 26601,
+    "file_name": "herantib-hrtb-adj-301-adjuvant-her2-positive-breast-cancer-icf-us-v2-0.docx",
+    "table_index": 15,
+    "rows": 14,
+    "columns": 2,
+    "header": [
+     "Term",
+     "Plain-Language Definition"
+    ],
+    "first_rows": [
+     [
+      "Adjuvant treatment",
+      "Treatment given after primary treatment, such as s"
+     ],
+     [
+      "HER2-positive",
+      "A type of breast cancer that has increased HER2 pr"
+     ]
+    ],
+    "introduced_by": "Appendix C — Plain-Language Definitions",
+    "summary": "14 rows x 2 columns: Term, Plain-Language Definition",
+    "link": {
+     "doc_id": 26601,
+     "preview": "http://localhost:8765/view/26601?q=%22Term%22"
+    }
+   },
+   {
+    "doc_id": 26601,
+    "file_name": "herantib-hrtb-adj-301-adjuvant-her2-positive-breast-cancer-icf-us-v2-0.docx",
+    "table_index": 1,
+    "rows": 13,
+    "columns": 2,
+    "header": [
+     "Site-Specific Field",
+     "Information to Be Completed by Study Site"
+    ],
+    "first_rows": [
+     [
+      "Study Site Name",
+      "__________"
+     ],
+     [
+      "Study Site Address",
+      "__________"
+     ]
+    ],
+    "introduced_by": "Please read this consent form carefully. Ask the study doctor or study staff any questions before you decide whether to take part.",
+    "summary": "13 rows x 2 columns: Site-Specific Field, Information to Be Completed by Study Site",
+    "link": {
+     "doc_id": 26601,
+     "preview": "http://localhost:8765/view/26601?q=%22Site-Specific+Field%22"
+    }
+   },
+   {
+    "doc_id": 26601,
+    "file_name": "herantib-hrtb-adj-301-adjuvant-her2-positive-breast-cancer-icf-us-v2-0.docx",
+    "table_index": 3,
+    "rows": 11,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "Document Title",
+      "Herantib HRTB-ADJ-301 Adjuvant HER2 Positive Breas"
+     ],
+     [
+      "Version",
+      "US v2.0"
+     ]
+    ],
+    "introduced_by": "Controlled Document Information",
+    "summary": "11 rows x 2 columns: Field, Information",
+    "link": {
+     "doc_id": 26601,
+     "preview": "http://localhost:8765/view/26601?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 26601,
+    "file_name": "herantib-hrtb-adj-301-adjuvant-her2-positive-breast-cancer-icf-us-v2-0.docx",
+    "table_index": 17,
+    "rows": 5,
+    "columns": 4,
+    "header": [
+     "Function",
+     "Name",
+     "Signature",
+     "Date"
+    ],
+    "first_rows": [
+     [
+      "Clinical Operations",
+      "________",
+      "________",
+      "________"
+     ],
+     [
+      "Herantib Clinical Development",
+      "________",
+      "________",
+      "________"
+     ]
+    ],
+    "introduced_by": "Approval and Review Record",
+    "summary": "5 rows x 4 columns: Function, Name, Signature, Date",
+    "link": {
+     "doc_id": 26601,
+     "preview": "http://localhost:8765/view/26601?q=%22Function%22"
+    }
+   },
+   {
+    "doc_id": 26601,
+    "file_name": "herantib-hrtb-adj-301-adjuvant-her2-positive-breast-cancer-icf-us-v2-0.docx",
+    "table_index": 4,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Active-Study Register Field",
+     "Reference Information"
+    ],
+    "first_rows": [
+     [
+      "Herantib Adjuvant Study Portfolio Reference",
+      "HRTB-301 — Herantib Adjuvant HER2-Positive Breast "
+     ],
+     [
+      "Product / Program",
+      "Herantib"
+     ]
+    ],
+    "introduced_by": "The HRTB-ADJ-301 United States patient consent package is associated with the Herantib adjuvant study portfolio reference maintained by Clin",
+    "summary": "9 rows x 2 columns: Active-Study Register Field, Reference Information",
+    "link": {
+     "doc_id": 26601,
+     "preview": "http://localhost:8765/view/26601?q=%22Active-Study+Register+Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 8,
+  "formula_status": {
+   "computed": 7,
+   "text": 1
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 26598,
+    "file_name": "herantib-her-adj-301-adjuvant-enrollment-and-treatment-report-2023-07-.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "00_Cover_Control",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Effective / As-of Date",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=0"
+      }
+     },
+     {
+      "name": "01_Roles_and_Identifiers",
+      "rows": 8,
+      "columns": 5,
+      "headers": [
+       "Category",
+       "Name / Identifier",
+       "Role / Description",
+       "Related Identifier",
+       "As-of Date"
+      ],
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=1"
+      }
+     },
+     {
+      "name": "02_Executive_Summary",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Value",
+       "Unit",
+       "As-of Date",
+       "Source / Sheet Link",
+       "Display Format"
+      ],
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=2"
+      }
+     },
+     {
+      "name": "03_Enrollment_Funnel",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Sequence",
+       "Enrollment Stage",
+       "Participant Count",
+       "Unit",
+       "As-of Date",
+       "Prior Stage Count",
+       "Stage Delta",
+       "Stage Conversion %"
+      ],
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=3"
+      }
+     },
+     {
+      "name": "04_Site_Activation",
+      "rows": 3,
+      "columns": 6,
+      "headers": [
+       "Site Status Category",
+       "Site Count",
+       "Unit",
+       "As-of Date",
+       "Included in Active Site KPI",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=4"
+      }
+     },
+     {
+      "name": "05_Site_Enrollment_Detail",
+      "rows": 96,
+      "columns": 10,
+      "headers": [
+       "Protocol ID",
+       "Site ID",
+       "Site Activation Status",
+       "Activated as of 2023-07-31",
+       "Participants Screened",
+       "Participants Enrolled",
+       "Participants Received Study Treatment",
+       "Participants Enrolled Not Yet Treated"
+      ],
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=5"
+      }
+     },
+     {
+      "name": "06_Monthly_Cumulative_Trend",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Month End Date",
+       "Activated Clinical Sites Cumulative",
+       "Participants Screened Cumulative",
+       "Participants Enrolled Cumulative",
+       "Participants Received Study Treatment Cumulative",
+       "Enrollment Progress %",
+       "Screened-to-Enrolled Conversion %",
+       "Enrolled-to-Treated Initiation Rate %"
+      ],
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=6"
+      }
+     },
+     {
+      "name": "07_Treatment_Status",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Treatment Status Category",
+       "Participant Count",
+       "% of Enrolled Participants",
+       "% of Target Enrollment",
+       "As-of Date",
+       "Formula Basis"
+      ],
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=7"
+      }
+     },
+     {
+      "name": "08_sNDA_Clinical_Tracking",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Tracking Item",
+       "Value",
+       "Protocol ID",
+       "Product",
+       "NDA / Application Identifier",
+       "Responsible Party",
+       "Regulatory Authority",
+       "As-of Date"
+      ],
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=8"
+      }
+     },
+     {
+      "name": "09_Reconciliation",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Reconciliation Item",
+       "Summary Value",
+       "Detail Value",
+       "Difference",
+       "As-of Date",
+       "Formula"
+      ],
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=9"
+      }
+     },
+     {
+      "name": "10_Definitions_Formulas",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Definition",
+       "Numerator",
+       "Denominator",
+       "Workbook Formula",
+       "Output Format"
+      ],
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 7,
+     "text": 1
+    },
+    "formulas": [
+     {
+      "sheet": "10_Definitions_Formulas",
+      "sheet_index": 10,
+      "cell": "E3",
+      "formula": "=COUNTIF(05_Site_Enrollment_Detail[Activated as of 2023-07-31], TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=10"
+      }
+     },
+     {
+      "sheet": "10_Definitions_Formulas",
+      "sheet_index": 10,
+      "cell": "E7",
+      "formula": "=642/1120",
+      "status": "computed",
+      "result": "0.573214",
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=10"
+      }
+     },
+     {
+      "sheet": "10_Definitions_Formulas",
+      "sheet_index": 10,
+      "cell": "E8",
+      "formula": "=642/887",
+      "status": "computed",
+      "result": "0.723788",
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=10"
+      }
+     },
+     {
+      "sheet": "10_Definitions_Formulas",
+      "sheet_index": 10,
+      "cell": "E9",
+      "formula": "=630/642",
+      "status": "computed",
+      "result": "0.981308",
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=10"
+      }
+     },
+     {
+      "sheet": "10_Definitions_Formulas",
+      "sheet_index": 10,
+      "cell": "E10",
+      "formula": "=887-642",
+      "status": "computed",
+      "result": "245",
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=10"
+      }
+     },
+     {
+      "sheet": "10_Definitions_Formulas",
+      "sheet_index": 10,
+      "cell": "E11",
+      "formula": "=642-630",
+      "status": "computed",
+      "result": "12",
+      "link": {
+       "doc_id": 26598,
+       "preview": "http://localhost:8765/view/26598",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26598&idx=10"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 26598,
+   "file_name": "herantib-her-adj-301-adjuvant-enrollment-and-treatment-report-2023-07-.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records/herantib-her-adj-301-adjuvant-enrollment-and-treatment-report-2023-07-.xlsx",
+   "preview": "http://localhost:8765/view/26598"
+  },
+  {
+   "doc_id": 26601,
+   "file_name": "herantib-hrtb-adj-301-adjuvant-her2-positive-breast-cancer-icf-us-v2-0.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records/herantib-hrtb-adj-301-adjuvant-her2-positive-breast-cancer-icf-us-v2-0.docx",
+   "preview": "http://localhost:8765/view/26601"
+  }
+ ],
+ "search_text": "adj 301 adjuvant pharma-pipeline-acquisition 9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records 2 documents (1 xlsx, 1 docx) in “9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records” share the phrase “adj 301 adjuvant”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Cascadia Oncology Corp. 18 tables in 1 document. 1 workbooks with 8 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example herantib-her-adj-301-adjuvant-enrollment-and-treatment-repor stands out for activated, text, screened, integer. control field effective date reference report identity herantib enrollment treatment Kestrel Biotherapeutics, Inc. Cascadia Oncology Corp."
+}

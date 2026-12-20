@@ -1,0 +1,760 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/3-0-financial-information-3-1-audited-financials-budgets-and-management-reportin/capital-expenditure",
+ "deal": "grocery-horizontal-merger",
+ "folder": "3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting",
+ "cluster_phrase": "capital expenditure",
+ "cluster_slug": "capital-expenditure",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting” share the phrase “capital expenditure”. They run from 2023 to 2024. Companies named in many of them: Cottonwood Companies, Inc. 2 workbooks with 33 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-capital-expenditure-ledger-replacement-and-compliance stands out for export, detail, substance, controlled.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "source",
+   "workbook",
+   "title",
+   "ledger",
+   "replacement"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Project Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Project ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Project Family",
+    "workbooks": 2
+   },
+   {
+    "name": "Legal Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Fiscal Period",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Cost Center",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 63582,
+   "largest": 97031
+  },
+  "per_document": [
+   {
+    "doc_id": 14663,
+    "file_name": "fy2023-capital-expenditure-ledger-replacement-and-compliance-projects.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "export",
+     "detail",
+     "substance",
+     "controlled",
+     "capitalized",
+     "cabinet",
+     "capx",
+     "recurring"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Export Parameters",
+      "Board Model Tie-Out",
+      "FCF Bridge Extract"
+     ]
+    }
+   },
+   {
+    "doc_id": 14677,
+    "file_name": "fy2024-capital-expenditure-and-store-investment-budget.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "approved",
+     "remodel",
+     "samuel",
+     "kordish",
+     "frank",
+     "amaya",
+     "budget",
+     "merchandising"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Retail Operations, LLC",
+      "Cottonwood Specialty Rx, LLC"
+     ],
+     "sheets": [
+      "00 Cover & Control",
+      "01 Fiscal Calendar",
+      "02 Executive Summary",
+      "03 Category Budget"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 33,
+  "formula_status": {
+   "text": 6,
+   "unsupported": 27
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 14663,
+    "file_name": "fy2023-capital-expenditure-ledger-replacement-and-compliance-projects.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference / Source"
+      ],
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=0"
+      }
+     },
+     {
+      "name": "Export Parameters",
+      "rows": 27,
+      "columns": 5,
+      "headers": [
+       "Parameter",
+       "Value",
+       "Data Type",
+       "Applied To",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=1"
+      }
+     },
+     {
+      "name": "Board Model Tie-Out",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Board Model Sheet",
+       "Board Model Line",
+       "Board Classification",
+       "FY2023 Board Model Amount",
+       "Export Mapped Amount",
+       "Export Relationship",
+       "Variance for Matching Lines",
+       "Source Link"
+      ],
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=2"
+      }
+     },
+     {
+      "name": "FCF Bridge Extract",
+      "rows": 16,
+      "columns": 7,
+      "headers": [
+       "Bridge Line",
+       "Board Classification",
+       "FY2023 Amount",
+       "Absolute Amount",
+       "Formula / Link",
+       "Source Sheet",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=3"
+      }
+     },
+     {
+      "name": "Project Family Summary",
+      "rows": 9,
+      "columns": 12,
+      "headers": [
+       "Project Family",
+       "Capital Project Group",
+       "Board Classification",
+       "Project Type",
+       "Asset Category",
+       "Business Unit",
+       "Location Scope",
+       "FY2023 Cash Capex"
+      ],
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=4"
+      }
+     },
+     {
+      "name": "Project Register",
+      "rows": 37,
+      "columns": 12,
+      "headers": [
+       "Project ID",
+       "Project Family",
+       "Project Type",
+       "Board Classification",
+       "Capital Project Group",
+       "Business Unit",
+       "Location Scope",
+       "Asset Category"
+      ],
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=5"
+      }
+     },
+     {
+      "name": "GL Detail Export",
+      "rows": 37,
+      "columns": 25,
+      "headers": [
+       "Journal ID",
+       "Journal Line No.",
+       "Posting Date",
+       "Fiscal Period",
+       "Legal Entity",
+       "Business Unit",
+       "Cost Center",
+       "Project ID"
+      ],
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=6"
+      }
+     },
+     {
+      "name": "Project Type Map",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Project Type",
+       "Project Type Description",
+       "Applicable Project Family",
+       "Board Classification",
+       "Asset Category",
+       "Used In"
+      ],
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=7"
+      }
+     },
+     {
+      "name": "Account Mapping",
+      "rows": 26,
+      "columns": 9,
+      "headers": [
+       "GL Account",
+       "GL Account Description",
+       "Account Type",
+       "Capitalization Status",
+       "Default Board Classification",
+       "Project Family Override Required",
+       "Asset Category",
+       "Used In Project Families"
+      ],
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=8"
+      }
+     },
+     {
+      "name": "Period Pivot",
+      "rows": 53,
+      "columns": 7,
+      "headers": [
+       "Fiscal Period",
+       "Project Family",
+       "Project Type",
+       "Board Classification",
+       "FY2023 Cash Capex",
+       "% of Project Family Total",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=9"
+      }
+     },
+     {
+      "name": "Location Scope Pivot",
+      "rows": 23,
+      "columns": 7,
+      "headers": [
+       "Location Scope",
+       "Project Family",
+       "Project Type",
+       "Asset Category",
+       "Board Classification",
+       "FY2023 Cash Capex",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=10"
+      }
+     },
+     {
+      "name": "Controls",
+      "rows": 19,
+      "columns": 7,
+      "headers": [
+       "Control ID",
+       "Control Description",
+       "Formula",
+       "Expected Value",
+       "Calculated Value",
+       "Variance",
+       "Source Sheets"
+      ],
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 6,
+     "unsupported": 27
+    },
+    "formulas": [
+     {
+      "sheet": "FCF Bridge Extract",
+      "sheet_index": 3,
+      "cell": "E2",
+      "formula": "='Source Tie-Out'!FY2023_Net_Cash_Provided_By_Operating_Activities",
+      "status": "unsupported",
+      "result": "cannot read \"'Source Tie-\"",
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=3"
+      }
+     },
+     {
+      "sheet": "FCF Bridge Extract",
+      "sheet_index": 3,
+      "cell": "E3",
+      "formula": "=-'Capex Summary'!FY2023_Maintenance_Capex",
+      "status": "unsupported",
+      "result": "cannot read \"'Capex Summa\"",
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=3"
+      }
+     },
+     {
+      "sheet": "FCF Bridge Extract",
+      "sheet_index": 3,
+      "cell": "E4",
+      "formula": "=Net_Cash_Provided_By_Operating_Activities+Maintenance_Capex_Input",
+      "status": "unsupported",
+      "result": "name Net_Cash_Provided_By_Operating_Activities",
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=3"
+      }
+     },
+     {
+      "sheet": "FCF Bridge Extract",
+      "sheet_index": 3,
+      "cell": "E5",
+      "formula": "=-'Capex Summary'!FY2023_Growth_Capex",
+      "status": "unsupported",
+      "result": "cannot read \"'Capex Summa\"",
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=3"
+      }
+     },
+     {
+      "sheet": "FCF Bridge Extract",
+      "sheet_index": 3,
+      "cell": "E6",
+      "formula": "=-SUM('Project Family Summary'!FY2023_Cash_Capex where Included_In_Export_Subtotal=TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=3"
+      }
+     },
+     {
+      "sheet": "FCF Bridge Extract",
+      "sheet_index": 3,
+      "cell": "E7",
+      "formula": "=Growth_Capex-Recurring_Replacement_and_Compliance_Projects",
+      "status": "unsupported",
+      "result": "name Growth_Capex",
+      "link": {
+       "doc_id": 14663,
+       "preview": "http://localhost:8765/view/14663",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14663&idx=3"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 14677,
+    "file_name": "fy2024-capital-expenditure-and-store-investment-budget.xlsx",
+    "sheet_count": 17,
+    "sheets": [
+     {
+      "name": "00 Cover & Control",
+      "rows": 28,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Unit",
+       "Source or Link",
+       "Responsible Party"
+      ],
+      "link": {
+       "doc_id": 14677,
+       "preview": "http://localhost:8765/view/14677",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14677&idx=0"
+      }
+     },
+     {
+      "name": "01 Fiscal Calendar",
+      "rows": 14,
+      "columns": 8,
+      "headers": [
+       "Fiscal Period",
+       "Quarter",
+       "Period Start Date",
+       "Period End Date",
+       "Weeks",
+       "Capex Budget Column",
+       "Cash Flow Column",
+       "In-Service Quarter"
+      ],
+      "link": {
+       "doc_id": 14677,
+       "preview": "http://localhost:8765/view/14677",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14677&idx=1"
+      }
+     },
+     {
+      "name": "02 Executive Summary",
+      "rows": 28,
+      "columns": 9,
+      "headers": [
+       "Summary Line",
+       "Business Case Category",
+       "Project Family Mapping",
+       "Primary Operator",
+       "Maintenance/Growth Classification",
+       "FY2024 Budget $M",
+       "Share of Total Capex %",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 14677,
+       "preview": "http://localhost:8765/view/14677",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14677&idx=2"
+      }
+     },
+     {
+      "name": "03 Category Budget",
+      "rows": 10,
+      "columns": 24,
+      "headers": [
+       "Business Case Category",
+       "Project Family Mapping",
+       "Project Type Mapping",
+       "Responsible Entity",
+       "Project Owner",
+       "Approval Status",
+       "Budget Approver",
+       "Maintenance/Growth Classification"
+      ],
+      "link": {
+       "doc_id": 14677,
+       "preview": "http://localhost:8765/view/14677",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14677&idx=3"
+      }
+     },
+     {
+      "name": "04 Project Ledger",
+      "rows": 51,
+      "columns": 36,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Year End",
+       "Project ID",
+       "Project Name",
+       "Legal Entity",
+       "Cost Center",
+       "Facility or Banner",
+       "Location"
+      ],
+      "link": {
+       "doc_id": 14677,
+       "preview": "http://localhost:8765/view/14677",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14677&idx=4"
+      }
+     },
+     {
+      "name": "05 Store Remodel & Growth",
+      "rows": 20,
+      "columns": 16,
+      "headers": [
+       "Facility or Banner",
+       "Location Group",
+       "State or Region",
+       "Project Family",
+       "Project Type",
+       "Business Case Category",
+       "Project Owner",
+       "Approval Status"
+      ],
+      "link": {
+       "doc_id": 14677,
+       "preview": "http://localhost:8765/view/14677",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14677&idx=5"
+      }
+     },
+     {
+      "name": "06 Refrigeration HVAC Lifecycle",
+      "rows": 10,
+      "columns": 14,
+      "headers": [
+       "Facility or Banner",
+       "Location Group",
+       "State or Region",
+       "Project Family",
+       "Project Type",
+       "Business Case Category",
+       "Project Owner",
+       "Approval Status"
+      ],
+      "link": {
+       "doc_id": 14677,
+       "preview": "http://localhost:8765/view/14677",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14677&idx=6"
+      }
+     },
+     {
+      "name": "07 Pharmacy Compliance Fixtures",
+      "rows": 11,
+      "columns": 14,
+      "headers": [
+       "Legal Entity",
+       "Facility or Banner",
+       "Location Group",
+       "Project Family",
+       "Project Type",
+       "Business Case Category",
+       "Project Owner",
+       "Approval Status"
+      ],
+      "link": {
+       "doc_id": 14677,
+       "preview": "http://localhost:8765/view/14677",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14677&idx=7"
+      }
+     },
+     {
+      "name": "08 POS Security Lifecycle",
+      "rows": 8,
+      "columns": 13,
+      "headers": [
+       "Facility or Banner",
+       "Location Group",
+       "Project Family",
+       "Project Type",
+       "Business Case Category",
+       "Project Owner",
+       "Approval Status",
+       "In-Service Quarter"
+      ],
+      "link": {
+       "doc_id": 14677,
+       "preview": "http://localhost:8765/view/14677",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14677&idx=8"
+      }
+     },
+     {
+      "name": "09 IT Platform Investments",
+      "rows": 12,
+      "columns": 14,
+      "headers": [
+       "Platform Workstream",
+       "Legal Entity",
+       "Facility or Banner",
+       "Location",
+       "Project Family",
+       "Project Type",
+       "Business Case Category",
+       "Project Owner"
+      ],
+      "link": {
+       "doc_id": 14677,
+       "preview": "http://localhost:8765/view/14677",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14677&idx=9"
+      }
+     },
+     {
+      "name": "10 In-Service & Cash Flow",
+      "rows": 18,
+      "columns": 13,
+      "headers": [
+       "Period or Quarter",
+       "Period Start Date",
+       "Period End Date",
+       "Cash Capex Budget $M",
+       "Placed-in-Service Budget $M",
+       "Ending Construction-in-Progress $M",
+       "Store Remodel and Growth $M",
+       "Refrigeration and HVAC Lifecycle $M"
+      ],
+      "link": {
+       "doc_id": 14677,
+       "preview": "http://localhost:8765/view/14677",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14677&idx=10"
+      }
+     },
+     {
+      "name": "11 Maintenance vs Growth",
+      "rows": 12,
+      "columns": 10,
+      "headers": [
+       "Business Case Category",
+       "Maintenance/Growth Classification",
+       "Maintenance Budget $M",
+       "Growth Budget $M",
+       "FY2024 Budget $M",
+       "Maintenance Share %",
+       "Growth Share %",
+       "Project Owner"
+      ],
+      "link": {
+       "doc_id": 14677,
+       "preview": "http://localhost:8765/view/14677",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14677&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14663,
+   "file_name": "fy2023-capital-expenditure-ledger-replacement-and-compliance-projects.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting/fy2023-capital-expenditure-ledger-replacement-and-compliance-projects.xlsx",
+   "preview": "http://localhost:8765/view/14663"
+  },
+  {
+   "doc_id": 14677,
+   "file_name": "fy2024-capital-expenditure-and-store-investment-budget.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting/fy2024-capital-expenditure-and-store-investment-budget.xlsx",
+   "preview": "http://localhost:8765/view/14677"
+  }
+ ],
+ "search_text": "capital expenditure grocery-horizontal-merger 3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting 2 documents (2 xlsx) in “3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting” share the phrase “capital expenditure”. They run from 2023 to 2024. Companies named in many of them: Cottonwood Companies, Inc. 2 workbooks with 33 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-capital-expenditure-ledger-replacement-and-compliance stands out for export, detail, substance, controlled. cover field text value date source workbook title ledger replacement Cottonwood Companies, Inc."
+}

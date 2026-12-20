@@ -1,0 +1,611 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/3-0-tax-3-2-indirect-tax-vat-and-gst/gst-registration",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "3.0 Tax/3.2 Indirect Tax VAT and GST",
+ "cluster_phrase": "gst registration",
+ "cluster_slug": "gst-registration",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Tax/3.2 Indirect Tax VAT and GST” share the phrase “gst registration”. Companies named in many of them: Sentinel Cloud Singapore Pte. Ltd., Sentinel Cloud Security, Inc. 2 workbooks with 11 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy-2024-singapore-gst-registration-and-apac-invoice-reserve- stands out for reserve, amount, cnapp, saas.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "type",
+   "workbook",
+   "title",
+   "singapore",
+   "apac"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Singapore Pte. Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Registration Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Country",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 5014,
+   "largest": 41485
+  },
+  "per_document": [
+   {
+    "doc_id": 3971,
+    "file_name": "fy-2024-singapore-gst-registration-and-apac-invoice-reserve-support.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "reserve",
+     "amount",
+     "cnapp",
+     "saas",
+     "source",
+     "matrix",
+     "sensitivity",
+     "true"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Control",
+      "Source Index",
+      "Parties & GST Registration Prof",
+      "Billing Tax Code Config"
+     ]
+    }
+   },
+   {
+    "doc_id": 3976,
+    "file_name": "international-vat-and-gst-registration-schedule-fy-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "israel",
+     "india",
+     "registrations",
+     "kingdom",
+     "countif",
+     "quarterly",
+     "private",
+     "limited"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud UK Ltd.",
+      "Sentinel Cloud India Private Limited",
+      "Sentinel Cloud Israel Ltd."
+     ],
+     "sheets": [
+      "Workbook Info",
+      "Registration Schedule",
+      "Filing Summary",
+      "Invoice Number Display"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 11,
+  "formula_status": {
+   "computed": 2,
+   "ok": 8,
+   "unsupported": 1
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 5668,
+    "refs": 1,
+    "link": {
+     "doc_id": 5668,
+     "preview": "http://localhost:8765/view/5668"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 3971,
+    "file_name": "fy-2024-singapore-gst-registration-and-apac-invoice-reserve-support.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover & Control",
+      "rows": 35,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Data Type",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 3971,
+       "preview": "http://localhost:8765/view/3971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3971&idx=0"
+      }
+     },
+     {
+      "name": "Source Index",
+      "rows": 10,
+      "columns": 6,
+      "headers": [
+       "Source ID",
+       "Source Title / Record",
+       "Source Type",
+       "Exact Reference",
+       "Effective Date or Period",
+       "Data Points Used"
+      ],
+      "link": {
+       "doc_id": 3971,
+       "preview": "http://localhost:8765/view/3971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3971&idx=1"
+      }
+     },
+     {
+      "name": "Parties & GST Registration Prof",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Party / Entity Legal Name",
+       "Short Name",
+       "Role in Workbook",
+       "Jurisdiction",
+       "Parent / Related Entity",
+       "Identifier Type",
+       "Identifier Value",
+       "Registered Office / Address"
+      ],
+      "link": {
+       "doc_id": 3971,
+       "preview": "http://localhost:8765/view/3971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3971&idx=2"
+      }
+     },
+     {
+      "name": "Billing Tax Code Config",
+      "rows": 3,
+      "columns": 16,
+      "headers": [
+       "Config ID",
+       "Entity",
+       "UEN",
+       "Country",
+       "Product Description",
+       "Revenue Stream",
+       "Effective From",
+       "Effective To"
+      ],
+      "link": {
+       "doc_id": 3971,
+       "preview": "http://localhost:8765/view/3971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3971&idx=3"
+      }
+     },
+     {
+      "name": "APAC Invoice Support Jan-Nov",
+      "rows": 13,
+      "columns": 16,
+      "headers": [
+       "Month",
+       "Period Start",
+       "Period End",
+       "Issuing Entity",
+       "UEN",
+       "Country",
+       "Product Description",
+       "Revenue Stream"
+      ],
+      "link": {
+       "doc_id": 3971,
+       "preview": "http://localhost:8765/view/3971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3971&idx=4"
+      }
+     },
+     {
+      "name": "GST Sensitivity Calculation",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Calculation Line ID",
+       "Month / Period",
+       "Invoice Amount Excluding Tax",
+       "Tax Amount Shown on Invoices",
+       "Applicable GST Rate",
+       "Computed GST at Applicable Rate",
+       "Computation Status",
+       "Formula / Basis"
+      ],
+      "link": {
+       "doc_id": 3971,
+       "preview": "http://localhost:8765/view/3971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3971&idx=5"
+      }
+     },
+     {
+      "name": "Taxability Matrix Extract",
+      "rows": 3,
+      "columns": 19,
+      "headers": [
+       "Matrix Row ID",
+       "Entity",
+       "Country",
+       "Registration Status",
+       "Registration Effective Date",
+       "Product Description",
+       "Revenue Stream",
+       "GST Collection Flag"
+      ],
+      "link": {
+       "doc_id": 3971,
+       "preview": "http://localhost:8765/view/3971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3971&idx=6"
+      }
+     },
+     {
+      "name": "Reserve Account Mapping",
+      "rows": 3,
+      "columns": 13,
+      "headers": [
+       "Mapping ID",
+       "Taxpayer / Local Entity",
+       "Parent / Consolidation Owner",
+       "Reserve Line ID",
+       "Reserve Line Item",
+       "Reserve Category",
+       "Jurisdiction / Country",
+       "Reserve Account Group"
+      ],
+      "link": {
+       "doc_id": 3971,
+       "preview": "http://localhost:8765/view/3971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3971&idx=7"
+      }
+     },
+     {
+      "name": "Reserve Rollforward & Tie-Out",
+      "rows": 3,
+      "columns": 16,
+      "headers": [
+       "Reserve Line ID",
+       "Reserve Line Item",
+       "Entity",
+       "Parent / Consolidation Owner",
+       "Jurisdiction / Country",
+       "Currency",
+       "Opening Reserve at 2024-01-01",
+       "FY 2024 Additions Recorded"
+      ],
+      "link": {
+       "doc_id": 3971,
+       "preview": "http://localhost:8765/view/3971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3971&idx=8"
+      }
+     },
+     {
+      "name": "Reserve Detail",
+      "rows": 3,
+      "columns": 19,
+      "headers": [
+       "Reserve Detail ID",
+       "Reserve Line ID",
+       "Entity",
+       "UEN",
+       "Jurisdiction / Country",
+       "Product Description",
+       "Revenue Stream",
+       "Invoice Support Period"
+      ],
+      "link": {
+       "doc_id": 3971,
+       "preview": "http://localhost:8765/view/3971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3971&idx=9"
+      }
+     },
+     {
+      "name": "Controls & Tie-Outs",
+      "rows": 33,
+      "columns": 6,
+      "headers": [
+       "Tie-Out ID",
+       "Tie-Out Description",
+       "Expected Value",
+       "Calculated / Located Value",
+       "Formula or Source",
+       "Tie-Out Result"
+      ],
+      "link": {
+       "doc_id": 3971,
+       "preview": "http://localhost:8765/view/3971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3971&idx=10"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 84,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Field Name",
+       "Data Type",
+       "Definition",
+       "Allowed Values / Format"
+      ],
+      "link": {
+       "doc_id": 3971,
+       "preview": "http://localhost:8765/view/3971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3971&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 3976,
+    "file_name": "international-vat-and-gst-registration-schedule-fy-2024.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Workbook Info",
+      "rows": 12,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 3976,
+       "preview": "http://localhost:8765/view/3976",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3976&idx=0"
+      }
+     },
+     {
+      "name": "Registration Schedule",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Country",
+       "Tax Regime",
+       "Registrant Legal Entity",
+       "Registration Number Type",
+       "Registration Number",
+       "Registration Effective Date",
+       "Certificate Issue Date",
+       "Invoice-Number Display Start Date"
+      ],
+      "link": {
+       "doc_id": 3976,
+       "preview": "http://localhost:8765/view/3976",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3976&idx=1"
+      }
+     },
+     {
+      "name": "Filing Summary",
+      "rows": 12,
+      "columns": 4,
+      "headers": [
+       "Summary Item",
+       "Formula or Link (formula/text)",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3976,
+       "preview": "http://localhost:8765/view/3976",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3976&idx=2"
+      }
+     },
+     {
+      "name": "Invoice Number Display",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Country",
+       "Tax Regime",
+       "Registrant Legal Entity",
+       "Registration Number",
+       "Registration Effective Date",
+       "Invoice-Number Display Start Date",
+       "Invoice Use Note"
+      ],
+      "link": {
+       "doc_id": 3976,
+       "preview": "http://localhost:8765/view/3976",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3976&idx=3"
+      }
+     },
+     {
+      "name": "Entity Reference",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Registrant Legal Entity",
+       "Short Name",
+       "Tax Regime(s)",
+       "Jurisdiction",
+       "Parent",
+       "Function",
+       "Registered Office",
+       "Entity Identifier"
+      ],
+      "link": {
+       "doc_id": 3976,
+       "preview": "http://localhost:8765/view/3976",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3976&idx=4"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 2,
+     "ok": 8,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Filing Summary",
+      "sheet_index": 2,
+      "cell": "B3",
+      "formula": "=COUNTA('Registration Schedule'!A2:A5)",
+      "status": "ok",
+      "result": "4",
+      "link": {
+       "doc_id": 3976,
+       "preview": "http://localhost:8765/view/3976",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3976&idx=2"
+      }
+     },
+     {
+      "sheet": "Filing Summary",
+      "sheet_index": 2,
+      "cell": "B4",
+      "formula": "=COUNTIF('Registration Schedule'!J2:J5,\"Active\")",
+      "status": "ok",
+      "result": "4",
+      "link": {
+       "doc_id": 3976,
+       "preview": "http://localhost:8765/view/3976",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3976&idx=2"
+      }
+     },
+     {
+      "sheet": "Filing Summary",
+      "sheet_index": 2,
+      "cell": "B5",
+      "formula": "=COUNTIF('Registration Schedule'!B2:B5,\"VAT\")",
+      "status": "ok",
+      "result": "2",
+      "link": {
+       "doc_id": 3976,
+       "preview": "http://localhost:8765/view/3976",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3976&idx=2"
+      }
+     },
+     {
+      "sheet": "Filing Summary",
+      "sheet_index": 2,
+      "cell": "B6",
+      "formula": "=COUNTIF('Registration Schedule'!B2:B5,\"GST\")",
+      "status": "ok",
+      "result": "2",
+      "link": {
+       "doc_id": 3976,
+       "preview": "http://localhost:8765/view/3976",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3976&idx=2"
+      }
+     },
+     {
+      "sheet": "Filing Summary",
+      "sheet_index": 2,
+      "cell": "B8",
+      "formula": "=COUNTA('Registration Schedule'!G2:G5)",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 3976,
+       "preview": "http://localhost:8765/view/3976",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3976&idx=2"
+      }
+     },
+     {
+      "sheet": "Filing Summary",
+      "sheet_index": 2,
+      "cell": "B9",
+      "formula": "=COUNTA('Registration Schedule'!H2:H5)",
+      "status": "ok",
+      "result": "4",
+      "link": {
+       "doc_id": 3976,
+       "preview": "http://localhost:8765/view/3976",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3976&idx=2"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3971,
+   "file_name": "fy-2024-singapore-gst-registration-and-apac-invoice-reserve-support.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/3.0 Tax/3.2 Indirect Tax VAT and GST/fy-2024-singapore-gst-registration-and-apac-invoice-reserve-support.xlsx",
+   "preview": "http://localhost:8765/view/3971"
+  },
+  {
+   "doc_id": 3976,
+   "file_name": "international-vat-and-gst-registration-schedule-fy-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/3.0 Tax/3.2 Indirect Tax VAT and GST/international-vat-and-gst-registration-schedule-fy-2024.xlsx",
+   "preview": "http://localhost:8765/view/3976"
+  }
+ ],
+ "search_text": "gst registration cybersecurity-tuck-in 3.0 Tax/3.2 Indirect Tax VAT and GST 2 documents (2 xlsx) in “3.0 Tax/3.2 Indirect Tax VAT and GST” share the phrase “gst registration”. Companies named in many of them: Sentinel Cloud Singapore Pte. Ltd., Sentinel Cloud Security, Inc. 2 workbooks with 11 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy-2024-singapore-gst-registration-and-apac-invoice-reserve- stands out for reserve, amount, cnapp, saas. field text value date number type workbook title singapore apac Sentinel Cloud Singapore Pte. Ltd. Sentinel Cloud Security, Inc."
+}

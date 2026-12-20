@@ -1,0 +1,1073 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/6-0-tax-6-1-federal-state-and-foreign-tax-returns-and-provision/return",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "6.0 Tax/6.1 Federal State and Foreign Tax Returns and Provision",
+ "cluster_phrase": "return",
+ "cluster_slug": "return",
+ "parent_cluster": null,
+ "subclusters": [
+  "vat return"
+ ],
+ "member_count": 9,
+ "document_types": {
+  "docx": 9
+ },
+ "summary": {
+  "text": "9 documents (9 docx) in “6.0 Tax/6.1 Federal State and Foreign Tax Returns and Provision” share the phrase “return”. They run from 2022 to 2023. Companies named in many of them: Kestrel Biotherapeutics, Inc., Kestrel Biotherapeutics International GmbH, Kestrel Biotherapeutics UK Ltd. Common headings: Subject. Wording they share: “6.0 Tax/6.1 Federal, State and Foreign Tax Returns and Provision” They contain 384 dollar amounts, from $1,003 to $1.9B, and 111 percentages. 325 tables in 9 documents; a layout with columns reconciliation item, amount repeats in 4 documents. They differ in their subject matter: for example kestrel-canada-2022-gst-hst-annual-return.docx stands out for canada, line, collected, collectible.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "kestrel",
+   "annual",
+   "revenue",
+   "filing",
+   "date",
+   "document",
+   "identification",
+   "sales",
+   "biotherapeutics",
+   "maintained"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 3,
+  "headings": [
+   {
+    "heading": "Subject",
+    "documents": 3,
+    "link": {
+     "doc_id": 25306,
+     "preview": "http://localhost:8765/view/25306?q=%22Subject%22",
+     "line": 18
+    }
+   }
+  ],
+  "sentences": [
+   {
+    "text": "6.0 Tax/6.1 Federal, State and Foreign Tax Returns and Provision",
+    "documents": 7,
+    "link": {
+     "doc_id": 25306,
+     "preview": "http://localhost:8765/view/25306?q=%226.0+Tax6.1+Federal+State+and+Foreign+Tax+Returns%22",
+     "line": 21
+    }
+   },
+   {
+    "text": "January 1, 2022 through December 31, 2022",
+    "documents": 6,
+    "link": {
+     "doc_id": 25306,
+     "preview": "http://localhost:8765/view/25306?q=%22January+1+2022+through+December+31+2022%22",
+     "line": 42
+    }
+   },
+   {
+    "text": "Return Period: January 1, 2022 through December 31, 2022",
+    "documents": 3,
+    "link": {
+     "doc_id": 25315,
+     "preview": "http://localhost:8765/view/25315?q=%22Return+Period+January+1+2022+through+December+31%22",
+     "line": 3
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 9
+   },
+   {
+    "name": "Kestrel Biotherapeutics International GmbH",
+    "documents": 5
+   },
+   {
+    "name": "Kestrel Biotherapeutics UK Ltd.",
+    "documents": 4
+   }
+  ],
+  "numbers": [
+   {
+    "text": "95 employees",
+    "kind": "quantity",
+    "documents": 2,
+    "context": "95 employees",
+    "link": {
+     "doc_id": 25319,
+     "preview": "http://localhost:8765/view/25319?q=%2295+employees%22",
+     "line": 108
+    }
+   },
+   {
+    "text": "80.00%",
+    "kind": "percent",
+    "documents": 2,
+    "context": "The calculation of £46,000,000 divided by £57,500,000 equals 80.00%. Kestrel UK applied an annual residual input VAT recovery percentage of 80% for the 2022 VAT",
+    "link": {
+     "doc_id": 25319,
+     "preview": "http://localhost:8765/view/25319?q=%2280.00%22",
+     "line": 345
+    }
+   },
+   {
+    "text": "80%",
+    "kind": "percent",
+    "documents": 2,
+    "context": "The final annual calculation used taxable and recoverable supplies of £46,000,000 and total supplies for partial exemption purposes of £57,500,000. The resultin",
+    "link": {
+     "doc_id": 25319,
+     "preview": "http://localhost:8765/view/25319?q=%2280%22",
+     "line": 134
+    }
+   },
+   {
+    "text": "8.0%",
+    "kind": "percent",
+    "documents": 2,
+    "context": "•  Section 6.1 — Cost-Plus Charge, stating that Service Provider invoices Service Recipient for Direct R&D Costs and allocable Indirect R&D Costs incurred for S",
+    "link": {
+     "doc_id": 25315,
+     "preview": "http://localhost:8765/view/25315?q=%228.0%22",
+     "line": 198
+    }
+   },
+   {
+    "text": "7.7%",
+    "kind": "percent",
+    "documents": 2,
+    "context": "7.7% standard-rate Swiss VAT",
+    "link": {
+     "doc_id": 25315,
+     "preview": "http://localhost:8765/view/25315?q=%227.7%22",
+     "line": 249
+    }
+   },
+   {
+    "text": "5%",
+    "kind": "percent",
+    "documents": 2,
+    "context": "5% GST supplies, GST-only provinces and territories",
+    "link": {
+     "doc_id": 25306,
+     "preview": "http://localhost:8765/view/25306?q=%225%22",
+     "line": 174
+    }
+   },
+   {
+    "text": "20%",
+    "kind": "percent",
+    "documents": 2,
+    "context": "The UK standard VAT rate of 20% was applied to standard-rated supplies. Zero-rated supplies were included in the value of outputs for VAT return purposes but di",
+    "link": {
+     "doc_id": 25319,
+     "preview": "http://localhost:8765/view/25319?q=%2220%22",
+     "line": 120
+    }
+   },
+   {
+    "text": "15%",
+    "kind": "percent",
+    "documents": 2,
+    "context": "15% HST supplies, other HST participating provinces",
+    "link": {
+     "doc_id": 25306,
+     "preview": "http://localhost:8765/view/25306?q=%2215%22",
+     "line": 171
+    }
+   },
+   {
+    "text": "13%",
+    "kind": "percent",
+    "documents": 2,
+    "context": "13% HST supplies, primarily Ontario commercial activity",
+    "link": {
+     "doc_id": 25306,
+     "preview": "http://localhost:8765/view/25306?q=%2213%22",
+     "line": 168
+    }
+   },
+   {
+    "text": "$1,282,116",
+    "kind": "money",
+    "documents": 2,
+    "context": "$1,282,116",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%221282116%22",
+     "line": 422
+    }
+   },
+   {
+    "text": "$0",
+    "kind": "money",
+    "documents": 2,
+    "context": "$0",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%220%22",
+     "line": 31
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 9,
+  "date_range": [
+   "2022",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 19721,
+   "largest": 72674
+  },
+  "per_document": [
+   {
+    "doc_id": 25306,
+    "file_name": "kestrel-canada-2022-gst-hst-annual-return.docx",
+    "date": "2022",
+    "distinct_terms": [
+     "canada",
+     "line",
+     "collected",
+     "collectible",
+     "canadian",
+     "reporting",
+     "credits",
+     "supplies"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Currency convention",
+      "CAD 400,000",
+      "2. CRA GST/HST Annual Return Summary",
+      "CAD 7,200,000"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25308,
+    "file_name": "kestrel-canada-q2-2023-gst-hst-return.docx",
+    "date": "2023",
+    "distinct_terms": [
+     "line",
+     "canada",
+     "collected",
+     "canadian",
+     "quarterly",
+     "supplies",
+     "collectible",
+     "credits"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "KESB-CAN-GSTHST-2023-Q2",
+      "2. CRA GST/HST Quarterly Return Summary",
+      "Electronic GST/HST filing through CRA online filing channel",
+      "CAD 2,400,000"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25312,
+    "file_name": "kestrel-japan-h1-2023-consumption-tax-interim-return.docx",
+    "date": "2023",
+    "distinct_terms": [
+     "consumption",
+     "interim",
+     "japan",
+     "input",
+     "output",
+     "payable",
+     "credits",
+     "product"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Kestrel Japan H1 2023 Consumption Tax Interim Return",
+      "Filed August 10, 2023",
+      "Prior-Year Interim Calculation Reference",
+      "Filing Receipt and Submission Summary"
+     ],
+     "numbers": [
+      "50%"
+     ],
+     "companies": [
+      "Kestrel Biotherapeutics K.K.",
+      "Toriyama Global Pharmaceuticals K.K."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25315,
+    "file_name": "kestrel-switzerland-2022-swiss-vat-return-and-registration-schedule.docx",
+    "date": "2022",
+    "distinct_terms": [
+     "swiss",
+     "switzerland",
+     "input",
+     "turnover",
+     "acquisition",
+     "foreign",
+     "registration",
+     "gmbh"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Filing Statement",
+      "Maintained by Tax — Foreign Tax Returns and Provision",
+      "2. Taxpayer Profile",
+      "4. Swiss VAT Return Summary"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25316,
+    "file_name": "kestrel-switzerland-q1-2023-swiss-vat-return.docx",
+    "date": "2023",
+    "distinct_terms": [
+     "swiss",
+     "input",
+     "switzerland",
+     "registration",
+     "acquisition",
+     "turnover",
+     "gmbh",
+     "output"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Taxpayer",
+      "Swiss Federal Tax Administration",
+      "Exhibit H",
+      "Exhibit I"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25319,
+    "file_name": "kestrel-uk-2022-vat-annual-adjustment-return.docx",
+    "date": "2022",
+    "distinct_terms": [
+     "input",
+     "partial",
+     "exemption",
+     "residual",
+     "output",
+     "supplies",
+     "adjustment",
+     "outputs"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Return Period: January 1, 2022 through December 31, 2022",
+      "KBTUK-VAT-2022-AA-001",
+      "MTD-VAT-GB142889021-2022Y-31JAN23-7K4Q9M2P",
+      "UK Operations"
+     ],
+     "numbers": [
+      "78%",
+      "78%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25320,
+    "file_name": "kestrel-uk-q2-2023-vat-return.docx",
+    "date": "2023",
+    "distinct_terms": [
+     "input",
+     "partial",
+     "exemption",
+     "residual",
+     "supplies",
+     "recoverable",
+     "outputs",
+     "rated"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: August 7, 2023",
+      "MTD-VAT-GB142889021-20230630-8Q7L4X2M",
+      "1.  Cover Page and Filing Identification",
+      "3.  Taxpayer Details and UK Business Profile"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25324,
+    "file_name": "washington-b-o-return-preparer-notes-2022-classification-and-receipts.docx",
+    "date": "2022",
+    "distinct_terms": [
+     "washington",
+     "wholesaling",
+     "receipts",
+     "classification",
+     "product",
+     "customer",
+     "package",
+     "ship"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Cross-reference return package",
+      "Status",
+      "Table of Contents",
+      "1. Purpose, Scope and Return Package Reference"
+     ],
+     "numbers": [
+      "$264,900,000",
+      "$264,900,000",
+      "$264,900,000",
+      "$18.6M"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25329,
+    "file_name": "washington-use-tax-self-assessment-return-support-july-2022-through-ju.docx",
+    "date": "2022",
+    "distinct_terms": [
+     "washington",
+     "asset",
+     "code",
+     "excise",
+     "report",
+     "purchases",
+     "fixed",
+     "additions"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Filed returns supported",
+      "1. Filing Support Summary",
+      "January 1, 2023 through June 30, 2023",
+      "2. Taxpayer Identification and Washington Filing Profile"
+     ],
+     "numbers": [
+      "$350,416",
+      "$350,416",
+      "$381,876",
+      "$381,876"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 111,
+   "quantity": 6,
+   "money": 384
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$1,940,000,000",
+    "context": "$1,940,000,000",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%221940000000%22",
+     "line": 339
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,940,000,000,",
+    "context": "The reconciliation reflects the following return support conclusion: of Kestrel’s FY2022 reported revenue of $1,940,000,000, the Washington receipts population carried to the annual B&O return support was $264,900,000. T",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%221940000000%22",
+     "line": 351
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$450M",
+    "context": "•  Approximately $450M capex spent to date.",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%22450M%22",
+     "line": 187
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$312M",
+    "context": "•  Carrying value approximately $312M.",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%22312M%22",
+     "line": 181
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$264,900,000",
+    "context": "$264,900,000",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%22264900000%22",
+     "line": 29
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$264,900,000",
+    "context": "The primary B&O classification supported by this note is Wholesaling. The 2022 Washington product receipts tied to the Wholesaling classification are $264,900,000. The classification support for the 2022 annual return pa",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%22264900000%22",
+     "line": 93
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$264,900,000",
+    "context": "The Washington product receipts identified through this process were mapped to the Wholesaling B&O classification. No Washington receipts were carried in this classification support to the Service and Other Activities cl",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%22264900000%22",
+     "line": 104
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$264,900,000",
+    "context": "The preparer classification support tied the Washington product receipts for Kestrel’s marketed oncology products to the Wholesaling classification. The products reviewed in the Washington receipts population were Lymved",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%22264900000%22",
+     "line": 197
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$264,900,000,",
+    "context": "The Washington activity summary was reviewed together with the taxpayer profile, location schedule, source data register, product receipts mapping, and annual return package cross-reference. The resulting classification ",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%22264900000%22",
+     "line": 198
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$264,900,000",
+    "context": "Product receipts identified from the ERP extract were mapped to Wholesaling for Washington B&O purposes. The products included in the Washington-sourced receipts population were Lymvedan, Uroventix, Cerviax and Herantib.",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%22264900000%22",
+     "line": 294
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$264,900,000",
+    "context": "The Washington customer-location report supported the final Washington B&O Wholesaling receipts population of $264,900,000. The report was retained in the same tax workpaper folder as the 2022 annual return support:",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%22264900000%22",
+     "line": 299
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$264,900,000",
+    "context": "The reconciliation reflects the following return support conclusion: of Kestrel’s FY2022 reported revenue of $1,940,000,000, the Washington receipts population carried to the annual B&O return support was $264,900,000. T",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%22264900000%22",
+     "line": 351
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "20%",
+    "occurrences": 28
+   },
+   {
+    "text": "80%",
+    "occurrences": 24
+   },
+   {
+    "text": "7.7%",
+    "occurrences": 22
+   },
+   {
+    "text": "13%",
+    "occurrences": 7
+   },
+   {
+    "text": "15%",
+    "occurrences": 7
+   },
+   {
+    "text": "5%",
+    "occurrences": 7
+   },
+   {
+    "text": "0.484%",
+    "occurrences": 7
+   },
+   {
+    "text": "80.00%",
+    "occurrences": 3
+   }
+  ],
+  "dollar_range": [
+   "$1,003",
+   "$1.9B"
+  ]
+ },
+ "tables": {
+  "count": 325,
+  "documents_with_tables": 9,
+  "largest": [
+   {
+    "doc_id": 25312,
+    "file_name": "kestrel-japan-h1-2023-consumption-tax-interim-return.docx",
+    "table_index": 64,
+    "rows": 8,
+    "columns": 10,
+    "header": [
+     "Vendor / counterparty",
+     "Invoice date",
+     "Tax period",
+     "Expense category",
+     "Invoice amount excluding consumption tax",
+     "Consumption tax charged",
+     "Creditable input tax",
+     "Payment reference",
+     "Ledger account",
+     "Support file reference"
+    ],
+    "first_rows": [
+     [
+      "Kestrel Biotherapeutics International GmbH and pro",
+      "Jan-Jun 2023",
+      "H1 2023",
+      "Product purchases / imports",
+      "¥22,150,000,000",
+      "¥2,215,000,000",
+      "¥2,215,000,000",
+      "IC/AP clearing"
+     ],
+     [
+      "Freight, customs and logistics providers",
+      "Jan-Jun 2023",
+      "H1 2023",
+      "Logistics and freight",
+      "¥3,900,000,000",
+      "¥390,000,000",
+      "¥390,000,000",
+      "AP clearing"
+     ]
+    ],
+    "introduced_by": "C.4 Vendor Invoice Support Schedule",
+    "summary": "8 rows x 10 columns: Vendor / counterparty, Invoice date, Tax period, Expense category, Invoice amount excluding consumption tax, Consumption tax charged",
+    "link": {
+     "doc_id": 25312,
+     "preview": "http://localhost:8765/view/25312?q=%22Vendor++counterparty%22"
+    }
+   },
+   {
+    "doc_id": 25324,
+    "file_name": "washington-b-o-return-preparer-notes-2022-classification-and-receipts.docx",
+    "table_index": 25,
+    "rows": 19,
+    "columns": 4,
+    "header": [
+     "Review item",
+     "Result",
+     "Workpaper / reference",
+     "Reviewer initials / date field"
+    ],
+    "first_rows": [
+     [
+      "Taxpayer verified — Kestrel Biotherapeutics, Inc.",
+      "Completed",
+      "Taxpayer profile; annual return package cover",
+      "TES / 01-30-2023"
+     ],
+     [
+      "EIN verified — 91-1842307",
+      "Completed",
+      "Taxpayer profile; annual return package cover",
+      "TES / 01-30-2023"
+     ]
+    ],
+    "introduced_by": "The checklist below documents the preparer review items completed for the 2022 Washington B&O classification and receipts support.",
+    "summary": "19 rows x 4 columns: Review item, Result, Workpaper / reference, Reviewer initials / date field",
+    "link": {
+     "doc_id": 25324,
+     "preview": "http://localhost:8765/view/25324?q=%22Review+item%22"
+    }
+   },
+   {
+    "doc_id": 25329,
+    "file_name": "washington-use-tax-self-assessment-return-support-july-2022-through-ju.docx",
+    "table_index": 30,
+    "rows": 15,
+    "columns": 5,
+    "header": [
+     "Review item",
+     "Completed by",
+     "Date",
+     "Workpaper reference",
+     "Status"
+    ],
+    "first_rows": [
+     [
+      "Taxpayer legal name verified: Kestrel Biotherapeut",
+      "Kestrel Tax Department",
+      "2023-07-31",
+      "Taxpayer profile; filed return packages",
+      "Complete"
+     ],
+     [
+      "EIN verified: 91-1842307",
+      "Kestrel Tax Department",
+      "2023-07-31",
+      "Taxpayer profile; return support files",
+      "Complete"
+     ]
+    ],
+    "introduced_by": "The following formal review checklist documents the review of taxpayer information, filed return package cross-references, source support, r",
+    "summary": "15 rows x 5 columns: Review item, Completed by, Date, Workpaper reference, Status",
+    "link": {
+     "doc_id": 25329,
+     "preview": "http://localhost:8765/view/25329?q=%22Review+item%22"
+    }
+   },
+   {
+    "doc_id": 25312,
+    "file_name": "kestrel-japan-h1-2023-consumption-tax-interim-return.docx",
+    "table_index": 34,
+    "rows": 12,
+    "columns": 6,
+    "header": [
+     "Purchase / expense category",
+     "Total input tax recorded in credit ledger",
+     "Creditable input tax",
+     "Non-creditable input tax",
+     "Filed interim return credit amount",
+     "Support reference"
+    ],
+    "first_rows": [
+     [
+      "Product purchases, imports and logistics",
+      "¥2,215,000,000",
+      "¥2,215,000,000",
+      "¥0",
+      "¥2,215,000,000",
+      "Appendix C"
+     ],
+     [
+      "Distribution, freight and service charges",
+      "¥390,000,000",
+      "¥390,000,000",
+      "¥0",
+      "¥390,000,000",
+      "Appendix C"
+     ]
+    ],
+    "introduced_by": "Input credit eligibility is reviewed through tax code mapping, invoice documentation and ledger classification. The filed creditable input c",
+    "summary": "12 rows x 6 columns: Purchase / expense category, Total input tax recorded in credit ledger, Creditable input tax, Non-creditable input tax, Filed interim return credit amount, Support reference",
+    "link": {
+     "doc_id": 25312,
+     "preview": "http://localhost:8765/view/25312?q=%22Purchase++expense+category%22"
+    }
+   },
+   {
+    "doc_id": 25312,
+    "file_name": "kestrel-japan-h1-2023-consumption-tax-interim-return.docx",
+    "table_index": 45,
+    "rows": 9,
+    "columns": 8,
+    "header": [
+     "Vendor / counterparty category",
+     "Ledger account",
+     "Purchase / expense base",
+     "Input consumption tax recorded",
+     "Creditable amount",
+     "Non-creditable amount",
+     "Invoice support reference",
+     "Payment reference"
+    ],
+    "first_rows": [
+     [
+      "Product purchase and supply-chain vendors",
+      "5100 / 1150",
+      "¥22,150,000,000",
+      "¥2,215,000,000",
+      "¥2,215,000,000",
+      "¥0",
+      "AP-PP-2023H1",
+      "Bank/AP clearing"
+     ],
+     [
+      "Freight, customs and logistics vendors",
+      "6200 / 6210",
+      "¥3,900,000,000",
+      "¥390,000,000",
+      "¥390,000,000",
+      "¥0",
+      "AP-LG-2023H1",
+      "Bank/AP clearing"
+     ]
+    ],
+    "introduced_by": "9.2 Vendor Invoice and Accounts Payable Ledger Schedule",
+    "summary": "9 rows x 8 columns: Vendor / counterparty category, Ledger account, Purchase / expense base, Input consumption tax recorded, Creditable amount, Non-creditable amount",
+    "link": {
+     "doc_id": 25312,
+     "preview": "http://localhost:8765/view/25312?q=%22Vendor++counterparty+category%22"
+    }
+   },
+   {
+    "doc_id": 25329,
+    "file_name": "washington-use-tax-self-assessment-return-support-july-2022-through-ju.docx",
+    "table_index": 29,
+    "rows": 14,
+    "columns": 5,
+    "header": [
+     "Review item",
+     "Evidence / workpaper reference",
+     "Completed by",
+     "Date",
+     "Status"
+    ],
+    "first_rows": [
+     [
+      "Taxpayer confirmed as Kestrel Biotherapeutics, Inc",
+      "Taxpayer profile and filed return packages",
+      "Kestrel Tax Department",
+      "2023-07-31",
+      "Complete"
+     ],
+     [
+      "EIN confirmed as 91-1842307",
+      "Taxpayer profile and return support files",
+      "Kestrel Tax Department",
+      "2023-07-31",
+      "Complete"
+     ]
+    ],
+    "introduced_by": "The following review checklist documents the internal review controls performed for this support schedule. The checklist confirms the taxpay",
+    "summary": "14 rows x 5 columns: Review item, Evidence / workpaper reference, Completed by, Date, Status",
+    "link": {
+     "doc_id": 25329,
+     "preview": "http://localhost:8765/view/25329?q=%22Review+item%22"
+    }
+   },
+   {
+    "doc_id": 25316,
+    "file_name": "kestrel-switzerland-q1-2023-swiss-vat-return.docx",
+    "table_index": 1,
+    "rows": 23,
+    "columns": 3,
+    "header": [
+     "Section",
+     "Description",
+     "Page"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Filing Certificate and Return Identification",
+      "3"
+     ],
+     [
+      "2",
+      "Taxpayer Profile and VAT Registration Continuity",
+      "5"
+     ]
+    ],
+    "introduced_by": "Table of Contents",
+    "summary": "23 rows x 3 columns: Section, Description, Page",
+    "link": {
+     "doc_id": 25316,
+     "preview": "http://localhost:8765/view/25316?q=%22Section%22"
+    }
+   },
+   {
+    "doc_id": 25315,
+    "file_name": "kestrel-switzerland-2022-swiss-vat-return-and-registration-schedule.docx",
+    "table_index": 0,
+    "rows": 21,
+    "columns": 3,
+    "header": [
+     "Section",
+     "Description",
+     "Page"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Filing Certificate and Return Identification",
+      "3"
+     ],
+     [
+      "2",
+      "Taxpayer Profile",
+      "5"
+     ]
+    ],
+    "introduced_by": "Table of Contents",
+    "summary": "21 rows x 3 columns: Section, Description, Page",
+    "link": {
+     "doc_id": 25315,
+     "preview": "http://localhost:8765/view/25315?q=%22Section%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": [
+   {
+    "header": [
+     "reconciliation item",
+     "amount"
+    ],
+    "documents": 4
+   },
+   {
+    "header": [
+     "item",
+     "amount"
+    ],
+    "documents": 4
+   },
+   {
+    "header": [
+     "field",
+     "detail"
+    ],
+    "documents": 4
+   },
+   {
+    "header": [
+     "description",
+     "amount"
+    ],
+    "documents": 4
+   },
+   {
+    "header": [
+     "vat return line description",
+     "amount"
+    ],
+    "documents": 2
+   },
+   {
+    "header": [
+     "vat ledger movement",
+     "amount"
+    ],
+    "documents": 2
+   }
+  ]
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 25306,
+   "file_name": "kestrel-canada-2022-gst-hst-annual-return.docx",
+   "type": "docx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.1 Federal State and Foreign Tax Returns and Provision/kestrel-canada-2022-gst-hst-annual-return.docx",
+   "preview": "http://localhost:8765/view/25306"
+  },
+  {
+   "doc_id": 25308,
+   "file_name": "kestrel-canada-q2-2023-gst-hst-return.docx",
+   "type": "docx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.1 Federal State and Foreign Tax Returns and Provision/kestrel-canada-q2-2023-gst-hst-return.docx",
+   "preview": "http://localhost:8765/view/25308"
+  },
+  {
+   "doc_id": 25312,
+   "file_name": "kestrel-japan-h1-2023-consumption-tax-interim-return.docx",
+   "type": "docx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.1 Federal State and Foreign Tax Returns and Provision/kestrel-japan-h1-2023-consumption-tax-interim-return.docx",
+   "preview": "http://localhost:8765/view/25312"
+  },
+  {
+   "doc_id": 25315,
+   "file_name": "kestrel-switzerland-2022-swiss-vat-return-and-registration-schedule.docx",
+   "type": "docx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.1 Federal State and Foreign Tax Returns and Provision/kestrel-switzerland-2022-swiss-vat-return-and-registration-schedule.docx",
+   "preview": "http://localhost:8765/view/25315"
+  },
+  {
+   "doc_id": 25316,
+   "file_name": "kestrel-switzerland-q1-2023-swiss-vat-return.docx",
+   "type": "docx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.1 Federal State and Foreign Tax Returns and Provision/kestrel-switzerland-q1-2023-swiss-vat-return.docx",
+   "preview": "http://localhost:8765/view/25316"
+  },
+  {
+   "doc_id": 25319,
+   "file_name": "kestrel-uk-2022-vat-annual-adjustment-return.docx",
+   "type": "docx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.1 Federal State and Foreign Tax Returns and Provision/kestrel-uk-2022-vat-annual-adjustment-return.docx",
+   "preview": "http://localhost:8765/view/25319"
+  },
+  {
+   "doc_id": 25320,
+   "file_name": "kestrel-uk-q2-2023-vat-return.docx",
+   "type": "docx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.1 Federal State and Foreign Tax Returns and Provision/kestrel-uk-q2-2023-vat-return.docx",
+   "preview": "http://localhost:8765/view/25320"
+  },
+  {
+   "doc_id": 25324,
+   "file_name": "washington-b-o-return-preparer-notes-2022-classification-and-receipts.docx",
+   "type": "docx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.1 Federal State and Foreign Tax Returns and Provision/washington-b-o-return-preparer-notes-2022-classification-and-receipts.docx",
+   "preview": "http://localhost:8765/view/25324"
+  },
+  {
+   "doc_id": 25329,
+   "file_name": "washington-use-tax-self-assessment-return-support-july-2022-through-ju.docx",
+   "type": "docx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.1 Federal State and Foreign Tax Returns and Provision/washington-use-tax-self-assessment-return-support-july-2022-through-ju.docx",
+   "preview": "http://localhost:8765/view/25329"
+  }
+ ],
+ "search_text": "return pharma-pipeline-acquisition 6.0 Tax/6.1 Federal State and Foreign Tax Returns and Provision 9 documents (9 docx) in “6.0 Tax/6.1 Federal State and Foreign Tax Returns and Provision” share the phrase “return”. They run from 2022 to 2023. Companies named in many of them: Kestrel Biotherapeutics, Inc., Kestrel Biotherapeutics International GmbH, Kestrel Biotherapeutics UK Ltd. Common headings: Subject. Wording they share: “6.0 Tax/6.1 Federal, State and Foreign Tax Returns and Provision” They contain 384 dollar amounts, from $1,003 to $1.9B, and 111 percentages. 325 tables in 9 documents; a layout with columns reconciliation item, amount repeats in 4 documents. They differ in their subject matter: for example kestrel-canada-2022-gst-hst-annual-return.docx stands out for canada, line, collected, collectible. kestrel annual revenue filing date document identification sales biotherapeutics maintained Kestrel Biotherapeutics, Inc. Kestrel Biotherapeutics International GmbH Kestrel Biotherapeutics UK Ltd. Subject"
+}

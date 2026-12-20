@@ -1,0 +1,860 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/12-0-human-resources-and-benefits-12-1-employee-and-contractor-population-data/badge-access-and-timekeeping-export",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data",
+ "cluster_phrase": "badge access and timekeeping export",
+ "cluster_slug": "badge-access-and-timekeeping-export",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data” share the phrase “badge access and timekeeping export”. Sheets they share: Data Dictionary, Cover, Control Totals. 2 workbooks with 254 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example bellevue-hq-badge-access-and-timekeeping-export-q2-2023.xlsx stands out for weekly, sumifs, bellevue, roster.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "reference",
+   "document",
+   "title",
+   "effective",
+   "date"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data Dictionary",
+    "workbooks": 2
+   },
+   {
+    "name": "Cover",
+    "workbooks": 2
+   },
+   {
+    "name": "Control Totals",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Work Location",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source / Formula",
+    "workbooks": 2
+   },
+   {
+    "name": "Period Start Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Period End Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Pay Period",
+    "workbooks": 2
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Employee Count",
+    "workbooks": 2
+   },
+   {
+    "name": "Department",
+    "workbooks": 2
+   },
+   {
+    "name": "Definition / Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 27380,
+   "largest": 37871
+  },
+  "per_document": [
+   {
+    "doc_id": 23576,
+    "file_name": "bellevue-hq-badge-access-and-timekeeping-export-q2-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "weekly",
+     "sumifs",
+     "bellevue",
+     "roster",
+     "headquarters",
+     "corporate",
+     "administrative",
+     "right"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics, Inc.",
+      "Cascadia Oncology Corp."
+     ],
+     "sheets": [
+      "Employee Roster - Bellevue HQ",
+      "Badge Zone Reference",
+      "Pay and Week Calendar",
+      "Weekly Timekeeping"
+     ]
+    }
+   },
+   {
+    "doc_id": 23640,
+    "file_name": "zug-office-and-pilot-lab-badge-access-and-timekeeping-export-jan-jul-2.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "pilot",
+     "supply",
+     "emps",
+     "chain",
+     "quality",
+     "administration",
+     "international",
+     "gmbh"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics International GmbH"
+     ],
+     "sheets": [
+      "Pay Period Calendar",
+      "Function Department Map",
+      "Zug Employee Census Map",
+      "Access Zone Reference"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 254,
+  "formula_status": {
+   "computed": 130,
+   "error": 39,
+   "ok": 3,
+   "unsupported": 82
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 23576,
+    "file_name": "bellevue-hq-badge-access-and-timekeeping-export-q2-2023.xlsx",
+    "sheet_count": 16,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=0"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 26,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies To Sheets",
+       "Allowed Values / Format",
+       "Definition / Notes"
+      ],
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=1"
+      }
+     },
+     {
+      "name": "Employee Roster - Bellevue HQ",
+      "rows": 2,
+      "columns": 20,
+      "headers": [
+       "Anonymized Employee ID",
+       "Employing Entity",
+       "Record Owner",
+       "Work State",
+       "Work Location",
+       "Facility Name",
+       "Facility Address",
+       "Active Status"
+      ],
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=2"
+      }
+     },
+     {
+      "name": "Badge Zone Reference",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Badge Access Zone Code",
+       "Badge Access Zone Name",
+       "Facility Area / Floor",
+       "Facility",
+       "Primary Headquarters Groups",
+       "Access Zone Description"
+      ],
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=3"
+      }
+     },
+     {
+      "name": "Pay and Week Calendar",
+      "rows": 20,
+      "columns": 8,
+      "headers": [
+       "Record Type",
+       "Period ID",
+       "Period Start Date",
+       "Period End Date",
+       "Pay Period Label",
+       "Week Label",
+       "Business Days in Covered Period",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=4"
+      }
+     },
+     {
+      "name": "Weekly Timekeeping",
+      "rows": 2,
+      "columns": 16,
+      "headers": [
+       "Anonymized Employee ID",
+       "Employing Entity",
+       "Record Owner",
+       "Work Location",
+       "Department",
+       "Headquarters Group (enum)",
+       "Job Code",
+       "Week Label"
+      ],
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=5"
+      }
+     },
+     {
+      "name": "Badge Timekeeping Detail",
+      "rows": 2,
+      "columns": 22,
+      "headers": [
+       "Anonymized Employee ID",
+       "Employing Entity",
+       "Record Owner",
+       "Work Location",
+       "Facility Name",
+       "Facility Address",
+       "Department",
+       "Headquarters Group (enum)"
+      ],
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=6"
+      }
+     },
+     {
+      "name": "HQ Group Summary",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Headquarters Group",
+       "Department Count",
+       "Employee Count",
+       "Percent of Bellevue HQ Population",
+       "Weekly Timekeeping Rows",
+       "Badge-Day Rows",
+       "Total Weekly Recorded Hours",
+       "Average Weekly Recorded Hours per Employee Week"
+      ],
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=7"
+      }
+     },
+     {
+      "name": "Pay Period Summary",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Pay Period",
+       "Period Start Date",
+       "Period End Date",
+       "Bellevue HQ Employee Count",
+       "Badge-Day Rows",
+       "Distinct Badge Employee IDs",
+       "Total Weekly Recorded Hours",
+       "Regular Hours"
+      ],
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=8"
+      }
+     },
+     {
+      "name": "R&D Summary",
+      "rows": 8,
+      "columns": 11,
+      "headers": [
+       "Headquarters Group",
+       "Department",
+       "Employee Count",
+       "Weekly Timekeeping Rows",
+       "Badge-Day Rows",
+       "Total Weekly Recorded Hours",
+       "Regular Hours",
+       "Overtime Hours"
+      ],
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=9"
+      }
+     },
+     {
+      "name": "Corporate Summary",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Headquarters Group",
+       "Department",
+       "Employee Count",
+       "Weekly Timekeeping Rows",
+       "Badge-Day Rows",
+       "Total Weekly Recorded Hours",
+       "Regular Hours",
+       "Overtime Hours"
+      ],
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=10"
+      }
+     },
+     {
+      "name": "Commercial Operations Summary",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Headquarters Group",
+       "Department",
+       "Employee Count",
+       "Weekly Timekeeping Rows",
+       "Badge-Day Rows",
+       "Total Weekly Recorded Hours",
+       "Regular Hours",
+       "Overtime Hours"
+      ],
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 130,
+     "error": 39,
+     "ok": 3,
+     "unsupported": 69
+    },
+    "formulas": [
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 15,
+      "cell": "B6",
+      "formula": "='HQ Group Summary'!C8",
+      "status": "ok",
+      "result": "1180",
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=15"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 15,
+      "cell": "B19",
+      "formula": "=SUM('HQ Group Summary'!C2:C7)",
+      "status": "ok",
+      "result": "1180",
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=15"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 15,
+      "cell": "B20",
+      "formula": "=SUM('Pay Period Summary'!E2:E7)",
+      "status": "ok",
+      "result": "46800 (46,800)",
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=15"
+      }
+     },
+     {
+      "sheet": "Employee Roster - Bellevue HQ",
+      "sheet_index": 2,
+      "cell": "A2",
+      "formula": "=LET(n,SEQUENCE(1180),IF(MOD(n,17)=0,\"CASC-US-\",\"KESB-US-\")&TEXT(n,\"0000\"))",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=2"
+      }
+     },
+     {
+      "sheet": "Employee Roster - Bellevue HQ",
+      "sheet_index": 2,
+      "cell": "B2",
+      "formula": "=LET(n,SEQUENCE(1180),IF(MOD(n,17)=0,\"Cascadia Oncology Corp.\",\"Kestrel Biotherapeutics, Inc.\"))",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=2"
+      }
+     },
+     {
+      "sheet": "Employee Roster - Bellevue HQ",
+      "sheet_index": 2,
+      "cell": "C2",
+      "formula": "=IF(SEQUENCE(1180)>0,\"Kestrel Biotherapeutics, Inc.\")",
+      "status": "unsupported",
+      "result": "function SEQUENCE",
+      "link": {
+       "doc_id": 23576,
+       "preview": "http://localhost:8765/view/23576",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23576&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 23640,
+    "file_name": "zug-office-and-pilot-lab-badge-access-and-timekeeping-export-jan-jul-2.xlsx",
+    "sheet_count": 16,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 18,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=0"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 26,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies To Sheet(s)",
+       "Allowed Values / Format",
+       "Definition / Notes"
+      ],
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=1"
+      }
+     },
+     {
+      "name": "Pay Period Calendar",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Pay Period",
+       "Period Start Date",
+       "Period End Date",
+       "Calendar Days",
+       "Weekdays",
+       "Covered Period Flag",
+       "Timekeeping Close Date",
+       "Workbook Effective Date"
+      ],
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=2"
+      }
+     },
+     {
+      "name": "Function Department Map",
+      "rows": 22,
+      "columns": 6,
+      "headers": [
+       "Function Group",
+       "Department",
+       "Employee Census Count",
+       "Primary Access Zone",
+       "Work Location",
+       "Employer / Record Owner"
+      ],
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=3"
+      }
+     },
+     {
+      "name": "Zug Employee Census Map",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "Employee ID",
+       "HRIS Census Reference Date",
+       "Employer / Record Owner",
+       "Country",
+       "Canton",
+       "Work Location",
+       "Function Group",
+       "Department"
+      ],
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=4"
+      }
+     },
+     {
+      "name": "Access Zone Reference",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Access Zone Code",
+       "Access Zone Name",
+       "Location",
+       "Area Description",
+       "Eligible Function Group(s)",
+       "Badge Count Rule"
+      ],
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=5"
+      }
+     },
+     {
+      "name": "Daily Badge Timekeeping Detail",
+      "rows": 2,
+      "columns": 17,
+      "headers": [
+       "Employee ID",
+       "Record Date",
+       "Pay Period",
+       "Employer / Record Owner",
+       "Work Location",
+       "Country",
+       "Canton",
+       "Function Group"
+      ],
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=6"
+      }
+     },
+     {
+      "name": "Employee Pay Period Summary",
+      "rows": 2,
+      "columns": 18,
+      "headers": [
+       "Employee ID",
+       "Pay Period",
+       "Employer / Record Owner",
+       "Work Location",
+       "Function Group",
+       "Department",
+       "Calendar Days in Pay Period",
+       "Badge Days"
+      ],
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=7"
+      }
+     },
+     {
+      "name": "Badge Activity Summary",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "Pay Period",
+       "Access Zone",
+       "Function Group",
+       "Employee Count with Badge Entries",
+       "Badge Days",
+       "Total Badge Entries",
+       "Average Entries per Badge Day",
+       "Recorded Hours on Badge Days"
+      ],
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=8"
+      }
+     },
+     {
+      "name": "Approval Status Summary",
+      "rows": 2,
+      "columns": 7,
+      "headers": [
+       "Pay Period",
+       "Function Group",
+       "Local Manager Approval Status",
+       "Daily Row Count",
+       "Employee Count",
+       "Recorded Hours",
+       "Percent of Function Pay-Period Rows"
+      ],
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=9"
+      }
+     },
+     {
+      "name": "Commercial Regulatory Summary",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "Pay Period",
+       "Function Group",
+       "Department",
+       "Employee Census Count",
+       "Daily Detail Row Count",
+       "Badge Days",
+       "Total Badge Entries",
+       "Recorded Hours"
+      ],
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=10"
+      }
+     },
+     {
+      "name": "Finance Supply-Chain Summary",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "Pay Period",
+       "Function Group",
+       "Department",
+       "Employee Census Count",
+       "Daily Detail Row Count",
+       "Badge Days",
+       "Total Badge Entries",
+       "Recorded Hours"
+      ],
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 13
+    },
+    "formulas": [
+     {
+      "sheet": "Zug Employee Census Map",
+      "sheet_index": 4,
+      "cell": "A2",
+      "formula": "=LET(e,SEQUENCE(240),s,{1,49,79,97,113,137,149,177,189,199,207,217,227,233,237},fg,{\"commercial/regulatory\",\"commercial/regulatory\",\"commercial/regulatory\",\"commercial/regulatory\",\"finance/supply-chai",
+      "status": "unsupported",
+      "result": "cannot read '{1,49,79,97,'",
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=4"
+      }
+     },
+     {
+      "sheet": "Daily Badge Timekeeping Detail",
+      "sheet_index": 6,
+      "cell": "A2",
+      "formula": "=LET(r,SEQUENCE(50880),id,1+MOD(r-1,240),d,DATE(2023,1,1)+INT((r-1)/240),s,{1,49,79,97,113,137,149,177,189,199,207,217,227,233,237},fg,LOOKUP(id,s,{\"commercial/regulatory\",\"commercial/regulatory\",\"com",
+      "status": "unsupported",
+      "result": "cannot read '{1,49,79,97,'",
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=6"
+      }
+     },
+     {
+      "sheet": "Employee Pay Period Summary",
+      "sheet_index": 7,
+      "cell": "A2",
+      "formula": "=LET(r,SEQUENCE(1680),id,1+MOD(r-1,240),mi,1+INT((r-1)/240),p,TEXT(DATE(2023,mi,1),\"yyyy-mm\"),cal,CHOOSE(mi,31,28,31,30,31,30,31),wd,CHOOSE(mi,22,20,23,20,23,22,21),s,{1,49,79,97,113,137,149,177,189,1",
+      "status": "unsupported",
+      "result": "cannot read '{1,49,79,97,'",
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=7"
+      }
+     },
+     {
+      "sheet": "Badge Activity Summary",
+      "sheet_index": 8,
+      "cell": "A2",
+      "formula": "=LET(r,SEQUENCE(56),mi,1+INT((r-1)/8),ci,1+MOD(r-1,8),pp,TEXT(DATE(2023,mi,1),\"yyyy-mm\"),zone,CHOOSE(ci,\"ZUG-GEN\",\"ZUG-REG\",\"ZUG-FIN\",\"ZUG-ADM\",\"ZUG-GEN\",\"ZUG-QA\",\"ZUG-PILOT\",\"All active zones\"),fg,CH",
+      "status": "unsupported",
+      "result": "name r",
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=8"
+      }
+     },
+     {
+      "sheet": "Approval Status Summary",
+      "sheet_index": 9,
+      "cell": "A2",
+      "formula": "=LET(r,SEQUENCE(175),si,1+MOD(r-1,5),gi,1+MOD(INT((r-1)/5),5),mi,1+INT((r-1)/25),fg,CHOOSE(gi,\"commercial/regulatory\",\"finance/supply-chain\",\"administration\",\"quality assurance\",\"research/pilot-lab\"),",
+      "status": "unsupported",
+      "result": "name r",
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=9"
+      }
+     },
+     {
+      "sheet": "Commercial Regulatory Summary",
+      "sheet_index": 10,
+      "cell": "A2",
+      "formula": "=LET(x,SEQUENCE(36),dn,4,g,\"commercial/regulatory\",d,{\"EU Commercial and Regulatory Hub\";\"Regulatory Affairs\";\"Medical Affairs\";\"Market Access\"},cnt,{48;30;18;16},z,{\"ZUG-GEN\";\"ZUG-REG\";\"ZUG-GEN\";\"ZUG",
+      "status": "unsupported",
+      "result": "cannot read '{\"EU Commerc'",
+      "link": {
+       "doc_id": 23640,
+       "preview": "http://localhost:8765/view/23640",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23640&idx=10"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 23576,
+   "file_name": "bellevue-hq-badge-access-and-timekeeping-export-q2-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data/bellevue-hq-badge-access-and-timekeeping-export-q2-2023.xlsx",
+   "preview": "http://localhost:8765/view/23576"
+  },
+  {
+   "doc_id": 23640,
+   "file_name": "zug-office-and-pilot-lab-badge-access-and-timekeeping-export-jan-jul-2.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data/zug-office-and-pilot-lab-badge-access-and-timekeeping-export-jan-jul-2.xlsx",
+   "preview": "http://localhost:8765/view/23640"
+  }
+ ],
+ "search_text": "badge access and timekeeping export pharma-pipeline-acquisition 12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data 2 documents (2 xlsx) in “12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data” share the phrase “badge access and timekeeping export”. Sheets they share: Data Dictionary, Cover, Control Totals. 2 workbooks with 254 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example bellevue-hq-badge-access-and-timekeeping-export-q2-2023.xlsx stands out for weekly, sumifs, bellevue, roster. cover field text value workbook reference document title effective date"
+}

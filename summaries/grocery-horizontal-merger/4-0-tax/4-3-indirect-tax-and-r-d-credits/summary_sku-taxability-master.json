@@ -1,0 +1,712 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/4-0-tax-4-3-indirect-tax-and-r-d-credits/sku-taxability-master",
+ "deal": "grocery-horizontal-merger",
+ "folder": "4.0 Tax/4.3 Indirect Tax and R&D Credits",
+ "cluster_phrase": "sku taxability master",
+ "cluster_slug": "sku-taxability-master",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “sku taxability master”. Companies named in many of them: Cottonwood Retail Operations, LLC. Sheets they share: Workbook_Control. 2 workbooks with 40 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example california-beverage-sku-taxability-master-carbonated-and-ene stands out for exempt, energy, sparkling, soda.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "effective",
+   "date",
+   "folder",
+   "title",
+   "california"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Workbook_Control",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "State Code",
+    "workbooks": 2
+   },
+   {
+    "name": "SKU Family Code",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Start Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 60237,
+   "largest": 73699
+  },
+  "per_document": [
+   {
+    "doc_id": 15057,
+    "file_name": "california-beverage-sku-taxability-master-carbonated-and-energy-bevera.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "exempt",
+     "energy",
+     "sparkling",
+     "soda",
+     "beverage",
+     "companies",
+     "carb",
+     "hist"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Companies, Inc."
+     ],
+     "sheets": [
+      "Jurisdiction_Master",
+      "Tax_Group_Master",
+      "SKU_Family_Taxability",
+      "SKU_Item_Master"
+     ]
+    }
+   },
+   {
+    "doc_id": 15125,
+    "file_name": "private-label-prepared-meals-sku-taxability-master-western-banners-fy2.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "cold",
+     "deli",
+     "prepared",
+     "meals",
+     "grab",
+     "frozen",
+     "holdings",
+     "reserve"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood IP Holdings, LLC"
+     ],
+     "sheets": [
+      "Source_Document_Map",
+      "Brand_Owner_Map",
+      "SKU_Family_Master",
+      "State_Tax_Flag_Dictionary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 40,
+  "formula_status": {
+   "text": 22,
+   "unsupported": 18
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 15057,
+    "file_name": "california-beverage-sku-taxability-master-carbonated-and-energy-bevera.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Effective Date",
+       "Responsible Entity",
+       "Parent Tax Reporting Entity",
+       "Folder Path"
+      ],
+      "link": {
+       "doc_id": 15057,
+       "preview": "http://localhost:8765/view/15057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15057&idx=0"
+      }
+     },
+     {
+      "name": "Jurisdiction_Master",
+      "rows": 37,
+      "columns": 15,
+      "headers": [
+       "Jurisdiction Code",
+       "State Code",
+       "State Name",
+       "County Name",
+       "City Name",
+       "District Code",
+       "Jurisdiction Level",
+       "Tax Type"
+      ],
+      "link": {
+       "doc_id": 15057,
+       "preview": "http://localhost:8765/view/15057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15057&idx=1"
+      }
+     },
+     {
+      "name": "Tax_Group_Master",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Tax Group Code",
+       "Tax Group Description",
+       "State Code",
+       "POS Tax Flag",
+       "POS Tax Rate (decimal)",
+       "Taxability Treatment",
+       "Effective Start Date",
+       "Effective End Date"
+      ],
+      "link": {
+       "doc_id": 15057,
+       "preview": "http://localhost:8765/view/15057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15057&idx=2"
+      }
+     },
+     {
+      "name": "SKU_Family_Taxability",
+      "rows": 19,
+      "columns": 14,
+      "headers": [
+       "SKU Family Code",
+       "SKU Family Description",
+       "Beverage Category",
+       "State Code",
+       "Jurisdiction Code",
+       "Tax Group Code",
+       "POS Tax Flag",
+       "POS Tax Rate (decimal)"
+      ],
+      "link": {
+       "doc_id": 15057,
+       "preview": "http://localhost:8765/view/15057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15057&idx=3"
+      }
+     },
+     {
+      "name": "SKU_Item_Master",
+      "rows": 55,
+      "columns": 21,
+      "headers": [
+       "SKU Number",
+       "UPC",
+       "Item Description",
+       "Brand / Label",
+       "Package Size",
+       "Beverage Category",
+       "SKU Family Code",
+       "SKU Family Description"
+      ],
+      "link": {
+       "doc_id": 15057,
+       "preview": "http://localhost:8765/view/15057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15057&idx=4"
+      }
+     },
+     {
+      "name": "Effective_Date_History",
+      "rows": 73,
+      "columns": 12,
+      "headers": [
+       "History Row ID",
+       "SKU Family Code",
+       "SKU Family Description",
+       "State Code",
+       "Jurisdiction Code",
+       "Tax Group Code",
+       "POS Tax Flag",
+       "POS Tax Rate (decimal)"
+      ],
+      "link": {
+       "doc_id": 15057,
+       "preview": "http://localhost:8765/view/15057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15057&idx=5"
+      }
+     },
+     {
+      "name": "Validation_Checks",
+      "rows": 26,
+      "columns": 8,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Sheet Tested",
+       "Field Tested",
+       "Expected Value",
+       "Formula / Test Logic",
+       "Exception Count",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 15057,
+       "preview": "http://localhost:8765/view/15057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15057&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 20,
+     "unsupported": 5
+    },
+    "formulas": [
+     {
+      "sheet": "Validation_Checks",
+      "sheet_index": 6,
+      "cell": "F2",
+      "formula": "=COUNTIF(SKU_Item_Master[Item-Master Owner],\"<>Cottonwood Retail Operations, LLC\")",
+      "status": "unsupported",
+      "result": "table SKU_Item_Master[Item-Master Owner]",
+      "link": {
+       "doc_id": 15057,
+       "preview": "http://localhost:8765/view/15057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15057&idx=6"
+      }
+     },
+     {
+      "sheet": "Validation_Checks",
+      "sheet_index": 6,
+      "cell": "F3",
+      "formula": "=COUNTIFS(Tax_Group_Master[Tax Group Code],\"GROCERY_EXEMPT_CA\",Tax_Group_Master[POS Tax Flag],\"<>Exempt\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 15057,
+       "preview": "http://localhost:8765/view/15057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15057&idx=6"
+      }
+     },
+     {
+      "sheet": "Validation_Checks",
+      "sheet_index": 6,
+      "cell": "F4",
+      "formula": "=COUNTIFS(Tax_Group_Master[Tax Group Code],\"GROCERY_EXEMPT_CA\",Tax_Group_Master[POS Tax Rate],\"<>0\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 15057,
+       "preview": "http://localhost:8765/view/15057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15057&idx=6"
+      }
+     },
+     {
+      "sheet": "Validation_Checks",
+      "sheet_index": 6,
+      "cell": "F5",
+      "formula": "=COUNTIFS(SKU_Family_Taxability[SKU Family Code],\"BEV-CARB-SOFT-DRINK-CA\",SKU_Family_Taxability[Tax Group Code],\"<>GROCERY_EXEMPT_CA\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 15057,
+       "preview": "http://localhost:8765/view/15057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15057&idx=6"
+      }
+     },
+     {
+      "sheet": "Validation_Checks",
+      "sheet_index": 6,
+      "cell": "F6",
+      "formula": "=COUNTIFS(SKU_Family_Taxability[SKU Family Code],\"BEV-ENERGY-BEVERAGE-CA\",SKU_Family_Taxability[Tax Group Code],\"<>GROCERY_EXEMPT_CA\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 15057,
+       "preview": "http://localhost:8765/view/15057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15057&idx=6"
+      }
+     },
+     {
+      "sheet": "Validation_Checks",
+      "sheet_index": 6,
+      "cell": "F7",
+      "formula": "=COUNTIFS(SKU_Family_Taxability[SKU Family Code],\"BEV-SPARKLING-SODA-CA\",SKU_Family_Taxability[Tax Group Code],\"<>GROCERY_EXEMPT_CA\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 15057,
+       "preview": "http://localhost:8765/view/15057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15057&idx=6"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 15125,
+    "file_name": "private-label-prepared-meals-sku-taxability-master-western-banners-fy2.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Effective Date",
+       "Source / Destination"
+      ],
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=0"
+      }
+     },
+     {
+      "name": "Source_Document_Map",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Source Document ID",
+       "Source Title",
+       "Document Kind",
+       "Effective Date",
+       "Fields Consumed",
+       "Destination Sheet",
+       "Refresh Basis"
+      ],
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=1"
+      }
+     },
+     {
+      "name": "Brand_Owner_Map",
+      "rows": 8,
+      "columns": 10,
+      "headers": [
+       "Brand",
+       "Brand Code",
+       "Private-Label Mark Flag",
+       "Brand Field Owner",
+       "Legal Mark Owner",
+       "Identifier / Registration",
+       "Western Banner Use",
+       "Merrimack APA Brand Transfer Flag"
+      ],
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=2"
+      }
+     },
+     {
+      "name": "SKU_Family_Master",
+      "rows": 97,
+      "columns": 19,
+      "headers": [
+       "Effective Date",
+       "Item-Master Owner",
+       "Brand Field Owner",
+       "Brand",
+       "Brand Code",
+       "SKU Family",
+       "SKU Family Code",
+       "Product Description"
+      ],
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=3"
+      }
+     },
+     {
+      "name": "State_Tax_Flag_Dictionary",
+      "rows": 79,
+      "columns": 11,
+      "headers": [
+       "State / Jurisdiction",
+       "State Code",
+       "Prepared-Food Taxability Code",
+       "State Tax Flag",
+       "Heating Status Driver (enum)",
+       "Deli Grab-and-Go Driver",
+       "Default Tax Group Assignment",
+       "Prepared-Food Indicator Required"
+      ],
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=4"
+      }
+     },
+     {
+      "name": "Tax_Group_Assignments",
+      "rows": 15,
+      "columns": 10,
+      "headers": [
+       "Tax Group Assignment",
+       "Tax Group Name",
+       "Prepared-Food Indicator",
+       "Deli Grab-and-Go Indicator",
+       "Heating Status (enum)",
+       "Default POS Tax Code",
+       "Applies to State Tax Flags",
+       "Effective Start Date"
+      ],
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=5"
+      }
+     },
+     {
+      "name": "Heating_Status_Codes",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Heating Status (enum)",
+       "Heating Status Code",
+       "Prepared-Food Indicator Default",
+       "Deli Grab-and-Go Eligible",
+       "Display Case / Fulfillment",
+       "Tax Group Driver",
+       "Example SKU Families",
+       "Active Flag"
+      ],
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=6"
+      }
+     },
+     {
+      "name": "SKU_Taxability_Setup",
+      "rows": 9,
+      "columns": 20,
+      "headers": [
+       "Effective Date",
+       "Item-Master Owner",
+       "Brand Field Owner",
+       "Brand",
+       "SKU Family",
+       "SKU Family Code",
+       "Product Description",
+       "Prepared-Food Indicator"
+      ],
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=7"
+      }
+     },
+     {
+      "name": "Deli_GNG_View",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "Effective Date",
+       "Brand",
+       "SKU Family",
+       "SKU Family Code",
+       "Product Description",
+       "Prepared-Food Indicator",
+       "Deli Grab-and-Go Indicator",
+       "Heating Status (enum)"
+      ],
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=8"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Control Name",
+       "Formula (formula)",
+       "Displayed Value",
+       "Source Sheet",
+       "Effective Date"
+      ],
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=9"
+      }
+     },
+     {
+      "name": "Change_Log",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Change Effective Date",
+       "Change Type",
+       "Description",
+       "Owner",
+       "Brand Field Owner",
+       "Affected Sheet(s)",
+       "Source Reference",
+       "Active Flag"
+      ],
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 2,
+     "unsupported": 13
+    },
+    "formulas": [
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 9,
+      "cell": "B2",
+      "formula": "=COUNTIFS(SKU_Family_Master[Active Flag],TRUE)",
+      "status": "unsupported",
+      "result": "table SKU_Family_Master[Active Flag]",
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=9"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 9,
+      "cell": "B3",
+      "formula": "=COUNTIFS(SKU_Family_Master[Item-Master Owner],\"Cottonwood Retail Operations, LLC\",SKU_Family_Master[Active Flag],TRUE)",
+      "status": "unsupported",
+      "result": "table SKU_Family_Master[Item-Master Owner]",
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=9"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 9,
+      "cell": "B4",
+      "formula": "=COUNTIFS(SKU_Family_Master[Brand Field Owner],\"Cottonwood IP Holdings, LLC\",SKU_Family_Master[Active Flag],TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=9"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 9,
+      "cell": "B5",
+      "formula": "=COUNTIFS(SKU_Family_Master[Brand],\"Prairie Table\",SKU_Family_Master[Prepared-Food Indicator],TRUE,SKU_Family_Master[Active Flag],TRUE)",
+      "status": "unsupported",
+      "result": "table SKU_Family_Master[Brand]",
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=9"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 9,
+      "cell": "B6",
+      "formula": "=COUNTIFS(SKU_Family_Master[Brand],\"Verdant Organics\",SKU_Family_Master[Prepared-Food Indicator],TRUE,SKU_Family_Master[Active Flag],TRUE)",
+      "status": "unsupported",
+      "result": "table SKU_Family_Master[Brand]",
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=9"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 9,
+      "cell": "B7",
+      "formula": "=COUNTIFS(SKU_Family_Master[Brand],\"Trailhead Market\",SKU_Family_Master[Prepared-Food Indicator],TRUE,SKU_Family_Master[Active Flag],TRUE)",
+      "status": "unsupported",
+      "result": "table SKU_Family_Master[Brand]",
+      "link": {
+       "doc_id": 15125,
+       "preview": "http://localhost:8765/view/15125",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15125&idx=9"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15057,
+   "file_name": "california-beverage-sku-taxability-master-carbonated-and-energy-bevera.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/california-beverage-sku-taxability-master-carbonated-and-energy-bevera.xlsx",
+   "preview": "http://localhost:8765/view/15057"
+  },
+  {
+   "doc_id": 15125,
+   "file_name": "private-label-prepared-meals-sku-taxability-master-western-banners-fy2.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/private-label-prepared-meals-sku-taxability-master-western-banners-fy2.xlsx",
+   "preview": "http://localhost:8765/view/15125"
+  }
+ ],
+ "search_text": "sku taxability master grocery-horizontal-merger 4.0 Tax/4.3 Indirect Tax and R&D Credits 2 documents (2 xlsx) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “sku taxability master”. Companies named in many of them: Cottonwood Retail Operations, LLC. Sheets they share: Workbook_Control. 2 workbooks with 40 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example california-beverage-sku-taxability-master-carbonated-and-ene stands out for exempt, energy, sparkling, soda. workbook control field text value effective date folder title california Cottonwood Retail Operations, LLC"
+}

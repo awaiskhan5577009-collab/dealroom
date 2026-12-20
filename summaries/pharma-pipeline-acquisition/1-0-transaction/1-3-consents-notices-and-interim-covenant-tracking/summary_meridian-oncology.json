@@ -1,0 +1,181 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/1-0-transaction-1-3-consents-notices-and-interim-covenant-tracking/meridian-oncology",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking",
+ "cluster_phrase": "meridian oncology",
+ "cluster_slug": "meridian-oncology",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “meridian oncology”. They run from 2023-06-26 to 2023-06-29. Companies named in many of them: Meridian Oncology Network LLC, Kestrel Biotherapeutics, Inc., Corvantis Ridgeline Sub Inc., Corvantis Pharmaceuticals, Inc. They contain 2 dollar amounts, from $12.8M to $12.8M, and 0 percentages. They differ in their subject matter: for example meridian-oncology-supplemental-rebate-audit-letter-2023-06-2 stands out for supplemental, covered, right, purchases.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "rebate",
+   "audit",
+   "notice",
+   "master",
+   "message",
+   "nora",
+   "kellerman",
+   "meridianoncology",
+   "mime"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meridian Oncology Network LLC",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Corvantis Ridgeline Sub Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Corvantis Pharmaceuticals, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-06-26",
+   "2023-06-29"
+  ],
+  "size_chars": {
+   "smallest": 5855,
+   "largest": 6691
+  },
+  "per_document": [
+   {
+    "doc_id": 23101,
+    "file_name": "meridian-oncology-supplemental-rebate-audit-letter-2023-06-29.eml",
+    "date": "2023-06-29",
+    "distinct_terms": [
+     "supplemental",
+     "covered",
+     "right",
+     "purchases",
+     "transactions",
+     "files",
+     "disputed",
+     "calculation"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Attention: Susanna B. Whitfield, General Counsel"
+     ],
+     "numbers": [
+      "$12.8 million",
+      "$12.8 million"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23102,
+    "file_name": "meridian-oncology-transaction-review-letter-2023-06-26.eml",
+    "date": "2023-06-26",
+    "distinct_terms": [
+     "proposed",
+     "status",
+     "regarding",
+     "plan",
+     "repricing",
+     "obligations",
+     "information",
+     "continued"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Bellevue, WA 98004"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 2
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$12.8 million",
+    "context": "Based on Meridian’s review of Q1-Q2 2023 utilization, eligibility, Net Purchases, Rebate Credit and payment files for Herantib and Uroventix, Meridian asserts a Q1-Q2 2023 supplemental rebate under Section 5.6 of $12.8 m",
+    "link": {
+     "doc_id": 23101,
+     "preview": "http://localhost:8765/view/23101?q=%2212.8+million%22",
+     "line": 25
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$12.8 million",
+    "context": "Meridian’s acceptance of any partial payment, quarterly statement, reconciliation file, or data correction will not waive Meridian’s rights to pursue the full Supplemental Rebate amount. The $12.8 million asserted amount",
+    "link": {
+     "doc_id": 23101,
+     "preview": "http://localhost:8765/view/23101?q=%2212.8+million%22",
+     "line": 28
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$12.8M",
+   "$12.8M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 23101,
+   "file_name": "meridian-oncology-supplemental-rebate-audit-letter-2023-06-29.eml",
+   "type": "eml",
+   "date": "2023-06-29",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/meridian-oncology-supplemental-rebate-audit-letter-2023-06-29.eml",
+   "preview": "http://localhost:8765/view/23101"
+  },
+  {
+   "doc_id": 23102,
+   "file_name": "meridian-oncology-transaction-review-letter-2023-06-26.eml",
+   "type": "eml",
+   "date": "2023-06-26",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/meridian-oncology-transaction-review-letter-2023-06-26.eml",
+   "preview": "http://localhost:8765/view/23102"
+  }
+ ],
+ "search_text": "meridian oncology pharma-pipeline-acquisition 1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking 2 documents (2 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “meridian oncology”. They run from 2023-06-26 to 2023-06-29. Companies named in many of them: Meridian Oncology Network LLC, Kestrel Biotherapeutics, Inc., Corvantis Ridgeline Sub Inc., Corvantis Pharmaceuticals, Inc. They contain 2 dollar amounts, from $12.8M to $12.8M, and 0 percentages. They differ in their subject matter: for example meridian-oncology-supplemental-rebate-audit-letter-2023-06-2 stands out for supplemental, covered, right, purchases. subject rebate audit notice master message nora kellerman meridianoncology mime Meridian Oncology Network LLC Kestrel Biotherapeutics, Inc. Corvantis Ridgeline Sub Inc. Corvantis Pharmaceuticals, Inc."
+}

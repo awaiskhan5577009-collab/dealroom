@@ -1,0 +1,495 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/6-0-data-privacy-security-and-compliance-6-5-incidents-retention-and-operational/self-service-trial",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "6.0 Data Privacy Security and Compliance/6.5 Incidents Retention and Operational Logs",
+ "cluster_phrase": "self service trial",
+ "cluster_slug": "self-service-trial",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "txt": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 txt) in “6.0 Data Privacy Security and Compliance/6.5 Incidents Retention and Operational Logs” share the phrase “self service trial”. Companies named in many of them: Sentinel Cloud Security, Inc. They contain 1 dollar amounts, from $870,000 to $870,000, and 1 percentages. 20 tables in 1 document. They differ in their subject matter: for example self-service-trial-and-download-access-sanctions-notificatio stands out for assessment, configuration, policy, notification.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "download",
+   "access",
+   "file",
+   "effective",
+   "date",
+   "prepared",
+   "sentinel",
+   "legal",
+   "privacy",
+   "compliance"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "180 days",
+    "kind": "quantity",
+    "documents": 2,
+    "context": "The source-system retention reference for the export is Production Data Retention Standard v2024.4 Section 8.1 and Section 8.4 — Audit-log retention: 180 days. ",
+    "link": {
+     "doc_id": 5452,
+     "preview": "http://localhost:8765/view/5452?q=%22180+days%22",
+     "line": 181
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 18138,
+   "largest": 83985
+  },
+  "per_document": [
+   {
+    "doc_id": 5452,
+    "file_name": "self-service-trial-and-download-access-sanctions-notification-assessme.docx",
+    "date": null,
+    "distinct_terms": [
+     "assessment",
+     "configuration",
+     "policy",
+     "notification",
+     "denylist",
+     "ofac",
+     "version",
+     "sanctions"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: February 20, 2025",
+      "DOCX",
+      "Kind purpose",
+      "Assessment statement"
+     ],
+     "numbers": [
+      "$870,000",
+      "40%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5455,
+    "file_name": "sentinelgraph-self-service-trial-access-log-2024-geography-export.txt",
+    "date": "2024",
+    "distinct_terms": [
+     "portal",
+     "recorded",
+     "united",
+     "represented",
+     "singapore",
+     "normalized",
+     "kingdom",
+     "israel"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "EXPORT_IDENTIFIER: SELF-SVC-GEO-2024",
+      "EFFECTIVE_DATE: 2025-01-29",
+      "COVERED_PERIOD: January 1, 2024 through December 31, 2024",
+      "DATE_FORMAT: YYYY-MM-DD"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 9,
+   "money": 1,
+   "percent": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$870,000",
+    "context": "The VSD stated that Sentinel identified information that Konstantin Volkov, a Russian national designated on the OFAC SDN List effective February 24, 2023, SDN Entry ID 43178, owns 40% of Volkov Digital Solutions FZ-LLC.",
+    "link": {
+     "doc_id": 5452,
+     "preview": "http://localhost:8765/view/5452?q=%22870000%22",
+     "line": 537
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "40%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$870,000",
+   "$870,000"
+  ]
+ },
+ "tables": {
+  "count": 20,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 5452,
+    "file_name": "self-service-trial-and-download-access-sanctions-notification-assessme.docx",
+    "table_index": 17,
+    "rows": 12,
+    "columns": 6,
+    "header": [
+     "Date",
+     "Event",
+     "Regulator / Customer / Internal",
+     "Owner Role",
+     "Status",
+     "Next Record Action"
+    ],
+    "first_rows": [
+     [
+      "March 18, 2024",
+      "TRIAL-IR-0062 first login; source IP geolocation I",
+      "Internal; customer review if account metadata is a",
+      "Sentinel Legal / Compliance; Sentinel Product Oper",
+      "Preserved for sanctions-notification review.",
+      "Track any associated account metadata and customer"
+     ],
+     [
+      "May 22, 2024",
+      "TRIAL-IR-0108 first login; source IP geolocation I",
+      "Internal; customer review if account metadata is a",
+      "Sentinel Legal / Compliance; Sentinel Product Oper",
+      "Preserved for sanctions-notification review.",
+      "Track any associated account metadata and customer"
+     ]
+    ],
+    "introduced_by": "The following worksheet provides a compact chronology with regulator, customer and internal notification tracking columns.",
+    "summary": "12 rows x 6 columns: Date, Event, Regulator / Customer / Internal, Owner Role, Status, Next Record Action",
+    "link": {
+     "doc_id": 5452,
+     "preview": "http://localhost:8765/view/5452?q=%22Date%22"
+    }
+   },
+   {
+    "doc_id": 5452,
+    "file_name": "self-service-trial-and-download-access-sanctions-notification-assessme.docx",
+    "table_index": 18,
+    "rows": 13,
+    "columns": 5,
+    "header": [
+     "Record Category",
+     "Document Title / Source",
+     "Date / Version",
+     "Repository Location",
+     "Preserved Status"
+    ],
+    "first_rows": [
+     [
+      "Access log export",
+      "SELF-SVC-GEO-2024",
+      "2025-01-29",
+      "`6.0 Data Privacy, Security and Compliance/6.5 Inc",
+      "preserved"
+     ],
+     [
+      "TRIAL-IR-0062 row",
+      "SentinelGraph Self-Service Trial Access Log - 2024",
+      "2024-03-18",
+      "`6.0 Data Privacy, Security and Compliance/6.5 Inc",
+      "preserved"
+     ]
+    ],
+    "introduced_by": "The following checklist identifies the preserved or cross-referenced records for this assessment.",
+    "summary": "13 rows x 5 columns: Record Category, Document Title / Source, Date / Version, Repository Location, Preserved Status",
+    "link": {
+     "doc_id": 5452,
+     "preview": "http://localhost:8765/view/5452?q=%22Record+Category%22"
+    }
+   },
+   {
+    "doc_id": 5452,
+    "file_name": "self-service-trial-and-download-access-sanctions-notification-assessme.docx",
+    "table_index": 7,
+    "rows": 14,
+    "columns": 4,
+    "header": [
+     "Date",
+     "Event",
+     "Record Source",
+     "Assessment Use"
+    ],
+    "first_rows": [
+     [
+      "March 18, 2024",
+      "Account ID TRIAL-IR-0062 first login; source IP ge",
+      "SentinelGraph Self-Service Trial Access Log - 2024",
+      "Access record identified for sanctions-notificatio"
+     ],
+     [
+      "May 22, 2024",
+      "Account ID TRIAL-IR-0108 first login; source IP ge",
+      "SentinelGraph Self-Service Trial Access Log - 2024",
+      "Access record identified for sanctions-notificatio"
+     ]
+    ],
+    "introduced_by": "The following chronology organizes the identified access events, configuration changes, policy records and OFAC file references in date orde",
+    "summary": "14 rows x 4 columns: Date, Event, Record Source, Assessment Use",
+    "link": {
+     "doc_id": 5452,
+     "preview": "http://localhost:8765/view/5452?q=%22Date%22"
+    }
+   },
+   {
+    "doc_id": 5452,
+    "file_name": "self-service-trial-and-download-access-sanctions-notification-assessme.docx",
+    "table_index": 4,
+    "rows": 6,
+    "columns": 8,
+    "header": [
+     "Account ID",
+     "Record Type",
+     "Event Type",
+     "Source IP Geolocation Country",
+     "Event / Download Date",
+     "Product or Package",
+     "Event Result",
+     "Source System"
+    ],
+    "first_rows": [
+     [
+      "TRIAL-IR-0062",
+      "Self-service trial access",
+      "`trialfirstlogin`",
+      "Iran",
+      "March 18, 2024",
+      "SentinelGraph Trial",
+      "`SUCCESS`",
+      "`sentinelgraphtrialportal`"
+     ],
+     [
+      "TRIAL-IR-0108",
+      "Self-service trial access",
+      "`trialfirstlogin`",
+      "Iran",
+      "May 22, 2024",
+      "SentinelGraph Trial",
+      "`SUCCESS`",
+      "`sentinelgraphtrialportal`"
+     ]
+    ],
+    "introduced_by": "The following account-level records from SELF-SVC-GEO-2024 are preserved in this assessment file for sanctions-notification review. The tabl",
+    "summary": "6 rows x 8 columns: Account ID, Record Type, Event Type, Source IP Geolocation Country, Event / Download Date, Product or Package",
+    "link": {
+     "doc_id": 5452,
+     "preview": "http://localhost:8765/view/5452?q=%22Account+ID%22"
+    }
+   },
+   {
+    "doc_id": 5452,
+    "file_name": "self-service-trial-and-download-access-sanctions-notification-assessme.docx",
+    "table_index": 9,
+    "rows": 6,
+    "columns": 7,
+    "header": [
+     "Record / Account ID",
+     "Category",
+     "Country-Level Source IP Geolocation",
+     "Event Date",
+     "Product / Package",
+     "Source Record",
+     "Assessment File Treatment"
+    ],
+    "first_rows": [
+     [
+      "TRIAL-IR-0062",
+      "Self-service trial access",
+      "Iran",
+      "March 18, 2024",
+      "SentinelGraph Trial",
+      "SELF-SVC-GEO-2024",
+      "Preserved for sanctions-notification review."
+     ],
+     [
+      "TRIAL-IR-0108",
+      "Self-service trial access",
+      "Iran",
+      "May 22, 2024",
+      "SentinelGraph Trial",
+      "SELF-SVC-GEO-2024",
+      "Preserved for sanctions-notification review."
+     ]
+    ],
+    "introduced_by": "The access record review matrix preserves the five account-level records identified from SELF-SVC-GEO-2024 for sanctions-notification review",
+    "summary": "6 rows x 7 columns: Record / Account ID, Category, Country-Level Source IP Geolocation, Event Date, Product / Package, Source Record",
+    "link": {
+     "doc_id": 5452,
+     "preview": "http://localhost:8765/view/5452?q=%22Record++Account+ID%22"
+    }
+   },
+   {
+    "doc_id": 5452,
+    "file_name": "self-service-trial-and-download-access-sanctions-notification-assessme.docx",
+    "table_index": 19,
+    "rows": 7,
+    "columns": 6,
+    "header": [
+     "Source ID",
+     "Document Title",
+     "Date / Version",
+     "Repository Folder",
+     "Owner / Maintained By",
+     "Key Facts Extracted"
+    ],
+    "first_rows": [
+     [
+      "SRC-001",
+      "SentinelGraph Self-Service Trial Access Log - 2024",
+      "2025-01-29 / SELF-SVC-GEO-2024",
+      "`6.0 Data Privacy, Security and Compliance/6.5 Inc",
+      "Sentinel Product Operations",
+      "Access records for TRIAL-IR-0062, TRIAL-IR-0108, T"
+     ],
+     [
+      "SRC-002",
+      "Self-Service Access Geo Denylist Change Record - 2",
+      "2025-01-28",
+      "`6.0 Data Privacy, Security and Compliance/6.5 Inc",
+      "Sentinel Security Engineering",
+      "Configuration version 2024.12 blank country denyli"
+     ]
+    ],
+    "introduced_by": "The source document register identifies the source records used in this assessment and the facts extracted from each record.",
+    "summary": "7 rows x 6 columns: Source ID, Document Title, Date / Version, Repository Folder, Owner / Maintained By, Key Facts Extracted",
+    "link": {
+     "doc_id": 5452,
+     "preview": "http://localhost:8765/view/5452?q=%22Source+ID%22"
+    }
+   },
+   {
+    "doc_id": 5452,
+    "file_name": "self-service-trial-and-download-access-sanctions-notification-assessme.docx",
+    "table_index": 13,
+    "rows": 6,
+    "columns": 6,
+    "header": [
+     "Record / Account ID",
+     "Access Category",
+     "Product / Package",
+     "Source Geolocation Country",
+     "Customer Notice Review Status",
+     "Owner Role"
+    ],
+    "first_rows": [
+     [
+      "TRIAL-IR-0062",
+      "Self-service trial access",
+      "SentinelGraph Trial",
+      "Iran",
+      "To be tracked in assessment file",
+      "Sentinel Legal / Compliance"
+     ],
+     [
+      "TRIAL-IR-0108",
+      "Self-service trial access",
+      "SentinelGraph Trial",
+      "Iran",
+      "To be tracked in assessment file",
+      "Sentinel Legal / Compliance"
+     ]
+    ],
+    "introduced_by": "The following table provides a customer-notification assessment tracking structure for the identified account IDs. No customer names are inc",
+    "summary": "6 rows x 6 columns: Record / Account ID, Access Category, Product / Package, Source Geolocation Country, Customer Notice Review Status, Owner Role",
+    "link": {
+     "doc_id": 5452,
+     "preview": "http://localhost:8765/view/5452?q=%22Record++Account+ID%22"
+    }
+   },
+   {
+    "doc_id": 5452,
+    "file_name": "self-service-trial-and-download-access-sanctions-notification-assessme.docx",
+    "table_index": 1,
+    "rows": 7,
+    "columns": 5,
+    "header": [
+     "Version",
+     "Date",
+     "Prepared / Updated By Role",
+     "Description",
+     "Repository Folder"
+    ],
+    "first_rows": [
+     [
+      "1.0",
+      "2025-02-20",
+      "Sentinel Legal / Privacy Counsel; Sentinel Complia",
+      "Initial sanctions-notification assessment for self",
+      "`6.0 Data Privacy, Security and Compliance/6.5 Inc"
+     ],
+     [
+      "Source cross-reference",
+      "2025-01-29",
+      "Sentinel Product Operations",
+      "Source access log export: SentinelGraph Self-Servi",
+      "`6.0 Data Privacy, Security and Compliance/6.5 Inc"
+     ]
+    ],
+    "introduced_by": "This document is maintained as an incident notification assessment file for legal, privacy counsel, compliance and regulator-notification re",
+    "summary": "7 rows x 5 columns: Version, Date, Prepared / Updated By Role, Description, Repository Folder",
+    "link": {
+     "doc_id": 5452,
+     "preview": "http://localhost:8765/view/5452?q=%22Version%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 5452,
+   "file_name": "self-service-trial-and-download-access-sanctions-notification-assessme.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/6.0 Data Privacy Security and Compliance/6.5 Incidents Retention and Operational Logs/self-service-trial-and-download-access-sanctions-notification-assessme.docx",
+   "preview": "http://localhost:8765/view/5452"
+  },
+  {
+   "doc_id": 5455,
+   "file_name": "sentinelgraph-self-service-trial-access-log-2024-geography-export.txt",
+   "type": "txt",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/6.0 Data Privacy Security and Compliance/6.5 Incidents Retention and Operational Logs/sentinelgraph-self-service-trial-access-log-2024-geography-export.txt",
+   "preview": "http://localhost:8765/view/5455"
+  }
+ ],
+ "search_text": "self service trial cybersecurity-tuck-in 6.0 Data Privacy Security and Compliance/6.5 Incidents Retention and Operational Logs 2 documents (1 docx, 1 txt) in “6.0 Data Privacy Security and Compliance/6.5 Incidents Retention and Operational Logs” share the phrase “self service trial”. Companies named in many of them: Sentinel Cloud Security, Inc. They contain 1 dollar amounts, from $870,000 to $870,000, and 1 percentages. 20 tables in 1 document. They differ in their subject matter: for example self-service-trial-and-download-access-sanctions-notificatio stands out for assessment, configuration, policy, notification. download access file effective date prepared sentinel legal privacy compliance Sentinel Cloud Security, Inc."
+}

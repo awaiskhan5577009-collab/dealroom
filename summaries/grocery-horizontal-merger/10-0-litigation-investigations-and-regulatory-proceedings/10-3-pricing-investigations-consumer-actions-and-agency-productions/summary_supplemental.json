@@ -1,0 +1,323 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/10-0-litigation-investigations-and-regulatory-proceedings-10-3-pricing-investiga/supplemental",
+ "deal": "grocery-horizontal-merger",
+ "folder": "10.0 Litigation Investigations and Regulatory Proceedings/10.3 Pricing Investigations Consumer Actions and Agency Productions",
+ "cluster_phrase": "supplemental",
+ "cluster_slug": "supplemental",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "eml": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 eml) in “10.0 Litigation Investigations and Regulatory Proceedings/10.3 Pricing Investigations Consumer Actions and Agency Productions” share the phrase “supplemental”. Companies named in many of them: Washington AG, Cottonwood Companies, Inc. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example washington-ag-supplemental-interrogatory-price-cost-data-wor stands out for dairy, formula, text, infant.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "item",
+   "notes",
+   "washington",
+   "interrogatory",
+   "price",
+   "cost",
+   "data",
+   "weekly",
+   "unit"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Washington AG",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 3282,
+   "largest": 42005
+  },
+  "per_document": [
+   {
+    "doc_id": 14007,
+    "file_name": "washington-ag-supplemental-interrogatory-price-cost-data-workbook.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "dairy",
+     "formula",
+     "text",
+     "infant",
+     "eggs",
+     "state",
+     "waag",
+     "master"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Retail Operations, LLC",
+      "Opened Washington AG"
+     ],
+     "sheets": [
+      "Cover",
+      "Version_Control",
+      "Workstream_Request_Map",
+      "State_Date_Filters"
+     ]
+    }
+   },
+   {
+    "doc_id": 14010,
+    "file_name": "washington-supplemental-interrogatories-routing-july-2024.eml",
+    "date": "2024",
+    "distinct_terms": [
+     "please",
+     "workplan",
+     "tracker",
+     "files",
+     "email",
+     "august",
+     "take",
+     "routing"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "All —"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 14007,
+    "file_name": "washington-ag-supplemental-interrogatory-price-cost-data-workbook.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 21,
+      "columns": 3,
+      "headers": [
+       "Control Item",
+       "Value",
+       "Notes / Location"
+      ],
+      "link": {
+       "doc_id": 14007,
+       "preview": "http://localhost:8765/view/14007",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14007&idx=0"
+      }
+     },
+     {
+      "name": "Version_Control",
+      "rows": 5,
+      "columns": 15,
+      "headers": [
+       "Version ID",
+       "Effective Date",
+       "Version Status",
+       "Prepared / Updated By Department",
+       "Change Summary",
+       "Source Batch Cutoff Date",
+       "Workstream ID",
+       "Instrument"
+      ],
+      "link": {
+       "doc_id": 14007,
+       "preview": "http://localhost:8765/view/14007",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14007&idx=1"
+      }
+     },
+     {
+      "name": "Workstream_Request_Map",
+      "rows": 11,
+      "columns": 15,
+      "headers": [
+       "Workstream ID",
+       "Agency / Workstream",
+       "Instrument",
+       "Issue Date",
+       "Sworn Response Due Date",
+       "Request Number",
+       "Request Topic",
+       "Product Scope"
+      ],
+      "link": {
+       "doc_id": 14007,
+       "preview": "http://localhost:8765/view/14007",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14007&idx=2"
+      }
+     },
+     {
+      "name": "State_Date_Filters",
+      "rows": 11,
+      "columns": 15,
+      "headers": [
+       "Filter ID",
+       "Filter Type",
+       "Filter Field",
+       "Filter Value",
+       "Included Flag",
+       "Workstream ID",
+       "Agency / Workstream",
+       "Instrument"
+      ],
+      "link": {
+       "doc_id": 14007,
+       "preview": "http://localhost:8765/view/14007",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14007&idx=3"
+      }
+     },
+     {
+      "name": "WA_Store_Master",
+      "rows": 9,
+      "columns": 13,
+      "headers": [
+       "Store ID",
+       "Store State",
+       "State Filter ID",
+       "Store Banner",
+       "Division",
+       "Price Zone ID",
+       "Store Open Date",
+       "Store Close Date"
+      ],
+      "link": {
+       "doc_id": 14007,
+       "preview": "http://localhost:8765/view/14007",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14007&idx=4"
+      }
+     },
+     {
+      "name": "Product_Hierarchy_Map",
+      "rows": 24,
+      "columns": 14,
+      "headers": [
+       "Product Hierarchy Key",
+       "SKU Family ID",
+       "SKU Family Name",
+       "Department",
+       "Category",
+       "Subcategory",
+       "Inquiry Product Category",
+       "Dairy Subcategory"
+      ],
+      "link": {
+       "doc_id": 14007,
+       "preview": "http://localhost:8765/view/14007",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14007&idx=5"
+      }
+     },
+     {
+      "name": "WA_Field_Dictionary",
+      "rows": 41,
+      "columns": 14,
+      "headers": [
+       "Field ID",
+       "Field Name",
+       "Data Type",
+       "Domain",
+       "Definition",
+       "Source System ID",
+       "Source Table / File",
+       "Key / Measure"
+      ],
+      "link": {
+       "doc_id": 14007,
+       "preview": "http://localhost:8765/view/14007",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14007&idx=6"
+      }
+     },
+     {
+      "name": "StoreWeek_Retail_Prices",
+      "rows": 25,
+      "columns": 34,
+      "headers": [
+       "Output Row ID",
+       "Workstream ID",
+       "Request Number",
+       "Source System ID",
+       "Extract Batch ID",
+       "Store ID",
+       "Store State",
+       "State Filter ID"
+      ],
+      "link": {
+       "doc_id": 14007,
+       "preview": "http://localhost:8765/view/14007",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14007&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14007,
+   "file_name": "washington-ag-supplemental-interrogatory-price-cost-data-workbook.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/10.0 Litigation Investigations and Regulatory Proceedings/10.3 Pricing Investigations Consumer Actions and Agency Productions/washington-ag-supplemental-interrogatory-price-cost-data-workbook.xlsx",
+   "preview": "http://localhost:8765/view/14007"
+  },
+  {
+   "doc_id": 14010,
+   "file_name": "washington-supplemental-interrogatories-routing-july-2024.eml",
+   "type": "eml",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/10.0 Litigation Investigations and Regulatory Proceedings/10.3 Pricing Investigations Consumer Actions and Agency Productions/washington-supplemental-interrogatories-routing-july-2024.eml",
+   "preview": "http://localhost:8765/view/14010"
+  }
+ ],
+ "search_text": "supplemental grocery-horizontal-merger 10.0 Litigation Investigations and Regulatory Proceedings/10.3 Pricing Investigations Consumer Actions and Agency Productions 2 documents (1 xlsx, 1 eml) in “10.0 Litigation Investigations and Regulatory Proceedings/10.3 Pricing Investigations Consumer Actions and Agency Productions” share the phrase “supplemental”. Companies named in many of them: Washington AG, Cottonwood Companies, Inc. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example washington-ag-supplemental-interrogatory-price-cost-data-wor stands out for dairy, formula, text, infant. cover item notes washington interrogatory price cost data weekly unit Washington AG Cottonwood Companies, Inc."
+}

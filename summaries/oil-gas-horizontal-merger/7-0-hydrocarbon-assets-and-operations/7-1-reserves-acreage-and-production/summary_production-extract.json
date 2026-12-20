@@ -1,0 +1,548 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/7-0-hydrocarbon-assets-and-operations-7-1-reserves-acreage-and-production/production-extract",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "7.0 Hydrocarbon Assets and Operations/7.1 Reserves Acreage and Production",
+ "cluster_phrase": "production extract",
+ "cluster_slug": "production-extract",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “7.0 Hydrocarbon Assets and Operations/7.1 Reserves Acreage and Production” share the phrase “production extract”. Sheets they share: Cover. 2 workbooks with 8 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example balfour-gas-plant-daily-inlet-and-residue-production-extract stands out for plant, balfour, ptarmigan, midstream.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "title",
+   "daily",
+   "unit",
+   "monthly",
+   "total"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Definition",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Applies To",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 29572,
+   "largest": 58759
+  },
+  "per_document": [
+   {
+    "doc_id": 22281,
+    "file_name": "balfour-gas-plant-daily-inlet-and-residue-production-extract-fy2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "plant",
+     "balfour",
+     "ptarmigan",
+     "midstream",
+     "inlet",
+     "mmbtu",
+     "downtime",
+     "throughput"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Ptarmigan Midstream LP",
+      "Kestrel E&P Operating LLC"
+     ],
+     "sheets": [
+      "Monthly_Controls",
+      "Meter_Master",
+      "Balancing_Units",
+      "Daily_Data"
+     ]
+    }
+   },
+   {
+    "doc_id": 22320,
+    "file_name": "sulawan-blocks-c-8-and-c-9-daily-sales-gas-production-extract-aug-17-t.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "sulawan",
+     "blocks",
+     "mmscf",
+     "export",
+     "petrosulawa",
+     "generated",
+     "national",
+     "berhad"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Sulawan Pte. Ltd."
+     ],
+     "sheets": [
+      "Summary",
+      "Data",
+      "Ownership",
+      "Definitions"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 8,
+  "formula_status": {
+   "computed": 1,
+   "ok": 6,
+   "unsupported": 1
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 22691,
+    "refs": 2,
+    "link": {
+     "doc_id": 22691,
+     "preview": "http://localhost:8765/view/22691"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 22281,
+    "file_name": "balfour-gas-plant-daily-inlet-and-residue-production-extract-fy2023.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 22281,
+       "preview": "http://localhost:8765/view/22281",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22281&idx=0"
+      }
+     },
+     {
+      "name": "Monthly_Controls",
+      "rows": 13,
+      "columns": 36,
+      "headers": [
+       "Monthly Control Ref",
+       "Month",
+       "Plant Owner",
+       "Reporting Entity",
+       "Plant Name",
+       "Balancing Unit Ref",
+       "Days in Month",
+       "Daily Rows Count (formula)"
+      ],
+      "link": {
+       "doc_id": 22281,
+       "preview": "http://localhost:8765/view/22281",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22281&idx=1"
+      }
+     },
+     {
+      "name": "Meter_Master",
+      "rows": 15,
+      "columns": 20,
+      "headers": [
+       "Meter ID",
+       "Meter Name",
+       "Meter Category",
+       "Plant/System",
+       "Balancing Unit Ref",
+       "Receipt Point ID",
+       "Delivery Point ID",
+       "Measured Stream"
+      ],
+      "link": {
+       "doc_id": 22281,
+       "preview": "http://localhost:8765/view/22281",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22281&idx=2"
+      }
+     },
+     {
+      "name": "Balancing_Units",
+      "rows": 4,
+      "columns": 18,
+      "headers": [
+       "Balancing Unit Ref",
+       "Balancing Unit Name",
+       "Balancing Unit Category",
+       "Plant/System",
+       "Owner",
+       "Reporting Entity",
+       "Associated Party",
+       "Meter IDs Included"
+      ],
+      "link": {
+       "doc_id": 22281,
+       "preview": "http://localhost:8765/view/22281",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22281&idx=3"
+      }
+     },
+     {
+      "name": "Daily_Data",
+      "rows": 45,
+      "columns": 40,
+      "headers": [
+       "Gas Day",
+       "Month",
+       "Plant Owner",
+       "Reporting Entity",
+       "Plant Name",
+       "System Name",
+       "Plant Inlet Meter ID",
+       "Residue Delivery Meter ID"
+      ],
+      "link": {
+       "doc_id": 22281,
+       "preview": "http://localhost:8765/view/22281",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22281&idx=4"
+      }
+     },
+     {
+      "name": "Throughput_By_Shipper",
+      "rows": 25,
+      "columns": 21,
+      "headers": [
+       "Period Type",
+       "Period Start",
+       "Period End",
+       "Plant Name",
+       "Owner",
+       "Reporting Entity",
+       "Shipper / Throughput Source",
+       "Throughput Category"
+      ],
+      "link": {
+       "doc_id": 22281,
+       "preview": "http://localhost:8765/view/22281",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22281&idx=5"
+      }
+     },
+     {
+      "name": "Uptime_Downtime_Log",
+      "rows": 6,
+      "columns": 19,
+      "headers": [
+       "Gas Day",
+       "Plant Name",
+       "Owner",
+       "Reporting Entity",
+       "Plant Uptime %",
+       "Plant Downtime Hours",
+       "Uptime Flag",
+       "Downtime Flag"
+      ],
+      "link": {
+       "doc_id": 22281,
+       "preview": "http://localhost:8765/view/22281",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22281&idx=6"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 45,
+      "columns": 8,
+      "headers": [
+       "Sheet Name",
+       "Field Name",
+       "Data Type",
+       "Unit / Format",
+       "Definition",
+       "Source / Formula",
+       "Allowed Values",
+       "Applies To"
+      ],
+      "link": {
+       "doc_id": 22281,
+       "preview": "http://localhost:8765/view/22281",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22281&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 22320,
+    "file_name": "sulawan-blocks-c-8-and-c-9-daily-sales-gas-production-extract-aug-17-t.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Data Type"
+      ],
+      "link": {
+       "doc_id": 22320,
+       "preview": "http://localhost:8765/view/22320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22320&idx=0"
+      }
+     },
+     {
+      "name": "Summary",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Value",
+       "Unit",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 22320,
+       "preview": "http://localhost:8765/view/22320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22320&idx=1"
+      }
+     },
+     {
+      "name": "Data",
+      "rows": 91,
+      "columns": 12,
+      "headers": [
+       "Production Date",
+       "Production Day No.",
+       "Blocks Covered",
+       "Operator",
+       "Kestrel Participant",
+       "Aggregate Sales Gas Production (MMscf/d)",
+       "Unit",
+       "90-Day Rolling Average (MMscf/d)"
+      ],
+      "link": {
+       "doc_id": 22320,
+       "preview": "http://localhost:8765/view/22320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22320&idx=2"
+      }
+     },
+     {
+      "name": "Ownership",
+      "rows": 4,
+      "columns": 5,
+      "headers": [
+       "Entity",
+       "Role",
+       "Participating Interest",
+       "Operator Flag",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 22320,
+       "preview": "http://localhost:8765/view/22320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22320&idx=3"
+      }
+     },
+     {
+      "name": "Definitions",
+      "rows": 6,
+      "columns": 3,
+      "headers": [
+       "Term",
+       "Definition",
+       "Applies To"
+      ],
+      "link": {
+       "doc_id": 22320,
+       "preview": "http://localhost:8765/view/22320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22320&idx=4"
+      }
+     },
+     {
+      "name": "Source_Export_Control",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Data Type",
+       "Related Workbook Field"
+      ],
+      "link": {
+       "doc_id": 22320,
+       "preview": "http://localhost:8765/view/22320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22320&idx=5"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 1,
+     "ok": 6,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Summary",
+      "sheet_index": 1,
+      "cell": "D4",
+      "formula": "=COUNTA(Data!A2:A91)",
+      "status": "ok",
+      "result": "90",
+      "link": {
+       "doc_id": 22320,
+       "preview": "http://localhost:8765/view/22320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22320&idx=1"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 1,
+      "cell": "D8",
+      "formula": "=MIN(Data!F2:F91)",
+      "status": "ok",
+      "result": "251",
+      "link": {
+       "doc_id": 22320,
+       "preview": "http://localhost:8765/view/22320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22320&idx=1"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 1,
+      "cell": "D11",
+      "formula": "=ROUND(AVERAGE(Data!F2:F91),1)",
+      "status": "ok",
+      "result": "257.4",
+      "link": {
+       "doc_id": 22320,
+       "preview": "http://localhost:8765/view/22320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22320&idx=1"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 1,
+      "cell": "D12",
+      "formula": "=Data!H91",
+      "status": "ok",
+      "result": "257.4",
+      "link": {
+       "doc_id": 22320,
+       "preview": "http://localhost:8765/view/22320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22320&idx=1"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 1,
+      "cell": "D13",
+      "formula": "=COUNTIF(Data!F2:F91,\">=250\")",
+      "status": "ok",
+      "result": "90",
+      "link": {
+       "doc_id": 22320,
+       "preview": "http://localhost:8765/view/22320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22320&idx=1"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 1,
+      "cell": "D14",
+      "formula": "=SUM(Data!F2:F91)",
+      "status": "ok",
+      "result": "23166 (23,166)",
+      "link": {
+       "doc_id": 22320,
+       "preview": "http://localhost:8765/view/22320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22320&idx=1"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 22281,
+   "file_name": "balfour-gas-plant-daily-inlet-and-residue-production-extract-fy2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/7.0 Hydrocarbon Assets and Operations/7.1 Reserves Acreage and Production/balfour-gas-plant-daily-inlet-and-residue-production-extract-fy2023.xlsx",
+   "preview": "http://localhost:8765/view/22281"
+  },
+  {
+   "doc_id": 22320,
+   "file_name": "sulawan-blocks-c-8-and-c-9-daily-sales-gas-production-extract-aug-17-t.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/7.0 Hydrocarbon Assets and Operations/7.1 Reserves Acreage and Production/sulawan-blocks-c-8-and-c-9-daily-sales-gas-production-extract-aug-17-t.xlsx",
+   "preview": "http://localhost:8765/view/22320"
+  }
+ ],
+ "search_text": "production extract oil-gas-horizontal-merger 7.0 Hydrocarbon Assets and Operations/7.1 Reserves Acreage and Production 2 documents (2 xlsx) in “7.0 Hydrocarbon Assets and Operations/7.1 Reserves Acreage and Production” share the phrase “production extract”. Sheets they share: Cover. 2 workbooks with 8 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example balfour-gas-plant-daily-inlet-and-residue-production-extract stands out for plant, balfour, ptarmigan, midstream. cover field text value workbook title daily unit monthly total"
+}

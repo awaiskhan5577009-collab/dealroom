@@ -1,0 +1,472 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/10-0-privacy-cybersecurity-consumer-and-sanctions-compliance-10-1-privacy-govern/workflow",
+ "deal": "media-recap",
+ "folder": "10.0 Privacy Cybersecurity Consumer and Sanctions Compliance/10.1 Privacy Governance and Data Transfers",
+ "cluster_phrase": "workflow",
+ "cluster_slug": "workflow",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “10.0 Privacy Cybersecurity Consumer and Sanctions Compliance/10.1 Privacy Governance and Data Transfers” share the phrase “workflow”. Companies named in many of them: StreamOne Media Services, LLC, Meridian Media Group, Inc., Meridian Broadcast Network, LLC. Common headings: 6. Roles and Responsibilities; 4. Definitions. Wording they share: “10.0 Privacy, Cybersecurity, Consumer and Sanctions Compliance / 10.1 Privacy Governance and Data Transfers” 42 tables in 2 documents. They differ in their subject matter: for example authorized-agent-and-household-verification-workflow.docx stands out for household, permission, holder, precise.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "authorized",
+   "agent",
+   "verification",
+   "effective",
+   "date",
+   "april",
+   "document",
+   "type",
+   "privacy",
+   "sops"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [
+   {
+    "heading": "6. Roles and Responsibilities",
+    "documents": 2,
+    "link": {
+     "doc_id": 16780,
+     "preview": "http://localhost:8765/view/16780?q=%226.+Roles+and+Responsibilities%22",
+     "line": 182
+    }
+   },
+   {
+    "heading": "4. Definitions",
+    "documents": 2,
+    "link": {
+     "doc_id": 16780,
+     "preview": "http://localhost:8765/view/16780?q=%224.+Definitions%22",
+     "line": 112
+    }
+   }
+  ],
+  "sentences": [
+   {
+    "text": "10.0 Privacy, Cybersecurity, Consumer and Sanctions Compliance / 10.1 Privacy Governance and Data Transfers",
+    "documents": 2,
+    "link": {
+     "doc_id": 16780,
+     "preview": "http://localhost:8765/view/16780?q=%2210.0+Privacy+Cybersecurity+Consumer+and+Sanctions+Compliance%22",
+     "line": 18
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "StreamOne Media Services, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Broadcast Network, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 99528,
+   "largest": 112391
+  },
+  "per_document": [
+   {
+    "doc_id": 16780,
+    "file_name": "authorized-agent-and-household-verification-workflow.docx",
+    "date": null,
+    "distinct_terms": [
+     "household",
+     "permission",
+     "holder",
+     "precise",
+     "payment",
+     "registered",
+     "instance",
+     "profiles"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Controlled repository location",
+      "Related procedure",
+      "Relationship to related procedure",
+      "Approval Block"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 16822,
+    "file_name": "sale-share-and-targeted-advertising-opt-out-workflow.docx",
+    "date": null,
+    "distinct_terms": [
+     "partner",
+     "palisade",
+     "care",
+     "cookie",
+     "choices",
+     "measurement",
+     "partners",
+     "jurisdiction"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: July 25, 2024",
+      "Subject",
+      "Folder",
+      "DOCX"
+     ],
+     "numbers": [],
+     "companies": [
+      "Palisade Networks, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 1
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 42,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 16822,
+    "file_name": "sale-share-and-targeted-advertising-opt-out-workflow.docx",
+    "table_index": 23,
+    "rows": 29,
+    "columns": 5,
+    "header": [
+     "Field",
+     "Definition",
+     "Required / condition",
+     "Allowed values / format",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "request_id",
+      "Unique queue record ID assigned at intake.",
+      "Required",
+      "OPT-YYYYMMDD-000000 format or approved queue ID fo",
+      "Used as the primary operational identifier."
+     ],
+     [
+      "parentrequestid",
+      "Parent request ID for multi-service or combined su",
+      "Where applicable",
+      "Approved request ID format",
+      "Links service-level child records."
+     ]
+    ],
+    "introduced_by": "The queue field dictionary defines the fields used to intake, classify, route, fulfill, suppress, close, monitor, and report covered opt-out",
+    "summary": "29 rows x 5 columns: Field, Definition, Required / condition, Allowed values / format, Notes",
+    "link": {
+     "doc_id": 16822,
+     "preview": "http://localhost:8765/view/16822?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 16822,
+    "file_name": "sale-share-and-targeted-advertising-opt-out-workflow.docx",
+    "table_index": 11,
+    "rows": 16,
+    "columns": 6,
+    "header": [
+     "Field name",
+     "Required?",
+     "Description",
+     "Allowed values / examples",
+     "Populated by",
+     "Used for"
+    ],
+    "first_rows": [
+     [
+      "request_id",
+      "Yes",
+      "Unique queue record ID. The request ID is assigned",
+      "OPT-20240725-000123",
+      "Queue automation or Privacy Operations",
+      "Primary request tracking and linkage to logs."
+     ],
+     [
+      "date_received",
+      "Yes",
+      "Date and time the request was received. For automa",
+      "2024-07-25T18:42:11Z",
+      "Intake channel, Customer Care, or queue automation",
+      "Timing, reporting, and legal response monitoring."
+     ]
+    ],
+    "introduced_by": "The consumer request queue is the system of record for operational tracking of covered opt-out requests. Each request must include the field",
+    "summary": "16 rows x 6 columns: Field name, Required?, Description, Allowed values / examples, Populated by, Used for",
+    "link": {
+     "doc_id": 16822,
+     "preview": "http://localhost:8765/view/16822?q=%22Field+name%22"
+    }
+   },
+   {
+    "doc_id": 16780,
+    "file_name": "authorized-agent-and-household-verification-workflow.docx",
+    "table_index": 7,
+    "rows": 13,
+    "columns": 4,
+    "header": [
+     "Status",
+     "Use",
+     "Entry Criteria",
+     "Exit Criteria"
+    ],
+    "first_rows": [
+     [
+      "New",
+      "Request received",
+      "New request opened",
+      "Intake review begins"
+     ],
+     [
+      "Intake Review",
+      "Initial triage",
+      "Service and category being identified",
+      "Verification path selected"
+     ]
+    ],
+    "introduced_by": "Privacy Operations must use the following queue statuses to manage requests under this workflow:",
+    "summary": "13 rows x 4 columns: Status, Use, Entry Criteria, Exit Criteria",
+    "link": {
+     "doc_id": 16780,
+     "preview": "http://localhost:8765/view/16780?q=%22Status%22"
+    }
+   },
+   {
+    "doc_id": 16822,
+    "file_name": "sale-share-and-targeted-advertising-opt-out-workflow.docx",
+    "table_index": 25,
+    "rows": 8,
+    "columns": 6,
+    "header": [
+     "Service",
+     "Operator",
+     "Opt-out type",
+     "Internal flag",
+     "Opt-out value",
+     "System of record"
+    ],
+    "first_rows": [
+     [
+      "StreamOne",
+      "StreamOne Media Services, LLC",
+      "California sale/share opt-out",
+      "merccpaoptout",
+      "true",
+      "StreamOne Preference Service / CMP consent record."
+     ],
+     [
+      "StreamOne",
+      "StreamOne Media Services, LLC",
+      "Targeted advertising / ad personalization",
+      "meradpersonalization",
+      "false",
+      "Advertising-personalization service."
+     ]
+    ],
+    "introduced_by": "Appendix C — Internal Flag Mapping",
+    "summary": "8 rows x 6 columns: Service, Operator, Opt-out type, Internal flag, Opt-out value, System of record",
+    "link": {
+     "doc_id": 16822,
+     "preview": "http://localhost:8765/view/16822?q=%22Service%22"
+    }
+   },
+   {
+    "doc_id": 16822,
+    "file_name": "sale-share-and-targeted-advertising-opt-out-workflow.docx",
+    "table_index": 13,
+    "rows": 9,
+    "columns": 5,
+    "header": [
+     "Identifier type",
+     "Example source",
+     "Typical service",
+     "Fulfillment scope",
+     "Queue treatment"
+    ],
+    "first_rows": [
+     [
+      "Account ID",
+      "Account settings / Customer Care",
+      "StreamOne, Palisade+",
+      "Account-level opt-out",
+      "Tokenized in queue."
+     ],
+     [
+      "Authenticated subscriber ID",
+      "StreamOne login",
+      "StreamOne",
+      "Account and preference-service opt-out",
+      "Maps to StreamOne Preference Service."
+     ]
+    ],
+    "introduced_by": "Identifier type determines the scope of fulfillment and the ability to conduct partner suppression. The queue must record the identifier typ",
+    "summary": "9 rows x 5 columns: Identifier type, Example source, Typical service, Fulfillment scope, Queue treatment",
+    "link": {
+     "doc_id": 16822,
+     "preview": "http://localhost:8765/view/16822?q=%22Identifier+type%22"
+    }
+   },
+   {
+    "doc_id": 16822,
+    "file_name": "sale-share-and-targeted-advertising-opt-out-workflow.docx",
+    "table_index": 19,
+    "rows": 3,
+    "columns": 13,
+    "header": [
+     "suppressionbatchid",
+     "partner category",
+     "service involved",
+     "request count",
+     "identifier types included",
+     "created timestamp UTC",
+     "transmitted timestamp UTC",
+     "acknowledgment timestamp UTC",
+     "accepted count",
+     "rejected count"
+    ],
+    "first_rows": [
+     [
+      "ADV-SUP-20240725-001",
+      "Advertising partner",
+      "StreamOne",
+      "250",
+      "Hashed email; cookie ID; authenticated subscriber ",
+      "2024-07-25T21:00:00Z",
+      "2024-07-25T21:10:00Z",
+      "2024-07-25T21:31:00Z"
+     ],
+     [
+      "MEAS-SUP-20240725-001",
+      "Measurement partner",
+      "MBN News app",
+      "85",
+      "Mobile advertising ID; app installation ID",
+      "2024-07-25T21:05:00Z",
+      "2024-07-25T21:15:00Z",
+      "2024-07-25T21:46:00Z"
+     ]
+    ],
+    "introduced_by": "13.5 Suppression Batch Log",
+    "summary": "3 rows x 13 columns: suppressionbatchid, partner category, service involved, request count, identifier types included, created timestamp UTC",
+    "link": {
+     "doc_id": 16822,
+     "preview": "http://localhost:8765/view/16822?q=%22suppressionbatchid%22"
+    }
+   },
+   {
+    "doc_id": 16822,
+    "file_name": "sale-share-and-targeted-advertising-opt-out-workflow.docx",
+    "table_index": 17,
+    "rows": 19,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "suppressionbatchid",
+      "Unique batch identifier for the suppression export"
+     ],
+     [
+      "request_id",
+      "Queue request ID linked to the opt-out request."
+     ]
+    ],
+    "introduced_by": "Suppression records must contain the fields required to identify the request, service, identifier, suppression instruction, partner category",
+    "summary": "19 rows x 2 columns: Field, Description",
+    "link": {
+     "doc_id": 16822,
+     "preview": "http://localhost:8765/view/16822?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 16822,
+    "file_name": "sale-share-and-targeted-advertising-opt-out-workflow.docx",
+    "table_index": 15,
+    "rows": 12,
+    "columns": 3,
+    "header": [
+     "Status",
+     "Meaning",
+     "Permitted next step"
+    ],
+    "first_rows": [
+     [
+      "Intake received",
+      "Queue record created.",
+      "Validate required fields."
+     ],
+     [
+      "Classification pending",
+      "Service or jurisdiction requires review.",
+      "Complete classification."
+     ]
+    ],
+    "introduced_by": "11.4 Fulfillment Status Values",
+    "summary": "12 rows x 3 columns: Status, Meaning, Permitted next step",
+    "link": {
+     "doc_id": 16822,
+     "preview": "http://localhost:8765/view/16822?q=%22Status%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 16780,
+   "file_name": "authorized-agent-and-household-verification-workflow.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/10.0 Privacy Cybersecurity Consumer and Sanctions Compliance/10.1 Privacy Governance and Data Transfers/authorized-agent-and-household-verification-workflow.docx",
+   "preview": "http://localhost:8765/view/16780"
+  },
+  {
+   "doc_id": 16822,
+   "file_name": "sale-share-and-targeted-advertising-opt-out-workflow.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/10.0 Privacy Cybersecurity Consumer and Sanctions Compliance/10.1 Privacy Governance and Data Transfers/sale-share-and-targeted-advertising-opt-out-workflow.docx",
+   "preview": "http://localhost:8765/view/16822"
+  }
+ ],
+ "search_text": "workflow media-recap 10.0 Privacy Cybersecurity Consumer and Sanctions Compliance/10.1 Privacy Governance and Data Transfers 2 documents (2 docx) in “10.0 Privacy Cybersecurity Consumer and Sanctions Compliance/10.1 Privacy Governance and Data Transfers” share the phrase “workflow”. Companies named in many of them: StreamOne Media Services, LLC, Meridian Media Group, Inc., Meridian Broadcast Network, LLC. Common headings: 6. Roles and Responsibilities; 4. Definitions. Wording they share: “10.0 Privacy, Cybersecurity, Consumer and Sanctions Compliance / 10.1 Privacy Governance and Data Transfers” 42 tables in 2 documents. They differ in their subject matter: for example authorized-agent-and-household-verification-workflow.docx stands out for household, permission, holder, precise. authorized agent verification effective date april document type privacy sops StreamOne Media Services, LLC Meridian Media Group, Inc. Meridian Broadcast Network, LLC 6. Roles and Responsibilities 4. Definitions"
+}

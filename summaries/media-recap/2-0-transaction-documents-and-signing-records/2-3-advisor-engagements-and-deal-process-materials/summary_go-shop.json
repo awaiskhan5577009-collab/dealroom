@@ -1,0 +1,232 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/2-0-transaction-documents-and-signing-records-2-3-advisor-engagements-and-deal-p/go-shop",
+ "deal": "media-recap",
+ "folder": "2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials",
+ "cluster_phrase": "go shop",
+ "cluster_slug": "go-shop",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "eml": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 eml) in “2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials” share the phrase “go shop”. They contain 4 dollar amounts, from $500,000 to $7.0M, and 0 percentages. 1 table in 1 document. They differ in their subject matter: for example baxter-hill-securities-llc-go-shop-solicitation-engagement-l stands out for hill, baxter, letter, information.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "engagement",
+   "side",
+   "advisor",
+   "meridian",
+   "board",
+   "process",
+   "special",
+   "committee",
+   "described",
+   "outreach"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 4404,
+   "largest": 72831
+  },
+  "per_document": [
+   {
+    "doc_id": 17611,
+    "file_name": "baxter-hill-securities-llc-go-shop-solicitation-engagement-letter.docx",
+    "date": null,
+    "distinct_terms": [
+     "hill",
+     "baxter",
+     "letter",
+     "information",
+     "period",
+     "alternative",
+     "proposal",
+     "person"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Attention: Robert Ansel, Chief Financial Officer",
+      "1. Background; Signed Baseline Transaction",
+      "1.  Halcyon Pictures Holdings, LLC, as Parent;",
+      "2.  Halcyon Merger Sub, Inc., as Merger Sub;"
+     ],
+     "numbers": [
+      "$1,500,000",
+      "$7,000,000",
+      "$500,000",
+      "$500,000"
+     ],
+     "companies": [
+      "Baxter Hill Securities LLC",
+      "Meridian Media Group, Inc.",
+      "Halcyon Pictures Holdings, LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 17670,
+    "file_name": "vdr-access-q-a-go-shop-close-and-advisor-upload-procedures.eml",
+    "date": null,
+    "distinct_terms": [
+     "opening",
+     "confirm",
+     "file",
+     "folder",
+     "banker",
+     "routing",
+     "rather",
+     "project"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Rebecca, Priya, Marcus, Ingrid —",
+      "1. T=0 timing confirmation",
+      "2. Upload location for advisor engagement and deal process materials",
+      "3. Upload responsibilities and control points"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 4
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$7,000,000",
+    "context": "In addition to the Work Fee and expense reimbursement obligations set forth in this letter agreement, Meridian shall pay Baxter Hill an alternative transaction fee of $7,000,000 if the fee trigger described in this Secti",
+    "link": {
+     "doc_id": 17611,
+     "preview": "http://localhost:8765/view/17611?q=%227000000%22",
+     "line": 120
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,500,000",
+    "context": "In consideration of Baxter Hill’s availability, process preparation, outreach support and Go-Shop Period services under this letter agreement, Meridian shall pay Baxter Hill a fixed work fee of $1,500,000. This fee is re",
+    "link": {
+     "doc_id": 17611,
+     "preview": "http://localhost:8765/view/17611?q=%221500000%22",
+     "line": 116
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$500,000",
+    "context": "Expenses exceeding $500,000 in the aggregate require Meridian’s prior written approval. Baxter Hill will provide reasonable advance notice if aggregate expenses are expected to exceed $500,000. Expenses approved in writi",
+    "link": {
+     "doc_id": 17611,
+     "preview": "http://localhost:8765/view/17611?q=%22500000%22",
+     "line": 152
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$500,000",
+   "$7.0M"
+  ]
+ },
+ "tables": {
+  "count": 1,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 17611,
+    "file_name": "baxter-hill-securities-llc-go-shop-solicitation-engagement-letter.docx",
+    "table_index": 0,
+    "rows": 4,
+    "columns": 15,
+    "header": [
+     "Contacted Party",
+     "Strategic or Financial Category",
+     "Date Added to List",
+     "Approval Source",
+     "Initial Contact Date",
+     "Baxter Hill Contact Lead",
+     "Meridian Contact Lead",
+     "Response Status",
+     "NDA Status",
+     "Data Room Status"
+    ],
+    "first_rows": [
+     [
+      "MediaCo Global Holdings",
+      "Strategic",
+      "July 9, 2024",
+      "Robert Ansel / Board Process Team",
+      "July 10, 2024",
+      "Daniel R. Sloane",
+      "Robert Ansel",
+      "Initial outreach completed"
+     ],
+     [
+      "Northbridge Capital Partners",
+      "Financial",
+      "July 9, 2024",
+      "Special Committee Process Contacts",
+      "July 10, 2024",
+      "Maya T. Ellison",
+      "Robert Ansel",
+      "Active dialogue"
+     ]
+    ],
+    "introduced_by": "Baxter Hill will maintain an outreach log in a format reasonably acceptable to Meridian. The log may be maintained in spreadsheet, database,",
+    "summary": "4 rows x 15 columns: Contacted Party, Strategic or Financial Category, Date Added to List, Approval Source, Initial Contact Date, Baxter Hill Contact Lead",
+    "link": {
+     "doc_id": 17611,
+     "preview": "http://localhost:8765/view/17611?q=%22Contacted+Party%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 17611,
+   "file_name": "baxter-hill-securities-llc-go-shop-solicitation-engagement-letter.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials/baxter-hill-securities-llc-go-shop-solicitation-engagement-letter.docx",
+   "preview": "http://localhost:8765/view/17611"
+  },
+  {
+   "doc_id": 17670,
+   "file_name": "vdr-access-q-a-go-shop-close-and-advisor-upload-procedures.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials/vdr-access-q-a-go-shop-close-and-advisor-upload-procedures.eml",
+   "preview": "http://localhost:8765/view/17670"
+  }
+ ],
+ "search_text": "go shop media-recap 2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials 2 documents (1 docx, 1 eml) in “2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials” share the phrase “go shop”. They contain 4 dollar amounts, from $500,000 to $7.0M, and 0 percentages. 1 table in 1 document. They differ in their subject matter: for example baxter-hill-securities-llc-go-shop-solicitation-engagement-l stands out for hill, baxter, letter, information. engagement side advisor meridian board process special committee described outreach"
+}

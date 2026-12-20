@@ -1,0 +1,496 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/2-0-transaction-documents-and-signing-records-2-1-merger-agreement-and-core-tran/holdings",
+ "deal": "media-recap",
+ "folder": "2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents",
+ "cluster_phrase": "holdings",
+ "cluster_slug": "holdings",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents” share the phrase “holdings”. Companies named in many of them: Meridian Media Group, Inc., Halcyon Pictures Holdings, LLC, Halcyon Merger Sub, Inc., Coastline Amusements Holdings, LLC. Wording they share: “Wexler, Ostrand & Kim LLP 787 Seventh Avenue New York, NY 10019” They contain 48 dollar amounts, from $6 to $4.5B, and 11 percentages. 5 tables in 2 documents. They differ in their subject matter: for example al-ruwad-strategic-holdings-spc-governance-side-letter.docx stands out for side, letter, observer, reporting.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "ruwad",
+   "information",
+   "rights",
+   "executed",
+   "version",
+   "dated",
+   "effective",
+   "july",
+   "documents",
+   "board"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Wexler, Ostrand & Kim LLP 787 Seventh Avenue New York, NY 10019",
+    "documents": 2,
+    "link": {
+     "doc_id": 17568,
+     "preview": "http://localhost:8765/view/17568?q=%22Wexler+Ostrand++Kim+LLP+787+Seventh+Avenue%22",
+     "line": 354
+    }
+   },
+   {
+    "text": "Halberstam Reed & Voss LLP 425 Lexington Avenue New York, NY 10017",
+    "documents": 2,
+    "link": {
+     "doc_id": 17568,
+     "preview": "http://localhost:8765/view/17568?q=%22Halberstam+Reed++Voss+LLP+425+Lexington+Avenue%22",
+     "line": 358
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Halcyon Pictures Holdings, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Halcyon Merger Sub, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Coastline Amusements Holdings, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "$15.00",
+    "kind": "money",
+    "documents": 2,
+    "context": "The stated issuance value for Sponsor Primary Investment Class B shares is $15.00 per share. Based on that stated issuance value, Al-Ruwad’s $450,000,000 Sponso",
+    "link": {
+     "doc_id": 17568,
+     "preview": "http://localhost:8765/view/17568?q=%2215.00%22",
+     "line": 57
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 101240,
+   "largest": 102426
+  },
+  "per_document": [
+   {
+    "doc_id": 17568,
+    "file_name": "al-ruwad-strategic-holdings-spc-governance-side-letter.docx",
+    "date": null,
+    "distinct_terms": [
+     "side",
+     "letter",
+     "observer",
+     "reporting",
+     "management",
+     "nonpublic",
+     "news",
+     "governance"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "AL-RUWAD STRATEGIC HOLDINGS SPC GOVERNANCE SIDE LETTER",
+      "Dated as of and effective July 8, 2024",
+      "Table of Contents",
+      "AL-RUWAD STRATEGIC HOLDINGS SPC GOVERNANCE SIDE LETTER"
+     ],
+     "numbers": [
+      "$450,000,000",
+      "$450,000,000",
+      "$450,000,000",
+      "$1,500,000,000"
+     ],
+     "companies": [
+      "Meridian Broadcast Network, LLC",
+      "StreamOne Media Services, LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 17569,
+    "file_name": "coastline-stock-purchase-agreement-halcyon-pictures-holdings-and-coast.docx",
+    "date": null,
+    "distinct_terms": [
+     "seller",
+     "buyer",
+     "purchased",
+     "purchase",
+     "stockholder",
+     "deliverables",
+     "whitmore",
+     "sarah"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Executed Coastline Stock Purchase Agreement dated July 8, 2024",
+      "Final Executed Version",
+      "Subject",
+      "Related disclosure schedule reference"
+     ],
+     "numbers": [
+      "$2,400,000,000,",
+      "$2,400,000,000",
+      "$4.5 billion",
+      "$1.5 billion"
+     ],
+     "companies": [
+      "Coastline-held Meridian Media Group, Inc.",
+      "Coastline Cinemas, LLC",
+      "Cornerstone Family Advisors LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 48,
+   "percent": 11,
+   "quantity": 32
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$4.5 billion",
+    "context": "WHEREAS, the second leg of the transaction, referred to in the transaction structure as Leg B, consists of the public-shareholder merger of Halcyon Merger Sub, Inc. into Meridian Media Group, Inc., with public holders of",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%224.5+billion%22",
+     "line": 135
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000,",
+    "context": "This Agreement documents the sale by Coastline Amusements Holdings, LLC to Halcyon Pictures Holdings, LLC of 41,000,000 shares of Meridian Media Group, Inc. Class A Common Stock for an aggregate cash purchase price of $2",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%222400000000%22",
+     "line": 42
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "WHEREAS, the first leg of the transaction, referred to in this Agreement as Leg A or the Leg A Coastline Purchase, consists of Buyer’s cash purchase from Seller of the Coastline-held Meridian Class A Common Stock for an ",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%222400000000%22",
+     "line": 134
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "“Purchase Price” means $2,400,000,000 in cash, payable by Buyer to Seller for the Purchased Shares in accordance with this Agreement.",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%222400000000%22",
+     "line": 200
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "The aggregate purchase price for the Purchased Shares is $2,400,000,000 in cash. The parties acknowledge that the aggregate Purchase Price reflects an agreed per-share reference of $58.54 per Class A share, derived from ",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%222400000000%22",
+     "line": 227
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "1.  the $2,400,000,000 Purchase Price in cash, payable at Closing by wire transfer of immediately available funds to the account or accounts designated by Seller in the funds-flow materials;",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%222400000000%22",
+     "line": 260
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "Buyer represents that at the Closing it will have sufficient cash on hand or committed financing available to pay the $2,400,000,000 Purchase Price in cash and to perform its payment obligations under this Agreement.",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%222400000000%22",
+     "line": 371
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "3.  Buyer shall have paid the $2,400,000,000 Purchase Price in cash at Closing in accordance with Section 2.2;",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%222400000000%22",
+     "line": 477
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "$2,400,000,000 cash",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%222400000000%22",
+     "line": 603
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "•  Cash payment of $2,400,000,000 by wire transfer at Closing.",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%222400000000%22",
+     "line": 625
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.0 billion",
+    "context": "Buyer’s broader acquisition financing includes a $2.0 billion committed bridge facility from Ridgeline Bridge Fund, L.P. and Meridianline Capital Fund II, L.P., together with sponsor commitments from Lantern Ridge, North",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%222.0+billion%22",
+     "line": 372
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,500,000,000",
+    "context": "Al-Ruwad’s sponsor commitment is $450,000,000. Under Section 2.6 — Sponsor Primary Investment of the Merger Agreement, the total Sponsor Primary Investment is $1,500,000,000. Exhibit B — Sponsor Commitment Schedule to th",
+    "link": {
+     "doc_id": 17568,
+     "preview": "http://localhost:8765/view/17568?q=%221500000000%22",
+     "line": 56
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "50%",
+    "occurrences": 5
+   },
+   {
+    "text": "6.8%",
+    "occurrences": 3
+   },
+   {
+    "text": "4.8%",
+    "occurrences": 1
+   },
+   {
+    "text": "96.5%",
+    "occurrences": 1
+   },
+   {
+    "text": "80.3%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$6",
+   "$4.5B"
+  ]
+ },
+ "tables": {
+  "count": 5,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 17568,
+    "file_name": "al-ruwad-strategic-holdings-spc-governance-side-letter.docx",
+    "table_index": 0,
+    "rows": 17,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "Investor legal name",
+      "Al-Ruwad Strategic Holdings SPC"
+     ],
+     [
+      "Jurisdiction",
+      "Abu Dhabi Global Market"
+     ]
+    ],
+    "introduced_by": "This Schedule A summarizes the initial investment and ownership thresholds applicable to Al-Ruwad under the Side Letter. The summary is prov",
+    "summary": "17 rows x 2 columns: Item, Information",
+    "link": {
+     "doc_id": 17568,
+     "preview": "http://localhost:8765/view/17568?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 17569,
+    "file_name": "coastline-stock-purchase-agreement-halcyon-pictures-holdings-and-coast.docx",
+    "table_index": 0,
+    "rows": 13,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Document kind",
+      "Coastline purchase agreement and signature pages"
+     ],
+     [
+      "Subject",
+      "Leg A purchase agreement for Halcyon Pictures Hold"
+     ]
+    ],
+    "introduced_by": "Execution and Document Metadata",
+    "summary": "13 rows x 2 columns: Item, Description",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 17569,
+    "file_name": "coastline-stock-purchase-agreement-halcyon-pictures-holdings-and-coast.docx",
+    "table_index": 1,
+    "rows": 2,
+    "columns": 7,
+    "header": [
+     "Seller",
+     "Issuer",
+     "Security",
+     "Number of shares",
+     "Purchase Price",
+     "Per-share reference",
+     "Transfer treatment"
+    ],
+    "first_rows": [
+     [
+      "Coastline Amusements Holdings, LLC",
+      "Meridian Media Group, Inc.",
+      "Class A Common Stock",
+      "41,000,000 shares",
+      "$2,400,000,000 cash",
+      "$58.54 per share",
+      "Sold, assigned and transferred to Halcyon Pictures"
+     ]
+    ],
+    "introduced_by": "This Schedule A identifies the Purchased Shares being sold by Coastline Amusements Holdings, LLC to Halcyon Pictures Holdings, LLC under the",
+    "summary": "2 rows x 7 columns: Seller, Issuer, Security, Number of shares, Purchase Price, Per-share reference",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%22Seller%22"
+    }
+   },
+   {
+    "doc_id": 17569,
+    "file_name": "coastline-stock-purchase-agreement-halcyon-pictures-holdings-and-coast.docx",
+    "table_index": 2,
+    "rows": 5,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Transferor",
+      "Coastline Amusements Holdings, LLC"
+     ],
+     [
+      "Transferee",
+      "Halcyon Pictures Holdings, LLC"
+     ]
+    ],
+    "introduced_by": "For purposes of this Stock Power and Assignment Separate from Certificate:",
+    "summary": "5 rows x 2 columns: Item, Description",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 17569,
+    "file_name": "coastline-stock-purchase-agreement-halcyon-pictures-holdings-and-coast.docx",
+    "table_index": 3,
+    "rows": 2,
+    "columns": 5,
+    "header": [
+     "Pre-Closing Holder",
+     "Security",
+     "Shares",
+     "Post-Closing Holder",
+     "Effective transfer date"
+    ],
+    "first_rows": [
+     [
+      "Coastline Amusements Holdings, LLC",
+      "Meridian Class A Common Stock",
+      "41,000,000",
+      "Halcyon Pictures Holdings, LLC",
+      "Closing Date"
+     ]
+    ],
+    "introduced_by": "Ledger Excerpt Format",
+    "summary": "2 rows x 5 columns: Pre-Closing Holder, Security, Shares, Post-Closing Holder, Effective transfer date",
+    "link": {
+     "doc_id": 17569,
+     "preview": "http://localhost:8765/view/17569?q=%22Pre-Closing+Holder%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 17568,
+   "file_name": "al-ruwad-strategic-holdings-spc-governance-side-letter.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents/al-ruwad-strategic-holdings-spc-governance-side-letter.docx",
+   "preview": "http://localhost:8765/view/17568"
+  },
+  {
+   "doc_id": 17569,
+   "file_name": "coastline-stock-purchase-agreement-halcyon-pictures-holdings-and-coast.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents/coastline-stock-purchase-agreement-halcyon-pictures-holdings-and-coast.docx",
+   "preview": "http://localhost:8765/view/17569"
+  }
+ ],
+ "search_text": "holdings media-recap 2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents 2 documents (2 docx) in “2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents” share the phrase “holdings”. Companies named in many of them: Meridian Media Group, Inc., Halcyon Pictures Holdings, LLC, Halcyon Merger Sub, Inc., Coastline Amusements Holdings, LLC. Wording they share: “Wexler, Ostrand & Kim LLP 787 Seventh Avenue New York, NY 10019” They contain 48 dollar amounts, from $6 to $4.5B, and 11 percentages. 5 tables in 2 documents. They differ in their subject matter: for example al-ruwad-strategic-holdings-spc-governance-side-letter.docx stands out for side, letter, observer, reporting. ruwad information rights executed version dated effective july documents board Meridian Media Group, Inc. Halcyon Pictures Holdings, LLC Halcyon Merger Sub, Inc. Coastline Amusements Holdings, LLC"
+}

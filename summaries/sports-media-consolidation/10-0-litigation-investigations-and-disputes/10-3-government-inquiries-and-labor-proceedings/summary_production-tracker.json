@@ -1,0 +1,677 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/10-0-litigation-investigations-and-disputes-10-3-government-inquiries-and-labor/production-tracker",
+ "deal": "sports-media-consolidation",
+ "folder": "10.0 Litigation Investigations and Disputes/10.3 Government Inquiries and Labor Proceedings",
+ "cluster_phrase": "production tracker",
+ "cluster_slug": "production-tracker",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “10.0 Litigation Investigations and Disputes/10.3 Government Inquiries and Labor Proceedings” share the phrase “production tracker”. Companies named in many of them: MarSand Holdings, LLC, Ironclad Wrestling Enterprises, Inc. Sheets they share: Cover. 2 workbooks with 123 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example doj-antitrust-cid-32117-production-tracker-labor-market-inqu stands out for started, whitfield, screen, crane.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "notes",
+   "source",
+   "workbook",
+   "title",
+   "labor"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "MarSand Holdings, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-07-24",
+   "2023-07-24"
+  ],
+  "size_chars": {
+   "smallest": 60472,
+   "largest": 67834
+  },
+  "per_document": [
+   {
+    "doc_id": 34553,
+    "file_name": "doj-antitrust-cid-32117-production-tracker-labor-market-inquiry-as-of-.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "started",
+     "whitfield",
+     "screen",
+     "crane",
+     "regional",
+     "promotion",
+     "zenith",
+     "wexler"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Zenith Combat Holdings, LLC",
+      "Apex Combat League, LLC",
+      "Ironclad Productions, LLC"
+     ],
+     "sheets": [
+      "Matter Management",
+      "CID Summary",
+      "Production Tracker"
+     ]
+    }
+   },
+   {
+    "doc_id": 34596,
+    "file_name": "sec-section-21-a-inquiry-ho-14827-production-tracker-as-of-2023-07-24.xlsx",
+    "date": "2023-07-24",
+    "distinct_terms": [
+     "accounting",
+     "disclosure",
+     "settlement",
+     "bank",
+     "testimony",
+     "prod",
+     "frank",
+     "alveri"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Marchetti Family Holdings, LLC",
+      "Produced MarSand Holdings, LLC",
+      "Collect MarSand Holdings, LLC"
+     ],
+     "sheets": [
+      "Status Dashboard",
+      "Request Log",
+      "Request Categories",
+      "Custodian Tracker"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 123,
+  "formula_status": {
+   "unsupported": 86,
+   "computed": 23,
+   "error": 14
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 37048,
+    "refs": 1,
+    "link": {
+     "doc_id": 37048,
+     "preview": "http://localhost:8765/view/37048"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 34553,
+    "file_name": "doj-antitrust-cid-32117-production-tracker-labor-market-inquiry-as-of-.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 18,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes / Source"
+      ],
+      "link": {
+       "doc_id": 34553,
+       "preview": "http://localhost:8765/view/34553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34553&idx=0"
+      }
+     },
+     {
+      "name": "Matter Management",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Management ID",
+       "Matter / Workstream",
+       "Party / Scope",
+       "Responsible party",
+       "Counsel role",
+       "Primary repository / folder",
+       "Current status as of 2023-07-24",
+       "Next milestone date"
+      ],
+      "link": {
+       "doc_id": 34553,
+       "preview": "http://localhost:8765/view/34553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34553&idx=1"
+      }
+     },
+     {
+      "name": "CID Summary",
+      "rows": 21,
+      "columns": 8,
+      "headers": [
+       "Summary ID",
+       "CID area",
+       "Reference",
+       "Summary value",
+       "Covered parties / custodians",
+       "Repository / source",
+       "Production implication",
+       "DOJ correspondence notes"
+      ],
+      "link": {
+       "doc_id": 34553,
+       "preview": "http://localhost:8765/view/34553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34553&idx=2"
+      }
+     },
+     {
+      "name": "Production Tracker",
+      "rows": 76,
+      "columns": 18,
+      "headers": [
+       "Tracker ID",
+       "CID specification number",
+       "CID request number",
+       "Request description",
+       "Party owner",
+       "Custodian",
+       "Repository",
+       "Search terms"
+      ],
+      "link": {
+       "doc_id": 34553,
+       "preview": "http://localhost:8765/view/34553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34553&idx=3"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 75
+    },
+    "formulas": [
+     {
+      "sheet": "Production Tracker",
+      "sheet_index": 3,
+      "cell": "R2",
+      "formula": "=IF(AND([@[Collection status]]=\"Complete\",[@[Review status]]=\"Complete\",[@[Bates range]]<>\"TBD\"),\"Complete\",\"Open\")",
+      "status": "unsupported",
+      "result": "cannot read '[@[Collectio'",
+      "link": {
+       "doc_id": 34553,
+       "preview": "http://localhost:8765/view/34553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34553&idx=3"
+      }
+     },
+     {
+      "sheet": "Production Tracker",
+      "sheet_index": 3,
+      "cell": "R3",
+      "formula": "=IF(AND([@[Collection status]]=\"Complete\",[@[Review status]]=\"Complete\",[@[Bates range]]<>\"TBD\"),\"Complete\",\"Open\")",
+      "status": "unsupported",
+      "result": "cannot read '[@[Collectio'",
+      "link": {
+       "doc_id": 34553,
+       "preview": "http://localhost:8765/view/34553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34553&idx=3"
+      }
+     },
+     {
+      "sheet": "Production Tracker",
+      "sheet_index": 3,
+      "cell": "R4",
+      "formula": "=IF(AND([@[Collection status]]=\"Complete\",[@[Review status]]=\"Complete\",[@[Bates range]]<>\"TBD\"),\"Complete\",\"Open\")",
+      "status": "unsupported",
+      "result": "cannot read '[@[Collectio'",
+      "link": {
+       "doc_id": 34553,
+       "preview": "http://localhost:8765/view/34553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34553&idx=3"
+      }
+     },
+     {
+      "sheet": "Production Tracker",
+      "sheet_index": 3,
+      "cell": "R5",
+      "formula": "=IF(AND([@[Collection status]]=\"Complete\",[@[Review status]]=\"Complete\",[@[Bates range]]<>\"TBD\"),\"Complete\",\"Open\")",
+      "status": "unsupported",
+      "result": "cannot read '[@[Collectio'",
+      "link": {
+       "doc_id": 34553,
+       "preview": "http://localhost:8765/view/34553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34553&idx=3"
+      }
+     },
+     {
+      "sheet": "Production Tracker",
+      "sheet_index": 3,
+      "cell": "R6",
+      "formula": "=IF(AND([@[Collection status]]=\"Complete\",[@[Review status]]=\"Complete\",[@[Bates range]]<>\"TBD\"),\"Complete\",\"Open\")",
+      "status": "unsupported",
+      "result": "cannot read '[@[Collectio'",
+      "link": {
+       "doc_id": 34553,
+       "preview": "http://localhost:8765/view/34553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34553&idx=3"
+      }
+     },
+     {
+      "sheet": "Production Tracker",
+      "sheet_index": 3,
+      "cell": "R7",
+      "formula": "=IF(AND([@[Collection status]]=\"Complete\",[@[Review status]]=\"Complete\",[@[Bates range]]<>\"TBD\"),\"Complete\",\"Open\")",
+      "status": "unsupported",
+      "result": "cannot read '[@[Collectio'",
+      "link": {
+       "doc_id": 34553,
+       "preview": "http://localhost:8765/view/34553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34553&idx=3"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 34596,
+    "file_name": "sec-section-21-a-inquiry-ho-14827-production-tracker-as-of-2023-07-24.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 22,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source or Reference"
+      ],
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=0"
+      }
+     },
+     {
+      "name": "Status Dashboard",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Value",
+       "Formula or Source",
+       "As Of Date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=1"
+      }
+     },
+     {
+      "name": "Request Log",
+      "rows": 11,
+      "columns": 20,
+      "headers": [
+       "Request ID",
+       "Request Date",
+       "Requesting Agency",
+       "Source / Correspondence",
+       "Request Summary",
+       "Original Requested Production Date",
+       "Current Target Date",
+       "Status (enum)"
+      ],
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=2"
+      }
+     },
+     {
+      "name": "Request Categories",
+      "rows": 13,
+      "columns": 15,
+      "headers": [
+       "Category ID",
+       "Related Request ID",
+       "Request Category",
+       "Category Description",
+       "Relevant Parties / Records Subjects",
+       "Start Date",
+       "End Date",
+       "Primary Source Systems"
+      ],
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=3"
+      }
+     },
+     {
+      "name": "Custodian Tracker",
+      "rows": 11,
+      "columns": 15,
+      "headers": [
+       "Custodian ID",
+       "Custodian / Group Name",
+       "Title or Role",
+       "Employer / Function",
+       "Legal Hold Notice Recipient (yes/no/text)",
+       "Tracked Source Categories",
+       "Relevant Date Range",
+       "Repositories / Systems"
+      ],
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=4"
+      }
+     },
+     {
+      "name": "Records Sources",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Source ID",
+       "Records Source / Repository",
+       "Entity / Owner",
+       "Covered Record Types",
+       "Relevant Date Range",
+       "Related Category IDs",
+       "Collection Status (enum)",
+       "Responsible Counsel"
+      ],
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=5"
+      }
+     },
+     {
+      "name": "Production Status",
+      "rows": 13,
+      "columns": 15,
+      "headers": [
+       "Production ID",
+       "Related Request ID",
+       "Related Category ID",
+       "Bates Range",
+       "Production Date",
+       "Document Count",
+       "Privilege-Review Status (enum)",
+       "Redaction Status (enum)"
+      ],
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=6"
+      }
+     },
+     {
+      "name": "Testimony Log",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Testimony ID",
+       "Person",
+       "Title / Role",
+       "Employer",
+       "Requesting Agency",
+       "Matter / File",
+       "Request / Topic",
+       "Proposed Testimony Date"
+      ],
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=7"
+      }
+     },
+     {
+      "name": "Extension Status",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "Extension ID",
+       "Related Request ID",
+       "Requested By",
+       "Request Date",
+       "Original Requested Production Date",
+       "Requested Completion Target",
+       "Requesting Agency",
+       "Matter / File"
+      ],
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=8"
+      }
+     },
+     {
+      "name": "Privilege Redaction Log",
+      "rows": 12,
+      "columns": 12,
+      "headers": [
+       "Review ID",
+       "Related Request ID",
+       "Related Category ID",
+       "Custodian / Source",
+       "Date Range",
+       "Privilege-Review Status (enum)",
+       "Redaction Status (enum)",
+       "Responsible Reviewer"
+      ],
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=9"
+      }
+     },
+     {
+      "name": "Open Items",
+      "rows": 16,
+      "columns": 11,
+      "headers": [
+       "Open Item ID",
+       "Item Type (enum)",
+       "Related Request ID",
+       "Related Category / Source / Custodian",
+       "Open Item Description",
+       "Owner",
+       "Target Date",
+       "Status (enum)"
+      ],
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=10"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 37,
+      "columns": 4,
+      "headers": [
+       "Field / List Name",
+       "Allowed Value or Definition",
+       "Applies To Sheet(s)",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 23,
+     "error": 14,
+     "unsupported": 11
+    },
+    "formulas": [
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "B19",
+      "formula": "=SUM('Production Status'!F:F)",
+      "status": "computed",
+      "result": "4944",
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "B20",
+      "formula": "=COUNTIF('Request Log'!H:H,\"Open\")",
+      "status": "computed",
+      "result": "3",
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "B21",
+      "formula": "=COUNTIF('Testimony Log'!I:I,\"Open\")",
+      "status": "computed",
+      "result": "2",
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=0"
+      }
+     },
+     {
+      "sheet": "Status Dashboard",
+      "sheet_index": 1,
+      "cell": "B3",
+      "formula": "=COUNTIF('Request Log'!H:H,\"Open\")",
+      "status": "computed",
+      "result": "3",
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=1"
+      }
+     },
+     {
+      "sheet": "Status Dashboard",
+      "sheet_index": 1,
+      "cell": "B4",
+      "formula": "=COUNTIF('Request Log'!H:H,\"Rolling production in progress\")",
+      "status": "computed",
+      "result": "5",
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=1"
+      }
+     },
+     {
+      "sheet": "Status Dashboard",
+      "sheet_index": 1,
+      "cell": "B5",
+      "formula": "=COUNTIF('Request Categories'!K:K,\"Collection in progress\")",
+      "status": "computed",
+      "result": "10",
+      "link": {
+       "doc_id": 34596,
+       "preview": "http://localhost:8765/view/34596",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34596&idx=1"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 34553,
+   "file_name": "doj-antitrust-cid-32117-production-tracker-labor-market-inquiry-as-of-.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/10.0 Litigation Investigations and Disputes/10.3 Government Inquiries and Labor Proceedings/doj-antitrust-cid-32117-production-tracker-labor-market-inquiry-as-of-.xlsx",
+   "preview": "http://localhost:8765/view/34553"
+  },
+  {
+   "doc_id": 34596,
+   "file_name": "sec-section-21-a-inquiry-ho-14827-production-tracker-as-of-2023-07-24.xlsx",
+   "type": "xlsx",
+   "date": "2023-07-24",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/10.0 Litigation Investigations and Disputes/10.3 Government Inquiries and Labor Proceedings/sec-section-21-a-inquiry-ho-14827-production-tracker-as-of-2023-07-24.xlsx",
+   "preview": "http://localhost:8765/view/34596"
+  }
+ ],
+ "search_text": "production tracker sports-media-consolidation 10.0 Litigation Investigations and Disputes/10.3 Government Inquiries and Labor Proceedings 2 documents (2 xlsx) in “10.0 Litigation Investigations and Disputes/10.3 Government Inquiries and Labor Proceedings” share the phrase “production tracker”. Companies named in many of them: MarSand Holdings, LLC, Ironclad Wrestling Enterprises, Inc. Sheets they share: Cover. 2 workbooks with 123 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example doj-antitrust-cid-32117-production-tracker-labor-market-inqu stands out for started, whitfield, screen, crane. cover field text value date notes source workbook title labor MarSand Holdings, LLC Ironclad Wrestling Enterprises, Inc."
+}

@@ -1,0 +1,573 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/5-0-tax-5-5-r-d-credits-and-section-174/review-minutes",
+ "deal": "sports-media-consolidation",
+ "folder": "5.0 Tax/5.5 R&D Credits and Section 174",
+ "cluster_phrase": "review minutes",
+ "cluster_slug": "review-minutes",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “5.0 Tax/5.5 R&D Credits and Section 174” share the phrase “review minutes”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc., Ironclad Productions, LLC. Common headings: 1. Executive Summary. They contain 1 dollar amounts, from $155.0M to $155.0M, and 45 percentages. 49 tables in 2 documents. They differ in their subject matter: for example merchflow-forecast-validation-report-and-review-minutes.docx stands out for recommendation, forecast, demand, scoring.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "validation",
+   "engine",
+   "effective",
+   "date",
+   "subject",
+   "release",
+   "format",
+   "docx",
+   "cover",
+   "page"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [
+   {
+    "heading": "1. Executive Summary",
+    "documents": 2,
+    "link": {
+     "doc_id": 36073,
+     "preview": "http://localhost:8765/view/36073?q=%221.+Executive+Summary%22",
+     "line": 105
+    }
+   }
+  ],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Ironclad Productions, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 80745,
+   "largest": 93956
+  },
+  "per_document": [
+   {
+    "doc_id": 36073,
+    "file_name": "merchflow-forecast-validation-report-and-review-minutes.docx",
+    "date": null,
+    "distinct_terms": [
+     "recommendation",
+     "forecast",
+     "demand",
+     "scoring",
+     "feature",
+     "markdown",
+     "commerce",
+     "features"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "MF-DEMAND-1",
+      "RND-MF-2022-003",
+      "MF-DEMAND-1",
+      "Approved validation report and review minutes effective date"
+     ],
+     "numbers": [
+      "$155M",
+      "21.8%",
+      "28.6%",
+      "2.4%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 36081,
+    "file_name": "tourgrid-simulator-sprint-export-and-design-review-minutes.docx",
+    "date": null,
+    "distinct_terms": [
+     "route",
+     "load",
+     "equipment",
+     "sprint",
+     "constraint",
+     "regression",
+     "package",
+     "ticket"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Sprint Export and Design Review Minutes RND-TG-2022-003",
+      "Document Control",
+      "RND-TG-2022-003",
+      "TG-SIM-1"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 1,
+   "percent": 45,
+   "quantity": 10
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$155M",
+    "context": "IWE’s consumer products and licensing segment generated approximately $155M of FY2022 revenue. The business includes demand arising from e-commerce, venue sales, licensing programs, and other merchandise planning feeds. ",
+    "link": {
+     "doc_id": 36073,
+     "preview": "http://localhost:8765/view/36073?q=%22155M%22",
+     "line": 141
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "25.6%",
+    "occurrences": 3
+   },
+   {
+    "text": "3.1%",
+    "occurrences": 3
+   },
+   {
+    "text": "21.8%",
+    "occurrences": 2
+   },
+   {
+    "text": "28.6%",
+    "occurrences": 2
+   },
+   {
+    "text": "2.4%",
+    "occurrences": 2
+   },
+   {
+    "text": "27.9%",
+    "occurrences": 2
+   },
+   {
+    "text": "34.2%",
+    "occurrences": 2
+   },
+   {
+    "text": "4.8%",
+    "occurrences": 2
+   }
+  ],
+  "dollar_range": [
+   "$155.0M",
+   "$155.0M"
+  ]
+ },
+ "tables": {
+  "count": 49,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 36081,
+    "file_name": "tourgrid-simulator-sprint-export-and-design-review-minutes.docx",
+    "table_index": 22,
+    "rows": 50,
+    "columns": 10,
+    "header": [
+     "Ticket ID",
+     "Ticket title",
+     "Component",
+     "Jira grouping",
+     "Design specification reference",
+     "Status",
+     "Pull request / build reference",
+     "QA evidence reference",
+     "Release inclusion status",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "TG-SIM-301",
+      "Implement route leg evaluation model",
+      "Route optimizer",
+      "TG-SIM-1.3",
+      "Sections 7.2 and 9.4",
+      "Done",
+      "PR TG-SIM-301 route-leg-model; build tg-sim-2022.1",
+      "Route optimizer regression suite"
+     ],
+     [
+      "TG-SIM-302",
+      "Apply ROUTE-TW-001 available move window calculati",
+      "Route optimizer",
+      "TG-SIM-1.3",
+      "Section 8.2.1",
+      "QA Passed",
+      "PR TG-SIM-302 move-window-rule; build tg-sim-2022.",
+      "Route optimizer regression suite"
+     ]
+    ],
+    "introduced_by": "This appendix consolidates the sprint export ticket register for the TourGrid controlled-pilot release package. It includes all component ti",
+    "summary": "50 rows x 10 columns: Ticket ID, Ticket title, Component, Jira grouping, Design specification reference, Status",
+    "link": {
+     "doc_id": 36081,
+     "preview": "http://localhost:8765/view/36081?q=%22Ticket+ID%22"
+    }
+   },
+   {
+    "doc_id": 36081,
+    "file_name": "tourgrid-simulator-sprint-export-and-design-review-minutes.docx",
+    "table_index": 23,
+    "rows": 9,
+    "columns": 10,
+    "header": [
+     "Test suite",
+     "Component",
+     "Related tickets",
+     "Design specification reference",
+     "Test count",
+     "Passed",
+     "Failed",
+     "Skipped / pending",
+     "Evidence location",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Route optimizer regression suite",
+      "Route optimizer",
+      "TG-SIM-301 through TG-SIM-310",
+      "Section 15.2",
+      "29",
+      "27",
+      "0",
+      "2"
+     ],
+     [
+      "Venue constraint library regression suite",
+      "Venue constraint library",
+      "TG-SIM-221 through TG-SIM-229",
+      "Section 15.3",
+      "24",
+      "23",
+      "0",
+      "1"
+     ]
+    ],
+    "introduced_by": "This appendix summarizes QA evidence for the sprint export. QA evidence is retained with the sprint export records for RND-TG-2022-003.",
+    "summary": "9 rows x 10 columns: Test suite, Component, Related tickets, Design specification reference, Test count, Passed",
+    "link": {
+     "doc_id": 36081,
+     "preview": "http://localhost:8765/view/36081?q=%22Test+suite%22"
+    }
+   },
+   {
+    "doc_id": 36073,
+    "file_name": "merchflow-forecast-validation-report-and-review-minutes.docx",
+    "table_index": 18,
+    "rows": 7,
+    "columns": 12,
+    "header": [
+     "Recommendation Version",
+     "SKU Grouping",
+     "Channel",
+     "Location or Market",
+     "Forecast Quantity",
+     "Available-to-Sell Units",
+     "Inbound Units",
+     "Weeks of Supply",
+     "Recommended Replenishment Quantity",
+     "Recommendation Reason Code"
+    ],
+    "first_rows": [
+     [
+      "rec-2022.11-cycle-01",
+      "Core apparel replenishment group",
+      "E-commerce",
+      "National",
+      "1,240",
+      "820",
+      "150",
+      "2.1"
+     ],
+     [
+      "rec-2022.11-cycle-01",
+      "Event-specific venue assortment",
+      "Venue",
+      "Northeast market",
+      "680",
+      "310",
+      "120",
+      "1.6"
+     ]
+    ],
+    "introduced_by": "B.1 Replenishment Samples",
+    "summary": "7 rows x 12 columns: Recommendation Version, SKU Grouping, Channel, Location or Market, Forecast Quantity, Available-to-Sell Units",
+    "link": {
+     "doc_id": 36073,
+     "preview": "http://localhost:8765/view/36073?q=%22Recommendation+Version%22"
+    }
+   },
+   {
+    "doc_id": 36073,
+    "file_name": "merchflow-forecast-validation-report-and-review-minutes.docx",
+    "table_index": 19,
+    "rows": 6,
+    "columns": 12,
+    "header": [
+     "Recommendation Version",
+     "SKU Grouping",
+     "Product Category",
+     "Channel",
+     "Inventory Age",
+     "Sell-Through Velocity",
+     "Forecasted Remaining Demand",
+     "Lifecycle Status",
+     "Markdown Action Category",
+     "Recommendation Reason Code"
+    ],
+    "first_rows": [
+     [
+      "rec-2022.11-cycle-01",
+      "Legacy apparel style group",
+      "Apparel",
+      "E-commerce",
+      "142 days",
+      "0.8 units/day",
+      "85",
+      "Active closeout"
+     ],
+     [
+      "rec-2022.11-cycle-01",
+      "Slow-moving accessory group",
+      "Accessories",
+      "E-commerce",
+      "96 days",
+      "0.3 units/day",
+      "24",
+      "Active"
+     ]
+    ],
+    "introduced_by": "B.2 Markdown Samples",
+    "summary": "6 rows x 12 columns: Recommendation Version, SKU Grouping, Product Category, Channel, Inventory Age, Sell-Through Velocity",
+    "link": {
+     "doc_id": 36073,
+     "preview": "http://localhost:8765/view/36073?q=%22Recommendation+Version%22"
+    }
+   },
+   {
+    "doc_id": 36081,
+    "file_name": "tourgrid-simulator-sprint-export-and-design-review-minutes.docx",
+    "table_index": 11,
+    "rows": 12,
+    "columns": 6,
+    "header": [
+     "Ticket ID",
+     "Ticket title",
+     "Design reference",
+     "Summary",
+     "Status",
+     "Evidence / notes"
+    ],
+    "first_rows": [
+     [
+      "TG-SIM-401",
+      "Implement standard load-in task template structure",
+      "RND-TG-2022-002 Sections 7.4 and 9.6",
+      "Supports task name, task category, required predec",
+      "Done",
+      "Template structure merged and included in load-in "
+     ],
+     [
+      "TG-SIM-402",
+      "Build load-in dependency graph",
+      "RND-TG-2022-002 Section 7.4",
+      "Sequences truck arrival, dock check-in, floor prot",
+      "QA Passed",
+      "Dependency ordering validated across standard tour"
+     ]
+    ],
+    "introduced_by": "The load-in sequence planner generates ordered load-in tasks, applies dependency rules, evaluates venue access windows, compares dock usage ",
+    "summary": "12 rows x 6 columns: Ticket ID, Ticket title, Design reference, Summary, Status, Evidence / notes",
+    "link": {
+     "doc_id": 36081,
+     "preview": "http://localhost:8765/view/36081?q=%22Ticket+ID%22"
+    }
+   },
+   {
+    "doc_id": 36073,
+    "file_name": "merchflow-forecast-validation-report-and-review-minutes.docx",
+    "table_index": 15,
+    "rows": 6,
+    "columns": 11,
+    "header": [
+     "Backtest Run ID",
+     "Model Version",
+     "Feature Version",
+     "Training Window",
+     "Validation Window",
+     "Forecast Horizon",
+     "Category Grouping",
+     "Channel",
+     "Row Count",
+     "Output Location"
+    ],
+    "first_rows": [
+     [
+      "MF-BT-2022-10-03-01",
+      "mf-demand-v0.8.3",
+      "mf-features-2022.09.30",
+      "2020-W01 through 2022-W30",
+      "2022-W31 through 2022-W38",
+      "Weekly replenishment horizon",
+      "Core apparel",
+      "E-commerce"
+     ],
+     [
+      "MF-BT-2022-10-10-02",
+      "mf-demand-v0.8.3",
+      "mf-features-2022.09.30",
+      "2020-W01 through 2022-W30",
+      "2022-W31 through 2022-W38",
+      "Event-cycle horizon",
+      "Event-specific merchandise",
+      "Venue"
+     ]
+    ],
+    "introduced_by": "A.1 Backtesting Run Summary",
+    "summary": "6 rows x 11 columns: Backtest Run ID, Model Version, Feature Version, Training Window, Validation Window, Forecast Horizon",
+    "link": {
+     "doc_id": 36073,
+     "preview": "http://localhost:8765/view/36073?q=%22Backtest+Run+ID%22"
+    }
+   },
+   {
+    "doc_id": 36081,
+    "file_name": "tourgrid-simulator-sprint-export-and-design-review-minutes.docx",
+    "table_index": 9,
+    "rows": 11,
+    "columns": 6,
+    "header": [
+     "Ticket ID",
+     "Ticket title",
+     "Design reference",
+     "Summary",
+     "Status",
+     "Evidence / notes"
+    ],
+    "first_rows": [
+     [
+      "TG-SIM-301",
+      "Implement route leg evaluation model",
+      "RND-TG-2022-002 Sections 7.2 and 9.4",
+      "Stores from-event, to-event, prior load-out comple",
+      "Done",
+      "Implementation merged to /live-events/tourgrid/sim"
+     ],
+     [
+      "TG-SIM-302",
+      "Apply ROUTE-TW-001 available move window calculati",
+      "RND-TG-2022-002 Section 8.2.1",
+      "Calculates available move window and compares requ",
+      "QA Passed",
+      "Automated test coverage confirms pass/fail and bou"
+     ]
+    ],
+    "introduced_by": "The route optimizer evaluates route sequence feasibility, available move windows, required travel time, required turn buffers, equipment tra",
+    "summary": "11 rows x 6 columns: Ticket ID, Ticket title, Design reference, Summary, Status, Evidence / notes",
+    "link": {
+     "doc_id": 36081,
+     "preview": "http://localhost:8765/view/36081?q=%22Ticket+ID%22"
+    }
+   },
+   {
+    "doc_id": 36073,
+    "file_name": "merchflow-forecast-validation-report-and-review-minutes.docx",
+    "table_index": 16,
+    "rows": 7,
+    "columns": 9,
+    "header": [
+     "Category",
+     "Channel",
+     "WAPE",
+     "MAPE",
+     "Bias",
+     "High-Error SKU Count",
+     "Sparse-Demand Row Count",
+     "Event-Cycle Row Count",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Core apparel",
+      "E-commerce",
+      "21.8%",
+      "28.6%",
+      "-2.4%",
+      "42",
+      "310",
+      "460"
+     ],
+     [
+      "Core apparel",
+      "Venue",
+      "24.5%",
+      "30.9%",
+      "1.8%",
+      "36",
+      "275",
+      "690"
+     ]
+    ],
+    "introduced_by": "A.2 Metric Summary",
+    "summary": "7 rows x 9 columns: Category, Channel, WAPE, MAPE, Bias, High-Error SKU Count",
+    "link": {
+     "doc_id": 36073,
+     "preview": "http://localhost:8765/view/36073?q=%22Category%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 36073,
+   "file_name": "merchflow-forecast-validation-report-and-review-minutes.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/5.0 Tax/5.5 R&D Credits and Section 174/merchflow-forecast-validation-report-and-review-minutes.docx",
+   "preview": "http://localhost:8765/view/36073"
+  },
+  {
+   "doc_id": 36081,
+   "file_name": "tourgrid-simulator-sprint-export-and-design-review-minutes.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/5.0 Tax/5.5 R&D Credits and Section 174/tourgrid-simulator-sprint-export-and-design-review-minutes.docx",
+   "preview": "http://localhost:8765/view/36081"
+  }
+ ],
+ "search_text": "review minutes sports-media-consolidation 5.0 Tax/5.5 R&D Credits and Section 174 2 documents (2 docx) in “5.0 Tax/5.5 R&D Credits and Section 174” share the phrase “review minutes”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc., Ironclad Productions, LLC. Common headings: 1. Executive Summary. They contain 1 dollar amounts, from $155.0M to $155.0M, and 45 percentages. 49 tables in 2 documents. They differ in their subject matter: for example merchflow-forecast-validation-report-and-review-minutes.docx stands out for recommendation, forecast, demand, scoring. validation engine effective date subject release format docx cover page Ironclad Wrestling Enterprises, Inc. Ironclad Productions, LLC 1. Executive Summary"
+}

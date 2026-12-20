@@ -1,0 +1,579 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/3-0-financial-reporting-and-accounting-3-2-revenue-receivables-and-unit-economic/cash-receipts",
+ "deal": "restaurant-pe-buyout",
+ "folder": "3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics",
+ "cluster_phrase": "cash receipts",
+ "cluster_slug": "cash-receipts",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics” share the phrase “cash receipts”. They run from 2022 to 2023. Companies named in many of them: Franchise World Headquarters, LLC, Boardwalk Subs, Inc. Sheets they share: Monthly Summary. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example boardwalknext-pos-platform-cash-receipts-register-fy2022.xls stands out for platform, boardwalknext, fees, technologies.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "workbook",
+   "title",
+   "effective",
+   "period"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Franchise World Headquarters, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Boardwalk Subs, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Monthly Summary",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Description",
+    "workbooks": 2
+   },
+   {
+    "name": "Deposit Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Deposit Amount",
+    "workbooks": 2
+   },
+   {
+    "name": "Cash Recipient",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 10370,
+   "largest": 50245
+  },
+  "per_document": [
+   {
+    "doc_id": 32428,
+    "file_name": "boardwalknext-pos-platform-cash-receipts-register-fy2022.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "platform",
+     "boardwalknext",
+     "fees",
+     "technologies",
+     "portfolio",
+     "receivable",
+     "accounts",
+     "applied"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "BSC Technologies, LLC"
+     ],
+     "sheets": [
+      "Cover & Controls",
+      "Account Mapping",
+      "Cash Receipts Register",
+      "Deposit Batch Register"
+     ]
+    }
+   },
+   {
+    "doc_id": 32448,
+    "file_name": "ifpc-vendor-rebate-remittance-cash-receipts-ledger-october-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "ifpc",
+     "rebate",
+     "october",
+     "vendor",
+     "share",
+     "remittance",
+     "cooperative",
+     "statement"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Parties",
+      "Cash Receipts Ledger",
+      "Bank Deposit Tie-Out"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 32428,
+    "file_name": "boardwalknext-pos-platform-cash-receipts-register-fy2022.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover & Controls",
+      "rows": 15,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Workbook Use",
+       "Linked Sheet or Named Range"
+      ],
+      "link": {
+       "doc_id": 32428,
+       "preview": "http://localhost:8765/view/32428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32428&idx=0"
+      }
+     },
+     {
+      "name": "Account Mapping",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Effective Start Date",
+       "Effective End Date",
+       "Payment Stream",
+       "Cash Recipient Legal Entity",
+       "Franchise-System Operating Company Affiliate",
+       "Brand Parent Affiliate",
+       "BoardwalkNext Revenue Account No.",
+       "BoardwalkNext Revenue Account Name"
+      ],
+      "link": {
+       "doc_id": 32428,
+       "preview": "http://localhost:8765/view/32428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32428&idx=1"
+      }
+     },
+     {
+      "name": "Cash Receipts Register",
+      "rows": 37,
+      "columns": 23,
+      "headers": [
+       "Receipt Month (month YYYY-MM)",
+       "Receipt Date",
+       "Fiscal Year",
+       "Franchisee Account ID",
+       "Restaurant Identifier",
+       "Restaurant Market",
+       "Service Month (month YYYY-MM)",
+       "Payment Stream"
+      ],
+      "link": {
+       "doc_id": 32428,
+       "preview": "http://localhost:8765/view/32428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32428&idx=2"
+      }
+     },
+     {
+      "name": "Monthly Summary",
+      "rows": 14,
+      "columns": 11,
+      "headers": [
+       "Receipt Month (month YYYY-MM)",
+       "Fiscal Year",
+       "Cash Recipient",
+       "Franchise-System Affiliate Reference",
+       "Brand Parent Affiliate Reference",
+       "Payment Stream",
+       "Gross Cash Receipts",
+       "Cash-Applied Amount"
+      ],
+      "link": {
+       "doc_id": 32428,
+       "preview": "http://localhost:8765/view/32428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32428&idx=3"
+      }
+     },
+     {
+      "name": "Deposit Batch Register",
+      "rows": 37,
+      "columns": 12,
+      "headers": [
+       "Receipt Month (month YYYY-MM)",
+       "Deposit Date",
+       "Bank Deposit Reference",
+       "Cash Receipt Batch ID",
+       "Payment Method",
+       "Cash Recipient",
+       "Payment Stream",
+       "Deposit Amount"
+      ],
+      "link": {
+       "doc_id": 32428,
+       "preview": "http://localhost:8765/view/32428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32428&idx=4"
+      }
+     },
+     {
+      "name": "Revenue Account Reconciliation",
+      "rows": 14,
+      "columns": 10,
+      "headers": [
+       "Receipt Month (month YYYY-MM)",
+       "Fiscal Year",
+       "Legal Entity",
+       "Payment Stream",
+       "BoardwalkNext Platform-Fee Revenue Account",
+       "Cash Applied per Register",
+       "Revenue Posted to Account",
+       "Reconciliation Difference"
+      ],
+      "link": {
+       "doc_id": 32428,
+       "preview": "http://localhost:8765/view/32428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32428&idx=5"
+      }
+     },
+     {
+      "name": "AR Application Reconciliation",
+      "rows": 37,
+      "columns": 17,
+      "headers": [
+       "Receipt Month (month YYYY-MM)",
+       "Franchisee Account ID",
+       "Restaurant Identifier",
+       "Service Month (month YYYY-MM)",
+       "Invoice Number",
+       "Payment Stream",
+       "Cash Recipient",
+       "Franchise-System Affiliate Reference"
+      ],
+      "link": {
+       "doc_id": 32428,
+       "preview": "http://localhost:8765/view/32428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32428&idx=6"
+      }
+     },
+     {
+      "name": "Franchisee Account Summary",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Franchisee Account ID",
+       "Primary Market",
+       "Restaurants in Register",
+       "First Receipt Month (month YYYY-MM)",
+       "Last Receipt Month (month YYYY-MM)",
+       "Payment Stream",
+       "Cash Recipient",
+       "FY2022 Cash-Applied Amount"
+      ],
+      "link": {
+       "doc_id": 32428,
+       "preview": "http://localhost:8765/view/32428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32428&idx=7"
+      }
+     },
+     {
+      "name": "Unapplied Cash Rollforward",
+      "rows": 14,
+      "columns": 8,
+      "headers": [
+       "Receipt Month (month YYYY-MM)",
+       "Beginning Unapplied Balance",
+       "Gross Cash Receipts",
+       "Cash Applied to Franchisee AR",
+       "Reclassified or Refunded Unapplied Cash",
+       "Ending Unapplied Balance",
+       "Payment Stream",
+       "Cash Recipient"
+      ],
+      "link": {
+       "doc_id": 32428,
+       "preview": "http://localhost:8765/view/32428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32428&idx=8"
+      }
+     },
+     {
+      "name": "Validation Lists",
+      "rows": 37,
+      "columns": 3,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 32428,
+       "preview": "http://localhost:8765/view/32428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32428&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 32448,
+    "file_name": "ifpc-vendor-rebate-remittance-cash-receipts-ledger-october-2023.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 21,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 32448,
+       "preview": "http://localhost:8765/view/32448",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32448&idx=0"
+      }
+     },
+     {
+      "name": "Parties",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Party Role",
+       "Full Legal Name",
+       "Short Name",
+       "Entity Type",
+       "Jurisdiction",
+       "Address / Location",
+       "Ledger Role Description"
+      ],
+      "link": {
+       "doc_id": 32448,
+       "preview": "http://localhost:8765/view/32448",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32448&idx=1"
+      }
+     },
+     {
+      "name": "Cash Receipts Ledger",
+      "rows": 3,
+      "columns": 22,
+      "headers": [
+       "Ledger Entry ID",
+       "Statement Month (month/date)",
+       "Statement Month Label",
+       "Statement Month End",
+       "Program Year",
+       "Remittance Date",
+       "Receipt Posting Date",
+       "Remitter"
+      ],
+      "link": {
+       "doc_id": 32448,
+       "preview": "http://localhost:8765/view/32448",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32448&idx=2"
+      }
+     },
+     {
+      "name": "Bank Deposit Tie-Out",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "Deposit Reference",
+       "Deposit Date",
+       "Cash Recipient",
+       "Remitter",
+       "Statement Month Label",
+       "Cash Account",
+       "Deposit Amount",
+       "Ledger Entry ID"
+      ],
+      "link": {
+       "doc_id": 32448,
+       "preview": "http://localhost:8765/view/32448",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32448&idx=3"
+      }
+     },
+     {
+      "name": "Revenue and Escrow Application",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Application Line ID",
+       "Ledger Entry ID",
+       "Statement Month Label",
+       "Remittance Date",
+       "Cash Recipient",
+       "Remitter",
+       "Application Type",
+       "Application Account"
+      ],
+      "link": {
+       "doc_id": 32448,
+       "preview": "http://localhost:8765/view/32448",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32448&idx=4"
+      }
+     },
+     {
+      "name": "GL Posting",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Journal Line ID",
+       "Journal Entry ID",
+       "Posting Date",
+       "Statement Month Label",
+       "Ledger Entry ID",
+       "Account Type",
+       "Account Name",
+       "Debit Amount"
+      ],
+      "link": {
+       "doc_id": 32448,
+       "preview": "http://localhost:8765/view/32448",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32448&idx=5"
+      }
+     },
+     {
+      "name": "Remittance Support",
+      "rows": 3,
+      "columns": 14,
+      "headers": [
+       "Support Line ID",
+       "Statement Month Label",
+       "Program Year",
+       "Source Reporting Form",
+       "Remitter",
+       "Cash Recipient",
+       "Brand Parent",
+       "Remittance Date"
+      ],
+      "link": {
+       "doc_id": 32448,
+       "preview": "http://localhost:8765/view/32448",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32448&idx=6"
+      }
+     },
+     {
+      "name": "Monthly Summary",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Statement Month Label",
+       "Statement Month End",
+       "Remitter",
+       "Cash Recipient",
+       "Remittance Date",
+       "Deposit Count",
+       "Total Vendor Rebate Share Received",
+       "Revenue Application Total"
+      ],
+      "link": {
+       "doc_id": 32448,
+       "preview": "http://localhost:8765/view/32448",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32448&idx=7"
+      }
+     },
+     {
+      "name": "Agreement Cross-Reference",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Reference Type",
+       "Reference Name / Section",
+       "Reference Date",
+       "Workbook Field Supported",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 32448,
+       "preview": "http://localhost:8765/view/32448",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32448&idx=8"
+      }
+     },
+     {
+      "name": "Validation",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Expected Value",
+       "Workbook Value",
+       "Variance / Result",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 32448,
+       "preview": "http://localhost:8765/view/32448",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32448&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 32428,
+   "file_name": "boardwalknext-pos-platform-cash-receipts-register-fy2022.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics/boardwalknext-pos-platform-cash-receipts-register-fy2022.xlsx",
+   "preview": "http://localhost:8765/view/32428"
+  },
+  {
+   "doc_id": 32448,
+   "file_name": "ifpc-vendor-rebate-remittance-cash-receipts-ledger-october-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics/ifpc-vendor-rebate-remittance-cash-receipts-ledger-october-2023.xlsx",
+   "preview": "http://localhost:8765/view/32448"
+  }
+ ],
+ "search_text": "cash receipts restaurant-pe-buyout 3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics 2 documents (2 xlsx) in “3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics” share the phrase “cash receipts”. They run from 2022 to 2023. Companies named in many of them: Franchise World Headquarters, LLC, Boardwalk Subs, Inc. Sheets they share: Monthly Summary. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example boardwalknext-pos-platform-cash-receipts-register-fy2022.xls stands out for platform, boardwalknext, fees, technologies. cover field text value number date workbook title effective period Franchise World Headquarters, LLC Boardwalk Subs, Inc."
+}

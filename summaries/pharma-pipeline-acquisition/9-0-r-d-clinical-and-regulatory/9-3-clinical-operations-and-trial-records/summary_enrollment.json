@@ -1,0 +1,862 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/9-0-r-d-clinical-and-regulatory-9-3-clinical-operations-and-trial-records/enrollment",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records",
+ "cluster_phrase": "enrollment",
+ "cluster_slug": "enrollment",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records” share the phrase “enrollment”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Data Dictionary, Cover. 2 workbooks with 62 formulas (24 agree with the number beside them, 10 differ). They differ in their subject matter: for example herantib-her-302-brain-metastases-cohort-enrollment-and-dosi stands out for dosed, lyric, biosciences, returned.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "linked",
+   "sheet",
+   "notes",
+   "document"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data Dictionary",
+    "workbooks": 2
+   },
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Site ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Screening ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Screening Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Reference Title or Identifier",
+    "workbooks": 2
+   },
+   {
+    "name": "Reference Detail",
+    "workbooks": 2
+   },
+   {
+    "name": "Participant ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Metric",
+    "workbooks": 2
+   },
+   {
+    "name": "Linked Product or Program",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction or Employer",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 25964,
+   "largest": 41604
+  },
+  "per_document": [
+   {
+    "doc_id": 26597,
+    "file_name": "herantib-her-302-brain-metastases-cohort-enrollment-and-dosing-report-.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "dosed",
+     "lyric",
+     "biosciences",
+     "returned",
+     "herantib",
+     "workflow",
+     "cohort",
+     "metastases"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cascadia Oncology Corp.",
+      "Lyric Biosciences, Inc."
+     ],
+     "sheets": [
+      "Enrollment Dashboard",
+      "Cohort Definition Eligibility",
+      "Site Activation Tracker",
+      "Participant Screening Log"
+     ]
+    }
+   },
+   {
+    "doc_id": 26627,
+    "file_name": "lymvedan-lym-401-peripheral-neuropathy-postmarketing-study-enrollment-.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "lymvedan",
+     "center",
+     "follow",
+     "neuropathy",
+     "visit",
+     "least",
+     "completed",
+     "generated"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Toriyama Global Pharmaceuticals K.K."
+     ],
+     "sheets": [
+      "Enrollment Summary",
+      "Enrollment by Month",
+      "Site Activation",
+      "Participant Flow"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 62,
+  "formula_status": {
+   "computed": 26,
+   "ok": 24,
+   "differs": 10,
+   "error": 2
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 25600,
+    "refs": 1,
+    "link": {
+     "doc_id": 25600,
+     "preview": "http://localhost:8765/view/25600"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 26597,
+    "file_name": "herantib-her-302-brain-metastases-cohort-enrollment-and-dosing-report-.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 21,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Source or linked sheet",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=0"
+      }
+     },
+     {
+      "name": "Enrollment Dashboard",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "Metric",
+       "As-of Date",
+       "Value",
+       "Target or Denominator",
+       "Calculated Rate (formula/text)",
+       "Formula or source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=1"
+      }
+     },
+     {
+      "name": "Cohort Definition Eligibility",
+      "rows": 16,
+      "columns": 6,
+      "headers": [
+       "Element",
+       "Value",
+       "Category",
+       "Source or cross-reference",
+       "Applies to",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=2"
+      }
+     },
+     {
+      "name": "Site Activation Tracker",
+      "rows": 23,
+      "columns": 10,
+      "headers": [
+       "Site ID",
+       "Country or Region",
+       "Activation Status",
+       "Activation Date",
+       "As-of Date",
+       "Screening Open",
+       "Screened Count",
+       "Enrolled Count"
+      ],
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=3"
+      }
+     },
+     {
+      "name": "Participant Screening Log",
+      "rows": 75,
+      "columns": 12,
+      "headers": [
+       "Screening ID",
+       "Site ID",
+       "Screening Date",
+       "HER2 IHC Testing Provider",
+       "HER2 IHC Workflow Status",
+       "HER2 Result Category",
+       "Eligibility Status",
+       "Enrollment Status"
+      ],
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=4"
+      }
+     },
+     {
+      "name": "Dosing Status",
+      "rows": 37,
+      "columns": 11,
+      "headers": [
+       "Participant ID",
+       "Screening ID",
+       "Site ID",
+       "Enrollment Date",
+       "Cohort Assignment",
+       "Dose Status",
+       "First Dose Date",
+       "Current Treatment Cycle"
+      ],
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=5"
+      }
+     },
+     {
+      "name": "HER2 IHC Workflow",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "Step Number",
+       "Workflow Step",
+       "Responsible Party",
+       "Input or Trigger",
+       "Output or Status",
+       "Count",
+       "Formula or source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=6"
+      }
+     },
+     {
+      "name": "Monthly Enrollment Trend",
+      "rows": 8,
+      "columns": 12,
+      "headers": [
+       "Month",
+       "Month End Date",
+       "New Activated Sites",
+       "Cumulative Activated Sites (formula/integer)",
+       "Screened in Month",
+       "Cumulative Screened (formula/integer)",
+       "Enrolled in Month",
+       "Cumulative Enrolled (formula/integer)"
+      ],
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=7"
+      }
+     },
+     {
+      "name": "Regulatory Sponsor Mapping",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Role or Responsibility",
+       "Legal Entity or Person",
+       "Short Name",
+       "Jurisdiction or Employer",
+       "Reference / Identifier",
+       "Report Use",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=8"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 12,
+      "columns": 7,
+      "headers": [
+       "Reconciliation Item",
+       "Source Sheet",
+       "As-of Date",
+       "Value",
+       "Formula or Source",
+       "Reconciles To",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=9"
+      }
+     },
+     {
+      "name": "Cross References",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Reference Type",
+       "Reference Title or Identifier",
+       "Effective Date",
+       "Linked Study ID or Cohort",
+       "Linked Product or Program",
+       "Reference Detail",
+       "Used In Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=10"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 16,
+      "columns": 6,
+      "headers": [
+       "Field Name",
+       "Definition",
+       "Data Type",
+       "Allowed or Expected Values",
+       "Used In Sheets",
+       "Formula or Validation"
+      ],
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 16,
+     "ok": 19
+    },
+    "formulas": [
+     {
+      "sheet": "Enrollment Dashboard",
+      "sheet_index": 1,
+      "cell": "F3",
+      "formula": "=COUNTIF('Site Activation Tracker'!C:C,\"Activated\")",
+      "status": "ok",
+      "result": "22",
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=1"
+      }
+     },
+     {
+      "sheet": "Enrollment Dashboard",
+      "sheet_index": 1,
+      "cell": "F4",
+      "formula": "=COUNTA('Participant Screening Log'!A2:A75)",
+      "status": "ok",
+      "result": "74",
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=1"
+      }
+     },
+     {
+      "sheet": "Enrollment Dashboard",
+      "sheet_index": 1,
+      "cell": "F5",
+      "formula": "=COUNTIF('Participant Screening Log'!H:H,\"Enrolled\")",
+      "status": "ok",
+      "result": "36",
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=1"
+      }
+     },
+     {
+      "sheet": "Enrollment Dashboard",
+      "sheet_index": 1,
+      "cell": "F6",
+      "formula": "=COUNTIF('Dosing Status'!F:F,\"Dosed\")",
+      "status": "ok",
+      "result": "35",
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=1"
+      }
+     },
+     {
+      "sheet": "Enrollment Dashboard",
+      "sheet_index": 1,
+      "cell": "F7",
+      "formula": "=C2-C5",
+      "status": "ok",
+      "result": "104",
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=1"
+      }
+     },
+     {
+      "sheet": "HER2 IHC Workflow",
+      "sheet_index": 6,
+      "cell": "G2",
+      "formula": "=COUNTA('Participant Screening Log'!A2:A75)",
+      "status": "ok",
+      "result": "74",
+      "link": {
+       "doc_id": 26597,
+       "preview": "http://localhost:8765/view/26597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26597&idx=6"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 26627,
+    "file_name": "lymvedan-lym-401-peripheral-neuropathy-postmarketing-study-enrollment-.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 18,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Formula or fixed value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=0"
+      }
+     },
+     {
+      "name": "Enrollment Summary",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Value",
+       "Unit",
+       "Formula",
+       "As-of date"
+      ],
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=1"
+      }
+     },
+     {
+      "name": "Enrollment by Month",
+      "rows": 8,
+      "columns": 10,
+      "headers": [
+       "Month ending",
+       "Activated sites cumulative",
+       "Participants screened in month",
+       "Participants enrolled in month",
+       "First neuropathy follow-up visits completed in month",
+       "Participants screened cumulative",
+       "Participants enrolled cumulative",
+       "First neuropathy follow-up visits cumulative"
+      ],
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=2"
+      }
+     },
+     {
+      "name": "Site Activation",
+      "rows": 54,
+      "columns": 13,
+      "headers": [
+       "Site ID",
+       "Site country or region",
+       "Site type",
+       "Clinical sponsor",
+       "Product",
+       "Study ID",
+       "Activation date",
+       "Activation status"
+      ],
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=3"
+      }
+     },
+     {
+      "name": "Participant Flow",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Population category",
+       "Participant count",
+       "Percent of screened",
+       "Percent of enrolled",
+       "Formula",
+       "Report as-of date"
+      ],
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=4"
+      }
+     },
+     {
+      "name": "Follow-Up Status",
+      "rows": 10,
+      "columns": 9,
+      "headers": [
+       "Participant ID",
+       "Study ID",
+       "Product",
+       "Enrollment status",
+       "Enrollment date",
+       "Neuropathy follow-up status",
+       "First neuropathy follow-up visit date",
+       "Site ID"
+      ],
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=5"
+      }
+     },
+     {
+      "name": "Screening Status",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Screening ID",
+       "Study ID",
+       "Product",
+       "Screening date",
+       "Screening disposition",
+       "Enrollment-linked participant ID",
+       "Site ID",
+       "Report as-of date"
+      ],
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=6"
+      }
+     },
+     {
+      "name": "Study References",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Reference category",
+       "Reference title or identifier",
+       "Effective date or as-of date",
+       "Linked product or program",
+       "Linked study or document identifier",
+       "Reference detail"
+      ],
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=7"
+      }
+     },
+     {
+      "name": "Parties Roles",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "Party or person",
+       "Short name",
+       "Role in report",
+       "Jurisdiction or employer",
+       "Linked study or product",
+       "Report as-of date"
+      ],
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=8"
+      }
+     },
+     {
+      "name": "Site Summary by Region",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Country or region",
+       "Activated sites",
+       "Participants screened",
+       "Participants enrolled",
+       "Participants with at least one neuropathy follow-up visit",
+       "Enrollment conversion",
+       "Follow-up completion among enrolled",
+       "Report as-of date"
+      ],
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=9"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 26,
+      "columns": 6,
+      "headers": [
+       "Sheet name",
+       "Column or field name",
+       "Data type",
+       "Required field",
+       "Definition or allowed values",
+       "Validation or calculation rule"
+      ],
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=10"
+      }
+     },
+     {
+      "name": "Validation Checks",
+      "rows": 8,
+      "columns": 5,
+      "headers": [
+       "Check name",
+       "Expected value",
+       "Calculated value",
+       "Formula",
+       "Result field"
+      ],
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 10,
+     "differs": 10,
+     "error": 2,
+     "ok": 5
+    },
+    "formulas": [
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "C15",
+      "formula": "='Enrollment Summary'!B7",
+      "status": "differs",
+      "result": "750",
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "C16",
+      "formula": "='Enrollment Summary'!B8",
+      "status": "differs",
+      "result": "52",
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "C17",
+      "formula": "='Enrollment Summary'!B9",
+      "status": "differs",
+      "result": "456",
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "C18",
+      "formula": "='Enrollment Summary'!B10",
+      "status": "differs",
+      "result": "412",
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=0"
+      }
+     },
+     {
+      "sheet": "Validation Checks",
+      "sheet_index": 11,
+      "cell": "D3",
+      "formula": "=COUNTIF('Site Activation'!H:H,\"Activated\")",
+      "status": "differs",
+      "result": "53",
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=11"
+      }
+     },
+     {
+      "sheet": "Validation Checks",
+      "sheet_index": 11,
+      "cell": "D4",
+      "formula": "=COUNTA('Screening Status'!A2:A457)",
+      "status": "differs",
+      "result": "8",
+      "link": {
+       "doc_id": 26627,
+       "preview": "http://localhost:8765/view/26627",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26627&idx=11"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 26597,
+   "file_name": "herantib-her-302-brain-metastases-cohort-enrollment-and-dosing-report-.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records/herantib-her-302-brain-metastases-cohort-enrollment-and-dosing-report-.xlsx",
+   "preview": "http://localhost:8765/view/26597"
+  },
+  {
+   "doc_id": 26627,
+   "file_name": "lymvedan-lym-401-peripheral-neuropathy-postmarketing-study-enrollment-.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records/lymvedan-lym-401-peripheral-neuropathy-postmarketing-study-enrollment-.xlsx",
+   "preview": "http://localhost:8765/view/26627"
+  }
+ ],
+ "search_text": "enrollment pharma-pipeline-acquisition 9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records 2 documents (2 xlsx) in “9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records” share the phrase “enrollment”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Data Dictionary, Cover. 2 workbooks with 62 formulas (24 agree with the number beside them, 10 differ). They differ in their subject matter: for example herantib-her-302-brain-metastases-cohort-enrollment-and-dosi stands out for dosed, lyric, biosciences, returned. cover field text value date number linked sheet notes document Kestrel Biotherapeutics, Inc."
+}

@@ -1,0 +1,514 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/9-0-r-d-clinical-and-regulatory-9-2-ind-bla-nda-and-marketing-authorization-file/active-ind-bla-nda-register",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files",
+ "cluster_phrase": "active ind bla nda register",
+ "cluster_slug": "active-ind-bla-nda-register",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files” share the phrase “active ind bla nda register”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Cascadia Oncology Corp. Sheets they share: Workbook Metadata, Register Summary, Active INDs, BLAs and NDAs. 2 workbooks with 19 formulas (19 agree with the number beside them, 0 differ). They differ in their subject matter: for example active-ind-bla-nda-register-regulatory-operations-current-sn stands out for current, version, supersedes, tracking.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "metadata",
+   "field",
+   "text",
+   "value",
+   "date",
+   "data",
+   "type",
+   "document",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Cascadia Oncology Corp.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Workbook Metadata",
+    "workbooks": 2
+   },
+   {
+    "name": "Register Summary",
+    "workbooks": 2
+   },
+   {
+    "name": "Active INDs, BLAs and NDAs",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Summary Metric",
+    "workbooks": 2
+   },
+   {
+    "name": "Sponsor or Holder",
+    "workbooks": 2
+   },
+   {
+    "name": "Section",
+    "workbooks": 2
+   },
+   {
+    "name": "Responsible Affiliate",
+    "workbooks": 2
+   },
+   {
+    "name": "Regulatory Agency",
+    "workbooks": 2
+   },
+   {
+    "name": "Product / Program",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Metadata Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Metadata Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Indication / Study Title",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula or Source",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-03-12",
+   "2023-03-12"
+  ],
+  "size_chars": {
+   "smallest": 18882,
+   "largest": 23100
+  },
+  "per_document": [
+   {
+    "doc_id": 26385,
+    "file_name": "active-ind-bla-nda-register-regulatory-operations-current-snapshot-202.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "current",
+     "version",
+     "supersedes",
+     "tracking",
+     "superseded",
+     "control"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Version Control"
+     ]
+    }
+   },
+   {
+    "doc_id": 26386,
+    "file_name": "active-ind-bla-nda-register-signing-disclosure-snapshot-2023-03-12.xlsx",
+    "date": "2023-03-12",
+    "distinct_terms": [],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 19,
+  "formula_status": {
+   "ok": 19
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 24607,
+    "refs": 1,
+    "link": {
+     "doc_id": 24607,
+     "preview": "http://localhost:8765/view/24607"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 26385,
+    "file_name": "active-ind-bla-nda-register-regulatory-operations-current-snapshot-202.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "Workbook Metadata",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Metadata Field",
+       "Metadata Value",
+       "Data Type"
+      ],
+      "link": {
+       "doc_id": 26385,
+       "preview": "http://localhost:8765/view/26385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26385&idx=0"
+      }
+     },
+     {
+      "name": "Active INDs, BLAs and NDAs",
+      "rows": 52,
+      "columns": 14,
+      "headers": [
+       "Section",
+       "Application Type",
+       "Application Number",
+       "Product / Program",
+       "Indication / Study Title",
+       "Sponsor or Holder",
+       "Responsible Affiliate",
+       "Regulatory Agency"
+      ],
+      "link": {
+       "doc_id": 26385,
+       "preview": "http://localhost:8765/view/26385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26385&idx=1"
+      }
+     },
+     {
+      "name": "Register Summary",
+      "rows": 17,
+      "columns": 4,
+      "headers": [
+       "Summary Metric",
+       "Formula or Source",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26385,
+       "preview": "http://localhost:8765/view/26385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26385&idx=2"
+      }
+     },
+     {
+      "name": "Version Control",
+      "rows": 3,
+      "columns": 8,
+      "headers": [
+       "Version",
+       "Snapshot Date",
+       "Register Name",
+       "Status",
+       "Supersedes / Superseded By",
+       "Purpose",
+       "Folder",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26385,
+       "preview": "http://localhost:8765/view/26385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26385&idx=3"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 11
+    },
+    "formulas": [
+     {
+      "sheet": "Register Summary",
+      "sheet_index": 2,
+      "cell": "B7",
+      "formula": "=COUNTIFS('Active INDs, BLAs and NDAs'!B:B,\"IND\",'Active INDs, BLAs and NDAs'!I:I,\"Active\")",
+      "status": "ok",
+      "result": "47",
+      "link": {
+       "doc_id": 26385,
+       "preview": "http://localhost:8765/view/26385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26385&idx=2"
+      }
+     },
+     {
+      "sheet": "Register Summary",
+      "sheet_index": 2,
+      "cell": "B8",
+      "formula": "=COUNTIFS('Active INDs, BLAs and NDAs'!B:B,\"BLA\",'Active INDs, BLAs and NDAs'!I:I,\"Active\")",
+      "status": "ok",
+      "result": "3",
+      "link": {
+       "doc_id": 26385,
+       "preview": "http://localhost:8765/view/26385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26385&idx=2"
+      }
+     },
+     {
+      "sheet": "Register Summary",
+      "sheet_index": 2,
+      "cell": "B9",
+      "formula": "=COUNTIFS('Active INDs, BLAs and NDAs'!B:B,\"NDA\",'Active INDs, BLAs and NDAs'!I:I,\"Active\")",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 26385,
+       "preview": "http://localhost:8765/view/26385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26385&idx=2"
+      }
+     },
+     {
+      "sheet": "Register Summary",
+      "sheet_index": 2,
+      "cell": "B10",
+      "formula": "=COUNTIFS('Active INDs, BLAs and NDAs'!A:A,\"BLA/NDA Applications\")",
+      "status": "ok",
+      "result": "4",
+      "link": {
+       "doc_id": 26385,
+       "preview": "http://localhost:8765/view/26385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26385&idx=2"
+      }
+     },
+     {
+      "sheet": "Register Summary",
+      "sheet_index": 2,
+      "cell": "B11",
+      "formula": "=COUNTIFS('Active INDs, BLAs and NDAs'!I:I,\"Active\")",
+      "status": "ok",
+      "result": "51",
+      "link": {
+       "doc_id": 26385,
+       "preview": "http://localhost:8765/view/26385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26385&idx=2"
+      }
+     },
+     {
+      "sheet": "Register Summary",
+      "sheet_index": 2,
+      "cell": "B12",
+      "formula": "=COUNTIF('Active INDs, BLAs and NDAs'!H:H,\"US Food and Drug Administration\")",
+      "status": "ok",
+      "result": "51",
+      "link": {
+       "doc_id": 26385,
+       "preview": "http://localhost:8765/view/26385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26385&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 26386,
+    "file_name": "active-ind-bla-nda-register-signing-disclosure-snapshot-2023-03-12.xlsx",
+    "sheet_count": 3,
+    "sheets": [
+     {
+      "name": "Workbook Metadata",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Metadata Field",
+       "Metadata Value",
+       "Data Type"
+      ],
+      "link": {
+       "doc_id": 26386,
+       "preview": "http://localhost:8765/view/26386",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26386&idx=0"
+      }
+     },
+     {
+      "name": "Active INDs, BLAs and NDAs",
+      "rows": 51,
+      "columns": 13,
+      "headers": [
+       "Section",
+       "Application Type",
+       "Application Number",
+       "Product / Program",
+       "Indication / Study Title",
+       "Sponsor or Holder",
+       "Responsible Affiliate",
+       "Regulatory Agency"
+      ],
+      "link": {
+       "doc_id": 26386,
+       "preview": "http://localhost:8765/view/26386",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26386&idx=1"
+      }
+     },
+     {
+      "name": "Register Summary",
+      "rows": 10,
+      "columns": 4,
+      "headers": [
+       "Summary Metric",
+       "Formula or Source",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26386,
+       "preview": "http://localhost:8765/view/26386",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26386&idx=2"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 8
+    },
+    "formulas": [
+     {
+      "sheet": "Register Summary",
+      "sheet_index": 2,
+      "cell": "B3",
+      "formula": "=COUNTIFS('Active INDs, BLAs and NDAs'!B:B,\"IND\",'Active INDs, BLAs and NDAs'!I:I,\"Active\")",
+      "status": "ok",
+      "result": "46",
+      "link": {
+       "doc_id": 26386,
+       "preview": "http://localhost:8765/view/26386",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26386&idx=2"
+      }
+     },
+     {
+      "sheet": "Register Summary",
+      "sheet_index": 2,
+      "cell": "B4",
+      "formula": "=COUNTIFS('Active INDs, BLAs and NDAs'!B:B,\"BLA\",'Active INDs, BLAs and NDAs'!I:I,\"Active\")",
+      "status": "ok",
+      "result": "3",
+      "link": {
+       "doc_id": 26386,
+       "preview": "http://localhost:8765/view/26386",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26386&idx=2"
+      }
+     },
+     {
+      "sheet": "Register Summary",
+      "sheet_index": 2,
+      "cell": "B5",
+      "formula": "=COUNTIFS('Active INDs, BLAs and NDAs'!B:B,\"NDA\",'Active INDs, BLAs and NDAs'!I:I,\"Active\")",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 26386,
+       "preview": "http://localhost:8765/view/26386",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26386&idx=2"
+      }
+     },
+     {
+      "sheet": "Register Summary",
+      "sheet_index": 2,
+      "cell": "B6",
+      "formula": "=SUM(46,3,1)",
+      "status": "ok",
+      "result": "50",
+      "link": {
+       "doc_id": 26386,
+       "preview": "http://localhost:8765/view/26386",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26386&idx=2"
+      }
+     },
+     {
+      "sheet": "Register Summary",
+      "sheet_index": 2,
+      "cell": "B7",
+      "formula": "=COUNTIF('Active INDs, BLAs and NDAs'!H:H,\"US Food and Drug Administration\")",
+      "status": "ok",
+      "result": "50",
+      "link": {
+       "doc_id": 26386,
+       "preview": "http://localhost:8765/view/26386",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26386&idx=2"
+      }
+     },
+     {
+      "sheet": "Register Summary",
+      "sheet_index": 2,
+      "cell": "B8",
+      "formula": "=COUNTIF('Active INDs, BLAs and NDAs'!F:F,\"Kestrel Biotherapeutics, Inc.\")",
+      "status": "ok",
+      "result": "49",
+      "link": {
+       "doc_id": 26386,
+       "preview": "http://localhost:8765/view/26386",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26386&idx=2"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 26385,
+   "file_name": "active-ind-bla-nda-register-regulatory-operations-current-snapshot-202.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files/active-ind-bla-nda-register-regulatory-operations-current-snapshot-202.xlsx",
+   "preview": "http://localhost:8765/view/26385"
+  },
+  {
+   "doc_id": 26386,
+   "file_name": "active-ind-bla-nda-register-signing-disclosure-snapshot-2023-03-12.xlsx",
+   "type": "xlsx",
+   "date": "2023-03-12",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files/active-ind-bla-nda-register-signing-disclosure-snapshot-2023-03-12.xlsx",
+   "preview": "http://localhost:8765/view/26386"
+  }
+ ],
+ "search_text": "active ind bla nda register pharma-pipeline-acquisition 9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files 2 documents (2 xlsx) in “9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files” share the phrase “active ind bla nda register”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Cascadia Oncology Corp. Sheets they share: Workbook Metadata, Register Summary, Active INDs, BLAs and NDAs. 2 workbooks with 19 formulas (19 agree with the number beside them, 0 differ). They differ in their subject matter: for example active-ind-bla-nda-register-regulatory-operations-current-sn stands out for current, version, supersedes, tracking. workbook metadata field text value date data type document title Kestrel Biotherapeutics, Inc. Cascadia Oncology Corp."
+}

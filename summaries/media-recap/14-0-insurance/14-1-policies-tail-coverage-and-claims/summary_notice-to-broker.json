@@ -1,0 +1,198 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/14-0-insurance-14-1-policies-tail-coverage-and-claims/notice-to-broker",
+ "deal": "media-recap",
+ "folder": "14.0 Insurance/14.1 Policies Tail Coverage and Claims",
+ "cluster_phrase": "notice to broker",
+ "cluster_slug": "notice-to-broker",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “14.0 Insurance/14.1 Policies Tail Coverage and Claims” share the phrase “notice to broker”. Companies named in many of them: Westlake Risk Partners LLC, Meridian Media Group, Inc. They contain 3 dollar amounts, from $15 to $2.4B, and 1 percentages. They differ in their subject matter: for example doj-civil-investigative-demand-3024-atl-117-notice-to-broker stands out for local, broadcast, advertising, antitrust.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "tender",
+   "harborshield",
+   "message",
+   "meridianmedia",
+   "westlake",
+   "meridian",
+   "risk",
+   "management",
+   "providing"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Westlake Risk Partners LLC",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 4336,
+   "largest": 4785
+  },
+  "per_document": [
+   {
+    "doc_id": 17536,
+    "file_name": "doj-civil-investigative-demand-3024-atl-117-notice-to-broker.eml",
+    "date": null,
+    "distinct_terms": [
+     "local",
+     "broadcast",
+     "advertising",
+     "antitrust",
+     "sales",
+     "civil",
+     "investigative",
+     "practices"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "2. Meridian Risk Management cover summary / CID notice index."
+     ],
+     "numbers": [],
+     "companies": [
+      "Meridian Broadcast Network, LLC",
+      "Northgate Broadcasting Group, Inc.",
+      "Summit Broadcast Holdings, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 17561,
+    "file_name": "project-lighthouse-stockholder-demand-letters-d-o-notice-to-broker.eml",
+    "date": null,
+    "distinct_terms": [
+     "project",
+     "lighthouse",
+     "stockholder",
+     "letters",
+     "transaction",
+     "halcyon",
+     "coastline",
+     "class"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Westlake Risk Partners LLC —",
+      "Matter name: Project Lighthouse Stockholder Demand Letters",
+      "1. Kessler-Ford PLLC demand letter dated July 22, 2024",
+      "2. Aronowitz Shapiro LLP books-and-records demand dated July 29, 2024"
+     ],
+     "numbers": [
+      "$2,400,000,000",
+      "$15.00",
+      "$187,000,000",
+      "45%"
+     ],
+     "companies": [
+      "Halcyon Pictures Holdings, LLC",
+      "Coastline Amusements Holdings, LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 3,
+   "percent": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "The letters concern the transaction structure under which Coastline Amusements Holdings, LLC is to receive $2,400,000,000 in cash for 41,000,000 Meridian Class A shares, while public Meridian Class B holders receive cash",
+    "link": {
+     "doc_id": 17561,
+     "preview": "http://localhost:8765/view/17561?q=%222400000000%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$187,000,000",
+    "context": "- Aronowitz Shapiro LLP books-and-records demand dated July 29, 2024. The Aronowitz Shapiro demand concerns the Coastline premium, the Meridian Special Committee process, and Halcyon’s related-party co-financing relation",
+    "link": {
+     "doc_id": 17561,
+     "preview": "http://localhost:8765/view/17561?q=%22187000000%22",
+     "line": 20
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15.00",
+    "context": "The letters concern the transaction structure under which Coastline Amusements Holdings, LLC is to receive $2,400,000,000 in cash for 41,000,000 Meridian Class A shares, while public Meridian Class B holders receive cash",
+    "link": {
+     "doc_id": 17561,
+     "preview": "http://localhost:8765/view/17561?q=%2215.00%22",
+     "line": 17
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "45%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$15",
+   "$2.4B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 17536,
+   "file_name": "doj-civil-investigative-demand-3024-atl-117-notice-to-broker.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/14.0 Insurance/14.1 Policies Tail Coverage and Claims/doj-civil-investigative-demand-3024-atl-117-notice-to-broker.eml",
+   "preview": "http://localhost:8765/view/17536"
+  },
+  {
+   "doc_id": 17561,
+   "file_name": "project-lighthouse-stockholder-demand-letters-d-o-notice-to-broker.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/14.0 Insurance/14.1 Policies Tail Coverage and Claims/project-lighthouse-stockholder-demand-letters-d-o-notice-to-broker.eml",
+   "preview": "http://localhost:8765/view/17561"
+  }
+ ],
+ "search_text": "notice to broker media-recap 14.0 Insurance/14.1 Policies Tail Coverage and Claims 2 documents (2 eml) in “14.0 Insurance/14.1 Policies Tail Coverage and Claims” share the phrase “notice to broker”. Companies named in many of them: Westlake Risk Partners LLC, Meridian Media Group, Inc. They contain 3 dollar amounts, from $15 to $2.4B, and 1 percentages. They differ in their subject matter: for example doj-civil-investigative-demand-3024-atl-117-notice-to-broker stands out for local, broadcast, advertising, antitrust. subject tender harborshield message meridianmedia westlake meridian risk management providing Westlake Risk Partners LLC Meridian Media Group, Inc."
+}

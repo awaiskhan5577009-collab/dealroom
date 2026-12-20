@@ -1,0 +1,604 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/6-0-commercial-contracts-supply-chain-and-retail-operations-6-2-private-label-re/dairy-purchase",
+ "deal": "grocery-horizontal-merger",
+ "folder": "6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data",
+ "cluster_phrase": "dairy purchase",
+ "cluster_slug": "dairy-purchase",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data” share the phrase “dairy purchase”. They run from 2023 to 2024. Companies named in many of them: Cottonwood Retail Operations, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example august-december-2024-western-dairy-purchase-forecast-and-sup stands out for demand, open, december, creamery.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "workbook",
+   "title",
+   "western",
+   "supplier",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Purchaser",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Definition",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 61232,
+   "largest": 98658
+  },
+  "per_document": [
+   {
+    "doc_id": 15492,
+    "file_name": "august-december-2024-western-dairy-purchase-forecast-and-supplier-mix.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "demand",
+     "open",
+     "december",
+     "creamery",
+     "basin",
+     "allocation",
+     "forecast",
+     "grade"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sierra Vista Creamery, Inc.",
+      "Columbia Basin Dairies LLC",
+      "Rocky Mountain Cultured Products LLC"
+     ],
+     "sheets": [
+      "00_Control",
+      "01_Executive_Summary",
+      "02_Supplier_Mix",
+      "03_Monthly_Supplier_Forecast"
+     ]
+    }
+   },
+   {
+    "doc_id": 15536,
+    "file_name": "fy2023-riverwell-dairy-purchase-spend-summary.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "ledger",
+     "purchasing",
+     "payable",
+     "accounts",
+     "february",
+     "ended",
+     "annual",
+     "ledgers"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00 Report Parameters",
+      "01 Executive Spend Summary",
+      "02 Western DC Coverage Register",
+      "03 Spend by Western DC"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 15490,
+    "refs": 166,
+    "link": {
+     "doc_id": 15490,
+     "preview": "http://localhost:8765/view/15490"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 15492,
+    "file_name": "august-december-2024-western-dairy-purchase-forecast-and-supplier-mix.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00_Control",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Placement",
+       "Linked Agreement Reference"
+      ],
+      "link": {
+       "doc_id": 15492,
+       "preview": "http://localhost:8765/view/15492",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15492&idx=0"
+      }
+     },
+     {
+      "name": "01_Executive_Summary",
+      "rows": 18,
+      "columns": 5,
+      "headers": [
+       "Line Item",
+       "Value",
+       "Unit",
+       "Source / Formula",
+       "Display Format"
+      ],
+      "link": {
+       "doc_id": 15492,
+       "preview": "http://localhost:8765/view/15492",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15492&idx=1"
+      }
+     },
+     {
+      "name": "02_Supplier_Mix",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Supplier Name",
+       "Supplier Role",
+       "Forecast Volume (million gallons)",
+       "Forecast Purchase Spend (USD millions)",
+       "Planned Supplier Share",
+       "Average Spend per Gallon (USD/gallon)",
+       "Spend Input Type",
+       "Product Coverage"
+      ],
+      "link": {
+       "doc_id": 15492,
+       "preview": "http://localhost:8765/view/15492",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15492&idx=2"
+      }
+     },
+     {
+      "name": "03_Monthly_Supplier_Forecast",
+      "rows": 32,
+      "columns": 11,
+      "headers": [
+       "Forecast Month",
+       "Month Start Date",
+       "Month End Date",
+       "Supplier Name",
+       "Seasonality Weight",
+       "Forecast Volume (million gallons)",
+       "Forecast Purchase Spend (USD millions)",
+       "Planned Supplier Share"
+      ],
+      "link": {
+       "doc_id": 15492,
+       "preview": "http://localhost:8765/view/15492",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15492&idx=3"
+      }
+     },
+     {
+      "name": "04_Seasonality_Index",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Forecast Month",
+       "Month Start Date",
+       "Month End Date",
+       "Seasonality Weight",
+       "Total Monthly Volume Allocation (million gallons)",
+       "Total Monthly Spend Allocation (USD millions)",
+       "Basis Components"
+      ],
+      "link": {
+       "doc_id": 15492,
+       "preview": "http://localhost:8765/view/15492",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15492&idx=4"
+      }
+     },
+     {
+      "name": "05_Product_Category_Forecast",
+      "rows": 82,
+      "columns": 8,
+      "headers": [
+       "Forecast Month",
+       "Supplier Name",
+       "Product Category",
+       "Forecast Volume (million gallons)",
+       "Forecast Purchase Spend (USD millions)",
+       "Category Mix Percentage",
+       "Average Spend per Gallon (USD/gallon)",
+       "Product Scope Reference"
+      ],
+      "link": {
+       "doc_id": 15492,
+       "preview": "http://localhost:8765/view/15492",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15492&idx=5"
+      }
+     },
+     {
+      "name": "06_Open_PO_Allocation_Basis",
+      "rows": 52,
+      "columns": 13,
+      "headers": [
+       "Source Type",
+       "Purchase Order Number",
+       "PO Status",
+       "Supplier Name",
+       "Delivery Location",
+       "Delivery Address",
+       "Product Category",
+       "Requested Delivery Date"
+      ],
+      "link": {
+       "doc_id": 15492,
+       "preview": "http://localhost:8765/view/15492",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15492&idx=6"
+      }
+     },
+     {
+      "name": "07_Western_DC_Demand",
+      "rows": 17,
+      "columns": 11,
+      "headers": [
+       "Forecast Month",
+       "Delivery Location",
+       "Delivery Address",
+       "Location Type",
+       "Product Category",
+       "Base Demand Volume (million gallons)",
+       "Seasonal Adjustment Volume (million gallons)",
+       "Open PO Volume (million gallons)"
+      ],
+      "link": {
+       "doc_id": 15492,
+       "preview": "http://localhost:8765/view/15492",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15492&idx=7"
+      }
+     },
+     {
+      "name": "08_Pricing_And_Spend_Model",
+      "rows": 77,
+      "columns": 11,
+      "headers": [
+       "Supplier Name",
+       "Forecast Month",
+       "Product Category",
+       "Forecast Volume (million gallons)",
+       "Class I / Commodity Component (USD/gallon)",
+       "Processing Premium (USD/gallon)",
+       "Packaging Charge (USD/gallon)",
+       "Freight Factor (USD/gallon)"
+      ],
+      "link": {
+       "doc_id": 15492,
+       "preview": "http://localhost:8765/view/15492",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15492&idx=8"
+      }
+     },
+     {
+      "name": "09_Purchase_Planning_Register",
+      "rows": 77,
+      "columns": 17,
+      "headers": [
+       "Planning Line ID",
+       "Purchaser",
+       "Forecast Period Start",
+       "Forecast Period End",
+       "Forecast Month",
+       "Supplier Name",
+       "Delivery Location",
+       "Product Category"
+      ],
+      "link": {
+       "doc_id": 15492,
+       "preview": "http://localhost:8765/view/15492",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15492&idx=9"
+      }
+     },
+     {
+      "name": "10_Reconciliation_Checks",
+      "rows": 26,
+      "columns": 6,
+      "headers": [
+       "Check Name",
+       "Expected Value",
+       "Calculated Value",
+       "Difference",
+       "Check Result",
+       "Formula / Tie-Out Source"
+      ],
+      "link": {
+       "doc_id": 15492,
+       "preview": "http://localhost:8765/view/15492",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15492&idx=10"
+      }
+     },
+     {
+      "name": "11_Data_Dictionary",
+      "rows": 44,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Definition",
+       "Data Type",
+       "Unit / Format",
+       "Applies To Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 15492,
+       "preview": "http://localhost:8765/view/15492",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15492&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15536,
+    "file_name": "fy2023-riverwell-dairy-purchase-spend-summary.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "00 Report Parameters",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Note"
+      ],
+      "link": {
+       "doc_id": 15536,
+       "preview": "http://localhost:8765/view/15536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15536&idx=0"
+      }
+     },
+     {
+      "name": "01 Executive Spend Summary",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Line type",
+       "Purchaser",
+       "Supplier",
+       "Fiscal period",
+       "Product family",
+       "Gross purchases (USD millions)",
+       "Share of Riverwell FY2023 gross purchases (%)",
+       "Source ledger(s)"
+      ],
+      "link": {
+       "doc_id": 15536,
+       "preview": "http://localhost:8765/view/15536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15536&idx=1"
+      }
+     },
+     {
+      "name": "02 Western DC Coverage Register",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Purchaser",
+       "Supplier",
+       "Region",
+       "State",
+       "State abbreviation",
+       "Covered distribution center population",
+       "Product families in scope",
+       "FY2023 source ledgers"
+      ],
+      "link": {
+       "doc_id": 15536,
+       "preview": "http://localhost:8765/view/15536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15536&idx=2"
+      }
+     },
+     {
+      "name": "03 Spend by Western DC",
+      "rows": 41,
+      "columns": 14,
+      "headers": [
+       "Row type",
+       "Purchaser",
+       "Supplier",
+       "Fiscal period",
+       "Distribution center ledger ID",
+       "Distribution center descriptor",
+       "State",
+       "Product family"
+      ],
+      "link": {
+       "doc_id": 15536,
+       "preview": "http://localhost:8765/view/15536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15536&idx=3"
+      }
+     },
+     {
+      "name": "04 Monthly Volume and Spend",
+      "rows": 40,
+      "columns": 17,
+      "headers": [
+       "Purchaser",
+       "Supplier",
+       "Fiscal year",
+       "Fiscal period",
+       "Period end date",
+       "State",
+       "Distribution center ledger ID",
+       "Product family"
+      ],
+      "link": {
+       "doc_id": 15536,
+       "preview": "http://localhost:8765/view/15536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15536&idx=4"
+      }
+     },
+     {
+      "name": "05 Supplier Share Inputs",
+      "rows": 40,
+      "columns": 10,
+      "headers": [
+       "Purchaser",
+       "Supplier",
+       "Fiscal period",
+       "State/DC scope",
+       "Product family",
+       "Riverwell gross purchases (USD millions)",
+       "Total same-product dairy gross purchases (USD millions)",
+       "Riverwell supplier share (%)"
+      ],
+      "link": {
+       "doc_id": 15536,
+       "preview": "http://localhost:8765/view/15536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15536&idx=5"
+      }
+     },
+     {
+      "name": "06 Purchasing and AP Detail Ext",
+      "rows": 37,
+      "columns": 20,
+      "headers": [
+       "Source ledger",
+       "Purchaser",
+       "Supplier",
+       "Fiscal year",
+       "Fiscal period",
+       "Posting date",
+       "PO / receipt number",
+       "AP voucher / invoice number"
+      ],
+      "link": {
+       "doc_id": 15536,
+       "preview": "http://localhost:8765/view/15536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15536&idx=6"
+      }
+     },
+     {
+      "name": "07 Reconciliation Checks",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Reconciliation line",
+       "Purchaser",
+       "Supplier",
+       "Formula basis",
+       "Fluid milk USD millions",
+       "Cultured dairy USD millions",
+       "Creamer USD millions",
+       "Total USD millions"
+      ],
+      "link": {
+       "doc_id": 15536,
+       "preview": "http://localhost:8765/view/15536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15536&idx=7"
+      }
+     },
+     {
+      "name": "08 Data Dictionary",
+      "rows": 25,
+      "columns": 4,
+      "headers": [
+       "Field / metric",
+       "Definition",
+       "Data type",
+       "Formula / source"
+      ],
+      "link": {
+       "doc_id": 15536,
+       "preview": "http://localhost:8765/view/15536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15536&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15492,
+   "file_name": "august-december-2024-western-dairy-purchase-forecast-and-supplier-mix.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data/august-december-2024-western-dairy-purchase-forecast-and-supplier-mix.xlsx",
+   "preview": "http://localhost:8765/view/15492"
+  },
+  {
+   "doc_id": 15536,
+   "file_name": "fy2023-riverwell-dairy-purchase-spend-summary.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data/fy2023-riverwell-dairy-purchase-spend-summary.xlsx",
+   "preview": "http://localhost:8765/view/15536"
+  }
+ ],
+ "search_text": "dairy purchase grocery-horizontal-merger 6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data 2 documents (2 xlsx) in “6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data” share the phrase “dairy purchase”. They run from 2023 to 2024. Companies named in many of them: Cottonwood Retail Operations, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example august-december-2024-western-dairy-purchase-forecast-and-sup stands out for demand, open, december, creamery. field text value date number workbook title western supplier effective Cottonwood Retail Operations, LLC"
+}

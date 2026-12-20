@@ -1,0 +1,315 @@
+{
+ "deal": "aerospace-vertical-integration",
+ "id": "C-178",
+ "query": "Seller LTM adjusted EBITDA",
+ "brain": "extractive",
+ "status": "evidence only",
+ "sufficient": "partial",
+ "answer": "No model judged this. Sentences sharing 100% of the query's words are listed as evidence; a person has to decide whether they answer it.",
+ "evidence": [
+  {
+   "doc_id": 1382,
+   "file_name": "ltm-adjusted-ebitda-bridge-and-fy23-normalization-support.xlsx",
+   "quote": "Workbook title | LTM Adjusted EBITDA Bridge and FY23 Normalization Support"
+  },
+  {
+   "doc_id": 1382,
+   "file_name": "ltm-adjusted-ebitda-bridge-and-fy23-normalization-support.xlsx",
+   "quote": "Workbook identification | LTM adjusted EBITDA bridge and FY23 normalization support for Draycott & Bishop and Ninefold |  |  | Prairie board and fairness materials support workbook"
+  },
+  {
+   "doc_id": 43,
+   "file_name": "draycott-bishop-ltm-ebitda-bridge-review-march-31-2024-case.pptx",
+   "quote": "LTM EBITDA Bridge Review — March 31 2024 Case"
+  },
+  {
+   "doc_id": 43,
+   "file_name": "draycott-bishop-ltm-ebitda-bridge-review-march-31-2024-case.pptx",
+   "quote": "Subject: LTM 3/31/24 adjusted EBITDA bridge and valuation-case adjustments"
+  },
+  {
+   "doc_id": 1389,
+   "file_name": "project-meadowlark-ltm-adjusted-ebitda-bridge-advisor-support-material.pptx",
+   "quote": "Project Meadowlark LTM Adjusted EBITDA Bridge"
+  },
+  {
+   "doc_id": 1389,
+   "file_name": "project-meadowlark-ltm-adjusted-ebitda-bridge-advisor-support-material.pptx",
+   "quote": "Prairie management-prepared LTM 3/31/24 adjusted EBITDA bridge"
+  },
+  {
+   "doc_id": 65,
+   "file_name": "project-meadowlark-ltm-3-31-24-adjusted-ebitda-bridge-and-add-back-sup.xlsx",
+   "quote": "Workbook identity | Project Meadowlark advisor-version adjusted EBITDA bridge prepared by Prairie finance for Draycott & Bishop LLC and Ninefold Partners LLC |  | Cover"
+  },
+  {
+   "doc_id": 65,
+   "file_name": "project-meadowlark-ltm-3-31-24-adjusted-ebitda-bridge-and-add-back-sup.xlsx",
+   "quote": "Title | Project Meadowlark LTM 3-31-24 Adjusted EBITDA Bridge and Add-Back Support - Advisor Version |  | Document specification"
+  },
+  {
+   "doc_id": 1275,
+   "file_name": "amendment-no-1-to-purchase-and-separation-agreement-ipo-closing-and-se.docx",
+   "quote": "Amendment No. 1 to Purchase and Separation Agreement - IPO Closing and Seller Note Release"
+  },
+  {
+   "doc_id": 1275,
+   "file_name": "amendment-no-1-to-purchase-and-separation-agreement-ipo-closing-and-se.docx",
+   "quote": "Trentwood Aerospace Corporation, a Delaware corporation, as Seller and noteholder"
+  }
+ ],
+ "now": "",
+ "max_hops": 10,
+ "started": "2026-12-15 14:31:15",
+ "hops": [
+  {
+   "n": 1,
+   "action": "search",
+   "at": "14:31:17",
+   "input": "seller ltm adjusted ebitda",
+   "documents": [
+    {
+     "doc_id": 1382,
+     "name": "ltm-adjusted-ebitda-bridge-and-fy23-normalization-support.xlsx",
+     "folder": "3.0 Financial Statements and Performance/3.2 Forecasts Models and EBITDA Materials",
+     "score": 18.9,
+     "snippet": "… e (text) | Date (date) | Amount (number) | Notes (text) Workbook title | LTM Adjusted EBITDA Bridge and FY23 Normalization Support Workbook identification | LTM adjusted EBITDA bridge and FY23 normalization support for  …"
+    },
+    {
+     "doc_id": 43,
+     "name": "draycott-bishop-ltm-ebitda-bridge-review-march-31-2024-case.pptx",
+     "folder": "1.0 Transaction Documents/1.2 Signing Ancillaries and Sell-Side Advisor Materials",
+     "score": 18.8,
+     "snippet": "LTM EBITDA Bridge Review — March 31 2024 Case Presenter: Draycott Bishop Recipient: Prairie board, Special Committee and target management Effecti …"
+    },
+    {
+     "doc_id": 1389,
+     "name": "project-meadowlark-ltm-adjusted-ebitda-bridge-advisor-support-material.pptx",
+     "folder": "3.0 Financial Statements and Performance/3.2 Forecasts Models and EBITDA Materials",
+     "score": 18.8,
+     "snippet": "Project Meadowlark LTM Adjusted EBITDA Bridge Prairie management-prepared LTM 3/31/24 adjusted EBITDA bridge Prepared for Draycott Bishop transaction support Effecti …"
+    },
+    {
+     "doc_id": 65,
+     "name": "project-meadowlark-ltm-3-31-24-adjusted-ebitda-bridge-and-add-back-sup.xlsx",
+     "folder": "1.0 Transaction Documents/1.2 Signing Ancillaries and Sell-Side Advisor Materials",
+     "score": 18.7,
+     "snippet": "…  Reference (text) Workbook identity | Project Meadowlark advisor-version adjusted EBITDA bridge prepared by Prairie finance for Draycott &amp; Bishop LLC and Ninefold Partners LLC |  | Cover Title | Project Meadowlark LTM 3 …"
+    },
+    {
+     "doc_id": 2703,
+     "name": "prairie-fy2023-deferred-tax-asset-valuation-allowance-support.xlsx",
+     "folder": "9.0 Tax/9.1 Returns Attributes and Tax Provision",
+     "score": 18.6,
+     "snippet": "…  Jurisdictional_VA | Annual reversal totals Forecast_Bridge | Management EBITDA bridge source lines | Project Meadowlark LTM Adjusted EBITDA Bridge | Forecast_Taxable_Income | Seller-adjusted EBITDA bridge Forecast_Taxa …"
+    },
+    {
+     "doc_id": 1384,
+     "name": "prairie-ltm-2024-03-31-adjusted-ebitda-bridge-management-case.xlsx",
+     "folder": "3.0 Financial Statements and Performance/3.2 Forecasts Models and EBITDA Materials",
+     "score": 18.4,
+     "snippet": "… s (text) | Cross-Reference (text) Workbook Information | Title | Prairie LTM 2024-03-31 Adjusted EBITDA Bridge - Management Case | Prairie Finance | Final | 00_Cover_Index Workbook Information | Kind | LTM adjusted EBIT …"
+    },
+    {
+     "doc_id": 68,
+     "name": "project-meadowlark-management-presentation-fy2024-and-fy2025-financial.pptx",
+     "folder": "1.0 Transaction Documents/1.2 Signing Ancillaries and Sell-Side Advisor Materials",
+     "score": 18.4,
+     "snippet": "…  Meadowlark Management Presentation FY2024 and FY2025 Financial Plan and EBITDA Bridge Dated June 28, 2024 Prepared by Prairie Aerostructures Holdings, Inc. management Prepared for Trentwood, Draycott &amp; Bishop, Ninefold …"
+    },
+    {
+     "doc_id": 1385,
+     "name": "prairie-ltm-2024-06-30-adjusted-ebitda-bridge-q2-close-package.xlsx",
+     "folder": "3.0 Financial Statements and Performance/3.2 Forecasts Models and EBITDA Materials",
+     "score": 13.5,
+     "snippet": "… s (text) | Cross-Reference (text) Workbook Information | Title | Prairie LTM 2024-06-30 Adjusted EBITDA Bridge - Q2 Close Package | Finance | Final | 00_Cover_Index Workbook Information | Workbook identification | Prair …"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "action": "read",
+   "at": "14:31:17",
+   "input": "ltm-adjusted-ebitda-bridge-and-fy23-normalization-support.xlsx",
+   "doc_id": 1382,
+   "chars": [
+    0,
+    5000
+   ],
+   "of": 25622,
+   "reread": false,
+   "summary": "Workbook title | LTM Adjusted EBITDA Bridge and FY23 Normalization Support Workbook identification | LTM adjusted EBITDA bridge and FY23 normalization support for Draycott & Bishop and Ninefold |  |  | Prairie board and fairness materials support workbook Subject | Prairie LTM adjusted EBITDA bridge and FY23 normalization support used in board and fairness materials.",
+   "summary_file": "summary_ltm-adjusted-ebitda-bridge-and-fy23-normalization-support.json"
+  },
+  {
+   "n": 3,
+   "action": "read",
+   "at": "14:31:17",
+   "input": "draycott-bishop-ltm-ebitda-bridge-review-march-31-2024-case.pptx",
+   "doc_id": 43,
+   "chars": [
+    0,
+    5000
+   ],
+   "of": 6732,
+   "reread": false,
+   "summary": "LTM EBITDA Bridge Review — March 31 2024 Case Subject: LTM 3/31/24 adjusted EBITDA bridge and valuation-case adjustments Primary subject: LTM adjusted EBITDA bridge and valuation-case adjustments",
+   "summary_file": "summary_draycott-bishop-ltm-ebitda-bridge-review-march-31-2024-case.json"
+  },
+  {
+   "n": 4,
+   "action": "read",
+   "at": "14:31:17",
+   "input": "project-meadowlark-ltm-adjusted-ebitda-bridge-advisor-support-material.pptx",
+   "doc_id": 1389,
+   "chars": [
+    0,
+    5000
+   ],
+   "of": 5091,
+   "reread": false,
+   "summary": "Project Meadowlark LTM Adjusted EBITDA Bridge Prairie management-prepared LTM 3/31/24 adjusted EBITDA bridge LTM 3/31/24 seller-adjusted EBITDA: $42.3M",
+   "summary_file": "summary_project-meadowlark-ltm-adjusted-ebitda-bridge-advisor-support-material.json"
+  },
+  {
+   "n": 5,
+   "action": "read",
+   "at": "14:31:17",
+   "input": "project-meadowlark-ltm-3-31-24-adjusted-ebitda-bridge-and-add-back-sup.xlsx",
+   "doc_id": 65,
+   "chars": [
+    0,
+    5000
+   ],
+   "of": 56415,
+   "reread": false,
+   "summary": "Workbook identity | Project Meadowlark advisor-version adjusted EBITDA bridge prepared by Prairie finance for Draycott & Bishop LLC and Ninefold Partners LLC |  | Cover Title | Project Meadowlark LTM 3-31-24 Adjusted EBITDA Bridge and Add-Back Support - Advisor Version |  | Document specification Subject | LTM adjusted EBITDA bridge and add-back support for advisor review |  | Document specification",
+   "summary_file": "summary_project-meadowlark-ltm-3-31-24-adjusted-ebitda-bridge-and-add-back-sup.json"
+  },
+  {
+   "n": 6,
+   "action": "search",
+   "at": "14:31:17",
+   "input": "seller",
+   "documents": [
+    {
+     "doc_id": 1275,
+     "name": "amendment-no-1-to-purchase-and-separation-agreement-ipo-closing-and-se.docx",
+     "folder": "2.0 Corporate Organization and Governance/2.4 Historical Separation Sponsor and Acquisition Records",
+     "score": 5.7,
+     "snippet": "Amendment No. 1 to Purchase and Separation Agreement - IPO Closing and Seller Note Release Effective as of May 12, 2006 Amending the Purchase and Separation Agreement - Trentwood Wichita Aerostructures Carve-Out made  …"
+    },
+    {
+     "doc_id": 533,
+     "name": "schedule-2-6-a-ii-prairie-kinston-retained-functions-and-non-transferr.xlsx",
+     "folder": "10.0 Employees Benefits and Labor/10.3 Executive Compensation Retention and Employee Transfers",
+     "score": 5.7,
+     "snippet": "… e | Prairie Kinston employee-transfer schedule under Schedule 2.6(a)(ii) Seller / Parent | Party | Prairie Aerostructures Holdings, Inc. Employer / Transferred Company | Party | Prairie Aerostructures Kinston LLC Carve- …"
+    },
+    {
+     "doc_id": 1281,
+     "name": "purchase-and-separation-agreement-trentwood-wichita-aerostructures-car.docx",
+     "folder": "2.0 Corporate Organization and Governance/2.4 Historical Separation Sponsor and Acquisition Records",
+     "score": 5.7,
+     "snippet": "… , 2005 among TRENTWOOD AEROSPACE CORPORATION, a Delaware corporation, as Seller, indemnitor and retained-technology licensor, PRAIRIE AEROSTRUCTURES HOLDINGS, INC., a Delaware corporation, as Buyer and indemnified party …"
+    },
+    {
+     "doc_id": 1279,
+     "name": "kinston-program-asset-acquisition-agreement-s450-section-47-48.docx",
+     "folder": "2.0 Corporate Organization and Governance/2.4 Historical Separation Sponsor and Acquisition Records",
+     "score": 5.7,
+     "snippet": "… h 31, 2017 Effective Date: March 31, 2017 Rhône-Aigle Aéronautique SE as Seller and earnout recipient and Prairie Aerostructures Kinston LLC as Buyer Business Reference Acquired program: S450 Section 47/48 shipset produ …"
+    },
+    {
+     "doc_id": 2788,
+     "name": "saguaro-regional-air-inc-new-mexico-nontaxable-transaction-certificate.docx",
+     "folder": "9.0 Tax/9.2 State Apportionment Sales and Use Tax",
+     "score": 5.7,
+     "snippet": "… ares purchases. Folder 9.0 Tax/9.2 State Apportionment Sales and Use Tax Seller / certificate file owner Prairie Aerostructures Operating LLC Customer / exemption certificate provider Saguaro Regional Air Inc. Certifica …"
+    },
+    {
+     "doc_id": 14,
+     "name": "master-transfer-agreement-europe-and-competitor-programs-carve-out-rh-.docx",
+     "folder": "1.0 Transaction Documents/1.1 Executed Merger and Carve-Out Agreements",
+     "score": 5.6,
+     "snippet": "… , 2024 Prairie Aerostructures Holdings, Inc., a Delaware corporation, as Seller and parent transferor Rhône-Aigle Aéronautique SE, a French société européenne, as Buyer / Purchaser Prairie Aerostructures UK Ltd., as tra …"
+    },
+    {
+     "doc_id": 548,
+     "name": "kinston-benefits-census-and-transfer-status-schedule-2024-06-30.xlsx",
+     "folder": "10.0 Employees Benefits and Labor/10.4 Benefits Pension and ESOP",
+     "score": 5.6,
+     "snippet": "… ston Employee Detail | Legal employer for Kinston employee rows Parent / Seller | Prairie Aerostructures Holdings, Inc. | Workbook Control | Parent and seller for carve-out planning Carve-Out Acquirer | Rhône-Aigle Aéro …"
+    },
+    {
+     "doc_id": 2739,
+     "name": "cascade-air-holdings-inc-multistate-aviation-parts-exemption-certifica.docx",
+     "folder": "9.0 Tax/9.2 State Apportionment Sales and Use Tax",
+     "score": 5.6,
+     "snippet": "… te: February 1, 2024 Certificate / Exemption Code: CASC-MTC-2024 Parties Seller and Certificate File Owner: Prairie Aerostructures Operating LLC, a Delaware limited liability company. Customer and Exemption Certificate  …"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "action": "read",
+   "at": "14:31:17",
+   "input": "amendment-no-1-to-purchase-and-separation-agreement-ipo-closing-and-se.docx",
+   "doc_id": 1275,
+   "chars": [
+    0,
+    5000
+   ],
+   "of": 74072,
+   "reread": false,
+   "summary": "Amendment No. 1 to Purchase and Separation Agreement - IPO Closing and Seller Note Release Trentwood Aerospace Corporation, a Delaware corporation, as Seller and noteholder Section 2.2 - IPO Proceeds and Seller Note Repayment",
+   "summary_file": "summary_amendment-no-1-to-purchase-and-separation-agreement-ipo-closing-and-se.json"
+  },
+  {
+   "n": 8,
+   "action": "read",
+   "at": "14:31:17",
+   "input": "schedule-2-6-a-ii-prairie-kinston-retained-functions-and-non-transferr.xlsx",
+   "doc_id": 533,
+   "chars": [
+    172,
+    5172
+   ],
+   "of": 25131,
+   "reread": false,
+   "summary": "Seller / Parent | Party | Prairie Aerostructures Holdings, Inc. KIN000679 | Defense Tooling | 2705 Piper Way, Kinston, North Carolina 28504 | Retained function employee | Excluded / Retained by Seller | not earlier than 10 business days before and not later than Carve-Out Closing. | Hourly | 58.5 |  | 40 | 51.4 | 3.2 | 1.35 | 55.95 | 468 | 45 | 21060 | 2517.75 | 23577.75 | 2024-07-01 KIN000680 | Defense Tooling | 2705 Piper Way, Kinston, North Carolina 28504 | Retained function employee | Excluded / Retained by Seller | not earlier than 10 business days before and not later than Carve-Out Closing. | Hourly | 58.5 |  | 40 | 51.4 | 3.2 | 1.35 | 55.95 | 468 | 45 | 21060 | 2517.75 | 23577.75 | 2024-07-01",
+   "summary_file": "summary_schedule-2-6-a-ii-prairie-kinston-retained-functions-and-non-transferr.json"
+  },
+  {
+   "n": 9,
+   "action": "read",
+   "at": "14:31:17",
+   "input": "purchase-and-separation-agreement-trentwood-wichita-aerostructures-car.docx",
+   "doc_id": 1281,
+   "chars": [
+    0,
+    5000
+   ],
+   "of": 177053,
+   "reread": false,
+   "summary": "TRENTWOOD AEROSPACE CORPORATION, a Delaware corporation, as Seller, indemnitor and retained-technology licensor, 2.  [Section 4.2 Seller Closing Deliverables](#section-42-seller-closing-deliverables)",
+   "summary_file": "summary_purchase-and-separation-agreement-trentwood-wichita-aerostructures-car.json"
+  },
+  {
+   "n": 10,
+   "action": "read",
+   "at": "14:31:17",
+   "input": "kinston-program-asset-acquisition-agreement-s450-section-47-48.docx",
+   "doc_id": 1279,
+   "chars": [
+    0,
+    5000
+   ],
+   "of": 156372,
+   "reread": false,
+   "summary": "Rhône-Aigle Aéronautique SE as Seller and earnout recipient Seller / earnout recipient: Rhône-Aigle Aéronautique SE. The Agreement also records the continuing obligations of Prairie Aerostructures Kinston LLC, as Buyer, to perform post-Closing obligations for the Kinston Business, maintain required Program Records, coordinate acceptance mechanics for S450 Section 47/48 Shipsets, and make Earn-Out Payments to Rhône-Aigle Aéronautique SE, as Seller and earnout recipient, in accordance with the Minimum Volume Commitment and the acceleration provisions set forth herein.",
+   "summary_file": "summary_kinston-program-asset-acquisition-agreement-s450-section-47-48.json"
+  }
+ ],
+ "finished": "2026-12-15 14:31:17"
+}

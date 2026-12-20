@@ -1,0 +1,831 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/2-0-capitalization-and-equity-2-1-cap-table-and-shareholder-records/signing",
+ "deal": "enterprise-software-diversification",
+ "folder": "2.0 Capitalization and Equity/2.1 Cap Table and Shareholder Records",
+ "cluster_phrase": "signing",
+ "cluster_slug": "signing",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “2.0 Capitalization and Equity/2.1 Cap Table and Shareholder Records” share the phrase “signing”. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 28 formulas (17 agree with the number beside them, 0 differ). They differ in their subject matter: for example novavault-signing-equity-award-capitalization-schedule-may-2 stands out for replacement, option, grant, onyxguard.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "title",
+   "novavault",
+   "equity",
+   "capitalization",
+   "systems",
+   "merger",
+   "dated"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Tab",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Issuer",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022-05-26",
+   "2022-05-26"
+  ],
+  "size_chars": {
+   "smallest": 22817,
+   "largest": 61126
+  },
+  "per_document": [
+   {
+    "doc_id": 7561,
+    "file_name": "novavault-signing-equity-award-capitalization-schedule-may-26-2022.xlsx",
+    "date": "2022-05-26",
+    "distinct_terms": [
+     "replacement",
+     "option",
+     "grant",
+     "onyxguard",
+     "plan",
+     "cash",
+     "time",
+     "consideration"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Aurelion Semiconductor Holdings, Inc.",
+      "Vault Merger Sub, Inc.",
+      "Onyxguard Security, LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Schedule 3.02(b) Summary",
+      "Common Stock Baseline",
+      "Merger Consideration Ref"
+     ]
+    }
+   },
+   {
+    "doc_id": 7579,
+    "file_name": "nvlt-uncertificated-share-report-signing-date-2022-05-26.xlsx",
+    "date": "2022-05-26",
+    "distinct_terms": [
+     "balance",
+     "nvlt",
+     "registered",
+     "transfer",
+     "uncertificated",
+     "nominee",
+     "direct",
+     "activity"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Report Metadata",
+      "Signing Date Control Total",
+      "Security Master",
+      "Holder Ledger Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 28,
+  "formula_status": {
+   "ok": 17,
+   "text": 8,
+   "unsupported": 3
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 6607,
+    "refs": 5,
+    "link": {
+     "doc_id": 6607,
+     "preview": "http://localhost:8765/view/6607"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 7561,
+    "file_name": "novavault-signing-equity-award-capitalization-schedule-may-26-2022.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 12,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=0"
+      }
+     },
+     {
+      "name": "Schedule 3.02(b) Summary",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Schedule Line",
+       "Schedule Statement",
+       "Award Category / Metric",
+       "Count / Amount",
+       "Measurement Convention / Footnote",
+       "Agreement Cross-Reference",
+       "Source Tab"
+      ],
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=1"
+      }
+     },
+     {
+      "name": "Common Stock Baseline",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Issuer",
+       "Security Class",
+       "As-of Date / Time",
+       "Shares Issued and Outstanding",
+       "Source Schedule",
+       "Use in Workbook"
+      ],
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=2"
+      }
+     },
+     {
+      "name": "Merger Consideration Ref",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Reference Item",
+       "Value",
+       "Unit",
+       "Agreement Cross-Reference",
+       "Workbook Use",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=3"
+      }
+     },
+     {
+      "name": "Award Category Definitions",
+      "rows": 8,
+      "columns": 5,
+      "headers": [
+       "Award Category",
+       "Definition / Count Basis",
+       "Primary Source",
+       "Included in Schedule 3.02(b) Count",
+       "Settlement / Treatment Summary"
+      ],
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=4"
+      }
+     },
+     {
+      "name": "Stock-Plan Grant Ledger",
+      "rows": 83,
+      "columns": 15,
+      "headers": [
+       "Record ID",
+       "Ledger Row Type",
+       "Award Category",
+       "Plan / Source",
+       "Tranche / Cycle",
+       "Count Basis",
+       "Outstanding Units / Options",
+       "Exercise Price Per Share USD"
+      ],
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=5"
+      }
+     },
+     {
+      "name": "Onyxguard RSU Calc",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Calculation Line",
+       "Award Category",
+       "Units",
+       "Per-Share Merger Value USD",
+       "Formula",
+       "Result USD",
+       "Result Display"
+      ],
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=6"
+      }
+     },
+     {
+      "name": "PRSU Settlement Calc",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Calculation Line",
+       "Award Category",
+       "Target PRSUs",
+       "Performance Multiplier",
+       "Settlement Ratio",
+       "Formula",
+       "Shares / USD Amount",
+       "Result Display"
+      ],
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=7"
+      }
+     },
+     {
+      "name": "Onyxguard Option Ledger",
+      "rows": 22,
+      "columns": 10,
+      "headers": [
+       "Record ID",
+       "Award Category",
+       "Plan / Source",
+       "Options Outstanding",
+       "Exercise Price Per Share USD",
+       "Expiration Date",
+       "Section 4(b) Settlement Provision",
+       "Parent Sale Definition Reference"
+      ],
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=8"
+      }
+     },
+     {
+      "name": "Onyxguard Option Calc",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Calculation Line",
+       "Award Category",
+       "Options Outstanding",
+       "Merger Value Per Share USD",
+       "Exercise Price Per Share USD",
+       "Per-Share Spread USD",
+       "Formula",
+       "Result USD"
+      ],
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=9"
+      }
+     },
+     {
+      "name": "Consent and References",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Reference Date",
+       "Reference Document",
+       "Section / Clause",
+       "Referenced Text",
+       "Applicable Award Category",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=10"
+      }
+     },
+     {
+      "name": "Reconciliation and Export Check",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Control Area",
+       "Schedule / Source Count",
+       "Ledger Count",
+       "Legacy Award Count",
+       "Calculated Shares / Amount",
+       "Formula",
+       "Reconciliation Output"
+      ],
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 17,
+     "text": 3
+    },
+    "formulas": [
+     {
+      "sheet": "Onyxguard RSU Calc",
+      "sheet_index": 6,
+      "cell": "E4",
+      "formula": "=1184630 * 142.50",
+      "status": "ok",
+      "result": "168809775 (168,809,775)",
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=6"
+      }
+     },
+     {
+      "sheet": "PRSU Settlement Calc",
+      "sheet_index": 7,
+      "cell": "F4",
+      "formula": "=3218400 * 200%",
+      "status": "ok",
+      "result": "6436800 (6,436,800)",
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=7"
+      }
+     },
+     {
+      "sheet": "PRSU Settlement Calc",
+      "sheet_index": 7,
+      "cell": "F5",
+      "formula": "=6436800 - 3218400",
+      "status": "ok",
+      "result": "3218400 (3,218,400)",
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=7"
+      }
+     },
+     {
+      "sheet": "PRSU Settlement Calc",
+      "sheet_index": 7,
+      "cell": "F6",
+      "formula": "=3218400 * 142.50",
+      "status": "ok",
+      "result": "458622000 (458,622,000)",
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=7"
+      }
+     },
+     {
+      "sheet": "PRSU Settlement Calc",
+      "sheet_index": 7,
+      "cell": "F7",
+      "formula": "=6436800 * 142.50",
+      "status": "ok",
+      "result": "917244000 (917,244,000)",
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=7"
+      }
+     },
+     {
+      "sheet": "PRSU Settlement Calc",
+      "sheet_index": 7,
+      "cell": "F8",
+      "formula": "=3218400 * 142.50",
+      "status": "ok",
+      "result": "458622000 (458,622,000)",
+      "link": {
+       "doc_id": 7561,
+       "preview": "http://localhost:8765/view/7561",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7561&idx=7"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 7579,
+    "file_name": "nvlt-uncertificated-share-report-signing-date-2022-05-26.xlsx",
+    "sheet_count": 15,
+    "sheets": [
+     {
+      "name": "Report Metadata",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=0"
+      }
+     },
+     {
+      "name": "Signing Date Control Total",
+      "rows": 18,
+      "columns": 8,
+      "headers": [
+       "Control Line No.",
+       "Control Item",
+       "Amount or Shares",
+       "As-of Date",
+       "Source Tab",
+       "Control Treatment",
+       "Formula or Check",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=1"
+      }
+     },
+     {
+      "name": "Security Master",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "Security Class ID",
+       "Issuer Legal Name",
+       "Security Description",
+       "Exchange",
+       "Ticker",
+       "CUSIP",
+       "Effective Date",
+       "Transfer Agent"
+      ],
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=2"
+      }
+     },
+     {
+      "name": "Holder Ledger Summary",
+      "rows": 4,
+      "columns": 13,
+      "headers": [
+       "Holder Name",
+       "Holder Category",
+       "Registration Form",
+       "Balance Date",
+       "Opening Share Balance 2022-05-20",
+       "Credits 2022-05-20 to 2022-05-26",
+       "Debits 2022-05-20 to 2022-05-26",
+       "Net Book-Entry Activity 2022-05-20 to 2022-05-26"
+      ],
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=3"
+      }
+     },
+     {
+      "name": "Uncertificated Register",
+      "rows": 4,
+      "columns": 14,
+      "headers": [
+       "Register Line No.",
+       "Issuer",
+       "Security",
+       "Ticker",
+       "CUSIP",
+       "Registered Holder",
+       "Holder Category",
+       "Registration Form"
+      ],
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=4"
+      }
+     },
+     {
+      "name": "May 20-26 Roll-Forward",
+      "rows": 4,
+      "columns": 14,
+      "headers": [
+       "Ledger Account Description",
+       "Registered Holder",
+       "Holder Category",
+       "Security",
+       "Ticker",
+       "CUSIP",
+       "Roll-Forward Start Date",
+       "Opening Shares"
+      ],
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=5"
+      }
+     },
+     {
+      "name": "Book-Entry Activity Journal",
+      "rows": 8,
+      "columns": 15,
+      "headers": [
+       "Posting Date",
+       "Effective Date",
+       "Journal Reference",
+       "Registered Holder",
+       "Owner Category",
+       "Transaction Description",
+       "Security",
+       "Ticker"
+      ],
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=6"
+      }
+     },
+     {
+      "name": "Spin True-Up Detail",
+      "rows": 3,
+      "columns": 14,
+      "headers": [
+       "Adjustment Date",
+       "Transaction Description",
+       "Owner Category",
+       "Registered Holder",
+       "Issuer",
+       "Security",
+       "Ticker",
+       "CUSIP"
+      ],
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=7"
+      }
+     },
+     {
+      "name": "Daily Activity Summary",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Activity Date",
+       "Security",
+       "Ticker",
+       "CUSIP",
+       "Opening Daily Shares Issued and Outstanding",
+       "Daily Credit Shares",
+       "Daily Debit Shares",
+       "Daily Net Book-Entry Activity"
+      ],
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=8"
+      }
+     },
+     {
+      "name": "Nominee Position Detail",
+      "rows": 3,
+      "columns": 16,
+      "headers": [
+       "Nominee Name",
+       "Issuer",
+       "Security",
+       "Ticker",
+       "CUSIP",
+       "Opening Balance Date",
+       "Opening Nominee Share Balance 2022-05-20",
+       "Credits 2022-05-20 to 2022-05-26"
+      ],
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=9"
+      }
+     },
+     {
+      "name": "Direct Registered Detail",
+      "rows": 3,
+      "columns": 15,
+      "headers": [
+       "Registered Holder",
+       "Issuer",
+       "Security",
+       "Ticker",
+       "CUSIP",
+       "Opening Balance Date",
+       "Opening Direct Registered Shares 2022-05-20",
+       "Credits 2022-05-20 to 2022-05-26"
+      ],
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=10"
+      }
+     },
+     {
+      "name": "Owner Category Summary",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Owner Category",
+       "Registered Holder",
+       "Security",
+       "Ticker",
+       "CUSIP",
+       "Signing-Date Shares 2022-05-26",
+       "Historical Adjustment Shares Included",
+       "Percent of Outstanding"
+      ],
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 5,
+     "unsupported": 3
+    },
+    "formulas": [
+     {
+      "sheet": "Signing Date Control Total",
+      "sheet_index": 1,
+      "cell": "G7",
+      "formula": "=SUM(Credits 2022-05-20 to 2022-05-26)",
+      "status": "unsupported",
+      "result": "name Credits",
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=1"
+      }
+     },
+     {
+      "sheet": "Signing Date Control Total",
+      "sheet_index": 1,
+      "cell": "G8",
+      "formula": "=SUM(Debits 2022-05-20 to 2022-05-26)",
+      "status": "unsupported",
+      "result": "name Debits",
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=1"
+      }
+     },
+     {
+      "sheet": "Signing Date Control Total",
+      "sheet_index": 1,
+      "cell": "G9",
+      "formula": "=Total period credits - Total period debits",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=1"
+      }
+     },
+     {
+      "sheet": "Signing Date Control Total",
+      "sheet_index": 1,
+      "cell": "G10",
+      "formula": "=Opening issued and outstanding Novavault common shares + Net book-entry activity from May 20, 2022 through May 26, 2022",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=1"
+      }
+     },
+     {
+      "sheet": "Signing Date Control Total",
+      "sheet_index": 1,
+      "cell": "G13",
+      "formula": "=Cede & Co. nominee share balance + MKH Family Holdings, L.P. direct registered share balance",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=1"
+      }
+     },
+     {
+      "sheet": "Signing Date Control Total",
+      "sheet_index": 1,
+      "cell": "G14",
+      "formula": "=SUM(Uncertificated Shares 2022-05-26)",
+      "status": "unsupported",
+      "result": "name Uncertificated",
+      "link": {
+       "doc_id": 7579,
+       "preview": "http://localhost:8765/view/7579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7579&idx=1"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7561,
+   "file_name": "novavault-signing-equity-award-capitalization-schedule-may-26-2022.xlsx",
+   "type": "xlsx",
+   "date": "2022-05-26",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/2.0 Capitalization and Equity/2.1 Cap Table and Shareholder Records/novavault-signing-equity-award-capitalization-schedule-may-26-2022.xlsx",
+   "preview": "http://localhost:8765/view/7561"
+  },
+  {
+   "doc_id": 7579,
+   "file_name": "nvlt-uncertificated-share-report-signing-date-2022-05-26.xlsx",
+   "type": "xlsx",
+   "date": "2022-05-26",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/2.0 Capitalization and Equity/2.1 Cap Table and Shareholder Records/nvlt-uncertificated-share-report-signing-date-2022-05-26.xlsx",
+   "preview": "http://localhost:8765/view/7579"
+  }
+ ],
+ "search_text": "signing enterprise-software-diversification 2.0 Capitalization and Equity/2.1 Cap Table and Shareholder Records 2 documents (2 xlsx) in “2.0 Capitalization and Equity/2.1 Cap Table and Shareholder Records” share the phrase “signing”. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 28 formulas (17 agree with the number beside them, 0 differ). They differ in their subject matter: for example novavault-signing-equity-award-capitalization-schedule-may-2 stands out for replacement, option, grant, onyxguard. field text value title novavault equity capitalization systems merger dated Novavault Systems, Inc."
+}

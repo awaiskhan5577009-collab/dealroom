@@ -1,0 +1,801 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/3-0-financial-results-and-forecasts-3-4-working-capital-cash-flow-and-net-debt/net-working-capital-statement",
+ "deal": "enterprise-software-diversification",
+ "folder": "3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt",
+ "cluster_phrase": "net working capital statement",
+ "cluster_slug": "net-working-capital-statement",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt” share the phrase “net working capital statement”. Companies named in many of them: Novavault Systems, Inc., Aurelion Semiconductor Holdings, Inc. 2 workbooks with 107 formulas (1 agree with the number beside them, 0 differ). They differ in their subject matter: for example april-30-2023-interim-net-working-capital-statement.xlsx stands out for liab, ireland, hyperscaler, acquisition.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "currency",
+   "date",
+   "document",
+   "title",
+   "workbook",
+   "prepared"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Aurelion Semiconductor Holdings, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula / Link (formula/text)",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-04-30",
+   "2023-04-30"
+  ],
+  "size_chars": {
+   "smallest": 56815,
+   "largest": 80738
+  },
+  "per_document": [
+   {
+    "doc_id": 7921,
+    "file_name": "april-30-2023-interim-net-working-capital-statement.xlsx",
+    "date": "2023-04-30",
+    "distinct_terms": [
+     "liab",
+     "ireland",
+     "hyperscaler",
+     "acquisition",
+     "summary",
+     "incentive",
+     "comp",
+     "readiness"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault International Holdings B.V.",
+      "Novavault Ireland Ltd.",
+      "Novavault Federal Systems, Inc."
+     ],
+     "sheets": [
+      "Cover_Metadata",
+      "NWC_Summary",
+      "Target_Variance",
+      "Schedule_2_05_Map"
+     ]
+    }
+   },
+   {
+    "doc_id": 7964,
+    "file_name": "schedule-2-05-sample-closing-net-working-capital-statement-and-account.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "accrual",
+     "mapped",
+     "roll",
+     "forward",
+     "retention",
+     "subledger",
+     "aging",
+     "ledger"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Vault Merger Sub, Inc."
+     ],
+     "sheets": [
+      "Cover",
+      "Definitions & Principles",
+      "Seller Sample CWC",
+      "Accounting Mapping"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 107,
+  "formula_status": {
+   "text": 51,
+   "unsupported": 55,
+   "ok": 1
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 6607,
+    "refs": 1,
+    "link": {
+     "doc_id": 6607,
+     "preview": "http://localhost:8765/view/6607"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 7921,
+    "file_name": "april-30-2023-interim-net-working-capital-statement.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover_Metadata",
+      "rows": 18,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=0"
+      }
+     },
+     {
+      "name": "NWC_Summary",
+      "rows": 22,
+      "columns": 8,
+      "headers": [
+       "Section",
+       "Line Item",
+       "Schedule 2.05 Classification",
+       "Included in Adjusted NWC",
+       "Amount USD",
+       "NWC Sign",
+       "Adjusted NWC Impact USD",
+       "Source / Formula (formula/text)"
+      ],
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=1"
+      }
+     },
+     {
+      "name": "Target_Variance",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Amount USD",
+       "Comparison Amount USD",
+       "Variance USD",
+       "Variance Direction",
+       "Formula / Source (formula/text)"
+      ],
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=2"
+      }
+     },
+     {
+      "name": "Schedule_2_05_Map",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Mapping ID",
+       "Area",
+       "Schedule 2.05 Source / Defined Term",
+       "Accounting Principle or Line-Item Classification",
+       "April 30 2023 Workbook Application",
+       "Affected Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=3"
+      }
+     },
+     {
+      "name": "TB_Current_Assets",
+      "rows": 65,
+      "columns": 13,
+      "headers": [
+       "TB Date",
+       "Legal Entity",
+       "Account Number",
+       "Account Name",
+       "Financial Statement Caption",
+       "Schedule 2.05 Line Item",
+       "Debit USD",
+       "Credit USD"
+      ],
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=4"
+      }
+     },
+     {
+      "name": "TB_Current_Liab",
+      "rows": 72,
+      "columns": 13,
+      "headers": [
+       "TB Date",
+       "Legal Entity",
+       "Account Number",
+       "Account Name",
+       "Financial Statement Caption",
+       "Schedule 2.05 Line Item",
+       "Debit USD",
+       "Credit USD"
+      ],
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=5"
+      }
+     },
+     {
+      "name": "TB_Excluded_Accts",
+      "rows": 27,
+      "columns": 11,
+      "headers": [
+       "TB Date",
+       "Legal Entity",
+       "Account Number",
+       "Account Name",
+       "Financial Statement Caption",
+       "Exclusion Category",
+       "Net Balance USD",
+       "Debit / Credit Orientation"
+      ],
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=6"
+      }
+     },
+     {
+      "name": "Account_to_NWC_Map",
+      "rows": 22,
+      "columns": 8,
+      "headers": [
+       "Reconciliation Key",
+       "Source Sheet",
+       "Source Account Population",
+       "Schedule 2.05 Line Item",
+       "Current Asset Amount USD",
+       "Current Liability Amount USD",
+       "Adjusted NWC Impact USD",
+       "Formula / Link (formula/text)"
+      ],
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=7"
+      }
+     },
+     {
+      "name": "AR_Reconciliation",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Legal Entity / Level",
+       "Gross Accounts Receivable USD",
+       "Allowance for Credit Losses USD",
+       "Accounts Receivable, Net USD",
+       "TB Reconciliation Key",
+       "Formula / Source (formula/text)"
+      ],
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=8"
+      }
+     },
+     {
+      "name": "Contract_Liab_Recon",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Legal Entity / Level",
+       "Subscription/SaaS Current Contract Liabilities USD",
+       "Perpetual + Support Current Contract Liabilities USD",
+       "Services Current Contract Liabilities USD",
+       "Total Current Contract Liabilities USD",
+       "TB Reconciliation Key",
+       "Formula / Source (formula/text)"
+      ],
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=9"
+      }
+     },
+     {
+      "name": "Legal_Entity_NWC_Breakout",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "Legal Entity",
+       "Jurisdiction",
+       "Side",
+       "Current Assets Excluding Cash and Income Tax Assets USD",
+       "Current Liabilities Included in NWC USD",
+       "Adjusted NWC USD",
+       "Formula / Source (formula/text)"
+      ],
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=10"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 14,
+      "columns": 6,
+      "headers": [
+       "Control Name",
+       "Source Sheet",
+       "Formula / Source (formula/text)",
+       "Amount USD",
+       "Expected Amount USD",
+       "Difference USD"
+      ],
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 30,
+     "unsupported": 47
+    },
+    "formulas": [
+     {
+      "sheet": "NWC_Summary",
+      "sheet_index": 1,
+      "cell": "H2",
+      "formula": "=AR_Reconciliation consolidated total; ties to TB_Current_Assets AR_NET subtotal",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=1"
+      }
+     },
+     {
+      "sheet": "NWC_Summary",
+      "sheet_index": 1,
+      "cell": "H3",
+      "formula": "=TB_Current_Assets CA_CONTRACT subtotal",
+      "status": "unsupported",
+      "result": "name TB_Current_Assets",
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=1"
+      }
+     },
+     {
+      "sheet": "NWC_Summary",
+      "sheet_index": 1,
+      "cell": "H4",
+      "formula": "=TB_Current_Assets CA_DCAC subtotal",
+      "status": "unsupported",
+      "result": "name TB_Current_Assets",
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=1"
+      }
+     },
+     {
+      "sheet": "NWC_Summary",
+      "sheet_index": 1,
+      "cell": "H5",
+      "formula": "=TB_Current_Assets CA_PREPAID subtotal",
+      "status": "unsupported",
+      "result": "name TB_Current_Assets",
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=1"
+      }
+     },
+     {
+      "sheet": "NWC_Summary",
+      "sheet_index": 1,
+      "cell": "H6",
+      "formula": "=TB_Current_Assets CA_PARTNER_REBATES subtotal",
+      "status": "unsupported",
+      "result": "name TB_Current_Assets",
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=1"
+      }
+     },
+     {
+      "sheet": "NWC_Summary",
+      "sheet_index": 1,
+      "cell": "H7",
+      "formula": "=TB_Current_Assets CA_CUSTOMER_FINANCING subtotal",
+      "status": "unsupported",
+      "result": "name TB_Current_Assets",
+      "link": {
+       "doc_id": 7921,
+       "preview": "http://localhost:8765/view/7921",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7921&idx=1"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 7964,
+    "file_name": "schedule-2-05-sample-closing-net-working-capital-statement-and-account.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference / Source"
+      ],
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=0"
+      }
+     },
+     {
+      "name": "Definitions & Principles",
+      "rows": 14,
+      "columns": 5,
+      "headers": [
+       "Defined term / concept",
+       "Agreement reference",
+       "Definition / workbook treatment",
+       "Value",
+       "Included in Closing Working Capital"
+      ],
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=1"
+      }
+     },
+     {
+      "name": "Seller Sample CWC",
+      "rows": 27,
+      "columns": 9,
+      "headers": [
+       "Line ID",
+       "Statement line",
+       "GAAP account / category",
+       "Balance sheet class",
+       "Adjusted NWC treatment",
+       "Source balance $mm",
+       "NWC effect $mm",
+       "Formula / link (formula/text)"
+      ],
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=2"
+      }
+     },
+     {
+      "name": "Accounting Mapping",
+      "rows": 32,
+      "columns": 7,
+      "headers": [
+       "GAAP account",
+       "trial-balance source",
+       "Adjusted NWC treatment",
+       "mapping rationale",
+       "Sample statement line",
+       "Source balance $mm",
+       "NWC effect $mm"
+      ],
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=3"
+      }
+     },
+     {
+      "name": "Trial Balance Extract",
+      "rows": 161,
+      "columns": 12,
+      "headers": [
+       "TB account code",
+       "GAAP account",
+       "Account description",
+       "Entity / consolidation group",
+       "Trial-balance source",
+       "Debit / credit",
+       "Source balance $mm",
+       "Current / noncurrent"
+      ],
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=4"
+      }
+     },
+     {
+      "name": "Mapped Below Adj NWC",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Line ID",
+       "Current-liability item",
+       "Current liability category",
+       "Trial-balance source",
+       "Adjusted NWC treatment",
+       "Source balance $mm",
+       "NWC effect $mm",
+       "Sample statement row"
+      ],
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=5"
+      }
+     },
+     {
+      "name": "Current Asset Detail",
+      "rows": 20,
+      "columns": 8,
+      "headers": [
+       "Line ID",
+       "GAAP account",
+       "Trial-balance source",
+       "Current asset treatment",
+       "Source balance $mm",
+       "NWC effect $mm",
+       "Sample statement line",
+       "Mapping rationale"
+      ],
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=6"
+      }
+     },
+     {
+      "name": "Current Liability Detail",
+      "rows": 34,
+      "columns": 9,
+      "headers": [
+       "Line ID",
+       "GAAP account",
+       "Current liability category",
+       "Trial-balance source",
+       "Adjusted NWC treatment",
+       "Source balance $mm",
+       "NWC effect $mm",
+       "Sample statement line"
+      ],
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=7"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Reconciliation item",
+       "Formula (formula/text)",
+       "Amount $mm",
+       "Source tab",
+       "Variance $mm"
+      ],
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=8"
+      }
+     },
+     {
+      "name": "CFO Office Review",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Review item",
+       "Lead",
+       "Role",
+       "Date",
+       "Workbook scope",
+       "Tabs covered",
+       "Record"
+      ],
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=9"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 11,
+      "columns": 5,
+      "headers": [
+       "Field / convention",
+       "Definition",
+       "Data type",
+       "Applies to tabs",
+       "Example"
+      ],
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 1,
+     "text": 21,
+     "unsupported": 8
+    },
+    "formulas": [
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 8,
+      "cell": "B14",
+      "formula": "=162.4 + 96.2 + 91.6 + 38.7",
+      "status": "ok",
+      "result": "388.9",
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=8"
+      }
+     },
+     {
+      "sheet": "Seller Sample CWC",
+      "sheet_index": 2,
+      "cell": "H7",
+      "formula": "=CA-01 + CA-02 + CA-03",
+      "status": "unsupported",
+      "result": "name CA",
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=2"
+      }
+     },
+     {
+      "sheet": "Seller Sample CWC",
+      "sheet_index": 2,
+      "cell": "H8",
+      "formula": "=EX-CA-01 + EX-CA-02",
+      "status": "unsupported",
+      "result": "name EX",
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=2"
+      }
+     },
+     {
+      "sheet": "Seller Sample CWC",
+      "sheet_index": 2,
+      "cell": "H13",
+      "formula": "=CL-01 + CL-02 + CL-03 + CL-04",
+      "status": "unsupported",
+      "result": "name CL",
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=2"
+      }
+     },
+     {
+      "sheet": "Seller Sample CWC",
+      "sheet_index": 2,
+      "cell": "H14",
+      "formula": "=CA-ST NWC effect + CL-ST NWC effect",
+      "status": "unsupported",
+      "result": "name CA",
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=2"
+      }
+     },
+     {
+      "sheet": "Seller Sample CWC",
+      "sheet_index": 2,
+      "cell": "H19",
+      "formula": "=BL-01 + BL-02 + BL-03 + BL-04",
+      "status": "unsupported",
+      "result": "name BL",
+      "link": {
+       "doc_id": 7964,
+       "preview": "http://localhost:8765/view/7964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7964&idx=2"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7921,
+   "file_name": "april-30-2023-interim-net-working-capital-statement.xlsx",
+   "type": "xlsx",
+   "date": "2023-04-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt/april-30-2023-interim-net-working-capital-statement.xlsx",
+   "preview": "http://localhost:8765/view/7921"
+  },
+  {
+   "doc_id": 7964,
+   "file_name": "schedule-2-05-sample-closing-net-working-capital-statement-and-account.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt/schedule-2-05-sample-closing-net-working-capital-statement-and-account.xlsx",
+   "preview": "http://localhost:8765/view/7964"
+  }
+ ],
+ "search_text": "net working capital statement enterprise-software-diversification 3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt 2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt” share the phrase “net working capital statement”. Companies named in many of them: Novavault Systems, Inc., Aurelion Semiconductor Holdings, Inc. 2 workbooks with 107 formulas (1 agree with the number beside them, 0 differ). They differ in their subject matter: for example april-30-2023-interim-net-working-capital-statement.xlsx stands out for liab, ireland, hyperscaler, acquisition. cover field text value currency date document title workbook prepared Novavault Systems, Inc. Aurelion Semiconductor Holdings, Inc."
+}

@@ -1,0 +1,693 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/3-0-financial-results-and-forecasts-3-4-working-capital-cash-flow-and-net-debt/settlement",
+ "deal": "enterprise-software-diversification",
+ "folder": "3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt",
+ "cluster_phrase": "settlement",
+ "cluster_slug": "settlement",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt” share the phrase “settlement”. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 15 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example atlascloud-marketplace-settlement-and-govcloud-billing-suppo stands out for govcloud, atlascloud, billing, activity.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "title",
+   "account",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Check ID",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 24919,
+   "largest": 45596
+  },
+  "per_document": [
+   {
+    "doc_id": 7922,
+    "file_name": "atlascloud-marketplace-settlement-and-govcloud-billing-support-fy2022-.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "govcloud",
+     "atlascloud",
+     "billing",
+     "activity",
+     "marketplace",
+     "cloud",
+     "services",
+     "atlas"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "AtlasCloud Web Services, Inc."
+     ],
+     "sheets": [
+      "Workbook Control",
+      "Account Activity Summary",
+      "Marketplace Settlement",
+      "Marketplace Export Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 7961,
+    "file_name": "retention-payroll-tax-and-treasury-settlement-register-first-tranche-t.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "retention",
+     "payroll",
+     "register",
+     "funding",
+     "disbursement",
+     "ledgers",
+     "tranche",
+     "first"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault India Technology Pvt. Ltd.",
+      "Novavault Ireland Ltd.",
+      "Novavault Federal Systems, Inc."
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Entity_Roles",
+      "Batch_Master",
+      "Settlement_Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 15,
+  "formula_status": {
+   "text": 15
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 7922,
+    "file_name": "atlascloud-marketplace-settlement-and-govcloud-billing-support-fy2022-.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 25,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7922,
+       "preview": "http://localhost:8765/view/7922",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7922&idx=0"
+      }
+     },
+     {
+      "name": "Account Activity Summary",
+      "rows": 7,
+      "columns": 18,
+      "headers": [
+       "Summary Line ID",
+       "Billing Entity",
+       "Hyperscaler Partner / Customer",
+       "Effective Date",
+       "Marketplace Settlement Activity Program",
+       "Marketplace Settlement Period Start",
+       "Marketplace Settlement Period End",
+       "Marketplace Gross Customer Spend USD"
+      ],
+      "link": {
+       "doc_id": 7922,
+       "preview": "http://localhost:8765/view/7922",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7922&idx=1"
+      }
+     },
+     {
+      "name": "Marketplace Settlement",
+      "rows": 15,
+      "columns": 15,
+      "headers": [
+       "Settlement Line ID",
+       "Billing Entity",
+       "Marketplace Provider",
+       "Program Name",
+       "Settlement Period Start",
+       "Settlement Period End",
+       "Settlement Period",
+       "Gross Customer Spend USD"
+      ],
+      "link": {
+       "doc_id": 7922,
+       "preview": "http://localhost:8765/view/7922",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7922&idx=2"
+      }
+     },
+     {
+      "name": "Marketplace Export Detail",
+      "rows": 22,
+      "columns": 16,
+      "headers": [
+       "Export Line ID",
+       "Invoice / Activity Date",
+       "Settlement Period Start",
+       "Settlement Period End",
+       "Billing Entity",
+       "Marketplace Provider",
+       "Program Name",
+       "Charge Type"
+      ],
+      "link": {
+       "doc_id": 7922,
+       "preview": "http://localhost:8765/view/7922",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7922&idx=3"
+      }
+     },
+     {
+      "name": "Marketplace Fee Calculation",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Fee Line ID",
+       "Fee Type",
+       "Billing Entity",
+       "Marketplace Provider",
+       "Program Name",
+       "Settlement Period Start",
+       "Settlement Period End",
+       "Fee Base USD"
+      ],
+      "link": {
+       "doc_id": 7922,
+       "preview": "http://localhost:8765/view/7922",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7922&idx=4"
+      }
+     },
+     {
+      "name": "GovCloud SOW Billing Summary",
+      "rows": 12,
+      "columns": 11,
+      "headers": [
+       "GovCloud Summary Line ID",
+       "Billing Entity",
+       "Customer",
+       "Program Name",
+       "SOW Activity Type",
+       "Contract Year End Date",
+       "Contract Year Label",
+       "GovCloud Fees USD"
+      ],
+      "link": {
+       "doc_id": 7922,
+       "preview": "http://localhost:8765/view/7922",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7922&idx=5"
+      }
+     },
+     {
+      "name": "GovCloud Billing Detail",
+      "rows": 28,
+      "columns": 14,
+      "headers": [
+       "Billing Detail Line ID",
+       "Billing Entity",
+       "Customer",
+       "Program Name",
+       "Billing Activity Type",
+       "Contract Year End Date",
+       "Billing Period",
+       "Fee Category"
+      ],
+      "link": {
+       "doc_id": 7922,
+       "preview": "http://localhost:8765/view/7922",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7922&idx=6"
+      }
+     },
+     {
+      "name": "Billing and Collections Detail",
+      "rows": 16,
+      "columns": 18,
+      "headers": [
+       "Collections Line ID",
+       "Billing Entity",
+       "Customer",
+       "Effective Date",
+       "Account Activity Category",
+       "Marketplace Settlement Activity Program",
+       "Marketplace Settlement Period Start",
+       "Marketplace Settlement Period End"
+      ],
+      "link": {
+       "doc_id": 7922,
+       "preview": "http://localhost:8765/view/7922",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7922&idx=7"
+      }
+     },
+     {
+      "name": "Activity Separation Matrix",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Matrix Line ID",
+       "Account Activity Category",
+       "Activity Program Column",
+       "Program Name",
+       "Date Basis Column",
+       "Amount Basis Column",
+       "Fee Rate Column",
+       "Net Amount Column"
+      ],
+      "link": {
+       "doc_id": 7922,
+       "preview": "http://localhost:8765/view/7922",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7922&idx=8"
+      }
+     },
+     {
+      "name": "Payout Waterfall",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Step",
+       "Payout Component",
+       "Billing Entity",
+       "Marketplace Provider",
+       "Program Name",
+       "Currency",
+       "Amount USD",
+       "Formula / Link"
+      ],
+      "link": {
+       "doc_id": 7922,
+       "preview": "http://localhost:8765/view/7922",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7922&idx=9"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 22,
+      "columns": 7,
+      "headers": [
+       "Reconciliation Line ID",
+       "Metric",
+       "Expected Value",
+       "Calculated Value",
+       "Variance",
+       "Source Sheet",
+       "Supporting Sheet"
+      ],
+      "link": {
+       "doc_id": 7922,
+       "preview": "http://localhost:8765/view/7922",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7922&idx=10"
+      }
+     },
+     {
+      "name": "Tie-Out Checks",
+      "rows": 25,
+      "columns": 6,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Source Sheet / Range",
+       "Expected Value",
+       "Calculated Value",
+       "Check Result"
+      ],
+      "link": {
+       "doc_id": 7922,
+       "preview": "http://localhost:8765/view/7922",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7922&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 7961,
+    "file_name": "retention-payroll-tax-and-treasury-settlement-register-first-tranche-t.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 14,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source or Formula"
+      ],
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=0"
+      }
+     },
+     {
+      "name": "Entity_Roles",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Legal Entity",
+       "Short Name",
+       "Jurisdiction",
+       "Role in Register",
+       "Payroll Settlement Function",
+       "Primary Settlement Currency",
+       "Funding Relationship"
+      ],
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=1"
+      }
+     },
+     {
+      "name": "Batch_Master",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Payment Batch ID",
+       "Payment Date",
+       "Payroll Provider File Date",
+       "Batch Description",
+       "Top-Engineer Ledger Gross USD",
+       "GTM/Executive Ledger Gross USD",
+       "Gross Retention Wages Processed USD",
+       "Employee Withholding USD"
+      ],
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=2"
+      }
+     },
+     {
+      "name": "Settlement_Register",
+      "rows": 16,
+      "columns": 23,
+      "headers": [
+       "Payment Batch ID",
+       "Payment Date",
+       "Legal Employer",
+       "Funding Source Entity",
+       "Participant Group Code",
+       "Source Ledger ID",
+       "Payroll Provider File Date",
+       "Funding Date"
+      ],
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=3"
+      }
+     },
+     {
+      "name": "Source_Ledger_TieOut",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Payment Batch ID",
+       "Payment Date",
+       "Top-Engineer Ledger ID",
+       "Top-Engineer Ledger Gross USD",
+       "GTM/Executive Ledger ID",
+       "GTM/Executive Ledger Gross USD",
+       "Combined Source Ledger Gross USD",
+       "Settlement Register Gross USD"
+      ],
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=4"
+      }
+     },
+     {
+      "name": "Participant_Group_TieOut",
+      "rows": 19,
+      "columns": 9,
+      "headers": [
+       "Payment Batch ID",
+       "Payment Date",
+       "Source Ledger ID",
+       "Source Ledger Subject",
+       "Legal Employer",
+       "Participant Group Code",
+       "Source Ledger Gross USD",
+       "Settlement Register Gross USD"
+      ],
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=5"
+      }
+     },
+     {
+      "name": "Payroll_Tax_Remittance",
+      "rows": 12,
+      "columns": 9,
+      "headers": [
+       "Payment Batch ID",
+       "Payment Date",
+       "Legal Employer",
+       "Employee Withholding Remitted USD",
+       "Employer Payroll Tax Remitted or Accrued USD",
+       "Employer Payroll Tax Status",
+       "Combined Tax Cash or Accrual USD",
+       "Remittance or Accrual Date"
+      ],
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=6"
+      }
+     },
+     {
+      "name": "Treasury_Cash_Summary",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Payment Batch ID",
+       "Payment Date",
+       "Funding Date Range",
+       "Gross Wage Base Funding USD",
+       "Employee Withholding Component USD",
+       "Net Participant Cash Component USD",
+       "Employer Payroll Tax Component USD",
+       "Total Treasury Settlement Funding USD"
+      ],
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=7"
+      }
+     },
+     {
+      "name": "Reconciliation_Checks",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Check ID",
+       "Description",
+       "Formula",
+       "Expected Amount or Result",
+       "Calculated Amount or Result",
+       "Difference"
+      ],
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=8"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 22,
+      "columns": 3,
+      "headers": [
+       "Item",
+       "Definition",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 15
+    },
+    "formulas": [
+     {
+      "sheet": "Cover_Control",
+      "sheet_index": 0,
+      "cell": "C10",
+      "formula": "=SUM(Settlement_Register[Gross Wage Base USD])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover_Control",
+      "sheet_index": 0,
+      "cell": "C11",
+      "formula": "=SUM(Settlement_Register[Employer Payroll Tax USD])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover_Control",
+      "sheet_index": 0,
+      "cell": "C12",
+      "formula": "=SUM(Settlement_Register[Employee Withholding USD])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover_Control",
+      "sheet_index": 0,
+      "cell": "C13",
+      "formula": "=SUM(Settlement_Register[Net Pay Funding USD])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover_Control",
+      "sheet_index": 0,
+      "cell": "C14",
+      "formula": "=SUM(Settlement_Register[Gross Wage Base USD])+SUM(Settlement_Register[Employer Payroll Tax USD])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=0"
+      }
+     },
+     {
+      "sheet": "Reconciliation_Checks",
+      "sheet_index": 8,
+      "cell": "C2",
+      "formula": "=SUMIFS(Settlement_Register[Gross Wage Base USD], Settlement_Register[Payment Batch ID], 'RET-CASH-2022-11')",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7961,
+       "preview": "http://localhost:8765/view/7961",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7961&idx=8"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7922,
+   "file_name": "atlascloud-marketplace-settlement-and-govcloud-billing-support-fy2022-.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt/atlascloud-marketplace-settlement-and-govcloud-billing-support-fy2022-.xlsx",
+   "preview": "http://localhost:8765/view/7922"
+  },
+  {
+   "doc_id": 7961,
+   "file_name": "retention-payroll-tax-and-treasury-settlement-register-first-tranche-t.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt/retention-payroll-tax-and-treasury-settlement-register-first-tranche-t.xlsx",
+   "preview": "http://localhost:8765/view/7961"
+  }
+ ],
+ "search_text": "settlement enterprise-software-diversification 3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt 2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt” share the phrase “settlement”. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 15 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example atlascloud-marketplace-settlement-and-govcloud-billing-suppo stands out for govcloud, atlascloud, billing, activity. workbook control field text value date number title account effective Novavault Systems, Inc."
+}

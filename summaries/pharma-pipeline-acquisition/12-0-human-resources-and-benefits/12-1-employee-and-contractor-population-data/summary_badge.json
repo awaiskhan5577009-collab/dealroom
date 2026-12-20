@@ -1,0 +1,755 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/12-0-human-resources-and-benefits-12-1-employee-and-contractor-population-data/badge",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data",
+ "cluster_phrase": "badge",
+ "cluster_slug": "badge",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data” share the phrase “badge”. Sheets they share: Pay Period Calendar, Data Dictionary, Cover. 2 workbooks with 32 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example bothell-manufacturing-badge-and-shift-time-extract-h1-2023.x stands out for manufacturing, bothell, quality, shift.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "document",
+   "title",
+   "time",
+   "extract",
+   "access",
+   "timekeeping"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Pay Period Calendar",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Dictionary",
+    "workbooks": 2
+   },
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Work Location",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Pay Period",
+    "workbooks": 2
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Applies To Sheet(s)",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 30293,
+   "largest": 45316
+  },
+  "per_document": [
+   {
+    "doc_id": 23578,
+    "file_name": "bothell-manufacturing-badge-and-shift-time-extract-h1-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "manufacturing",
+     "bothell",
+     "quality",
+     "shift",
+     "parkway",
+     "north",
+     "creek",
+     "warehouse"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics, Inc."
+     ],
+     "sheets": [
+      "Shift Code Key",
+      "Access Zone Key",
+      "Employee Population",
+      "Badge Shift Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 23637,
+    "file_name": "uk-and-eu-affiliate-badge-access-and-workspace-attendance-export-jan-j.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "workspace",
+     "local",
+     "gmbh",
+     "international",
+     "payroll",
+     "attendance",
+     "office",
+     "remote"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics UK Ltd.",
+      "Kestrel Biotherapeutics International GmbH",
+      "Kestrel Biotherapeutics Germany GmbH"
+     ],
+     "sheets": [
+      "Record Owners and Scope",
+      "Location Employee Mapping",
+      "Site Control Totals",
+      "London"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 32,
+  "formula_status": {
+   "computed": 25,
+   "unsupported": 7
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 23578,
+    "file_name": "bothell-manufacturing-badge-and-shift-time-extract-h1-2023.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 23578,
+       "preview": "http://localhost:8765/view/23578",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23578&idx=0"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 29,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies To Sheet(s)",
+       "Allowed Values / Format",
+       "Definition / Notes"
+      ],
+      "link": {
+       "doc_id": 23578,
+       "preview": "http://localhost:8765/view/23578",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23578&idx=1"
+      }
+     },
+     {
+      "name": "Pay Period Calendar",
+      "rows": 14,
+      "columns": 5,
+      "headers": [
+       "Pay Period",
+       "Pay Period Start Date",
+       "Pay Period End Date",
+       "Calendar Days in Pay Period",
+       "Covered Period Label"
+      ],
+      "link": {
+       "doc_id": 23578,
+       "preview": "http://localhost:8765/view/23578",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23578&idx=2"
+      }
+     },
+     {
+      "name": "Shift Code Key",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Shift Code",
+       "Shift Pattern",
+       "Scheduled Start Time (time)",
+       "Scheduled End Time (time)",
+       "Scheduled Shift Hours",
+       "Department Group Usage",
+       "Normal Access Zone(s)"
+      ],
+      "link": {
+       "doc_id": 23578,
+       "preview": "http://localhost:8765/view/23578",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23578&idx=3"
+      }
+     },
+     {
+      "name": "Access Zone Key",
+      "rows": 10,
+      "columns": 6,
+      "headers": [
+       "Access Zone",
+       "Access Zone Description",
+       "Campus / Area",
+       "Facility Address",
+       "Facility Owner",
+       "Primary Department Group(s)"
+      ],
+      "link": {
+       "doc_id": 23578,
+       "preview": "http://localhost:8765/view/23578",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23578&idx=4"
+      }
+     },
+     {
+      "name": "Employee Population",
+      "rows": 42,
+      "columns": 15,
+      "headers": [
+       "Anonymized Employee ID",
+       "Employing Entity",
+       "Facility Owner",
+       "Work Location",
+       "Facility Address",
+       "Active Status",
+       "Census Effective Date",
+       "Department Group"
+      ],
+      "link": {
+       "doc_id": 23578,
+       "preview": "http://localhost:8765/view/23578",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23578&idx=5"
+      }
+     },
+     {
+      "name": "Badge Shift Detail",
+      "rows": 26,
+      "columns": 22,
+      "headers": [
+       "Extract Record ID",
+       "Anonymized Employee ID",
+       "Employer",
+       "Facility Owner",
+       "Work Location",
+       "Department Group",
+       "Department",
+       "Job Code"
+      ],
+      "link": {
+       "doc_id": 23578,
+       "preview": "http://localhost:8765/view/23578",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23578&idx=6"
+      }
+     },
+     {
+      "name": "Group Rollup",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Department Group",
+       "Employee Census Count",
+       "Shift Detail Row Count",
+       "Scheduled Shift Hours",
+       "Recorded Shift Hours",
+       "Recorded Minus Scheduled Hours",
+       "Approved Shift Rows",
+       "Pending Supervisor Approval Rows"
+      ],
+      "link": {
+       "doc_id": 23578,
+       "preview": "http://localhost:8765/view/23578",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23578&idx=7"
+      }
+     },
+     {
+      "name": "Manufacturing Operations Summar",
+      "rows": 15,
+      "columns": 12,
+      "headers": [
+       "Pay Period",
+       "Pay Period Start Date",
+       "Pay Period End Date",
+       "Employee Count",
+       "Shift Detail Row Count",
+       "Scheduled Shift Hours",
+       "Recorded Shift Hours",
+       "Recorded Minus Scheduled Hours"
+      ],
+      "link": {
+       "doc_id": 23578,
+       "preview": "http://localhost:8765/view/23578",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23578&idx=8"
+      }
+     },
+     {
+      "name": "Quality Control Summary",
+      "rows": 15,
+      "columns": 12,
+      "headers": [
+       "Pay Period",
+       "Pay Period Start Date",
+       "Pay Period End Date",
+       "Employee Count",
+       "Shift Detail Row Count",
+       "Scheduled Shift Hours",
+       "Recorded Shift Hours",
+       "Recorded Minus Scheduled Hours"
+      ],
+      "link": {
+       "doc_id": 23578,
+       "preview": "http://localhost:8765/view/23578",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23578&idx=9"
+      }
+     },
+     {
+      "name": "Quality Assurance Summary",
+      "rows": 15,
+      "columns": 12,
+      "headers": [
+       "Pay Period",
+       "Pay Period Start Date",
+       "Pay Period End Date",
+       "Employee Count",
+       "Shift Detail Row Count",
+       "Scheduled Shift Hours",
+       "Recorded Shift Hours",
+       "Recorded Minus Scheduled Hours"
+      ],
+      "link": {
+       "doc_id": 23578,
+       "preview": "http://localhost:8765/view/23578",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23578&idx=10"
+      }
+     },
+     {
+      "name": "Facilities Summary",
+      "rows": 15,
+      "columns": 12,
+      "headers": [
+       "Pay Period",
+       "Pay Period Start Date",
+       "Pay Period End Date",
+       "Employee Count",
+       "Shift Detail Row Count",
+       "Scheduled Shift Hours",
+       "Recorded Shift Hours",
+       "Recorded Minus Scheduled Hours"
+      ],
+      "link": {
+       "doc_id": 23578,
+       "preview": "http://localhost:8765/view/23578",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23578&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 23637,
+    "file_name": "uk-and-eu-affiliate-badge-access-and-workspace-attendance-export-jan-j.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 14,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=0"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 18,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies To Sheet(s)",
+       "Description / Allowed Values"
+      ],
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=1"
+      }
+     },
+     {
+      "name": "Record Owners and Scope",
+      "rows": 3,
+      "columns": 9,
+      "headers": [
+       "Record Group",
+       "Countries",
+       "Record Owner",
+       "Record Owner Role",
+       "Employing Legal Entity / Entities",
+       "Locations / Workspaces",
+       "Covered Period Start",
+       "Covered Period End"
+      ],
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=2"
+      }
+     },
+     {
+      "name": "Pay Period Calendar",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Pay Period",
+       "Period Start Date",
+       "Period End Date",
+       "Covered Period Flag",
+       "UK/EU Payroll Cycle",
+       "Monday-Friday Workdays",
+       "Detail Row Usage"
+      ],
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=3"
+      }
+     },
+     {
+      "name": "Location Employee Mapping",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Country",
+       "Country Code",
+       "Sheet Name",
+       "Work Location",
+       "Site / Workspace Address",
+       "Employing Legal Entity",
+       "Record Owner",
+       "Mapped Employee Count"
+      ],
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=4"
+      }
+     },
+     {
+      "name": "Site Control Totals",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Sheet Name",
+       "Country",
+       "Mapped Employee Count",
+       "Distinct Employee ID Formula (formula text)",
+       "Detail Row Count Formula (formula text)",
+       "Expected Detail Rows",
+       "Total Recorded Hours Formula (formula text)",
+       "Approved Row Count Formula (formula text)"
+      ],
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=5"
+      }
+     },
+     {
+      "name": "London",
+      "rows": 8,
+      "columns": 18,
+      "headers": [
+       "Employee ID",
+       "Record Owner",
+       "Employing Legal Entity",
+       "Country",
+       "Country Code",
+       "Work Location",
+       "Site / Workspace Address",
+       "Access Source (enum)"
+      ],
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=6"
+      }
+     },
+     {
+      "name": "Munich",
+      "rows": 8,
+      "columns": 18,
+      "headers": [
+       "Employee ID",
+       "Record Owner",
+       "Employing Legal Entity",
+       "Country",
+       "Country Code",
+       "Work Location",
+       "Site / Workspace Address",
+       "Access Source (enum)"
+      ],
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=7"
+      }
+     },
+     {
+      "name": "France Workspace",
+      "rows": 8,
+      "columns": 18,
+      "headers": [
+       "Employee ID",
+       "Record Owner",
+       "Employing Legal Entity",
+       "Country",
+       "Country Code",
+       "Work Location",
+       "Site / Workspace Address",
+       "Access Source (enum)"
+      ],
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=8"
+      }
+     },
+     {
+      "name": "Milan",
+      "rows": 8,
+      "columns": 18,
+      "headers": [
+       "Employee ID",
+       "Record Owner",
+       "Employing Legal Entity",
+       "Country",
+       "Country Code",
+       "Work Location",
+       "Site / Workspace Address",
+       "Access Source (enum)"
+      ],
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=9"
+      }
+     },
+     {
+      "name": "Madrid Workspace",
+      "rows": 8,
+      "columns": 18,
+      "headers": [
+       "Employee ID",
+       "Record Owner",
+       "Employing Legal Entity",
+       "Country",
+       "Country Code",
+       "Work Location",
+       "Site / Workspace Address",
+       "Access Source (enum)"
+      ],
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=10"
+      }
+     },
+     {
+      "name": "Amsterdam Workspace",
+      "rows": 8,
+      "columns": 18,
+      "headers": [
+       "Employee ID",
+       "Record Owner",
+       "Employing Legal Entity",
+       "Country",
+       "Country Code",
+       "Work Location",
+       "Site / Workspace Address",
+       "Access Source (enum)"
+      ],
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 25,
+     "unsupported": 7
+    },
+    "formulas": [
+     {
+      "sheet": "Site Control Totals",
+      "sheet_index": 5,
+      "cell": "D2",
+      "formula": "=ROWS(UNIQUE(London!A:A))-1",
+      "status": "unsupported",
+      "result": "function ROWS",
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=5"
+      }
+     },
+     {
+      "sheet": "Site Control Totals",
+      "sheet_index": 5,
+      "cell": "E2",
+      "formula": "=COUNTA(London!A:A)-1",
+      "status": "computed",
+      "result": "7",
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=5"
+      }
+     },
+     {
+      "sheet": "Site Control Totals",
+      "sheet_index": 5,
+      "cell": "G2",
+      "formula": "=SUM(London!K:K)",
+      "status": "computed",
+      "result": "53",
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=5"
+      }
+     },
+     {
+      "sheet": "Site Control Totals",
+      "sheet_index": 5,
+      "cell": "H2",
+      "formula": "=COUNTIF(London!O:O,\"Approved\")",
+      "status": "computed",
+      "result": "4",
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=5"
+      }
+     },
+     {
+      "sheet": "Site Control Totals",
+      "sheet_index": 5,
+      "cell": "D3",
+      "formula": "=ROWS(UNIQUE(Munich!A:A))-1",
+      "status": "unsupported",
+      "result": "function ROWS",
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=5"
+      }
+     },
+     {
+      "sheet": "Site Control Totals",
+      "sheet_index": 5,
+      "cell": "E3",
+      "formula": "=COUNTA(Munich!A:A)-1",
+      "status": "computed",
+      "result": "7",
+      "link": {
+       "doc_id": 23637,
+       "preview": "http://localhost:8765/view/23637",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23637&idx=5"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 23578,
+   "file_name": "bothell-manufacturing-badge-and-shift-time-extract-h1-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data/bothell-manufacturing-badge-and-shift-time-extract-h1-2023.xlsx",
+   "preview": "http://localhost:8765/view/23578"
+  },
+  {
+   "doc_id": 23637,
+   "file_name": "uk-and-eu-affiliate-badge-access-and-workspace-attendance-export-jan-j.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data/uk-and-eu-affiliate-badge-access-and-workspace-attendance-export-jan-j.xlsx",
+   "preview": "http://localhost:8765/view/23637"
+  }
+ ],
+ "search_text": "badge pharma-pipeline-acquisition 12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data 2 documents (2 xlsx) in “12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data” share the phrase “badge”. Sheets they share: Pay Period Calendar, Data Dictionary, Cover. 2 workbooks with 32 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example bothell-manufacturing-badge-and-shift-time-extract-h1-2023.x stands out for manufacturing, bothell, quality, shift. cover field text value document title time extract access timekeeping"
+}

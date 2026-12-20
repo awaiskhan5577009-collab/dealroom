@@ -1,0 +1,271 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/2-0-corporate-organization-and-governance-2-4-founder-family-holder-records/family",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "2.0 Corporate Organization and Governance/2.4 Founder-Family Holder Records",
+ "cluster_phrase": "family",
+ "cluster_slug": "family",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "eml": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 eml) in “2.0 Corporate Organization and Governance/2.4 Founder-Family Holder Records” share the phrase “family”. Companies named in many of them: Kestrel Petroleum Corporation, Kestrel Family Holdings LLC. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example kestrel-family-holdings-llc-member-unit-register-class-a-and stands out for class, units, member, unit.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "kestrel",
+   "holdings",
+   "subject",
+   "holder",
+   "legal",
+   "petroleum",
+   "corporation",
+   "address",
+   "broadway",
+   "suite"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Family Holdings LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 1799,
+   "largest": 9122
+  },
+  "per_document": [
+   {
+    "doc_id": 21253,
+    "file_name": "kestrel-family-holdings-llc-member-unit-register-class-a-and-class-b-u.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "class",
+     "units",
+     "member",
+     "unit",
+     "register",
+     "text",
+     "outstanding",
+     "notes"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Notes",
+      "Member Unit Register",
+      "Unit Class Summary",
+      "Class Ledger Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 21260,
+    "file_name": "kfh-family-trust-tax-certification-transmittal-continental-account-fil.eml",
+    "date": null,
+    "distinct_terms": [
+     "account",
+     "materials",
+     "accounts",
+     "profile",
+     "certification",
+     "attached",
+     "transfer",
+     "please"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. D.M. Kestrel 2014 Descendants Trust",
+      "2. Kestrel Family 2019 GST Trust",
+      "New York, NY 10019"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 21253,
+    "file_name": "kestrel-family-holdings-llc-member-unit-register-class-a-and-class-b-u.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Cover & Notes",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Placement / Note"
+      ],
+      "link": {
+       "doc_id": 21253,
+       "preview": "http://localhost:8765/view/21253",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21253&idx=0"
+      }
+     },
+     {
+      "name": "Member Unit Register",
+      "rows": 8,
+      "columns": 13,
+      "headers": [
+       "Row Type",
+       "As-of Date",
+       "Member / Holder Name",
+       "Holder Type",
+       "KFH Capacity / Role",
+       "Class A Units Held",
+       "Class B Units Held",
+       "Total Units Held"
+      ],
+      "link": {
+       "doc_id": 21253,
+       "preview": "http://localhost:8765/view/21253",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21253&idx=1"
+      }
+     },
+     {
+      "name": "Unit Class Summary",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "As-of Date",
+       "Unit Class",
+       "Units Outstanding",
+       "Calculated From Register",
+       "Variance",
+       "Share of All Units",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 21253,
+       "preview": "http://localhost:8765/view/21253",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21253&idx=2"
+      }
+     },
+     {
+      "name": "Class Ledger Detail",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "As-of Date",
+       "Holder Name",
+       "Unit Class",
+       "Units Held",
+       "Class Units Outstanding",
+       "Class Ownership %",
+       "KFH Capacity / Role",
+       "Manager Flag"
+      ],
+      "link": {
+       "doc_id": 21253,
+       "preview": "http://localhost:8765/view/21253",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21253&idx=3"
+      }
+     },
+     {
+      "name": "Diligence Notes",
+      "rows": 9,
+      "columns": 3,
+      "headers": [
+       "Context Item",
+       "Entry",
+       "Related Sheet / Cell Reference"
+      ],
+      "link": {
+       "doc_id": 21253,
+       "preview": "http://localhost:8765/view/21253",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21253&idx=4"
+      }
+     },
+     {
+      "name": "Control Footings",
+      "rows": 18,
+      "columns": 6,
+      "headers": [
+       "Footing Item",
+       "Stated Amount / Text",
+       "Calculated Amount / Text",
+       "Variance / Formula Result",
+       "As-of Date",
+       "Source Sheets"
+      ],
+      "link": {
+       "doc_id": 21253,
+       "preview": "http://localhost:8765/view/21253",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21253&idx=5"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 21253,
+   "file_name": "kestrel-family-holdings-llc-member-unit-register-class-a-and-class-b-u.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/2.0 Corporate Organization and Governance/2.4 Founder-Family Holder Records/kestrel-family-holdings-llc-member-unit-register-class-a-and-class-b-u.xlsx",
+   "preview": "http://localhost:8765/view/21253"
+  },
+  {
+   "doc_id": 21260,
+   "file_name": "kfh-family-trust-tax-certification-transmittal-continental-account-fil.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/2.0 Corporate Organization and Governance/2.4 Founder-Family Holder Records/kfh-family-trust-tax-certification-transmittal-continental-account-fil.eml",
+   "preview": "http://localhost:8765/view/21260"
+  }
+ ],
+ "search_text": "family oil-gas-horizontal-merger 2.0 Corporate Organization and Governance/2.4 Founder-Family Holder Records 2 documents (1 xlsx, 1 eml) in “2.0 Corporate Organization and Governance/2.4 Founder-Family Holder Records” share the phrase “family”. Companies named in many of them: Kestrel Petroleum Corporation, Kestrel Family Holdings LLC. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example kestrel-family-holdings-llc-member-unit-register-class-a-and stands out for class, units, member, unit. kestrel holdings subject holder legal petroleum corporation address broadway suite Kestrel Petroleum Corporation Kestrel Family Holdings LLC"
+}

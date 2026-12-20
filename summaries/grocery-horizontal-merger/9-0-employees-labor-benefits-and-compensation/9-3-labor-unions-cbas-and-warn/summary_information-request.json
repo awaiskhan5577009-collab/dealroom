@@ -1,0 +1,432 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/9-0-employees-labor-benefits-and-compensation-9-3-labor-unions-cbas-and-warn/information-request",
+ "deal": "grocery-horizontal-merger",
+ "folder": "9.0 Employees Labor Benefits and Compensation/9.3 Labor Unions CBAs and WARN",
+ "cluster_phrase": "information request",
+ "cluster_slug": "information-request",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "eml": 2,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "3 documents (2 eml, 1 xlsx) in “9.0 Employees Labor Benefits and Compensation/9.3 Labor Unions CBAs and WARN” share the phrase “information request”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. They contain 2 dollar amounts, from $2.9B to $2.9B, and 0 percentages. 1 workbooks with 11 formulas (2 agree with the number beside them, 0 differ). They differ in their subject matter: for example iam-district-160-information-request-fleet-maintenance-and-a stands out for maintenance, fleet, district, automation.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "references",
+   "cottonwood",
+   "labor",
+   "relations",
+   "response",
+   "review",
+   "covered",
+   "locations",
+   "format"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 4064,
+   "largest": 48707
+  },
+  "per_document": [
+   {
+    "doc_id": 16438,
+    "file_name": "iam-district-160-information-request-fleet-maintenance-and-automation-.eml",
+    "date": null,
+    "distinct_terms": [
+     "maintenance",
+     "fleet",
+     "district",
+     "automation",
+     "equipment",
+     "work",
+     "projected",
+     "current"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Date: Tue, 25 Jun 2024 09:18:00 -0700",
+      "1. Covered fleet-maintenance locations and classifications",
+      "2. Outsourcing, vendor transition, automation tooling, and platform consolidation",
+      "3. Current and projected equipment rosters"
+     ],
+     "numbers": [],
+     "companies": [
+      "If Cottonwood Retail Operations, LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 16452,
+    "file_name": "merrimack-divestiture-union-information-request-and-effects-bargaining.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "pension",
+     "population",
+     "store",
+     "text",
+     "total",
+     "ufcw",
+     "fund",
+     "control"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Divestiture Summary",
+      "Location Populations",
+      "Union Requests",
+      "Effects Bargaining Calendar"
+     ]
+    }
+   },
+   {
+    "doc_id": 16531,
+    "file_name": "ufcw-international-information-request-national-cba-and-divestiture-co.eml",
+    "date": null,
+    "distinct_terms": [
+     "ufcw",
+     "divestiture",
+     "national",
+     "package",
+     "merrimack",
+     "register",
+     "intl",
+     "bargaining"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Date: Tue, 12 Mar 2024 14:47:00 -0600"
+     ],
+     "numbers": [
+      "$2.9 billion",
+      "$2.9 billion"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 2,
+   "quantity": 2
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$2.9 billion",
+    "context": "This correspondence references the Merrimack divestiture package as covering 579 stores, 8 distribution centers, and 2 regional offices, and references approximately $2.9 billion of divestiture consideration. UFCW Intern",
+    "link": {
+     "doc_id": 16531,
+     "preview": "http://localhost:8765/view/16531?q=%222.9+billion%22",
+     "line": 15
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.9 billion",
+    "context": "We understand the request to cover the current national register of Cottonwood CBAs, including local union, covered banner, location, and expiration date; identification of UFCW-represented stores, distribution centers, ",
+    "link": {
+     "doc_id": 16531,
+     "preview": "http://localhost:8765/view/16531?q=%222.9+billion%22",
+     "line": 32
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$2.9B",
+   "$2.9B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 11,
+  "formula_status": {
+   "ok": 2,
+   "text": 8,
+   "unsupported": 1
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 16452,
+    "file_name": "merrimack-divestiture-union-information-request-and-effects-bargaining.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Divestiture Summary",
+      "rows": 41,
+      "columns": 5,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Category",
+       "Responsible Owner / Source",
+       "Formula / Cross-Reference"
+      ],
+      "link": {
+       "doc_id": 16452,
+       "preview": "http://localhost:8765/view/16452",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16452&idx=0"
+      }
+     },
+     {
+      "name": "Location Populations",
+      "rows": 39,
+      "columns": 15,
+      "headers": [
+       "Population Row ID",
+       "Row Type",
+       "Asset Category",
+       "Location / Workstream",
+       "Address / Region",
+       "State(s)",
+       "Asset Unit Count",
+       "Business Employee Population"
+      ],
+      "link": {
+       "doc_id": 16452,
+       "preview": "http://localhost:8765/view/16452",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16452&idx=1"
+      }
+     },
+     {
+      "name": "Union Requests",
+      "rows": 6,
+      "columns": 18,
+      "headers": [
+       "Tracker Row ID",
+       "Tracker As-Of Date",
+       "Requesting Party",
+       "Party Type",
+       "Covered Locations / Scope",
+       "Request Type",
+       "Request Subject",
+       "Seller Parent"
+      ],
+      "link": {
+       "doc_id": 16452,
+       "preview": "http://localhost:8765/view/16452",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16452&idx=2"
+      }
+     },
+     {
+      "name": "Effects Bargaining Calendar",
+      "rows": 13,
+      "columns": 13,
+      "headers": [
+       "Calendar ID",
+       "Related Tracker Row ID",
+       "Calendar Item Type",
+       "Union / Fund",
+       "Covered Location / Workstream",
+       "Calendar Date or Timing",
+       "Agenda / Topic",
+       "Cottonwood Legal Owner"
+      ],
+      "link": {
+       "doc_id": 16452,
+       "preview": "http://localhost:8765/view/16452",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16452&idx=3"
+      }
+     },
+     {
+      "name": "Data Productions",
+      "rows": 24,
+      "columns": 14,
+      "headers": [
+       "Data Production ID",
+       "Related Tracker Row ID",
+       "Requesting Party",
+       "Production Category",
+       "Production Description",
+       "Location / Population Scope",
+       "Source Workbook / Schedule",
+       "Source Sheet / Control"
+      ],
+      "link": {
+       "doc_id": 16452,
+       "preview": "http://localhost:8765/view/16452",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16452&idx=4"
+      }
+     },
+     {
+      "name": "Pension-Fund Items",
+      "rows": 11,
+      "columns": 17,
+      "headers": [
+       "Pension-Fund Item ID",
+       "Related Tracker Row ID",
+       "Fund",
+       "Item Type",
+       "Request Subject",
+       "Contribution-Base Segment",
+       "Seller Parent",
+       "Operating Employer"
+      ],
+      "link": {
+       "doc_id": 16452,
+       "preview": "http://localhost:8765/view/16452",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16452&idx=5"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 2,
+     "text": 8,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Divestiture Summary",
+      "sheet_index": 0,
+      "cell": "E24",
+      "formula": "=470+520+380",
+      "status": "ok",
+      "result": "1370",
+      "link": {
+       "doc_id": 16452,
+       "preview": "http://localhost:8765/view/16452",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16452&idx=0"
+      }
+     },
+     {
+      "sheet": "Divestiture Summary",
+      "sheet_index": 0,
+      "cell": "E27",
+      "formula": "=470+520+380+6240+41870",
+      "status": "ok",
+      "result": "49480 (49,480)",
+      "link": {
+       "doc_id": 16452,
+       "preview": "http://localhost:8765/view/16452",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16452&idx=0"
+      }
+     },
+     {
+      "sheet": "Divestiture Summary",
+      "sheet_index": 0,
+      "cell": "E28",
+      "formula": "=579 stores+8 distribution centers+3 office workstreams",
+      "status": "unsupported",
+      "result": "unexpected text after the formula",
+      "link": {
+       "doc_id": 16452,
+       "preview": "http://localhost:8765/view/16452",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16452&idx=0"
+      }
+     },
+     {
+      "sheet": "Divestiture Summary",
+      "sheet_index": 0,
+      "cell": "E34",
+      "formula": "=COUNTA(Union Requests[Tracker Row ID])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 16452,
+       "preview": "http://localhost:8765/view/16452",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16452&idx=0"
+      }
+     },
+     {
+      "sheet": "Divestiture Summary",
+      "sheet_index": 0,
+      "cell": "E35",
+      "formula": "=COUNTA(Effects Bargaining Calendar[Calendar ID])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 16452,
+       "preview": "http://localhost:8765/view/16452",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16452&idx=0"
+      }
+     },
+     {
+      "sheet": "Divestiture Summary",
+      "sheet_index": 0,
+      "cell": "E36",
+      "formula": "=COUNTA(Data Productions[Data Production ID])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 16452,
+       "preview": "http://localhost:8765/view/16452",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16452&idx=0"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 16438,
+   "file_name": "iam-district-160-information-request-fleet-maintenance-and-automation-.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/9.0 Employees Labor Benefits and Compensation/9.3 Labor Unions CBAs and WARN/iam-district-160-information-request-fleet-maintenance-and-automation-.eml",
+   "preview": "http://localhost:8765/view/16438"
+  },
+  {
+   "doc_id": 16452,
+   "file_name": "merrimack-divestiture-union-information-request-and-effects-bargaining.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/9.0 Employees Labor Benefits and Compensation/9.3 Labor Unions CBAs and WARN/merrimack-divestiture-union-information-request-and-effects-bargaining.xlsx",
+   "preview": "http://localhost:8765/view/16452"
+  },
+  {
+   "doc_id": 16531,
+   "file_name": "ufcw-international-information-request-national-cba-and-divestiture-co.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/9.0 Employees Labor Benefits and Compensation/9.3 Labor Unions CBAs and WARN/ufcw-international-information-request-national-cba-and-divestiture-co.eml",
+   "preview": "http://localhost:8765/view/16531"
+  }
+ ],
+ "search_text": "information request grocery-horizontal-merger 9.0 Employees Labor Benefits and Compensation/9.3 Labor Unions CBAs and WARN 3 documents (2 eml, 1 xlsx) in “9.0 Employees Labor Benefits and Compensation/9.3 Labor Unions CBAs and WARN” share the phrase “information request”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. They contain 2 dollar amounts, from $2.9B to $2.9B, and 0 percentages. 1 workbooks with 11 formulas (2 agree with the number beside them, 0 differ). They differ in their subject matter: for example iam-district-160-information-request-fleet-maintenance-and-a stands out for maintenance, fleet, district, automation. subject references cottonwood labor relations response review covered locations format Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

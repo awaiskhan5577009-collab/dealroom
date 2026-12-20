@@ -1,0 +1,724 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/2-0-corporate-organization-and-governance-2-2-board-committees-and-approval-reco/special-cash-dividend",
+ "deal": "grocery-horizontal-merger",
+ "folder": "2.0 Corporate Organization and Governance/2.2 Board Committees and Approval Record",
+ "cluster_phrase": "special cash dividend",
+ "cluster_slug": "special-cash-dividend",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 docx) in “2.0 Corporate Organization and Governance/2.2 Board Committees and Approval Record” share the phrase “special cash dividend”. Companies named in many of them: Cottonwood Companies, Inc. They contain 35 dollar amounts, from $12 to $6.8B, and 3 percentages. 6 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example cottonwood-special-cash-dividend-per-share-calculation-sched stands out for text, setup, rate, formula.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "date",
+   "number",
+   "document",
+   "title",
+   "cottonwood",
+   "share",
+   "calculation",
+   "january",
+   "disbursement",
+   "treasury"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 28052,
+   "largest": 56709
+  },
+  "per_document": [
+   {
+    "doc_id": 14502,
+    "file_name": "cottonwood-special-cash-dividend-per-share-calculation-schedule-januar.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "text",
+     "setup",
+     "rate",
+     "formula",
+     "currency",
+     "trust",
+     "computershare",
+     "cover"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Ironhold Grocery Holdings, LP"
+     ],
+     "sheets": [
+      "00 Cover",
+      "01 Authorized Amount",
+      "02 Share Denominator",
+      "03 Per-Share Formula"
+     ]
+    }
+   },
+   {
+    "doc_id": 14512,
+    "file_name": "january-2023-special-cash-dividend-board-consent-and-resolutions.docx",
+    "date": "2023",
+    "distinct_terms": [
+     "merger",
+     "resolutions",
+     "resolved",
+     "signature",
+     "director",
+     "further",
+     "officers",
+     "consent"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "JANUARY 2023 SPECIAL CASH DIVIDEND BOARD CONSENT AND RESOLUTIONS",
+      "COTTONWOOD COMPANIES, INC.",
+      "Section 5.14 — Special Cash Dividend",
+      "WRITTEN CONSENT OF THE BOARD OF DIRECTORS OF COTTONWOOD COMPANIES, INC."
+     ],
+     "numbers": [
+      "$6,850,000,000",
+      "$11.73",
+      "$34.10",
+      "$34.10"
+     ],
+     "companies": [
+      "Meritline Grocers, Inc.",
+      "Monarch Merger Sub, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 35,
+   "quantity": 1,
+   "percent": 3
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$6,850,000,000",
+    "context": "Not to exceed $6,850,000,000",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%226850000000%22",
+     "line": 26
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,850,000,000",
+    "context": "WHEREAS, Section 5.14 — Special Cash Dividend of the Merger Agreement provides that: “The Company shall be permitted to declare and pay, prior to the Closing, a special cash dividend in an aggregate amount not to exceed ",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%226850000000%22",
+     "line": 59
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,850,000,000",
+    "context": "WHEREAS, management reviewed with the Board the proposed aggregate dividend authorization of not more than $6,850,000,000 and the related per-share dividend calculation using 584,000,000 issued and outstanding shares of ",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%226850000000%22",
+     "line": 66
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,850,000,000",
+    "context": "WHEREAS, the Board reviewed an authorized aggregate dividend amount not to exceed $6,850,000,000;",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%226850000000%22",
+     "line": 73
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,850,000,000",
+    "context": "WHEREAS, the Board recognizes that customary implementation mechanics may require ordinary-course reconciliation, record-holder validation, depository and nominee processing, rounding, payment-file confirmation, and aggr",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%226850000000%22",
+     "line": 76
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,850,000,000",
+    "context": "RESOLVED, that the Board hereby authorizes and approves a special cash dividend on Cottonwood common stock in an aggregate amount not to exceed $6,850,000,000.",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%226850000000%22",
+     "line": 91
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,850,000,000",
+    "context": "FURTHER RESOLVED, that the officers of Cottonwood are authorized to make customary ministerial adjustments for payment-agent processing, record-holder validation, rounding, depository mechanics, nominee and brokerage pro",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%226850000000%22",
+     "line": 99
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,850,000,000",
+    "context": "RESOLVED, that the Board confirms that the special cash dividend is authorized in reliance on Section 5.14 — Special Cash Dividend of the Agreement and Plan of Merger dated October 13, 2022, which permits Cottonwood to d",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%226850000000%22",
+     "line": 111
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,850,000,000",
+    "context": "FURTHER RESOLVED, that the transfer agent and payment agent shall be instructed to administer the special cash dividend so that the aggregate amount paid pursuant to the dividend does not exceed $6,850,000,000.",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%226850000000%22",
+     "line": 132
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,850,000,000",
+    "context": "FURTHER RESOLVED, that Cottonwood’s officers are authorized to announce the special cash dividend, including the record date of January 9, 2023, the payment date of January 20, 2023, the per-share dividend amount of $11.",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%226850000000%22",
+     "line": 142
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,850,000,000",
+    "context": "Cottonwood’s officers are authorized to coordinate all record-date, transfer-agent, payment-agent, treasury, tax, stock-exchange, public-company, depository, nominee, brokerage, and other customary implementation mechani",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%226850000000%22",
+     "line": 355
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,850,000,000",
+    "context": "$6,850,000,000",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%226850000000%22",
+     "line": 362
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "27.3%",
+    "occurrences": 1
+   },
+   {
+    "text": "68.2%",
+    "occurrences": 1
+   },
+   {
+    "text": "4.5%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$12",
+   "$6.8B"
+  ]
+ },
+ "tables": {
+  "count": 6,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 14512,
+    "file_name": "january-2023-special-cash-dividend-board-consent-and-resolutions.docx",
+    "table_index": 1,
+    "rows": 13,
+    "columns": 5,
+    "header": [
+     "No.",
+     "Approving Director",
+     "Board Role / Committee Reference",
+     "Ironhold Designee",
+     "Counterpart Signature Reference"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Lena Vaughn",
+      "Director; Chair, Special Committee",
+      "No",
+      "Counterpart Signature Page 1"
+     ],
+     [
+      "2",
+      "Harold Beckman",
+      "Director; Special Committee Member",
+      "No",
+      "Counterpart Signature Page 2"
+     ]
+    ],
+    "introduced_by": "The following register identifies the directors approving the Written Consent and Resolutions of the Board of Directors of Cottonwood Compan",
+    "summary": "13 rows x 5 columns: No., Approving Director, Board Role / Committee Reference, Ironhold Designee, Counterpart Signature Reference",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%22Approving+Director%22"
+    }
+   },
+   {
+    "doc_id": 14512,
+    "file_name": "january-2023-special-cash-dividend-board-consent-and-resolutions.docx",
+    "table_index": 5,
+    "rows": 17,
+    "columns": 2,
+    "header": [
+     "File Item",
+     "Record"
+    ],
+    "first_rows": [
+     [
+      "Document title",
+      "January 2023 Special Cash Dividend Board Consent a"
+     ],
+     [
+      "Effective date",
+      "January 3, 2023"
+     ]
+    ],
+    "introduced_by": "This Deal-File Record summarizes the final Corporate Secretary and finance file information for the January 2023 Special Cash Dividend Board",
+    "summary": "17 rows x 2 columns: File Item, Record",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%22File+Item%22"
+    }
+   },
+   {
+    "doc_id": 14512,
+    "file_name": "january-2023-special-cash-dividend-board-consent-and-resolutions.docx",
+    "table_index": 2,
+    "rows": 14,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Approved Term"
+    ],
+    "first_rows": [
+     [
+      "Issuer",
+      "Cottonwood Companies, Inc."
+     ],
+     [
+      "Security",
+      "Cottonwood common stock"
+     ]
+    ],
+    "introduced_by": "This Exhibit A summarizes the special cash dividend terms approved by the Board of Directors of Cottonwood Companies, Inc. effective as of J",
+    "summary": "14 rows x 2 columns: Item, Approved Term",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 14512,
+    "file_name": "january-2023-special-cash-dividend-board-consent-and-resolutions.docx",
+    "table_index": 0,
+    "rows": 11,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Authorized Term"
+    ],
+    "first_rows": [
+     [
+      "Issuer",
+      "Cottonwood Companies, Inc."
+     ],
+     [
+      "Approving body",
+      "Board of Directors of Cottonwood Companies, Inc."
+     ]
+    ],
+    "introduced_by": "The resolutions contained in this file authorize the declaration, implementation, and payment of a pre-closing special cash dividend on Cott",
+    "summary": "11 rows x 2 columns: Item, Authorized Term",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 14512,
+    "file_name": "january-2023-special-cash-dividend-board-consent-and-resolutions.docx",
+    "table_index": 4,
+    "rows": 4,
+    "columns": 4,
+    "header": [
+     "Holder / Category",
+     "Approximate Ownership Percentage",
+     "Approximate Shares",
+     "Estimated Dividend Share"
+    ],
+    "first_rows": [
+     [
+      "Ironhold Grocery Holdings",
+      "Approximately 27.3%",
+      "Approximately 159.4 million shares",
+      "Approximately $1.87 billion"
+     ],
+     [
+      "Public float",
+      "Approximately 68.2%",
+      "Approximately 398.3 million shares",
+      "Based on eligible shares held of record or through"
+     ]
+    ],
+    "introduced_by": "The following share ownership context was included in the board materials reviewed in connection with the special cash dividend authorizatio",
+    "summary": "4 rows x 4 columns: Holder / Category, Approximate Ownership Percentage, Approximate Shares, Estimated Dividend Share",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%22Holder++Category%22"
+    }
+   },
+   {
+    "doc_id": 14512,
+    "file_name": "january-2023-special-cash-dividend-board-consent-and-resolutions.docx",
+    "table_index": 3,
+    "rows": 6,
+    "columns": 2,
+    "header": [
+     "Calculation Item",
+     "Amount / Information"
+    ],
+    "first_rows": [
+     [
+      "Aggregate authorized amount",
+      "$6,850,000,000"
+     ],
+     [
+      "Cottonwood common stock issued and outstanding",
+      "584,000,000 shares"
+     ]
+    ],
+    "introduced_by": "This Exhibit B summarizes the dividend calculation reviewed by management and approved by the Board of Directors of Cottonwood Companies, In",
+    "summary": "6 rows x 2 columns: Calculation Item, Amount / Information",
+    "link": {
+     "doc_id": 14512,
+     "preview": "http://localhost:8765/view/14512?q=%22Calculation+Item%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 14502,
+    "file_name": "cottonwood-special-cash-dividend-per-share-calculation-schedule-januar.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "00 Cover",
+      "rows": 18,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Detail",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 14502,
+       "preview": "http://localhost:8765/view/14502",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14502&idx=0"
+      }
+     },
+     {
+      "name": "01 Authorized Amount",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Record ID",
+       "Authorization Date",
+       "Authorizing Body",
+       "Issuer",
+       "Dividend Type",
+       "Security Class",
+       "Aggregate Special Cash Dividend Authorization",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 14502,
+       "preview": "http://localhost:8765/view/14502",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14502&idx=1"
+      }
+     },
+     {
+      "name": "02 Share Denominator",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Record ID",
+       "Issuer",
+       "Security Class",
+       "Share Count Type",
+       "Shares",
+       "Included in Denominator",
+       "Denominator Treatment",
+       "Treasury Share Treatment"
+      ],
+      "link": {
+       "doc_id": 14502,
+       "preview": "http://localhost:8765/view/14502",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14502&idx=2"
+      }
+     },
+     {
+      "name": "03 Per-Share Formula",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Step No.",
+       "Calculation Line",
+       "Input / Output Type",
+       "Amount / Value",
+       "Units",
+       "Formula / Derivation",
+       "Source Sheet",
+       "Decimal Precision"
+      ],
+      "link": {
+       "doc_id": 14502,
+       "preview": "http://localhost:8765/view/14502",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14502&idx=3"
+      }
+     },
+     {
+      "name": "04 Payment Setup",
+      "rows": 12,
+      "columns": 8,
+      "headers": [
+       "Setup Item",
+       "Value",
+       "Issuer / Party",
+       "Role",
+       "Related Date",
+       "Payment File Field",
+       "Instruction / Terms",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 14502,
+       "preview": "http://localhost:8765/view/14502",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14502&idx=4"
+      }
+     },
+     {
+      "name": "05 Record and Payment Dates",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Event ID",
+       "Event",
+       "Date",
+       "Responsible Party / Function",
+       "Related Sheet",
+       "Dependency",
+       "Use in Workbook"
+      ],
+      "link": {
+       "doc_id": 14502,
+       "preview": "http://localhost:8765/view/14502",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14502&idx=5"
+      }
+     },
+     {
+      "name": "06 Payment File Layout",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+       "Display Order",
+       "Payment File Field",
+       "Field Description",
+       "Data Type",
+       "Required",
+       "Default / Source Value",
+       "Formula / Source",
+       "Related Sheet"
+      ],
+      "link": {
+       "doc_id": 14502,
+       "preview": "http://localhost:8765/view/14502",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14502&idx=6"
+      }
+     },
+     {
+      "name": "07 Holder Group Summary",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Holder Category / Record",
+       "Related Holder / Category",
+       "Ownership Percentage",
+       "Share Count",
+       "Dividend Rate",
+       "Estimated Cash Dividend",
+       "Formula / Derivation",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 14502,
+       "preview": "http://localhost:8765/view/14502",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14502&idx=7"
+      }
+     },
+     {
+      "name": "08 Funding and Disbursement Sum",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Line Item",
+       "Amount / Value",
+       "Units",
+       "Formula / Derivation",
+       "Responsible Party",
+       "Payment Agent",
+       "Related Sheet(s)",
+       "Use"
+      ],
+      "link": {
+       "doc_id": 14502,
+       "preview": "http://localhost:8765/view/14502",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14502&idx=8"
+      }
+     },
+     {
+      "name": "09 Contacts and Roles",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Role",
+       "Entity / Function",
+       "Person / Party",
+       "Title / Capacity",
+       "Side / Capacity",
+       "Address / Coordinate",
+       "Responsibility",
+       "Related Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 14502,
+       "preview": "http://localhost:8765/view/14502",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14502&idx=9"
+      }
+     },
+     {
+      "name": "10 Data Dictionary",
+      "rows": 18,
+      "columns": 7,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Allowed Values / Format",
+       "Required",
+       "Example / Default Value",
+       "Source Sheet(s)",
+       "Validation / Formula Rule"
+      ],
+      "link": {
+       "doc_id": 14502,
+       "preview": "http://localhost:8765/view/14502",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14502&idx=10"
+      }
+     },
+     {
+      "name": "11 Summary Checks",
+      "rows": 18,
+      "columns": 5,
+      "headers": [
+       "Check Name",
+       "Formula / Calculation",
+       "Expected Result",
+       "Source Sheet(s)",
+       "Reconciliation Use"
+      ],
+      "link": {
+       "doc_id": 14502,
+       "preview": "http://localhost:8765/view/14502",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14502&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14502,
+   "file_name": "cottonwood-special-cash-dividend-per-share-calculation-schedule-januar.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/2.0 Corporate Organization and Governance/2.2 Board Committees and Approval Record/cottonwood-special-cash-dividend-per-share-calculation-schedule-januar.xlsx",
+   "preview": "http://localhost:8765/view/14502"
+  },
+  {
+   "doc_id": 14512,
+   "file_name": "january-2023-special-cash-dividend-board-consent-and-resolutions.docx",
+   "type": "docx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/2.0 Corporate Organization and Governance/2.2 Board Committees and Approval Record/january-2023-special-cash-dividend-board-consent-and-resolutions.docx",
+   "preview": "http://localhost:8765/view/14512"
+  }
+ ],
+ "search_text": "special cash dividend grocery-horizontal-merger 2.0 Corporate Organization and Governance/2.2 Board Committees and Approval Record 2 documents (1 xlsx, 1 docx) in “2.0 Corporate Organization and Governance/2.2 Board Committees and Approval Record” share the phrase “special cash dividend”. Companies named in many of them: Cottonwood Companies, Inc. They contain 35 dollar amounts, from $12 to $6.8B, and 3 percentages. 6 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example cottonwood-special-cash-dividend-per-share-calculation-sched stands out for text, setup, rate, formula. date number document title cottonwood share calculation january disbursement treasury Cottonwood Companies, Inc."
+}

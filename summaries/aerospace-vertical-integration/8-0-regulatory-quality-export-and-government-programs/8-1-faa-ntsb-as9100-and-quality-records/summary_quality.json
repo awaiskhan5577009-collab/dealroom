@@ -1,0 +1,565 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/8-0-regulatory-quality-export-and-government-programs-8-1-faa-ntsb-as9100-and-qu/quality",
+ "deal": "aerospace-vertical-integration",
+ "folder": "8.0 Regulatory Quality Export and Government Programs/8.1 FAA NTSB AS9100 and Quality Records",
+ "cluster_phrase": "quality",
+ "cluster_slug": "quality",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 xlsx) in “8.0 Regulatory Quality Export and Government Programs/8.1 FAA NTSB AS9100 and Quality Records” share the phrase “quality”. Companies named in many of them: Trentwood Aerospace Corporation, Prairie Aerostructures Operating LLC. 17 tables in 1 document. 1 workbooks with 88 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example qp-nc-esc-06-quality-escape-escalation-and-customer-notifica stands out for escalation, approval, notice, affected.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "customer",
+   "controlled",
+   "record",
+   "prairie",
+   "aerostructures",
+   "operating",
+   "certification",
+   "south",
+   "oliver",
+   "street"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Trentwood Aerospace Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Prairie Aerostructures Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-07-15",
+   "2024-07-15"
+  ],
+  "size_chars": {
+   "smallest": 32911,
+   "largest": 65859
+  },
+  "per_document": [
+   {
+    "doc_id": 2465,
+    "file_name": "qp-nc-esc-06-quality-escape-escalation-and-customer-notification-workf.docx",
+    "date": null,
+    "distinct_terms": [
+     "escalation",
+     "approval",
+     "notice",
+     "affected",
+     "notification",
+     "routing",
+     "production",
+     "facing"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "QP-NC-ESC-06",
+      "Folder / Record Location",
+      "CONTROLLED DOCUMENT MARKINGS",
+      "Controlled Quality Record"
+     ],
+     "numbers": [],
+     "companies": [
+      "Prairie Aerostructures Holdings, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 2466,
+    "file_name": "quality-containment-staffing-snapshot-2024-07-15.xlsx",
+    "date": "2024-07-15",
+    "distinct_terms": [
+     "renton",
+     "shift",
+     "logan",
+     "sweep",
+     "witness",
+     "march",
+     "count",
+     "weekend"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Control",
+      "01_Count_Summary",
+      "02_Renton_Active"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 17,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 2465,
+    "file_name": "qp-nc-esc-06-quality-escape-escalation-and-customer-notification-workf.docx",
+    "table_index": 5,
+    "rows": 12,
+    "columns": 5,
+    "header": [
+     "Rev F Change No.",
+     "Procedure Section Updated",
+     "Change Description",
+     "Required Clause / Controlled Language",
+     "Record Impact"
+    ],
+    "first_rows": [
+     [
+      "Change F-01 — Procedure Identification and Purpose",
+      "Section 1 — Purpose",
+      "Added express identification of QP-NC-ESC-06 as th",
+      "“QP-NC-ESC-06, Quality Escape Escalation and Custo",
+      "Revision History; controlled procedure header."
+     ],
+     [
+      "Change F-02 — Scope of Escalation Workflow",
+      "Section 2 — Scope",
+      "Clarified that the procedure applies to actual and",
+      "“This procedure applies from identification of a q",
+      "Escalation Record; containment file."
+     ]
+    ],
+    "introduced_by": "The line-item change register records the controlled changes made in Rev F of QP-NC-ESC-06. Each change is identified by Rev F change number",
+    "summary": "12 rows x 5 columns: Rev F Change No., Procedure Section Updated, Change Description, Required Clause / Controlled Language, Record Impact",
+    "link": {
+     "doc_id": 2465,
+     "preview": "http://localhost:8765/view/2465?q=%22Rev+F+Change+No.%22"
+    }
+   },
+   {
+    "doc_id": 2465,
+    "file_name": "qp-nc-esc-06-quality-escape-escalation-and-customer-notification-workf.docx",
+    "table_index": 6,
+    "rows": 11,
+    "columns": 4,
+    "header": [
+     "Field",
+     "Required for Each Escalation Record",
+     "Description",
+     "Example Content Type"
+    ],
+    "first_rows": [
+     [
+      "Escalation Record Number",
+      "Required.",
+      "Controlled identifier assigned by Prairie Quality ",
+      "QP-NC-ESC-06-F-0001, QP-NC-ESC-06-F-0002, or next "
+     ],
+     [
+      "Date Opened",
+      "Required.",
+      "Date the escalation record is opened.",
+      "Calendar date in ISO format, such as 2024-02-26."
+     ]
+    ],
+    "introduced_by": "The following matrix sets out the minimum fields required for every escalation record opened under QP-NC-ESC-06 Rev F. Additional fields may",
+    "summary": "11 rows x 4 columns: Field, Required for Each Escalation Record, Description, Example Content Type",
+    "link": {
+     "doc_id": 2465,
+     "preview": "http://localhost:8765/view/2465?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 2465,
+    "file_name": "qp-nc-esc-06-quality-escape-escalation-and-customer-notification-workf.docx",
+    "table_index": 3,
+    "rows": 7,
+    "columns": 5,
+    "header": [
+     "Revision",
+     "Effective Date",
+     "Summary of Controlled Change",
+     "Approval Function",
+     "Record Status"
+    ],
+    "first_rows": [
+     [
+      "Rev A",
+      "2019-08-05",
+      "Initial release of QP-NC-ESC-06 as a Prairie Quali",
+      "Prairie Quality & Certification",
+      "Superseded"
+     ],
+     [
+      "Rev B",
+      "2020-03-16",
+      "Added customer-notification intake and initial con",
+      "Prairie Quality & Certification",
+      "Superseded"
+     ]
+    ],
+    "introduced_by": "The following table summarizes the controlled revision status of QP-NC-ESC-06 through the current effective revision, Rev F. Superseded revi",
+    "summary": "7 rows x 5 columns: Revision, Effective Date, Summary of Controlled Change, Approval Function, Record Status",
+    "link": {
+     "doc_id": 2465,
+     "preview": "http://localhost:8765/view/2465?q=%22Revision%22"
+    }
+   },
+   {
+    "doc_id": 2465,
+    "file_name": "qp-nc-esc-06-quality-escape-escalation-and-customer-notification-workf.docx",
+    "table_index": 16,
+    "rows": 7,
+    "columns": 5,
+    "header": [
+     "Revision",
+     "Status",
+     "Superseded By",
+     "Controlled Copy Location",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Rev A",
+      "Superseded",
+      "Rev B",
+      "8.0 Regulatory Quality Export and Government Progr",
+      "Retained in controlled archive."
+     ],
+     [
+      "Rev B",
+      "Superseded",
+      "Rev C",
+      "8.0 Regulatory Quality Export and Government Progr",
+      "Retained in controlled archive."
+     ]
+    ],
+    "introduced_by": "The superseded revision control log identifies the controlled status of each revision of QP-NC-ESC-06. Superseded revisions are retained in ",
+    "summary": "7 rows x 5 columns: Revision, Status, Superseded By, Controlled Copy Location, Notes",
+    "link": {
+     "doc_id": 2465,
+     "preview": "http://localhost:8765/view/2465?q=%22Revision%22"
+    }
+   },
+   {
+    "doc_id": 2465,
+    "file_name": "qp-nc-esc-06-quality-escape-escalation-and-customer-notification-workf.docx",
+    "table_index": 1,
+    "rows": 15,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Content"
+    ],
+    "first_rows": [
+     [
+      "Document Title",
+      "QP-NC-ESC-06 Quality Escape Escalation and Custome"
+     ],
+     [
+      "Procedure No.",
+      "QP-NC-ESC-06"
+     ]
+    ],
+    "introduced_by": "1. Document Control Summary",
+    "summary": "15 rows x 2 columns: Field, Content",
+    "link": {
+     "doc_id": 2465,
+     "preview": "http://localhost:8765/view/2465?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 2465,
+    "file_name": "qp-nc-esc-06-quality-escape-escalation-and-customer-notification-workf.docx",
+    "table_index": 2,
+    "rows": 14,
+    "columns": 2,
+    "header": [
+     "Term / Abbreviation",
+     "Controlled Definition"
+    ],
+    "first_rows": [
+     [
+      "QP-NC-ESC-06",
+      "Prairie Opco controlled quality procedure titled Q"
+     ],
+     [
+      "Quality Escape",
+      "A nonconformance, suspected nonconformance, inspec"
+     ]
+    ],
+    "introduced_by": "The following controlled terms are used for QP-NC-ESC-06 revision-history purposes and for alignment with the Rev F workflow. Terms are stat",
+    "summary": "14 rows x 2 columns: Term / Abbreviation, Controlled Definition",
+    "link": {
+     "doc_id": 2465,
+     "preview": "http://localhost:8765/view/2465?q=%22Term++Abbreviation%22"
+    }
+   },
+   {
+    "doc_id": 2465,
+    "file_name": "qp-nc-esc-06-quality-escape-escalation-and-customer-notification-workf.docx",
+    "table_index": 0,
+    "rows": 13,
+    "columns": 2,
+    "header": [
+     "Controlled Document Element",
+     "Controlled Information"
+    ],
+    "first_rows": [
+     [
+      "Procedure No.",
+      "QP-NC-ESC-06"
+     ],
+     [
+      "Procedure Title",
+      "Quality Escape Escalation and Customer Notificatio"
+     ]
+    ],
+    "introduced_by": "Prairie Aerostructures Operating LLC 3801 South Oliver Street Wichita, Kansas 67210",
+    "summary": "13 rows x 2 columns: Controlled Document Element, Controlled Information",
+    "link": {
+     "doc_id": 2465,
+     "preview": "http://localhost:8765/view/2465?q=%22Controlled+Document+Element%22"
+    }
+   },
+   {
+    "doc_id": 2465,
+    "file_name": "qp-nc-esc-06-quality-escape-escalation-and-customer-notification-workf.docx",
+    "table_index": 4,
+    "rows": 6,
+    "columns": 4,
+    "header": [
+     "Area Revised",
+     "Rev F Requirement",
+     "Responsible Function",
+     "Required Record"
+    ],
+    "first_rows": [
+     [
+      "Escalation Intake",
+      "Open an escalation record upon identification of a",
+      "Prairie Quality & Certification",
+      "Escalation Record"
+     ],
+     [
+      "Affected Population",
+      "Identify the affected program and affected unit po",
+      "Responsible Quality owner",
+      "Affected Unit Population Worksheet / escalation re"
+     ]
+    ],
+    "introduced_by": "Rev F establishes mandatory minimum content for escalation records. Each escalation record must include enough information to identify the a",
+    "summary": "6 rows x 4 columns: Area Revised, Rev F Requirement, Responsible Function, Required Record",
+    "link": {
+     "doc_id": 2465,
+     "preview": "http://localhost:8765/view/2465?q=%22Area+Revised%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 88,
+  "formula_status": {
+   "text": 16,
+   "unsupported": 72
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 2466,
+    "file_name": "quality-containment-staffing-snapshot-2024-07-15.xlsx",
+    "sheet_count": 3,
+    "sheets": [
+     {
+      "name": "00_Control",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 2466,
+       "preview": "http://localhost:8765/view/2466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2466&idx=0"
+      }
+     },
+     {
+      "name": "01_Count_Summary",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Snapshot Date",
+       "Population Type",
+       "Covered Location",
+       "Workstream",
+       "Declared Snapshot Count",
+       "Workbook Row Count (formula)",
+       "Count Difference (formula)",
+       "Count Match (formula)"
+      ],
+      "link": {
+       "doc_id": 2466,
+       "preview": "http://localhost:8765/view/2466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2466&idx=1"
+      }
+     },
+     {
+      "name": "02_Renton_Active",
+      "rows": 65,
+      "columns": 20,
+      "headers": [
+       "Snapshot Date",
+       "Assignment ID",
+       "Covered Location (enum)",
+       "Site Detail",
+       "Assignment Workstream (enum)",
+       "Staffing Category (enum)",
+       "Role / Function",
+       "Shift / Coverage Block"
+      ],
+      "link": {
+       "doc_id": 2466,
+       "preview": "http://localhost:8765/view/2466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2466&idx=2"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 16,
+     "unsupported": 72
+    },
+    "formulas": [
+     {
+      "sheet": "01_Count_Summary",
+      "sheet_index": 1,
+      "cell": "F2",
+      "formula": "=ROWS(tblRentonActive[Assignment ID])",
+      "status": "unsupported",
+      "result": "function ROWS",
+      "link": {
+       "doc_id": 2466,
+       "preview": "http://localhost:8765/view/2466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2466&idx=1"
+      }
+     },
+     {
+      "sheet": "01_Count_Summary",
+      "sheet_index": 1,
+      "cell": "G2",
+      "formula": "=[@[Declared Snapshot Count]]-[@[Workbook Row Count]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 2466,
+       "preview": "http://localhost:8765/view/2466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2466&idx=1"
+      }
+     },
+     {
+      "sheet": "01_Count_Summary",
+      "sheet_index": 1,
+      "cell": "H2",
+      "formula": "=[@[Declared Snapshot Count]]=[@[Workbook Row Count]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 2466,
+       "preview": "http://localhost:8765/view/2466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2466&idx=1"
+      }
+     },
+     {
+      "sheet": "01_Count_Summary",
+      "sheet_index": 1,
+      "cell": "F3",
+      "formula": "=ROWS(tblWichitaFinal[Assignment ID])",
+      "status": "unsupported",
+      "result": "function ROWS",
+      "link": {
+       "doc_id": 2466,
+       "preview": "http://localhost:8765/view/2466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2466&idx=1"
+      }
+     },
+     {
+      "sheet": "01_Count_Summary",
+      "sheet_index": 1,
+      "cell": "G3",
+      "formula": "=[@[Declared Snapshot Count]]-[@[Workbook Row Count]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 2466,
+       "preview": "http://localhost:8765/view/2466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2466&idx=1"
+      }
+     },
+     {
+      "sheet": "01_Count_Summary",
+      "sheet_index": 1,
+      "cell": "H3",
+      "formula": "=[@[Declared Snapshot Count]]=[@[Workbook Row Count]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 2466,
+       "preview": "http://localhost:8765/view/2466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2466&idx=1"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 2465,
+   "file_name": "qp-nc-esc-06-quality-escape-escalation-and-customer-notification-workf.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/8.0 Regulatory Quality Export and Government Programs/8.1 FAA NTSB AS9100 and Quality Records/qp-nc-esc-06-quality-escape-escalation-and-customer-notification-workf.docx",
+   "preview": "http://localhost:8765/view/2465"
+  },
+  {
+   "doc_id": 2466,
+   "file_name": "quality-containment-staffing-snapshot-2024-07-15.xlsx",
+   "type": "xlsx",
+   "date": "2024-07-15",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/8.0 Regulatory Quality Export and Government Programs/8.1 FAA NTSB AS9100 and Quality Records/quality-containment-staffing-snapshot-2024-07-15.xlsx",
+   "preview": "http://localhost:8765/view/2466"
+  }
+ ],
+ "search_text": "quality aerospace-vertical-integration 8.0 Regulatory Quality Export and Government Programs/8.1 FAA NTSB AS9100 and Quality Records 2 documents (1 docx, 1 xlsx) in “8.0 Regulatory Quality Export and Government Programs/8.1 FAA NTSB AS9100 and Quality Records” share the phrase “quality”. Companies named in many of them: Trentwood Aerospace Corporation, Prairie Aerostructures Operating LLC. 17 tables in 1 document. 1 workbooks with 88 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example qp-nc-esc-06-quality-escape-escalation-and-customer-notifica stands out for escalation, approval, notice, affected. customer controlled record prairie aerostructures operating certification south oliver street Trentwood Aerospace Corporation Prairie Aerostructures Operating LLC"
+}

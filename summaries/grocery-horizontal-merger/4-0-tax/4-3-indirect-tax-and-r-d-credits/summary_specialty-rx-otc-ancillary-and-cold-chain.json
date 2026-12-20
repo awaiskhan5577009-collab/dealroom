@@ -1,0 +1,493 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/4-0-tax-4-3-indirect-tax-and-r-d-credits/specialty-rx-otc-ancillary-and-cold-chain",
+ "deal": "grocery-horizontal-merger",
+ "folder": "4.0 Tax/4.3 Indirect Tax and R&D Credits",
+ "cluster_phrase": "specialty rx otc ancillary and cold chain",
+ "cluster_slug": "specialty-rx-otc-ancillary-and-cold-chain",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “specialty rx otc ancillary and cold chain”. Companies named in many of them: Cottonwood Specialty Rx, LLC, Cottonwood Companies, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example specialty-rx-otc-ancillary-and-cold-chain-shipping-sales-ext stands out for extract, component, york, texas.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "title",
+   "shipping",
+   "category",
+   "owner",
+   "cottonwood",
+   "ship"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Specialty Rx, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Tax Group Description",
+    "workbooks": 2
+   },
+   {
+    "name": "Tax Group Code",
+    "workbooks": 2
+   },
+   {
+    "name": "Item Description",
+    "workbooks": 2
+   },
+   {
+    "name": "Item Category",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Start Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective End Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2021"
+  ],
+  "size_chars": {
+   "smallest": 45359,
+   "largest": 61901
+  },
+  "per_document": [
+   {
+    "doc_id": 15132,
+    "file_name": "specialty-rx-otc-ancillary-and-cold-chain-shipping-sales-extract-2021-.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "extract",
+     "component",
+     "york",
+     "texas",
+     "tennessee",
+     "florida",
+     "invoice",
+     "summary"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Tax Group Setup",
+      "Item Category Mapping",
+      "State-Year Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 15133,
+    "file_name": "specialty-rx-otc-ancillary-and-cold-chain-taxability-item-master-2021-.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "false",
+     "master",
+     "csrx",
+     "physical",
+     "therapy",
+     "shipment",
+     "fulfillment",
+     "support"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Control",
+      "Tax Groups",
+      "Category Taxability Matrix",
+      "SKU Item Master"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 15132,
+    "file_name": "specialty-rx-otc-ancillary-and-cold-chain-shipping-sales-extract-2021-.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 12,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 15132,
+       "preview": "http://localhost:8765/view/15132",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15132&idx=0"
+      }
+     },
+     {
+      "name": "Tax Group Setup",
+      "rows": 3,
+      "columns": 10,
+      "headers": [
+       "Setup Row ID",
+       "Data Owner",
+       "Tax Reporting Parent",
+       "Item Category",
+       "Tax Group Code",
+       "Tax Group Description",
+       "Tax Rate Applied (decimal)",
+       "Effective Start Date"
+      ],
+      "link": {
+       "doc_id": 15132,
+       "preview": "http://localhost:8765/view/15132",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15132&idx=1"
+      }
+     },
+     {
+      "name": "Item Category Mapping",
+      "rows": 11,
+      "columns": 12,
+      "headers": [
+       "Mapping Row ID",
+       "Data Owner",
+       "Tax Reporting Parent",
+       "SKU Family Code",
+       "SKU Family Name",
+       "Item Category",
+       "Item Description",
+       "Tax Group Code"
+      ],
+      "link": {
+       "doc_id": 15132,
+       "preview": "http://localhost:8765/view/15132",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15132&idx=2"
+      }
+     },
+     {
+      "name": "State-Year Summary",
+      "rows": 13,
+      "columns": 14,
+      "headers": [
+       "Summary Row ID",
+       "Data Owner",
+       "Tax Reporting Parent",
+       "Ship-To State",
+       "Ship-To State Code",
+       "Calendar Year",
+       "Covered Item Categories",
+       "Tax Group Code"
+      ],
+      "link": {
+       "doc_id": 15132,
+       "preview": "http://localhost:8765/view/15132",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15132&idx=3"
+      }
+     },
+     {
+      "name": "State Rate Lookup",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Rate Row ID",
+       "Ship-To State",
+       "Ship-To State Code",
+       "Calendar Year",
+       "Average Tax Rate (decimal)",
+       "Average Tax Rate Display",
+       "Effective Start Date",
+       "Effective End Date"
+      ],
+      "link": {
+       "doc_id": 15132,
+       "preview": "http://localhost:8765/view/15132",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15132&idx=4"
+      }
+     },
+     {
+      "name": "Monthly State Summary",
+      "rows": 25,
+      "columns": 16,
+      "headers": [
+       "Monthly Row ID",
+       "Data Owner",
+       "Tax Reporting Parent",
+       "Ship-To State",
+       "Ship-To State Code",
+       "Calendar Year",
+       "Calendar Month",
+       "Period Start Date"
+      ],
+      "link": {
+       "doc_id": 15132,
+       "preview": "http://localhost:8765/view/15132",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15132&idx=5"
+      }
+     },
+     {
+      "name": "SKU Family Extract",
+      "rows": 61,
+      "columns": 20,
+      "headers": [
+       "Extract Row ID",
+       "Data Owner",
+       "Tax Reporting Parent",
+       "Period Start Date",
+       "Period End Date",
+       "Calendar Year",
+       "Calendar Month",
+       "Ship-To State"
+      ],
+      "link": {
+       "doc_id": 15132,
+       "preview": "http://localhost:8765/view/15132",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15132&idx=6"
+      }
+     },
+     {
+      "name": "Invoice Detail Extract",
+      "rows": 61,
+      "columns": 20,
+      "headers": [
+       "Invoice Line ID",
+       "Invoice Date",
+       "Calendar Year",
+       "Calendar Month",
+       "Data Owner",
+       "Tax Reporting Parent",
+       "Ship-To State",
+       "Ship-To State Code"
+      ],
+      "link": {
+       "doc_id": 15132,
+       "preview": "http://localhost:8765/view/15132",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15132&idx=7"
+      }
+     },
+     {
+      "name": "Reconciliation Controls",
+      "rows": 17,
+      "columns": 10,
+      "headers": [
+       "Control Row ID",
+       "Control Area",
+       "Ship-To State Code",
+       "Calendar Year",
+       "Tax Group Code",
+       "Source Sheet",
+       "Computed Charge Amount",
+       "Summary Charge Amount"
+      ],
+      "link": {
+       "doc_id": 15132,
+       "preview": "http://localhost:8765/view/15132",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15132&idx=8"
+      }
+     },
+     {
+      "name": "Field Dictionary",
+      "rows": 61,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Field Name",
+       "Data Type",
+       "Definition",
+       "Example Value"
+      ],
+      "link": {
+       "doc_id": 15132,
+       "preview": "http://localhost:8765/view/15132",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15132&idx=9"
+      }
+     },
+     {
+      "name": "Change Log",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Change ID",
+       "Change Date",
+       "Effective Date",
+       "Changed Sheet",
+       "Field Changed",
+       "Prior Value",
+       "New Value",
+       "Change Source"
+      ],
+      "link": {
+       "doc_id": 15132,
+       "preview": "http://localhost:8765/view/15132",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15132&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15133,
+    "file_name": "specialty-rx-otc-ancillary-and-cold-chain-taxability-item-master-2021-.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Workbook Location",
+       "Effective Date"
+      ],
+      "link": {
+       "doc_id": 15133,
+       "preview": "http://localhost:8765/view/15133",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15133&idx=0"
+      }
+     },
+     {
+      "name": "Tax Groups",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Tax Group Code",
+       "Tax Group Description",
+       "Applied Tax Rate (decimal, 4 places)",
+       "Taxable Flag",
+       "Exemption Flag",
+       "Effective Start Date",
+       "Effective End Date",
+       "Owner Entity"
+      ],
+      "link": {
+       "doc_id": 15133,
+       "preview": "http://localhost:8765/view/15133",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15133&idx=1"
+      }
+     },
+     {
+      "name": "Category Taxability Matrix",
+      "rows": 7,
+      "columns": 13,
+      "headers": [
+       "Item Category",
+       "SKU Family",
+       "Charge Type",
+       "Category Owner Entity",
+       "Parent Tax Reporting Entity",
+       "Tax Group Code",
+       "Applied Tax Rate (decimal, 4 places)",
+       "Taxable Flag"
+      ],
+      "link": {
+       "doc_id": 15133,
+       "preview": "http://localhost:8765/view/15133",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15133&idx=2"
+      }
+     },
+     {
+      "name": "SKU Item Master",
+      "rows": 121,
+      "columns": 20,
+      "headers": [
+       "SKU ID",
+       "Item Description",
+       "Item Category",
+       "SKU Family",
+       "Item-Master Owner",
+       "Parent Tax Reporting Entity",
+       "Item Type",
+       "Unit of Measure"
+      ],
+      "link": {
+       "doc_id": 15133,
+       "preview": "http://localhost:8765/view/15133",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15133&idx=3"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15132,
+   "file_name": "specialty-rx-otc-ancillary-and-cold-chain-shipping-sales-extract-2021-.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/specialty-rx-otc-ancillary-and-cold-chain-shipping-sales-extract-2021-.xlsx",
+   "preview": "http://localhost:8765/view/15132"
+  },
+  {
+   "doc_id": 15133,
+   "file_name": "specialty-rx-otc-ancillary-and-cold-chain-taxability-item-master-2021-.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/specialty-rx-otc-ancillary-and-cold-chain-taxability-item-master-2021-.xlsx",
+   "preview": "http://localhost:8765/view/15133"
+  }
+ ],
+ "search_text": "specialty rx otc ancillary and cold chain grocery-horizontal-merger 4.0 Tax/4.3 Indirect Tax and R&D Credits 2 documents (2 xlsx) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “specialty rx otc ancillary and cold chain”. Companies named in many of them: Cottonwood Specialty Rx, LLC, Cottonwood Companies, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example specialty-rx-otc-ancillary-and-cold-chain-shipping-sales-ext stands out for extract, component, york, texas. field text value workbook title shipping category owner cottonwood ship Cottonwood Specialty Rx, LLC Cottonwood Companies, Inc."
+}

@@ -1,0 +1,593 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/5-0-commercial-contracts-5-5-customer-privacy-and-data-processing-terms/export",
+ "deal": "enterprise-software-diversification",
+ "folder": "5.0 Commercial Contracts/5.5 Customer Privacy and Data Processing Terms",
+ "cluster_phrase": "export",
+ "cluster_slug": "export",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “5.0 Commercial Contracts/5.5 Customer Privacy and Data Processing Terms” share the phrase “export”. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 45 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example customer-support-data-purge-tracker-may-2023-export.xlsx stands out for support, case, purge, inventory.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "title",
+   "customer",
+   "data",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Metric",
+    "workbooks": 2
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 8403,
+   "largest": 8844
+  },
+  "per_document": [
+   {
+    "doc_id": 8707,
+    "file_name": "customer-support-data-purge-tracker-may-2023-export.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "support",
+     "case",
+     "purge",
+     "inventory",
+     "policy",
+     "retention",
+     "certificate",
+     "folders"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Bellwether Networks, Inc.",
+      "Meridian Servers Holdings Ltd.",
+      "Helios Cloud Platform LLC"
+     ],
+     "sheets": [
+      "Workbook_Control",
+      "Policy_Requirements",
+      "Support_Folder_Inventory",
+      "Sterling_Request_Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 8780,
+    "file_name": "privacy-rights-request-ticket-export-january-to-march-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "extension",
+     "gdpr",
+     "status",
+     "completed",
+     "deadline",
+     "open",
+     "workflow",
+     "jurisdiction"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault Ireland Ltd."
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Workflow_Rules",
+      "Export_Schema",
+      "Ticket_Export"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 45,
+  "formula_status": {
+   "computed": 6,
+   "error": 12,
+   "unsupported": 26,
+   "text": 1
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 7334,
+    "refs": 3,
+    "link": {
+     "doc_id": 7334,
+     "preview": "http://localhost:8765/view/7334"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 8707,
+    "file_name": "customer-support-data-purge-tracker-may-2023-export.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 8707,
+       "preview": "http://localhost:8765/view/8707",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8707&idx=0"
+      }
+     },
+     {
+      "name": "Policy_Requirements",
+      "rows": 4,
+      "columns": 5,
+      "headers": [
+       "Source Document",
+       "Version or Section",
+       "Effective Date",
+       "Requirement Text",
+       "Tracker Field or Formula"
+      ],
+      "link": {
+       "doc_id": 8707,
+       "preview": "http://localhost:8765/view/8707",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8707&idx=1"
+      }
+     },
+     {
+      "name": "Support_Folder_Inventory",
+      "rows": 6,
+      "columns": 16,
+      "headers": [
+       "support_folder_path",
+       "customer",
+       "support_case_id",
+       "covered_data",
+       "case_closed_date",
+       "file_count",
+       "legal_hold",
+       "retention_due_date"
+      ],
+      "link": {
+       "doc_id": 8707,
+       "preview": "http://localhost:8765/view/8707",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8707&idx=2"
+      }
+     },
+     {
+      "name": "Sterling_Request_Detail",
+      "rows": 2,
+      "columns": 12,
+      "headers": [
+       "customer",
+       "dpa_document",
+       "dpa_section",
+       "dpa_section_text",
+       "support_folder_path",
+       "support_case_id",
+       "deletion_request_date",
+       "request_text_quote"
+      ],
+      "link": {
+       "doc_id": 8707,
+       "preview": "http://localhost:8765/view/8707",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8707&idx=3"
+      }
+     },
+     {
+      "name": "Purge_Certificate_Tracker",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "support_folder_path",
+       "customer",
+       "support_case_id",
+       "file_count",
+       "case_closed_date",
+       "purge_completion_date",
+       "deletion_certificate_sent",
+       "deletion_certificate_sent_date"
+      ],
+      "link": {
+       "doc_id": 8707,
+       "preview": "http://localhost:8765/view/8707",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8707&idx=4"
+      }
+     },
+     {
+      "name": "Field_Dictionary",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Definition or Use",
+       "Primary Sheet"
+      ],
+      "link": {
+       "doc_id": 8707,
+       "preview": "http://localhost:8765/view/8707",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8707&idx=5"
+      }
+     },
+     {
+      "name": "Repository_Summary",
+      "rows": 7,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Formula or Source",
+       "Value Formula (formula)",
+       "Applies To"
+      ],
+      "link": {
+       "doc_id": 8707,
+       "preview": "http://localhost:8765/view/8707",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8707&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 6,
+     "error": 12,
+     "unsupported": 4
+    },
+    "formulas": [
+     {
+      "sheet": "Support_Folder_Inventory",
+      "sheet_index": 2,
+      "cell": "H2",
+      "formula": "=IF(G2=TRUE,\"\",E2+90)",
+      "status": "error",
+      "result": "#VALUE!",
+      "link": {
+       "doc_id": 8707,
+       "preview": "http://localhost:8765/view/8707",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8707&idx=2"
+      }
+     },
+     {
+      "sheet": "Support_Folder_Inventory",
+      "sheet_index": 2,
+      "cell": "I2",
+      "formula": "=Workbook_Control!$B$3-E2",
+      "status": "error",
+      "result": "#VALUE!",
+      "link": {
+       "doc_id": 8707,
+       "preview": "http://localhost:8765/view/8707",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8707&idx=2"
+      }
+     },
+     {
+      "sheet": "Support_Folder_Inventory",
+      "sheet_index": 2,
+      "cell": "O2",
+      "formula": "=IF(M2=\"\",\"\",M2+30)",
+      "status": "unsupported",
+      "result": "TypeError",
+      "link": {
+       "doc_id": 8707,
+       "preview": "http://localhost:8765/view/8707",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8707&idx=2"
+      }
+     },
+     {
+      "sheet": "Support_Folder_Inventory",
+      "sheet_index": 2,
+      "cell": "H3",
+      "formula": "=IF(G3=TRUE,\"\",E3+90)",
+      "status": "error",
+      "result": "#VALUE!",
+      "link": {
+       "doc_id": 8707,
+       "preview": "http://localhost:8765/view/8707",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8707&idx=2"
+      }
+     },
+     {
+      "sheet": "Support_Folder_Inventory",
+      "sheet_index": 2,
+      "cell": "I3",
+      "formula": "=Workbook_Control!$B$3-E3",
+      "status": "error",
+      "result": "#VALUE!",
+      "link": {
+       "doc_id": 8707,
+       "preview": "http://localhost:8765/view/8707",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8707&idx=2"
+      }
+     },
+     {
+      "sheet": "Support_Folder_Inventory",
+      "sheet_index": 2,
+      "cell": "O3",
+      "formula": "=IF(M3=\"\",\"\",M3+30)",
+      "status": "error",
+      "result": "#VALUE!",
+      "link": {
+       "doc_id": 8707,
+       "preview": "http://localhost:8765/view/8707",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8707&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 8780,
+    "file_name": "privacy-rights-request-ticket-export-january-to-march-2023.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 8780,
+       "preview": "http://localhost:8765/view/8780",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8780&idx=0"
+      }
+     },
+     {
+      "name": "Workflow_Rules",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Rule ID",
+       "Workflow",
+       "Effective Date",
+       "Jurisdiction / Region",
+       "Request Basis Date",
+       "Deadline Rule",
+       "Extension Rule",
+       "Formula Reference"
+      ],
+      "link": {
+       "doc_id": 8780,
+       "preview": "http://localhost:8765/view/8780",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8780&idx=1"
+      }
+     },
+     {
+      "name": "Export_Schema",
+      "rows": 20,
+      "columns": 6,
+      "headers": [
+       "Column Order",
+       "Field Name",
+       "Data Type",
+       "Required in Export",
+       "Description / Source",
+       "Allowed Values or Formula"
+      ],
+      "link": {
+       "doc_id": 8780,
+       "preview": "http://localhost:8765/view/8780",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8780&idx=2"
+      }
+     },
+     {
+      "name": "Ticket_Export",
+      "rows": 11,
+      "columns": 19,
+      "headers": [
+       "ticket_id",
+       "region",
+       "jurisdiction_family",
+       "request_type",
+       "received_date",
+       "identity_verified_date",
+       "status_as_of_date",
+       "current_status"
+      ],
+      "link": {
+       "doc_id": 8780,
+       "preview": "http://localhost:8765/view/8780",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8780&idx=3"
+      }
+     },
+     {
+      "name": "Status_Rollup",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Metric",
+       "Formula",
+       "Value / Expected Result"
+      ],
+      "link": {
+       "doc_id": 8780,
+       "preview": "http://localhost:8765/view/8780",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8780&idx=4"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 1,
+     "unsupported": 22
+    },
+    "formulas": [
+     {
+      "sheet": "Workflow_Rules",
+      "sheet_index": 1,
+      "cell": "H2",
+      "formula": "=identity_verified_date+30 unless a Legal-approved extension is populated",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 8780,
+       "preview": "http://localhost:8765/view/8780",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8780&idx=1"
+      }
+     },
+     {
+      "sheet": "Workflow_Rules",
+      "sheet_index": 1,
+      "cell": "H3",
+      "formula": "=received_date+45+IF(extension_notice_date<>\"\",45,0)",
+      "status": "unsupported",
+      "result": "name received_date",
+      "link": {
+       "doc_id": 8780,
+       "preview": "http://localhost:8765/view/8780",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8780&idx=1"
+      }
+     },
+     {
+      "sheet": "Workflow_Rules",
+      "sheet_index": 1,
+      "cell": "H4",
+      "formula": "=XLOOKUP(jurisdiction_family,Workflow_Rules[Jurisdiction / Region],Workflow_Rules[Formula Reference])",
+      "status": "unsupported",
+      "result": "name jurisdiction_family",
+      "link": {
+       "doc_id": 8780,
+       "preview": "http://localhost:8765/view/8780",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8780&idx=1"
+      }
+     },
+     {
+      "sheet": "Export_Schema",
+      "sheet_index": 2,
+      "cell": "F14",
+      "formula": "=IF([@jurisdiction_family]=\"CCPA/CPRA\",[@received_date],[@identity_verified_date])",
+      "status": "unsupported",
+      "result": "cannot read '[@jurisdicti'",
+      "link": {
+       "doc_id": 8780,
+       "preview": "http://localhost:8765/view/8780",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8780&idx=2"
+      }
+     },
+     {
+      "sheet": "Export_Schema",
+      "sheet_index": 2,
+      "cell": "F15",
+      "formula": "=IF([@jurisdiction_family]=\"CCPA/CPRA\",45,30)",
+      "status": "unsupported",
+      "result": "cannot read '[@jurisdicti'",
+      "link": {
+       "doc_id": 8780,
+       "preview": "http://localhost:8765/view/8780",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8780&idx=2"
+      }
+     },
+     {
+      "sheet": "Export_Schema",
+      "sheet_index": 2,
+      "cell": "F16",
+      "formula": "=IF(AND([@jurisdiction_family]=\"CCPA/CPRA\",[@extension_notice_date]<>\"\"),45,0)",
+      "status": "unsupported",
+      "result": "cannot read '[@jurisdicti'",
+      "link": {
+       "doc_id": 8780,
+       "preview": "http://localhost:8765/view/8780",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8780&idx=2"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 8707,
+   "file_name": "customer-support-data-purge-tracker-may-2023-export.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.5 Customer Privacy and Data Processing Terms/customer-support-data-purge-tracker-may-2023-export.xlsx",
+   "preview": "http://localhost:8765/view/8707"
+  },
+  {
+   "doc_id": 8780,
+   "file_name": "privacy-rights-request-ticket-export-january-to-march-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.5 Customer Privacy and Data Processing Terms/privacy-rights-request-ticket-export-january-to-march-2023.xlsx",
+   "preview": "http://localhost:8765/view/8780"
+  }
+ ],
+ "search_text": "export enterprise-software-diversification 5.0 Commercial Contracts/5.5 Customer Privacy and Data Processing Terms 2 documents (2 xlsx) in “5.0 Commercial Contracts/5.5 Customer Privacy and Data Processing Terms” share the phrase “export”. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 45 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example customer-support-data-purge-tracker-may-2023-export.xlsx stands out for support, case, purge, inventory. workbook control field text value date title customer data effective Novavault Systems, Inc."
+}

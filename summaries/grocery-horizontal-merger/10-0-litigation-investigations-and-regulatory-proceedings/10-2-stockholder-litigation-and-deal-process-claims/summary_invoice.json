@@ -1,0 +1,663 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/10-0-litigation-investigations-and-regulatory-proceedings-10-2-stockholder-litig/invoice",
+ "deal": "grocery-horizontal-merger",
+ "folder": "10.0 Litigation Investigations and Regulatory Proceedings/10.2 Stockholder Litigation and Deal Process Claims",
+ "cluster_phrase": "invoice",
+ "cluster_slug": "invoice",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “10.0 Litigation Investigations and Regulatory Proceedings/10.2 Stockholder Litigation and Deal Process Claims” share the phrase “invoice”. Companies named in many of them: Cottonwood Companies, Inc. Sheets they share: Cover. 2 workbooks with 8 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example cornerstone-and-harborlight-expert-invoice-register-cottonwo stands out for expert, support, pemberton, valuation.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "effective",
+   "workbook",
+   "title",
+   "cottonwood"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Service Period Start",
+    "workbooks": 2
+   },
+   {
+    "name": "Service Period End",
+    "workbooks": 2
+   },
+   {
+    "name": "Matter",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Number",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 18201,
+   "largest": 26240
+  },
+  "per_document": [
+   {
+    "doc_id": 13876,
+    "file_name": "cornerstone-and-harborlight-expert-invoice-register-cottonwood-stockho.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "expert",
+     "support",
+     "pemberton",
+     "valuation",
+     "accounting",
+     "harborlight",
+     "cornerstone",
+     "consultant"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cornerstone Valuation Analytics LLC",
+      "Harborlight Forensics Group LLC",
+      "Cottonwood Companies Inc"
+     ],
+     "sheets": [
+      "Expert Summary",
+      "Expert Invoice Register",
+      "Cornerstone Detail",
+      "Harborlight Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 13926,
+    "file_name": "verrill-danforth-approved-invoice-ledger-ironhold-director-defense-feb.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "affiliated",
+     "director",
+     "verrill",
+     "danforth",
+     "defense",
+     "undertaking",
+     "holdings",
+     "grocery"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Ironhold Grocery Holdings, LP"
+     ],
+     "sheets": [
+      "Invoice Ledger",
+      "Invoice Detail Input",
+      "Period Summary",
+      "Payment Status"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 8,
+  "formula_status": {
+   "ok": 8
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 13869,
+    "refs": 19,
+    "link": {
+     "doc_id": 13869,
+     "preview": "http://localhost:8765/view/13869"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 13876,
+    "file_name": "cornerstone-and-harborlight-expert-invoice-register-cottonwood-stockho.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 20,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Effective Date",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=0"
+      }
+     },
+     {
+      "name": "Expert Summary",
+      "rows": 4,
+      "columns": 18,
+      "headers": [
+       "Line ID",
+       "Matter",
+       "Case Number",
+       "Vendor or Group",
+       "Expert Role",
+       "Lead Professional",
+       "Primary Workstreams",
+       "Reporting Period Start"
+      ],
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=1"
+      }
+     },
+     {
+      "name": "Expert Invoice Register",
+      "rows": 9,
+      "columns": 21,
+      "headers": [
+       "Invoice Number",
+       "Invoice Date",
+       "Vendor",
+       "Lead Professional",
+       "Expert Role",
+       "Workstream",
+       "Service Period",
+       "Service Period Start"
+      ],
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=2"
+      }
+     },
+     {
+      "name": "Cornerstone Detail",
+      "rows": 6,
+      "columns": 15,
+      "headers": [
+       "Invoice Number",
+       "Invoice Date",
+       "Vendor",
+       "Lead Professional",
+       "Service Period",
+       "Workstream",
+       "Submitted Amount",
+       "Adjustment Amount"
+      ],
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=3"
+      }
+     },
+     {
+      "name": "Harborlight Detail",
+      "rows": 6,
+      "columns": 15,
+      "headers": [
+       "Invoice Number",
+       "Invoice Date",
+       "Vendor",
+       "Lead Professional",
+       "Service Period",
+       "Workstream",
+       "Submitted Amount",
+       "Adjustment Amount"
+      ],
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=4"
+      }
+     },
+     {
+      "name": "Quarterly Rollforward",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Quarter",
+       "Service Period Start",
+       "Service Period End",
+       "Cornerstone Invoice Number",
+       "Cornerstone Approved Amount",
+       "Harborlight Invoice Number",
+       "Harborlight Approved Amount",
+       "Combined Approved Amount"
+      ],
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=5"
+      }
+     },
+     {
+      "name": "Workstreams and Services",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Workstream Code",
+       "Vendor",
+       "Lead Professional",
+       "Expert Role",
+       "Service Description",
+       "Supporting Analysis Category",
+       "Reporting Period Start",
+       "Reporting Period End"
+      ],
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=6"
+      }
+     },
+     {
+      "name": "Approval Metadata",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Person or Organization",
+       "Employer",
+       "Title or Entity Role",
+       "Register Role",
+       "Cost Categories",
+       "Scope Reflected in Workbook",
+       "Date Reflected",
+       "Approval Sequence"
+      ],
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=7"
+      }
+     },
+     {
+      "name": "Matter Codes and Cost Categorie",
+      "rows": 4,
+      "columns": 13,
+      "headers": [
+       "Matter Cost Code",
+       "Matter",
+       "Case Number",
+       "Cost Category",
+       "Vendor or Group",
+       "Lead Professional",
+       "Pemberton Vale Reviewer",
+       "Cottonwood Legal Approver"
+      ],
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=8"
+      }
+     },
+     {
+      "name": "Billing Terms Reference",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Reference ID",
+       "Source Document",
+       "Section",
+       "Term Type",
+       "Term or Reference",
+       "Workbook Field",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=9"
+      }
+     },
+     {
+      "name": "Reconciliation Controls",
+      "rows": 12,
+      "columns": 7,
+      "headers": [
+       "Control ID",
+       "Control Description",
+       "Source Formula or Reference",
+       "Expected Amount or Count",
+       "Calculated Amount or Count",
+       "Difference",
+       "Control Status"
+      ],
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 8
+    },
+    "formulas": [
+     {
+      "sheet": "Reconciliation Controls",
+      "sheet_index": 10,
+      "cell": "C2",
+      "formula": "=COUNTIFS('Expert Invoice Register'!C:C,\"Cornerstone Valuation Analytics LLC\")",
+      "status": "ok",
+      "result": "4",
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=10"
+      }
+     },
+     {
+      "sheet": "Reconciliation Controls",
+      "sheet_index": 10,
+      "cell": "C3",
+      "formula": "=SUMIFS('Expert Invoice Register'!L:L,'Expert Invoice Register'!C:C,\"Cornerstone Valuation Analytics LLC\")",
+      "status": "ok",
+      "result": "2550000 (2,550,000)",
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=10"
+      }
+     },
+     {
+      "sheet": "Reconciliation Controls",
+      "sheet_index": 10,
+      "cell": "C4",
+      "formula": "=SUMIFS('Expert Invoice Register'!N:N,'Expert Invoice Register'!C:C,\"Cornerstone Valuation Analytics LLC\")",
+      "status": "ok",
+      "result": "2550000 (2,550,000)",
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=10"
+      }
+     },
+     {
+      "sheet": "Reconciliation Controls",
+      "sheet_index": 10,
+      "cell": "C5",
+      "formula": "=COUNTIFS('Expert Invoice Register'!C:C,\"Harborlight Forensics Group LLC\")",
+      "status": "ok",
+      "result": "4",
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=10"
+      }
+     },
+     {
+      "sheet": "Reconciliation Controls",
+      "sheet_index": 10,
+      "cell": "C6",
+      "formula": "=SUMIFS('Expert Invoice Register'!L:L,'Expert Invoice Register'!C:C,\"Harborlight Forensics Group LLC\")",
+      "status": "ok",
+      "result": "1700000 (1,700,000)",
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=10"
+      }
+     },
+     {
+      "sheet": "Reconciliation Controls",
+      "sheet_index": 10,
+      "cell": "C7",
+      "formula": "=SUMIFS('Expert Invoice Register'!N:N,'Expert Invoice Register'!C:C,\"Harborlight Forensics Group LLC\")",
+      "status": "ok",
+      "result": "1700000 (1,700,000)",
+      "link": {
+       "doc_id": 13876,
+       "preview": "http://localhost:8765/view/13876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13876&idx=10"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 13926,
+    "file_name": "verrill-danforth-approved-invoice-ledger-ironhold-director-defense-feb.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 16,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 13926,
+       "preview": "http://localhost:8765/view/13926",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13926&idx=0"
+      }
+     },
+     {
+      "name": "Invoice Ledger",
+      "rows": 18,
+      "columns": 26,
+      "headers": [
+       "Invoice Number",
+       "Invoice Date",
+       "Service Period Start",
+       "Service Period End",
+       "Service Period Label",
+       "Matter",
+       "Matter Number",
+       "Payee"
+      ],
+      "link": {
+       "doc_id": 13926,
+       "preview": "http://localhost:8765/view/13926",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13926&idx=1"
+      }
+     },
+     {
+      "name": "Invoice Detail Input",
+      "rows": 18,
+      "columns": 10,
+      "headers": [
+       "Invoice Number",
+       "Invoice Date",
+       "Service Period Label",
+       "Fees",
+       "Expenses",
+       "Approved Amount",
+       "Payment Status",
+       "Payment Date"
+      ],
+      "link": {
+       "doc_id": 13926,
+       "preview": "http://localhost:8765/view/13926",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13926&idx=2"
+      }
+     },
+     {
+      "name": "Period Summary",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Reporting Period",
+       "Service Period Start",
+       "Service Period End",
+       "Payee",
+       "Advancement Payor",
+       "Invoice Classification",
+       "Invoice Count",
+       "Approved Fees"
+      ],
+      "link": {
+       "doc_id": 13926,
+       "preview": "http://localhost:8765/view/13926",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13926&idx=3"
+      }
+     },
+     {
+      "name": "Payment Status",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Payment Status",
+       "Invoice Count",
+       "Approved Amount",
+       "Paid Amount",
+       "Pending Amount",
+       "As-of Date",
+       "Payee",
+       "Advancement Payor"
+      ],
+      "link": {
+       "doc_id": 13926,
+       "preview": "http://localhost:8765/view/13926",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13926&idx=4"
+      }
+     },
+     {
+      "name": "Advancement Coding",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Advancement Code",
+       "Code Description",
+       "Payee",
+       "Advancement Payor",
+       "Invoice Classification",
+       "Cottonwood Company-Counsel Invoice",
+       "Indemnified-Party Classification",
+       "Undertaking Status"
+      ],
+      "link": {
+       "doc_id": 13926,
+       "preview": "http://localhost:8765/view/13926",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13926&idx=5"
+      }
+     },
+     {
+      "name": "Matter Parties",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Role",
+       "Name",
+       "Entity Type / Title",
+       "Address / Jurisdiction / Identifier",
+       "Ledger Usage"
+      ],
+      "link": {
+       "doc_id": 13926,
+       "preview": "http://localhost:8765/view/13926",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13926&idx=6"
+      }
+     },
+     {
+      "name": "Checks",
+      "rows": 8,
+      "columns": 5,
+      "headers": [
+       "Check Name",
+       "Expected Amount",
+       "Calculated Amount",
+       "Variance",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 13926,
+       "preview": "http://localhost:8765/view/13926",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13926&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 13876,
+   "file_name": "cornerstone-and-harborlight-expert-invoice-register-cottonwood-stockho.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/10.0 Litigation Investigations and Regulatory Proceedings/10.2 Stockholder Litigation and Deal Process Claims/cornerstone-and-harborlight-expert-invoice-register-cottonwood-stockho.xlsx",
+   "preview": "http://localhost:8765/view/13876"
+  },
+  {
+   "doc_id": 13926,
+   "file_name": "verrill-danforth-approved-invoice-ledger-ironhold-director-defense-feb.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/10.0 Litigation Investigations and Regulatory Proceedings/10.2 Stockholder Litigation and Deal Process Claims/verrill-danforth-approved-invoice-ledger-ironhold-director-defense-feb.xlsx",
+   "preview": "http://localhost:8765/view/13926"
+  }
+ ],
+ "search_text": "invoice grocery-horizontal-merger 10.0 Litigation Investigations and Regulatory Proceedings/10.2 Stockholder Litigation and Deal Process Claims 2 documents (2 xlsx) in “10.0 Litigation Investigations and Regulatory Proceedings/10.2 Stockholder Litigation and Deal Process Claims” share the phrase “invoice”. Companies named in many of them: Cottonwood Companies, Inc. Sheets they share: Cover. 2 workbooks with 8 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example cornerstone-and-harborlight-expert-invoice-register-cottonwo stands out for expert, support, pemberton, valuation. cover field text value number date effective workbook title cottonwood Cottonwood Companies, Inc."
+}

@@ -1,0 +1,535 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/2-0-financial-information-2-4-cash-working-capital-and-debt-like-items/accounts",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items",
+ "cluster_phrase": "accounts",
+ "cluster_slug": "accounts",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items” share the phrase “accounts”. Companies named in many of them: Sentinel Cloud UK Ltd., Sentinel Cloud Security, Inc. Sheets they share: 00 Cover_Control. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example accounts-payable-and-accrued-expenses-support-december-31-20 stands out for payable, vend, paid, expenses.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "text",
+   "field",
+   "value",
+   "date",
+   "number",
+   "currency",
+   "workbook",
+   "reference"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud UK Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "00 Cover_Control",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Workbook Reference",
+    "workbooks": 2
+   },
+   {
+    "name": "Workbook Caption",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Section",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Number",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Currency",
+    "workbooks": 2
+   },
+   {
+    "name": "Agreement Reference",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-12-31",
+   "2024-12-31"
+  ],
+  "size_chars": {
+   "smallest": 34519,
+   "largest": 84610
+  },
+  "per_document": [
+   {
+    "doc_id": 3727,
+    "file_name": "accounts-payable-and-accrued-expenses-support-december-31-2024.xlsx",
+    "date": "2024-12-31",
+    "distinct_terms": [
+     "payable",
+     "vend",
+     "paid",
+     "expenses",
+     "accrued",
+     "vendor",
+     "liability",
+     "payroll"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Atlas Vector Holdings, LLC",
+      "CloudForge Infrastructure, Inc.",
+      "Orion Web Services LLC"
+     ],
+     "sheets": [
+      "01 CL_Summary",
+      "02 Classification_Legend",
+      "03 Vendor_Master",
+      "04 Vendor_AP_Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 3763,
+    "file_name": "trade-accounts-receivable-aging-and-allowance-support-december-31-2024.xlsx",
+    "date": "2024-12-31",
+    "distinct_terms": [
+     "receivable",
+     "asset",
+     "allowance",
+     "dispute",
+     "blocked",
+     "collections",
+     "reserve",
+     "routine"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Westbrook Defense Systems, Inc.",
+      "Northstar Retail Systems LLC",
+      "Huxley Pharmaceuticals Inc."
+     ],
+     "sheets": [
+      "01 AR_Aging_Summary",
+      "02 AR_Aging_Detail",
+      "03 Dispute_Blocked_Register",
+      "04 Allowance_Support"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 3758,
+    "refs": 40,
+    "link": {
+     "doc_id": 3758,
+     "preview": "http://localhost:8765/view/3758"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 3727,
+    "file_name": "accounts-payable-and-accrued-expenses-support-december-31-2024.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "00 Cover_Control",
+      "rows": 27,
+      "columns": 6,
+      "headers": [
+       "Section",
+       "Field",
+       "Value",
+       "Currency",
+       "Workbook Reference",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3727,
+       "preview": "http://localhost:8765/view/3727",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3727&idx=0"
+      }
+     },
+     {
+      "name": "01 CL_Summary",
+      "rows": 25,
+      "columns": 9,
+      "headers": [
+       "Line Number",
+       "Caption",
+       "Subcaption",
+       "NWC Classification",
+       "Included in Base NWC",
+       "Recorded Amount USD",
+       "NWC Signed Amount USD",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 3727,
+       "preview": "http://localhost:8765/view/3727",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3727&idx=1"
+      }
+     },
+     {
+      "name": "02 Classification_Legend",
+      "rows": 21,
+      "columns": 8,
+      "headers": [
+       "Classification Code",
+       "Classification Name",
+       "NWC Treatment",
+       "Agreement Reference",
+       "Workbook Caption",
+       "Related Amount / Value",
+       "Source / Related Party",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3727,
+       "preview": "http://localhost:8765/view/3727",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3727&idx=2"
+      }
+     },
+     {
+      "name": "03 Vendor_Master",
+      "rows": 31,
+      "columns": 10,
+      "headers": [
+       "Vendor ID",
+       "Vendor Legal Name",
+       "Vendor Short Name",
+       "Vendor Type",
+       "Jurisdiction",
+       "Default Currency",
+       "Primary Entity",
+       "Primary Contract / Reference"
+      ],
+      "link": {
+       "doc_id": 3727,
+       "preview": "http://localhost:8765/view/3727",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3727&idx=3"
+      }
+     },
+     {
+      "name": "04 Vendor_AP_Detail",
+      "rows": 43,
+      "columns": 22,
+      "headers": [
+       "AP Line ID",
+       "Vendor Legal Name",
+       "Vendor ID",
+       "Vendor Short Name",
+       "Entity",
+       "Invoice Number",
+       "Invoice Date",
+       "Service Period Start"
+      ],
+      "link": {
+       "doc_id": 3727,
+       "preview": "http://localhost:8765/view/3727",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3727&idx=4"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 3763,
+    "file_name": "trade-accounts-receivable-aging-and-allowance-support-december-31-2024.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00 Cover_Control",
+      "rows": 27,
+      "columns": 6,
+      "headers": [
+       "Section",
+       "Field",
+       "Value",
+       "Currency",
+       "Workbook Reference",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3763,
+       "preview": "http://localhost:8765/view/3763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3763&idx=0"
+      }
+     },
+     {
+      "name": "01 AR_Aging_Summary",
+      "rows": 25,
+      "columns": 12,
+      "headers": [
+       "Summary Line ID",
+       "Category",
+       "Description",
+       "Invoice Count",
+       "Invoice Currency",
+       "Local Amount",
+       "FX Rate to USD",
+       "Amount USD"
+      ],
+      "link": {
+       "doc_id": 3763,
+       "preview": "http://localhost:8765/view/3763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3763&idx=1"
+      }
+     },
+     {
+      "name": "02 AR_Aging_Detail",
+      "rows": 106,
+      "columns": 20,
+      "headers": [
+       "AR Line ID",
+       "Customer Name",
+       "Customer / Reseller Type",
+       "Invoice Number",
+       "Contract Reference",
+       "Entity",
+       "Aging As Of Date",
+       "Invoice Currency"
+      ],
+      "link": {
+       "doc_id": 3763,
+       "preview": "http://localhost:8765/view/3763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3763&idx=2"
+      }
+     },
+     {
+      "name": "03 Dispute_Blocked_Register",
+      "rows": 13,
+      "columns": 15,
+      "headers": [
+       "Register Line ID",
+       "Customer / Reseller Name",
+       "Invoice Number",
+       "Receivable Type",
+       "Invoice Currency",
+       "Amount Subject to Dispute / Credit / Block Local",
+       "FX Rate to USD",
+       "Amount Subject to Dispute / Credit / Block USD"
+      ],
+      "link": {
+       "doc_id": 3763,
+       "preview": "http://localhost:8765/view/3763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3763&idx=3"
+      }
+     },
+     {
+      "name": "04 Allowance_Support",
+      "rows": 19,
+      "columns": 12,
+      "headers": [
+       "Allowance Line ID",
+       "Allowance Component",
+       "Effective Date",
+       "Reserve Methodology",
+       "Reserve Base USD",
+       "Reserve Rate",
+       "Allowance Amount USD",
+       "Specific Reserve Customer / Invoice"
+      ],
+      "link": {
+       "doc_id": 3763,
+       "preview": "http://localhost:8765/view/3763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3763&idx=4"
+      }
+     },
+     {
+      "name": "05 Collections_Notes",
+      "rows": 31,
+      "columns": 10,
+      "headers": [
+       "Note ID",
+       "Customer / Reseller Name",
+       "Invoice Number(s)",
+       "Note Date",
+       "Note Type",
+       "Source / Reference",
+       "Collection Status",
+       "Working-Capital Classification"
+      ],
+      "link": {
+       "doc_id": 3763,
+       "preview": "http://localhost:8765/view/3763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3763&idx=5"
+      }
+     },
+     {
+      "name": "06 FX_Rates",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Currency Code",
+       "Currency Name",
+       "FX Rate to USD",
+       "Rate Expression",
+       "Effective Date",
+       "Used For",
+       "Source Sheet",
+       "Formula / Notes"
+      ],
+      "link": {
+       "doc_id": 3763,
+       "preview": "http://localhost:8765/view/3763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3763&idx=6"
+      }
+     },
+     {
+      "name": "07 NWC_Classification_Map",
+      "rows": 17,
+      "columns": 9,
+      "headers": [
+       "Classification Line ID",
+       "Agreement Reference",
+       "Workbook Caption",
+       "Component Type",
+       "Included in NWC",
+       "Working-Capital Classification",
+       "Amount USD",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 3763,
+       "preview": "http://localhost:8765/view/3763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3763&idx=7"
+      }
+     },
+     {
+      "name": "08 Control_Tie_Out",
+      "rows": 43,
+      "columns": 7,
+      "headers": [
+       "Control ID",
+       "Control Area",
+       "Expected Value / Amount",
+       "Calculated Value / Amount",
+       "Difference",
+       "Source Sheet",
+       "Control Formula / Method"
+      ],
+      "link": {
+       "doc_id": 3763,
+       "preview": "http://localhost:8765/view/3763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3763&idx=8"
+      }
+     },
+     {
+      "name": "09 Data_Dictionary",
+      "rows": 100,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Field Name",
+       "Data Type",
+       "Definition",
+       "Allowed Values / Format"
+      ],
+      "link": {
+       "doc_id": 3763,
+       "preview": "http://localhost:8765/view/3763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3763&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3727,
+   "file_name": "accounts-payable-and-accrued-expenses-support-december-31-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024-12-31",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items/accounts-payable-and-accrued-expenses-support-december-31-2024.xlsx",
+   "preview": "http://localhost:8765/view/3727"
+  },
+  {
+   "doc_id": 3763,
+   "file_name": "trade-accounts-receivable-aging-and-allowance-support-december-31-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024-12-31",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items/trade-accounts-receivable-aging-and-allowance-support-december-31-2024.xlsx",
+   "preview": "http://localhost:8765/view/3763"
+  }
+ ],
+ "search_text": "accounts cybersecurity-tuck-in 2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items 2 documents (2 xlsx) in “2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items” share the phrase “accounts”. Companies named in many of them: Sentinel Cloud UK Ltd., Sentinel Cloud Security, Inc. Sheets they share: 00 Cover_Control. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example accounts-payable-and-accrued-expenses-support-december-31-20 stands out for payable, vend, paid, expenses. cover control text field value date number currency workbook reference Sentinel Cloud UK Ltd. Sentinel Cloud Security, Inc."
+}

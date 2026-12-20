@@ -1,0 +1,641 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/8-0-intellectual-property-and-technology-8-4-product-specifications-and-digital/ironkids-nation-account",
+ "deal": "sports-media-consolidation",
+ "folder": "8.0 Intellectual Property and Technology/8.4 Product Specifications and Digital Platform Records",
+ "cluster_phrase": "ironkids nation account",
+ "cluster_slug": "ironkids-nation-account",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 docx) in “8.0 Intellectual Property and Technology/8.4 Product Specifications and Digital Platform Records” share the phrase “ironkids nation account”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc. 19 tables in 1 document. 1 workbooks with 10 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example ironkids-nation-account-age-buckets-and-parent-verification- stands out for lambda, last, integer, days.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "export",
+   "metadata",
+   "text",
+   "value",
+   "title",
+   "parent",
+   "verification",
+   "fields",
+   "platform",
+   "date"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 6947,
+   "largest": 97764
+  },
+  "per_document": [
+   {
+    "doc_id": 37403,
+    "file_name": "ironkids-nation-account-age-buckets-and-parent-verification-fields-202.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "lambda",
+     "last",
+     "integer",
+     "days",
+     "datetime",
+     "count",
+     "region",
+     "country"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Export Metadata",
+      "Age Bucket Totals",
+      "Under-13 Account Export",
+      "Parent Verification Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 37404,
+    "file_name": "ironkids-nation-account-creation-flow-v4-2.docx",
+    "date": null,
+    "distinct_terms": [
+     "privacy",
+     "registration",
+     "required",
+     "service",
+     "submission",
+     "release",
+     "support",
+     "must"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Platform Operator Ironclad Productions, LLC",
+      "Product / Engineering",
+      "1.  Executive Summary",
+      "2.  Product Ownership, Operating Context, and Reference Materials"
+     ],
+     "numbers": [],
+     "companies": [
+      "Product Owner Ironclad Wrestling Enterprises, Inc.",
+      "Platform Operator Ironclad Productions, LLC",
+      "Ironclad Productions, LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 2
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 19,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 37404,
+    "file_name": "ironkids-nation-account-creation-flow-v4-2.docx",
+    "table_index": 8,
+    "rows": 22,
+    "columns": 5,
+    "header": [
+     "Requirement ID",
+     "Requirement",
+     "Priority",
+     "Acceptance Criteria",
+     "Owner"
+    ],
+    "first_rows": [
+     [
+      "FR-001",
+      "The flow must identify the product specification a",
+      "Must",
+      "Title block, footer, release record, and traceabil",
+      "IWE Product"
+     ],
+     [
+      "FR-002",
+      "The release date must be November 15, 2022.",
+      "Must",
+      "Cover page, release overview, revision history, an",
+      "IWE Product"
+     ]
+    ],
+    "introduced_by": "9.1 Functional Requirements Table",
+    "summary": "22 rows x 5 columns: Requirement ID, Requirement, Priority, Acceptance Criteria, Owner",
+    "link": {
+     "doc_id": 37404,
+     "preview": "http://localhost:8765/view/37404?q=%22Requirement+ID%22"
+    }
+   },
+   {
+    "doc_id": 37404,
+    "file_name": "ironkids-nation-account-creation-flow-v4-2.docx",
+    "table_index": 15,
+    "rows": 21,
+    "columns": 5,
+    "header": [
+     "Test ID",
+     "Scenario",
+     "Steps",
+     "Expected Result",
+     "Requirement Coverage"
+    ],
+    "first_rows": [
+     [
+      "QA-001",
+      "Specification metadata",
+      "Open released document.",
+      "Title shows IronKids Nation Account Creation Flow ",
+      "FR-001, FR-002"
+     ],
+     [
+      "QA-002",
+      "Operating context statement",
+      "Review executive summary.",
+      "Document states IronKids registration is part of I",
+      "FR-003"
+     ]
+    ],
+    "introduced_by": "16.1 QA Test Matrix",
+    "summary": "21 rows x 5 columns: Test ID, Scenario, Steps, Expected Result, Requirement Coverage",
+    "link": {
+     "doc_id": 37404,
+     "preview": "http://localhost:8765/view/37404?q=%22Test+ID%22"
+    }
+   },
+   {
+    "doc_id": 37404,
+    "file_name": "ironkids-nation-account-creation-flow-v4-2.docx",
+    "table_index": 7,
+    "rows": 14,
+    "columns": 7,
+    "header": [
+     "Field Name",
+     "UI Label",
+     "Required Condition",
+     "Data Type",
+     "Validation",
+     "Stored",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "display_name",
+      "Display Name",
+      "Required for all accounts",
+      "String",
+      "Length and profanity filter",
+      "Yes",
+      "Shown in IronKids Nation UI."
+     ],
+     [
+      "username",
+      "Username",
+      "Required for all accounts",
+      "String",
+      "Uniqueness, allowed characters, length",
+      "Yes",
+      "Login or display identifier."
+     ]
+    ],
+    "introduced_by": "8.1 Registration Fields Overview",
+    "summary": "14 rows x 7 columns: Field Name, UI Label, Required Condition, Data Type, Validation, Stored",
+    "link": {
+     "doc_id": 37404,
+     "preview": "http://localhost:8765/view/37404?q=%22Field+Name%22"
+    }
+   },
+   {
+    "doc_id": 37404,
+    "file_name": "ironkids-nation-account-creation-flow-v4-2.docx",
+    "table_index": 13,
+    "rows": 13,
+    "columns": 7,
+    "header": [
+     "Data Element",
+     "Source",
+     "Required / Conditional",
+     "Storage Location",
+     "Retention Class",
+     "Privacy Category",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "account_id",
+      "System",
+      "Required",
+      "Account profile table",
+      "Account lifecycle",
+      "Identifier",
+      "Generated."
+     ],
+     [
+      "username",
+      "User",
+      "Required",
+      "Account profile table",
+      "Account lifecycle",
+      "Identifier/account information",
+      "Unique."
+     ]
+    ],
+    "introduced_by": "11.6 Data Model",
+    "summary": "13 rows x 7 columns: Data Element, Source, Required / Conditional, Storage Location, Retention Class, Privacy Category",
+    "link": {
+     "doc_id": 37404,
+     "preview": "http://localhost:8765/view/37404?q=%22Data+Element%22"
+    }
+   },
+   {
+    "doc_id": 37404,
+    "file_name": "ironkids-nation-account-creation-flow-v4-2.docx",
+    "table_index": 3,
+    "rows": 18,
+    "columns": 3,
+    "header": [
+     "Term",
+     "Definition",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "IronKids Nation",
+      "IWE child and family digital experience using an a",
+      "Refers to the account creation surface and related"
+     ],
+     [
+      "Specification Name",
+      "IronKids Nation Account Creation Flow v4.2.",
+      "Used in the title, release metadata, API examples,"
+     ]
+    ],
+    "introduced_by": "4. Definitions",
+    "summary": "18 rows x 3 columns: Term, Definition, Notes",
+    "link": {
+     "doc_id": 37404,
+     "preview": "http://localhost:8765/view/37404?q=%22Term%22"
+    }
+   },
+   {
+    "doc_id": 37404,
+    "file_name": "ironkids-nation-account-creation-flow-v4-2.docx",
+    "table_index": 18,
+    "rows": 10,
+    "columns": 5,
+    "header": [
+     "Code",
+     "HTTP Status",
+     "Condition",
+     "User Message",
+     "Internal Handling"
+    ],
+    "first_rows": [
+     [
+      "IKN400BIRTHDATE_REQUIRED",
+      "400",
+      "birthdate blank",
+      "“Enter a birthdate to continue.”",
+      "Block submission."
+     ],
+     [
+      "IKN400BIRTHDATE_INVALID",
+      "400",
+      "invalid date",
+      "“Enter a valid birthdate.”",
+      "Block submission."
+     ]
+    ],
+    "introduced_by": "Appendix C — API Error Codes",
+    "summary": "10 rows x 5 columns: Code, HTTP Status, Condition, User Message, Internal Handling",
+    "link": {
+     "doc_id": 37404,
+     "preview": "http://localhost:8765/view/37404?q=%22Code%22"
+    }
+   },
+   {
+    "doc_id": 37404,
+    "file_name": "ironkids-nation-account-creation-flow-v4-2.docx",
+    "table_index": 9,
+    "rows": 10,
+    "columns": 4,
+    "header": [
+     "Condition",
+     "Message",
+     "Placement",
+     "Blocking?"
+    ],
+    "first_rows": [
+     [
+      "Missing birthdate",
+      "“Enter a birthdate to continue.”",
+      "Inline below birthdate",
+      "Yes"
+     ],
+     [
+      "Invalid birthdate",
+      "“Enter a valid birthdate.”",
+      "Inline below birthdate",
+      "Yes"
+     ]
+    ],
+    "introduced_by": "10.5 Error Messages and Empty States",
+    "summary": "10 rows x 4 columns: Condition, Message, Placement, Blocking?",
+    "link": {
+     "doc_id": 37404,
+     "preview": "http://localhost:8765/view/37404?q=%22Condition%22"
+    }
+   },
+   {
+    "doc_id": 37404,
+    "file_name": "ironkids-nation-account-creation-flow-v4-2.docx",
+    "table_index": 17,
+    "rows": 9,
+    "columns": 4,
+    "header": [
+     "Required Feature / Product Fact",
+     "Where Implemented in Spec",
+     "Functional Requirement",
+     "QA Test"
+    ],
+    "first_rows": [
+     [
+      "Specification name is IronKids Nation Account Crea",
+      "Header, Section 1, Section 5.1",
+      "FR-001",
+      "QA-001"
+     ],
+     [
+      "Release date is November 15, 2022",
+      "Header, Approval and Revision History, Section 5.1",
+      "FR-002",
+      "QA-001"
+     ]
+    ],
+    "introduced_by": "Appendix A — Requirements Traceability Matrix",
+    "summary": "9 rows x 4 columns: Required Feature / Product Fact, Where Implemented in Spec, Functional Requirement, QA Test",
+    "link": {
+     "doc_id": 37404,
+     "preview": "http://localhost:8765/view/37404?q=%22Required+Feature++Product+Fact%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 10,
+  "formula_status": {
+   "unsupported": 10
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 37403,
+    "file_name": "ironkids-nation-account-age-buckets-and-parent-verification-fields-202.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Export Metadata",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "metadata_key",
+       "metadata_value"
+      ],
+      "link": {
+       "doc_id": 37403,
+       "preview": "http://localhost:8765/view/37403",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37403&idx=0"
+      }
+     },
+     {
+      "name": "Age Bucket Totals",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "age_band",
+       "birthdate_start",
+       "birthdate_end",
+       "account_status",
+       "active_account_total",
+       "share_of_under_13_active"
+      ],
+      "link": {
+       "doc_id": 37403,
+       "preview": "http://localhost:8765/view/37403",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37403&idx=1"
+      }
+     },
+     {
+      "name": "Under-13 Account Export",
+      "rows": 2,
+      "columns": 16,
+      "headers": [
+       "platform",
+       "export_date",
+       "account_id_hash",
+       "birthdate",
+       "age_as_of_export",
+       "age_band",
+       "parent_email (email text)",
+       "parent_verified_at"
+      ],
+      "link": {
+       "doc_id": 37403,
+       "preview": "http://localhost:8765/view/37403",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37403&idx=2"
+      }
+     },
+     {
+      "name": "Parent Verification Summary",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "age_band",
+       "account_status",
+       "active_account_total",
+       "parent_email_populated_count",
+       "parent_verified_at_blank_count",
+       "parent_verified_at_present_count"
+      ],
+      "link": {
+       "doc_id": 37403,
+       "preview": "http://localhost:8765/view/37403",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37403&idx=3"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 9,
+      "columns": 3,
+      "headers": [
+       "metric",
+       "source_or_formula",
+       "metric_value"
+      ],
+      "link": {
+       "doc_id": 37403,
+       "preview": "http://localhost:8765/view/37403",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37403&idx=4"
+      }
+     },
+     {
+      "name": "Field Definitions",
+      "rows": 17,
+      "columns": 5,
+      "headers": [
+       "field_name",
+       "data_type",
+       "definition",
+       "source_or_formula",
+       "blank_allowed"
+      ],
+      "link": {
+       "doc_id": 37403,
+       "preview": "http://localhost:8765/view/37403",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37403&idx=5"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 10
+    },
+    "formulas": [
+     {
+      "sheet": "Under-13 Account Export",
+      "sheet_index": 2,
+      "cell": "A2",
+      "formula": "=LET(n,46312,i,SEQUENCE(n),exp,DATE(2023,6,30),platform,MAKEARRAY(n,1,LAMBDA(r,c,\"IronKids Nation\")),exdate,MAKEARRAY(n,1,LAMBDA(r,c,\"2023-06-30\")),hash,MAP(i,LAMBDA(x,LOWER(RIGHT(REPT(\"0\",8)&DEC2HEX(",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 37403,
+       "preview": "http://localhost:8765/view/37403",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37403&idx=2"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 4,
+      "cell": "B4",
+      "formula": "=COUNTA(Under13Accounts[account_id_hash])",
+      "status": "unsupported",
+      "result": "table Under13Accounts[account_id_hash]",
+      "link": {
+       "doc_id": 37403,
+       "preview": "http://localhost:8765/view/37403",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37403&idx=4"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 4,
+      "cell": "B5",
+      "formula": "=COUNTIFS(Under13Accounts[account_status],\"active\",Under13Accounts[age_band],\"0-7\")",
+      "status": "unsupported",
+      "result": "table Under13Accounts[account_status]",
+      "link": {
+       "doc_id": 37403,
+       "preview": "http://localhost:8765/view/37403",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37403&idx=4"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 4,
+      "cell": "B6",
+      "formula": "=COUNTIFS(Under13Accounts[account_status],\"active\",Under13Accounts[age_band],\"8-10\")",
+      "status": "unsupported",
+      "result": "table Under13Accounts[account_status]",
+      "link": {
+       "doc_id": 37403,
+       "preview": "http://localhost:8765/view/37403",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37403&idx=4"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 4,
+      "cell": "B7",
+      "formula": "=COUNTIFS(Under13Accounts[account_status],\"active\",Under13Accounts[age_band],\"11-12\")",
+      "status": "unsupported",
+      "result": "table Under13Accounts[account_status]",
+      "link": {
+       "doc_id": 37403,
+       "preview": "http://localhost:8765/view/37403",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37403&idx=4"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 4,
+      "cell": "B8",
+      "formula": "=COUNTBLANK(Under13Accounts[parent_verified_at])",
+      "status": "unsupported",
+      "result": "function COUNTBLANK",
+      "link": {
+       "doc_id": 37403,
+       "preview": "http://localhost:8765/view/37403",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37403&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 37403,
+   "file_name": "ironkids-nation-account-age-buckets-and-parent-verification-fields-202.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/8.0 Intellectual Property and Technology/8.4 Product Specifications and Digital Platform Records/ironkids-nation-account-age-buckets-and-parent-verification-fields-202.xlsx",
+   "preview": "http://localhost:8765/view/37403"
+  },
+  {
+   "doc_id": 37404,
+   "file_name": "ironkids-nation-account-creation-flow-v4-2.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/8.0 Intellectual Property and Technology/8.4 Product Specifications and Digital Platform Records/ironkids-nation-account-creation-flow-v4-2.docx",
+   "preview": "http://localhost:8765/view/37404"
+  }
+ ],
+ "search_text": "ironkids nation account sports-media-consolidation 8.0 Intellectual Property and Technology/8.4 Product Specifications and Digital Platform Records 2 documents (1 xlsx, 1 docx) in “8.0 Intellectual Property and Technology/8.4 Product Specifications and Digital Platform Records” share the phrase “ironkids nation account”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc. 19 tables in 1 document. 1 workbooks with 10 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example ironkids-nation-account-age-buckets-and-parent-verification- stands out for lambda, last, integer, days. export metadata text value title parent verification fields platform date Ironclad Wrestling Enterprises, Inc."
+}

@@ -1,0 +1,585 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/6-0-supply-chain-purchasing-and-beverage-6-2-core-supplier-agreements/cornhaven-milling",
+ "deal": "restaurant-pe-buyout",
+ "folder": "6.0 Supply Chain Purchasing and Beverage/6.2 Core Supplier Agreements",
+ "cluster_phrase": "cornhaven milling",
+ "cluster_slug": "cornhaven-milling",
+ "parent_cluster": "cornhaven",
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "docx": 1,
+  "eml": 2
+ },
+ "summary": {
+  "text": "3 documents (2 eml, 1 docx) in “6.0 Supply Chain Purchasing and Beverage/6.2 Core Supplier Agreements” share the phrase “cornhaven milling”. They run from 2023 to 2024. Companies named in many of them: Franchise World Headquarters, LLC, Cornhaven Milling LLC. Wording they share: “Independent Franchisee Purchasing Cooperative” They contain 3 dollar amounts, from $32 to $640,000, and 121 percentages. 36 tables in 1 document. They differ in their subject matter: for example cornhaven-milling-boardwalk-wheat-flour-base-mix-specificati stands out for must, specification, allergen, packaging.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "boardwalk",
+   "wheat",
+   "flour",
+   "product",
+   "effective",
+   "version",
+   "subject",
+   "production",
+   "supply",
+   "purchasing"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Independent Franchisee Purchasing Cooperative",
+    "documents": 2,
+    "link": {
+     "doc_id": 33387,
+     "preview": "http://localhost:8765/view/33387?q=%22Independent+Franchisee+Purchasing+Cooperative%22",
+     "line": 25
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Franchise World Headquarters, LLC",
+    "documents": 3
+   },
+   {
+    "name": "Cornhaven Milling LLC",
+    "documents": 3
+   }
+  ],
+  "numbers": [
+   {
+    "text": "85%",
+    "kind": "percent",
+    "documents": 2,
+    "context": "This specification does not modify Section 5.1 — Boardwalk System Wheat Flour Requirements Commitment, including the 85% requirements commitment. Forecasting, p",
+    "link": {
+     "doc_id": 33387,
+     "preview": "http://localhost:8765/view/33387?q=%2285%22",
+     "line": 656
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 6658,
+   "largest": 163644
+  },
+  "per_document": [
+   {
+    "doc_id": 33387,
+    "file_name": "cornhaven-milling-boardwalk-wheat-flour-base-mix-specification-2023-03.docx",
+    "date": "2023",
+    "distinct_terms": [
+     "must",
+     "specification",
+     "allergen",
+     "packaging",
+     "page",
+     "required",
+     "enrichment",
+     "code"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Cornhaven Milling Boardwalk Wheat Flour Base Mix Specification 2023.03",
+      "BW-SWF-001",
+      "Franchisor Recipient, FWH and Boardwalk System Technical Recipient",
+      "Agreement and Program Cross-References"
+     ],
+     "numbers": [
+      "$31.80",
+      "12.6%",
+      "14%",
+      "12.2%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 33388,
+    "file_name": "cornhaven-milling-force-majeure-reservation-kansas-rail-delays.eml",
+    "date": null,
+    "distinct_terms": [
+     "truck",
+     "rail",
+     "allocation",
+     "substitution",
+     "mitigation",
+     "delay",
+     "weekly",
+     "lanes"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Reservation of Rights Under Force Majeure and Shipment Provisions",
+      "Kansas Rail Delay Event",
+      "Affected Shipment Window",
+      "Temporary Truck Substitution for Affected Lanes"
+     ],
+     "numbers": [
+      "92%",
+      "90%",
+      "80%",
+      "$640,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 33391,
+    "file_name": "cornhaven-milling-price-index-notice-2024-flour-program.eml",
+    "date": "2024",
+    "distinct_terms": [
+     "price",
+     "index",
+     "renewal",
+     "commodity",
+     "pass",
+     "base",
+     "attached",
+     "producer"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Request for updated 2024 purchase forecasts"
+     ],
+     "numbers": [
+      "5.75%",
+      "5.75%",
+      "5.75%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 3,
+   "percent": 121,
+   "quantity": 4
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$640,000",
+    "context": "Cornhaven currently estimates premium freight exposure of $640,000 for the temporary truck substitution plan.",
+    "link": {
+     "doc_id": 33388,
+     "preview": "http://localhost:8765/view/33388?q=%22640000%22",
+     "line": 45
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$640,000",
+    "context": "Cornhaven will circulate weekly premium freight updates against the $640,000 estimate.",
+    "link": {
+     "doc_id": 33388,
+     "preview": "http://localhost:8765/view/33388?q=%22640000%22",
+     "line": 69
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$31.80",
+    "context": "For 2023 pricing administration, BW-SWF-001 — Standard Sandwich Wheat Flour is listed in Annex I — 2023 Covered Product Pricing Schedule to the Second Amendment at $31.80 per cwt for the 2023 Pricing Period, subject to t",
+    "link": {
+     "doc_id": 33387,
+     "preview": "http://localhost:8765/view/33387?q=%2231.80%22",
+     "line": 655
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "14%",
+    "occurrences": 13
+   },
+   {
+    "text": "14.0%",
+    "occurrences": 10
+   },
+   {
+    "text": "0.48%",
+    "occurrences": 10
+   },
+   {
+    "text": "0.58%",
+    "occurrences": 10
+   },
+   {
+    "text": "12.6%",
+    "occurrences": 9
+   },
+   {
+    "text": "0.52%",
+    "occurrences": 9
+   },
+   {
+    "text": "12.2%",
+    "occurrences": 8
+   },
+   {
+    "text": "13.0%",
+    "occurrences": 8
+   }
+  ],
+  "dollar_range": [
+   "$32",
+   "$640,000"
+  ]
+ },
+ "tables": {
+  "count": 36,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 33387,
+    "file_name": "cornhaven-milling-boardwalk-wheat-flour-base-mix-specification-2023-03.docx",
+    "table_index": 2,
+    "rows": 106,
+    "columns": 3,
+    "header": [
+     "Section",
+     "Title",
+     "Page"
+    ],
+    "first_rows": [
+     [
+      "Front Matter",
+      "Cover Page",
+      "Page _"
+     ],
+     [
+      "Front Matter",
+      "Table of Contents",
+      "Page _"
+     ]
+    ],
+    "introduced_by": "Table of Contents",
+    "summary": "106 rows x 3 columns: Section, Title, Page",
+    "link": {
+     "doc_id": 33387,
+     "preview": "http://localhost:8765/view/33387?q=%22Section%22"
+    }
+   },
+   {
+    "doc_id": 33387,
+    "file_name": "cornhaven-milling-boardwalk-wheat-flour-base-mix-specification-2023-03.docx",
+    "table_index": 18,
+    "rows": 13,
+    "columns": 8,
+    "header": [
+     "Test Name",
+     "Cornhaven Method Reference",
+     "Sample Size",
+     "Frequency",
+     "Acceptance Criteria",
+     "COA Reporting Status",
+     "Responsible Function",
+     "Record Location"
+    ],
+    "first_rows": [
+     [
+      "Protein",
+      "CHV-QA-FLR-101",
+      "Representative flour sample, lot basis",
+      "Each production lot or shipment lot",
+      "12.2%–13.0%; target 12.6% on 14% moisture basis",
+      "Required",
+      "Quality Laboratory",
+      "Lot QA file / LIMS"
+     ],
+     [
+      "Moisture",
+      "CHV-QA-FLR-102",
+      "Representative flour sample, lot basis",
+      "Each production lot or shipment lot",
+      "Maximum 14.0%; target 13.5%",
+      "Required",
+      "Quality Laboratory",
+      "Lot QA file / LIMS"
+     ]
+    ],
+    "introduced_by": "The following form fields are maintained for each required or controlled test. Cornhaven may complete the fields using internal method numbe",
+    "summary": "13 rows x 8 columns: Test Name, Cornhaven Method Reference, Sample Size, Frequency, Acceptance Criteria, COA Reporting Status",
+    "link": {
+     "doc_id": 33387,
+     "preview": "http://localhost:8765/view/33387?q=%22Test+Name%22"
+    }
+   },
+   {
+    "doc_id": 33387,
+    "file_name": "cornhaven-milling-boardwalk-wheat-flour-base-mix-specification-2023-03.docx",
+    "table_index": 4,
+    "rows": 16,
+    "columns": 5,
+    "header": [
+     "Instrument",
+     "Effective Date",
+     "Parties",
+     "Subject Matter",
+     "Status"
+    ],
+    "first_rows": [
+     [
+      "Cornhaven Milling Boardwalk Wheat Flour Base Mix S",
+      "March 1, 2023",
+      "Cornhaven Milling LLC, Independent Franchisee Purc",
+      "Controlled material specification, allergen statem",
+      "Executed / controlled specification"
+     ],
+     [
+      "Cornhaven Milling Wheat Flour Supply Agreement",
+      "January 1, 2019",
+      "Cornhaven Milling LLC, Independent Franchisee Purc",
+      "National wheat flour supply program for Boardwalk ",
+      "Executed"
+     ]
+    ],
+    "introduced_by": "Document Index",
+    "summary": "16 rows x 5 columns: Instrument, Effective Date, Parties, Subject Matter, Status",
+    "link": {
+     "doc_id": 33387,
+     "preview": "http://localhost:8765/view/33387?q=%22Instrument%22"
+    }
+   },
+   {
+    "doc_id": 33387,
+    "file_name": "cornhaven-milling-boardwalk-wheat-flour-base-mix-specification-2023-03.docx",
+    "table_index": 23,
+    "rows": 8,
+    "columns": 9,
+    "header": [
+     "Non-Formula Material or Allergen",
+     "Storage Segregation",
+     "Production Sequencing",
+     "Cleaning Verification",
+     "Bulk Transfer Verification",
+     "Label Verification",
+     "Rework Restriction",
+     "Employee Training",
+     "Record Reference"
+    ],
+    "first_rows": [
+     [
+      "Sesame-containing materials",
+      "Separate storage or controlled staging required",
+      "Required where shared systems are used",
+      "Required after sesame-containing production on sha",
+      "Required for conveyors, bins, totes and loading sp",
+      "Confirm BW-SWF-001 remains “Contains: Wheat.”",
+      "Sesame-containing rework prohibited",
+      "Required"
+     ],
+     [
+      "Milk-containing materials",
+      "Segregate from BW-SWF-001 ingredients and packagin",
+      "Sequence to prevent cross-contact where applicable",
+      "Required if shared equipment is used",
+      "Verify shared transfer equipment is clean and clea",
+      "Confirm no milk declaration appears",
+      "Milk-containing rework prohibited",
+      "Required"
+     ]
+    ],
+    "introduced_by": "D.3 Cross-Contact Control Matrix",
+    "summary": "8 rows x 9 columns: Non-Formula Material or Allergen, Storage Segregation, Production Sequencing, Cleaning Verification, Bulk Transfer Verification, Label Verification",
+    "link": {
+     "doc_id": 33387,
+     "preview": "http://localhost:8765/view/33387?q=%22Non-Formula+Material+or+Allergen%22"
+    }
+   },
+   {
+    "doc_id": 33387,
+    "file_name": "cornhaven-milling-boardwalk-wheat-flour-base-mix-specification-2023-03.docx",
+    "table_index": 11,
+    "rows": 13,
+    "columns": 5,
+    "header": [
+     "Attribute",
+     "Target",
+     "Acceptance Range or Maximum",
+     "Release Status",
+     "COA Requirement"
+    ],
+    "first_rows": [
+     [
+      "Protein",
+      "12.6% on 14% moisture basis",
+      "12.2%–13.0%",
+      "Required for lot release",
+      "COA required"
+     ],
+     [
+      "Moisture",
+      "13.5%",
+      "Maximum 14.0%",
+      "Required for lot release",
+      "COA required"
+     ]
+    ],
+    "introduced_by": "The following table states the controlled technical quality and functional performance standards for Boardwalk Wheat Flour Base Mix. Unless ",
+    "summary": "13 rows x 5 columns: Attribute, Target, Acceptance Range or Maximum, Release Status, COA Requirement",
+    "link": {
+     "doc_id": 33387,
+     "preview": "http://localhost:8765/view/33387?q=%22Attribute%22"
+    }
+   },
+   {
+    "doc_id": 33387,
+    "file_name": "cornhaven-milling-boardwalk-wheat-flour-base-mix-specification-2023-03.docx",
+    "table_index": 14,
+    "rows": 13,
+    "columns": 5,
+    "header": [
+     "Process Step",
+     "Control Parameter",
+     "Target / Requirement",
+     "Record Required",
+     "Responsible Function"
+    ],
+    "first_rows": [
+     [
+      "Wheat receipt",
+      "Approved wheat lot and receiving inspection",
+      "No unapproved wheat lot",
+      "Receiving record",
+      "Receiving / Quality"
+     ],
+     [
+      "Wheat cleaning",
+      "Removal of dockage and foreign material",
+      "Clean wheat standard",
+      "Cleaning log",
+      "Milling Operations"
+     ]
+    ],
+    "introduced_by": "9.2 Process Control Table",
+    "summary": "13 rows x 5 columns: Process Step, Control Parameter, Target / Requirement, Record Required, Responsible Function",
+    "link": {
+     "doc_id": 33387,
+     "preview": "http://localhost:8765/view/33387?q=%22Process+Step%22"
+    }
+   },
+   {
+    "doc_id": 33387,
+    "file_name": "cornhaven-milling-boardwalk-wheat-flour-base-mix-specification-2023-03.docx",
+    "table_index": 17,
+    "rows": 13,
+    "columns": 5,
+    "header": [
+     "Attribute",
+     "Target",
+     "Acceptance Criteria",
+     "Test / Verification Status",
+     "COA Status"
+    ],
+    "first_rows": [
+     [
+      "Protein",
+      "12.6% on 14% moisture basis",
+      "12.2%–13.0% range",
+      "Lot or shipment-lot analytical test",
+      "Required"
+     ],
+     [
+      "Moisture",
+      "13.5%",
+      "14.0% maximum",
+      "Lot or shipment-lot analytical test",
+      "Required"
+     ]
+    ],
+    "introduced_by": "B.1 Technical Specification Table",
+    "summary": "13 rows x 5 columns: Attribute, Target, Acceptance Criteria, Test / Verification Status, COA Status",
+    "link": {
+     "doc_id": 33387,
+     "preview": "http://localhost:8765/view/33387?q=%22Attribute%22"
+    }
+   },
+   {
+    "doc_id": 33387,
+    "file_name": "cornhaven-milling-boardwalk-wheat-flour-base-mix-specification-2023-03.docx",
+    "table_index": 3,
+    "rows": 19,
+    "columns": 3,
+    "header": [
+     "Attachment",
+     "Title",
+     "Page"
+    ],
+    "first_rows": [
+     [
+      "Attachment A",
+      "Product Data Sheet",
+      "Page _"
+     ],
+     [
+      "Attachment B",
+      "Technical Specification Table and Test Methods",
+      "Page _"
+     ]
+    ],
+    "introduced_by": "Table of Contents, continued",
+    "summary": "19 rows x 3 columns: Attachment, Title, Page",
+    "link": {
+     "doc_id": 33387,
+     "preview": "http://localhost:8765/view/33387?q=%22Attachment%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 33387,
+   "file_name": "cornhaven-milling-boardwalk-wheat-flour-base-mix-specification-2023-03.docx",
+   "type": "docx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/6.0 Supply Chain Purchasing and Beverage/6.2 Core Supplier Agreements/cornhaven-milling-boardwalk-wheat-flour-base-mix-specification-2023-03.docx",
+   "preview": "http://localhost:8765/view/33387"
+  },
+  {
+   "doc_id": 33388,
+   "file_name": "cornhaven-milling-force-majeure-reservation-kansas-rail-delays.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/6.0 Supply Chain Purchasing and Beverage/6.2 Core Supplier Agreements/cornhaven-milling-force-majeure-reservation-kansas-rail-delays.eml",
+   "preview": "http://localhost:8765/view/33388"
+  },
+  {
+   "doc_id": 33391,
+   "file_name": "cornhaven-milling-price-index-notice-2024-flour-program.eml",
+   "type": "eml",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/6.0 Supply Chain Purchasing and Beverage/6.2 Core Supplier Agreements/cornhaven-milling-price-index-notice-2024-flour-program.eml",
+   "preview": "http://localhost:8765/view/33391"
+  }
+ ],
+ "search_text": "cornhaven milling restaurant-pe-buyout 6.0 Supply Chain Purchasing and Beverage/6.2 Core Supplier Agreements 3 documents (2 eml, 1 docx) in “6.0 Supply Chain Purchasing and Beverage/6.2 Core Supplier Agreements” share the phrase “cornhaven milling”. They run from 2023 to 2024. Companies named in many of them: Franchise World Headquarters, LLC, Cornhaven Milling LLC. Wording they share: “Independent Franchisee Purchasing Cooperative” They contain 3 dollar amounts, from $32 to $640,000, and 121 percentages. 36 tables in 1 document. They differ in their subject matter: for example cornhaven-milling-boardwalk-wheat-flour-base-mix-specificati stands out for must, specification, allergen, packaging. boardwalk wheat flour product effective version subject production supply purchasing Franchise World Headquarters, LLC Cornhaven Milling LLC"
+}

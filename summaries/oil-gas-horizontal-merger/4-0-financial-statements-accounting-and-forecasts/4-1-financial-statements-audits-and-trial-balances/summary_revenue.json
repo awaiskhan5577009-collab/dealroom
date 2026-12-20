@@ -1,0 +1,634 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/4-0-financial-statements-accounting-and-forecasts-4-1-financial-statements-audit/revenue",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances",
+ "cluster_phrase": "revenue",
+ "cluster_slug": "revenue",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances” share the phrase “revenue”. Companies named in many of them: Merenda Trading AG, Kestrel Petroleum Corporation. 2 workbooks with 66 formulas (10 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-revenue-by-counterparty-and-derivative-settlement-sup stands out for monthly, revenues, derivative, million.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "index",
+   "field",
+   "text",
+   "value",
+   "document",
+   "reference",
+   "effective",
+   "date",
+   "workbook",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Merenda Trading AG",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 22232,
+   "largest": 36901
+  },
+  "per_document": [
+   {
+    "doc_id": 21429,
+    "file_name": "fy2023-revenue-by-counterparty-and-derivative-settlement-support.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "monthly",
+     "revenues",
+     "derivative",
+     "million",
+     "consolidated",
+     "realized",
+     "sumifs",
+     "settlements"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Index",
+      "01_FS_Revenue_Tie_Out",
+      "02_Counterparty_Revenue",
+      "03_Monthly_Revenue_Subledger"
+     ]
+    }
+   },
+   {
+    "doc_id": 21485,
+    "file_name": "merenda-cargo-ci-1229-revenue-cutoff-support.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "invoice",
+     "cargo",
+     "loading",
+     "surive",
+     "exploration",
+     "terminal",
+     "january",
+     "lading"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Suriveña Exploration Ltd."
+     ],
+     "sheets": [
+      "00 Cover and Index",
+      "01 Source Documents Index",
+      "02 Invoice Summary CI-1229",
+      "03 Revenue Journal CI-1229"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 66,
+  "formula_status": {
+   "ok": 10,
+   "text": 55,
+   "unsupported": 1
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 21429,
+    "file_name": "fy2023-revenue-by-counterparty-and-derivative-settlement-support.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "00_Index",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Document Reference",
+       "Effective Date",
+       "Responsible Party"
+      ],
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=0"
+      }
+     },
+     {
+      "name": "01_FS_Revenue_Tie_Out",
+      "rows": 12,
+      "columns": 6,
+      "headers": [
+       "Source",
+       "Revenue / Measure Caption",
+       "FY2023 Amount (USD millions)",
+       "Included in FY2023 Consolidated Revenue",
+       "Financial Statement Location",
+       "Workbook Link / Formula"
+      ],
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=1"
+      }
+     },
+     {
+      "name": "02_Counterparty_Revenue",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Counterparty / Revenue Bucket",
+       "Counterparty Type",
+       "Relationship",
+       "Operating Area",
+       "Product / Service",
+       "Financial Statement Revenue Caption",
+       "FY2023 Revenue (USD millions)",
+       "Annual Amount Formula / Link"
+      ],
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=2"
+      }
+     },
+     {
+      "name": "03_Monthly_Revenue_Subledger",
+      "rows": 54,
+      "columns": 10,
+      "headers": [
+       "Month End",
+       "Counterparty / Revenue Bucket",
+       "Counterparty Type",
+       "Operating Area",
+       "Product / Service",
+       "Revenue Caption",
+       "Subledger Source",
+       "FY2023 Month Amount (USD millions)"
+      ],
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=3"
+      }
+     },
+     {
+      "name": "04_Revenue_Extract_Accounts",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Account No.",
+       "Account Name",
+       "Revenue Extract Description",
+       "Financial Statement Revenue Caption",
+       "FY2023 Amount (USD millions)",
+       "EBITDAX Extract Flag",
+       "Included in FY2023 Consolidated Revenue",
+       "Note / Formula"
+      ],
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=4"
+      }
+     },
+     {
+      "name": "05_Derivative_Settlement_4015",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+       "Period",
+       "Account No.",
+       "Account Name",
+       "Settlement Measure",
+       "Income Statement Classification",
+       "Amount (USD millions)",
+       "EBITDAX Extract Flag",
+       "Financial Statement Note Language"
+      ],
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=5"
+      }
+     },
+     {
+      "name": "06_Unrealized_Derivative_FV",
+      "rows": 14,
+      "columns": 7,
+      "headers": [
+       "Period",
+       "Measure",
+       "Financial Statement Classification",
+       "EBITDAX Classification",
+       "Loss Amount (USD millions)",
+       "Signed Amount (USD millions)",
+       "Workbook Link / Formula"
+      ],
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=6"
+      }
+     },
+     {
+      "name": "07_EBITDAX_Extract",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "EBITDAX Extract Section",
+       "Account No.",
+       "Account Name / Line",
+       "FY2023 Amount (USD millions)",
+       "EBITDAX Extract Flag",
+       "Classification Statement",
+       "Workbook Source"
+      ],
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=7"
+      }
+     },
+     {
+      "name": "08_Management_Presentation",
+      "rows": 5,
+      "columns": 5,
+      "headers": [
+       "Statement ID",
+       "Statement Context",
+       "Exact Statement",
+       "Linked Workbook Area",
+       "Display Order"
+      ],
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=8"
+      }
+     },
+     {
+      "name": "09_FS_Note_Language",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Financial Statement Reference",
+       "Topic",
+       "Note Language / Supported Statement",
+       "Amount (USD millions)",
+       "Linked Sheet",
+       "Effective Date"
+      ],
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=9"
+      }
+     },
+     {
+      "name": "10_Source_Cross_References",
+      "rows": 17,
+      "columns": 7,
+      "headers": [
+       "Source Type",
+       "Source Reference",
+       "Supported Fact",
+       "Amount / Value",
+       "Linked Sheet",
+       "Effective Date",
+       "Party"
+      ],
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 10,
+     "text": 55,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "01_FS_Revenue_Tie_Out",
+      "sheet_index": 1,
+      "cell": "F5",
+      "formula": "=12460.0+435.0+105.0",
+      "status": "ok",
+      "result": "13000 (13,000)",
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=1"
+      }
+     },
+     {
+      "sheet": "01_FS_Revenue_Tie_Out",
+      "sheet_index": 1,
+      "cell": "F6",
+      "formula": "=12460.0-286.4",
+      "status": "ok",
+      "result": "12173.6",
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=1"
+      }
+     },
+     {
+      "sheet": "01_FS_Revenue_Tie_Out",
+      "sheet_index": 1,
+      "cell": "F8",
+      "formula": "=4908.6+1742.3+1164.8",
+      "status": "ok",
+      "result": "7815.7",
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=1"
+      }
+     },
+     {
+      "sheet": "01_FS_Revenue_Tie_Out",
+      "sheet_index": 1,
+      "cell": "F9",
+      "formula": "=13000.0-7815.7",
+      "status": "ok",
+      "result": "5184.3",
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=1"
+      }
+     },
+     {
+      "sheet": "01_FS_Revenue_Tie_Out",
+      "sheet_index": 1,
+      "cell": "F10",
+      "formula": "=7815.7+5184.3",
+      "status": "ok",
+      "result": "13000 (13,000)",
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=1"
+      }
+     },
+     {
+      "sheet": "01_FS_Revenue_Tie_Out",
+      "sheet_index": 1,
+      "cell": "F12",
+      "formula": "=13000.0-13000.0",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 21429,
+       "preview": "http://localhost:8765/view/21429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21429&idx=1"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 21485,
+    "file_name": "merenda-cargo-ci-1229-revenue-cutoff-support.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "00 Cover and Index",
+      "rows": 25,
+      "columns": 4,
+      "headers": [
+       "Item",
+       "Value",
+       "Reference",
+       "Party/Owner"
+      ],
+      "link": {
+       "doc_id": 21485,
+       "preview": "http://localhost:8765/view/21485",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21485&idx=0"
+      }
+     },
+     {
+      "name": "01 Source Documents Index",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Source Document",
+       "Source Date",
+       "Cargo Ref",
+       "Parties Named",
+       "Key Data Captured",
+       "Workbook Sheet",
+       "Folder/Reference"
+      ],
+      "link": {
+       "doc_id": 21485,
+       "preview": "http://localhost:8765/view/21485",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21485&idx=1"
+      }
+     },
+     {
+      "name": "02 Invoice Summary CI-1229",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Cargo Ref",
+       "Seller",
+       "Invoice Counterparty",
+       "Invoice Date",
+       "Product",
+       "Agreement Reference",
+       "Volume Invoiced (barrels, number)",
+       "Invoice Price (USD per barrel, currency)"
+      ],
+      "link": {
+       "doc_id": 21485,
+       "preview": "http://localhost:8765/view/21485",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21485&idx=2"
+      }
+     },
+     {
+      "name": "03 Revenue Journal CI-1229",
+      "rows": 9,
+      "columns": 11,
+      "headers": [
+       "Revenue Journal Entry Date",
+       "Journal Entry Ref",
+       "Legal Entity",
+       "Accounting Preparer",
+       "Cargo Ref",
+       "Counterparty",
+       "Account",
+       "Line Description"
+      ],
+      "link": {
+       "doc_id": 21485,
+       "preview": "http://localhost:8765/view/21485",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21485&idx=3"
+      }
+     },
+     {
+      "name": "04 Loading and Bill of Lading C",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Cargo Ref",
+       "Product",
+       "Loading Arrangement",
+       "Seller",
+       "Buyer",
+       "Vessel Loading Completion Date",
+       "Bill of Lading Date",
+       "Title/Risk Transfer Section"
+      ],
+      "link": {
+       "doc_id": 21485,
+       "preview": "http://localhost:8765/view/21485",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21485&idx=4"
+      }
+     },
+     {
+      "name": "05 Terminal Inventory 2023-12-3",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Inventory Report Date",
+       "Cargo Ref",
+       "Product",
+       "Seller Account",
+       "Quantity Description",
+       "Location/Container State",
+       "Reported Status",
+       "Follow-on Loading Completion Date"
+      ],
+      "link": {
+       "doc_id": 21485,
+       "preview": "http://localhost:8765/view/21485",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21485&idx=5"
+      }
+     },
+     {
+      "name": "06 Contract Terms",
+      "rows": 15,
+      "columns": 6,
+      "headers": [
+       "Agreement",
+       "Effective Date",
+       "Section/Annex",
+       "Defined Term/Topic",
+       "Extracted Text",
+       "Applied Cargo Ref"
+      ],
+      "link": {
+       "doc_id": 21485,
+       "preview": "http://localhost:8765/view/21485",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21485&idx=6"
+      }
+     },
+     {
+      "name": "07 Date and Amount Reconciliati",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Reconciliation Item",
+       "Cargo Ref",
+       "Source A",
+       "Source A Value",
+       "Source B",
+       "Source B Value",
+       "Calculated Difference",
+       "Unit"
+      ],
+      "link": {
+       "doc_id": 21485,
+       "preview": "http://localhost:8765/view/21485",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21485&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 21429,
+   "file_name": "fy2023-revenue-by-counterparty-and-derivative-settlement-support.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances/fy2023-revenue-by-counterparty-and-derivative-settlement-support.xlsx",
+   "preview": "http://localhost:8765/view/21429"
+  },
+  {
+   "doc_id": 21485,
+   "file_name": "merenda-cargo-ci-1229-revenue-cutoff-support.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances/merenda-cargo-ci-1229-revenue-cutoff-support.xlsx",
+   "preview": "http://localhost:8765/view/21485"
+  }
+ ],
+ "search_text": "revenue oil-gas-horizontal-merger 4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances 2 documents (2 xlsx) in “4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances” share the phrase “revenue”. Companies named in many of them: Merenda Trading AG, Kestrel Petroleum Corporation. 2 workbooks with 66 formulas (10 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-revenue-by-counterparty-and-derivative-settlement-sup stands out for monthly, revenues, derivative, million. index field text value document reference effective date workbook title Merenda Trading AG Kestrel Petroleum Corporation"
+}

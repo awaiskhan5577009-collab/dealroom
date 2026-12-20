@@ -1,0 +1,528 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/8-0-employment-labor-and-benefits-8-1-workforce-employment-and-retention/roster",
+ "deal": "media-recap",
+ "folder": "8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention",
+ "cluster_phrase": "roster",
+ "cluster_slug": "roster",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention” share the phrase “roster”. 2 workbooks with 20 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example meridian-uk-freelancer-roster-and-shift-schedule-summary-202 stands out for london, street, marlborough, great.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "report",
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "workbook",
+   "title",
+   "meridian",
+   "summary"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Pay Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Engaging Entity",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-06-30",
+   "2024-06-30"
+  ],
+  "size_chars": {
+   "smallest": 13030,
+   "largest": 37613
+  },
+  "per_document": [
+   {
+    "doc_id": 18854,
+    "file_name": "meridian-uk-freelancer-roster-and-shift-schedule-summary-2024-06-30.xlsx",
+    "date": "2024-06-30",
+    "distinct_terms": [
+     "london",
+     "street",
+     "marlborough",
+     "great",
+     "active",
+     "assigned",
+     "group",
+     "self"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Media UK Ltd.",
+      "Meridian Media Group, Inc."
+     ],
+     "sheets": [
+      "Report Cover",
+      "Active Freelancer Roster",
+      "Rota Groups and Rules",
+      "May 2024 Shift Rota"
+     ]
+    }
+   },
+   {
+    "doc_id": 18875,
+    "file_name": "short-form-writer-producer-contractor-roster-2024-06-30.xlsx",
+    "date": "2024-06-30",
+    "distinct_terms": [
+     "contractor",
+     "writer",
+     "streamone",
+     "pictures",
+     "services",
+     "promo",
+     "franchise",
+     "beaumont"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "StreamOne Media Services, LLC",
+      "Meridian Pictures, Inc.",
+      "West, Inc."
+     ],
+     "sheets": [
+      "Cover",
+      "Contractor_Roster",
+      "Department_Summary",
+      "Guild_Reference"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 20,
+  "formula_status": {
+   "unsupported": 16,
+   "text": 4
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 18841,
+    "refs": 2,
+    "link": {
+     "doc_id": 18841,
+     "preview": "http://localhost:8765/view/18841"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 18854,
+    "file_name": "meridian-uk-freelancer-roster-and-shift-schedule-summary-2024-06-30.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Report Cover",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 18854,
+       "preview": "http://localhost:8765/view/18854",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18854&idx=0"
+      }
+     },
+     {
+      "name": "Active Freelancer Roster",
+      "rows": 97,
+      "columns": 13,
+      "headers": [
+       "Freelancer ID",
+       "Engaging Entity",
+       "Reporting Parent",
+       "Role",
+       "Engagement Start Date",
+       "Work Location",
+       "Pay Type",
+       "Rota Group"
+      ],
+      "link": {
+       "doc_id": 18854,
+       "preview": "http://localhost:8765/view/18854",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18854&idx=1"
+      }
+     },
+     {
+      "name": "Rota Groups and Rules",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Rota Group",
+       "Weekday Shift Start Time (time)",
+       "Weekday Shift End Time (time)",
+       "Recurring Weekday Pattern",
+       "Role Coverage",
+       "Default Work Locations",
+       "Approver",
+       "Weekend Coverage Assignment Method"
+      ],
+      "link": {
+       "doc_id": 18854,
+       "preview": "http://localhost:8765/view/18854",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18854&idx=2"
+      }
+     },
+     {
+      "name": "May 2024 Shift Rota",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Rota Month",
+       "Rota Date",
+       "Day of Week",
+       "Weekend Flag",
+       "Freelancer ID",
+       "Role",
+       "Work Location",
+       "Rota Group"
+      ],
+      "link": {
+       "doc_id": 18854,
+       "preview": "http://localhost:8765/view/18854",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18854&idx=3"
+      }
+     },
+     {
+      "name": "June 2024 Shift Rota",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Rota Month",
+       "Rota Date",
+       "Day of Week",
+       "Weekend Flag",
+       "Freelancer ID",
+       "Role",
+       "Work Location",
+       "Rota Group"
+      ],
+      "link": {
+       "doc_id": 18854,
+       "preview": "http://localhost:8765/view/18854",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18854&idx=4"
+      }
+     },
+     {
+      "name": "Headcount and Schedule Summary",
+      "rows": 23,
+      "columns": 5,
+      "headers": [
+       "Summary Area",
+       "Metric",
+       "Formula or Source",
+       "Value",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 18854,
+       "preview": "http://localhost:8765/view/18854",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18854&idx=5"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 2
+    },
+    "formulas": [
+     {
+      "sheet": "May 2024 Shift Rota",
+      "sheet_index": 3,
+      "cell": "A2",
+      "formula": "=LET(n,SEQUENCE(2976),idx,MOD(n-1,96)+1,dt,DATE(2024,5,1)+QUOTIENT(n-1,96),dow,TEXT(dt,\"dddd\"),wk,WEEKDAY(dt,2)>5,grp,CHOOSE(MOD(idx-1,3)+1,\"UK-LDN-A\",\"UK-LDN-B\",\"UK-LDN-C\"),role,CHOOSE(MOD(idx-1,4)+1",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 18854,
+       "preview": "http://localhost:8765/view/18854",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18854&idx=3"
+      }
+     },
+     {
+      "sheet": "June 2024 Shift Rota",
+      "sheet_index": 4,
+      "cell": "A2",
+      "formula": "=LET(n,SEQUENCE(2880),idx,MOD(n-1,96)+1,dt,DATE(2024,6,1)+QUOTIENT(n-1,96),dow,TEXT(dt,\"dddd\"),wk,WEEKDAY(dt,2)>5,grp,CHOOSE(MOD(idx-1,3)+1,\"UK-LDN-A\",\"UK-LDN-B\",\"UK-LDN-C\"),role,CHOOSE(MOD(idx-1,4)+1",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 18854,
+       "preview": "http://localhost:8765/view/18854",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18854&idx=4"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 18875,
+    "file_name": "short-form-writer-producer-contractor-roster-2024-06-30.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 10,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 18875,
+       "preview": "http://localhost:8765/view/18875",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18875&idx=0"
+      }
+     },
+     {
+      "name": "Contractor_Roster",
+      "rows": 37,
+      "columns": 9,
+      "headers": [
+       "Report Date",
+       "Worker ID",
+       "Contractor Code",
+       "Pay Type",
+       "Department",
+       "Work Description",
+       "Engaging Entity",
+       "Manager Approver"
+      ],
+      "link": {
+       "doc_id": 18875,
+       "preview": "http://localhost:8765/view/18875",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18875&idx=1"
+      }
+     },
+     {
+      "name": "Department_Summary",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Report Date",
+       "Department",
+       "Engaging Entity",
+       "Manager Approver",
+       "Contractor Code",
+       "Pay Type",
+       "Worker Count",
+       "Blank Guild Contribution Code Count"
+      ],
+      "link": {
+       "doc_id": 18875,
+       "preview": "http://localhost:8765/view/18875",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18875&idx=2"
+      }
+     },
+     {
+      "name": "Guild_Reference",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Reference Item",
+       "Source Section",
+       "Value",
+       "Applies To"
+      ],
+      "link": {
+       "doc_id": 18875,
+       "preview": "http://localhost:8765/view/18875",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18875&idx=3"
+      }
+     },
+     {
+      "name": "Validation_Lists",
+      "rows": 18,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Allowed Value or Pattern",
+       "Validation Type",
+       "Applies To Sheet"
+      ],
+      "link": {
+       "doc_id": 18875,
+       "preview": "http://localhost:8765/view/18875",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18875&idx=4"
+      }
+     },
+     {
+      "name": "Roster_Checks",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Check Name",
+       "Formula (formula text)",
+       "Expected Result",
+       "Result Type"
+      ],
+      "link": {
+       "doc_id": 18875,
+       "preview": "http://localhost:8765/view/18875",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18875&idx=5"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 4,
+     "unsupported": 14
+    },
+    "formulas": [
+     {
+      "sheet": "Roster_Checks",
+      "sheet_index": 5,
+      "cell": "B2",
+      "formula": "=ROWS(Contractor_Roster[Worker ID])",
+      "status": "unsupported",
+      "result": "function ROWS",
+      "link": {
+       "doc_id": 18875,
+       "preview": "http://localhost:8765/view/18875",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18875&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Checks",
+      "sheet_index": 5,
+      "cell": "B3",
+      "formula": "=COUNTIF(Contractor_Roster[Report Date],DATE(2024,6,30))",
+      "status": "unsupported",
+      "result": "table Contractor_Roster[Report Date]",
+      "link": {
+       "doc_id": 18875,
+       "preview": "http://localhost:8765/view/18875",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18875&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Checks",
+      "sheet_index": 5,
+      "cell": "B4",
+      "formula": "=INDEX(Contractor_Roster[Worker ID],1)",
+      "status": "unsupported",
+      "result": "table Contractor_Roster[Worker ID]",
+      "link": {
+       "doc_id": 18875,
+       "preview": "http://localhost:8765/view/18875",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18875&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Checks",
+      "sheet_index": 5,
+      "cell": "B5",
+      "formula": "=INDEX(Contractor_Roster[Worker ID],36)",
+      "status": "unsupported",
+      "result": "table Contractor_Roster[Worker ID]",
+      "link": {
+       "doc_id": 18875,
+       "preview": "http://localhost:8765/view/18875",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18875&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Checks",
+      "sheet_index": 5,
+      "cell": "B6",
+      "formula": "=COUNTIF(Contractor_Roster[Contractor Code],\"Writer-Producer Contractor\")",
+      "status": "unsupported",
+      "result": "table Contractor_Roster[Contractor Code]",
+      "link": {
+       "doc_id": 18875,
+       "preview": "http://localhost:8765/view/18875",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18875&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Checks",
+      "sheet_index": 5,
+      "cell": "B7",
+      "formula": "=COUNTIF(Contractor_Roster[Pay Type],\"1099 day rate\")",
+      "status": "unsupported",
+      "result": "table Contractor_Roster[Pay Type]",
+      "link": {
+       "doc_id": 18875,
+       "preview": "http://localhost:8765/view/18875",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18875&idx=5"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 18854,
+   "file_name": "meridian-uk-freelancer-roster-and-shift-schedule-summary-2024-06-30.xlsx",
+   "type": "xlsx",
+   "date": "2024-06-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention/meridian-uk-freelancer-roster-and-shift-schedule-summary-2024-06-30.xlsx",
+   "preview": "http://localhost:8765/view/18854"
+  },
+  {
+   "doc_id": 18875,
+   "file_name": "short-form-writer-producer-contractor-roster-2024-06-30.xlsx",
+   "type": "xlsx",
+   "date": "2024-06-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention/short-form-writer-producer-contractor-roster-2024-06-30.xlsx",
+   "preview": "http://localhost:8765/view/18875"
+  }
+ ],
+ "search_text": "roster media-recap 8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention 2 documents (2 xlsx) in “8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention” share the phrase “roster”. 2 workbooks with 20 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example meridian-uk-freelancer-roster-and-shift-schedule-summary-202 stands out for london, street, marlborough, great. report cover field text value date workbook title meridian summary"
+}

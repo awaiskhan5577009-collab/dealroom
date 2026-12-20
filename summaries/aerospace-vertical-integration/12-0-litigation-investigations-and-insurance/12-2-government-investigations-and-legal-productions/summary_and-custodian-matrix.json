@@ -1,0 +1,598 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/12-0-litigation-investigations-and-insurance-12-2-government-investigations-and/and-custodian-matrix",
+ "deal": "aerospace-vertical-integration",
+ "folder": "12.0 Litigation Investigations and Insurance/12.2 Government Investigations and Legal Productions",
+ "cluster_phrase": "and custodian matrix",
+ "cluster_slug": "and-custodian-matrix",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “12.0 Litigation Investigations and Insurance/12.2 Government Investigations and Legal Productions” share the phrase “and custodian matrix”. Companies named in many of them: Prairie Aerostructures Operating LLC, Prairie Aerostructures Holdings, Inc. Sheets they share: Custodian_Matrix. 2 workbooks with 40 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example ddtc-voluntary-disclosure-production-volume-and-custodian-ma stands out for access, ddtc, data, foreign.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "notes",
+   "workbook",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Prairie Aerostructures Operating LLC",
+    "documents": 2
+   },
+   {
+    "name": "Prairie Aerostructures Holdings, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Custodian_Matrix",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Production Category",
+    "workbooks": 2
+   },
+   {
+    "name": "Primary Custodian Function",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Custodian Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Custodian Function",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 40148,
+   "largest": 58330
+  },
+  "per_document": [
+   {
+    "doc_id": 836,
+    "file_name": "ddtc-voluntary-disclosure-production-volume-and-custodian-matrix-june-.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "access",
+     "ddtc",
+     "data",
+     "foreign",
+     "person",
+     "population",
+     "itar",
+     "remediation"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Prairie Defense & Space Systems Inc.",
+      "Prairie Aerostructures UK Ltd.",
+      "Prairie Aéronautique Maroc S.A."
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Parties_Registrations",
+      "Authorization_References",
+      "Matter_Roll_Up"
+     ]
+    }
+   },
+   {
+    "doc_id": 849,
+    "file_name": "faa-pc-0704-certificate-action-production-tracker-and-custodian-matrix.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "register",
+     "evidence",
+     "renton",
+     "prod",
+     "training",
+     "root",
+     "submission",
+     "index"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Matter Summary",
+      "Matter Context",
+      "Agency Contact",
+      "Production Batches"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 40,
+  "formula_status": {
+   "computed": 40
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 836,
+    "file_name": "ddtc-voluntary-disclosure-production-volume-and-custodian-matrix-june-.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 14,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 836,
+       "preview": "http://localhost:8765/view/836",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=836&idx=0"
+      }
+     },
+     {
+      "name": "Parties_Registrations",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Party / Entity",
+       "Short Name",
+       "Role in Workbook",
+       "Jurisdiction",
+       "Identifier Type",
+       "Identifier Value",
+       "Address / Office",
+       "Related Person or Contact"
+      ],
+      "link": {
+       "doc_id": 836,
+       "preview": "http://localhost:8765/view/836",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=836&idx=1"
+      }
+     },
+     {
+      "name": "Authorization_References",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Authorization Reference",
+       "Authorization Type",
+       "Program",
+       "Primary Facility / Location",
+       "Entity / Program Owner",
+       "Foreign-Person Population Scope",
+       "Linked Production Families",
+       "Linked Matter Number"
+      ],
+      "link": {
+       "doc_id": 836,
+       "preview": "http://localhost:8765/view/836",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=836&idx=2"
+      }
+     },
+     {
+      "name": "Matter_Roll_Up",
+      "rows": 4,
+      "columns": 13,
+      "headers": [
+       "Matter Group",
+       "Matter Number",
+       "Authorization Reference",
+       "Program",
+       "Voluntary Disclosure Date",
+       "Final Disclosure Date",
+       "Status",
+       "Status As Of"
+      ],
+      "link": {
+       "doc_id": 836,
+       "preview": "http://localhost:8765/view/836",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=836&idx=3"
+      }
+     },
+     {
+      "name": "Production_Categories",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Production Family ID",
+       "Production Category",
+       "Authorization Reference",
+       "Facility Field Required",
+       "Foreign-Person Population Field Required",
+       "Privilege / Export-Control Designation Field Required",
+       "Required Metadata Fields",
+       "Primary Custodian Function"
+      ],
+      "link": {
+       "doc_id": 836,
+       "preview": "http://localhost:8765/view/836",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=836&idx=4"
+      }
+     },
+     {
+      "name": "Production_Volume_Tracker",
+      "rows": 33,
+      "columns": 19,
+      "headers": [
+       "Production Batch ID",
+       "Matter Number",
+       "Authorization Reference",
+       "Production Category",
+       "Facility",
+       "Foreign-Person Population",
+       "Custodian Name",
+       "Custodian Function"
+      ],
+      "link": {
+       "doc_id": 836,
+       "preview": "http://localhost:8765/view/836",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=836&idx=5"
+      }
+     },
+     {
+      "name": "Custodian_Matrix",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Custodian Name",
+       "Title",
+       "Employer",
+       "Custodian Function",
+       "Matter Number",
+       "Authorization Reference",
+       "Primary Production Families",
+       "Facility / Program Scope"
+      ],
+      "link": {
+       "doc_id": 836,
+       "preview": "http://localhost:8765/view/836",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=836&idx=6"
+      }
+     },
+     {
+      "name": "Facility_Foreign_Person_Scope",
+      "rows": 9,
+      "columns": 11,
+      "headers": [
+       "Facility / Population",
+       "Address / Location",
+       "Entity",
+       "Authorization Reference",
+       "Program",
+       "Facility Type",
+       "Headcount Where Applicable",
+       "Foreign-Person Population Scope"
+      ],
+      "link": {
+       "doc_id": 836,
+       "preview": "http://localhost:8765/view/836",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=836&idx=7"
+      }
+     },
+     {
+      "name": "Data_Handling_Notes",
+      "rows": 12,
+      "columns": 6,
+      "headers": [
+       "Production Family / Applies To",
+       "Required Field or Handling Item",
+       "Requirement",
+       "Workbook Column(s)",
+       "Validation Rule",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 836,
+       "preview": "http://localhost:8765/view/836",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=836&idx=8"
+      }
+     },
+     {
+      "name": "Summary_Totals",
+      "rows": 20,
+      "columns": 8,
+      "headers": [
+       "Summary Metric",
+       "As Of Date",
+       "Authorization Reference",
+       "Production Category",
+       "Custodian Function",
+       "Formula / Source Logic",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 836,
+       "preview": "http://localhost:8765/view/836",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=836&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 849,
+    "file_name": "faa-pc-0704-certificate-action-production-tracker-and-custodian-matrix.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Matter Summary",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes",
+       "Source / Reference"
+      ],
+      "link": {
+       "doc_id": 849,
+       "preview": "http://localhost:8765/view/849",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=849&idx=0"
+      }
+     },
+     {
+      "name": "Matter Context",
+      "rows": 15,
+      "columns": 7,
+      "headers": [
+       "Context ID",
+       "Date",
+       "Topic",
+       "Fact",
+       "Related Record",
+       "FAA Matter Reference",
+       "Affected Certificate"
+      ],
+      "link": {
+       "doc_id": 849,
+       "preview": "http://localhost:8765/view/849",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=849&idx=1"
+      }
+     },
+     {
+      "name": "Agency Contact",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Contact Name",
+       "Organization",
+       "Role / Title",
+       "Address",
+       "Email",
+       "Contact Type",
+       "Matter Role",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 849,
+       "preview": "http://localhost:8765/view/849",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=849&idx=2"
+      }
+     },
+     {
+      "name": "Custodian Matrix",
+      "rows": 11,
+      "columns": 15,
+      "headers": [
+       "Custodian Name",
+       "Employer / Organization",
+       "Title / Position",
+       "Custodian Function",
+       "Collection Role",
+       "Primary Record Categories",
+       "Source Locations / Systems",
+       "Collection Date Range Start"
+      ],
+      "link": {
+       "doc_id": 849,
+       "preview": "http://localhost:8765/view/849",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=849&idx=3"
+      }
+     },
+     {
+      "name": "Production Batches",
+      "rows": 11,
+      "columns": 17,
+      "headers": [
+       "Batch ID",
+       "Production Category",
+       "Category Description",
+       "Date Range Start",
+       "Date Range End",
+       "Primary Custodian / Function",
+       "Source Folder / System",
+       "Key Included Materials"
+      ],
+      "link": {
+       "doc_id": 849,
+       "preview": "http://localhost:8765/view/849",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=849&idx=4"
+      }
+     },
+     {
+      "name": "Production Register",
+      "rows": 68,
+      "columns": 19,
+      "headers": [
+       "Production Record ID",
+       "Batch ID",
+       "Production Category",
+       "Document Title / Record Group",
+       "Document Number / Evidence ID",
+       "Record Date",
+       "Produced Through Date",
+       "Custodian / Function"
+      ],
+      "link": {
+       "doc_id": 849,
+       "preview": "http://localhost:8765/view/849",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=849&idx=5"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 40
+    },
+    "formulas": [
+     {
+      "sheet": "Production Batches",
+      "sheet_index": 4,
+      "cell": "K2",
+      "formula": "=SUMIFS('Production Register'!K:K,'Production Register'!B:B,A2)",
+      "status": "computed",
+      "result": "8",
+      "link": {
+       "doc_id": 849,
+       "preview": "http://localhost:8765/view/849",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=849&idx=4"
+      }
+     },
+     {
+      "sheet": "Production Batches",
+      "sheet_index": 4,
+      "cell": "L2",
+      "formula": "=SUMIFS('Production Register'!L:L,'Production Register'!B:B,A2)",
+      "status": "computed",
+      "result": "8",
+      "link": {
+       "doc_id": 849,
+       "preview": "http://localhost:8765/view/849",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=849&idx=4"
+      }
+     },
+     {
+      "sheet": "Production Batches",
+      "sheet_index": 4,
+      "cell": "M2",
+      "formula": "=SUMIFS('Production Register'!M:M,'Production Register'!B:B,A2)",
+      "status": "computed",
+      "result": "8",
+      "link": {
+       "doc_id": 849,
+       "preview": "http://localhost:8765/view/849",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=849&idx=4"
+      }
+     },
+     {
+      "sheet": "Production Batches",
+      "sheet_index": 4,
+      "cell": "N2",
+      "formula": "=SUMIFS('Production Register'!N:N,'Production Register'!B:B,A2)",
+      "status": "computed",
+      "result": "166",
+      "link": {
+       "doc_id": 849,
+       "preview": "http://localhost:8765/view/849",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=849&idx=4"
+      }
+     },
+     {
+      "sheet": "Production Batches",
+      "sheet_index": 4,
+      "cell": "K3",
+      "formula": "=SUMIFS('Production Register'!K:K,'Production Register'!B:B,A3)",
+      "status": "computed",
+      "result": "11",
+      "link": {
+       "doc_id": 849,
+       "preview": "http://localhost:8765/view/849",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=849&idx=4"
+      }
+     },
+     {
+      "sheet": "Production Batches",
+      "sheet_index": 4,
+      "cell": "L3",
+      "formula": "=SUMIFS('Production Register'!L:L,'Production Register'!B:B,A3)",
+      "status": "computed",
+      "result": "9",
+      "link": {
+       "doc_id": 849,
+       "preview": "http://localhost:8765/view/849",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=849&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 836,
+   "file_name": "ddtc-voluntary-disclosure-production-volume-and-custodian-matrix-june-.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/12.0 Litigation Investigations and Insurance/12.2 Government Investigations and Legal Productions/ddtc-voluntary-disclosure-production-volume-and-custodian-matrix-june-.xlsx",
+   "preview": "http://localhost:8765/view/836"
+  },
+  {
+   "doc_id": 849,
+   "file_name": "faa-pc-0704-certificate-action-production-tracker-and-custodian-matrix.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/12.0 Litigation Investigations and Insurance/12.2 Government Investigations and Legal Productions/faa-pc-0704-certificate-action-production-tracker-and-custodian-matrix.xlsx",
+   "preview": "http://localhost:8765/view/849"
+  }
+ ],
+ "search_text": "and custodian matrix aerospace-vertical-integration 12.0 Litigation Investigations and Insurance/12.2 Government Investigations and Legal Productions 2 documents (2 xlsx) in “12.0 Litigation Investigations and Insurance/12.2 Government Investigations and Legal Productions” share the phrase “and custodian matrix”. Companies named in many of them: Prairie Aerostructures Operating LLC, Prairie Aerostructures Holdings, Inc. Sheets they share: Custodian_Matrix. 2 workbooks with 40 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example ddtc-voluntary-disclosure-production-volume-and-custodian-ma stands out for access, ddtc, data, foreign. cover control field text value date number notes workbook title Prairie Aerostructures Operating LLC Prairie Aerostructures Holdings, Inc."
+}

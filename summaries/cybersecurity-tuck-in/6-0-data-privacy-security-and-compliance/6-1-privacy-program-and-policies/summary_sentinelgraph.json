@@ -1,0 +1,807 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/6-0-data-privacy-security-and-compliance-6-1-privacy-program-and-policies/sentinelgraph",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "6.0 Data Privacy Security and Compliance/6.1 Privacy Program and Policies",
+ "cluster_phrase": "sentinelgraph",
+ "cluster_slug": "sentinelgraph",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “6.0 Data Privacy Security and Compliance/6.1 Privacy Program and Policies” share the phrase “sentinelgraph”. Companies named in many of them: Sentinel Cloud Security, Inc., Sentinel Cloud Israel Ltd. 2 workbooks with 22 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example sentinelgraph-ml-training-dataset-inventory-and-opt-out-regi stands out for training, dataset, input, exclusion.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "metadata",
+   "field",
+   "text",
+   "value",
+   "date",
+   "data",
+   "type",
+   "notes",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Sentinel Cloud Israel Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Processing Purpose",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Classification",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 34376,
+   "largest": 76260
+  },
+  "per_document": [
+   {
+    "doc_id": 5169,
+    "file_name": "sentinelgraph-ml-training-dataset-inventory-and-opt-out-register-2024-.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "training",
+     "dataset",
+     "input",
+     "exclusion",
+     "rule",
+     "group",
+     "retraining",
+     "feature"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Authorized Sentinel Cloud Security, Inc."
+     ],
+     "sheets": [
+      "Workbook_Metadata",
+      "Manifest_Summary",
+      "Dataset_Inventory",
+      "Training_Input_Classification"
+     ]
+    }
+   },
+   {
+    "doc_id": 5171,
+    "file_name": "sentinelgraph-product-ropa-telemetry-vulnerability-findings-and-risk-s.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "standard",
+     "support",
+     "infrastructure",
+     "object",
+     "ropa",
+     "transfer",
+     "subprocessor",
+     "recipient"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud India Private Limited",
+      "CloudForge Infrastructure, Inc.",
+      "Orion Web Services LLC"
+     ],
+     "sheets": [
+      "Workbook Control",
+      "Processing Activities",
+      "Entity Roles",
+      "System and Store Ownership"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 22,
+  "formula_status": {
+   "text": 10,
+   "unsupported": 12
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 5169,
+    "file_name": "sentinelgraph-ml-training-dataset-inventory-and-opt-out-register-2024-.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Workbook_Metadata",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Metadata Field",
+       "Value",
+       "Data Type",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=0"
+      }
+     },
+     {
+      "name": "Manifest_Summary",
+      "rows": 19,
+      "columns": 5,
+      "headers": [
+       "Manifest Row Type",
+       "Manifest Item",
+       "Value",
+       "Applies To",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=1"
+      }
+     },
+     {
+      "name": "Dataset_Inventory",
+      "rows": 8,
+      "columns": 22,
+      "headers": [
+       "Dataset Inventory Row ID",
+       "Manifest Name",
+       "Training Run ID",
+       "Training Run Date",
+       "Input Dataset Name",
+       "Dataset Component",
+       "Source Period Start",
+       "Source Period End"
+      ],
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=2"
+      }
+     },
+     {
+      "name": "Training_Input_Classification",
+      "rows": 11,
+      "columns": 16,
+      "headers": [
+       "Field Included",
+       "Canonical SentinelGraph Term",
+       "Feature Group",
+       "Source Telemetry Category",
+       "Field Type",
+       "Data Category",
+       "Personal Data Flag",
+       "Sensitive Data Flag"
+      ],
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=3"
+      }
+     },
+     {
+      "name": "Customer_Opt_Out_Register",
+      "rows": 6,
+      "columns": 14,
+      "headers": [
+       "Register Row Type",
+       "Register Field",
+       "Customer Legal Name",
+       "Customer ID",
+       "Contract Number",
+       "Opt-Out List Effective Date",
+       "Exclusion Reason",
+       "Dataset Exclusion Rule"
+      ],
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=4"
+      }
+     },
+     {
+      "name": "Exclusion_Rules",
+      "rows": 3,
+      "columns": 15,
+      "headers": [
+       "Rule ID",
+       "Rule Name",
+       "Customer Legal Name",
+       "Customer ID",
+       "Effective Date",
+       "Dataset Exclusion Rule",
+       "Implementation Filter",
+       "Applies To Dataset"
+      ],
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=5"
+      }
+     },
+     {
+      "name": "Summary_Metrics",
+      "rows": 12,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Formula / Source",
+       "Value",
+       "Unit / Format",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=6"
+      }
+     },
+     {
+      "name": "Retention_Processing",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Record Category",
+       "System / Dataset",
+       "Examples / Fields",
+       "Processing Purpose",
+       "Classification",
+       "Owner Entity",
+       "ML Engineering Affiliate",
+       "Retention Period"
+      ],
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=7"
+      }
+     },
+     {
+      "name": "Controlled_References",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Reference Type",
+       "Reference Title",
+       "Version / Date",
+       "Controlled Location",
+       "Alignment Field(s)",
+       "Owner / Publisher",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=8"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 47,
+      "columns": 6,
+      "headers": [
+       "Worksheet",
+       "Field Name",
+       "Data Type",
+       "Values / Format",
+       "Definition",
+       "Example Value"
+      ],
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=9"
+      }
+     },
+     {
+      "name": "Validation_Lists",
+      "rows": 21,
+      "columns": 5,
+      "headers": [
+       "Validation List Name",
+       "Allowed Value",
+       "Applies To Worksheet",
+       "Applies To Field",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 9,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Exclusion_Rules",
+      "sheet_index": 5,
+      "cell": "M2",
+      "formula": "=COUNTIFS(CustomerOptOutRegister[Customer Legal Name],\"Athenium Health Group\",CustomerOptOutRegister[Dataset Exclusion Rule],\"customer_id = AHG\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=5"
+      }
+     },
+     {
+      "sheet": "Exclusion_Rules",
+      "sheet_index": 5,
+      "cell": "M3",
+      "formula": "=COUNTIF(CustomerOptOutRegister[Rule Excludes All Production Tenant Telemetry?],\"Yes\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=5"
+      }
+     },
+     {
+      "sheet": "Summary_Metrics",
+      "sheet_index": 6,
+      "cell": "B6",
+      "formula": "=COUNTIF(Manifest_Summary[Manifest Row Type],\"Field included\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=6"
+      }
+     },
+     {
+      "sheet": "Summary_Metrics",
+      "sheet_index": 6,
+      "cell": "B7",
+      "formula": "=COUNTIF(TrainingInputClassification[Included In Training],\"Yes\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=6"
+      }
+     },
+     {
+      "sheet": "Summary_Metrics",
+      "sheet_index": 6,
+      "cell": "B8",
+      "formula": "=COUNTIFS(CustomerOptOutRegister[Register Row Type],\"Customer listed\",CustomerOptOutRegister[Customer Legal Name],\"Athenium Health Group\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=6"
+      }
+     },
+     {
+      "sheet": "Summary_Metrics",
+      "sheet_index": 6,
+      "cell": "B9",
+      "formula": "=COUNTIF(CustomerOptOutRegister[Dataset Exclusion Rule],\"customer_id = AHG\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 5169,
+       "preview": "http://localhost:8765/view/5169",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5169&idx=6"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 5171,
+    "file_name": "sentinelgraph-product-ropa-telemetry-vulnerability-findings-and-risk-s.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Value Type",
+       "Reference",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=0"
+      }
+     },
+     {
+      "name": "Processing Activities",
+      "rows": 2,
+      "columns": 22,
+      "headers": [
+       "Activity ID",
+       "Processing Activity Name",
+       "Product / System",
+       "Activity Description (long text)",
+       "Primary Controller",
+       "Platform Operator",
+       "System Owner",
+       "Processing Scale"
+      ],
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=1"
+      }
+     },
+     {
+      "name": "Entity Roles",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Entity ID",
+       "Full Legal Name",
+       "Short Name",
+       "ROPA Role",
+       "Product Activity Role",
+       "Recipient Category",
+       "Jurisdiction",
+       "Processing Location"
+      ],
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=2"
+      }
+     },
+     {
+      "name": "System and Store Ownership",
+      "rows": 11,
+      "columns": 14,
+      "headers": [
+       "System ID",
+       "System / Store Name",
+       "Component Type",
+       "System Owner",
+       "Responsible Entity",
+       "Provider / Host",
+       "Processing Role",
+       "Data Categories Processed (multi-select text)"
+      ],
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=3"
+      }
+     },
+     {
+      "name": "Personal Data Categories",
+      "rows": 13,
+      "columns": 16,
+      "headers": [
+       "Category ID",
+       "Activity ID",
+       "Personal Data Category",
+       "Source Field / Upstream Label",
+       "Category Description (long text)",
+       "Classification",
+       "Source System / Data Flow",
+       "Processing Purposes (multi-select text)"
+      ],
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=4"
+      }
+     },
+     {
+      "name": "Processing Purposes",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Purpose ID",
+       "Activity ID",
+       "Processing Purpose",
+       "Purpose Description (long text)",
+       "Primary Data Categories Used (multi-select text)",
+       "Systems / Stores Used (multi-select text)",
+       "Output Record Type",
+       "Recipient Category (multi-select text)"
+      ],
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=5"
+      }
+     },
+     {
+      "name": "Recipients and Transfers",
+      "rows": 6,
+      "columns": 15,
+      "headers": [
+       "Recipient Row ID",
+       "Activity ID",
+       "Recipient Entity",
+       "Short Name",
+       "Recipient Category",
+       "Entity Role",
+       "Jurisdiction",
+       "Processing Location"
+      ],
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=6"
+      }
+     },
+     {
+      "name": "Processing Locations",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Location ID",
+       "Activity ID",
+       "Country",
+       "Region / Office",
+       "Entity / Provider",
+       "Processing Role",
+       "Systems / Stores (multi-select text)",
+       "Data Categories (multi-select text)"
+      ],
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=7"
+      }
+     },
+     {
+      "name": "Data Flow Mapping",
+      "rows": 9,
+      "columns": 15,
+      "headers": [
+       "Flow ID",
+       "Step",
+       "Source Zone",
+       "Source Account Owner",
+       "Destination Zone / Store",
+       "Destination Account Owner",
+       "Data Flow Label",
+       "Fields / Personal Data Categories (multi-select text)"
+      ],
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=8"
+      }
+     },
+     {
+      "name": "Retention References",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Retention Ref ID",
+       "Retention Reference",
+       "Data Category / Record Type",
+       "Retention Requirement",
+       "Active Store Days",
+       "Backup Treatment",
+       "Source Standard",
+       "Section"
+      ],
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=9"
+      }
+     },
+     {
+      "name": "Security Controls",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Security Control Ref ID",
+       "Security-Control Reference",
+       "Control Domain",
+       "Control Statement (long text)",
+       "Applies to Systems (multi-select text)",
+       "Applies to Data Categories (multi-select text)",
+       "Owner",
+       "Evidence / Log"
+      ],
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=10"
+      }
+     },
+     {
+      "name": "Customer DPA Mapping",
+      "rows": 9,
+      "columns": 14,
+      "headers": [
+       "DPA Mapping ID",
+       "Activity ID",
+       "DPA Topic",
+       "ROPA Field",
+       "Mapped Value (long text)",
+       "Entities / Recipients (multi-select text)",
+       "Data Categories (multi-select text)",
+       "Processing Purposes (multi-select text)"
+      ],
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 1,
+     "unsupported": 11
+    },
+    "formulas": [
+     {
+      "sheet": "Register Metrics and Validation",
+      "sheet_index": 12,
+      "cell": "C2",
+      "formula": "=COUNTA(tblActivities[Activity ID])",
+      "status": "unsupported",
+      "result": "table tblActivities[Activity ID]",
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=12"
+      }
+     },
+     {
+      "sheet": "Register Metrics and Validation",
+      "sheet_index": 12,
+      "cell": "C3",
+      "formula": "=COUNTIF(tblDataCategories[Classification],\"Personal data\")",
+      "status": "unsupported",
+      "result": "table tblDataCategories[Classification]",
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=12"
+      }
+     },
+     {
+      "sheet": "Register Metrics and Validation",
+      "sheet_index": 12,
+      "cell": "C4",
+      "formula": "=COUNTIF(tblPurposes[Activity ID],\"ROPA-SG-001\")",
+      "status": "unsupported",
+      "result": "table tblPurposes[Activity ID]",
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=12"
+      }
+     },
+     {
+      "sheet": "Register Metrics and Validation",
+      "sheet_index": 12,
+      "cell": "C5",
+      "formula": "=COUNTIFS(tblRecipients[Activity ID],\"ROPA-SG-001\",tblRecipients[Recipient Category],\"Infrastructure subprocessor\")",
+      "status": "unsupported",
+      "result": "table tblRecipients[Activity ID]",
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=12"
+      }
+     },
+     {
+      "sheet": "Register Metrics and Validation",
+      "sheet_index": 12,
+      "cell": "C6",
+      "formula": "=COUNTA(UNIQUE(FILTER(tblLocations[Country],tblLocations[Activity ID]=\"ROPA-SG-001\")))",
+      "status": "unsupported",
+      "result": "function UNIQUE",
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=12"
+      }
+     },
+     {
+      "sheet": "Register Metrics and Validation",
+      "sheet_index": 12,
+      "cell": "C7",
+      "formula": "=COUNTIF(tblActivities[Retention Reference],\"<>\")",
+      "status": "unsupported",
+      "result": "table tblActivities[Retention Reference]",
+      "link": {
+       "doc_id": 5171,
+       "preview": "http://localhost:8765/view/5171",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=5171&idx=12"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 5169,
+   "file_name": "sentinelgraph-ml-training-dataset-inventory-and-opt-out-register-2024-.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/6.0 Data Privacy Security and Compliance/6.1 Privacy Program and Policies/sentinelgraph-ml-training-dataset-inventory-and-opt-out-register-2024-.xlsx",
+   "preview": "http://localhost:8765/view/5169"
+  },
+  {
+   "doc_id": 5171,
+   "file_name": "sentinelgraph-product-ropa-telemetry-vulnerability-findings-and-risk-s.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/6.0 Data Privacy Security and Compliance/6.1 Privacy Program and Policies/sentinelgraph-product-ropa-telemetry-vulnerability-findings-and-risk-s.xlsx",
+   "preview": "http://localhost:8765/view/5171"
+  }
+ ],
+ "search_text": "sentinelgraph cybersecurity-tuck-in 6.0 Data Privacy Security and Compliance/6.1 Privacy Program and Policies 2 documents (2 xlsx) in “6.0 Data Privacy Security and Compliance/6.1 Privacy Program and Policies” share the phrase “sentinelgraph”. Companies named in many of them: Sentinel Cloud Security, Inc., Sentinel Cloud Israel Ltd. 2 workbooks with 22 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example sentinelgraph-ml-training-dataset-inventory-and-opt-out-regi stands out for training, dataset, input, exclusion. workbook metadata field text value date data type notes title Sentinel Cloud Security, Inc. Sentinel Cloud Israel Ltd."
+}

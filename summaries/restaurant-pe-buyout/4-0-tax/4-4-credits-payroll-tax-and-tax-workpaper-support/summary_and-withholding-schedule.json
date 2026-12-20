@@ -1,0 +1,570 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/4-0-tax-4-4-credits-payroll-tax-and-tax-workpaper-support/and-withholding-schedule",
+ "deal": "restaurant-pe-buyout",
+ "folder": "4.0 Tax/4.4 Credits Payroll Tax and Tax Workpaper Support",
+ "cluster_phrase": "and withholding schedule",
+ "cluster_slug": "and-withholding-schedule",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Tax/4.4 Credits Payroll Tax and Tax Workpaper Support” share the phrase “and withholding schedule”. Companies named in many of them: Founders Associates Inc., Boardwalk Subs, Inc., BSC Technologies, LLC, BFP Sandwich Holdings, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fai-management-unit-closing-payment-and-withholding-schedule stands out for wages, prior, medicare, cash.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "reference",
+   "title",
+   "management"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Founders Associates Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Boardwalk Subs, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "BSC Technologies, LLC",
+    "documents": 2
+   },
+   {
+    "name": "BFP Sandwich Holdings, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Workbook Use",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Document",
+    "workbooks": 2
+   },
+   {
+    "name": "Payroll Reporting Coordinator",
+    "workbooks": 2
+   },
+   {
+    "name": "Buyer Closing-Payment Reference Party",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 22608,
+   "largest": 28079
+  },
+  "per_document": [
+   {
+    "doc_id": 32815,
+    "file_name": "fai-management-unit-closing-payment-and-withholding-schedule-signing-v.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "wages",
+     "prior",
+     "medicare",
+     "cash",
+     "social",
+     "unvested",
+     "income",
+     "employee"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Cover",
+      "Transaction Inputs",
+      "Plan Provisions",
+      "Holder Unit Ledger"
+     ]
+    }
+   },
+   {
+    "doc_id": 32816,
+    "file_name": "fai-option-cancellation-tax-classification-and-withholding-schedule-se.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "award",
+     "subplan",
+     "grant",
+     "shares",
+     "packet",
+     "agreements",
+     "amount",
+     "share"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Boardwalk Subs Inc"
+     ],
+     "sheets": [
+      "Cover & Control",
+      "Source Provisions",
+      "Award Agreements",
+      "Vesting Schedule"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 30904,
+    "refs": 6,
+    "link": {
+     "doc_id": 30904,
+     "preview": "http://localhost:8765/view/30904"
+    }
+   },
+   {
+    "doc_id": 33964,
+    "refs": 1,
+    "link": {
+     "doc_id": 33964,
+     "preview": "http://localhost:8765/view/33964"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 32815,
+    "file_name": "fai-management-unit-closing-payment-and-withholding-schedule-signing-v.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Workbook Cover",
+      "rows": 17,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 32815,
+       "preview": "http://localhost:8765/view/32815",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32815&idx=0"
+      }
+     },
+     {
+      "name": "Transaction Inputs",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Input Name",
+       "Input Value",
+       "Source",
+       "Used In"
+      ],
+      "link": {
+       "doc_id": 32815,
+       "preview": "http://localhost:8765/view/32815",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32815&idx=1"
+      }
+     },
+     {
+      "name": "Plan Provisions",
+      "rows": 5,
+      "columns": 4,
+      "headers": [
+       "Source Document",
+       "Plan Section",
+       "Provision Text (long text)",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 32815,
+       "preview": "http://localhost:8765/view/32815",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32815&idx=2"
+      }
+     },
+     {
+      "name": "Holder Unit Ledger",
+      "rows": 16,
+      "columns": 13,
+      "headers": [
+       "Holder ID",
+       "Participant Name",
+       "Title / Category",
+       "Employer / Service Entity",
+       "Vested Units",
+       "Unvested Time-Vesting Units",
+       "Unvested Performance Units",
+       "Total Units Reflected"
+      ],
+      "link": {
+       "doc_id": 32815,
+       "preview": "http://localhost:8765/view/32815",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32815&idx=3"
+      }
+     },
+     {
+      "name": "Schedule 2.07 Column Map",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Map Item Type",
+       "Schedule 2.07 Text / Workbook Field",
+       "Included as Workbook Column",
+       "Mapped Sheet",
+       "Mapped Column / Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 32815,
+       "preview": "http://localhost:8765/view/32815",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32815&idx=4"
+      }
+     },
+     {
+      "name": "Payment Withholding Detail",
+      "rows": 16,
+      "columns": 19,
+      "headers": [
+       "Holder ID",
+       "Participant Name",
+       "Payroll Reporting Coordinator",
+       "Management Equity Plan Sponsor and Issuer",
+       "Buyer Closing-Payment Reference Party",
+       "Vested Management Units Paid at Closing",
+       "Per-Unit Reference Value",
+       "Gross Management-Unit Cash Payment"
+      ],
+      "link": {
+       "doc_id": 32815,
+       "preview": "http://localhost:8765/view/32815",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32815&idx=5"
+      }
+     },
+     {
+      "name": "Payroll Tax Inputs",
+      "rows": 49,
+      "columns": 6,
+      "headers": [
+       "Input Name",
+       "Input Scope",
+       "Input Value",
+       "Input Owner",
+       "Formula Name",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 32815,
+       "preview": "http://localhost:8765/view/32815",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32815&idx=6"
+      }
+     },
+     {
+      "name": "Payroll Reporting Summary",
+      "rows": 24,
+      "columns": 4,
+      "headers": [
+       "Summary Metric",
+       "Formula / Source",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 32815,
+       "preview": "http://localhost:8765/view/32815",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32815&idx=7"
+      }
+     },
+     {
+      "name": "Payment Export",
+      "rows": 8,
+      "columns": 12,
+      "headers": [
+       "Export Row Type",
+       "Holder ID",
+       "Participant Name",
+       "Payroll Reporting Coordinator",
+       "Gross Cash Payment",
+       "Federal Income Tax Withheld",
+       "Employee FICA Withheld",
+       "State / Local Income Tax Withheld"
+      ],
+      "link": {
+       "doc_id": 32815,
+       "preview": "http://localhost:8765/view/32815",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32815&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 32816,
+    "file_name": "fai-option-cancellation-tax-classification-and-withholding-schedule-se.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover & Control",
+      "rows": 21,
+      "columns": 5,
+      "headers": [
+       "Control item",
+       "Value",
+       "Related party",
+       "Effective date",
+       "Folder / source location"
+      ],
+      "link": {
+       "doc_id": 32816,
+       "preview": "http://localhost:8765/view/32816",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32816&idx=0"
+      }
+     },
+     {
+      "name": "Source Provisions",
+      "rows": 12,
+      "columns": 4,
+      "headers": [
+       "Source document",
+       "Section / schedule",
+       "Provision text",
+       "Workbook use"
+      ],
+      "link": {
+       "doc_id": 32816,
+       "preview": "http://localhost:8765/view/32816",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32816&idx=1"
+      }
+     },
+     {
+      "name": "Award Agreements",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Holder number",
+       "Option holder",
+       "Position / employer",
+       "Award agreement grant date",
+       "Option type",
+       "Shares subject to option",
+       "Exercise price",
+       "Grant-date fair market value"
+      ],
+      "link": {
+       "doc_id": 32816,
+       "preview": "http://localhost:8765/view/32816",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32816&idx=2"
+      }
+     },
+     {
+      "name": "Vesting Schedule",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Holder number",
+       "Option holder",
+       "Grant date",
+       "Vesting date",
+       "Shares vesting",
+       "Cumulative vested shares after tranche",
+       "Vested by September 15, 2023",
+       "Source agreement section"
+      ],
+      "link": {
+       "doc_id": 32816,
+       "preview": "http://localhost:8765/view/32816",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32816&idx=3"
+      }
+     },
+     {
+      "name": "409A FMV Support",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "409A valuation report effective date",
+       "Security valued",
+       "Fair market value per share",
+       "Supported option holder",
+       "Award agreement grant date",
+       "Award grant-date FMV",
+       "Difference",
+       "Support statement"
+      ],
+      "link": {
+       "doc_id": 32816,
+       "preview": "http://localhost:8765/view/32816",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32816&idx=4"
+      }
+     },
+     {
+      "name": "Option Cancellation",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Holder number",
+       "Option holder",
+       "Tax classification",
+       "Shares",
+       "Employer payroll withholding field",
+       "FICA withholding",
+       "FUTA withholding",
+       "State employment-tax withholding"
+      ],
+      "link": {
+       "doc_id": 32816,
+       "preview": "http://localhost:8765/view/32816",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32816&idx=5"
+      }
+     },
+     {
+      "name": "Payroll Withholding Support",
+      "rows": 10,
+      "columns": 10,
+      "headers": [
+       "Holder number",
+       "Option holder",
+       "Tax classification",
+       "Tax category",
+       "Shares",
+       "Taxable wage amount for employer payroll withholding",
+       "Withholding rate",
+       "Employer withholding amount"
+      ],
+      "link": {
+       "doc_id": 32816,
+       "preview": "http://localhost:8765/view/32816",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32816&idx=6"
+      }
+     },
+     {
+      "name": "Closing Payment Interface",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Payment reference row",
+       "Holder number",
+       "Option holder",
+       "Option issuer and plan sponsor",
+       "Payroll reporting coordinator",
+       "Buyer closing-payment reference party",
+       "Tax classification",
+       "Shares"
+      ],
+      "link": {
+       "doc_id": 32816,
+       "preview": "http://localhost:8765/view/32816",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32816&idx=7"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 12,
+      "columns": 7,
+      "headers": [
+       "Reconciliation item",
+       "Award Agreements amount",
+       "Vesting Schedule amount",
+       "409A FMV Support amount",
+       "Option Cancellation amount",
+       "Variance",
+       "Formula note"
+      ],
+      "link": {
+       "doc_id": 32816,
+       "preview": "http://localhost:8765/view/32816",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32816&idx=8"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 31,
+      "columns": 5,
+      "headers": [
+       "Field / term",
+       "Definition",
+       "Data type",
+       "Primary sheet",
+       "Source / reference"
+      ],
+      "link": {
+       "doc_id": 32816,
+       "preview": "http://localhost:8765/view/32816",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32816&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 32815,
+   "file_name": "fai-management-unit-closing-payment-and-withholding-schedule-signing-v.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/4.0 Tax/4.4 Credits Payroll Tax and Tax Workpaper Support/fai-management-unit-closing-payment-and-withholding-schedule-signing-v.xlsx",
+   "preview": "http://localhost:8765/view/32815"
+  },
+  {
+   "doc_id": 32816,
+   "file_name": "fai-option-cancellation-tax-classification-and-withholding-schedule-se.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/4.0 Tax/4.4 Credits Payroll Tax and Tax Workpaper Support/fai-option-cancellation-tax-classification-and-withholding-schedule-se.xlsx",
+   "preview": "http://localhost:8765/view/32816"
+  }
+ ],
+ "search_text": "and withholding schedule restaurant-pe-buyout 4.0 Tax/4.4 Credits Payroll Tax and Tax Workpaper Support 2 documents (2 xlsx) in “4.0 Tax/4.4 Credits Payroll Tax and Tax Workpaper Support” share the phrase “and withholding schedule”. Companies named in many of them: Founders Associates Inc., Boardwalk Subs, Inc., BSC Technologies, LLC, BFP Sandwich Holdings, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fai-management-unit-closing-payment-and-withholding-schedule stands out for wages, prior, medicare, cash. workbook cover field text value date number reference title management Founders Associates Inc. Boardwalk Subs, Inc. BSC Technologies, LLC BFP Sandwich Holdings, LLC"
+}

@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "rail-horizontal-merger",
+ "company": "Multi-state AG",
+ "company_names_in_group": ["Multi-state AG"],
+ "year": 2019,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 4, "rows": 73, "formulas": 0, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 0, "most_common_sheet_names": [["Cover & Overview", 1], ["Resolved Matters Detail", 1], ["Summary by Category", 1], ["Chronological Timeline", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":27753,"file_name":"summary-of-material-resolved-litigation-last-10-years-1.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/rail-horizontal-merger/documents/12. Litigation & Claims/12.10 Historical/Resolved Matters/summary-of-material-resolved-litigation-last-10-years-1.xlsx","sheet_count":4,"formulas":0,"formulas_that_differ":0,"sheets":[{"index":0,"name":"Cover & Overview","rows":15,"columns":2,"column_headers":["Field","Detail"],"formulas":0,"formulas_that_differ":0},{"index":1,"name":"Resolved Matters Detail","rows":39,"columns":16,"column_headers":["Matter No.","Matter Name / Caption","Category","Court / Forum","Date Filed","Date Resolved","Resolution Type","AARC Entity Involved","Opposing Party / Parties","Claims / Causes of Action","Summary of Facts","Outcome / Terms of Resolution","Settlement / Judgment Amount (USD)","Insurance Recovery (USD)","Net Cost to Company (USD)"],"formulas":0,"formulas_that_differ":0},{"index":2,"name":"Summary by Category","rows":11,"columns":6,"column_headers":["Category","Number of Matters","Aggregate Settlement / Judgment (USD)","Aggregate Insurance Recovery (USD)","Net Cost to Company (USD)","Key Ongoing / Successor Risks"],"formulas":0,"formulas_that_differ":0},{"index":3,"name":"Chronological Timeline","rows":8,"columns":4,"column_headers":["Year Resolved","Number of Matters Resolved","Aggregate Net Cost (USD)","Notable Matters"],"formulas":0,"formulas_that_differ":0}],"sheet_links":[]}
+ ]
+}

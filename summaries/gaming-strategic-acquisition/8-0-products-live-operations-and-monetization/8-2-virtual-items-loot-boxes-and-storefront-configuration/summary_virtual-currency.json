@@ -1,0 +1,681 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/8-0-products-live-operations-and-monetization-8-2-virtual-items-loot-boxes-and-s/virtual-currency",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "8.0 Products Live Operations and Monetization/8.2 Virtual Items Loot Boxes and Storefront Configuration",
+ "cluster_phrase": "virtual currency",
+ "cluster_slug": "virtual-currency",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “8.0 Products Live Operations and Monetization/8.2 Virtual Items Loot Boxes and Storefront Configuration” share the phrase “virtual currency”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC, Confetti Mobile Ltd. 2 workbooks with 20 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example combined-virtual-currency-aging-by-product-and-country-july- stands out for days, aging, combined, equivalent.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "workbook",
+   "title",
+   "product",
+   "country",
+   "july"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Vermillion Publishing LLC",
+    "documents": 2
+   },
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Studios LLC",
+    "documents": 2
+   },
+   {
+    "name": "Confetti Mobile Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Product Operator",
+    "workbooks": 2
+   },
+   {
+    "name": "Parent Reporting Company",
+    "workbooks": 2
+   },
+   {
+    "name": "Description",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 27828,
+   "largest": 38555
+  },
+  "per_document": [
+   {
+    "doc_id": 13053,
+    "file_name": "combined-virtual-currency-aging-by-product-and-country-july-2023-close.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "days",
+     "aging",
+     "combined",
+     "equivalent",
+     "united",
+     "bucket",
+     "sumif",
+     "mixed"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Metadata",
+      "Product Currency Mapping",
+      "Aging Bucket Reference",
+      "Country Currency Reference"
+     ]
+    }
+   },
+   {
+    "doc_id": 13076,
+    "file_name": "japan-prepaid-virtual-currency-product-balance-ledger-2023-h1.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "aggregate",
+     "validation",
+     "lists",
+     "crosswalk",
+     "reconciliation",
+     "must",
+     "roles",
+     "match"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Control",
+      "Parties and Roles",
+      "Product Balance Ledger",
+      "Aggregate Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 20,
+  "formula_status": {
+   "computed": 11,
+   "ok": 8,
+   "unsupported": 1
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 13053,
+    "file_name": "combined-virtual-currency-aging-by-product-and-country-july-2023-close.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover & Metadata",
+      "rows": 23,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Location / Use"
+      ],
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=0"
+      }
+     },
+     {
+      "name": "Product Currency Mapping",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Covered Product",
+       "Product Title",
+       "Virtual Currency Label",
+       "Product Operator",
+       "Parent Reporting Company",
+       "Source Wallet System",
+       "Balance Population",
+       "Product Total USD Equivalent mm"
+      ],
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=1"
+      }
+     },
+     {
+      "name": "Aging Bucket Reference",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Bucket Order",
+       "Aging Bucket",
+       "Days Aged From Purchase / Receipt",
+       "Reporting Date",
+       "Bucket Total USD Equivalent mm",
+       "Amount Display",
+       "Bucket Application"
+      ],
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=2"
+      }
+     },
+     {
+      "name": "Country Currency Reference",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Ledger Sort Order",
+       "Country / Region",
+       "Country Code / Region Code",
+       "Country Grouping",
+       "Local Currency",
+       "Included In Main Ledger",
+       "Included In Combined Total"
+      ],
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=3"
+      }
+     },
+     {
+      "name": "Combined Aging Ledger",
+      "rows": 64,
+      "columns": 15,
+      "headers": [
+       "Line No.",
+       "Country / Region",
+       "Country Code / Region Code",
+       "Product",
+       "Virtual Currency Label",
+       "Product Operator",
+       "Source Wallet System",
+       "Local Currency"
+      ],
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=4"
+      }
+     },
+     {
+      "name": "Product Summary",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Summary Line",
+       "Product",
+       "Product Operator",
+       "Source Wallet System",
+       "Total USD Equivalent mm",
+       "Amount Display",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=5"
+      }
+     },
+     {
+      "name": "Aging Summary",
+      "rows": 5,
+      "columns": 5,
+      "headers": [
+       "Bucket Order",
+       "Aging Bucket",
+       "Total USD Equivalent mm",
+       "Amount Display",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=6"
+      }
+     },
+     {
+      "name": "Product x Aging Matrix",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Product",
+       "Product Operator",
+       "0 to 90 Days USD Equivalent mm",
+       "91 to 365 Days USD Equivalent mm",
+       "Over 365 Days USD Equivalent mm",
+       "Product Total USD Equivalent mm",
+       "Amount Display"
+      ],
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=7"
+      }
+     },
+     {
+      "name": "Country Summary",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Country / Region",
+       "Country Code / Region Code",
+       "Local Currency",
+       "Frontline Ops Credits USD Equivalent mm",
+       "Sundered Realms Gems USD Equivalent mm",
+       "Sugar Cascade Coins USD Equivalent mm",
+       "Country Total USD Equivalent mm",
+       "Amount Display"
+      ],
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=8"
+      }
+     },
+     {
+      "name": "Population Rules",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Rule ID",
+       "Topic",
+       "Workbook Treatment",
+       "Reference",
+       "Applied Sheet / Column"
+      ],
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=9"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Control ID",
+       "Description",
+       "Formula / Value",
+       "Expected / Stated Value",
+       "Result Presentation"
+      ],
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=10"
+      }
+     },
+     {
+      "name": "Version & Maintenance Log",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 11,
+     "ok": 8,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Product Summary",
+      "sheet_index": 5,
+      "cell": "G2",
+      "formula": "=SUMIF('Combined Aging Ledger'!D:D,\"Frontline Ops Credits\",'Combined Aging Ledger'!I:I)",
+      "status": "ok",
+      "result": "164.9",
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=5"
+      }
+     },
+     {
+      "sheet": "Product Summary",
+      "sheet_index": 5,
+      "cell": "G3",
+      "formula": "=SUMIF('Combined Aging Ledger'!D:D,\"Sundered Realms Gems\",'Combined Aging Ledger'!I:I)",
+      "status": "ok",
+      "result": "132.6",
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=5"
+      }
+     },
+     {
+      "sheet": "Product Summary",
+      "sheet_index": 5,
+      "cell": "G4",
+      "formula": "=SUMIF('Combined Aging Ledger'!D:D,\"Sugar Cascade Coins\",'Combined Aging Ledger'!I:I)",
+      "status": "ok",
+      "result": "208.7",
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=5"
+      }
+     },
+     {
+      "sheet": "Product Summary",
+      "sheet_index": 5,
+      "cell": "G5",
+      "formula": "=SUM(E2:E4)",
+      "status": "ok",
+      "result": "506.2",
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=5"
+      }
+     },
+     {
+      "sheet": "Aging Summary",
+      "sheet_index": 6,
+      "cell": "E2",
+      "formula": "=SUMIF('Combined Aging Ledger'!J:J,\"0 to 90 days\",'Combined Aging Ledger'!I:I)",
+      "status": "ok",
+      "result": "214.5",
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=6"
+      }
+     },
+     {
+      "sheet": "Aging Summary",
+      "sheet_index": 6,
+      "cell": "E3",
+      "formula": "=SUMIF('Combined Aging Ledger'!J:J,\"91 to 365 days\",'Combined Aging Ledger'!I:I)",
+      "status": "ok",
+      "result": "201.3",
+      "link": {
+       "doc_id": 13053,
+       "preview": "http://localhost:8765/view/13053",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13053&idx=6"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 13076,
+    "file_name": "japan-prepaid-virtual-currency-product-balance-ledger-2023-h1.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 23,
+      "columns": 7,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Source / Reference",
+       "Effective Date",
+       "Balance Date",
+       "Owner Function",
+       "Control Notes"
+      ],
+      "link": {
+       "doc_id": 13076,
+       "preview": "http://localhost:8765/view/13076",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13076&idx=0"
+      }
+     },
+     {
+      "name": "Parties and Roles",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Party",
+       "Short Name",
+       "Legal Form / Jurisdiction",
+       "Workbook Role",
+       "Product / Reporting Role",
+       "Address / Office Reference",
+       "Parent / Ownership Reference",
+       "Active in Ledger?"
+      ],
+      "link": {
+       "doc_id": 13076,
+       "preview": "http://localhost:8765/view/13076",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13076&idx=1"
+      }
+     },
+     {
+      "name": "Product Balance Ledger",
+      "rows": 5,
+      "columns": 17,
+      "headers": [
+       "Ledger Row ID",
+       "Row Type (enum: Product / Aggregate)",
+       "Legal Reporting Entity",
+       "Parent Reporting Company",
+       "Balance Date",
+       "Reporting Period",
+       "Country",
+       "Country Code"
+      ],
+      "link": {
+       "doc_id": 13076,
+       "preview": "http://localhost:8765/view/13076",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13076&idx=2"
+      }
+     },
+     {
+      "name": "Aggregate Summary",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Summary Row ID",
+       "Legal Reporting Entity",
+       "Parent Reporting Company",
+       "Balance Date",
+       "Reporting Period",
+       "Country",
+       "Country Code",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 13076,
+       "preview": "http://localhost:8765/view/13076",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13076&idx=3"
+      }
+     },
+     {
+      "name": "Product Operator Map",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Product / Franchise",
+       "Virtual Currency Name",
+       "Product Operator",
+       "Legal Reporting Entity",
+       "Parent Reporting Company",
+       "Country",
+       "Country Code",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 13076,
+       "preview": "http://localhost:8765/view/13076",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13076&idx=4"
+      }
+     },
+     {
+      "name": "Source Ledger Crosswalk",
+      "rows": 4,
+      "columns": 14,
+      "headers": [
+       "Source Row ID",
+       "Product / Franchise",
+       "Virtual Currency Name",
+       "Product Operator",
+       "Legal Reporting Entity",
+       "Balance Date",
+       "Country Code",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 13076,
+       "preview": "http://localhost:8765/view/13076",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13076&idx=5"
+      }
+     },
+     {
+      "name": "Reconciliation Control",
+      "rows": 2,
+      "columns": 18,
+      "headers": [
+       "Control Row ID",
+       "Legal Reporting Entity",
+       "Balance Date",
+       "Country Code",
+       "Currency",
+       "Product Ledger Total",
+       "Source Crosswalk Total",
+       "Aggregate Summary Total"
+      ],
+      "link": {
+       "doc_id": 13076,
+       "preview": "http://localhost:8765/view/13076",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13076&idx=6"
+      }
+     },
+     {
+      "name": "Validation Lists",
+      "rows": 55,
+      "columns": 5,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Description",
+       "Applies To Sheet",
+       "Active?"
+      ],
+      "link": {
+       "doc_id": 13076,
+       "preview": "http://localhost:8765/view/13076",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13076&idx=7"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 104,
+      "columns": 8,
+      "headers": [
+       "Sheet Name",
+       "Column Header",
+       "Data Type",
+       "Definition",
+       "Required?",
+       "Allowed Values / Validation",
+       "Source / Lookup Sheet",
+       "Calculation / Rule"
+      ],
+      "link": {
+       "doc_id": 13076,
+       "preview": "http://localhost:8765/view/13076",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13076&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 13053,
+   "file_name": "combined-virtual-currency-aging-by-product-and-country-july-2023-close.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/8.0 Products Live Operations and Monetization/8.2 Virtual Items Loot Boxes and Storefront Configuration/combined-virtual-currency-aging-by-product-and-country-july-2023-close.xlsx",
+   "preview": "http://localhost:8765/view/13053"
+  },
+  {
+   "doc_id": 13076,
+   "file_name": "japan-prepaid-virtual-currency-product-balance-ledger-2023-h1.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/8.0 Products Live Operations and Monetization/8.2 Virtual Items Loot Boxes and Storefront Configuration/japan-prepaid-virtual-currency-product-balance-ledger-2023-h1.xlsx",
+   "preview": "http://localhost:8765/view/13076"
+  }
+ ],
+ "search_text": "virtual currency gaming-strategic-acquisition 8.0 Products Live Operations and Monetization/8.2 Virtual Items Loot Boxes and Storefront Configuration 2 documents (2 xlsx) in “8.0 Products Live Operations and Monetization/8.2 Virtual Items Loot Boxes and Storefront Configuration” share the phrase “virtual currency”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC, Confetti Mobile Ltd. 2 workbooks with 20 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example combined-virtual-currency-aging-by-product-and-country-july- stands out for days, aging, combined, equivalent. field text value date number workbook title product country july Vermillion Publishing LLC Palisade Interactive, Inc. Meridian Studios LLC Confetti Mobile Ltd."
+}

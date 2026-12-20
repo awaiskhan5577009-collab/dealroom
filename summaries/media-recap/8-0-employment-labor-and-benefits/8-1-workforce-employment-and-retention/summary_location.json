@@ -1,0 +1,414 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/8-0-employment-labor-and-benefits-8-1-workforce-employment-and-retention/location",
+ "deal": "media-recap",
+ "folder": "8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention",
+ "cluster_phrase": "location",
+ "cluster_slug": "location",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention” share the phrase “location”. Companies named in many of them: StreamOne Media Services, LLC, Meridian Media Group, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example consolidated-global-headcount-by-entity-and-work-location-20 stands out for sumifs, pictures, network, broadcast.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "report",
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "title",
+   "headcount",
+   "date",
+   "june",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "StreamOne Media Services, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Legal Employer",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-06-30",
+   "2024-06-30"
+  ],
+  "size_chars": {
+   "smallest": 8324,
+   "largest": 22157
+  },
+  "per_document": [
+   {
+    "doc_id": 18806,
+    "file_name": "consolidated-global-headcount-by-entity-and-work-location-2024-06-30.xlsx",
+    "date": "2024-06-30",
+    "distinct_terms": [
+     "sumifs",
+     "pictures",
+     "network",
+     "broadcast",
+     "functions",
+     "australia",
+     "multiple",
+     "mexico"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Broadcast Network, LLC",
+      "Meridian Cable Networks Group, LLC",
+      "Meridian Pictures, Inc."
+     ],
+     "sheets": [
+      "Report_Info",
+      "Location_Summary",
+      "HRIS_Function_Detail",
+      "Mumbai_Function_Split"
+     ]
+    }
+   },
+   {
+    "doc_id": 18882,
+    "file_name": "streamone-engineering-payroll-location-and-agreement-attestation-expor.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "template",
+     "personnel",
+     "ciia",
+     "inactive",
+     "systems",
+     "record",
+     "hire",
+     "california"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover",
+      "01_Employee_Census",
+      "02_Payroll_Location_Codes",
+      "03_Agreement_Templates"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 18806,
+    "file_name": "consolidated-global-headcount-by-entity-and-work-location-2024-06-30.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Report_Info",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 18806,
+       "preview": "http://localhost:8765/view/18806",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18806&idx=0"
+      }
+     },
+     {
+      "name": "Location_Summary",
+      "rows": 16,
+      "columns": 11,
+      "headers": [
+       "Report Date",
+       "Legal Employer",
+       "Business Unit",
+       "Country",
+       "State/Province",
+       "City / Location Group",
+       "Primary Worksite Address",
+       "Function"
+      ],
+      "link": {
+       "doc_id": 18806,
+       "preview": "http://localhost:8765/view/18806",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18806&idx=1"
+      }
+     },
+     {
+      "name": "HRIS_Function_Detail",
+      "rows": 19,
+      "columns": 11,
+      "headers": [
+       "Report Date",
+       "Legal Employer",
+       "Business Unit",
+       "Country",
+       "State/Province",
+       "City",
+       "Primary Worksite Address",
+       "Function"
+      ],
+      "link": {
+       "doc_id": 18806,
+       "preview": "http://localhost:8765/view/18806",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18806&idx=2"
+      }
+     },
+     {
+      "name": "Mumbai_Function_Split",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Report Date",
+       "Legal Employer",
+       "Business Unit",
+       "Country",
+       "City",
+       "Primary Worksite Address",
+       "Function",
+       "Payroll Code"
+      ],
+      "link": {
+       "doc_id": 18806,
+       "preview": "http://localhost:8765/view/18806",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18806&idx=3"
+      }
+     },
+     {
+      "name": "Employer_Reference",
+      "rows": 10,
+      "columns": 8,
+      "headers": [
+       "Listed Legal Employer / Payroll Arrangement",
+       "Short Name",
+       "Entity / Arrangement Type",
+       "Countries / Location Groups in Workbook",
+       "Business Unit(s)",
+       "Primary Worksite Address(es)",
+       "Payroll Code Label(s)",
+       "Headcount Formula (formula/text)"
+      ],
+      "link": {
+       "doc_id": 18806,
+       "preview": "http://localhost:8765/view/18806",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18806&idx=4"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 21,
+      "columns": 5,
+      "headers": [
+       "Report Date",
+       "Control Total",
+       "Criteria",
+       "Formula Basis (formula/text)",
+       "Headcount"
+      ],
+      "link": {
+       "doc_id": 18806,
+       "preview": "http://localhost:8765/view/18806",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18806&idx=5"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 18882,
+    "file_name": "streamone-engineering-payroll-location-and-agreement-attestation-expor.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "00_Cover",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Placement"
+      ],
+      "link": {
+       "doc_id": 18882,
+       "preview": "http://localhost:8765/view/18882",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18882&idx=0"
+      }
+     },
+     {
+      "name": "01_Employee_Census",
+      "rows": 2,
+      "columns": 12,
+      "headers": [
+       "Employee ID",
+       "Legal Employer",
+       "Reporting Parent",
+       "Engineering Function",
+       "Hire Date",
+       "Payroll Location Code",
+       "Office or Remote Location",
+       "Agreement Template"
+      ],
+      "link": {
+       "doc_id": 18882,
+       "preview": "http://localhost:8765/view/18882",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18882&idx=1"
+      }
+     },
+     {
+      "name": "02_Payroll_Location_Codes",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Payroll Location Code",
+       "Definition",
+       "Country / Region",
+       "Office or Remote Location Value",
+       "Address / Worksite",
+       "StreamOne Engineering Population Use"
+      ],
+      "link": {
+       "doc_id": 18882,
+       "preview": "http://localhost:8765/view/18882",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18882&idx=2"
+      }
+     },
+     {
+      "name": "03_Agreement_Templates",
+      "rows": 3,
+      "columns": 10,
+      "headers": [
+       "Agreement Template",
+       "Form Employer",
+       "Personnel Group",
+       "Form Version",
+       "Template Start Date",
+       "Template End Date",
+       "Printed Effective Period",
+       "Hire Date Use"
+      ],
+      "link": {
+       "doc_id": 18882,
+       "preview": "http://localhost:8765/view/18882",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18882&idx=3"
+      }
+     },
+     {
+      "name": "04_Headcount_Summary",
+      "rows": 24,
+      "columns": 9,
+      "headers": [
+       "Summary Dimension",
+       "Dimension Value",
+       "Active Headcount",
+       "Inactive Records",
+       "Total Records",
+       "ST1-CIIA-2018 Records",
+       "ST1-CIIA-2021 Records",
+       "Earliest Hire Date"
+      ],
+      "link": {
+       "doc_id": 18882,
+       "preview": "http://localhost:8765/view/18882",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18882&idx=4"
+      }
+     },
+     {
+      "name": "05_Data_Dictionary",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Column Name",
+       "Data Type",
+       "Permitted Values / Format",
+       "Definition",
+       "Primary Sheet"
+      ],
+      "link": {
+       "doc_id": 18882,
+       "preview": "http://localhost:8765/view/18882",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18882&idx=5"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 18806,
+   "file_name": "consolidated-global-headcount-by-entity-and-work-location-2024-06-30.xlsx",
+   "type": "xlsx",
+   "date": "2024-06-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention/consolidated-global-headcount-by-entity-and-work-location-2024-06-30.xlsx",
+   "preview": "http://localhost:8765/view/18806"
+  },
+  {
+   "doc_id": 18882,
+   "file_name": "streamone-engineering-payroll-location-and-agreement-attestation-expor.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention/streamone-engineering-payroll-location-and-agreement-attestation-expor.xlsx",
+   "preview": "http://localhost:8765/view/18882"
+  }
+ ],
+ "search_text": "location media-recap 8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention 2 documents (2 xlsx) in “8.0 Employment Labor and Benefits/8.1 Workforce Employment and Retention” share the phrase “location”. Companies named in many of them: StreamOne Media Services, LLC, Meridian Media Group, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example consolidated-global-headcount-by-entity-and-work-location-20 stands out for sumifs, pictures, network, broadcast. report field text value workbook title headcount date june effective StreamOne Media Services, LLC Meridian Media Group, Inc."
+}

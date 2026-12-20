@@ -1,0 +1,582 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/3-0-financial-reporting-and-accounting-3-2-revenue-receivables-and-unit-economic/initial-franchise-fee",
+ "deal": "restaurant-pe-buyout",
+ "folder": "3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics",
+ "cluster_phrase": "initial franchise fee",
+ "cluster_slug": "initial-franchise-fee",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics” share the phrase “initial franchise fee”. Companies named in many of them: Franchise World Headquarters, LLC, Boardwalk Subs, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-registered-state-initial-franchise-fee-transaction-re stands out for california, washington, posted, maryland.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "summary",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "title",
+   "transaction",
+   "register"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Franchise World Headquarters, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Boardwalk Subs, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Unit/Store ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Unit",
+    "workbooks": 2
+   },
+   {
+    "name": "Transaction ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Transaction Count",
+    "workbooks": 2
+   },
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Register Amount or Count",
+    "workbooks": 2
+   },
+   {
+    "name": "Party Role",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "GL Posting Account",
+    "workbooks": 2
+   },
+   {
+    "name": "Full Legal Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 14311,
+   "largest": 23419
+  },
+  "per_document": [
+   {
+    "doc_id": 32445,
+    "file_name": "fy2023-registered-state-initial-franchise-fee-transaction-register.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "california",
+     "washington",
+     "posted",
+     "maryland",
+     "through",
+     "state",
+     "status",
+     "tied"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover_Summary",
+      "Parties",
+      "Transaction_Register",
+      "State_Subtotals"
+     ]
+    }
+   },
+   {
+    "doc_id": 32455,
+    "file_name": "q3-2023-domestic-initial-franchise-fee-execution-and-payment-register.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "rcpt",
+     "cash",
+     "deferred",
+     "receipt",
+     "form",
+     "credit",
+     "debit",
+     "liability"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00 Cover_Control",
+      "01 Party_Register",
+      "02 Account_Mapping",
+      "03 Transaction_Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 32445,
+    "file_name": "fy2023-registered-state-initial-franchise-fee-transaction-register.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover_Summary",
+      "rows": 18,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 32445,
+       "preview": "http://localhost:8765/view/32445",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32445&idx=0"
+      }
+     },
+     {
+      "name": "Parties",
+      "rows": 3,
+      "columns": 7,
+      "headers": [
+       "Party Role",
+       "Full Legal Name",
+       "Short Name",
+       "Entity Type",
+       "Jurisdiction",
+       "Address / Location",
+       "Register Role Description"
+      ],
+      "link": {
+       "doc_id": 32445,
+       "preview": "http://localhost:8765/view/32445",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32445&idx=1"
+      }
+     },
+     {
+      "name": "Transaction_Register",
+      "rows": 31,
+      "columns": 12,
+      "headers": [
+       "Transaction ID",
+       "State",
+       "Franchise Agreement Execution Date",
+       "Fee-Paid Indicator",
+       "Initial Franchise Fee Paid (USD)",
+       "Unit/Store ID",
+       "GL Posting Account",
+       "Register Owner"
+      ],
+      "link": {
+       "doc_id": 32445,
+       "preview": "http://localhost:8765/view/32445",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32445&idx=2"
+      }
+     },
+     {
+      "name": "State_Subtotals",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "State",
+       "Transaction ID Range",
+       "First Execution Date",
+       "Last Execution Date",
+       "Transaction Count",
+       "Fee-Paid Transaction Count",
+       "Initial Franchise Fee Paid Subtotal (USD)",
+       "Average Initial Franchise Fee Paid (USD)"
+      ],
+      "link": {
+       "doc_id": 32445,
+       "preview": "http://localhost:8765/view/32445",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32445&idx=3"
+      }
+     },
+     {
+      "name": "Unit_Store_Index",
+      "rows": 27,
+      "columns": 7,
+      "headers": [
+       "Transaction ID",
+       "Unit/Store ID",
+       "State",
+       "Franchise Agreement Execution Date",
+       "Fee-Paid Indicator",
+       "Initial Franchise Fee Paid (USD)",
+       "Register Owner"
+      ],
+      "link": {
+       "doc_id": 32445,
+       "preview": "http://localhost:8765/view/32445",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32445&idx=4"
+      }
+     },
+     {
+      "name": "GL_Posting_Map",
+      "rows": 2,
+      "columns": 7,
+      "headers": [
+       "GL Posting Account",
+       "Account Type",
+       "Register Use",
+       "Default Currency",
+       "Used In Sheet",
+       "Register Owner",
+       "Consolidated Reporting Entity"
+      ],
+      "link": {
+       "doc_id": 32445,
+       "preview": "http://localhost:8765/view/32445",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32445&idx=5"
+      }
+     },
+     {
+      "name": "Period_Cutoff",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Scope Item",
+       "State",
+       "Transaction ID Range",
+       "Earliest Execution Date",
+       "Latest Execution Date",
+       "Cutoff Date",
+       "Transactions Through Cutoff",
+       "Initial Franchise Fees Paid Through Cutoff (USD)"
+      ],
+      "link": {
+       "doc_id": 32445,
+       "preview": "http://localhost:8765/view/32445",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32445&idx=6"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Reconciliation Item",
+       "Source / Formula",
+       "Register Amount or Count",
+       "Summary Amount or Count",
+       "Difference",
+       "Unit",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 32445,
+       "preview": "http://localhost:8765/view/32445",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32445&idx=7"
+      }
+     },
+     {
+      "name": "Data_Validation",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Validation Category",
+       "Allowed Value",
+       "Used In Sheet",
+       "Used In Column"
+      ],
+      "link": {
+       "doc_id": 32445,
+       "preview": "http://localhost:8765/view/32445",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32445&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 32455,
+    "file_name": "q3-2023-domestic-initial-franchise-fee-execution-and-payment-register.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00 Cover_Control",
+      "rows": 16,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 32455,
+       "preview": "http://localhost:8765/view/32455",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32455&idx=0"
+      }
+     },
+     {
+      "name": "01 Party_Register",
+      "rows": 3,
+      "columns": 8,
+      "headers": [
+       "Party Role",
+       "Full Legal Name",
+       "Short Name",
+       "Entity Type",
+       "Jurisdiction",
+       "Identifier Type",
+       "Identifier Value",
+       "Address Used in Register"
+      ],
+      "link": {
+       "doc_id": 32455,
+       "preview": "http://localhost:8765/view/32455",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32455&idx=1"
+      }
+     },
+     {
+      "name": "02 Account_Mapping",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Account / Application Name",
+       "Account Type",
+       "Default GL Posting Account",
+       "Cash Receipt Use",
+       "Fee Application Use",
+       "Currency",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 32455,
+       "preview": "http://localhost:8765/view/32455",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32455&idx=2"
+      }
+     },
+     {
+      "name": "03 Transaction_Register",
+      "rows": 14,
+      "columns": 15,
+      "headers": [
+       "transaction ID",
+       "agreement execution date",
+       "fee paid date",
+       "initial_franchise_fee_paid",
+       "cash receipt reference",
+       "unit/store ID",
+       "GL posting account",
+       "franchisor execution/payment register owner"
+      ],
+      "link": {
+       "doc_id": 32455,
+       "preview": "http://localhost:8765/view/32455",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32455&idx=3"
+      }
+     },
+     {
+      "name": "04 Cash_Receipt_References",
+      "rows": 14,
+      "columns": 12,
+      "headers": [
+       "cash receipt reference",
+       "transaction ID",
+       "receipt posting date",
+       "fee paid date",
+       "cash receipt amount",
+       "currency",
+       "cash account",
+       "franchisor execution/payment register owner"
+      ],
+      "link": {
+       "doc_id": 32455,
+       "preview": "http://localhost:8765/view/32455",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32455&idx=4"
+      }
+     },
+     {
+      "name": "05 GL_Posting_Detail",
+      "rows": 26,
+      "columns": 15,
+      "headers": [
+       "journal entry ID",
+       "journal line ID",
+       "line number",
+       "posting date",
+       "transaction ID",
+       "cash receipt reference",
+       "unit/store ID",
+       "entity"
+      ],
+      "link": {
+       "doc_id": 32455,
+       "preview": "http://localhost:8765/view/32455",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32455&idx=5"
+      }
+     },
+     {
+      "name": "06 Monthly_Summary",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Month",
+       "Period Start",
+       "Period End",
+       "Transaction Count",
+       "Initial Franchise Fee Subtotal",
+       "Average Initial Franchise Fee",
+       "Cash Receipt Count",
+       "Cash Receipt Subtotal"
+      ],
+      "link": {
+       "doc_id": 32455,
+       "preview": "http://localhost:8765/view/32455",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32455&idx=6"
+      }
+     },
+     {
+      "name": "07 Fee_Application_Summary",
+      "rows": 14,
+      "columns": 10,
+      "headers": [
+       "transaction ID",
+       "unit/store ID",
+       "fee paid date",
+       "initial_franchise_fee_paid",
+       "cash receipt reference",
+       "amount applied to GL posting account",
+       "GL posting account",
+       "unapplied amount"
+      ],
+      "link": {
+       "doc_id": 32455,
+       "preview": "http://localhost:8765/view/32455",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32455&idx=7"
+      }
+     },
+     {
+      "name": "08 Electronic_Record_Index",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "electronic record ID",
+       "transaction ID",
+       "agreement execution date",
+       "fee paid date",
+       "initial_franchise_fee_paid",
+       "cash receipt reference",
+       "unit/store ID",
+       "source agreement form"
+      ],
+      "link": {
+       "doc_id": 32455,
+       "preview": "http://localhost:8765/view/32455",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32455&idx=8"
+      }
+     },
+     {
+      "name": "09 Control_Totals",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Control Total Item",
+       "Register Amount or Count",
+       "Supporting Sheet Amount or Count",
+       "Difference",
+       "Unit",
+       "Source Sheets"
+      ],
+      "link": {
+       "doc_id": 32455,
+       "preview": "http://localhost:8765/view/32455",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32455&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 32445,
+   "file_name": "fy2023-registered-state-initial-franchise-fee-transaction-register.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics/fy2023-registered-state-initial-franchise-fee-transaction-register.xlsx",
+   "preview": "http://localhost:8765/view/32445"
+  },
+  {
+   "doc_id": 32455,
+   "file_name": "q3-2023-domestic-initial-franchise-fee-execution-and-payment-register.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics/q3-2023-domestic-initial-franchise-fee-execution-and-payment-register.xlsx",
+   "preview": "http://localhost:8765/view/32455"
+  }
+ ],
+ "search_text": "initial franchise fee restaurant-pe-buyout 3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics 2 documents (2 xlsx) in “3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics” share the phrase “initial franchise fee”. Companies named in many of them: Franchise World Headquarters, LLC, Boardwalk Subs, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-registered-state-initial-franchise-fee-transaction-re stands out for california, washington, posted, maryland. cover summary field text value date number title transaction register Franchise World Headquarters, LLC Boardwalk Subs, Inc."
+}

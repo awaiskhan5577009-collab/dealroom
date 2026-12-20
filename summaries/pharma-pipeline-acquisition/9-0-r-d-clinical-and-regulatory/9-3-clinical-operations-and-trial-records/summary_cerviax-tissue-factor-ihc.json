@@ -1,0 +1,839 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/9-0-r-d-clinical-and-regulatory-9-3-clinical-operations-and-trial-records/cerviax-tissue-factor-ihc",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records",
+ "cluster_phrase": "cerviax tissue factor ihc",
+ "cluster_slug": "cerviax-tissue-factor-ihc",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 xlsx) in “9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records” share the phrase “cerviax tissue factor ihc”. Companies named in many of them: Verdana Diagnostics GmbH, Kestrel Biotherapeutics International GmbH. 23 tables in 1 document. 1 workbooks with 27 formulas (4 agree with the number beside them, 3 differ). They differ in their subject matter: for example cerviax-tissue-factor-ihc-concordance-in-cervical-and-bladde stands out for analysis, study, cancer, parent.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "biomarker",
+   "effective",
+   "date",
+   "program",
+   "kestrel",
+   "companion",
+   "diagnostic",
+   "data",
+   "document",
+   "field"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Verdana Diagnostics GmbH",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Biotherapeutics International GmbH",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 25625,
+   "largest": 105370
+  },
+  "per_document": [
+   {
+    "doc_id": 26588,
+    "file_name": "cerviax-tissue-factor-ihc-concordance-in-cervical-and-bladder-cohorts-.docx",
+    "date": null,
+    "distinct_terms": [
+     "analysis",
+     "study",
+     "cancer",
+     "parent",
+     "protocol",
+     "population",
+     "exploratory",
+     "concordance"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Product / Program: Cerviax",
+      "Subject",
+      "Product / program",
+      "CVX-TF-IHC-CONC-2023-01"
+     ],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26589,
+    "file_name": "cerviax-tissue-factor-ihc-validation-sample-manifest-verdana-to-zug-20.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "germany",
+     "cover",
+     "spain",
+     "netherlands",
+     "italy",
+     "france",
+     "denmark",
+     "total"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Parties & Locations",
+      "Transfer Summary",
+      "Validation Cohort"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 23,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 26588,
+    "file_name": "cerviax-tissue-factor-ihc-concordance-in-cervical-and-bladder-cohorts-.docx",
+    "table_index": 11,
+    "rows": 21,
+    "columns": 7,
+    "header": [
+     "Field name",
+     "Definition",
+     "Data type",
+     "Required / optional",
+     "Allowed values or range",
+     "Source",
+     "QC rule"
+    ],
+    "first_rows": [
+     [
+      "Study ID",
+      "Parent study identifier",
+      "Character",
+      "Required",
+      "CVX-101, CVX-102, CVX-103, CVX-201, CVX-202, CVX-R",
+      "Verdana result file or Kestrel linkage file",
+      "Must match an approved covered or supporting sourc"
+     ],
+     [
+      "Subject pseudonym",
+      "Pseudonymized subject identifier used for linkage",
+      "Character",
+      "Required",
+      "Controlled pseudonym format from parent study",
+      "Verdana result file or Kestrel linkage file",
+      "Must not contain direct identifier"
+     ]
+    ],
+    "introduced_by": "The data dictionary below defines core fields expected in Verdana tissue-factor IHC result files. Source file structures may vary by transfe",
+    "summary": "21 rows x 7 columns: Field name, Definition, Data type, Required / optional, Allowed values or range, Source",
+    "link": {
+     "doc_id": 26588,
+     "preview": "http://localhost:8765/view/26588?q=%22Field+name%22"
+    }
+   },
+   {
+    "doc_id": 26588,
+    "file_name": "cerviax-tissue-factor-ihc-concordance-in-cervical-and-bladder-cohorts-.docx",
+    "table_index": 12,
+    "rows": 20,
+    "columns": 7,
+    "header": [
+     "Field name",
+     "Definition",
+     "Data type",
+     "Required / optional",
+     "Allowed values or range",
+     "Source",
+     "QC rule"
+    ],
+    "first_rows": [
+     [
+      "Study ID",
+      "Parent study identifier",
+      "Character",
+      "Required",
+      "CVX-101, CVX-102, CVX-103, CVX-201, CVX-202 or app",
+      "Kestrel clinical data export",
+      "Must match assay and specimen records"
+     ],
+     [
+      "Subject pseudonym",
+      "Pseudonymized subject identifier",
+      "Character",
+      "Required",
+      "Parent-study controlled pseudonym",
+      "Kestrel clinical data export",
+      "Must not contain direct identifier"
+     ]
+    ],
+    "introduced_by": "The data dictionary below defines core fields expected in matched clinical response datasets used for response association analyses. Parent ",
+    "summary": "20 rows x 7 columns: Field name, Definition, Data type, Required / optional, Allowed values or range, Source",
+    "link": {
+     "doc_id": 26588,
+     "preview": "http://localhost:8765/view/26588?q=%22Field+name%22"
+    }
+   },
+   {
+    "doc_id": 26588,
+    "file_name": "cerviax-tissue-factor-ihc-concordance-in-cervical-and-bladder-cohorts-.docx",
+    "table_index": 10,
+    "rows": 10,
+    "columns": 12,
+    "header": [
+     "Cohort group",
+     "Study ID",
+     "Protocol title",
+     "Product / program",
+     "Phase",
+     "Indication / population",
+     "Country or region",
+     "Linked regulatory authorization",
+     "Sponsor / legal entity",
+     "Tissue-factor IHC linkage"
+    ],
+    "first_rows": [
+     [
+      "Cervical cancer Cerviax cohort",
+      "CVX-101",
+      "Cerviax Cervical Cancer Dose Expansion",
+      "Cerviax",
+      "Phase 2",
+      "Cervical cancer dose-expansion population",
+      "United States and European Union",
+      "BLA 761158; active Cerviax IND cross-reference; EU"
+     ],
+     [
+      "Cervical cancer Cerviax cohort",
+      "CVX-103",
+      "Cerviax and Pembrolizumab in Cervical Cancer",
+      "Cerviax",
+      "Phase 1b/2",
+      "Cervical cancer combination therapy population",
+      "United States, United Kingdom and European Union",
+      "BLA 761158; active Cerviax IND cross-reference; MH"
+     ]
+    ],
+    "introduced_by": "The table below provides the controlled mapping of covered cohorts, source studies and supporting records for this protocol. Inclusion in th",
+    "summary": "10 rows x 12 columns: Cohort group, Study ID, Protocol title, Product / program, Phase, Indication / population",
+    "link": {
+     "doc_id": 26588,
+     "preview": "http://localhost:8765/view/26588?q=%22Cohort+group%22"
+    }
+   },
+   {
+    "doc_id": 26588,
+    "file_name": "cerviax-tissue-factor-ihc-concordance-in-cervical-and-bladder-cohorts-.docx",
+    "table_index": 14,
+    "rows": 13,
+    "columns": 8,
+    "header": [
+     "Cohort / study",
+     "Subjects enrolled",
+     "Specimens identified",
+     "Specimens received",
+     "Specimens tested",
+     "Evaluable tissue-factor IHC results",
+     "Non-evaluable results",
+     "Matched response records"
+    ],
+    "first_rows": [
+     [
+      "Cervical cancer Cerviax cohort",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "CVX-101",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "introduced_by": "Table E-1 — Specimen Inventory by Cohort and Study",
+    "summary": "13 rows x 8 columns: Cohort / study, Subjects enrolled, Specimens identified, Specimens received, Specimens tested, Evaluable tissue-factor IHC results",
+    "link": {
+     "doc_id": 26588,
+     "preview": "http://localhost:8765/view/26588?q=%22Cohort++study%22"
+    }
+   },
+   {
+    "doc_id": 26588,
+    "file_name": "cerviax-tissue-factor-ihc-concordance-in-cervical-and-bladder-cohorts-.docx",
+    "table_index": 15,
+    "rows": 8,
+    "columns": 10,
+    "header": [
+     "Cohort / study",
+     "Analysis population",
+     "N",
+     "Mean",
+     "SD",
+     "Median",
+     "Q1",
+     "Q3",
+     "Minimum",
+     "Maximum"
+    ],
+    "first_rows": [
+     [
+      "Cervical cancer Cerviax cohort",
+      "Tissue-factor IHC evaluable",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "CVX-101",
+      "Tissue-factor IHC evaluable",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "introduced_by": "Table E-2 — Tissue-Factor IHC Score Distribution",
+    "summary": "8 rows x 10 columns: Cohort / study, Analysis population, N, Mean, SD, Median",
+    "link": {
+     "doc_id": 26588,
+     "preview": "http://localhost:8765/view/26588?q=%22Cohort++study%22"
+    }
+   },
+   {
+    "doc_id": 26588,
+    "file_name": "cerviax-tissue-factor-ihc-concordance-in-cervical-and-bladder-cohorts-.docx",
+    "table_index": 21,
+    "rows": 6,
+    "columns": 13,
+    "header": [
+     "Review date",
+     "Reviewing body or function",
+     "Kestrel Switzerland review completed",
+     "Kestrel Translational Medicine review completed",
+     "Verdana assay-data query review completed",
+     "Aerelius Cerviax program-governance alignment completed",
+     "Scientific Approver review completed",
+     "Clinical Reviewer review completed",
+     "Decisions",
+     "Action items"
+    ],
+    "first_rows": [
+     [
+      "",
+      "Translational Medicine protocol review",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "Clinical Development review",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "introduced_by": "This template documents review of protocol execution, analysis readiness, draft outputs and final outputs through the relevant Kestrel, Verd",
+    "summary": "6 rows x 13 columns: Review date, Reviewing body or function, Kestrel Switzerland review completed, Kestrel Translational Medicine review completed, Verdana assay-data query review completed, Aerelius Cerviax program-governance alignment completed",
+    "link": {
+     "doc_id": 26588,
+     "preview": "http://localhost:8765/view/26588?q=%22Review+date%22"
+    }
+   },
+   {
+    "doc_id": 26588,
+    "file_name": "cerviax-tissue-factor-ihc-concordance-in-cervical-and-bladder-cohorts-.docx",
+    "table_index": 13,
+    "rows": 12,
+    "columns": 6,
+    "header": [
+     "Specimen-quality category",
+     "Definition",
+     "Inventory population",
+     "Tissue-factor evaluable population",
+     "Concordance-evaluable population",
+     "Response-evaluable population"
+    ],
+    "first_rows": [
+     [
+      "Adequate",
+      "Specimen has sufficient tumor content, acceptable ",
+      "Included",
+      "Included if assay result interpretable",
+      "Included if paired result available",
+      "Included if matched response data available"
+     ],
+     [
+      "Low tumor content",
+      "Tumor content is below preferred level but may sti",
+      "Included",
+      "Included only if assay result interpretable",
+      "Included if paired result available and QC suffici",
+      "Included if interpretable result and matched respo"
+     ]
+    ],
+    "introduced_by": "The specimen-quality categories below support consistent specimen review, attrition summaries and interpretation of tissue-factor IHC result",
+    "summary": "12 rows x 6 columns: Specimen-quality category, Definition, Inventory population, Tissue-factor evaluable population, Concordance-evaluable population, Response-evaluable population",
+    "link": {
+     "doc_id": 26588,
+     "preview": "http://localhost:8765/view/26588?q=%22Specimen-quality+category%22"
+    }
+   },
+   {
+    "doc_id": 26588,
+    "file_name": "cerviax-tissue-factor-ihc-concordance-in-cervical-and-bladder-cohorts-.docx",
+    "table_index": 18,
+    "rows": 11,
+    "columns": 6,
+    "header": [
+     "Quality category",
+     "N specimens",
+     "Percent of specimens",
+     "Evaluable count",
+     "Non-evaluable count",
+     "Recut/re-stain count"
+    ],
+    "first_rows": [
+     [
+      "Adequate",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Low tumor content",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "introduced_by": "Table E-5 — Specimen-Quality Review",
+    "summary": "11 rows x 6 columns: Quality category, N specimens, Percent of specimens, Evaluable count, Non-evaluable count, Recut/re-stain count",
+    "link": {
+     "doc_id": 26588,
+     "preview": "http://localhost:8765/view/26588?q=%22Quality+category%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 27,
+  "formula_status": {
+   "computed": 15,
+   "differs": 3,
+   "ok": 4,
+   "unsupported": 5
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 25714,
+    "refs": 1,
+    "link": {
+     "doc_id": 25714,
+     "preview": "http://localhost:8765/view/25714"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 26589,
+    "file_name": "cerviax-tissue-factor-ihc-validation-sample-manifest-verdana-to-zug-20.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 10,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=0"
+      }
+     },
+     {
+      "name": "Parties & Locations",
+      "rows": 3,
+      "columns": 7,
+      "headers": [
+       "Role",
+       "Legal Name",
+       "Short Name",
+       "Address",
+       "Country",
+       "Identifier",
+       "Workbook Usage"
+      ],
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=1"
+      }
+     },
+     {
+      "name": "Transfer Summary",
+      "rows": 10,
+      "columns": 4,
+      "headers": [
+       "Summary Item",
+       "Value",
+       "Unit",
+       "Source or Formula"
+      ],
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=2"
+      }
+     },
+     {
+      "name": "Validation Cohort",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Source Country / Collection Country",
+       "Country Code",
+       "Included in Validation Cohort",
+       "Manifested FFPE Section Count",
+       "Percent of Total",
+       "Included Assay Batches",
+       "Associated Output File Bundle Count",
+       "Country-Specific Consent Reference"
+      ],
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=3"
+      }
+     },
+     {
+      "name": "Sample Manifest",
+      "rows": 2,
+      "columns": 24,
+      "headers": [
+       "Manifest Row No",
+       "Coded Subject ID",
+       "Tissue Specimen ID",
+       "FFPE Section ID",
+       "Material Type",
+       "Section Count",
+       "Collection Country",
+       "Collection Country Code"
+      ],
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=4"
+      }
+     },
+     {
+      "name": "Assay Output Files",
+      "rows": 18,
+      "columns": 13,
+      "headers": [
+       "File ID",
+       "File Name",
+       "File Type",
+       "Linked Assay Batch",
+       "Linked FFPE Section ID or Scope",
+       "Linked Coded Subject ID or Scope",
+       "Associated Sample Manifest Row No",
+       "Transfer Package Path"
+      ],
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=5"
+      }
+     },
+     {
+      "name": "Assay Batch Register",
+      "rows": 9,
+      "columns": 14,
+      "headers": [
+       "Assay Batch",
+       "Assay",
+       "Source Assay Laboratory",
+       "Run Start Date",
+       "Run End Date",
+       "Scoring Method",
+       "FFPE Section Count",
+       "PASS Count"
+      ],
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=6"
+      }
+     },
+     {
+      "name": "QC Summary",
+      "rows": 5,
+      "columns": 5,
+      "headers": [
+       "QC Flag",
+       "Definition",
+       "Section Count",
+       "Percent of Total",
+       "Manifest Formula"
+      ],
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=7"
+      }
+     },
+     {
+      "name": "Transfer Box Map",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Transfer Box ID",
+       "Box Label",
+       "Material Type",
+       "Origin",
+       "Destination",
+       "Source Countries Included",
+       "FFPE Section Count",
+       "Manifest Row Range"
+      ],
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=8"
+      }
+     },
+     {
+      "name": "Chain of Custody",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Custody Step No",
+       "Timestamp",
+       "Action",
+       "Custodian Entity",
+       "Location",
+       "Transfer Mode",
+       "Material / File Scope",
+       "Package or Seal ID"
+      ],
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=9"
+      }
+     },
+     {
+      "name": "Consent & Coding Controls",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Collection Country",
+       "Country Code",
+       "Coded Subject ID Prefix",
+       "Tissue Specimen ID Pattern",
+       "Sample Use Permission Code",
+       "Country-Specific Consent Reference",
+       "Validation Cohort Inclusion Rule",
+       "Required Manifest Fields"
+      ],
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=10"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 29,
+      "columns": 6,
+      "headers": [
+       "Field Name",
+       "Sheet",
+       "Data Type",
+       "Required",
+       "Allowed Values or Format",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 15,
+     "differs": 3,
+     "ok": 4,
+     "unsupported": 5
+    },
+    "formulas": [
+     {
+      "sheet": "Reconciliation Checks",
+      "sheet_index": 12,
+      "cell": "D6",
+      "formula": "=SUM('Sample Manifest'!F:F)",
+      "status": "differs",
+      "result": "0",
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=12"
+      }
+     },
+     {
+      "sheet": "Reconciliation Checks",
+      "sheet_index": 12,
+      "cell": "D18",
+      "formula": "=COUNTIF('Assay Output Files'!C:C,\"Section-level assay output bundle\")",
+      "status": "differs",
+      "result": "1",
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=12"
+      }
+     },
+     {
+      "sheet": "Reconciliation Checks",
+      "sheet_index": 12,
+      "cell": "D19",
+      "formula": "=COUNTIF('Assay Output Files'!L:L,TRUE)",
+      "status": "differs",
+      "result": "17",
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=12"
+      }
+     },
+     {
+      "sheet": "Transfer Summary",
+      "sheet_index": 2,
+      "cell": "D9",
+      "formula": "=COUNTA('Validation Cohort'!A:A)-1",
+      "status": "ok",
+      "result": "6",
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=2"
+      }
+     },
+     {
+      "sheet": "QC Summary",
+      "sheet_index": 7,
+      "cell": "E5",
+      "formula": "=SUM(C2:C4)",
+      "status": "ok",
+      "result": "520",
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=7"
+      }
+     },
+     {
+      "sheet": "Reconciliation Checks",
+      "sheet_index": 12,
+      "cell": "D20",
+      "formula": "=SUM('QC Summary'!C2:C4)",
+      "status": "ok",
+      "result": "520",
+      "link": {
+       "doc_id": 26589,
+       "preview": "http://localhost:8765/view/26589",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26589&idx=12"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 26588,
+   "file_name": "cerviax-tissue-factor-ihc-concordance-in-cervical-and-bladder-cohorts-.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records/cerviax-tissue-factor-ihc-concordance-in-cervical-and-bladder-cohorts-.docx",
+   "preview": "http://localhost:8765/view/26588"
+  },
+  {
+   "doc_id": 26589,
+   "file_name": "cerviax-tissue-factor-ihc-validation-sample-manifest-verdana-to-zug-20.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records/cerviax-tissue-factor-ihc-validation-sample-manifest-verdana-to-zug-20.xlsx",
+   "preview": "http://localhost:8765/view/26589"
+  }
+ ],
+ "search_text": "cerviax tissue factor ihc pharma-pipeline-acquisition 9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records 2 documents (1 docx, 1 xlsx) in “9.0 R&D Clinical and Regulatory/9.3 Clinical Operations and Trial Records” share the phrase “cerviax tissue factor ihc”. Companies named in many of them: Verdana Diagnostics GmbH, Kestrel Biotherapeutics International GmbH. 23 tables in 1 document. 1 workbooks with 27 formulas (4 agree with the number beside them, 3 differ). They differ in their subject matter: for example cerviax-tissue-factor-ihc-concordance-in-cervical-and-bladde stands out for analysis, study, cancer, parent. biomarker effective date program kestrel companion diagnostic data document field Verdana Diagnostics GmbH Kestrel Biotherapeutics International GmbH"
+}

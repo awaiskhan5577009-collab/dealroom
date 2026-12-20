@@ -1,0 +1,949 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/5-0-tax-5-4-transfer-pricing-and-intercompany-tax/foreign",
+ "deal": "sports-media-consolidation",
+ "folder": "5.0 Tax/5.4 Transfer Pricing and Intercompany Tax",
+ "cluster_phrase": "foreign",
+ "cluster_slug": "foreign",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "xlsx": 2,
+  "docx": 1
+ },
+ "summary": {
+  "text": "3 documents (2 xlsx, 1 docx) in “5.0 Tax/5.4 Transfer Pricing and Intercompany Tax” share the phrase “foreign”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc., Ironclad International Ltd., Ironclad Al-Qassar Events LLC, Ironclad IP Holdings, LLC. They contain 4 dollar amounts, from $8,000 to $108,000, and 46 percentages. 15 tables in 1 document. Sheets they share: Workbook Info. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example foreign-subsidiary-local-revenue-base-summary-fy2022.xlsx stands out for revenue, gross, licensing, event.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "field",
+   "value",
+   "document",
+   "title",
+   "summary",
+   "used",
+   "transfer",
+   "pricing",
+   "support"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 3
+   },
+   {
+    "name": "Ironclad International Ltd.",
+    "documents": 3
+   },
+   {
+    "name": "Ironclad Al-Qassar Events LLC",
+    "documents": 3
+   },
+   {
+    "name": "Ironclad IP Holdings, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Workbook Info",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 10642,
+   "largest": 97839
+  },
+  "per_document": [
+   {
+    "doc_id": 36021,
+    "file_name": "foreign-subsidiary-local-revenue-base-summary-fy2022.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "revenue",
+     "gross",
+     "licensing",
+     "event",
+     "base",
+     "local",
+     "latin",
+     "emea"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Revenue Base Summary",
+      "Category Mapping",
+      "Ironclad International Ltd.",
+      "Ironclad México"
+     ]
+    }
+   },
+   {
+    "doc_id": 36029,
+    "file_name": "fy2022-headquarters-shared-services-charge-summary-foreign-subsidiarie.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "text",
+     "service",
+     "services",
+     "shared",
+     "markup",
+     "charge",
+     "charges",
+     "variance"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Parties",
+      "Agreement Terms",
+      "Section 2.1 Services",
+      "2022 Cost Pools"
+     ]
+    }
+   },
+   {
+    "doc_id": 36033,
+    "file_name": "intercompany-services-cost-plus-methodology-memo-foreign-affiliates.docx",
+    "date": null,
+    "distinct_terms": [
+     "activity",
+     "annual",
+     "costs",
+     "actual",
+     "service",
+     "data",
+     "production",
+     "coordination"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: December 15, 2020",
+      "Document Control and Version History",
+      "Executive Summary",
+      "1. Purpose of Memorandum"
+     ],
+     "numbers": [
+      "8.0%",
+      "8.0%",
+      "8.0%",
+      "8.0%"
+     ],
+     "companies": [
+      "Confirm Ironclad International Ltd."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 46,
+   "quantity": 10,
+   "money": 4
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$108,000,",
+    "context": "For example, if a recipient’s allocable share of a covered service pool is $100,000, the service charge is $108,000, consisting of $100,000 of allocable cost plus an $8,000 markup.",
+    "link": {
+     "doc_id": 36033,
+     "preview": "http://localhost:8765/view/36033?q=%22108000%22",
+     "line": 492
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$100,000,",
+    "context": "For example, if a recipient’s allocable share of a covered service pool is $100,000, the service charge is $108,000, consisting of $100,000 of allocable cost plus an $8,000 markup.",
+    "link": {
+     "doc_id": 36033,
+     "preview": "http://localhost:8765/view/36033?q=%22100000%22",
+     "line": 492
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$100,000",
+    "context": "For example, if a recipient’s allocable share of a covered service pool is $100,000, the service charge is $108,000, consisting of $100,000 of allocable cost plus an $8,000 markup.",
+    "link": {
+     "doc_id": 36033,
+     "preview": "http://localhost:8765/view/36033?q=%22100000%22",
+     "line": 492
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$8,000",
+    "context": "For example, if a recipient’s allocable share of a covered service pool is $100,000, the service charge is $108,000, consisting of $100,000 of allocable cost plus an $8,000 markup.",
+    "link": {
+     "doc_id": 36033,
+     "preview": "http://localhost:8765/view/36033?q=%228000%22",
+     "line": 492
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "8.0%",
+    "occurrences": 44
+   },
+   {
+    "text": "100%",
+    "occurrences": 2
+   }
+  ],
+  "dollar_range": [
+   "$8,000",
+   "$108,000"
+  ]
+ },
+ "tables": {
+  "count": 15,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 36033,
+    "file_name": "intercompany-services-cost-plus-methodology-memo-foreign-affiliates.docx",
+    "table_index": 9,
+    "rows": 9,
+    "columns": 11,
+    "header": [
+     "Fiscal year",
+     "Service category",
+     "Total IWE headquarters cost pool",
+     "Excluded costs",
+     "Net allocable cost pool",
+     "Recipient allocation percentage",
+     "Recipient allocable cost",
+     "8.0% markup",
+     "Total charge",
+     "Amount invoiced during year"
+    ],
+    "first_rows": [
+     [
+      "2021",
+      "Finance",
+      "$____",
+      "$____",
+      "$____",
+      "___%",
+      "$____",
+      "$____"
+     ],
+     [
+      "2021",
+      "Legal",
+      "$____",
+      "$____",
+      "$____",
+      "___%",
+      "$____",
+      "$____"
+     ]
+    ],
+    "introduced_by": "The following template should be used or adapted for annual cost-plus calculations and true-up workpapers.",
+    "summary": "9 rows x 11 columns: Fiscal year, Service category, Total IWE headquarters cost pool, Excluded costs, Net allocable cost pool, Recipient allocation percentage",
+    "link": {
+     "doc_id": 36033,
+     "preview": "http://localhost:8765/view/36033?q=%22Fiscal+year%22"
+    }
+   },
+   {
+    "doc_id": 36033,
+    "file_name": "intercompany-services-cost-plus-methodology-memo-foreign-affiliates.docx",
+    "table_index": 10,
+    "rows": 21,
+    "columns": 4,
+    "header": [
+     "Item",
+     "Completed",
+     "Responsible function",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Confirm fiscal year covered",
+      "__",
+      "IWE Tax / IWE Finance",
+      "Confirm period and any stub-period treatment"
+     ],
+     [
+      "Obtain IWE general ledger cost-center data",
+      "__",
+      "IWE Finance",
+      "Include relevant headquarters cost centers"
+     ]
+    ],
+    "introduced_by": "The following checklist should be completed as part of the annual true-up process.",
+    "summary": "21 rows x 4 columns: Item, Completed, Responsible function, Notes",
+    "link": {
+     "doc_id": 36033,
+     "preview": "http://localhost:8765/view/36033?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 36033,
+    "file_name": "intercompany-services-cost-plus-methodology-memo-foreign-affiliates.docx",
+    "table_index": 14,
+    "rows": 13,
+    "columns": 5,
+    "header": [
+     "Record type",
+     "Owner",
+     "Folder location",
+     "Retention purpose",
+     "Annual update required"
+    ],
+    "first_rows": [
+     [
+      "Final memo",
+      "IWE Tax",
+      "5.0 Tax/5.4 Transfer Pricing and Intercompany Tax",
+      "Maintain controlling methodology record",
+      "Update if amended"
+     ],
+     [
+      "Service cost-pool workpapers",
+      "IWE Finance / IWE Tax",
+      "5.0 Tax/5.4 Transfer Pricing and Intercompany Tax",
+      "Support annual cost base by service category",
+      "Yes"
+     ]
+    ],
+    "introduced_by": "This index identifies the principal records retained to support the intercompany services cost-plus methodology, annual calculations, invoic",
+    "summary": "13 rows x 5 columns: Record type, Owner, Folder location, Retention purpose, Annual update required",
+    "link": {
+     "doc_id": 36033,
+     "preview": "http://localhost:8765/view/36033?q=%22Record+type%22"
+    }
+   },
+   {
+    "doc_id": 36033,
+    "file_name": "intercompany-services-cost-plus-methodology-memo-foreign-affiliates.docx",
+    "table_index": 8,
+    "rows": 8,
+    "columns": 8,
+    "header": [
+     "Service category",
+     "Allocation key",
+     "Numerator",
+     "Denominator",
+     "Data source",
+     "Measurement period",
+     "Annual true-up input",
+     "Responsible IWE function"
+    ],
+    "first_rows": [
+     [
+      "Finance",
+      "Finance activity, revenue supported, transaction v",
+      "Recipient finance activity, revenue supported, tra",
+      "Total finance activity, revenue supported, transac",
+      "General ledger, finance systems, reporting calenda",
+      "Fiscal year, with interim estimates as needed",
+      "Actual annual finance activity, revenue supported,",
+      "IWE Finance"
+     ],
+     [
+      "Legal",
+      "Matter time or legal spend for legal support",
+      "Recipient legal matter time or legal spend",
+      "Total legal matter time or legal spend for all rec",
+      "Legal matter records, outside counsel invoices, le",
+      "Quarterly estimates and fiscal-year actuals",
+      "Actual matter time, legal spend, matter counts, or",
+      "IWE Legal Department"
+     ]
+    ],
+    "introduced_by": "This exhibit provides the numerator, denominator, data source, measurement period, annual true-up input, and responsible IWE function for ea",
+    "summary": "8 rows x 8 columns: Service category, Allocation key, Numerator, Denominator, Data source, Measurement period",
+    "link": {
+     "doc_id": 36033,
+     "preview": "http://localhost:8765/view/36033?q=%22Service+category%22"
+    }
+   },
+   {
+    "doc_id": 36033,
+    "file_name": "intercompany-services-cost-plus-methodology-memo-foreign-affiliates.docx",
+    "table_index": 2,
+    "rows": 8,
+    "columns": 7,
+    "header": [
+     "Service category",
+     "Provider",
+     "Recipients",
+     "Cost base",
+     "Allocation key",
+     "Markup",
+     "True-up timing"
+    ],
+    "first_rows": [
+     [
+      "Finance",
+      "Ironclad Wrestling Enterprises, Inc.",
+      "Ironclad International Ltd.; Ironclad Entretenimie",
+      "Allocable IWE finance personnel costs, finance sys",
+      "Finance activity, revenue supported, transaction v",
+      "8.0%",
+      "Annual true-up after year-end using actual allocab"
+     ],
+     [
+      "Legal",
+      "Ironclad Wrestling Enterprises, Inc.",
+      "Ironclad International Ltd.; Ironclad Entretenimie",
+      "Allocable IWE legal personnel costs, legal operati",
+      "Matter time or legal spend for legal support",
+      "8.0%",
+      "Annual true-up after year-end using actual allocab"
+     ]
+    ],
+    "introduced_by": "During the fiscal year, IWE may invoice recipients based on budgeted costs, forecasted costs, prior-year allocation percentages, or interim ",
+    "summary": "8 rows x 7 columns: Service category, Provider, Recipients, Cost base, Allocation key, Markup",
+    "link": {
+     "doc_id": 36033,
+     "preview": "http://localhost:8765/view/36033?q=%22Service+category%22"
+    }
+   },
+   {
+    "doc_id": 36033,
+    "file_name": "intercompany-services-cost-plus-methodology-memo-foreign-affiliates.docx",
+    "table_index": 4,
+    "rows": 8,
+    "columns": 7,
+    "header": [
+     "Service category",
+     "Primary allocation key",
+     "Required activity data",
+     "Data source",
+     "Frequency of update",
+     "Direct-charge override",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Finance",
+      "Finance activity, revenue supported, transaction v",
+      "Transaction counts, reporting packages, budget res",
+      "General ledger, finance systems, reporting calenda",
+      "Annual and interim as needed",
+      "Available for recipient-specific finance projects ",
+      "Shared finance leadership may be allocated based o"
+     ],
+     [
+      "Legal",
+      "Matter time or legal spend for legal support",
+      "Matter time, legal spend, matter counts, outside c",
+      "Legal matter records, outside counsel invoices, le",
+      "Quarterly estimates and annual actuals",
+      "Available for matters assigned to a specific recip",
+      "General legal support may be allocated using matte"
+     ]
+    ],
+    "introduced_by": "A direct-charge override may apply where records demonstrate that the cost relates solely to a particular recipient. Examples include a lega",
+    "summary": "8 rows x 7 columns: Service category, Primary allocation key, Required activity data, Data source, Frequency of update, Direct-charge override",
+    "link": {
+     "doc_id": 36033,
+     "preview": "http://localhost:8765/view/36033?q=%22Service+category%22"
+    }
+   },
+   {
+    "doc_id": 36033,
+    "file_name": "intercompany-services-cost-plus-methodology-memo-foreign-affiliates.docx",
+    "table_index": 7,
+    "rows": 8,
+    "columns": 7,
+    "header": [
+     "Service category",
+     "Covered activities",
+     "Recipient benefit",
+     "Typical cost pool",
+     "Primary allocation key",
+     "Markup",
+     "Examples of supporting records"
+    ],
+    "first_rows": [
+     [
+      "Finance",
+      "Accounting policy support; month-end and quarter-e",
+      "Access to IWE finance systems, reporting standards",
+      "IWE finance personnel costs, finance systems, repo",
+      "Finance activity, revenue supported, transaction v",
+      "Cost plus 8.0%. Annual true-up after year-end usin",
+      "General ledger, cost-center reports, finance syste"
+     ],
+     [
+      "Legal",
+      "Contract review and negotiation support; local cor",
+      "Legal oversight and contract support for local ope",
+      "IWE legal personnel costs, legal operations system",
+      "Matter time or legal spend for legal support",
+      "Cost plus 8.0%. Annual true-up after year-end usin",
+      "Legal matter records, outside counsel invoices, le"
+     ]
+    ],
+    "introduced_by": "This exhibit summarizes the covered service categories, activities, recipient benefits, typical cost pools, primary allocation keys, markup,",
+    "summary": "8 rows x 7 columns: Service category, Covered activities, Recipient benefit, Typical cost pool, Primary allocation key, Markup",
+    "link": {
+     "doc_id": 36033,
+     "preview": "http://localhost:8765/view/36033?q=%22Service+category%22"
+    }
+   },
+   {
+    "doc_id": 36033,
+    "file_name": "intercompany-services-cost-plus-methodology-memo-foreign-affiliates.docx",
+    "table_index": 12,
+    "rows": 11,
+    "columns": 5,
+    "header": [
+     "Service category",
+     "Allocable cost amount",
+     "Allocation percentage",
+     "8.0% markup amount",
+     "Total amount due"
+    ],
+    "first_rows": [
+     [
+      "Finance",
+      "$____",
+      "___%",
+      "$____",
+      "$____"
+     ],
+     [
+      "Legal",
+      "$____",
+      "___%",
+      "$____",
+      "$____"
+     ]
+    ],
+    "introduced_by": "Service Charge Detail",
+    "summary": "11 rows x 5 columns: Service category, Allocable cost amount, Allocation percentage, 8.0% markup amount, Total amount due",
+    "link": {
+     "doc_id": 36033,
+     "preview": "http://localhost:8765/view/36033?q=%22Service+category%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 36021,
+    "file_name": "foreign-subsidiary-local-revenue-base-summary-fy2022.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Workbook Info",
+      "rows": 19,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 36021,
+       "preview": "http://localhost:8765/view/36021",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36021&idx=0"
+      }
+     },
+     {
+      "name": "Revenue Base Summary",
+      "rows": 7,
+      "columns": 14,
+      "headers": [
+       "Summary Line ID",
+       "Reporting Subsidiary Legal Name",
+       "Short Name",
+       "Jurisdiction / Region",
+       "Fiscal Year Start",
+       "Fiscal Year End",
+       "Functional Currency",
+       "Local Revenue Categories Included"
+      ],
+      "link": {
+       "doc_id": 36021,
+       "preview": "http://localhost:8765/view/36021",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36021&idx=1"
+      }
+     },
+     {
+      "name": "Category Mapping",
+      "rows": 10,
+      "columns": 12,
+      "headers": [
+       "Mapping ID",
+       "Reporting Subsidiary Legal Name",
+       "Short Name",
+       "Functional Currency",
+       "Local Revenue Category",
+       "Local Management Account Line Item",
+       "Gross Revenue Base Mapping for Intercompany Sublicense Royalty Analysis",
+       "Included in Gross Revenue Base"
+      ],
+      "link": {
+       "doc_id": 36021,
+       "preview": "http://localhost:8765/view/36021",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36021&idx=2"
+      }
+     },
+     {
+      "name": "Ironclad International Ltd.",
+      "rows": 14,
+      "columns": 17,
+      "headers": [
+       "Local Account Line ID",
+       "Reporting Subsidiary Legal Name",
+       "Short Name",
+       "Jurisdiction / Region",
+       "Fiscal Year",
+       "Period",
+       "Period Start",
+       "Period End"
+      ],
+      "link": {
+       "doc_id": 36021,
+       "preview": "http://localhost:8765/view/36021",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36021&idx=3"
+      }
+     },
+     {
+      "name": "Ironclad México",
+      "rows": 14,
+      "columns": 17,
+      "headers": [
+       "Local Account Line ID",
+       "Reporting Subsidiary Legal Name",
+       "Short Name",
+       "Jurisdiction / Region",
+       "Fiscal Year",
+       "Period",
+       "Period Start",
+       "Period End"
+      ],
+      "link": {
+       "doc_id": 36021,
+       "preview": "http://localhost:8765/view/36021",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36021&idx=4"
+      }
+     },
+     {
+      "name": "Ironclad Al-Qassar Events LLC",
+      "rows": 14,
+      "columns": 17,
+      "headers": [
+       "Local Account Line ID",
+       "Reporting Subsidiary Legal Name",
+       "Short Name",
+       "Jurisdiction / Region",
+       "Fiscal Year",
+       "Period",
+       "Period Start",
+       "Period End"
+      ],
+      "link": {
+       "doc_id": 36021,
+       "preview": "http://localhost:8765/view/36021",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36021&idx=5"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 4,
+      "columns": 14,
+      "headers": [
+       "Reconciliation ID",
+       "Reporting Subsidiary Legal Name",
+       "Short Name",
+       "Fiscal Year",
+       "Functional Currency",
+       "Revenue Base Summary Amount",
+       "Revenue Base Summary Display",
+       "Underlying Local Management Account Tab"
+      ],
+      "link": {
+       "doc_id": 36021,
+       "preview": "http://localhost:8765/view/36021",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36021&idx=6"
+      }
+     },
+     {
+      "name": "Functional Currency Totals",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "Functional Currency",
+       "Subsidiary Count",
+       "Reporting Subsidiary Legal Names",
+       "FY2022 Gross Revenue Base Amount",
+       "FY2022 Gross Revenue Base Display",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 36021,
+       "preview": "http://localhost:8765/view/36021",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36021&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 36029,
+    "file_name": "fy2022-headquarters-shared-services-charge-summary-foreign-subsidiarie.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Workbook Info",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Schedule Reference"
+      ],
+      "link": {
+       "doc_id": 36029,
+       "preview": "http://localhost:8765/view/36029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36029&idx=0"
+      }
+     },
+     {
+      "name": "Parties",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Party Legal Name",
+       "Short Name",
+       "Workbook Role",
+       "Entity Type",
+       "Jurisdiction",
+       "Primary Office / Address",
+       "Included in FY2022 Summary"
+      ],
+      "link": {
+       "doc_id": 36029,
+       "preview": "http://localhost:8765/view/36029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36029&idx=1"
+      }
+     },
+     {
+      "name": "Agreement Terms",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Section Reference",
+       "Term Name",
+       "Quoted / Listed Text",
+       "Markup Rate",
+       "Provider",
+       "Recipients Covered",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 36029,
+       "preview": "http://localhost:8765/view/36029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36029&idx=2"
+      }
+     },
+     {
+      "name": "Section 2.1 Services",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Section Reference",
+       "Covered Service Category",
+       "Service Provider",
+       "Service Recipients",
+       "Included in Allocable Cost Pool",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 36029,
+       "preview": "http://localhost:8765/view/36029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36029&idx=3"
+      }
+     },
+     {
+      "name": "2022 Cost Pools",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Cost Pool ID",
+       "Service Provider",
+       "Service Recipient",
+       "Covered Period Start",
+       "Covered Period End",
+       "Section 2.1 Covered Services Included",
+       "Allocable Headquarters Costs",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 36029,
+       "preview": "http://localhost:8765/view/36029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36029&idx=4"
+      }
+     },
+     {
+      "name": "Markup Calculation",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Cost Pool ID",
+       "Service Provider",
+       "Service Recipient",
+       "Covered Period Start",
+       "Covered Period End",
+       "Allocable Headquarters Costs",
+       "Markup Rate",
+       "Markup Amount"
+      ],
+      "link": {
+       "doc_id": 36029,
+       "preview": "http://localhost:8765/view/36029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36029&idx=5"
+      }
+     },
+     {
+      "name": "Service Invoice Summary",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Invoice Summary ID",
+       "Service Provider",
+       "Service Recipient",
+       "Posting Period Start",
+       "Posting Period End",
+       "Invoice Population Description",
+       "Total Service Invoices",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 36029,
+       "preview": "http://localhost:8765/view/36029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36029&idx=6"
+      }
+     },
+     {
+      "name": "Variance Reconciliation",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Service Provider",
+       "Service Recipient",
+       "Covered Period Start",
+       "Covered Period End",
+       "Calculated Shared-Services Charge",
+       "Invoiced Shared-Services Charges",
+       "Shared-Services Charge Variance",
+       "Variance Formula"
+      ],
+      "link": {
+       "doc_id": 36029,
+       "preview": "http://localhost:8765/view/36029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36029&idx=7"
+      }
+     },
+     {
+      "name": "Total Reconciliation",
+      "rows": 6,
+      "columns": 5,
+      "headers": [
+       "Reconciliation Line",
+       "Amount",
+       "Formula Basis",
+       "Source Sheet",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 36029,
+       "preview": "http://localhost:8765/view/36029",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36029&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 36021,
+   "file_name": "foreign-subsidiary-local-revenue-base-summary-fy2022.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/5.0 Tax/5.4 Transfer Pricing and Intercompany Tax/foreign-subsidiary-local-revenue-base-summary-fy2022.xlsx",
+   "preview": "http://localhost:8765/view/36021"
+  },
+  {
+   "doc_id": 36029,
+   "file_name": "fy2022-headquarters-shared-services-charge-summary-foreign-subsidiarie.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/5.0 Tax/5.4 Transfer Pricing and Intercompany Tax/fy2022-headquarters-shared-services-charge-summary-foreign-subsidiarie.xlsx",
+   "preview": "http://localhost:8765/view/36029"
+  },
+  {
+   "doc_id": 36033,
+   "file_name": "intercompany-services-cost-plus-methodology-memo-foreign-affiliates.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/5.0 Tax/5.4 Transfer Pricing and Intercompany Tax/intercompany-services-cost-plus-methodology-memo-foreign-affiliates.docx",
+   "preview": "http://localhost:8765/view/36033"
+  }
+ ],
+ "search_text": "foreign sports-media-consolidation 5.0 Tax/5.4 Transfer Pricing and Intercompany Tax 3 documents (2 xlsx, 1 docx) in “5.0 Tax/5.4 Transfer Pricing and Intercompany Tax” share the phrase “foreign”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc., Ironclad International Ltd., Ironclad Al-Qassar Events LLC, Ironclad IP Holdings, LLC. They contain 4 dollar amounts, from $8,000 to $108,000, and 46 percentages. 15 tables in 1 document. Sheets they share: Workbook Info. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example foreign-subsidiary-local-revenue-base-summary-fy2022.xlsx stands out for revenue, gross, licensing, event. workbook field value document title summary used transfer pricing support Ironclad Wrestling Enterprises, Inc. Ironclad International Ltd. Ironclad Al-Qassar Events LLC Ironclad IP Holdings, LLC"
+}

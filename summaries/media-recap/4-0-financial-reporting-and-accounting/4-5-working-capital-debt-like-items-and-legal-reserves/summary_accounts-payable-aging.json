@@ -1,0 +1,631 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/4-0-financial-reporting-and-accounting-4-5-working-capital-debt-like-items-and-l/accounts-payable-aging",
+ "deal": "media-recap",
+ "folder": "4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves",
+ "cluster_phrase": "accounts payable aging",
+ "cluster_slug": "accounts-payable-aging",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves” share the phrase “accounts payable aging”. They run from 2023-12-31 to 2024-06-30. Companies named in many of them: StreamOne Media Services, LLC, Meridian Pictures, Inc., Meridian Media Group, Inc., Meridian Broadcast Network, LLC. Sheets they share: Report Header, Aging Definitions. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example consolidated-accounts-payable-aging-summary-december-31-2023 stands out for networks, cable, palisade, content.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "report",
+   "header",
+   "field",
+   "text",
+   "value",
+   "title",
+   "consolidated",
+   "summary",
+   "type",
+   "date"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "StreamOne Media Services, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Pictures, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Broadcast Network, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Report Header",
+    "workbooks": 2
+   },
+   {
+    "name": "Aging Definitions",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Number",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Days Past Due Range",
+    "workbooks": 2
+   },
+   {
+    "name": "Aging Bucket",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-12-31",
+   "2024-06-30"
+  ],
+  "size_chars": {
+   "smallest": 25593,
+   "largest": 37357
+  },
+  "per_document": [
+   {
+    "doc_id": 17998,
+    "file_name": "consolidated-accounts-payable-aging-summary-december-31-2023.xlsx",
+    "date": "2023-12-31",
+    "distinct_terms": [
+     "networks",
+     "cable",
+     "palisade",
+     "content",
+     "mcng",
+     "rights",
+     "distribution",
+     "guild"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Cable Networks Group, LLC",
+      "Palisade Networks, Inc.",
+      "Horizon Content Rights LLC"
+     ],
+     "sheets": [
+      "Consolidated Aging Summary",
+      "Bucket Summary",
+      "Vendor Summary",
+      "GL Cost Center Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 18044,
+    "file_name": "real-estate-and-facilities-accounts-payable-aging-june-30-2024.xlsx",
+    "date": "2024-06-30",
+    "distinct_terms": [
+     "real",
+     "estate",
+     "lease",
+     "expires",
+     "landlord",
+     "rent",
+     "latam",
+     "balance"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Media UK Ltd.",
+      "Meridian Media Australia Pty Ltd.",
+      "Douglas Emmett Inc."
+     ],
+     "sheets": [
+      "Aging Summary",
+      "Entity Aging Summary",
+      "Lease-License Register",
+      "Landlord Vendor Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 17998,
+    "file_name": "consolidated-accounts-payable-aging-summary-december-31-2023.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Report Header",
+      "rows": 19,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 17998,
+       "preview": "http://localhost:8765/view/17998",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17998&idx=0"
+      }
+     },
+     {
+      "name": "Consolidated Aging Summary",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "Operating Entity",
+       "Current AP USD",
+       "1-30 Days AP USD",
+       "31-60 Days AP USD",
+       "61-90 Days AP USD",
+       "Over 90 Days AP USD",
+       "Total AP USD",
+       "Percent of Consolidated Total"
+      ],
+      "link": {
+       "doc_id": 17998,
+       "preview": "http://localhost:8765/view/17998",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17998&idx=1"
+      }
+     },
+     {
+      "name": "Bucket Summary",
+      "rows": 7,
+      "columns": 5,
+      "headers": [
+       "Aging Bucket",
+       "Days Past Due Range",
+       "Invoice Count",
+       "Amount USD",
+       "Percent of Total AP"
+      ],
+      "link": {
+       "doc_id": 17998,
+       "preview": "http://localhost:8765/view/17998",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17998&idx=2"
+      }
+     },
+     {
+      "name": "Vendor Summary",
+      "rows": 31,
+      "columns": 10,
+      "headers": [
+       "Vendor ID",
+       "Vendor Name",
+       "Operating Entity",
+       "Current AP USD",
+       "1-30 Days AP USD",
+       "31-60 Days AP USD",
+       "61-90 Days AP USD",
+       "Over 90 Days AP USD"
+      ],
+      "link": {
+       "doc_id": 17998,
+       "preview": "http://localhost:8765/view/17998",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17998&idx=3"
+      }
+     },
+     {
+      "name": "GL Cost Center Summary",
+      "rows": 31,
+      "columns": 11,
+      "headers": [
+       "Operating Entity",
+       "GL Account",
+       "GL Account Description",
+       "Cost Center",
+       "Cost Center Description",
+       "Current AP USD",
+       "1-30 Days AP USD",
+       "31-60 Days AP USD"
+      ],
+      "link": {
+       "doc_id": 17998,
+       "preview": "http://localhost:8765/view/17998",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17998&idx=4"
+      }
+     },
+     {
+      "name": "AP Detail - Current",
+      "rows": 7,
+      "columns": 16,
+      "headers": [
+       "Vendor ID",
+       "Vendor Name",
+       "Invoice Number",
+       "Invoice Date",
+       "Due Date",
+       "Operating Entity",
+       "GL Account",
+       "GL Account Description"
+      ],
+      "link": {
+       "doc_id": 17998,
+       "preview": "http://localhost:8765/view/17998",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17998&idx=5"
+      }
+     },
+     {
+      "name": "AP Detail - 1-30",
+      "rows": 7,
+      "columns": 16,
+      "headers": [
+       "Vendor ID",
+       "Vendor Name",
+       "Invoice Number",
+       "Invoice Date",
+       "Due Date",
+       "Operating Entity",
+       "GL Account",
+       "GL Account Description"
+      ],
+      "link": {
+       "doc_id": 17998,
+       "preview": "http://localhost:8765/view/17998",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17998&idx=6"
+      }
+     },
+     {
+      "name": "AP Detail - 31-60",
+      "rows": 7,
+      "columns": 16,
+      "headers": [
+       "Vendor ID",
+       "Vendor Name",
+       "Invoice Number",
+       "Invoice Date",
+       "Due Date",
+       "Operating Entity",
+       "GL Account",
+       "GL Account Description"
+      ],
+      "link": {
+       "doc_id": 17998,
+       "preview": "http://localhost:8765/view/17998",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17998&idx=7"
+      }
+     },
+     {
+      "name": "AP Detail - 61-90",
+      "rows": 7,
+      "columns": 16,
+      "headers": [
+       "Vendor ID",
+       "Vendor Name",
+       "Invoice Number",
+       "Invoice Date",
+       "Due Date",
+       "Operating Entity",
+       "GL Account",
+       "GL Account Description"
+      ],
+      "link": {
+       "doc_id": 17998,
+       "preview": "http://localhost:8765/view/17998",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17998&idx=8"
+      }
+     },
+     {
+      "name": "AP Detail - Over 90",
+      "rows": 7,
+      "columns": 16,
+      "headers": [
+       "Vendor ID",
+       "Vendor Name",
+       "Invoice Number",
+       "Invoice Date",
+       "Due Date",
+       "Operating Entity",
+       "GL Account",
+       "GL Account Description"
+      ],
+      "link": {
+       "doc_id": 17998,
+       "preview": "http://localhost:8765/view/17998",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17998&idx=9"
+      }
+     },
+     {
+      "name": "Entity Rollforward Control",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Control Line",
+       "Current AP USD",
+       "1-30 Days AP USD",
+       "31-60 Days AP USD",
+       "61-90 Days AP USD",
+       "Over 90 Days AP USD",
+       "Total AP USD"
+      ],
+      "link": {
+       "doc_id": 17998,
+       "preview": "http://localhost:8765/view/17998",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17998&idx=10"
+      }
+     },
+     {
+      "name": "Aging Definitions",
+      "rows": 7,
+      "columns": 3,
+      "headers": [
+       "Aging Bucket",
+       "Definition",
+       "Formula Logic"
+      ],
+      "link": {
+       "doc_id": 17998,
+       "preview": "http://localhost:8765/view/17998",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17998&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 18044,
+    "file_name": "real-estate-and-facilities-accounts-payable-aging-june-30-2024.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Report Header",
+      "rows": 19,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 18044,
+       "preview": "http://localhost:8765/view/18044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18044&idx=0"
+      }
+     },
+     {
+      "name": "Aging Summary",
+      "rows": 7,
+      "columns": 5,
+      "headers": [
+       "Aging Bucket",
+       "Days Past Due Range",
+       "Real Estate and Facilities AP USD",
+       "Percent of Total Real Estate AP",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 18044,
+       "preview": "http://localhost:8765/view/18044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18044&idx=1"
+      }
+     },
+     {
+      "name": "Entity Aging Summary",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Entity Legal Name",
+       "Entity Short Name",
+       "Facilities Covered",
+       "Current USD",
+       "1-30 Days USD",
+       "31-60 Days USD",
+       "61-90 Days USD",
+       "Over 90 Days USD"
+      ],
+      "link": {
+       "doc_id": 18044,
+       "preview": "http://localhost:8765/view/18044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18044&idx=2"
+      }
+     },
+     {
+      "name": "Lease-License Register",
+      "rows": 12,
+      "columns": 15,
+      "headers": [
+       "Entity Legal Name",
+       "Entity Short Name",
+       "Facility Name",
+       "Property Address",
+       "Occupancy Type",
+       "Landlord / Licensor Name",
+       "Lease or License Reference",
+       "Sqft / Seats"
+      ],
+      "link": {
+       "doc_id": 18044,
+       "preview": "http://localhost:8765/view/18044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18044&idx=3"
+      }
+     },
+     {
+      "name": "Landlord Vendor Summary",
+      "rows": 13,
+      "columns": 16,
+      "headers": [
+       "Landlord / Vendor Name",
+       "Vendor Type",
+       "Primary Entity Short Name",
+       "Property Address",
+       "Lease or License Reference",
+       "Invoice Currency",
+       "Monthly Payable Display",
+       "Monthly Payable Amount"
+      ],
+      "link": {
+       "doc_id": 18044,
+       "preview": "http://localhost:8765/view/18044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18044&idx=4"
+      }
+     },
+     {
+      "name": "AP Detail",
+      "rows": 51,
+      "columns": 22,
+      "headers": [
+       "Entity Legal Name",
+       "Entity Short Name",
+       "Landlord / Vendor Name",
+       "Vendor Type",
+       "Property / Facility Name",
+       "Property Address",
+       "Lease or License Reference",
+       "Invoice Number"
+      ],
+      "link": {
+       "doc_id": 18044,
+       "preview": "http://localhost:8765/view/18044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18044&idx=5"
+      }
+     },
+     {
+      "name": "Currency Reconciliation",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "Invoice Currency",
+       "Open Amount in Invoice Currency",
+       "FX Rate to USD",
+       "USD Equivalent per Currency",
+       "AP Detail USD",
+       "Difference USD",
+       "Primary Landlords / Vendors",
+       "Primary Entities"
+      ],
+      "link": {
+       "doc_id": 18044,
+       "preview": "http://localhost:8765/view/18044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18044&idx=6"
+      }
+     },
+     {
+      "name": "GL Account Reconciliation",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "GL Account Number",
+       "GL Account Name",
+       "Current USD",
+       "1-30 Days USD",
+       "31-60 Days USD",
+       "61-90 Days USD",
+       "Over 90 Days USD",
+       "AP Detail USD"
+      ],
+      "link": {
+       "doc_id": 18044,
+       "preview": "http://localhost:8765/view/18044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18044&idx=7"
+      }
+     },
+     {
+      "name": "FX Rates",
+      "rows": 7,
+      "columns": 5,
+      "headers": [
+       "Currency",
+       "Rate Date",
+       "FX Rate to USD",
+       "Rate Application",
+       "Example Landlord / Vendor"
+      ],
+      "link": {
+       "doc_id": 18044,
+       "preview": "http://localhost:8765/view/18044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18044&idx=8"
+      }
+     },
+     {
+      "name": "Aging Definitions",
+      "rows": 6,
+      "columns": 4,
+      "headers": [
+       "Aging Bucket",
+       "Minimum Days Past Due",
+       "Maximum Days Past Due",
+       "Bucket Logic"
+      ],
+      "link": {
+       "doc_id": 18044,
+       "preview": "http://localhost:8765/view/18044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18044&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 17998,
+   "file_name": "consolidated-accounts-payable-aging-summary-december-31-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023-12-31",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves/consolidated-accounts-payable-aging-summary-december-31-2023.xlsx",
+   "preview": "http://localhost:8765/view/17998"
+  },
+  {
+   "doc_id": 18044,
+   "file_name": "real-estate-and-facilities-accounts-payable-aging-june-30-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024-06-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves/real-estate-and-facilities-accounts-payable-aging-june-30-2024.xlsx",
+   "preview": "http://localhost:8765/view/18044"
+  }
+ ],
+ "search_text": "accounts payable aging media-recap 4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves 2 documents (2 xlsx) in “4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves” share the phrase “accounts payable aging”. They run from 2023-12-31 to 2024-06-30. Companies named in many of them: StreamOne Media Services, LLC, Meridian Pictures, Inc., Meridian Media Group, Inc., Meridian Broadcast Network, LLC. Sheets they share: Report Header, Aging Definitions. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example consolidated-accounts-payable-aging-summary-december-31-2023 stands out for networks, cable, palisade, content. report header field text value title consolidated summary type date StreamOne Media Services, LLC Meridian Pictures, Inc. Meridian Media Group, Inc. Meridian Broadcast Network, LLC"
+}

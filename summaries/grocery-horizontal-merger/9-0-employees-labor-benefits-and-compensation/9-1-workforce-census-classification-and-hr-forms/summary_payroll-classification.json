@@ -1,0 +1,523 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/9-0-employees-labor-benefits-and-compensation-9-1-workforce-census-classificatio/payroll-classification",
+ "deal": "grocery-horizontal-merger",
+ "folder": "9.0 Employees Labor Benefits and Compensation/9.1 Workforce Census Classification and HR Forms",
+ "cluster_phrase": "payroll classification",
+ "cluster_slug": "payroll-classification",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “9.0 Employees Labor Benefits and Compensation/9.1 Workforce Census Classification and HR Forms” share the phrase “payroll classification”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example july-2024-corporate-and-divisional-office-payroll-classifica stands out for divisional, office, manager, coordinator.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "field",
+   "text",
+   "value",
+   "date",
+   "title",
+   "july",
+   "census",
+   "effective",
+   "active"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "State",
+    "workbooks": 2
+   },
+   {
+    "name": "Pay Type",
+    "workbooks": 2
+   },
+   {
+    "name": "FLSA Status",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Department",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 13401,
+   "largest": 45131
+  },
+  "per_document": [
+   {
+    "doc_id": 16238,
+    "file_name": "july-2024-corporate-and-divisional-office-payroll-classification-censu.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "divisional",
+     "office",
+     "manager",
+     "coordinator",
+     "analyst",
+     "salaried",
+     "hourly",
+     "denver"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood IP Holdings, LLC"
+     ],
+     "sheets": [
+      "Workbook Info",
+      "Location Master",
+      "Employee Census",
+      "Employee Census Generation Bloc"
+     ]
+    }
+   },
+   {
+    "doc_id": 16291,
+    "file_name": "store-management-payroll-classification-headcount-california-colorado-.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "headcount",
+     "grocery",
+     "facility",
+     "lead",
+     "washington",
+     "colorado",
+     "california",
+     "noncba"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "State_Role_Control",
+      "Row_Block_Plan",
+      "Facility_CC_Headcount"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 16238,
+    "file_name": "july-2024-corporate-and-divisional-office-payroll-classification-censu.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Workbook Info",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 16238,
+       "preview": "http://localhost:8765/view/16238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16238&idx=0"
+      }
+     },
+     {
+      "name": "Location Master",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Location ID",
+       "Work Location Name",
+       "Legal Employer(s) Represented",
+       "Office Type",
+       "Address",
+       "City",
+       "State",
+       "Owned/Leased"
+      ],
+      "link": {
+       "doc_id": 16238,
+       "preview": "http://localhost:8765/view/16238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16238&idx=1"
+      }
+     },
+     {
+      "name": "Employee Census",
+      "rows": 1,
+      "columns": 23,
+      "headers": [
+       "Employee ID",
+       "Legal Employer",
+       "Work Location ID",
+       "Work Location Name",
+       "Work Location City",
+       "Work Location State",
+       "Reporting Location ID",
+       "Reporting Location Name"
+      ],
+      "link": {
+       "doc_id": 16238,
+       "preview": "http://localhost:8765/view/16238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16238&idx=2"
+      }
+     },
+     {
+      "name": "Employee Census Generation Bloc",
+      "rows": 58,
+      "columns": 20,
+      "headers": [
+       "Start Employee ID",
+       "End Employee ID",
+       "Legal Employer",
+       "Location ID",
+       "Work Location Name",
+       "City",
+       "State",
+       "Department"
+      ],
+      "link": {
+       "doc_id": 16238,
+       "preview": "http://localhost:8765/view/16238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16238&idx=3"
+      }
+     },
+     {
+      "name": "Department Cost Centers",
+      "rows": 58,
+      "columns": 11,
+      "headers": [
+       "Legal Employer",
+       "Location ID",
+       "Work Location Name",
+       "Department",
+       "Cost Center",
+       "Cost Center Description",
+       "Function Group",
+       "Census Employee Count"
+      ],
+      "link": {
+       "doc_id": 16238,
+       "preview": "http://localhost:8765/view/16238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16238&idx=4"
+      }
+     },
+     {
+      "name": "Classification Summary",
+      "rows": 8,
+      "columns": 10,
+      "headers": [
+       "Work Location Name",
+       "Legal Employer",
+       "Employee Count",
+       "Exempt Salaried Count",
+       "Non-Exempt Salaried Count",
+       "Non-Exempt Hourly Count",
+       "Full-Time Count",
+       "Part-Time Count"
+      ],
+      "link": {
+       "doc_id": 16238,
+       "preview": "http://localhost:8765/view/16238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16238&idx=5"
+      }
+     },
+     {
+      "name": "Pay Rate Summary",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Population Segment",
+       "FLSA Status",
+       "Pay Type",
+       "Base Rate Basis",
+       "Employee Count",
+       "Minimum Base Rate",
+       "Maximum Base Rate",
+       "Annualized Minimum"
+      ],
+      "link": {
+       "doc_id": 16238,
+       "preview": "http://localhost:8765/view/16238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16238&idx=6"
+      }
+     },
+     {
+      "name": "Validation Lists",
+      "rows": 18,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Allowed Values or Source",
+       "Applies To Sheet",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 16238,
+       "preview": "http://localhost:8765/view/16238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16238&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 16291,
+    "file_name": "store-management-payroll-classification-headcount-california-colorado-.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 16291,
+       "preview": "http://localhost:8765/view/16291",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16291&idx=0"
+      }
+     },
+     {
+      "name": "State_Role_Control",
+      "rows": 7,
+      "columns": 16,
+      "headers": [
+       "Schedule Month",
+       "Effective Date",
+       "State",
+       "Role",
+       "Job Code",
+       "Department",
+       "FLSA Status",
+       "Pay Type"
+      ],
+      "link": {
+       "doc_id": 16291,
+       "preview": "http://localhost:8765/view/16291",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16291&idx=1"
+      }
+     },
+     {
+      "name": "Row_Block_Plan",
+      "rows": 7,
+      "columns": 15,
+      "headers": [
+       "Schedule Month",
+       "Effective Date",
+       "State",
+       "Role",
+       "Job Code",
+       "FLSA Status",
+       "Pay Type",
+       "Store Number Pattern"
+      ],
+      "link": {
+       "doc_id": 16291,
+       "preview": "http://localhost:8765/view/16291",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16291&idx=2"
+      }
+     },
+     {
+      "name": "Facility_CC_Headcount",
+      "rows": 1,
+      "columns": 25,
+      "headers": [
+       "Schedule Month",
+       "Effective Date",
+       "Employer",
+       "Parent HR Record Owner",
+       "State",
+       "Store Number",
+       "Banner",
+       "Facility Type"
+      ],
+      "link": {
+       "doc_id": 16291,
+       "preview": "http://localhost:8765/view/16291",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16291&idx=3"
+      }
+     },
+     {
+      "name": "State_Role_Summary",
+      "rows": 7,
+      "columns": 15,
+      "headers": [
+       "Schedule Month",
+       "State",
+       "Role",
+       "Job Code",
+       "FLSA Status",
+       "Pay Type",
+       "Facility/Cost Center Lines",
+       "Headcount"
+      ],
+      "link": {
+       "doc_id": 16291,
+       "preview": "http://localhost:8765/view/16291",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16291&idx=4"
+      }
+     },
+     {
+      "name": "State_Banner_Reference",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "State",
+       "Banners Used",
+       "Store Number Pattern",
+       "Facility Type",
+       "Role",
+       "Job Code",
+       "Department",
+       "Cost Center Suffix"
+      ],
+      "link": {
+       "doc_id": 16291,
+       "preview": "http://localhost:8765/view/16291",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16291&idx=5"
+      }
+     },
+     {
+      "name": "Control_Checks",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Check ID",
+       "Schedule Month",
+       "Check Description",
+       "Formula Basis",
+       "Expected Value",
+       "Calculated Value",
+       "Difference",
+       "Control Status"
+      ],
+      "link": {
+       "doc_id": 16291,
+       "preview": "http://localhost:8765/view/16291",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16291&idx=6"
+      }
+     },
+     {
+      "name": "Source_Census_Map",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Source Workbook Title",
+       "Source Sheet",
+       "Source Column",
+       "Schedule Sheet",
+       "Schedule Column",
+       "Transformation"
+      ],
+      "link": {
+       "doc_id": 16291,
+       "preview": "http://localhost:8765/view/16291",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16291&idx=7"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 23,
+      "columns": 5,
+      "headers": [
+       "Column Name",
+       "Data Type",
+       "Required",
+       "Allowed / Example Values",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 16291,
+       "preview": "http://localhost:8765/view/16291",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16291&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 16238,
+   "file_name": "july-2024-corporate-and-divisional-office-payroll-classification-censu.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/9.0 Employees Labor Benefits and Compensation/9.1 Workforce Census Classification and HR Forms/july-2024-corporate-and-divisional-office-payroll-classification-censu.xlsx",
+   "preview": "http://localhost:8765/view/16238"
+  },
+  {
+   "doc_id": 16291,
+   "file_name": "store-management-payroll-classification-headcount-california-colorado-.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/9.0 Employees Labor Benefits and Compensation/9.1 Workforce Census Classification and HR Forms/store-management-payroll-classification-headcount-california-colorado-.xlsx",
+   "preview": "http://localhost:8765/view/16291"
+  }
+ ],
+ "search_text": "payroll classification grocery-horizontal-merger 9.0 Employees Labor Benefits and Compensation/9.1 Workforce Census Classification and HR Forms 2 documents (2 xlsx) in “9.0 Employees Labor Benefits and Compensation/9.1 Workforce Census Classification and HR Forms” share the phrase “payroll classification”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example july-2024-corporate-and-divisional-office-payroll-classifica stands out for divisional, office, manager, coordinator. workbook field text value date title july census effective active Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

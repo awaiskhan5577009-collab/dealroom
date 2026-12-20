@@ -1,0 +1,555 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/8-0-employees-benefits-and-retention-8-1-employee-census-and-workforce-planning/remote",
+ "deal": "enterprise-software-diversification",
+ "folder": "8.0 Employees Benefits and Retention/8.1 Employee Census and Workforce Planning",
+ "cluster_phrase": "remote",
+ "cluster_slug": "remote",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “8.0 Employees Benefits and Retention/8.1 Employee Census and Workforce Planning” share the phrase “remote”. They run from 2022 to 2023. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 10 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example global-remote-workforce-master-extract-may-2023.xlsx stands out for active, canada, international, holdings.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "metadata",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "effective",
+   "source",
+   "notes"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Work Arrangement",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Legal Employer",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Employee Country",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "As Of Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Anonymized Employee ID",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 15091,
+   "largest": 56485
+  },
+  "per_document": [
+   {
+    "doc_id": 9351,
+    "file_name": "fy2022-u-s-engineering-remote-work-location-extract.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "study",
+     "credit",
+     "anon",
+     "vnexus",
+     "payroll",
+     "hyperstore",
+     "flag"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover_Metadata",
+      "01_Employee_Extract"
+     ]
+    }
+   },
+   {
+    "doc_id": 9360,
+    "file_name": "global-remote-workforce-master-extract-may-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "active",
+     "canada",
+     "international",
+     "holdings",
+     "emea",
+     "apac",
+     "success",
+     "sales"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault International Holdings B.V.",
+      "Novavault Ireland Ltd.",
+      "Novavault India Technology Pvt. Ltd."
+     ],
+     "sheets": [
+      "Cover_Metadata",
+      "Extract_Criteria",
+      "Remote_Master_Extract",
+      "US_Canada_State_Province"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 10,
+  "formula_status": {
+   "text": 9,
+   "unsupported": 1
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 9351,
+    "file_name": "fy2022-u-s-engineering-remote-work-location-extract.xlsx",
+    "sheet_count": 2,
+    "sheets": [
+     {
+      "name": "00_Cover_Metadata",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Effective Date",
+       "Source / Notes"
+      ],
+      "link": {
+       "doc_id": 9351,
+       "preview": "http://localhost:8765/view/9351",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9351&idx=0"
+      }
+     },
+     {
+      "name": "01_Employee_Extract",
+      "rows": 51,
+      "columns": 14,
+      "headers": [
+       "Anonymized Employee ID",
+       "As Of Date",
+       "Legal Employer",
+       "Employee Country",
+       "Work State",
+       "Work Arrangement",
+       "Payroll Work Location",
+       "Payroll Work Location Populated"
+      ],
+      "link": {
+       "doc_id": 9351,
+       "preview": "http://localhost:8765/view/9351",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9351&idx=1"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 9360,
+    "file_name": "global-remote-workforce-master-extract-may-2023.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover_Metadata",
+      "rows": 12,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Effective Date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=0"
+      }
+     },
+     {
+      "name": "Extract_Criteria",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Criteria Category",
+       "Criteria Value",
+       "Applied Sheet(s)",
+       "Effective Date",
+       "Control Result"
+      ],
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=1"
+      }
+     },
+     {
+      "name": "Remote_Master_Extract",
+      "rows": 27,
+      "columns": 22,
+      "headers": [
+       "As Of Date",
+       "Anonymized Employee ID",
+       "Legal Employer",
+       "Legal Employer Jurisdiction",
+       "Country",
+       "State / Province",
+       "City / Metro",
+       "Region Tab"
+      ],
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=2"
+      }
+     },
+     {
+      "name": "US_Canada_State_Province",
+      "rows": 45,
+      "columns": 13,
+      "headers": [
+       "As Of Date",
+       "Regional Tab",
+       "Country",
+       "State / Province",
+       "Legal Employer",
+       "Work Arrangement",
+       "Manager Location",
+       "Cost Center Code"
+      ],
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=3"
+      }
+     },
+     {
+      "name": "EMEA_Country_Employer",
+      "rows": 15,
+      "columns": 14,
+      "headers": [
+       "As Of Date",
+       "Regional Tab",
+       "Country",
+       "Legal Employer",
+       "Legal Employer Jurisdiction",
+       "Work Arrangement",
+       "Manager Location",
+       "Cost Center Code"
+      ],
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=4"
+      }
+     },
+     {
+      "name": "APAC_ROW_Country_Employer",
+      "rows": 11,
+      "columns": 14,
+      "headers": [
+       "As Of Date",
+       "Regional Tab",
+       "Country",
+       "Legal Employer",
+       "Legal Employer Jurisdiction",
+       "Work Arrangement",
+       "Manager Location",
+       "Cost Center Code"
+      ],
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=5"
+      }
+     },
+     {
+      "name": "Country_Employer_Control",
+      "rows": 27,
+      "columns": 10,
+      "headers": [
+       "As Of Date",
+       "Regional Tab",
+       "Country",
+       "Assigned Legal Employer",
+       "Legal Employer Jurisdiction",
+       "Agreement Version",
+       "Data Privacy Region",
+       "Reference Remote Headcount"
+      ],
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=6"
+      }
+     },
+     {
+      "name": "Manager_Location_Summary",
+      "rows": 67,
+      "columns": 11,
+      "headers": [
+       "As Of Date",
+       "Employee Regional Tab",
+       "Employee Country",
+       "Employee State / Province",
+       "Legal Employer",
+       "Manager Country",
+       "Manager State / Province",
+       "Manager Location"
+      ],
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=7"
+      }
+     },
+     {
+      "name": "CostCenter_JobFamily",
+      "rows": 10,
+      "columns": 11,
+      "headers": [
+       "As Of Date",
+       "Regional Tab",
+       "Country",
+       "Legal Employer",
+       "Cost Center Code",
+       "Cost Center Name",
+       "Job Family",
+       "Work Arrangement"
+      ],
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=8"
+      }
+     },
+     {
+      "name": "Privacy_Region_Summary",
+      "rows": 27,
+      "columns": 8,
+      "headers": [
+       "As Of Date",
+       "Data Privacy Region",
+       "Country",
+       "Legal Employer",
+       "Work Arrangement",
+       "Employment Status",
+       "Active Remote Headcount (formula number)",
+       "Percent of Remote Workforce (formula %)"
+      ],
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=9"
+      }
+     },
+     {
+      "name": "Employment_Status_Control",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "As Of Date",
+       "Employment Status",
+       "Work Arrangement",
+       "Office Assignment Included",
+       "Active Remote Headcount (formula number)",
+       "Included In Extract"
+      ],
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=10"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 11,
+      "columns": 5,
+      "headers": [
+       "Control Name",
+       "Formula / Source",
+       "Calculated Value",
+       "Reference Value",
+       "Difference (formula number)"
+      ],
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 9,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 11,
+      "cell": "B2",
+      "formula": "=COUNTIFS(Remote_Master_Extract[Included In Extract],TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=11"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 11,
+      "cell": "B3",
+      "formula": "=SUM(Country_Employer_Control[Reference Remote Headcount])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=11"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 11,
+      "cell": "B4",
+      "formula": "=COUNTA(UNIQUE(Country_Employer_Control[Country]))",
+      "status": "unsupported",
+      "result": "function UNIQUE",
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=11"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 11,
+      "cell": "B5",
+      "formula": "=COUNTIFS(Remote_Master_Extract[Region Tab],\"US & Canada\",Remote_Master_Extract[Included In Extract],TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=11"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 11,
+      "cell": "B6",
+      "formula": "=COUNTIFS(Remote_Master_Extract[Region Tab],\"EMEA\",Remote_Master_Extract[Included In Extract],TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=11"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 11,
+      "cell": "B7",
+      "formula": "=COUNTIFS(Remote_Master_Extract[Region Tab],\"APAC & Rest of World\",Remote_Master_Extract[Included In Extract],TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 9360,
+       "preview": "http://localhost:8765/view/9360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9360&idx=11"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 9351,
+   "file_name": "fy2022-u-s-engineering-remote-work-location-extract.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/8.0 Employees Benefits and Retention/8.1 Employee Census and Workforce Planning/fy2022-u-s-engineering-remote-work-location-extract.xlsx",
+   "preview": "http://localhost:8765/view/9351"
+  },
+  {
+   "doc_id": 9360,
+   "file_name": "global-remote-workforce-master-extract-may-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/8.0 Employees Benefits and Retention/8.1 Employee Census and Workforce Planning/global-remote-workforce-master-extract-may-2023.xlsx",
+   "preview": "http://localhost:8765/view/9360"
+  }
+ ],
+ "search_text": "remote enterprise-software-diversification 8.0 Employees Benefits and Retention/8.1 Employee Census and Workforce Planning 2 documents (2 xlsx) in “8.0 Employees Benefits and Retention/8.1 Employee Census and Workforce Planning” share the phrase “remote”. They run from 2022 to 2023. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 10 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example global-remote-workforce-master-extract-may-2023.xlsx stands out for active, canada, international, holdings. cover metadata field text value number date effective source notes Novavault Systems, Inc."
+}

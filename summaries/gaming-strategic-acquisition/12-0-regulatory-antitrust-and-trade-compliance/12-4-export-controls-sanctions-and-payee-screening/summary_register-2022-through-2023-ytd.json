@@ -1,0 +1,615 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/12-0-regulatory-antitrust-and-trade-compliance-12-4-export-controls-sanctions-an/register-2022-through-2023-ytd",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "12.0 Regulatory Antitrust and Trade Compliance/12.4 Export Controls Sanctions and Payee Screening",
+ "cluster_phrase": "register 2022 through 2023 ytd",
+ "cluster_slug": "register-2022-through-2023-ytd",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “12.0 Regulatory Antitrust and Trade Compliance/12.4 Export Controls Sanctions and Payee Screening” share the phrase “register 2022 through 2023 ytd”. Companies named in many of them: Palisade Interactive, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example creator-affiliate-bank-country-change-register-2022-through- stands out for bccr, beneficiary, none, payout.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "type",
+   "source",
+   "owner",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Blocked Territory",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 48430,
+   "largest": 55812
+  },
+  "per_document": [
+   {
+    "doc_id": 10857,
+    "file_name": "creator-affiliate-bank-country-change-register-2022-through-2023-ytd.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "bccr",
+     "beneficiary",
+     "none",
+     "payout",
+     "bankcountry",
+     "trigger",
+     "count",
+     "workflow"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Process Limited"
+     ],
+     "sheets": [
+      "Workbook_Control",
+      "BankCountry_Change_Log",
+      "Review_Status",
+      "Blocked_Territory_Reference"
+     ]
+    }
+   },
+   {
+    "doc_id": 10867,
+    "file_name": "payee-screening-holds-and-releases-register-2022-through-2023-ytd.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "pshr",
+     "true",
+     "vendor",
+     "false",
+     "formula",
+     "auto",
+     "consolidated",
+     "tournament"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Aurora Forge Media LLC",
+      "Helion Ridge Web Services Inc.",
+      "Meridian Ireland Ltd."
+     ],
+     "sheets": [
+      "00_Control",
+      "Status_Code_Legend",
+      "Payee_Category_Reference",
+      "Holds_Releases_Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 10852,
+    "refs": 9,
+    "link": {
+     "doc_id": 10852,
+     "preview": "http://localhost:8765/view/10852"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 10857,
+    "file_name": "creator-affiliate-bank-country-change-register-2022-through-2023-ytd.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Workbook Value Type",
+       "Source/Owner"
+      ],
+      "link": {
+       "doc_id": 10857,
+       "preview": "http://localhost:8765/view/10857",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10857&idx=0"
+      }
+     },
+     {
+      "name": "BankCountry_Change_Log",
+      "rows": 41,
+      "columns": 30,
+      "headers": [
+       "Change Request ID",
+       "Creator ID",
+       "Creator Affiliate Program",
+       "Payee Country",
+       "Current Bank Country",
+       "Requested Bank Country",
+       "Beneficiary Country",
+       "Beneficial-Owner Country"
+      ],
+      "link": {
+       "doc_id": 10857,
+       "preview": "http://localhost:8765/view/10857",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10857&idx=1"
+      }
+     },
+     {
+      "name": "Review_Status",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Status Type",
+       "Code",
+       "Display Label",
+       "Definition",
+       "Final/Open Flag",
+       "Payout Hold Treatment",
+       "Count From BankCountry_Change_Log",
+       "Open Count From BankCountry_Change_Log"
+      ],
+      "link": {
+       "doc_id": 10857,
+       "preview": "http://localhost:8765/view/10857",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10857&idx=2"
+      }
+     },
+     {
+      "name": "Blocked_Territory_Reference",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Blocked Territory",
+       "Territory Type",
+       "Required Treatment",
+       "Source Reference",
+       "Applies to Bank Country Fields",
+       "Applies to Beneficiary Country Field",
+       "Applies to Beneficial-Owner Country Field",
+       "Manual Sanctions Review Triggered"
+      ],
+      "link": {
+       "doc_id": 10857,
+       "preview": "http://localhost:8765/view/10857",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10857&idx=3"
+      }
+     },
+     {
+      "name": "Manual_Review_Detail",
+      "rows": 25,
+      "columns": 21,
+      "headers": [
+       "Manual Review ID",
+       "Change Request ID",
+       "Creator ID",
+       "Request Date",
+       "Manual Sanctions Review Triggered",
+       "Trigger Category",
+       "Trigger Country/Region",
+       "Current Bank Country"
+      ],
+      "link": {
+       "doc_id": 10857,
+       "preview": "http://localhost:8765/view/10857",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10857&idx=4"
+      }
+     },
+     {
+      "name": "Payout_Hold_Register",
+      "rows": 11,
+      "columns": 17,
+      "headers": [
+       "Payout Hold ID",
+       "Change Request ID",
+       "Creator ID",
+       "Request Date",
+       "Hold Applied Date",
+       "Payout Hold Applied While Review Pending",
+       "Hold Reason",
+       "Payout Currency"
+      ],
+      "link": {
+       "doc_id": 10857,
+       "preview": "http://localhost:8765/view/10857",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10857&idx=5"
+      }
+     },
+     {
+      "name": "Creator_Payee_Index",
+      "rows": 25,
+      "columns": 14,
+      "headers": [
+       "Creator ID",
+       "First Request Date",
+       "Last Request Date",
+       "Latest Payee Country",
+       "Latest Current Bank Country",
+       "Latest Requested Bank Country",
+       "Latest Beneficiary Country",
+       "Latest Beneficial-Owner Country"
+      ],
+      "link": {
+       "doc_id": 10857,
+       "preview": "http://localhost:8765/view/10857",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10857&idx=6"
+      }
+     },
+     {
+      "name": "Monthly_Summary",
+      "rows": 21,
+      "columns": 15,
+      "headers": [
+       "Coverage Month",
+       "Period Start Date",
+       "Period End Date",
+       "Total Change Requests",
+       "Manual Sanctions Review Triggered Count",
+       "Manual Review Trigger Rate",
+       "Payout Hold Applied While Review Pending Count",
+       "Payout Hold Rate"
+      ],
+      "link": {
+       "doc_id": 10857,
+       "preview": "http://localhost:8765/view/10857",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10857&idx=7"
+      }
+     },
+     {
+      "name": "Country_Pivot",
+      "rows": 27,
+      "columns": 11,
+      "headers": [
+       "Country or Region",
+       "Blocked Territory Flag",
+       "Payee Country Count",
+       "Current Bank Country Count",
+       "Requested Bank Country Count",
+       "Beneficiary Country Count",
+       "Beneficial-Owner Country Count",
+       "Manual Sanctions Review Triggered Count"
+      ],
+      "link": {
+       "doc_id": 10857,
+       "preview": "http://localhost:8765/view/10857",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10857&idx=8"
+      }
+     },
+     {
+      "name": "Data_Validation_Lookups",
+      "rows": 67,
+      "columns": 5,
+      "headers": [
+       "Lookup Category",
+       "Lookup Value",
+       "Sort Order",
+       "Active Flag",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 10857,
+       "preview": "http://localhost:8765/view/10857",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10857&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 10867,
+    "file_name": "payee-screening-holds-and-releases-register-2022-through-2023-ytd.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00_Control",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Location",
+       "Source / Note"
+      ],
+      "link": {
+       "doc_id": 10867,
+       "preview": "http://localhost:8765/view/10867",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10867&idx=0"
+      }
+     },
+     {
+      "name": "Status_Code_Legend",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Status Code",
+       "Status Label",
+       "Meaning",
+       "Workbook Treatment",
+       "Date Field Rule",
+       "Permitted Disposition Values"
+      ],
+      "link": {
+       "doc_id": 10867,
+       "preview": "http://localhost:8765/view/10867",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10867&idx=1"
+      }
+     },
+     {
+      "name": "Payee_Category_Reference",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Category Code",
+       "Payee Category",
+       "Description",
+       "Typical Payment Types",
+       "Register Validation Value",
+       "Active From",
+       "Active Through"
+      ],
+      "link": {
+       "doc_id": 10867,
+       "preview": "http://localhost:8765/view/10867",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10867&idx=2"
+      }
+     },
+     {
+      "name": "Holds_Releases_Register",
+      "rows": 61,
+      "columns": 27,
+      "headers": [
+       "Register ID",
+       "Payee ID",
+       "Payee Legal Name",
+       "Payee Category (enum: Creator Payee, Tournament Winner, Affiliate Payee, Vendor Payee)",
+       "Country",
+       "Bank Country",
+       "Screening Date",
+       "List Source"
+      ],
+      "link": {
+       "doc_id": 10867,
+       "preview": "http://localhost:8765/view/10867",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10867&idx=3"
+      }
+     },
+     {
+      "name": "Manual_Review_Evidence",
+      "rows": 17,
+      "columns": 22,
+      "headers": [
+       "Evidence Item ID",
+       "Register ID",
+       "Payee ID",
+       "Payee Legal Name",
+       "Payee Category",
+       "Submitted By",
+       "Business Function",
+       "Covered Company"
+      ],
+      "link": {
+       "doc_id": 10867,
+       "preview": "http://localhost:8765/view/10867",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10867&idx=4"
+      }
+     },
+     {
+      "name": "Blocked_Territory_Summary",
+      "rows": 8,
+      "columns": 12,
+      "headers": [
+       "Blocked Territory",
+       "Total Screening Events",
+       "Creator Payees",
+       "Tournament Winners",
+       "Affiliate Payees",
+       "Vendor Payees",
+       "Manual Review",
+       "Holds"
+      ],
+      "link": {
+       "doc_id": 10867,
+       "preview": "http://localhost:8765/view/10867",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10867&idx=5"
+      }
+     },
+     {
+      "name": "Bank_Country_Summary",
+      "rows": 42,
+      "columns": 15,
+      "headers": [
+       "Bank Country",
+       "Currency",
+       "Total Screening Events",
+       "Creator Payees",
+       "Tournament Winners",
+       "Affiliate Payees",
+       "Vendor Payees",
+       "Auto-Clear"
+      ],
+      "link": {
+       "doc_id": 10867,
+       "preview": "http://localhost:8765/view/10867",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10867&idx=6"
+      }
+     },
+     {
+      "name": "Payee_Category_Summary",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Payee Category",
+       "Total Screening Events",
+       "Unique Payees",
+       "Auto-Clear",
+       "Manual Review",
+       "Holds",
+       "Releases",
+       "Blocked"
+      ],
+      "link": {
+       "doc_id": 10867,
+       "preview": "http://localhost:8765/view/10867",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10867&idx=7"
+      }
+     },
+     {
+      "name": "Monthly_Status_Summary",
+      "rows": 20,
+      "columns": 15,
+      "headers": [
+       "Month Start",
+       "Month Label",
+       "Total Screening Events",
+       "Auto-Clear",
+       "Manual Review",
+       "Holds",
+       "Releases",
+       "Blocked"
+      ],
+      "link": {
+       "doc_id": 10867,
+       "preview": "http://localhost:8765/view/10867",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10867&idx=8"
+      }
+     },
+     {
+      "name": "Release_Aging",
+      "rows": 17,
+      "columns": 14,
+      "headers": [
+       "Register ID",
+       "Payee ID",
+       "Payee Legal Name",
+       "Payee Category",
+       "Status Code",
+       "Disposition",
+       "Reviewer",
+       "Hold Date"
+      ],
+      "link": {
+       "doc_id": 10867,
+       "preview": "http://localhost:8765/view/10867",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10867&idx=9"
+      }
+     },
+     {
+      "name": "Data_Validation_Lists",
+      "rows": 68,
+      "columns": 5,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Description",
+       "Active From",
+       "Active Through"
+      ],
+      "link": {
+       "doc_id": 10867,
+       "preview": "http://localhost:8765/view/10867",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10867&idx=10"
+      }
+     },
+     {
+      "name": "Change_Log",
+      "rows": 26,
+      "columns": 8,
+      "headers": [
+       "Change Date",
+       "Maintaining Function",
+       "Changed By",
+       "Sheet Name",
+       "Change Type",
+       "Row / Range",
+       "Change Summary",
+       "Approval / Source"
+      ],
+      "link": {
+       "doc_id": 10867,
+       "preview": "http://localhost:8765/view/10867",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10867&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 10857,
+   "file_name": "creator-affiliate-bank-country-change-register-2022-through-2023-ytd.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/12.0 Regulatory Antitrust and Trade Compliance/12.4 Export Controls Sanctions and Payee Screening/creator-affiliate-bank-country-change-register-2022-through-2023-ytd.xlsx",
+   "preview": "http://localhost:8765/view/10857"
+  },
+  {
+   "doc_id": 10867,
+   "file_name": "payee-screening-holds-and-releases-register-2022-through-2023-ytd.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/12.0 Regulatory Antitrust and Trade Compliance/12.4 Export Controls Sanctions and Payee Screening/payee-screening-holds-and-releases-register-2022-through-2023-ytd.xlsx",
+   "preview": "http://localhost:8765/view/10867"
+  }
+ ],
+ "search_text": "register 2022 through 2023 ytd gaming-strategic-acquisition 12.0 Regulatory Antitrust and Trade Compliance/12.4 Export Controls Sanctions and Payee Screening 2 documents (2 xlsx) in “12.0 Regulatory Antitrust and Trade Compliance/12.4 Export Controls Sanctions and Payee Screening” share the phrase “register 2022 through 2023 ytd”. Companies named in many of them: Palisade Interactive, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example creator-affiliate-bank-country-change-register-2022-through- stands out for bccr, beneficiary, none, payout. workbook control field text value date type source owner title Palisade Interactive, Inc."
+}

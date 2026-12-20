@@ -1,0 +1,463 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/10-0-litigation-disputes-and-insurance-10-3-legal-holds-reserves-and-insurance/cipa-loyalty-app",
+ "deal": "restaurant-pe-buyout",
+ "folder": "10.0 Litigation Disputes and Insurance/10.3 Legal Holds Reserves and Insurance",
+ "cluster_phrase": "cipa loyalty app",
+ "cluster_slug": "cipa-loyalty-app",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “10.0 Litigation Disputes and Insurance/10.3 Legal Holds Reserves and Insurance” share the phrase “cipa loyalty app”. Companies named in many of them: Franchise World Headquarters, LLC, Boardwalk Subs, Inc., BSC Technologies, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example cipa-loyalty-app-litigation-hold-custodian-register.xlsx stands out for custodian, hold, consumer, warfield.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "reference",
+   "workbook",
+   "header",
+   "litigation",
+   "docket",
+   "code"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Franchise World Headquarters, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Boardwalk Subs, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "BSC Technologies, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 10180,
+   "largest": 39712
+  },
+  "per_document": [
+   {
+    "doc_id": 31345,
+    "file_name": "cipa-loyalty-app-litigation-hold-custodian-register.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "custodian",
+     "hold",
+     "consumer",
+     "warfield",
+     "douglas",
+     "release",
+     "records",
+     "collection"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover_Hold_Metadata",
+      "Parties_and_Roles",
+      "Custodian_Recipients",
+      "System_Scope"
+     ]
+    }
+   },
+   {
+    "doc_id": 31348,
+    "file_name": "cyber-insurance-reimbursement-ledger-cipa-loyalty-app-matter-through-2.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "currency",
+     "submitted",
+     "cyber",
+     "applied",
+     "amount",
+     "united",
+     "northern",
+     "indemnity"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Ledger Header",
+      "Invoice Ledger",
+      "Reimbursement Register",
+      "Retention Tracker"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 31345,
+    "file_name": "cipa-loyalty-app-litigation-hold-custodian-register.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover_Hold_Metadata",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Metadata Field",
+       "Metadata Value",
+       "Reference",
+       "Workbook Placement"
+      ],
+      "link": {
+       "doc_id": 31345,
+       "preview": "http://localhost:8765/view/31345",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31345&idx=0"
+      }
+     },
+     {
+      "name": "Parties_and_Roles",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Legal Name",
+       "Short Name",
+       "Matter Role",
+       "Entity Type",
+       "Jurisdiction",
+       "Address / Contact",
+       "Identifier",
+       "Register Use"
+      ],
+      "link": {
+       "doc_id": 31345,
+       "preview": "http://localhost:8765/view/31345",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31345&idx=1"
+      }
+     },
+     {
+      "name": "Custodian_Recipients",
+      "rows": 11,
+      "columns": 16,
+      "headers": [
+       "Recipient Name",
+       "Business Unit",
+       "Custodian Role",
+       "Employer / Entity",
+       "Title",
+       "Notice-Sent Date",
+       "Acknowledgement Date",
+       "Reminder Date"
+      ],
+      "link": {
+       "doc_id": 31345,
+       "preview": "http://localhost:8765/view/31345",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31345&idx=2"
+      }
+     },
+     {
+      "name": "System_Scope",
+      "rows": 11,
+      "columns": 13,
+      "headers": [
+       "System Scope ID",
+       "System-Scope Row",
+       "Owner Custodian / Records Contact",
+       "Owner Employer",
+       "Business Unit",
+       "Repository / Record Type",
+       "Specific Content to Preserve",
+       "App / Release Identifier"
+      ],
+      "link": {
+       "doc_id": 31345,
+       "preview": "http://localhost:8765/view/31345",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31345&idx=3"
+      }
+     },
+     {
+      "name": "Policy_Terms_Crosswalk",
+      "rows": 17,
+      "columns": 9,
+      "headers": [
+       "Crosswalk ID",
+       "Reference Document",
+       "Version / Effective Date",
+       "Section / Term",
+       "Covered Materials",
+       "Data Categories / Uses / Choices",
+       "Related System Scope IDs",
+       "Primary Custodian(s)"
+      ],
+      "link": {
+       "doc_id": 31345,
+       "preview": "http://localhost:8765/view/31345",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31345&idx=4"
+      }
+     },
+     {
+      "name": "Collections_Log",
+      "rows": 21,
+      "columns": 12,
+      "headers": [
+       "Collection ID",
+       "System Scope ID",
+       "Custodian / Contact",
+       "Entity",
+       "Request Date",
+       "Collection Date",
+       "Collection Type",
+       "Date Range / Version Range"
+      ],
+      "link": {
+       "doc_id": 31345,
+       "preview": "http://localhost:8765/view/31345",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31345&idx=5"
+      }
+     },
+     {
+      "name": "Notice_Ack_Summary",
+      "rows": 11,
+      "columns": 5,
+      "headers": [
+       "Summary Item",
+       "Formula / Source",
+       "Current Value",
+       "Related Sheet",
+       "Refresh Note"
+      ],
+      "link": {
+       "doc_id": 31345,
+       "preview": "http://localhost:8765/view/31345",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31345&idx=6"
+      }
+     },
+     {
+      "name": "Hold_Update_Log",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Update ID",
+       "Update Date",
+       "Updated By",
+       "Change Type (list)",
+       "Affected Sheet(s)",
+       "Description",
+       "Hold Code",
+       "Release Status (list)"
+      ],
+      "link": {
+       "doc_id": 31345,
+       "preview": "http://localhost:8765/view/31345",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31345&idx=7"
+      }
+     },
+     {
+      "name": "Reference_Lists",
+      "rows": 32,
+      "columns": 5,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Applies To Sheet",
+       "Applies To Column",
+       "Display Order"
+      ],
+      "link": {
+       "doc_id": 31345,
+       "preview": "http://localhost:8765/view/31345",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31345&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 31348,
+    "file_name": "cyber-insurance-reimbursement-ledger-cipa-loyalty-app-matter-through-2.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Ledger Header",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Field Type",
+       "Value (mixed)",
+       "Reference / Note"
+      ],
+      "link": {
+       "doc_id": 31348,
+       "preview": "http://localhost:8765/view/31348",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31348&idx=0"
+      }
+     },
+     {
+      "name": "Invoice Ledger",
+      "rows": 14,
+      "columns": 15,
+      "headers": [
+       "Invoice Date",
+       "Invoice Number",
+       "Defense Vendor (entity)",
+       "Matter Code",
+       "Docket Number",
+       "Court",
+       "Submitted Amount",
+       "Reimbursed Amount"
+      ],
+      "link": {
+       "doc_id": 31348,
+       "preview": "http://localhost:8765/view/31348",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31348&idx=1"
+      }
+     },
+     {
+      "name": "Reimbursement Register",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Receipt Date",
+       "Insurer (entity)",
+       "Insurance Claim Reference",
+       "Matter Code",
+       "Docket Number",
+       "Court",
+       "Payment Reference",
+       "Payment Amount"
+      ],
+      "link": {
+       "doc_id": 31348,
+       "preview": "http://localhost:8765/view/31348",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31348&idx=2"
+      }
+     },
+     {
+      "name": "Retention Tracker",
+      "rows": 14,
+      "columns": 11,
+      "headers": [
+       "Sequence",
+       "Invoice Date",
+       "Invoice Number",
+       "Defense Vendor (entity)",
+       "Submitted Amount",
+       "Prior Cumulative Retention Applied",
+       "Retention Applied to Invoice",
+       "Cumulative Retention Applied"
+      ],
+      "link": {
+       "doc_id": 31348,
+       "preview": "http://localhost:8765/view/31348",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31348&idx=3"
+      }
+     },
+     {
+      "name": "Vendor Summary",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Defense Vendor (entity)",
+       "Invoice Count",
+       "Submitted Amount",
+       "Retention Applied",
+       "Submitted Amount Above Retention",
+       "Reimbursed Amount",
+       "Net Unreimbursed Submitted Amount",
+       "Latest Invoice Date"
+      ],
+      "link": {
+       "doc_id": 31348,
+       "preview": "http://localhost:8765/view/31348",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31348&idx=4"
+      }
+     },
+     {
+      "name": "Monthly Summary",
+      "rows": 16,
+      "columns": 10,
+      "headers": [
+       "Month End",
+       "Invoice Count",
+       "Submitted Amount",
+       "Retention Applied",
+       "Reimbursed Amount",
+       "Cumulative Submitted",
+       "Cumulative Retention Applied",
+       "Cumulative Reimbursed"
+      ],
+      "link": {
+       "doc_id": 31348,
+       "preview": "http://localhost:8765/view/31348",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31348&idx=5"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 31345,
+   "file_name": "cipa-loyalty-app-litigation-hold-custodian-register.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/10.0 Litigation Disputes and Insurance/10.3 Legal Holds Reserves and Insurance/cipa-loyalty-app-litigation-hold-custodian-register.xlsx",
+   "preview": "http://localhost:8765/view/31345"
+  },
+  {
+   "doc_id": 31348,
+   "file_name": "cyber-insurance-reimbursement-ledger-cipa-loyalty-app-matter-through-2.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/10.0 Litigation Disputes and Insurance/10.3 Legal Holds Reserves and Insurance/cyber-insurance-reimbursement-ledger-cipa-loyalty-app-matter-through-2.xlsx",
+   "preview": "http://localhost:8765/view/31348"
+  }
+ ],
+ "search_text": "cipa loyalty app restaurant-pe-buyout 10.0 Litigation Disputes and Insurance/10.3 Legal Holds Reserves and Insurance 2 documents (2 xlsx) in “10.0 Litigation Disputes and Insurance/10.3 Legal Holds Reserves and Insurance” share the phrase “cipa loyalty app”. Companies named in many of them: Franchise World Headquarters, LLC, Boardwalk Subs, Inc., BSC Technologies, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example cipa-loyalty-app-litigation-hold-custodian-register.xlsx stands out for custodian, hold, consumer, warfield. field text value date reference workbook header litigation docket code Franchise World Headquarters, LLC Boardwalk Subs, Inc. BSC Technologies, LLC"
+}

@@ -1,0 +1,728 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/7-0-intellectual-property-and-technology-7-5-content-performer-and-user-generate/capture",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "7.0 Intellectual Property and Technology/7.5 Content Performer and User-Generated Rights",
+ "cluster_phrase": "capture",
+ "cluster_slug": "capture",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 docx) in “7.0 Intellectual Property and Technology/7.5 Content Performer and User-Generated Rights” share the phrase “capture”. Companies named in many of them: Palisade Interactive, Inc., Meridian Studios LLC. 21 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example meridian-performance-capture-raw-session-dataset-inventory-2 stands out for text, release, advertising, designated.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "value",
+   "source",
+   "reference",
+   "document",
+   "title",
+   "meridian",
+   "performance",
+   "session"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Studios LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2021"
+  ],
+  "size_chars": {
+   "smallest": 80136,
+   "largest": 105610
+  },
+  "per_document": [
+   {
+    "doc_id": 12945,
+    "file_name": "meridian-performance-capture-raw-session-dataset-inventory-2021-2023.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "text",
+     "release",
+     "advertising",
+     "designated",
+     "final",
+     "edited",
+     "json",
+     "anim"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover_Control",
+      "Parties_Roles",
+      "Title_Use_Matrix",
+      "Asset_Type_Dictionary"
+     ]
+    }
+   },
+   {
+    "doc_id": 12948,
+    "file_name": "mocap-and-face-capture-data-handling.docx",
+    "date": null,
+    "distinct_terms": [
+     "model",
+     "review",
+     "assets",
+     "card",
+     "cross",
+     "retargeting",
+     "required",
+     "localization"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Subject",
+      "Meridian Entity Information",
+      "Palisade IP Holdings Sàrl Entity Information",
+      "Palisade Interactive, Inc. Entity Information"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 21,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 12948,
+    "file_name": "mocap-and-face-capture-data-handling.docx",
+    "table_index": 3,
+    "rows": 15,
+    "columns": 7,
+    "header": [
+     "Category",
+     "Storage Location",
+     "Owning Team",
+     "Rights-Holder Entity",
+     "Access Tier",
+     "Retention Field",
+     "Model-Card Requirement"
+    ],
+    "first_rows": [
+     [
+      "Marker files",
+      "/assets/mocapraw/title/session/pointcloud/ or meta",
+      "Meridian Studio Technology / Technical Animation",
+      "Palisade IP Holdings Sàrl",
+      "Tier 1 or Tier 3 depending on title scope",
+      "Indefinite when archived",
+      "Required when included in model-training datasets"
+     ],
+     [
+      "Skeleton solve files",
+      "/assets/mocapraw/title/session/pointcloud/ or deri",
+      "Technical Animation",
+      "Palisade IP Holdings Sàrl",
+      "Tier 1; Tier 3 for cross-title",
+      "Indefinite when archived",
+      "Required for model-assisted retargeting datasets"
+     ]
+    ],
+    "introduced_by": "Additional ordinary-course performance-derived asset categories are maintained in the inventory when created, received, processed, archived,",
+    "summary": "15 rows x 7 columns: Category, Storage Location, Owning Team, Rights-Holder Entity, Access Tier, Retention Field",
+    "link": {
+     "doc_id": 12948,
+     "preview": "http://localhost:8765/view/12948?q=%22Category%22"
+    }
+   },
+   {
+    "doc_id": 12948,
+    "file_name": "mocap-and-face-capture-data-handling.docx",
+    "table_index": 10,
+    "rows": 26,
+    "columns": 3,
+    "header": [
+     "Field",
+     "Description",
+     "Required Value or Standard"
+    ],
+    "first_rows": [
+     [
+      "Asset ID",
+      "Unique asset identifier assigned at ingest",
+      "Required"
+     ],
+     [
+      "Title",
+      "Meridian title or shared pipeline",
+      "Sundered Realms, Netherforge, Vanguard, Voidwake, "
+     ]
+    ],
+    "introduced_by": "The asset inventory schema provides the required record structure for archived performance-derived assets, derivative files, model-card data",
+    "summary": "26 rows x 3 columns: Field, Description, Required Value or Standard",
+    "link": {
+     "doc_id": 12948,
+     "preview": "http://localhost:8765/view/12948?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 12948,
+    "file_name": "mocap-and-face-capture-data-handling.docx",
+    "table_index": 12,
+    "rows": 11,
+    "columns": 7,
+    "header": [
+     "Use",
+     "Data Categories",
+     "Required Records",
+     "Required Reviewers",
+     "Model-Card Required",
+     "Cross-Title Allowed",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Animation retargeting",
+      "Motion-capture point clouds, rig calibration files",
+      "Asset inventory, source asset IDs, retargeting rec",
+      "Studio Technology; production lead; Legal for expa",
+      "Yes when model-assisted or dataset-based",
+      "Yes",
+      "Permitted use under this SOP"
+     ],
+     [
+      "Training facial animation models",
+      "Raw facial mesh scans, depth maps, blend-shape del",
+      "Model card, dataset manifest, asset inventory, rev",
+      "Studio Technology; Legal for restricted or expande",
+      "Yes",
+      "Yes",
+      "Permitted use under this SOP"
+     ]
+    ],
+    "introduced_by": "Appendix B — Permitted Use Matrix",
+    "summary": "11 rows x 7 columns: Use, Data Categories, Required Records, Required Reviewers, Model-Card Required, Cross-Title Allowed",
+    "link": {
+     "doc_id": 12948,
+     "preview": "http://localhost:8765/view/12948?q=%22Data+Categories%22"
+    }
+   },
+   {
+    "doc_id": 12948,
+    "file_name": "mocap-and-face-capture-data-handling.docx",
+    "table_index": 11,
+    "rows": 6,
+    "columns": 11,
+    "header": [
+     "Asset ID",
+     "Title",
+     "Session ID",
+     "Repository Path",
+     "Data Category",
+     "Status",
+     "Rights-Holder Entity",
+     "Retention Field",
+     "Permitted-Use Tags",
+     "Model-Card ID"
+    ],
+    "first_rows": [
+     [
+      "SR-FACE-2023-0412-001",
+      "Sundered Realms",
+      "SR-SCN-20230412",
+      "/assets/mocapraw/sunderedrealms/SR-SCN-20230412/fa",
+      "Raw facial mesh scans",
+      "Raw",
+      "Palisade IP Holdings Sàrl",
+      "Indefinite"
+     ],
+     [
+      "NF-DEPTH-2023-0503-014",
+      "Netherforge",
+      "NF-PCAP-20230503",
+      "/assets/mocap_raw/netherforge/NF-PCAP-20230503/dep",
+      "Depth maps",
+      "Raw",
+      "Palisade IP Holdings Sàrl",
+      "Indefinite"
+     ]
+    ],
+    "introduced_by": "Sample Asset Inventory Rows",
+    "summary": "6 rows x 11 columns: Asset ID, Title, Session ID, Repository Path, Data Category, Status",
+    "link": {
+     "doc_id": 12948,
+     "preview": "http://localhost:8765/view/12948?q=%22Asset+ID%22"
+    }
+   },
+   {
+    "doc_id": 12948,
+    "file_name": "mocap-and-face-capture-data-handling.docx",
+    "table_index": 17,
+    "rows": 22,
+    "columns": 3,
+    "header": [
+     "Reference",
+     "Applicable",
+     "Linked to Asset Inventory"
+    ],
+    "first_rows": [
+     [
+      "SAG-AFTRA Interactive Media Agreement - Palisade P",
+      "Yes / No",
+      "Yes / No"
+     ],
+     [
+      "Section 7. Title-Specific Riders and Engagement Pa",
+      "Yes / No",
+      "Yes / No"
+     ]
+    ],
+    "introduced_by": "Appendix F — SAG-AFTRA and Engagement Package Cross-Reference Checklist",
+    "summary": "22 rows x 3 columns: Reference, Applicable, Linked to Asset Inventory",
+    "link": {
+     "doc_id": 12948,
+     "preview": "http://localhost:8765/view/12948?q=%22Reference%22"
+    }
+   },
+   {
+    "doc_id": 12948,
+    "file_name": "mocap-and-face-capture-data-handling.docx",
+    "table_index": 5,
+    "rows": 8,
+    "columns": 7,
+    "header": [
+     "Data Category",
+     "Source Repository Path",
+     "Permitted Use",
+     "Example Pipeline",
+     "Required Review",
+     "Model-Card Required",
+     "Cross-Title Use Allowed"
+    ],
+    "first_rows": [
+     [
+      "Raw facial mesh scans",
+      "/assets/mocapraw/title/session/facemesh/",
+      "Facial rig setup, facial animation model training,",
+      "Facial rig build; expression prediction; blend-sha",
+      "Studio Technology; Legal and production lead for e",
+      "Yes, when used for training facial animation model",
+      "Yes, with cross-title review"
+     ],
+     [
+      "Depth maps",
+      "/assets/mocap_raw/title/session/depth/",
+      "Solver tuning, animation retargeting, depth-aware ",
+      "Depth-aware solve validation; facial model validat",
+      "Studio Technology; Legal for expanded access",
+      "Yes, when used in training or validation datasets",
+      "Yes, with review"
+     ]
+    ],
+    "introduced_by": "8.2 Permitted Use Matrix",
+    "summary": "8 rows x 7 columns: Data Category, Source Repository Path, Permitted Use, Example Pipeline, Required Review, Model-Card Required",
+    "link": {
+     "doc_id": 12948,
+     "preview": "http://localhost:8765/view/12948?q=%22Data+Category%22"
+    }
+   },
+   {
+    "doc_id": 12948,
+    "file_name": "mocap-and-face-capture-data-handling.docx",
+    "table_index": 1,
+    "rows": 6,
+    "columns": 9,
+    "header": [
+     "Repository Path",
+     "Asset Class",
+     "Description",
+     "Source Session Type",
+     "Rights-Holder Entity",
+     "Studio Policy Owner",
+     "Retention Field",
+     "Typical Permitted Uses",
+     "Review Requirement"
+    ],
+    "first_rows": [
+     [
+      "/assets/mocap_raw",
+      "Raw facial mesh scans",
+      "Three-dimensional facial scans and associated meta",
+      "Facial capture, performance-capture, scanning",
+      "Palisade IP Holdings Sàrl",
+      "Meridian Studios LLC",
+      "Indefinite",
+      "Facial rig setup, blend-shape validation, animatio"
+     ],
+     [
+      "/assets/mocap_raw",
+      "Depth maps",
+      "Per-frame or per-scan depth files from capture sys",
+      "Face-capture, body-capture, calibration capture",
+      "Palisade IP Holdings Sàrl",
+      "Meridian Studios LLC",
+      "Indefinite",
+      "Solver tuning, capture cleanup, retargeting, model"
+     ]
+    ],
+    "introduced_by": "Each inventory record must identify the asset class, source session type, rights-holder entity, studio policy owner, retention field, typica",
+    "summary": "6 rows x 9 columns: Repository Path, Asset Class, Description, Source Session Type, Rights-Holder Entity, Studio Policy Owner",
+    "link": {
+     "doc_id": 12948,
+     "preview": "http://localhost:8765/view/12948?q=%22Repository+Path%22"
+    }
+   },
+   {
+    "doc_id": 12948,
+    "file_name": "mocap-and-face-capture-data-handling.docx",
+    "table_index": 2,
+    "rows": 6,
+    "columns": 8,
+    "header": [
+     "Repository Path and Asset Category",
+     "Description",
+     "Source Session Type",
+     "Rights-Holder Entity",
+     "Studio Policy Owner",
+     "Retention Field",
+     "Typical Permitted Uses",
+     "Review Requirement"
+    ],
+    "first_rows": [
+     [
+      "/assets/mocap_raw — raw facial mesh scans",
+      "Raw three-dimensional facial scans and associated ",
+      "Facial capture, performance-capture, scanning",
+      "Palisade IP Holdings Sàrl",
+      "Meridian Studios LLC",
+      "Indefinite",
+      "Facial rig setup, blend-shape validation, animatio",
+      "Model card required when used for training; Legal,"
+     ],
+     [
+      "/assets/mocap_raw — depth maps",
+      "Depth-map files generated from face, body, camera-",
+      "Face-capture, body-capture, calibration capture",
+      "Palisade IP Holdings Sàrl",
+      "Meridian Studios LLC",
+      "Indefinite",
+      "Solver tuning, capture cleanup, animation retarget",
+      "Model card required when used in training or valid"
+     ]
+    ],
+    "introduced_by": "5.2 Required /assets/mocap_raw Asset Category Table",
+    "summary": "6 rows x 8 columns: Repository Path and Asset Category, Description, Source Session Type, Rights-Holder Entity, Studio Policy Owner, Retention Field",
+    "link": {
+     "doc_id": 12948,
+     "preview": "http://localhost:8765/view/12948?q=%22Repository+Path+and+Asset+Category%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 12945,
+    "file_name": "meridian-performance-capture-raw-session-dataset-inventory-2021-2023.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 18,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Reference"
+      ],
+      "link": {
+       "doc_id": 12945,
+       "preview": "http://localhost:8765/view/12945",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12945&idx=0"
+      }
+     },
+     {
+      "name": "Parties_Roles",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Party Short Name",
+       "Full Legal Name",
+       "Workbook Role",
+       "Entity Type",
+       "Jurisdiction",
+       "Parent",
+       "Address / Headquarters",
+       "Identifier Type"
+      ],
+      "link": {
+       "doc_id": 12945,
+       "preview": "http://localhost:8765/view/12945",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12945&idx=1"
+      }
+     },
+     {
+      "name": "Title_Use_Matrix",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Production Title",
+       "Source Title",
+       "Title Family",
+       "Covered Services",
+       "Upstream Rider Reference",
+       "Approved Use",
+       "Reuse Reference",
+       "Publicity Reference"
+      ],
+      "link": {
+       "doc_id": 12945,
+       "preview": "http://localhost:8765/view/12945",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12945&idx=2"
+      }
+     },
+     {
+      "name": "Asset_Type_Dictionary",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Asset Type Code",
+       "Asset Type",
+       "Asset Category Sort Order",
+       "Dataset Description",
+       "Typical File Extensions",
+       "Repository Class",
+       "Raw / Output Indicator",
+       "Included In Session Batch Completeness Count"
+      ],
+      "link": {
+       "doc_id": 12945,
+       "preview": "http://localhost:8765/view/12945",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12945&idx=3"
+      }
+     },
+     {
+      "name": "Stage_Register",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Stage ID",
+       "Stage Name",
+       "Capture Studio Operator",
+       "Location Type",
+       "Address",
+       "Primary Capture Modes",
+       "Operational Years",
+       "Default Storage Root"
+      ],
+      "link": {
+       "doc_id": 12945,
+       "preview": "http://localhost:8765/view/12945",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12945&idx=4"
+      }
+     },
+     {
+      "name": "Session_Batches",
+      "rows": 13,
+      "columns": 25,
+      "headers": [
+       "Session ID",
+       "Batch ID",
+       "Production Title",
+       "Source Title",
+       "Capture Date",
+       "Capture Year",
+       "Stage ID",
+       "Capture Studio Operator"
+      ],
+      "link": {
+       "doc_id": 12945,
+       "preview": "http://localhost:8765/view/12945",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12945&idx=5"
+      }
+     },
+     {
+      "name": "Dataset_Inventory",
+      "rows": 61,
+      "columns": 35,
+      "headers": [
+       "Inventory Row ID",
+       "Session ID",
+       "Batch ID",
+       "Production Title",
+       "Source Title",
+       "Capture Date",
+       "Capture Year",
+       "Stage ID"
+      ],
+      "link": {
+       "doc_id": 12945,
+       "preview": "http://localhost:8765/view/12945",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12945&idx=6"
+      }
+     },
+     {
+      "name": "Release_Reference_Map",
+      "rows": 13,
+      "columns": 17,
+      "headers": [
+       "Session ID",
+       "Production Title",
+       "Performer Release Reference",
+       "Performer Release File ID",
+       "Release Form Title",
+       "Effective Form Period",
+       "Release Signed",
+       "Union Rider Attached"
+      ],
+      "link": {
+       "doc_id": 12945,
+       "preview": "http://localhost:8765/view/12945",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12945&idx=7"
+      }
+     },
+     {
+      "name": "Union_Coverage",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Session ID",
+       "Production Title",
+       "Capture Date",
+       "Service Category",
+       "SAG-AFTRA Union-Covered Flag",
+       "Union Rider Attached",
+       "Union Agreement Reference",
+       "Participating Subsidiary Reference"
+      ],
+      "link": {
+       "doc_id": 12945,
+       "preview": "http://localhost:8765/view/12945",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12945&idx=8"
+      }
+     },
+     {
+      "name": "Storage_Repositories",
+      "rows": 11,
+      "columns": 11,
+      "headers": [
+       "Repository ID",
+       "Repository Class",
+       "Storage Root",
+       "Asset Type Code",
+       "Asset Type",
+       "Primary Stage ID",
+       "Production Title Scope",
+       "Years Covered"
+      ],
+      "link": {
+       "doc_id": 12945,
+       "preview": "http://localhost:8765/view/12945",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12945&idx=9"
+      }
+     },
+     {
+      "name": "Dataset_Use_Tags",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Use Tag ID",
+       "Production Title",
+       "Source Title",
+       "Approved Use",
+       "Reuse Tag",
+       "Credit Tag",
+       "Publicity Tag",
+       "Training Dataset Designation"
+      ],
+      "link": {
+       "doc_id": 12945,
+       "preview": "http://localhost:8765/view/12945",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12945&idx=10"
+      }
+     },
+     {
+      "name": "Session_Asset_Completeness",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Session ID",
+       "Production Title",
+       "Capture Date",
+       "Raw Audio Count",
+       "Body Mocap Count",
+       "Facial Reference Count",
+       "Calibration Count",
+       "Edited Animation Output Count"
+      ],
+      "link": {
+       "doc_id": 12945,
+       "preview": "http://localhost:8765/view/12945",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12945&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 12945,
+   "file_name": "meridian-performance-capture-raw-session-dataset-inventory-2021-2023.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/7.0 Intellectual Property and Technology/7.5 Content Performer and User-Generated Rights/meridian-performance-capture-raw-session-dataset-inventory-2021-2023.xlsx",
+   "preview": "http://localhost:8765/view/12945"
+  },
+  {
+   "doc_id": 12948,
+   "file_name": "mocap-and-face-capture-data-handling.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/7.0 Intellectual Property and Technology/7.5 Content Performer and User-Generated Rights/mocap-and-face-capture-data-handling.docx",
+   "preview": "http://localhost:8765/view/12948"
+  }
+ ],
+ "search_text": "capture gaming-strategic-acquisition 7.0 Intellectual Property and Technology/7.5 Content Performer and User-Generated Rights 2 documents (1 xlsx, 1 docx) in “7.0 Intellectual Property and Technology/7.5 Content Performer and User-Generated Rights” share the phrase “capture”. Companies named in many of them: Palisade Interactive, Inc., Meridian Studios LLC. 21 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example meridian-performance-capture-raw-session-dataset-inventory-2 stands out for text, release, advertising, designated. control field value source reference document title meridian performance session Palisade Interactive, Inc. Meridian Studios LLC"
+}

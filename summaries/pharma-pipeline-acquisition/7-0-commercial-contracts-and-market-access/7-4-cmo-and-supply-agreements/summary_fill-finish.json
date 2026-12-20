@@ -1,0 +1,540 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/7-0-commercial-contracts-and-market-access-7-4-cmo-and-supply-agreements/fill-finish",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements",
+ "cluster_phrase": "fill finish",
+ "cluster_slug": "fill-finish",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "eml": 2,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "3 documents (2 eml, 1 xlsx) in “7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements” share the phrase “fill finish”. Companies named in many of them: Kestrel Biotherapeutics, Inc. They contain 6 dollar amounts, from $500,000 to $3.2M, and 0 percentages. 1 workbooks with 16 formulas (7 agree with the number beside them, 0 differ). They differ in their subject matter: for example alderbridge-fill-finish-lymvedan-secondary-fill-finish-conti stands out for alderbridge, merger, disposition, current.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "kestrel",
+   "lymvedan",
+   "biotherapeutics",
+   "reservation",
+   "quality",
+   "release",
+   "order",
+   "contracts",
+   "supply"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 3
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 1775,
+   "largest": 7215
+  },
+  "per_document": [
+   {
+    "doc_id": 25719,
+    "file_name": "alderbridge-fill-finish-lymvedan-secondary-fill-finish-continuity-ackn.eml",
+    "date": null,
+    "distinct_terms": [
+     "alderbridge",
+     "merger",
+     "disposition",
+     "current",
+     "contacts",
+     "change",
+     "notice",
+     "batch"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$3.2 million"
+     ],
+     "companies": [
+      "Alderbridge Fill Finish LLC",
+      "Corvantis Pharmaceuticals, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25761,
+    "file_name": "northshore-aseptic-services-lymvedan-uroventix-fill-finish-binding-ord.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "text",
+     "orders",
+     "binding",
+     "year",
+     "vial",
+     "uroventix",
+     "commercial",
+     "number"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Northshore Aseptic Services LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Parties",
+      "Product Scope",
+      "Pricing"
+     ]
+    }
+   },
+   {
+    "doc_id": 25762,
+    "file_name": "northstar-sterile-fill-finish-everett-contingency-fill-finish-reservat.eml",
+    "date": null,
+    "distinct_terms": [
+     "northstar",
+     "slot",
+     "hold",
+     "work",
+     "everett",
+     "transfer",
+     "contingency",
+     "planning"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Northstar-Kestrel_Contingency_Slot-Hold_Term-Sheet_2023-08-03.pdf",
+      "2. Northstar_Invoice_Slot-Hold-Deposit_500000_2023-08-03.pdf",
+      "3. Northstar_Template_Technology-Transfer-and-Fill-Finish_Work-Order.docx",
+      "To: Northstar Contracts <contracts@northstarsterile.com>"
+     ],
+     "numbers": [
+      "$500,000",
+      "$500,000",
+      "$500,000",
+      "$500,000"
+     ],
+     "companies": [
+      "Northstar Sterile Fill Finish LLC",
+      "Helvetica Bioworks AG",
+      "Longview Biologics Ltd."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 6
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$3.2 million",
+    "context": "For the 2023 reservation schedule, Alderbridge records the Lymvedan secondary fill-finish reservation fee as $3.2 million.",
+    "link": {
+     "doc_id": 25719,
+     "preview": "http://localhost:8765/view/25719?q=%223.2+million%22",
+     "line": 6
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$500,000",
+    "context": "The contingency slot-hold deposit is $500,000. Northstar’s slot hold expires on September 15, 2023 absent an executed work order. Operationally, if no executed work order is in place by that date, Northstar may release t",
+    "link": {
+     "doc_id": 25762,
+     "preview": "http://localhost:8765/view/25762?q=%22500000%22",
+     "line": 9
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$500,000",
+    "context": "Contains the non-binding slot-hold terms, product scope, $500,000 deposit, September 15, 2023 expiration, and third-party know-how limitation.",
+    "link": {
+     "doc_id": 25762,
+     "preview": "http://localhost:8765/view/25762?q=%22500000%22",
+     "line": 14
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$500,000",
+    "context": "Covers the $500,000 contingency slot-hold deposit.",
+    "link": {
+     "doc_id": 25762,
+     "preview": "http://localhost:8765/view/25762?q=%22500000%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$500,000",
+    "context": "Kestrel understands the proposed contingency slot-hold deposit is $500,000. Please confirm that the tentative slot hold would remain available until September 15, 2023, and that Northstar’s slot hold expires on September",
+    "link": {
+     "doc_id": 25762,
+     "preview": "http://localhost:8765/view/25762?q=%22500000%22",
+     "line": 36
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$500,000",
+    "context": "Please reply confirming whether the attached draft terms are acceptable or return Northstar’s form term sheet. If Northstar is prepared to proceed, please also send Northstar’s invoice or payment instructions for the $50",
+    "link": {
+     "doc_id": 25762,
+     "preview": "http://localhost:8765/view/25762?q=%22500000%22",
+     "line": 40
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$500,000",
+   "$3.2M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 16,
+  "formula_status": {
+   "error": 9,
+   "ok": 7
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 25761,
+    "file_name": "northshore-aseptic-services-lymvedan-uroventix-fill-finish-binding-ord.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=0"
+      }
+     },
+     {
+      "name": "Parties",
+      "rows": 3,
+      "columns": 5,
+      "headers": [
+       "Party legal name",
+       "Short name",
+       "Role",
+       "Entity type",
+       "Schedule responsibility"
+      ],
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=1"
+      }
+     },
+     {
+      "name": "Product Scope",
+      "rows": 3,
+      "columns": 6,
+      "headers": [
+       "Product",
+       "Generic / active name",
+       "Presentation",
+       "Lot type",
+       "Covered by schedule",
+       "Commercial supply use"
+      ],
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=2"
+      }
+     },
+     {
+      "name": "Pricing",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Pricing item",
+       "Product",
+       "Fee / price type",
+       "Currency",
+       "Unit price",
+       "Unit of measure",
+       "Effective from",
+       "Applies through"
+      ],
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=3"
+      }
+     },
+     {
+      "name": "Binding Orders Summary",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Period",
+       "Period start",
+       "Period end",
+       "Product",
+       "Binding fill-finish lots",
+       "Lot price USD",
+       "Binding order value USD",
+       "Order status"
+      ],
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=4"
+      }
+     },
+     {
+      "name": "Q4 2023 Orders",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Order period",
+       "Product",
+       "Presentation",
+       "Binding lots",
+       "Lot price USD",
+       "Extended value USD",
+       "Customer",
+       "Fill-finish CMO"
+      ],
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=5"
+      }
+     },
+     {
+      "name": "CY2024 Orders",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Order period",
+       "Period start",
+       "Period end",
+       "Product",
+       "Presentation",
+       "Binding lots",
+       "Lot price USD",
+       "Extended value USD"
+      ],
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=6"
+      }
+     },
+     {
+      "name": "Reservation Fee",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "Fee period",
+       "Fee description",
+       "Customer",
+       "Fill-finish CMO",
+       "Currency",
+       "Annual line reservation fee",
+       "Covered products",
+       "Covered presentation"
+      ],
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=7"
+      }
+     },
+     {
+      "name": "Order Value Check",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Check item",
+       "Formula basis",
+       "Expected value",
+       "Calculated value",
+       "Variance"
+      ],
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=8"
+      }
+     },
+     {
+      "name": "Workbook Totals",
+      "rows": 6,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Q4 2023",
+       "Calendar year 2024",
+       "Currency / unit",
+       "Formula / source"
+      ],
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "error": 9,
+     "ok": 7
+    },
+    "formulas": [
+     {
+      "sheet": "Order Value Check",
+      "sheet_index": 8,
+      "cell": "D2",
+      "formula": "=SUMIFS('Q4 2023 Orders'!D:D,'Q4 2023 Orders'!B:B,\"Lymvedan\")",
+      "status": "ok",
+      "result": "4",
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=8"
+      }
+     },
+     {
+      "sheet": "Order Value Check",
+      "sheet_index": 8,
+      "cell": "D3",
+      "formula": "=SUMIFS('Q4 2023 Orders'!D:D,'Q4 2023 Orders'!B:B,\"Uroventix\")",
+      "status": "ok",
+      "result": "3",
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=8"
+      }
+     },
+     {
+      "sheet": "Order Value Check",
+      "sheet_index": 8,
+      "cell": "D4",
+      "formula": "=SUMIFS('Q4 2023 Orders'!F:F,'Q4 2023 Orders'!B:B,\"Lymvedan\")+SUMIFS('Q4 2023 Orders'!F:F,'Q4 2023 Orders'!B:B,\"Uroventix\")",
+      "status": "ok",
+      "result": "5400000 (5,400,000)",
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=8"
+      }
+     },
+     {
+      "sheet": "Order Value Check",
+      "sheet_index": 8,
+      "cell": "D5",
+      "formula": "=SUMIFS('CY2024 Orders'!F:F,'CY2024 Orders'!D:D,\"Lymvedan\")",
+      "status": "ok",
+      "result": "12",
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=8"
+      }
+     },
+     {
+      "sheet": "Order Value Check",
+      "sheet_index": 8,
+      "cell": "D6",
+      "formula": "=SUMIFS('CY2024 Orders'!F:F,'CY2024 Orders'!D:D,\"Uroventix\")",
+      "status": "ok",
+      "result": "12",
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=8"
+      }
+     },
+     {
+      "sheet": "Order Value Check",
+      "sheet_index": 8,
+      "cell": "D7",
+      "formula": "=SUMIFS('CY2024 Orders'!H:H,'CY2024 Orders'!D:D,\"Lymvedan\")+SUMIFS('CY2024 Orders'!H:H,'CY2024 Orders'!D:D,\"Uroventix\")",
+      "status": "ok",
+      "result": "18720000 (18,720,000)",
+      "link": {
+       "doc_id": 25761,
+       "preview": "http://localhost:8765/view/25761",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25761&idx=8"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25719,
+   "file_name": "alderbridge-fill-finish-lymvedan-secondary-fill-finish-continuity-ackn.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements/alderbridge-fill-finish-lymvedan-secondary-fill-finish-continuity-ackn.eml",
+   "preview": "http://localhost:8765/view/25719"
+  },
+  {
+   "doc_id": 25761,
+   "file_name": "northshore-aseptic-services-lymvedan-uroventix-fill-finish-binding-ord.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements/northshore-aseptic-services-lymvedan-uroventix-fill-finish-binding-ord.xlsx",
+   "preview": "http://localhost:8765/view/25761"
+  },
+  {
+   "doc_id": 25762,
+   "file_name": "northstar-sterile-fill-finish-everett-contingency-fill-finish-reservat.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements/northstar-sterile-fill-finish-everett-contingency-fill-finish-reservat.eml",
+   "preview": "http://localhost:8765/view/25762"
+  }
+ ],
+ "search_text": "fill finish pharma-pipeline-acquisition 7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements 3 documents (2 eml, 1 xlsx) in “7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements” share the phrase “fill finish”. Companies named in many of them: Kestrel Biotherapeutics, Inc. They contain 6 dollar amounts, from $500,000 to $3.2M, and 0 percentages. 1 workbooks with 16 formulas (7 agree with the number beside them, 0 differ). They differ in their subject matter: for example alderbridge-fill-finish-lymvedan-secondary-fill-finish-conti stands out for alderbridge, merger, disposition, current. subject kestrel lymvedan biotherapeutics reservation quality release order contracts supply Kestrel Biotherapeutics, Inc."
+}

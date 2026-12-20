@@ -1,0 +1,266 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/12-0-insurance-and-risk-management-12-1-insurance-policies-and-claims/carrier",
+ "deal": "sports-media-consolidation",
+ "folder": "12.0 Insurance and Risk Management/12.1 Insurance Policies and Claims",
+ "cluster_phrase": "carrier",
+ "cluster_slug": "carrier",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “12.0 Insurance and Risk Management/12.1 Insurance Policies and Claims” share the phrase “carrier”. Companies named in many of them: MarSand Holdings, LLC, Ironclad Wrestling Enterprises, Inc. Wording they share: “Marchetti et al. and related governmental inquiries involving Ironclad Wrestling Enterprises, Inc., Vincent H.” They contain 7 dollar amounts, from $3.5M to $12.4M, and 0 percentages. They differ in their subject matter: for example carrier-acknowledgment-usao-and-sec-related-matters-d-o.eml stands out for budget, interim, billing, work.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "claim",
+   "usao",
+   "message",
+   "aegisnational",
+   "reply",
+   "sdny",
+   "notice",
+   "ironcladwrestling",
+   "references"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Marchetti et al. and related governmental inquiries involving Ironclad Wrestling Enterprises, Inc., Vincent H.",
+    "documents": 2,
+    "link": {
+     "doc_id": 34932,
+     "preview": "http://localhost:8765/view/34932?q=%22Marchetti+et+al.+and+related+governmental+inquiries+involvin%22",
+     "line": 10
+    }
+   },
+   {
+    "text": "Marchetti and historical settlement-payment matters.",
+    "documents": 2,
+    "link": {
+     "doc_id": 34932,
+     "preview": "http://localhost:8765/view/34932?q=%22Marchetti+and+historical+settlement-payment+matters.%22",
+     "line": 10
+    }
+   },
+   {
+    "text": "Aegis National Specialty Insurance Company",
+    "documents": 2,
+    "link": {
+     "doc_id": 34932,
+     "preview": "http://localhost:8765/view/34932?q=%22Aegis+National+Specialty+Insurance+Company%22",
+     "line": 31
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "MarSand Holdings, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "$10,000,000",
+    "kind": "money",
+    "documents": 2,
+    "context": "Aegis reserves all rights under the primary D&O policy issued to Ironclad Wrestling Enterprises, Inc. Aegis also reserves all rights under, and incorporates by ",
+    "link": {
+     "doc_id": 34932,
+     "preview": "http://localhost:8765/view/34932?q=%2210000000%22",
+     "line": 11
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 8344,
+   "largest": 10534
+  },
+  "per_document": [
+   {
+    "doc_id": 34932,
+    "file_name": "carrier-acknowledgment-usao-and-sec-related-matters-d-o.eml",
+    "date": null,
+    "distinct_terms": [
+     "budget",
+     "interim",
+     "billing",
+     "work",
+     "invoices",
+     "guidelines",
+     "response",
+     "number"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$3,500,000",
+      "$3,500,000",
+      "$3,500,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 34934,
+    "file_name": "carrier-reservation-of-rights-grady-and-related-inquiries-primary-d-o.eml",
+    "date": null,
+    "distinct_terms": [
+     "updates",
+     "action",
+     "proposed",
+     "covered",
+     "complaint",
+     "substance",
+     "insured",
+     "conduct"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "VIA EMAIL",
+      "Claim and Related Matters",
+      "Policy and Retention",
+      "Endorsement 14 — Sexual Misconduct Exclusion"
+     ],
+     "numbers": [
+      "$12.4 million"
+     ],
+     "companies": [
+      "Marshfield Risk Advisors LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 7
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$12.4 million",
+    "context": "The complaint names Vincent H. Marchetti, Ironclad Wrestling Enterprises, Inc., and MarSand Holdings, LLC. The complaint alleges sexual assault, coerced sexual servitude, TVPRA-related claims, unjust enrichment, and conc",
+    "link": {
+     "doc_id": 34934,
+     "preview": "http://localhost:8765/view/34934?q=%2212.4+million%22",
+     "line": 31
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$10,000,000",
+    "context": "Aegis reserves all rights under the primary D&O policy issued to Ironclad Wrestling Enterprises, Inc. Aegis also reserves all rights under, and incorporates by reference, Aegis’s March 24, 2023 reservation-of-rights lett",
+    "link": {
+     "doc_id": 34932,
+     "preview": "http://localhost:8765/view/34932?q=%2210000000%22",
+     "line": 11
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$10,000,000",
+    "context": "The interim defense budget remains subject to the policy retention, including the $10,000,000 each-claim retention identified in the March 24, 2023 reservation-of-rights letter. Aegis does not, by approving the interim b",
+    "link": {
+     "doc_id": 34932,
+     "preview": "http://localhost:8765/view/34932?q=%2210000000%22",
+     "line": 14
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$10,000,000",
+    "context": "The D&O policy has an each-claim retention of $10,000,000. Aegis reserves all rights concerning whether the retention applies, whether the retention has been satisfied, whether any defense costs, investigation costs, or ",
+    "link": {
+     "doc_id": 34934,
+     "preview": "http://localhost:8765/view/34934?q=%2210000000%22",
+     "line": 36
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,500,000",
+    "context": "Subject to the policy, the applicable retention, Aegis’s billing guidelines, and all reservations of rights, Aegis approves an interim defense budget of $3,500,000 for SEC and USAO response work. This interim budget appl",
+    "link": {
+     "doc_id": 34932,
+     "preview": "http://localhost:8765/view/34932?q=%223500000%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,500,000",
+    "context": "Any request to exceed the $3,500,000 interim budget should be submitted before the approved budget is materially exhausted. This interim approval does not include settlement payments, fines, penalties, restitution, disgo",
+    "link": {
+     "doc_id": 34932,
+     "preview": "http://localhost:8765/view/34932?q=%223500000%22",
+     "line": 13
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,500,000",
+    "context": "- budget-to-actual spend against the $3,500,000 interim defense budget; and",
+    "link": {
+     "doc_id": 34932,
+     "preview": "http://localhost:8765/view/34932?q=%223500000%22",
+     "line": 24
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$3.5M",
+   "$12.4M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 34932,
+   "file_name": "carrier-acknowledgment-usao-and-sec-related-matters-d-o.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/12.0 Insurance and Risk Management/12.1 Insurance Policies and Claims/carrier-acknowledgment-usao-and-sec-related-matters-d-o.eml",
+   "preview": "http://localhost:8765/view/34932"
+  },
+  {
+   "doc_id": 34934,
+   "file_name": "carrier-reservation-of-rights-grady-and-related-inquiries-primary-d-o.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/12.0 Insurance and Risk Management/12.1 Insurance Policies and Claims/carrier-reservation-of-rights-grady-and-related-inquiries-primary-d-o.eml",
+   "preview": "http://localhost:8765/view/34934"
+  }
+ ],
+ "search_text": "carrier sports-media-consolidation 12.0 Insurance and Risk Management/12.1 Insurance Policies and Claims 2 documents (2 eml) in “12.0 Insurance and Risk Management/12.1 Insurance Policies and Claims” share the phrase “carrier”. Companies named in many of them: MarSand Holdings, LLC, Ironclad Wrestling Enterprises, Inc. Wording they share: “Marchetti et al. and related governmental inquiries involving Ironclad Wrestling Enterprises, Inc., Vincent H.” They contain 7 dollar amounts, from $3.5M to $12.4M, and 0 percentages. They differ in their subject matter: for example carrier-acknowledgment-usao-and-sec-related-matters-d-o.eml stands out for budget, interim, billing, work. subject claim usao message aegisnational reply sdny notice ironcladwrestling references MarSand Holdings, LLC Ironclad Wrestling Enterprises, Inc."
+}

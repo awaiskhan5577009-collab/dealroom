@@ -1,0 +1,446 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/12-0-litigation-investigations-and-insurance-12-3-insurance-policies-notices-and/property",
+ "deal": "aerospace-vertical-integration",
+ "folder": "12.0 Litigation Investigations and Insurance/12.3 Insurance Policies Notices and Loss Runs",
+ "cluster_phrase": "property",
+ "cluster_slug": "property",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "eml": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 eml) in “12.0 Litigation Investigations and Insurance/12.3 Insurance Policies Notices and Loss Runs” share the phrase “property”. Companies named in many of them: Prairie Aerostructures UK Ltd. 1 workbooks with 56 formulas (27 agree with the number beside them, 0 differ). They differ in their subject matter: for example property-casualty-and-environmental-insurance-schedule-manuf stands out for values, local, insurance, admitted.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "june",
+   "risk",
+   "management",
+   "prairie",
+   "aerostructures",
+   "subject",
+   "site",
+   "policy",
+   "insured",
+   "location"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Prairie Aerostructures UK Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 3743,
+   "largest": 64417
+  },
+  "per_document": [
+   {
+    "doc_id": 933,
+    "file_name": "property-casualty-and-environmental-insurance-schedule-manufacturing-s.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "values",
+     "local",
+     "insurance",
+     "admitted",
+     "environmental",
+     "text",
+     "liability",
+     "coverage"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Prairie Aerostructures Holdings, Inc.",
+      "Marshbridge Risk Advisors LLC",
+      "Prairie Aerostructures Operating LLC"
+     ],
+     "sheets": [
+      "00 Header",
+      "01 Program Summary",
+      "02 Site Values",
+      "03 Coverage Matrix"
+     ]
+    }
+   },
+   {
+    "doc_id": 934,
+    "file_name": "property-claim-notice-prestwick-roof-and-dilapidations.eml",
+    "date": null,
+    "distinct_terms": [
+     "roof",
+     "landlord",
+     "repair",
+     "dilapidations",
+     "membrane",
+     "hangar",
+     "concrete",
+     "caledonian"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Glasgow Prestwick Airport Landlord Certificate - Prestwick Aerodrome Site Lease - June 2024.pdf",
+      "2. Prestwick_Aerodrome_Site_Hangar2_Bay7_initial_photos_2024-06-18.zip",
+      "3. Prestwick_repair_cost_tracking_template_2024-06-19.xlsx"
+     ],
+     "numbers": [],
+     "companies": [
+      "Glasgow Prestwick Airport Ltd."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 56,
+  "formula_status": {
+   "computed": 27,
+   "ok": 27,
+   "text": 1,
+   "unsupported": 1
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 933,
+    "file_name": "property-casualty-and-environmental-insurance-schedule-manufacturing-s.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00 Header",
+      "rows": 28,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=0"
+      }
+     },
+     {
+      "name": "01 Program Summary",
+      "rows": 13,
+      "columns": 19,
+      "headers": [
+       "Schedule Date",
+       "Coverage Line",
+       "Program Layer or Placement",
+       "Carrier / Insurer",
+       "Insured Parent / Named Insured",
+       "Covered Entities / Sites",
+       "Coverage Territory",
+       "Period Reference"
+      ],
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=1"
+      }
+     },
+     {
+      "name": "02 Site Values",
+      "rows": 19,
+      "columns": 21,
+      "headers": [
+       "Schedule Date",
+       "Insured Entity",
+       "Site Name",
+       "Insured Location Name",
+       "Site Address",
+       "Jurisdiction",
+       "Ownership / Leasehold Status",
+       "Coverage Territory"
+      ],
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=2"
+      }
+     },
+     {
+      "name": "03 Coverage Matrix",
+      "rows": 16,
+      "columns": 21,
+      "headers": [
+       "Schedule Date",
+       "Site Name",
+       "Insured Entity",
+       "Coverage Territory",
+       "Ownership / Leasehold Status",
+       "Property All-Risk Covered?",
+       "Property Carrier",
+       "Property Limit Basis"
+      ],
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=3"
+      }
+     },
+     {
+      "name": "04 Property Limits",
+      "rows": 17,
+      "columns": 12,
+      "headers": [
+       "Schedule Date",
+       "Coverage Component",
+       "Carrier / Insurer",
+       "Covered Sites",
+       "Limit Type",
+       "Limit / Sublimit Amount",
+       "Currency",
+       "Basis"
+      ],
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=4"
+      }
+     },
+     {
+      "name": "05 Environmental",
+      "rows": 15,
+      "columns": 15,
+      "headers": [
+       "Schedule Date",
+       "Coverage Line",
+       "Carrier / Insurer",
+       "Insured Parent",
+       "Insured Entity / Site Operator",
+       "Site Name",
+       "Site Address",
+       "Coverage Territory"
+      ],
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=5"
+      }
+     },
+     {
+      "name": "06 Workers Comp",
+      "rows": 10,
+      "columns": 15,
+      "headers": [
+       "Schedule Date",
+       "Coverage Line",
+       "Carrier / Insurer",
+       "Insured Parent",
+       "Insured Entity",
+       "Site Name",
+       "Site Address",
+       "State"
+      ],
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=6"
+      }
+     },
+     {
+      "name": "07 Local Admitted Register",
+      "rows": 11,
+      "columns": 13,
+      "headers": [
+       "Schedule Date",
+       "Coverage Territory",
+       "Local Admitted Policy Reference",
+       "Local Property Insurer",
+       "Insured Entity / Site Operator",
+       "Sites Covered",
+       "Site Count",
+       "TIV Currency"
+      ],
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=7"
+      }
+     },
+     {
+      "name": "08 TIV Summary Controls",
+      "rows": 41,
+      "columns": 11,
+      "headers": [
+       "Schedule Date",
+       "Control Category",
+       "Control Key",
+       "Currency",
+       "Site Count",
+       "Total Insured Value",
+       "Program Limit or Sublimit",
+       "Limit Currency"
+      ],
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=8"
+      }
+     },
+     {
+      "name": "09 Lists Controls",
+      "rows": 104,
+      "columns": 4,
+      "headers": [
+       "List Type",
+       "Allowed Value",
+       "Usage",
+       "Sort Order"
+      ],
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 27,
+     "ok": 27,
+     "text": 1,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "04 Property Limits",
+      "sheet_index": 4,
+      "cell": "K2",
+      "formula": "=XLOOKUP(\"Global property all-risk\",'01 Program Summary'!B:B,'01 Program Summary'!J:J)",
+      "status": "ok",
+      "result": "1250000000 (1,250,000,000)",
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=4"
+      }
+     },
+     {
+      "sheet": "04 Property Limits",
+      "sheet_index": 4,
+      "cell": "K3",
+      "formula": "=XLOOKUP(\"Equipment breakdown\",'01 Program Summary'!B:B,'01 Program Summary'!M:M)",
+      "status": "ok",
+      "result": "150000000 (150,000,000)",
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=4"
+      }
+     },
+     {
+      "sheet": "04 Property Limits",
+      "sheet_index": 4,
+      "cell": "K10",
+      "formula": "=SUMIFS('02 Site Values'!J:J,'02 Site Values'!C:C,\"Belfast Queen's Island Site\")",
+      "status": "ok",
+      "result": "620000000 (620,000,000)",
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=4"
+      }
+     },
+     {
+      "sheet": "04 Property Limits",
+      "sheet_index": 4,
+      "cell": "K11",
+      "formula": "=SUMIFS('02 Site Values'!J:J,'02 Site Values'!C:C,\"Prestwick Aerodrome Site\")",
+      "status": "ok",
+      "result": "190000000 (190,000,000)",
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=4"
+      }
+     },
+     {
+      "sheet": "04 Property Limits",
+      "sheet_index": 4,
+      "cell": "K12",
+      "formula": "=SUMIFS('02 Site Values'!J:J,'02 Site Values'!C:C,\"Casablanca Zone Industrielle Nouaceur\")",
+      "status": "ok",
+      "result": "310000000 (310,000,000)",
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=4"
+      }
+     },
+     {
+      "sheet": "04 Property Limits",
+      "sheet_index": 4,
+      "cell": "K13",
+      "formula": "=SUMIFS('02 Site Values'!J:J,'02 Site Values'!C:C,\"Subang Selat Aerospace Park\")",
+      "status": "ok",
+      "result": "145000000 (145,000,000)",
+      "link": {
+       "doc_id": 933,
+       "preview": "http://localhost:8765/view/933",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=933&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 933,
+   "file_name": "property-casualty-and-environmental-insurance-schedule-manufacturing-s.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/12.0 Litigation Investigations and Insurance/12.3 Insurance Policies Notices and Loss Runs/property-casualty-and-environmental-insurance-schedule-manufacturing-s.xlsx",
+   "preview": "http://localhost:8765/view/933"
+  },
+  {
+   "doc_id": 934,
+   "file_name": "property-claim-notice-prestwick-roof-and-dilapidations.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/12.0 Litigation Investigations and Insurance/12.3 Insurance Policies Notices and Loss Runs/property-claim-notice-prestwick-roof-and-dilapidations.eml",
+   "preview": "http://localhost:8765/view/934"
+  }
+ ],
+ "search_text": "property aerospace-vertical-integration 12.0 Litigation Investigations and Insurance/12.3 Insurance Policies Notices and Loss Runs 2 documents (1 xlsx, 1 eml) in “12.0 Litigation Investigations and Insurance/12.3 Insurance Policies Notices and Loss Runs” share the phrase “property”. Companies named in many of them: Prairie Aerostructures UK Ltd. 1 workbooks with 56 formulas (27 agree with the number beside them, 0 differ). They differ in their subject matter: for example property-casualty-and-environmental-insurance-schedule-manuf stands out for values, local, insurance, admitted. june risk management prairie aerostructures subject site policy insured location Prairie Aerostructures UK Ltd."
+}

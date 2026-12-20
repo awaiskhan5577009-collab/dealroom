@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "sports-media-consolidation",
+ "company": "Mason Vale Music LLC",
+ "company_names_in_group": ["Mason Vale Music LLC"],
+ "year": 2020,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 3, "rows": 72, "formulas": 0, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 0, "most_common_sheet_names": [["00 Workbook Control", 1], ["01 Track Metadata and Rights Re", 1], ["02 Bloodline Cue Usage", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":37073,"file_name":"preston-locke-entrance-theme-cue-sheet-and-game-audio-usage-register-2.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/8.0 Intellectual Property and Technology/8.1 IP Ownership Inbound Rights and Intercompany Licenses/preston-locke-entrance-theme-cue-sheet-and-game-audio-usage-register-2.xlsx","sheet_count":3,"formulas":0,"formulas_that_differ":0,"sheets":[{"index":0,"name":"00 Workbook Control","rows":26,"columns":4,"column_headers":["Control Field","Control Value","Data Type","Reference"],"formulas":0,"formulas_that_differ":0},{"index":1,"name":"01 Track Metadata and Rights Re","rows":2,"columns":23,"column_headers":["Cue Title","Track Function","Associated Talent","Associated Character","Performer or Source","Composer / Licensor","Publisher Metadata","Master Owner","Licensee","Music Agreement Title","Music Agreement Effective Date","Source Section / Exhibit","License ID / Internal Asset ID","Program Years Referenced","Production and Synchronization Fee"],"formulas":0,"formulas_that_differ":0},{"index":2,"name":"02 Bloodline Cue Usage","rows":44,"columns":35,"column_headers":["Usage Row ID","Source Workbook Title","Source Sheet Name","Program / Event","Content Type","Season Year","Episode ID / Number","Production Number","Episode / Event Date","Register Availability Date","Initial Broadcast Distributor","Initial Exhibition Platform","Vertex Broadcast Reference","Source Cue Row Identifier","Cue Sequence"],"formulas":0,"formulas_that_differ":0}],"sheet_links":[]}
+ ]
+}

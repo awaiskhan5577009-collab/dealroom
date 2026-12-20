@@ -1,0 +1,397 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/6-0-debt-treasury-hedging-and-insurance-6-3-cash-disbursements-and-treasury-oper/bank-account-and-authorized-signatory",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "6.0 Debt Treasury Hedging and Insurance/6.3 Cash Disbursements and Treasury Operations",
+ "cluster_phrase": "bank account and authorized signatory",
+ "cluster_slug": "bank-account-and-authorized-signatory",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “6.0 Debt Treasury Hedging and Insurance/6.3 Cash Disbursements and Treasury Operations” share the phrase “bank account and authorized signatory”. Companies named in many of them: Kestrel Petroleum Corporation. Sheets they share: Change Log, Authorized Signers. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example kestrel-group-domestic-bank-account-and-authorized-signatory stands out for domestic, jpbanc, appendix, facility.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "inventory",
+   "register",
+   "title",
+   "text",
+   "date",
+   "treasury",
+   "scope",
+   "holder",
+   "legal",
+   "name"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Change Log",
+    "workbooks": 2
+   },
+   {
+    "name": "Authorized Signers",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Register Title",
+    "workbooks": 2
+   },
+   {
+    "name": "Change Description",
+    "workbooks": 2
+   },
+   {
+    "name": "As Of Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Accounts Covered",
+    "workbooks": 2
+   },
+   {
+    "name": "Account Holder Legal Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Account Ending",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 19833,
+   "largest": 32156
+  },
+  "per_document": [
+   {
+    "doc_id": 22202,
+    "file_name": "kestrel-group-domestic-bank-account-and-authorized-signatory-register-.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "domestic",
+     "jpbanc",
+     "appendix",
+     "facility",
+     "midstream",
+     "wire",
+     "ptarmigan",
+     "letter"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel E&P Operating LLC",
+      "Kestrel Ptarmigan Midstream LP",
+      "Kestrel Legacy Environmental LLC"
+     ],
+     "sheets": [
+      "Account Inventory",
+      "Online Banking Administration"
+     ]
+    }
+   },
+   {
+    "doc_id": 22203,
+    "file_name": "kestrel-group-international-bank-account-and-authorized-signatory-regi.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "foreign",
+     "equivalent",
+     "signature",
+     "card",
+     "certifications",
+     "surive",
+     "closure",
+     "opening"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Suriveña Exploration Ltd.",
+      "Corentyne, S.A.",
+      "Kestrel Aurantia Holdings B.V."
+     ],
+     "sheets": [
+      "Foreign Account Inventory",
+      "Bank Administration",
+      "KYC and Signature Card Status"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 21273,
+    "refs": 25,
+    "link": {
+     "doc_id": 21273,
+     "preview": "http://localhost:8765/view/21273"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 22202,
+    "file_name": "kestrel-group-domestic-bank-account-and-authorized-signatory-register-.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "Account Inventory",
+      "rows": 7,
+      "columns": 19,
+      "headers": [
+       "Register Title",
+       "As Of Date",
+       "Treasury Scope",
+       "Account Holder Legal Name",
+       "Account Holder Short Name",
+       "Entity Role",
+       "Bank Legal Name",
+       "Bank Role"
+      ],
+      "link": {
+       "doc_id": 22202,
+       "preview": "http://localhost:8765/view/22202",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22202&idx=0"
+      }
+     },
+     {
+      "name": "Authorized Signers",
+      "rows": 16,
+      "columns": 20,
+      "headers": [
+       "Register Title",
+       "As Of Date",
+       "Account Holder Legal Name",
+       "Bank Legal Name",
+       "Account Ending",
+       "Account Nickname",
+       "Signer Name",
+       "Signer Title"
+      ],
+      "link": {
+       "doc_id": 22202,
+       "preview": "http://localhost:8765/view/22202",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22202&idx=1"
+      }
+     },
+     {
+      "name": "Online Banking Administration",
+      "rows": 5,
+      "columns": 15,
+      "headers": [
+       "Register Title",
+       "As Of Date",
+       "Bank Legal Name",
+       "Platform / Administration Area",
+       "Accounts Covered",
+       "Administration Control Category",
+       "Control Requirement",
+       "Maker / Initiator Required"
+      ],
+      "link": {
+       "doc_id": 22202,
+       "preview": "http://localhost:8765/view/22202",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22202&idx=2"
+      }
+     },
+     {
+      "name": "Change Log",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Register Title",
+       "Change Log Entry Date",
+       "Review Period Start",
+       "Review Period End",
+       "Change Category",
+       "Affected Sheet / Area",
+       "Affected Account Ending(s)",
+       "Change Description"
+      ],
+      "link": {
+       "doc_id": 22202,
+       "preview": "http://localhost:8765/view/22202",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22202&idx=3"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 22203,
+    "file_name": "kestrel-group-international-bank-account-and-authorized-signatory-regi.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Foreign Account Inventory",
+      "rows": 10,
+      "columns": 18,
+      "headers": [
+       "Register Title",
+       "As-of Date",
+       "Account Holder Legal Name",
+       "Account Holder Jurisdiction",
+       "Parent Treasury Administrator",
+       "Depository Bank",
+       "Depository Bank Market",
+       "Account Currency (ISO code)"
+      ],
+      "link": {
+       "doc_id": 22203,
+       "preview": "http://localhost:8765/view/22203",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22203&idx=0"
+      }
+     },
+     {
+      "name": "Authorized Signers",
+      "rows": 17,
+      "columns": 19,
+      "headers": [
+       "As-of Date",
+       "Account Holder Legal Name",
+       "Depository Bank",
+       "Account Ending",
+       "Account Currency (ISO code)",
+       "Authorized Signer Name",
+       "Title",
+       "Employer"
+      ],
+      "link": {
+       "doc_id": 22203,
+       "preview": "http://localhost:8765/view/22203",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22203&idx=1"
+      }
+     },
+     {
+      "name": "Bank Administration",
+      "rows": 11,
+      "columns": 12,
+      "headers": [
+       "Control ID",
+       "As-of Date",
+       "Covered Entity / Account Scope",
+       "Control Area",
+       "Responsible Kestrel Function",
+       "Named Approver(s)",
+       "Required Approval / Rule",
+       "Threshold / Condition"
+      ],
+      "link": {
+       "doc_id": 22203,
+       "preview": "http://localhost:8765/view/22203",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22203&idx=2"
+      }
+     },
+     {
+      "name": "KYC and Signature Card Status",
+      "rows": 4,
+      "columns": 14,
+      "headers": [
+       "Status ID",
+       "As-of Date",
+       "Account Holder Legal Name",
+       "Depository Bank",
+       "Accounts Covered",
+       "Process Type",
+       "Status",
+       "Completion / Recertification Date"
+      ],
+      "link": {
+       "doc_id": 22203,
+       "preview": "http://localhost:8765/view/22203",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22203&idx=3"
+      }
+     },
+     {
+      "name": "Change Log",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Log ID",
+       "Change Date",
+       "Effective Date",
+       "Workbook Area",
+       "Entity / Account",
+       "Change Description",
+       "Owner / Requesting Function",
+       "Approval / Certification"
+      ],
+      "link": {
+       "doc_id": 22203,
+       "preview": "http://localhost:8765/view/22203",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22203&idx=4"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 22202,
+   "file_name": "kestrel-group-domestic-bank-account-and-authorized-signatory-register-.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/6.0 Debt Treasury Hedging and Insurance/6.3 Cash Disbursements and Treasury Operations/kestrel-group-domestic-bank-account-and-authorized-signatory-register-.xlsx",
+   "preview": "http://localhost:8765/view/22202"
+  },
+  {
+   "doc_id": 22203,
+   "file_name": "kestrel-group-international-bank-account-and-authorized-signatory-regi.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/6.0 Debt Treasury Hedging and Insurance/6.3 Cash Disbursements and Treasury Operations/kestrel-group-international-bank-account-and-authorized-signatory-regi.xlsx",
+   "preview": "http://localhost:8765/view/22203"
+  }
+ ],
+ "search_text": "bank account and authorized signatory oil-gas-horizontal-merger 6.0 Debt Treasury Hedging and Insurance/6.3 Cash Disbursements and Treasury Operations 2 documents (2 xlsx) in “6.0 Debt Treasury Hedging and Insurance/6.3 Cash Disbursements and Treasury Operations” share the phrase “bank account and authorized signatory”. Companies named in many of them: Kestrel Petroleum Corporation. Sheets they share: Change Log, Authorized Signers. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example kestrel-group-domestic-bank-account-and-authorized-signatory stands out for domestic, jpbanc, appendix, facility. inventory register title text date treasury scope holder legal name Kestrel Petroleum Corporation"
+}

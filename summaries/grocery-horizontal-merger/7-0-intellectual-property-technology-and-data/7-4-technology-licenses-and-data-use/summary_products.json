@@ -1,0 +1,532 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/7-0-intellectual-property-technology-and-data-7-4-technology-licenses-and-data-u/products",
+ "deal": "grocery-horizontal-merger",
+ "folder": "7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use",
+ "cluster_phrase": "products",
+ "cluster_slug": "products",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 docx) in “7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use” share the phrase “products”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. They contain 3 dollar amounts, from $6.2M to $6.2M, and 0 percentages. 6 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example company-products-open-source-dependency-roll-up-july-2024.xl stands out for controller, component, dependency, selfscan.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "source",
+   "title",
+   "document",
+   "technology",
+   "schedules",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 77314,
+   "largest": 111769
+  },
+  "per_document": [
+   {
+    "doc_id": 15927,
+    "file_name": "company-products-open-source-dependency-roll-up-july-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "controller",
+     "component",
+     "dependency",
+     "selfscan",
+     "roll",
+     "recorded",
+     "connect",
+     "android"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Specialty Rx, LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Product Scope",
+      "Schedule 4.15(g) Exceptions",
+      "Copyleft Component Register"
+     ]
+    }
+   },
+   {
+    "doc_id": 15942,
+    "file_name": "evergreen-household-products-sponsored-media-and-audience-measurement-.docx",
+    "date": null,
+    "distinct_terms": [
+     "evergreen",
+     "campaign",
+     "shopper",
+     "reports",
+     "aggregated",
+     "audience",
+     "level",
+     "records"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Retail Media Operator",
+      "Subject",
+      "Initial 2024 Program Reference",
+      "Recitals"
+     ],
+     "numbers": [
+      "$6,200,000",
+      "$6,200,000",
+      "$6,200,000"
+     ],
+     "companies": [
+      "Evergreen Household Products LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 3,
+   "quantity": 4
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$6,200,000",
+    "context": "“FY2024 Sponsored Media Commitment” means Evergreen’s commitment to purchase and fund sponsored media, audience targeting, measurement, reporting, analytics, and program-management services for FY2024 in the amount of $6",
+    "link": {
+     "doc_id": 15942,
+     "preview": "http://localhost:8765/view/15942?q=%226200000%22",
+     "line": 45
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,200,000",
+    "context": "Evergreen’s FY2024 Sponsored Media Commitment is $6,200,000. The commitment applies to Evergreen household cleaning, paper, and storage product Campaigns under the Initial Campaign Term and accepted IOs for the Initial C",
+    "link": {
+     "doc_id": 15942,
+     "preview": "http://localhost:8765/view/15942?q=%226200000%22",
+     "line": 78
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,200,000",
+    "context": "Evergreen’s FY2024 Sponsored Media Commitment for this IO is $6,200,000. The commitment covers sponsored media, audience targeting, campaign measurement, reporting, analytics, and program management within Cottonwood-Own",
+    "link": {
+     "doc_id": 15942,
+     "preview": "http://localhost:8765/view/15942?q=%226200000%22",
+     "line": 482
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$6.2M",
+   "$6.2M"
+  ]
+ },
+ "tables": {
+  "count": 6,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 15942,
+    "file_name": "evergreen-household-products-sponsored-media-and-audience-measurement-.docx",
+    "table_index": 5,
+    "rows": 24,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Campaign Name",
+      "Name assigned to the Campaign or campaign flight"
+     ],
+     [
+      "IO Number",
+      "Applicable Insertion Order number, including EHP-C"
+     ]
+    ],
+    "introduced_by": "Aggregated Reports may include the following standard report fields where available and permitted by Cottonwood reporting thresholds:",
+    "summary": "24 rows x 2 columns: Field, Description",
+    "link": {
+     "doc_id": 15942,
+     "preview": "http://localhost:8765/view/15942?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 15942,
+    "file_name": "evergreen-household-products-sponsored-media-and-audience-measurement-.docx",
+    "table_index": 4,
+    "rows": 9,
+    "columns": 3,
+    "header": [
+     "Placement Type",
+     "Description",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Sponsored Search",
+      "Paid placements within Cottonwood e-commerce searc",
+      "Keyword, category, and relevance rules apply"
+     ],
+     [
+      "Sponsored Product Placements",
+      "Promoted product placements on Cottonwood e-commer",
+      "SKU eligibility and product availability required"
+     ]
+    ],
+    "introduced_by": "The Parties anticipate that Campaign placements may include the following media mix, subject to availability, acceptance, and final media pl",
+    "summary": "9 rows x 3 columns: Placement Type, Description, Notes",
+    "link": {
+     "doc_id": 15942,
+     "preview": "http://localhost:8765/view/15942?q=%22Placement+Type%22"
+    }
+   },
+   {
+    "doc_id": 15942,
+    "file_name": "evergreen-household-products-sponsored-media-and-audience-measurement-.docx",
+    "table_index": 3,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "IO Field",
+     "Details"
+    ],
+    "first_rows": [
+     [
+      "IO Name",
+      "Evergreen FY2024 Household Products Sponsored Medi"
+     ],
+     [
+      "IO Number",
+      "EHP-CW-2024-001"
+     ]
+    ],
+    "introduced_by": "A.1 IO Header",
+    "summary": "9 rows x 2 columns: IO Field, Details",
+    "link": {
+     "doc_id": 15942,
+     "preview": "http://localhost:8765/view/15942?q=%22IO+Field%22"
+    }
+   },
+   {
+    "doc_id": 15942,
+    "file_name": "evergreen-household-products-sponsored-media-and-audience-measurement-.docx",
+    "table_index": 0,
+    "rows": 7,
+    "columns": 2,
+    "header": [
+     "Agreement Reference",
+     "Details"
+    ],
+    "first_rows": [
+     [
+      "Agreement Type",
+      "Retail media and shopper analytics data-use agreem"
+     ],
+     [
+      "Internal Filing Location",
+      "7.0 Intellectual Property Technology and Data/7.4 "
+     ]
+    ],
+    "introduced_by": "Effective Date: January 10, 2024",
+    "summary": "7 rows x 2 columns: Agreement Reference, Details",
+    "link": {
+     "doc_id": 15942,
+     "preview": "http://localhost:8765/view/15942?q=%22Agreement+Reference%22"
+    }
+   },
+   {
+    "doc_id": 15942,
+    "file_name": "evergreen-household-products-sponsored-media-and-audience-measurement-.docx",
+    "table_index": 1,
+    "rows": 3,
+    "columns": 4,
+    "header": [
+     "Party",
+     "Notice Address",
+     "Email Notice",
+     "Attention"
+    ],
+    "first_rows": [
+     [
+      "Cottonwood Retail Operations, LLC",
+      "c/o Cottonwood Companies, Inc., 1725 Speer Reservo",
+      "legalnotices@cottonwoodcompanies.com",
+      "Legal Department / Chief Legal Officer"
+     ],
+     [
+      "Evergreen Household Products LLC",
+      "4100 Lakeside Parkway, Suite 300, Minneapolis, MN ",
+      "legal@evergreenhousehold.com",
+      "Legal Department / Retail Media Accounts"
+     ]
+    ],
+    "introduced_by": "Notices under this Agreement must be in writing and delivered by personal delivery, nationally recognized overnight courier, certified mail,",
+    "summary": "3 rows x 4 columns: Party, Notice Address, Email Notice, Attention",
+    "link": {
+     "doc_id": 15942,
+     "preview": "http://localhost:8765/view/15942?q=%22Party%22"
+    }
+   },
+   {
+    "doc_id": 15942,
+    "file_name": "evergreen-household-products-sponsored-media-and-audience-measurement-.docx",
+    "table_index": 2,
+    "rows": 4,
+    "columns": 3,
+    "header": [
+     "Function",
+     "Cottonwood Contact",
+     "Evergreen Contact"
+    ],
+    "first_rows": [
+     [
+      "Legal Notices",
+      "Legal Department / Chief Legal Officer, legalnotic",
+      "Legal Department / Retail Media Accounts, legal@ev"
+     ],
+     [
+      "Billing",
+      "Retail Media Billing, retailmediabilling@cottonwoo",
+      "Retail Media Accounts Payable, retailmediabilling@"
+     ]
+    ],
+    "introduced_by": "Administrative Contacts.",
+    "summary": "4 rows x 3 columns: Function, Cottonwood Contact, Evergreen Contact",
+    "link": {
+     "doc_id": 15942,
+     "preview": "http://localhost:8765/view/15942?q=%22Function%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 13413,
+    "refs": 1,
+    "link": {
+     "doc_id": 13413,
+     "preview": "http://localhost:8765/view/13413"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 15927,
+    "file_name": "company-products-open-source-dependency-roll-up-july-2024.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 20,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Basis / Source"
+      ],
+      "link": {
+       "doc_id": 15927,
+       "preview": "http://localhost:8765/view/15927",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15927&idx=0"
+      }
+     },
+     {
+      "name": "Product Scope",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Product Scope ID",
+       "Company Product",
+       "Product Area",
+       "Product Operator",
+       "Parent Company",
+       "Source Schedule Title",
+       "Source Schedule Effective Date",
+       "Roll-Up Effective Date"
+      ],
+      "link": {
+       "doc_id": 15927,
+       "preview": "http://localhost:8765/view/15927",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15927&idx=1"
+      }
+     },
+     {
+      "name": "Schedule 4.15(g) Exceptions",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Exception ID",
+       "Merger Agreement Reference",
+       "Component / Dependency Name",
+       "Component Version",
+       "License",
+       "Schedule Exception Text",
+       "Schedule 4.15(g) Listing Status",
+       "Roll-Up Component ID"
+      ],
+      "link": {
+       "doc_id": 15927,
+       "preview": "http://localhost:8765/view/15927",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15927&idx=2"
+      }
+     },
+     {
+      "name": "Copyleft Component Register",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Copyleft Register ID",
+       "Company Product",
+       "Product Operator",
+       "Source Schedule Title",
+       "Source Schedule Effective Date",
+       "Component / Dependency Name",
+       "Component Version",
+       "Detected License"
+      ],
+      "link": {
+       "doc_id": 15927,
+       "preview": "http://localhost:8765/view/15927",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15927&idx=3"
+      }
+     },
+     {
+      "name": "Mobile App Detail",
+      "rows": 49,
+      "columns": 15,
+      "headers": [
+       "Mobile Dependency ID",
+       "Company Product",
+       "Platform / Release Scope",
+       "Product Operator",
+       "Source Schedule Title",
+       "Source Schedule Effective Date",
+       "Component / Dependency Name",
+       "Component Version"
+      ],
+      "link": {
+       "doc_id": 15927,
+       "preview": "http://localhost:8765/view/15927",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15927&idx=4"
+      }
+     },
+     {
+      "name": "SpecialtyRx Portal Detail",
+      "rows": 26,
+      "columns": 18,
+      "headers": [
+       "Portal Dependency ID",
+       "Company Product",
+       "Product Operator",
+       "Source Schedule Title",
+       "Source Schedule Effective Date",
+       "Scan Date",
+       "Component / Dependency Name",
+       "Component Version"
+      ],
+      "link": {
+       "doc_id": 15927,
+       "preview": "http://localhost:8765/view/15927",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15927&idx=5"
+      }
+     },
+     {
+      "name": "POS SelfScan Detail",
+      "rows": 86,
+      "columns": 18,
+      "headers": [
+       "POS Dependency ID",
+       "Company Product",
+       "Product Operator",
+       "Source Schedule Title",
+       "Source Schedule Effective Date",
+       "Scan Date",
+       "Component / Dependency Name",
+       "Component Version"
+      ],
+      "link": {
+       "doc_id": 15927,
+       "preview": "http://localhost:8765/view/15927",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15927&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15927,
+   "file_name": "company-products-open-source-dependency-roll-up-july-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use/company-products-open-source-dependency-roll-up-july-2024.xlsx",
+   "preview": "http://localhost:8765/view/15927"
+  },
+  {
+   "doc_id": 15942,
+   "file_name": "evergreen-household-products-sponsored-media-and-audience-measurement-.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use/evergreen-household-products-sponsored-media-and-audience-measurement-.docx",
+   "preview": "http://localhost:8765/view/15942"
+  }
+ ],
+ "search_text": "products grocery-horizontal-merger 7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use 2 documents (1 xlsx, 1 docx) in “7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use” share the phrase “products”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. They contain 3 dollar amounts, from $6.2M to $6.2M, and 0 percentages. 6 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example company-products-open-source-dependency-roll-up-july-2024.xl stands out for controller, component, dependency, selfscan. field text value date source title document technology schedules effective Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

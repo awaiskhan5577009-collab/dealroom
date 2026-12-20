@@ -1,0 +1,705 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/6-0-tax-6-5-tax-audits-nexus-and-filing-positions/u-s-field-activity-nexus-support-extract-commercial",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "6.0 Tax/6.5 Tax Audits Nexus and Filing Positions",
+ "cluster_phrase": "u s field activity nexus support extract commercial",
+ "cluster_slug": "u-s-field-activity-nexus-support-extract-commercial",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “6.0 Tax/6.5 Tax Audits Nexus and Filing Positions” share the phrase “u s field activity nexus support extract commercial”. They run from 2021 to 2022. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 13 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2021-u-s-field-activity-nexus-support-extract-commercial-ros stands out for true, false, report, roster.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "metadata",
+   "text",
+   "value",
+   "format",
+   "source",
+   "workbook",
+   "title",
+   "document"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Work State",
+    "workbooks": 2
+   },
+   {
+    "name": "Job Family",
+    "workbooks": 2
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Department",
+    "workbooks": 2
+   },
+   {
+    "name": "Definition",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Anonymized Employee ID",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 55764,
+   "largest": 66489
+  },
+  "per_document": [
+   {
+    "doc_id": 25464,
+    "file_name": "2021-u-s-field-activity-nexus-support-extract-commercial-roster.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "true",
+     "false",
+     "report",
+     "roster",
+     "remote",
+     "postal",
+     "abbreviation",
+     "category"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cascadia Oncology Corp."
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Source_Population",
+      "Field_Roster_Extract",
+      "Data_Dictionary_Fields"
+     ]
+    }
+   },
+   {
+    "doc_id": 25466,
+    "file_name": "2022-u-s-field-activity-nexus-support-extract-commercial-and-medical-a.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "medical",
+     "science",
+     "liaison",
+     "million",
+     "affairs",
+     "access",
+     "pivot",
+     "export"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "CarePath Oncology Alliance, Inc.",
+      "Northlight Health Plan, Inc."
+     ],
+     "sheets": [
+      "00_Cover",
+      "01_Data_Dictionary",
+      "02_Work_State_Summary",
+      "03_Employee_Census_Extract"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 13,
+  "formula_status": {
+   "text": 12,
+   "unsupported": 1
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 25464,
+    "file_name": "2021-u-s-field-activity-nexus-support-extract-commercial-roster.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Metadata Field",
+       "Value (mixed)",
+       "Format / Source"
+      ],
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=0"
+      }
+     },
+     {
+      "name": "Source_Population",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Source Population Group",
+       "Included in Extract",
+       "Department",
+       "Job Family",
+       "Role Category Code",
+       "Role Category",
+       "Primary Source Records",
+       "Employee Identifier Rule"
+      ],
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=1"
+      }
+     },
+     {
+      "name": "Field_Roster_Extract",
+      "rows": 55,
+      "columns": 27,
+      "headers": [
+       "Anonymized Employee ID",
+       "Covered Period Start",
+       "Covered Period End",
+       "Legal Employer",
+       "Source Population Group",
+       "Work State Code",
+       "Work State",
+       "Work Location"
+      ],
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=2"
+      }
+     },
+     {
+      "name": "Data_Dictionary_Fields",
+      "rows": 28,
+      "columns": 7,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Required Field",
+       "Definition",
+       "Allowed Values / Reference Table",
+       "Source Record",
+       "Example Value"
+      ],
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=3"
+      }
+     },
+     {
+      "name": "Role_Category_Dictionary",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Role Category Code",
+       "Role Category",
+       "Definition",
+       "Included in Source Population",
+       "Department",
+       "Job Family",
+       "Activity Code Mapping",
+       "Activity Code Definition"
+      ],
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=4"
+      }
+     },
+     {
+      "name": "State_Code_Dictionary",
+      "rows": 52,
+      "columns": 7,
+      "headers": [
+       "State Code",
+       "State Name",
+       "Country",
+       "State Code Type",
+       "Reviewed Jurisdiction Flag",
+       "Work-State Definition",
+       "Payroll-State Definition"
+      ],
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=5"
+      }
+     },
+     {
+      "name": "Reviewed_Jurisdiction_Map",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Jurisdiction",
+       "State Code",
+       "Reviewed Jurisdiction Flag",
+       "Commercial Field Personnel Count (formula)",
+       "Account Director Count (formula)",
+       "Field Reimbursement Personnel Count (formula)",
+       "Total Roster Count (formula)",
+       "Activity Categories in Roster Mapping"
+      ],
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=6"
+      }
+     },
+     {
+      "name": "State_Role_Summary",
+      "rows": 53,
+      "columns": 10,
+      "headers": [
+       "Work State Code",
+       "Work State",
+       "Reviewed Jurisdiction Flag",
+       "Commercial Field Personnel Count (formula)",
+       "Account Director Count (formula)",
+       "Field Reimbursement Personnel Count (formula)",
+       "Total Covered Population Count (formula)",
+       "Payroll-Work State Match Count (formula)"
+      ],
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=7"
+      }
+     },
+     {
+      "name": "Department_JobFamily_Summary",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Department",
+       "Job Family",
+       "Role Category Code",
+       "Role Category",
+       "Roster Count (formula)",
+       "Reviewed Jurisdiction Count (formula)",
+       "Non-Reviewed Jurisdiction Count (formula)",
+       "Percent of Total Covered Population (formula)"
+      ],
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=8"
+      }
+     },
+     {
+      "name": "Payroll_Work_State_Recon",
+      "rows": 55,
+      "columns": 10,
+      "headers": [
+       "Anonymized Employee ID",
+       "Work State Code",
+       "Work State",
+       "Payroll State Code",
+       "Payroll State",
+       "Payroll-Work State Match Flag (formula)",
+       "Role Category Code",
+       "Role Category"
+      ],
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=9"
+      }
+     },
+     {
+      "name": "Validation_Controls",
+      "rows": 14,
+      "columns": 6,
+      "headers": [
+       "Control ID",
+       "Control Description",
+       "Source Range",
+       "Formula / Test (formula/text)",
+       "Expected Result",
+       "Result Cell (mixed)"
+      ],
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 12,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Validation_Controls",
+      "sheet_index": 10,
+      "cell": "D2",
+      "formula": "=COUNTIF(tblRoster[Covered Period Start],DATE(2021,1,1))=ROWS(tblRoster[Anonymized Employee ID])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=10"
+      }
+     },
+     {
+      "sheet": "Validation_Controls",
+      "sheet_index": 10,
+      "cell": "D3",
+      "formula": "=COUNTIF(tblRoster[Covered Period End],DATE(2021,12,31))=ROWS(tblRoster[Anonymized Employee ID])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=10"
+      }
+     },
+     {
+      "sheet": "Validation_Controls",
+      "sheet_index": 10,
+      "cell": "D4",
+      "formula": "=COUNTBLANK(tblRoster[Anonymized Employee ID])=0",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=10"
+      }
+     },
+     {
+      "sheet": "Validation_Controls",
+      "sheet_index": 10,
+      "cell": "D5",
+      "formula": "=COUNTA(tblRoster[Anonymized Employee ID])=ROWS(UNIQUE(tblRoster[Anonymized Employee ID]))",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=10"
+      }
+     },
+     {
+      "sheet": "Validation_Controls",
+      "sheet_index": 10,
+      "cell": "D6",
+      "formula": "=ISERROR(MATCH(\"Employee Name\",tblRoster[#Headers],0))",
+      "status": "unsupported",
+      "result": "function ISERROR",
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=10"
+      }
+     },
+     {
+      "sheet": "Validation_Controls",
+      "sheet_index": 10,
+      "cell": "D7",
+      "formula": "=COUNTIF(tblRoster[Employee Name Excluded Flag],\"TRUE\")=ROWS(tblRoster[Anonymized Employee ID])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25464,
+       "preview": "http://localhost:8765/view/25464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25464&idx=10"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 25466,
+    "file_name": "2022-u-s-field-activity-nexus-support-extract-commercial-and-medical-a.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "00_Cover",
+      "rows": 17,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 25466,
+       "preview": "http://localhost:8765/view/25466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25466&idx=0"
+      }
+     },
+     {
+      "name": "01_Data_Dictionary",
+      "rows": 49,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Primary Sheet(s)",
+       "Description",
+       "Population / Source Scope"
+      ],
+      "link": {
+       "doc_id": 25466,
+       "preview": "http://localhost:8765/view/25466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25466&idx=1"
+      }
+     },
+     {
+      "name": "02_Work_State_Summary",
+      "rows": 53,
+      "columns": 8,
+      "headers": [
+       "Work State",
+       "Field Personnel Count (FTEs)",
+       "W-2 Wages",
+       "W-2 Wages Display",
+       "Population Scope",
+       "Primary Job Families",
+       "CRM Activity Count",
+       "Source Sheet Reference"
+      ],
+      "link": {
+       "doc_id": 25466,
+       "preview": "http://localhost:8765/view/25466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25466&idx=2"
+      }
+     },
+     {
+      "name": "03_Employee_Census_Extract",
+      "rows": 84,
+      "columns": 11,
+      "headers": [
+       "Anonymized Employee ID",
+       "Work State",
+       "Job Family",
+       "Department",
+       "FTE Count",
+       "W-2 Wages",
+       "Population Segment",
+       "Active During 2022"
+      ],
+      "link": {
+       "doc_id": 25466,
+       "preview": "http://localhost:8765/view/25466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25466&idx=3"
+      }
+     },
+     {
+      "name": "04_Job_Family_Essential_Duties",
+      "rows": 25,
+      "columns": 6,
+      "headers": [
+       "Job Family",
+       "Department",
+       "Duty Number",
+       "Essential Duty (long text)",
+       "Activity Type Mapping",
+       "Product or Program Reference"
+      ],
+      "link": {
+       "doc_id": 25466,
+       "preview": "http://localhost:8765/view/25466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25466&idx=4"
+      }
+     },
+     {
+      "name": "05_CRM_Activity_Extract",
+      "rows": 37,
+      "columns": 13,
+      "headers": [
+       "Anonymized Employee ID",
+       "Work State",
+       "Job Family",
+       "Department",
+       "W-2 Wages",
+       "Activity Date",
+       "Activity State",
+       "Activity Type"
+      ],
+      "link": {
+       "doc_id": 25466,
+       "preview": "http://localhost:8765/view/25466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25466&idx=5"
+      }
+     },
+     {
+      "name": "06_Activity_Type_Mapping",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Activity Type",
+       "Activity Code",
+       "Definition",
+       "Included Job Families",
+       "Extract Fields Used"
+      ],
+      "link": {
+       "doc_id": 25466,
+       "preview": "http://localhost:8765/view/25466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25466&idx=6"
+      }
+     },
+     {
+      "name": "07_Activity_State_Pivot",
+      "rows": 20,
+      "columns": 9,
+      "headers": [
+       "Activity State",
+       "Sales Solicitation Activity Count",
+       "Scientific Exchange Activity Count",
+       "Patient-Support Escalation Activity Count",
+       "Investigator Training Activity Count",
+       "Contract Approval Activity Count",
+       "Inventory or Storage Activity Count",
+       "Total CRM Activity Count"
+      ],
+      "link": {
+       "doc_id": 25466,
+       "preview": "http://localhost:8765/view/25466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25466&idx=7"
+      }
+     },
+     {
+      "name": "08_Product_Program_Pivot",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Product or Program Reference",
+       "Sales Solicitation Count",
+       "Scientific Exchange Count",
+       "Patient-Support Escalation Count",
+       "Investigator Training Count",
+       "Contract Approval Count",
+       "Total CRM Activity Count",
+       "Referenced Counterparties / Accounts"
+      ],
+      "link": {
+       "doc_id": 25466,
+       "preview": "http://localhost:8765/view/25466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25466&idx=8"
+      }
+     },
+     {
+      "name": "09_Source_and_Support_Index",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Index ID",
+       "Source / Support Item",
+       "Coverage Period",
+       "Population Covered",
+       "Primary Workbook Sheet",
+       "Folder Location",
+       "Owner",
+       "Refresh Date"
+      ],
+      "link": {
+       "doc_id": 25466,
+       "preview": "http://localhost:8765/view/25466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25466&idx=9"
+      }
+     },
+     {
+      "name": "10_Control_Totals",
+      "rows": 37,
+      "columns": 5,
+      "headers": [
+       "Control Item",
+       "Expected / Source Value",
+       "Workbook Formula or Source",
+       "Workbook Area",
+       "Display Result"
+      ],
+      "link": {
+       "doc_id": 25466,
+       "preview": "http://localhost:8765/view/25466",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25466&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25464,
+   "file_name": "2021-u-s-field-activity-nexus-support-extract-commercial-roster.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.5 Tax Audits Nexus and Filing Positions/2021-u-s-field-activity-nexus-support-extract-commercial-roster.xlsx",
+   "preview": "http://localhost:8765/view/25464"
+  },
+  {
+   "doc_id": 25466,
+   "file_name": "2022-u-s-field-activity-nexus-support-extract-commercial-and-medical-a.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.5 Tax Audits Nexus and Filing Positions/2022-u-s-field-activity-nexus-support-extract-commercial-and-medical-a.xlsx",
+   "preview": "http://localhost:8765/view/25466"
+  }
+ ],
+ "search_text": "u s field activity nexus support extract commercial pharma-pipeline-acquisition 6.0 Tax/6.5 Tax Audits Nexus and Filing Positions 2 documents (2 xlsx) in “6.0 Tax/6.5 Tax Audits Nexus and Filing Positions” share the phrase “u s field activity nexus support extract commercial”. They run from 2021 to 2022. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 13 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2021-u-s-field-activity-nexus-support-extract-commercial-ros stands out for true, false, report, roster. cover control metadata text value format source workbook title document Kestrel Biotherapeutics, Inc."
+}

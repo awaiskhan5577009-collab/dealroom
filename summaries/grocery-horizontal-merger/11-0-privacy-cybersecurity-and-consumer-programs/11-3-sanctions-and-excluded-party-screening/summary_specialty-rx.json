@@ -1,0 +1,406 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/11-0-privacy-cybersecurity-and-consumer-programs-11-3-sanctions-and-excluded-par/specialty-rx",
+ "deal": "grocery-horizontal-merger",
+ "folder": "11.0 Privacy Cybersecurity and Consumer Programs/11.3 Sanctions and Excluded-Party Screening",
+ "cluster_phrase": "specialty rx",
+ "cluster_slug": "specialty-rx",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 xlsx) in “11.0 Privacy Cybersecurity and Consumer Programs/11.3 Sanctions and Excluded-Party Screening” share the phrase “specialty rx”. Companies named in many of them: Cottonwood Specialty Rx, LLC. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example cottonwood-specialty-rx-licensed-personnel-and-contractor-ex stands out for contractor, personnel, credential, aurora.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "screening",
+   "match",
+   "review",
+   "monthly",
+   "cycle",
+   "cottonwood",
+   "type",
+   "ranjit",
+   "pharmacy",
+   "compliance"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Specialty Rx, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-01-10",
+   "2024-01-10"
+  ],
+  "size_chars": {
+   "smallest": 1940,
+   "largest": 42666
+  },
+  "per_document": [
+   {
+    "doc_id": 14171,
+    "file_name": "2024-01-10-specialty-rx-screening-match-review-january-monthly-cycle.eml",
+    "date": "2024-01-10",
+    "distinct_terms": [
+     "january",
+     "vendor",
+     "february",
+     "load"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 14181,
+    "file_name": "cottonwood-specialty-rx-licensed-personnel-and-contractor-exclusion-sc.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "contractor",
+     "personnel",
+     "credential",
+     "aurora",
+     "licensed",
+     "iverson",
+     "gwendolyn",
+     "farr"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Companies, Inc.",
+      "NexusScreen Compliance Technologies, Inc."
+     ],
+     "sheets": [
+      "00 Cover and Report Control",
+      "01 Population Sources and Count",
+      "02 Screening Sources",
+      "03 Facility Registrations"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 14186,
+    "refs": 6,
+    "link": {
+     "doc_id": 14186,
+     "preview": "http://localhost:8765/view/14186"
+    }
+   },
+   {
+    "doc_id": 14184,
+    "refs": 2,
+    "link": {
+     "doc_id": 14184,
+     "preview": "http://localhost:8765/view/14184"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 14181,
+    "file_name": "cottonwood-specialty-rx-licensed-personnel-and-contractor-exclusion-sc.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "00 Cover and Report Control",
+      "rows": 22,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 14181,
+       "preview": "http://localhost:8765/view/14181",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14181&idx=0"
+      }
+     },
+     {
+      "name": "01 Population Sources and Count",
+      "rows": 4,
+      "columns": 13,
+      "headers": [
+       "Population Source",
+       "Source Owner",
+       "Source Description",
+       "Covered Facility",
+       "Population Type",
+       "Records Received",
+       "Records Screened",
+       "Excluded from Screening"
+      ],
+      "link": {
+       "doc_id": 14181,
+       "preview": "http://localhost:8765/view/14181",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14181&idx=1"
+      }
+     },
+     {
+      "name": "02 Screening Sources",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Source Category",
+       "Screening Source Included",
+       "Policy / Workflow Reference",
+       "Applied Population",
+       "Applied to Facility Registration",
+       "Included in July 2024 Cycle",
+       "Source Refresh / Extraction Date",
+       "Screening Platform / Method"
+      ],
+      "link": {
+       "doc_id": 14181,
+       "preview": "http://localhost:8765/view/14181",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14181&idx=2"
+      }
+     },
+     {
+      "name": "03 Facility Registrations",
+      "rows": 3,
+      "columns": 12,
+      "headers": [
+       "Record Type",
+       "Issuing Authority",
+       "Registration / Permit Number",
+       "Registrant / Licensee",
+       "Facility Name",
+       "Facility Address",
+       "Authorized Schedules / Permit Scope",
+       "Expiration Date"
+      ],
+      "link": {
+       "doc_id": 14181,
+       "preview": "http://localhost:8765/view/14181",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14181&idx=3"
+      }
+     },
+     {
+      "name": "04 Licensed Personnel",
+      "rows": 37,
+      "columns": 21,
+      "headers": [
+       "Screened Record ID",
+       "Population Type",
+       "Employer / Source Entity",
+       "Facility Address",
+       "Source Population File",
+       "Role Category",
+       "Licensed Personnel Flag",
+       "Credential Type"
+      ],
+      "link": {
+       "doc_id": 14181,
+       "preview": "http://localhost:8765/view/14181",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14181&idx=4"
+      }
+     },
+     {
+      "name": "05 Contractor Personnel",
+      "rows": 28,
+      "columns": 20,
+      "headers": [
+       "Screened Record ID",
+       "Population Type",
+       "Engaging Entity",
+       "Facility Address",
+       "Source Population File",
+       "Engagement Category",
+       "Pharmacy-Role Record Flag",
+       "Credential / Access Identifier Key"
+      ],
+      "link": {
+       "doc_id": 14181,
+       "preview": "http://localhost:8765/view/14181",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14181&idx=5"
+      }
+     },
+     {
+      "name": "06 Monthly Batch Control Log",
+      "rows": 4,
+      "columns": 16,
+      "headers": [
+       "Batch Month",
+       "Population Screened",
+       "Source System / File",
+       "Number of Records Received",
+       "Number of Records Screened",
+       "List Sources Included",
+       "List Refresh Date",
+       "Screening Run Date"
+      ],
+      "link": {
+       "doc_id": 14181,
+       "preview": "http://localhost:8765/view/14181",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14181&idx=6"
+      }
+     },
+     {
+      "name": "07 Candidate-Match Detail",
+      "rows": 3,
+      "columns": 18,
+      "headers": [
+       "Candidate Match ID",
+       "Screened Record ID",
+       "Population Type",
+       "Source Population File",
+       "Facility Address",
+       "Screening Source",
+       "Match Type",
+       "Date Identified"
+      ],
+      "link": {
+       "doc_id": 14181,
+       "preview": "http://localhost:8765/view/14181",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14181&idx=7"
+      }
+     },
+     {
+      "name": "08 Cleared Cases",
+      "rows": 3,
+      "columns": 12,
+      "headers": [
+       "Cleared Case ID",
+       "Candidate Match ID",
+       "Screened Record ID",
+       "Population Type",
+       "Screening Source",
+       "Disposition",
+       "Disposition Basis",
+       "Cleared Date"
+      ],
+      "link": {
+       "doc_id": 14181,
+       "preview": "http://localhost:8765/view/14181",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14181&idx=8"
+      }
+     },
+     {
+      "name": "09 Open Credential Cleanup",
+      "rows": 4,
+      "columns": 16,
+      "headers": [
+       "Cleanup Item ID",
+       "Screened Record ID",
+       "Population Type",
+       "Facility Address",
+       "Credential Source",
+       "Credential Type",
+       "Related Permit / Registration",
+       "Cleanup Type"
+      ],
+      "link": {
+       "doc_id": 14181,
+       "preview": "http://localhost:8765/view/14181",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14181&idx=9"
+      }
+     },
+     {
+      "name": "10 Reconciliation and Metrics",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Formula / Source",
+       "Expected Value",
+       "Calculated Value",
+       "Status",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 14181,
+       "preview": "http://localhost:8765/view/14181",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14181&idx=10"
+      }
+     },
+     {
+      "name": "10 Reconciliation and Metrics c",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Formula / Source",
+       "Expected Value",
+       "Calculated Value",
+       "Status",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 14181,
+       "preview": "http://localhost:8765/view/14181",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14181&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14171,
+   "file_name": "2024-01-10-specialty-rx-screening-match-review-january-monthly-cycle.eml",
+   "type": "eml",
+   "date": "2024-01-10",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/11.0 Privacy Cybersecurity and Consumer Programs/11.3 Sanctions and Excluded-Party Screening/2024-01-10-specialty-rx-screening-match-review-january-monthly-cycle.eml",
+   "preview": "http://localhost:8765/view/14171"
+  },
+  {
+   "doc_id": 14181,
+   "file_name": "cottonwood-specialty-rx-licensed-personnel-and-contractor-exclusion-sc.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/11.0 Privacy Cybersecurity and Consumer Programs/11.3 Sanctions and Excluded-Party Screening/cottonwood-specialty-rx-licensed-personnel-and-contractor-exclusion-sc.xlsx",
+   "preview": "http://localhost:8765/view/14181"
+  }
+ ],
+ "search_text": "specialty rx grocery-horizontal-merger 11.0 Privacy Cybersecurity and Consumer Programs/11.3 Sanctions and Excluded-Party Screening 2 documents (1 eml, 1 xlsx) in “11.0 Privacy Cybersecurity and Consumer Programs/11.3 Sanctions and Excluded-Party Screening” share the phrase “specialty rx”. Companies named in many of them: Cottonwood Specialty Rx, LLC. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example cottonwood-specialty-rx-licensed-personnel-and-contractor-ex stands out for contractor, personnel, credential, aurora. screening match review monthly cycle cottonwood type ranjit pharmacy compliance Cottonwood Specialty Rx, LLC"
+}

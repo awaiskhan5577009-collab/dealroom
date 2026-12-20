@@ -1,0 +1,722 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/3-0-financial-information-3-2-accounting-ledgers-reserves-and-debt-like-items/distribution-center",
+ "deal": "grocery-horizontal-merger",
+ "folder": "3.0 Financial Information/3.2 Accounting Ledgers Reserves and Debt-Like Items",
+ "cluster_phrase": "distribution center",
+ "cluster_slug": "distribution-center",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Information/3.2 Accounting Ledgers Reserves and Debt-Like Items” share the phrase “distribution center”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 2 workbooks with 372 formulas (271 agree with the number beside them, 0 differ). They differ in their subject matter: for example distribution-center-cycle-count-variance-summary-fy2023.xlsx stands out for variance, reserve, inventory, department.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "workbook",
+   "reference",
+   "cycle"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Legal Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula / Source",
+    "workbooks": 2
+   },
+   {
+    "name": "Fiscal Year End",
+    "workbooks": 2
+   },
+   {
+    "name": "Fiscal Year",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 43542,
+   "largest": 116609
+  },
+  "per_document": [
+   {
+    "doc_id": 14725,
+    "file_name": "distribution-center-cycle-count-variance-summary-fy2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "variance",
+     "reserve",
+     "inventory",
+     "department",
+     "physical",
+     "complete",
+     "fresh",
+     "pharmacy"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover_and_Control",
+      "01_DC_Variance_Summary",
+      "02_DC_Count_Population",
+      "03_DC_Count_Calendar"
+     ]
+    }
+   },
+   {
+    "doc_id": 14749,
+    "file_name": "fy2023-distribution-center-fleet-and-facilities-capital-projects-ledge.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "project",
+     "subledger",
+     "sumifs",
+     "locations",
+     "multiple",
+     "equipment",
+     "refrigeration",
+     "fleet"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Project Subledger",
+      "Category Summary",
+      "Facility Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 372,
+  "formula_status": {
+   "computed": 83,
+   "error": 18,
+   "ok": 271
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 14725,
+    "file_name": "distribution-center-cycle-count-variance-summary-fy2023.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00_Cover_and_Control",
+      "rows": 26,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Responsible Party",
+       "Workbook Section Reference"
+      ],
+      "link": {
+       "doc_id": 14725,
+       "preview": "http://localhost:8765/view/14725",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14725&idx=0"
+      }
+     },
+     {
+      "name": "01_DC_Variance_Summary",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Summary Line",
+       "Effective Date",
+       "Distribution Center Count",
+       "Book Inventory Counted ($ millions)",
+       "Physical Inventory Counted ($ millions)",
+       "Net Book-to-Physical Variance ($ millions)",
+       "Distribution-Center Shrink Variance Rate (%)",
+       "Distribution-Center Reserve Adjustment ($ millions)"
+      ],
+      "link": {
+       "doc_id": 14725,
+       "preview": "http://localhost:8765/view/14725",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14725&idx=1"
+      }
+     },
+     {
+      "name": "02_DC_Count_Population",
+      "rows": 28,
+      "columns": 14,
+      "headers": [
+       "Distribution Center ID",
+       "Legal Entity",
+       "Location Type",
+       "State / DC Indicator",
+       "Known Address",
+       "Counted at Effective Date",
+       "Count Period Start",
+       "Count Period End"
+      ],
+      "link": {
+       "doc_id": 14725,
+       "preview": "http://localhost:8765/view/14725",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14725&idx=2"
+      }
+     },
+     {
+      "name": "03_DC_Count_Calendar",
+      "rows": 29,
+      "columns": 13,
+      "headers": [
+       "Count Batch ID",
+       "Count Date",
+       "Fiscal Year",
+       "Count Period Start",
+       "Count Period End",
+       "Distribution Center ID",
+       "Department Group",
+       "Count Type"
+      ],
+      "link": {
+       "doc_id": 14725,
+       "preview": "http://localhost:8765/view/14725",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14725&idx=3"
+      }
+     },
+     {
+      "name": "04_DC_Department_Variance",
+      "rows": 8,
+      "columns": 10,
+      "headers": [
+       "Department Group",
+       "Included in Physical Count Support",
+       "Effective Date",
+       "Book Inventory Counted ($ millions)",
+       "Physical Inventory Counted ($ millions)",
+       "Net Book-to-Physical Variance ($ millions)",
+       "Department Shrink Variance Rate (%)",
+       "Weight of Book Inventory Counted (%)"
+      ],
+      "link": {
+       "doc_id": 14725,
+       "preview": "http://localhost:8765/view/14725",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14725&idx=4"
+      }
+     },
+     {
+      "name": "05_Cycle_Count_Detail",
+      "rows": 32,
+      "columns": 17,
+      "headers": [
+       "Detail Line ID",
+       "Count Batch ID",
+       "Count Date",
+       "Distribution Center ID",
+       "Legal Entity",
+       "Department Group",
+       "Item Class ID",
+       "Book Quantity"
+      ],
+      "link": {
+       "doc_id": 14725,
+       "preview": "http://localhost:8765/view/14725",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14725&idx=5"
+      }
+     },
+     {
+      "name": "06_Variance_Bridge",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Bridge Line",
+       "Effective Date",
+       "Formula Basis",
+       "Amount ($ millions)",
+       "Source Sheet",
+       "Reserve Account / Output"
+      ],
+      "link": {
+       "doc_id": 14725,
+       "preview": "http://localhost:8765/view/14725",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14725&idx=6"
+      }
+     },
+     {
+      "name": "07_Reserve_Adjustment",
+      "rows": 8,
+      "columns": 10,
+      "headers": [
+       "Department Group",
+       "Effective Date",
+       "Book Inventory Counted ($ millions)",
+       "Net Book-to-Physical Variance ($ millions)",
+       "Existing Distribution-Center Reserve Support ($ millions)",
+       "Distribution-Center Reserve Adjustment ($ millions)",
+       "Ending Distribution-Center Variance Support ($ millions)",
+       "Reserve Account"
+      ],
+      "link": {
+       "doc_id": 14725,
+       "preview": "http://localhost:8765/view/14725",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14725&idx=7"
+      }
+     },
+     {
+      "name": "08_GL_Tie_Out",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "GL Tie-Out Line",
+       "Fiscal Year End",
+       "Booked Account",
+       "Amount per DC Variance Summary ($ millions)",
+       "Amount per Reserve Support / GL ($ millions)",
+       "Variance ($ millions)",
+       "Posting Entity",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 14725,
+       "preview": "http://localhost:8765/view/14725",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14725&idx=8"
+      }
+     },
+     {
+      "name": "09_Source_Tie_to_FY2023_Reserve",
+      "rows": 16,
+      "columns": 6,
+      "headers": [
+       "Cross-Reference Item",
+       "Source Workbook",
+       "Source Sheet",
+       "Source Value",
+       "This Workbook Value",
+       "Relationship"
+      ],
+      "link": {
+       "doc_id": 14725,
+       "preview": "http://localhost:8765/view/14725",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14725&idx=9"
+      }
+     },
+     {
+      "name": "10_Reconciliation_Checks",
+      "rows": 21,
+      "columns": 6,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Expected Value",
+       "Workbook Formula / Link",
+       "Calculated Value",
+       "Check Status"
+      ],
+      "link": {
+       "doc_id": 14725,
+       "preview": "http://localhost:8765/view/14725",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14725&idx=10"
+      }
+     },
+     {
+      "name": "11_Data_Dictionary",
+      "rows": 26,
+      "columns": 5,
+      "headers": [
+       "Field / Measure",
+       "Definition",
+       "Data Type",
+       "Primary Sheet",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 14725,
+       "preview": "http://localhost:8765/view/14725",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14725&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 14749,
+    "file_name": "fy2023-distribution-center-fleet-and-facilities-capital-projects-ledge.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 27,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Amount or Date (mixed)"
+      ],
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=0"
+      }
+     },
+     {
+      "name": "Project Subledger",
+      "rows": 90,
+      "columns": 33,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Year End",
+       "Parent Reporting Company",
+       "Legal Entity",
+       "Facility",
+       "Facility Address",
+       "Location",
+       "State"
+      ],
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=1"
+      }
+     },
+     {
+      "name": "Category Summary",
+      "rows": 8,
+      "columns": 12,
+      "headers": [
+       "Subledger Category",
+       "Included Project Families",
+       "Asset Class Values",
+       "Accounting Classification Values",
+       "Approximate Project Rows",
+       "Approved Budget",
+       "Opening Construction-in-Progress Balance",
+       "Current-Year Additions"
+      ],
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=2"
+      }
+     },
+     {
+      "name": "Facility Summary",
+      "rows": 6,
+      "columns": 14,
+      "headers": [
+       "Facility or Program Bucket",
+       "Facility Address",
+       "Location",
+       "State",
+       "Ownership / Scope",
+       "Included Project Families",
+       "Included Subledger Categories",
+       "Approximate Project Rows"
+      ],
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=3"
+      }
+     },
+     {
+      "name": "Asset Class Summary",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Asset Class",
+       "Primary Accounting Classification",
+       "Included Subledger Categories",
+       "Approximate Project Rows",
+       "Approved Budget",
+       "Opening Construction-in-Progress Balance",
+       "Current-Year Additions",
+       "Transfers to Fixed Assets"
+      ],
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=4"
+      }
+     },
+     {
+      "name": "Consolidated Ledger Crosswalk",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Consolidated Project Family",
+       "Consolidated Ledger FY2023 Current-Year Additions",
+       "Subledger Included Current-Year Additions",
+       "Remaining Consolidated Ledger Additions",
+       "Subledger Categories Included",
+       "Capital Budget Codes Included",
+       "Opening Construction-in-Progress Included",
+       "Transfers to Fixed Assets Included"
+      ],
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=5"
+      }
+     },
+     {
+      "name": "Approval Authorization Register",
+      "rows": 38,
+      "columns": 13,
+      "headers": [
+       "Approval Authorization",
+       "Authorization Owner Legal Entity",
+       "Project Family",
+       "Subledger Category",
+       "Capital Budget Code",
+       "Approval Date",
+       "Approval Status",
+       "Authorized Budget"
+      ],
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=6"
+      }
+     },
+     {
+      "name": "CIP Rollforward",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Subledger Category",
+       "Opening Construction-in-Progress Balance",
+       "Current-Year Additions",
+       "Transfers to Fixed Assets",
+       "Closing Construction-in-Progress Balance",
+       "Rollforward Formula",
+       "Formula Source"
+      ],
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=7"
+      }
+     },
+     {
+      "name": "Placed-in-Service Transfers",
+      "rows": 74,
+      "columns": 9,
+      "headers": [
+       "Fiscal Month",
+       "Period End",
+       "Subledger Category",
+       "Project Family",
+       "Transfer Batch ID Prefix",
+       "Transfers to Fixed Assets",
+       "Placed-in-Service Project Count",
+       "Principal Placed-in-Service Date"
+      ],
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=8"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 19,
+      "columns": 6,
+      "headers": [
+       "Control Item",
+       "Control Amount",
+       "Calculated Amount",
+       "Difference",
+       "Source Sheet",
+       "Calculation"
+      ],
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=9"
+      }
+     },
+     {
+      "name": "Validation Lists",
+      "rows": 81,
+      "columns": 3,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 83,
+     "error": 18,
+     "ok": 271
+    },
+    "formulas": [
+     {
+      "sheet": "Project Subledger",
+      "sheet_index": 1,
+      "cell": "AE2",
+      "formula": "=X2+Y2-Z2",
+      "status": "ok",
+      "result": "16000000 (16,000,000)",
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=1"
+      }
+     },
+     {
+      "sheet": "Project Subledger",
+      "sheet_index": 1,
+      "cell": "AF2",
+      "formula": "=SUMIFS('Project Subledger'!$Y:$Y,'Project Subledger'!$I:$I,I2)",
+      "status": "ok",
+      "result": "48000000 (48,000,000)",
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=1"
+      }
+     },
+     {
+      "sheet": "Project Subledger",
+      "sheet_index": 1,
+      "cell": "AE3",
+      "formula": "=X3+Y3-Z3",
+      "status": "ok",
+      "result": "5000000 (5,000,000)",
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=1"
+      }
+     },
+     {
+      "sheet": "Project Subledger",
+      "sheet_index": 1,
+      "cell": "AF3",
+      "formula": "=SUMIFS('Project Subledger'!$Y:$Y,'Project Subledger'!$I:$I,I3)",
+      "status": "ok",
+      "result": "42000000 (42,000,000)",
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=1"
+      }
+     },
+     {
+      "sheet": "Project Subledger",
+      "sheet_index": 1,
+      "cell": "AE4",
+      "formula": "=X4+Y4-Z4",
+      "status": "ok",
+      "result": "200000 (200,000)",
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=1"
+      }
+     },
+     {
+      "sheet": "Project Subledger",
+      "sheet_index": 1,
+      "cell": "AF4",
+      "formula": "=SUMIFS('Project Subledger'!$Y:$Y,'Project Subledger'!$I:$I,I4)",
+      "status": "ok",
+      "result": "2200000 (2,200,000)",
+      "link": {
+       "doc_id": 14749,
+       "preview": "http://localhost:8765/view/14749",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14749&idx=1"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14725,
+   "file_name": "distribution-center-cycle-count-variance-summary-fy2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.2 Accounting Ledgers Reserves and Debt-Like Items/distribution-center-cycle-count-variance-summary-fy2023.xlsx",
+   "preview": "http://localhost:8765/view/14725"
+  },
+  {
+   "doc_id": 14749,
+   "file_name": "fy2023-distribution-center-fleet-and-facilities-capital-projects-ledge.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.2 Accounting Ledgers Reserves and Debt-Like Items/fy2023-distribution-center-fleet-and-facilities-capital-projects-ledge.xlsx",
+   "preview": "http://localhost:8765/view/14749"
+  }
+ ],
+ "search_text": "distribution center grocery-horizontal-merger 3.0 Financial Information/3.2 Accounting Ledgers Reserves and Debt-Like Items 2 documents (2 xlsx) in “3.0 Financial Information/3.2 Accounting Ledgers Reserves and Debt-Like Items” share the phrase “distribution center”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 2 workbooks with 372 formulas (271 agree with the number beside them, 0 differ). They differ in their subject matter: for example distribution-center-cycle-count-variance-summary-fy2023.xlsx stands out for variance, reserve, inventory, department. cover control field text value number date workbook reference cycle Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

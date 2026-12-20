@@ -1,0 +1,1585 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/4-0-tax-4-3-indirect-tax-and-r-d-credits/digital-coupon",
+ "deal": "grocery-horizontal-merger",
+ "folder": "4.0 Tax/4.3 Indirect Tax and R&D Credits",
+ "cluster_phrase": "digital coupon",
+ "cluster_slug": "digital-coupon",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 5,
+ "document_types": {
+  "xlsx": 5
+ },
+ "summary": {
+  "text": "5 documents (5 xlsx) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “digital coupon”. Companies named in many of them: Cottonwood Retail Operations, LLC, Consolidated Snacks Corporation. Sheets they share: Data_Dictionary, State_Year_Summary, Redemption_Ledger. 5 workbooks with 1,363 formulas (299 agree with the number beside them, 0 differ). They differ in their subject matter: for example consnack-digital-coupon-tax-base-extract-2021-2023.xlsx stands out for companies, snacks, ledgers, consnack.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "field",
+   "text",
+   "value",
+   "title",
+   "redemption",
+   "colorado",
+   "sales",
+   "category",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 5
+   },
+   {
+    "name": "Consolidated Snacks Corporation",
+    "documents": 3
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data_Dictionary",
+    "workbooks": 4
+   },
+   {
+    "name": "State_Year_Summary",
+    "workbooks": 2
+   },
+   {
+    "name": "Redemption_Ledger",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Promotion Type Code",
+    "workbooks": 5
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 5
+   },
+   {
+    "name": "Definition",
+    "workbooks": 5
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 5
+   },
+   {
+    "name": "State Tax Jurisdiction Code",
+    "workbooks": 3
+   },
+   {
+    "name": "State",
+    "workbooks": 3
+   },
+   {
+    "name": "SKU Family Code",
+    "workbooks": 3
+   },
+   {
+    "name": "SKU Family",
+    "workbooks": 3
+   },
+   {
+    "name": "Retailer / Ledger Owner",
+    "workbooks": 3
+   },
+   {
+    "name": "Promotion Description",
+    "workbooks": 3
+   },
+   {
+    "name": "Period End Date",
+    "workbooks": 3
+   },
+   {
+    "name": "Fiscal Period",
+    "workbooks": 3
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 5,
+  "date_range": [
+   "2021",
+   "2021"
+  ],
+  "size_chars": {
+   "smallest": 28354,
+   "largest": 201427
+  },
+  "per_document": [
+   {
+    "doc_id": 15065,
+    "file_name": "consnack-digital-coupon-tax-base-extract-2021-2023.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "companies",
+     "snacks",
+     "ledgers",
+     "consnack",
+     "vdmfr",
+     "vendor",
+     "products",
+     "corporation"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Companies, Inc."
+     ],
+     "sheets": [
+      "Workbook_Index",
+      "Program_Terms",
+      "POS_Code_Map",
+      "Tax_Rate_Table"
+     ]
+    }
+   },
+   {
+    "doc_id": 15066,
+    "file_name": "consnack-vendor-funded-digital-coupon-tax-flags-and-redemption-summary.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "snacks",
+     "vdmfr",
+     "vendor",
+     "corporation",
+     "consolidated",
+     "reserve",
+     "ledger",
+     "flags"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover_Metadata",
+      "POS_Promotion_Tax_Flags",
+      "State_Tax_Rate_Reference",
+      "Vendor_Reimbursement_Recon"
+     ]
+    }
+   },
+   {
+    "doc_id": 15112,
+    "file_name": "northwind-beverage-digital-coupon-redemption-ledger-mountain-division-.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "mfrbev",
+     "northwind",
+     "bottling",
+     "beverage",
+     "mountain",
+     "division",
+     "beverages",
+     "ended"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Northwind Beverages Bottling, Inc."
+     ],
+     "sheets": [
+      "00_Workbook_Control",
+      "01_Field_Dictionary",
+      "02_Promotion_Code_Map",
+      "03_Store_Jurisdiction_Master"
+     ]
+    }
+   },
+   {
+    "doc_id": 15128,
+    "file_name": "riverwell-dairy-digital-coupon-reimbursement-ledger-western-region-fy2.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "dairy",
+     "mfrdairy",
+     "riverwell",
+     "cooperative",
+     "food",
+     "fluid",
+     "storelocal",
+     "cultured"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover_Control",
+      "Agreement_Product_Crosswalk",
+      "Promotion_Tax_Flags",
+      "Store_Jurisdiction_Map"
+     ]
+    }
+   },
+   {
+    "doc_id": 15143,
+    "file_name": "vendor-funded-digital-coupon-promotion-tax-flags-consnack-vdmfr-2021-2.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "vdmfr",
+     "snacks",
+     "vendor",
+     "snack",
+     "consnack",
+     "candy",
+     "carb",
+     "corporation"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook_Control",
+      "Source_References",
+      "Promotion_Type_Codes",
+      "Vendor_Program_Setup"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 5,
+  "formulas": 1363,
+  "formula_status": {
+   "computed": 695,
+   "error": 368,
+   "ok": 299,
+   "text": 1
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 15490,
+    "refs": 31,
+    "link": {
+     "doc_id": 15490,
+     "preview": "http://localhost:8765/view/15490"
+    }
+   },
+   {
+    "doc_id": 15068,
+    "refs": 5,
+    "link": {
+     "doc_id": 15068,
+     "preview": "http://localhost:8765/view/15068"
+    }
+   },
+   {
+    "doc_id": 15399,
+    "refs": 4,
+    "link": {
+     "doc_id": 15399,
+     "preview": "http://localhost:8765/view/15399"
+    }
+   },
+   {
+    "doc_id": 15805,
+    "refs": 3,
+    "link": {
+     "doc_id": 15805,
+     "preview": "http://localhost:8765/view/15805"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 15065,
+    "file_name": "consnack-digital-coupon-tax-base-extract-2021-2023.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Workbook_Index",
+      "rows": 15,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=0"
+      }
+     },
+     {
+      "name": "Program_Terms",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Term ID",
+       "Source Reference",
+       "Applies To",
+       "Term Text",
+       "Numeric Value",
+       "Unit",
+       "Effective Coverage"
+      ],
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=1"
+      }
+     },
+     {
+      "name": "POS_Code_Map",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "POS Promotion Type Code",
+       "POS Promotion Type Description",
+       "Funding Source",
+       "Taxable-Base Reduction Flag",
+       "Product Class Applied",
+       "Tax Product Scope",
+       "Store Coupon Treatment",
+       "Covered States"
+      ],
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=2"
+      }
+     },
+     {
+      "name": "State_Year_Summary",
+      "rows": 10,
+      "columns": 12,
+      "headers": [
+       "State",
+       "State Code",
+       "Calendar Year",
+       "Promotion Type Code",
+       "Taxable Product Classes Included",
+       "ConSnack Taxable-Product Coupon Face Value USD",
+       "Average Combined Sales-Tax Rate",
+       "Taxable-Base Reduction Flag"
+      ],
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=3"
+      }
+     },
+     {
+      "name": "Tax_Rate_Table",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "State",
+       "State Code",
+       "Calendar Year",
+       "Average Combined Sales-Tax Rate",
+       "Applies To Promotion Type Code",
+       "Applies To Product Classes",
+       "Rate Coverage"
+      ],
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=4"
+      }
+     },
+     {
+      "name": "Product_Class_Map",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "State",
+       "State Code",
+       "POS Promotion Type Code",
+       "POS Promotion Type Description",
+       "Product Class",
+       "SKU Family",
+       "Taxable Product Flag",
+       "Taxable-Base Reduction Flag"
+      ],
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=5"
+      }
+     },
+     {
+      "name": "Tax_Category_Extract",
+      "rows": 337,
+      "columns": 25,
+      "headers": [
+       "State",
+       "Calendar Year",
+       "Fiscal Period",
+       "Period End Date",
+       "POS Promotion Type Code",
+       "POS Promotion Type Description",
+       "Product Class",
+       "SKU Family"
+      ],
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=6"
+      }
+     },
+     {
+      "name": "Tax_Category_Extract1",
+      "rows": 97,
+      "columns": 25,
+      "headers": [
+       "State",
+       "Calendar Year",
+       "Fiscal Period",
+       "Period End Date",
+       "POS Promotion Type Code",
+       "POS Promotion Type Description",
+       "Product Class",
+       "SKU Family"
+      ],
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=7"
+      }
+     },
+     {
+      "name": "Reimbursement_Calc",
+      "rows": 10,
+      "columns": 12,
+      "headers": [
+       "State",
+       "Calendar Year",
+       "POS Promotion Type Code",
+       "Coupon Face Value USD (formula currency)",
+       "Redemption Count (formula integer)",
+       "Handling Fee Rate USD",
+       "Face-Value Reimbursement USD (formula currency)",
+       "Handling Fee Due USD (formula currency)"
+      ],
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=8"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Control ID",
+       "Control Category",
+       "Control Description",
+       "Expected Amount USD",
+       "Calculated Amount USD (formula currency)",
+       "Difference USD (formula currency)",
+       "Status (formula text)"
+      ],
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=9"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 41,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Allowed Values / Format",
+       "Definition",
+       "Primary Sheets Used"
+      ],
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 695,
+     "error": 368,
+     "ok": 299,
+     "text": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Tax_Category_Extract1",
+      "sheet_index": 7,
+      "cell": "P2",
+      "formula": "=O338*N338",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=7"
+      }
+     },
+     {
+      "sheet": "Tax_Category_Extract1",
+      "sheet_index": 7,
+      "cell": "S2",
+      "formula": "=L338*R338",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=7"
+      }
+     },
+     {
+      "sheet": "Tax_Category_Extract1",
+      "sheet_index": 7,
+      "cell": "T2",
+      "formula": "=Q338+S338",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=7"
+      }
+     },
+     {
+      "sheet": "Tax_Category_Extract1",
+      "sheet_index": 7,
+      "cell": "P3",
+      "formula": "=O339*N339",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=7"
+      }
+     },
+     {
+      "sheet": "Tax_Category_Extract1",
+      "sheet_index": 7,
+      "cell": "S3",
+      "formula": "=L339*R339",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=7"
+      }
+     },
+     {
+      "sheet": "Tax_Category_Extract1",
+      "sheet_index": 7,
+      "cell": "T3",
+      "formula": "=Q339+S339",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 15065,
+       "preview": "http://localhost:8765/view/15065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15065&idx=7"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 15066,
+    "file_name": "consnack-vendor-funded-digital-coupon-tax-flags-and-redemption-summary.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover_Metadata",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 15066,
+       "preview": "http://localhost:8765/view/15066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15066&idx=0"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 31,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Definition",
+       "Allowed Values or Format",
+       "Workbook Usage"
+      ],
+      "link": {
+       "doc_id": 15066,
+       "preview": "http://localhost:8765/view/15066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15066&idx=1"
+      }
+     },
+     {
+      "name": "POS_Promotion_Tax_Flags",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Retailer / Ledger Owner",
+       "Vendor Funding Counterparty",
+       "Promotion Type Code",
+       "Promotion Type Description",
+       "Coupon Funding Type",
+       "Cottonwood Store Coupon Flag",
+       "Taxable Base Reduction Flag",
+       "Taxable Product Category"
+      ],
+      "link": {
+       "doc_id": 15066,
+       "preview": "http://localhost:8765/view/15066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15066&idx=2"
+      }
+     },
+     {
+      "name": "State_Tax_Rate_Reference",
+      "rows": 10,
+      "columns": 8,
+      "headers": [
+       "State Tax Jurisdiction Code",
+       "State Name",
+       "Calendar Year",
+       "Average Combined Sales-Tax Rate",
+       "Rate Display",
+       "Covered Promotion Type Code",
+       "Retailer / Ledger Owner",
+       "Vendor Funding Counterparty"
+      ],
+      "link": {
+       "doc_id": 15066,
+       "preview": "http://localhost:8765/view/15066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15066&idx=3"
+      }
+     },
+     {
+      "name": "Redemption_Ledger",
+      "rows": 10,
+      "columns": 16,
+      "headers": [
+       "Retailer / Ledger Owner",
+       "Vendor Funding Counterparty",
+       "State Tax Jurisdiction Code",
+       "State Name",
+       "Calendar Year",
+       "Promotion Type Code",
+       "Promotion Type Description",
+       "Coupon Funding Type"
+      ],
+      "link": {
+       "doc_id": 15066,
+       "preview": "http://localhost:8765/view/15066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15066&idx=4"
+      }
+     },
+     {
+      "name": "Vendor_Reimbursement_Recon",
+      "rows": 14,
+      "columns": 13,
+      "headers": [
+       "Retailer / Ledger Owner",
+       "Vendor Funding Counterparty",
+       "State Tax Jurisdiction Code",
+       "State Name",
+       "Calendar Year",
+       "Promotion Type Code",
+       "Coupon Funding Type",
+       "Redemption Count"
+      ],
+      "link": {
+       "doc_id": 15066,
+       "preview": "http://localhost:8765/view/15066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15066&idx=5"
+      }
+     },
+     {
+      "name": "State_Year_Summary",
+      "rows": 14,
+      "columns": 13,
+      "headers": [
+       "Reserve Workpaper Feed Flag",
+       "Retailer / Ledger Owner",
+       "Vendor Funding Counterparty",
+       "State Tax Jurisdiction Code",
+       "State Name",
+       "Calendar Year",
+       "Promotion Type Code",
+       "Taxable Base Reduction Flag"
+      ],
+      "link": {
+       "doc_id": 15066,
+       "preview": "http://localhost:8765/view/15066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15066&idx=6"
+      }
+     },
+     {
+      "name": "Reserve_Workpaper_Export",
+      "rows": 10,
+      "columns": 13,
+      "headers": [
+       "Workpaper Feed Name",
+       "Retailer / Ledger Owner",
+       "Vendor Funding Counterparty",
+       "State Tax Jurisdiction Code",
+       "Calendar Year",
+       "Promotion Type Code",
+       "Coupon Funding Type",
+       "Taxable Base Reduction Flag"
+      ],
+      "link": {
+       "doc_id": 15066,
+       "preview": "http://localhost:8765/view/15066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15066&idx=7"
+      }
+     },
+     {
+      "name": "Agreement_Field_Crosswalk",
+      "rows": 8,
+      "columns": 4,
+      "headers": [
+       "Workbook Field or Topic",
+       "Agreement Reference",
+       "Workbook Treatment",
+       "Related Sheet"
+      ],
+      "link": {
+       "doc_id": 15066,
+       "preview": "http://localhost:8765/view/15066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15066&idx=8"
+      }
+     },
+     {
+      "name": "Tie_Out_Checks",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Formula or Method",
+       "Expected Result",
+       "Related Sheet"
+      ],
+      "link": {
+       "doc_id": 15066,
+       "preview": "http://localhost:8765/view/15066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15066&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15112,
+    "file_name": "northwind-beverage-digital-coupon-redemption-ledger-mountain-division-.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00_Workbook_Control",
+      "rows": 21,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Data Type",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 15112,
+       "preview": "http://localhost:8765/view/15112",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15112&idx=0"
+      }
+     },
+     {
+      "name": "01_Field_Dictionary",
+      "rows": 38,
+      "columns": 7,
+      "headers": [
+       "Sheet Name",
+       "Field Name",
+       "Data Type",
+       "Required Flag",
+       "Allowed Values / Format",
+       "Definition",
+       "Source / Derivation"
+      ],
+      "link": {
+       "doc_id": 15112,
+       "preview": "http://localhost:8765/view/15112",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15112&idx=1"
+      }
+     },
+     {
+      "name": "02_Promotion_Code_Map",
+      "rows": 21,
+      "columns": 11,
+      "headers": [
+       "Promotion Type Code",
+       "Promotion Type Description",
+       "Promotion Code",
+       "Promotion Description",
+       "Funding Counterparty",
+       "Retailer / Ledger Owner",
+       "Agreement Reference",
+       "Covered Product Category"
+      ],
+      "link": {
+       "doc_id": 15112,
+       "preview": "http://localhost:8765/view/15112",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15112&idx=2"
+      }
+     },
+     {
+      "name": "03_Store_Jurisdiction_Master",
+      "rows": 13,
+      "columns": 13,
+      "headers": [
+       "Store Number",
+       "Store State",
+       "Store Market",
+       "Mountain Division Flag",
+       "Retailer / Ledger Owner",
+       "Tax Jurisdiction Code",
+       "State Tax Jurisdiction Code",
+       "Local Tax Jurisdiction Code"
+      ],
+      "link": {
+       "doc_id": 15112,
+       "preview": "http://localhost:8765/view/15112",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15112&idx=3"
+      }
+     },
+     {
+      "name": "04_SKU_Family_Master",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "SKU Family Code",
+       "SKU Family",
+       "Covered Product Category",
+       "DSD Covered Product Flag",
+       "Agreement Reference",
+       "Included in MFRBEV"
+      ],
+      "link": {
+       "doc_id": 15112,
+       "preview": "http://localhost:8765/view/15112",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15112&idx=4"
+      }
+     },
+     {
+      "name": "05_Redemption_Ledger",
+      "rows": 13,
+      "columns": 31,
+      "headers": [
+       "Ledger Row ID",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Fiscal Week",
+       "Business Date",
+       "Retailer / Ledger Owner",
+       "Beverage Supplier / Coupon Funding Counterparty",
+       "Store Number"
+      ],
+      "link": {
+       "doc_id": 15112,
+       "preview": "http://localhost:8765/view/15112",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15112&idx=5"
+      }
+     },
+     {
+      "name": "06_State_FY_Summary",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Fiscal Year",
+       "Period Covered",
+       "State",
+       "Retailer / Ledger Owner",
+       "Funding Counterparty",
+       "Promotion Type Code",
+       "Redemption Count",
+       "Coupon Face Value"
+      ],
+      "link": {
+       "doc_id": 15112,
+       "preview": "http://localhost:8765/view/15112",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15112&idx=6"
+      }
+     },
+     {
+      "name": "07_Monthly_State_SKU_Summary",
+      "rows": 14,
+      "columns": 14,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Period",
+       "Period Start Date",
+       "Period End Date",
+       "State",
+       "SKU Family Code",
+       "SKU Family",
+       "Promotion Type Code"
+      ],
+      "link": {
+       "doc_id": 15112,
+       "preview": "http://localhost:8765/view/15112",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15112&idx=7"
+      }
+     },
+     {
+      "name": "08_Reimbursement_Register",
+      "rows": 38,
+      "columns": 13,
+      "headers": [
+       "Settlement Batch ID",
+       "Batch Period Start Date",
+       "Batch Period End Date",
+       "Funding Counterparty",
+       "Retailer / Ledger Owner",
+       "Promotion Type Code",
+       "State",
+       "Coupon Face Value"
+      ],
+      "link": {
+       "doc_id": 15112,
+       "preview": "http://localhost:8765/view/15112",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15112&idx=8"
+      }
+     },
+     {
+      "name": "09_Tax_Flag_Matrix",
+      "rows": 13,
+      "columns": 16,
+      "headers": [
+       "Taxability Group",
+       "State",
+       "Tax Jurisdiction Code",
+       "State Tax Jurisdiction Code",
+       "Local Tax Jurisdiction Code",
+       "Tax Jurisdiction Name",
+       "SKU Family Code",
+       "SKU Family"
+      ],
+      "link": {
+       "doc_id": 15112,
+       "preview": "http://localhost:8765/view/15112",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15112&idx=9"
+      }
+     },
+     {
+      "name": "10_Fiscal_Calendar",
+      "rows": 53,
+      "columns": 8,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Period",
+       "Fiscal Week",
+       "Week Start Date",
+       "Week End Date",
+       "Period Start Date",
+       "Period End Date",
+       "Period Covered Label"
+      ],
+      "link": {
+       "doc_id": 15112,
+       "preview": "http://localhost:8765/view/15112",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15112&idx=10"
+      }
+     },
+     {
+      "name": "11_Tie_Outs",
+      "rows": 21,
+      "columns": 7,
+      "headers": [
+       "Tie-Out Item",
+       "State",
+       "Promotion Type Code",
+       "Ledger Amount",
+       "Stated Amount",
+       "Difference",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 15112,
+       "preview": "http://localhost:8765/view/15112",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15112&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15128,
+    "file_name": "riverwell-dairy-digital-coupon-reimbursement-ledger-western-region-fy2.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 22,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Workbook Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 15128,
+       "preview": "http://localhost:8765/view/15128",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15128&idx=0"
+      }
+     },
+     {
+      "name": "Agreement_Product_Crosswalk",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Agreement / Source",
+       "Reference",
+       "Field",
+       "Workbook Value",
+       "Applies To Sheet"
+      ],
+      "link": {
+       "doc_id": 15128,
+       "preview": "http://localhost:8765/view/15128",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15128&idx=1"
+      }
+     },
+     {
+      "name": "Promotion_Tax_Flags",
+      "rows": 21,
+      "columns": 14,
+      "headers": [
+       "Promotion Type Code",
+       "Promotion Description",
+       "Retailer / Ledger Owner",
+       "Coupon Funding Counterparty",
+       "Eligible SKU Family Code",
+       "Eligible SKU Family",
+       "Taxability Group",
+       "State"
+      ],
+      "link": {
+       "doc_id": 15128,
+       "preview": "http://localhost:8765/view/15128",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15128&idx=2"
+      }
+     },
+     {
+      "name": "Store_Jurisdiction_Map",
+      "rows": 26,
+      "columns": 10,
+      "headers": [
+       "Store Number",
+       "State",
+       "State Tax Jurisdiction Code",
+       "Local Tax Jurisdiction Code",
+       "Tax Jurisdiction Name",
+       "Taxability Group Default",
+       "Average Combined Sales-Tax Rate (%)",
+       "POS Tax Engine Store Key"
+      ],
+      "link": {
+       "doc_id": 15128,
+       "preview": "http://localhost:8765/view/15128",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15128&idx=3"
+      }
+     },
+     {
+      "name": "Tax_Jurisdiction_Rates",
+      "rows": 26,
+      "columns": 11,
+      "headers": [
+       "Lookup Key",
+       "State",
+       "State Tax Jurisdiction Code",
+       "Local Tax Jurisdiction Code",
+       "Tax Jurisdiction Name",
+       "Taxability Group",
+       "SKU Family",
+       "Promotion Type Code"
+      ],
+      "link": {
+       "doc_id": 15128,
+       "preview": "http://localhost:8765/view/15128",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15128&idx=4"
+      }
+     },
+     {
+      "name": "SKU_Family_Crosswalk",
+      "rows": 23,
+      "columns": 10,
+      "headers": [
+       "SKU Family Code",
+       "SKU Family",
+       "Covered Product Category",
+       "Agreement Product Reference",
+       "Coupon Eligibility Flag",
+       "Taxability Group",
+       "Cottonwood Mark / Program",
+       "Promotion Type Code"
+      ],
+      "link": {
+       "doc_id": 15128,
+       "preview": "http://localhost:8765/view/15128",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15128&idx=5"
+      }
+     },
+     {
+      "name": "Redemption_Ledger",
+      "rows": 66,
+      "columns": 25,
+      "headers": [
+       "Redemption Ledger Key",
+       "Business Date",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Fiscal Week",
+       "Store Number",
+       "State",
+       "State Tax Jurisdiction Code"
+      ],
+      "link": {
+       "doc_id": 15128,
+       "preview": "http://localhost:8765/view/15128",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15128&idx=6"
+      }
+     },
+     {
+      "name": "Reimbursement_Register",
+      "rows": 71,
+      "columns": 15,
+      "headers": [
+       "Reimbursement Batch ID",
+       "Fiscal Year",
+       "Fiscal Period",
+       "State",
+       "State Tax Jurisdiction Code",
+       "Promotion Type Code",
+       "Coupon Funding Counterparty",
+       "Coupon Face Value Amount"
+      ],
+      "link": {
+       "doc_id": 15128,
+       "preview": "http://localhost:8765/view/15128",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15128&idx=7"
+      }
+     },
+     {
+      "name": "State_Summary_FY2023",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "State Name",
+       "State",
+       "State Tax Jurisdiction Code",
+       "Promotion Type Code",
+       "Coupon Funding Counterparty",
+       "SKU Family Scope",
+       "FY2023 Coupon Face Value Amount",
+       "FY2023 Reimbursed Amount"
+      ],
+      "link": {
+       "doc_id": 15128,
+       "preview": "http://localhost:8765/view/15128",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15128&idx=8"
+      }
+     },
+     {
+      "name": "Fiscal_Period_Summary",
+      "rows": 66,
+      "columns": 13,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Period",
+       "Period Start Date",
+       "Period End Date",
+       "State",
+       "State Tax Jurisdiction Code",
+       "Promotion Type Code",
+       "Coupon Funding Counterparty"
+      ],
+      "link": {
+       "doc_id": 15128,
+       "preview": "http://localhost:8765/view/15128",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15128&idx=9"
+      }
+     },
+     {
+      "name": "GL_Reconciliation",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "State",
+       "Promotion Type Code",
+       "Retailer / Ledger Owner",
+       "Coupon Funding Counterparty",
+       "State Summary Face Value",
+       "Redemption Ledger Face Value",
+       "Reimbursement Register Amount",
+       "Cash / Credit Memo Applied"
+      ],
+      "link": {
+       "doc_id": 15128,
+       "preview": "http://localhost:8765/view/15128",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15128&idx=10"
+      }
+     },
+     {
+      "name": "Void_Adjustments",
+      "rows": 20,
+      "columns": 17,
+      "headers": [
+       "Adjustment ID",
+       "Original Redemption Ledger Key",
+       "Adjustment Date",
+       "Fiscal Year",
+       "Store Number",
+       "State",
+       "State Tax Jurisdiction Code",
+       "Local Tax Jurisdiction Code"
+      ],
+      "link": {
+       "doc_id": 15128,
+       "preview": "http://localhost:8765/view/15128",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15128&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15143,
+    "file_name": "vendor-funded-digital-coupon-promotion-tax-flags-consnack-vdmfr-2021-2.xlsx",
+    "sheet_count": 15,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 19,
+      "columns": 5,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Data Type",
+       "Applies To",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 15143,
+       "preview": "http://localhost:8765/view/15143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15143&idx=0"
+      }
+     },
+     {
+      "name": "Source_References",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Source Name",
+       "Effective Date",
+       "Source Type",
+       "Referenced Section or Field",
+       "Referenced Configuration Area",
+       "Workbook Field Supported"
+      ],
+      "link": {
+       "doc_id": 15143,
+       "preview": "http://localhost:8765/view/15143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15143&idx=1"
+      }
+     },
+     {
+      "name": "Promotion_Type_Codes",
+      "rows": 8,
+      "columns": 16,
+      "headers": [
+       "Promotion Type Code",
+       "Promotion Description",
+       "Promotion Funding Classification",
+       "Funding Source",
+       "Coupon Medium",
+       "Vendor Program Counterparty",
+       "Coupon Sponsor",
+       "Taxable-Base Reduction Flag (Y/N)"
+      ],
+      "link": {
+       "doc_id": 15143,
+       "preview": "http://localhost:8765/view/15143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15143&idx=2"
+      }
+     },
+     {
+      "name": "Vendor_Program_Setup",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "Program ID",
+       "Program Name",
+       "Retailer / Configuration Owner",
+       "Vendor Program Counterparty",
+       "Coupon Sponsor",
+       "Promotion Type Code",
+       "Promotion Description",
+       "Funding Source"
+      ],
+      "link": {
+       "doc_id": 15143,
+       "preview": "http://localhost:8765/view/15143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15143&idx=3"
+      }
+     },
+     {
+      "name": "VDMFR_Product_Class_Coverage",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Promotion Type Code",
+       "Promotion Description",
+       "Product Class Code",
+       "Product Class Description",
+       "Application Statement",
+       "VDMFR Applies Flag (Y/N)",
+       "Taxable-Base Reduction Flag (Y/N)",
+       "Default Tax Group Code"
+      ],
+      "link": {
+       "doc_id": 15143,
+       "preview": "http://localhost:8765/view/15143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15143&idx=4"
+      }
+     },
+     {
+      "name": "SKU_Family_Tax_Group_Map",
+      "rows": 29,
+      "columns": 12,
+      "headers": [
+       "SKU Family Code",
+       "SKU Family Description",
+       "Product Class Code",
+       "Product Class Description",
+       "Default Tax Group Code",
+       "Vendor Program Counterparty",
+       "Promotion Type Code",
+       "VDMFR Applies Flag (Y/N)"
+      ],
+      "link": {
+       "doc_id": 15143,
+       "preview": "http://localhost:8765/view/15143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15143&idx=5"
+      }
+     },
+     {
+      "name": "SKU_Item_Master",
+      "rows": 49,
+      "columns": 18,
+      "headers": [
+       "SKU ID",
+       "UPC",
+       "Item Description",
+       "SKU Family Code",
+       "Product Class Code",
+       "Product Class Description",
+       "Tax Group Code",
+       "Vendor Program Counterparty"
+      ],
+      "link": {
+       "doc_id": 15143,
+       "preview": "http://localhost:8765/view/15143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15143&idx=6"
+      }
+     },
+     {
+      "name": "Jurisdiction_Tax_Flags",
+      "rows": 49,
+      "columns": 13,
+      "headers": [
+       "Jurisdiction Code",
+       "Jurisdiction Name",
+       "Product Class Code",
+       "Product Class Description",
+       "Tax Group Code",
+       "Promotion Type Code",
+       "Promotion Description",
+       "Vendor Program Counterparty"
+      ],
+      "link": {
+       "doc_id": 15143,
+       "preview": "http://localhost:8765/view/15143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15143&idx=7"
+      }
+     },
+     {
+      "name": "POS_Register_Coverage",
+      "rows": 21,
+      "columns": 13,
+      "headers": [
+       "Register Profile ID",
+       "Store or Channel Group",
+       "Retailer / Configuration Owner",
+       "Product Class Code",
+       "Product Class Description",
+       "Promotion Type Code",
+       "Promotion Description",
+       "Vendor Program Counterparty"
+      ],
+      "link": {
+       "doc_id": 15143,
+       "preview": "http://localhost:8765/view/15143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15143&idx=8"
+      }
+     },
+     {
+      "name": "Coupon_Offer_Register",
+      "rows": 49,
+      "columns": 16,
+      "headers": [
+       "Offer ID",
+       "Offer Description",
+       "Program ID",
+       "Retailer / Configuration Owner",
+       "Vendor Program Counterparty",
+       "Promotion Type Code",
+       "Promotion Description",
+       "Funding Source"
+      ],
+      "link": {
+       "doc_id": 15143,
+       "preview": "http://localhost:8765/view/15143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15143&idx=9"
+      }
+     },
+     {
+      "name": "Tax_Calculation_Logic",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Formula Reference",
+       "Formula Name",
+       "Applicable Promotion Type Code",
+       "Applicable Product Classes",
+       "Input Fields",
+       "Formula Description",
+       "Formula Output",
+       "Taxable-Base Reduction Flag (Y/N)"
+      ],
+      "link": {
+       "doc_id": 15143,
+       "preview": "http://localhost:8765/view/15143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15143&idx=10"
+      }
+     },
+     {
+      "name": "Field_Crosswalk",
+      "rows": 46,
+      "columns": 8,
+      "headers": [
+       "Workbook Field",
+       "Source System Area",
+       "Source Field Name",
+       "Workbook Sheet",
+       "Data Type",
+       "Allowed Values or Format",
+       "Example Value",
+       "Primary Lookup Key"
+      ],
+      "link": {
+       "doc_id": 15143,
+       "preview": "http://localhost:8765/view/15143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15143&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15065,
+   "file_name": "consnack-digital-coupon-tax-base-extract-2021-2023.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/consnack-digital-coupon-tax-base-extract-2021-2023.xlsx",
+   "preview": "http://localhost:8765/view/15065"
+  },
+  {
+   "doc_id": 15066,
+   "file_name": "consnack-vendor-funded-digital-coupon-tax-flags-and-redemption-summary.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/consnack-vendor-funded-digital-coupon-tax-flags-and-redemption-summary.xlsx",
+   "preview": "http://localhost:8765/view/15066"
+  },
+  {
+   "doc_id": 15112,
+   "file_name": "northwind-beverage-digital-coupon-redemption-ledger-mountain-division-.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/northwind-beverage-digital-coupon-redemption-ledger-mountain-division-.xlsx",
+   "preview": "http://localhost:8765/view/15112"
+  },
+  {
+   "doc_id": 15128,
+   "file_name": "riverwell-dairy-digital-coupon-reimbursement-ledger-western-region-fy2.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/riverwell-dairy-digital-coupon-reimbursement-ledger-western-region-fy2.xlsx",
+   "preview": "http://localhost:8765/view/15128"
+  },
+  {
+   "doc_id": 15143,
+   "file_name": "vendor-funded-digital-coupon-promotion-tax-flags-consnack-vdmfr-2021-2.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/vendor-funded-digital-coupon-promotion-tax-flags-consnack-vdmfr-2021-2.xlsx",
+   "preview": "http://localhost:8765/view/15143"
+  }
+ ],
+ "search_text": "digital coupon grocery-horizontal-merger 4.0 Tax/4.3 Indirect Tax and R&D Credits 5 documents (5 xlsx) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “digital coupon”. Companies named in many of them: Cottonwood Retail Operations, LLC, Consolidated Snacks Corporation. Sheets they share: Data_Dictionary, State_Year_Summary, Redemption_Ledger. 5 workbooks with 1,363 formulas (299 agree with the number beside them, 0 differ). They differ in their subject matter: for example consnack-digital-coupon-tax-base-extract-2021-2023.xlsx stands out for companies, snacks, ledgers, consnack. workbook field text value title redemption colorado sales category effective Cottonwood Retail Operations, LLC Consolidated Snacks Corporation"
+}

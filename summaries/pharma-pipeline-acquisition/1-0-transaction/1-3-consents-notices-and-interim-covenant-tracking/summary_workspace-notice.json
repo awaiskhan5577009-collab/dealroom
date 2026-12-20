@@ -1,0 +1,199 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/1-0-transaction-1-3-consents-notices-and-interim-covenant-tracking/workspace-notice",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking",
+ "cluster_phrase": "workspace notice",
+ "cluster_slug": "workspace-notice",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “workspace notice”. They run from 2023-05-08 to 2023-05-09. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Ridgeline Sub Inc., Corvantis Pharmaceuticals, Inc. Wording they share: “Corvantis Ridgeline Sub Inc. will merge with and into Kestrel Biotherapeutics, Inc., and Kestrel Biotherapeutics, Inc. will survive the merger as a wholly owned subsidiary of Corvantis Pharmaceuticals” They contain 2 dollar amounts, from $228 to $228, and 0 percentages. They differ in their subject matter: for example 2023-05-08-cuatrecasas-executive-suites-madrid-workspace-not stands out for license, madrid, spain, cuatrecasas.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "transaction",
+   "consent",
+   "request",
+   "proposed",
+   "corvantis",
+   "message",
+   "kestrelbio",
+   "dear",
+   "kestrel"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Corvantis Ridgeline Sub Inc. will merge with and into Kestrel Biotherapeutics, Inc., and Kestrel Biotherapeutics, Inc. will survive the merger as a wholly owned subsidiary of Corvantis Pharmaceuticals, Inc.",
+    "documents": 2,
+    "link": {
+     "doc_id": 23055,
+     "preview": "http://localhost:8765/view/23055?q=%22Corvantis+Ridgeline+Sub+Inc.+will+merge+with+and%22",
+     "line": 8
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Corvantis Ridgeline Sub Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Corvantis Pharmaceuticals, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "$228.00",
+    "kind": "money",
+    "documents": 2,
+    "context": "By way of background, on March 12, 2023, Corvantis Pharmaceuticals, Inc., Corvantis Ridgeline Sub Inc. and Kestrel Biotherapeutics, Inc. entered into the Agreem",
+    "link": {
+     "doc_id": 23055,
+     "preview": "http://localhost:8765/view/23055?q=%22228.00%22",
+     "line": 8
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-05-08",
+   "2023-05-09"
+  ],
+  "size_chars": {
+   "smallest": 5526,
+   "largest": 5669
+  },
+  "per_document": [
+   {
+    "doc_id": 23055,
+    "file_name": "2023-05-08-cuatrecasas-executive-suites-madrid-workspace-notice.eml",
+    "date": "2023-05-08",
+    "distinct_terms": [
+     "license",
+     "madrid",
+     "spain",
+     "cuatrecasas",
+     "suites",
+     "executive",
+     "paseo",
+     "licensee"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23056,
+    "file_name": "2023-05-09-spaces-zuidas-amsterdam-workspace-notice.eml",
+    "date": "2023-05-09",
+    "distinct_terms": [
+     "zuidas",
+     "spaces",
+     "netherlands",
+     "membership",
+     "amsterdam",
+     "transfer",
+     "month",
+     "client"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Spaces Zuidas has received notice of the proposed Corvantis transaction.",
+      "1. Spaces Zuidas Consent and Acknowledgment - Corvantis Transaction.pdf",
+      "2. Corvantis-Kestrel Transaction Notice Summary.pdf"
+     ],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics Netherlands B.V.",
+      "Spaces Zuidas B.V."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 2
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "By way of background, on March 12, 2023, Corvantis Pharmaceuticals, Inc., Corvantis Ridgeline Sub Inc. and Kestrel Biotherapeutics, Inc. entered into the Agreement and Plan of Merger, Contract No. CVTS-KESB-MA-2023-001. ",
+    "link": {
+     "doc_id": 23055,
+     "preview": "http://localhost:8765/view/23055?q=%22228.00%22",
+     "line": 8
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "By way of transaction background, on March 12, 2023, Corvantis Pharmaceuticals, Inc., Corvantis Ridgeline Sub Inc., and Kestrel Biotherapeutics, Inc. entered into an Agreement and Plan of Merger. Under that agreement, Co",
+    "link": {
+     "doc_id": 23056,
+     "preview": "http://localhost:8765/view/23056?q=%22228.00%22",
+     "line": 8
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$228",
+   "$228"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 23055,
+   "file_name": "2023-05-08-cuatrecasas-executive-suites-madrid-workspace-notice.eml",
+   "type": "eml",
+   "date": "2023-05-08",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-05-08-cuatrecasas-executive-suites-madrid-workspace-notice.eml",
+   "preview": "http://localhost:8765/view/23055"
+  },
+  {
+   "doc_id": 23056,
+   "file_name": "2023-05-09-spaces-zuidas-amsterdam-workspace-notice.eml",
+   "type": "eml",
+   "date": "2023-05-09",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-05-09-spaces-zuidas-amsterdam-workspace-notice.eml",
+   "preview": "http://localhost:8765/view/23056"
+  }
+ ],
+ "search_text": "workspace notice pharma-pipeline-acquisition 1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking 2 documents (2 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “workspace notice”. They run from 2023-05-08 to 2023-05-09. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Ridgeline Sub Inc., Corvantis Pharmaceuticals, Inc. Wording they share: “Corvantis Ridgeline Sub Inc. will merge with and into Kestrel Biotherapeutics, Inc., and Kestrel Biotherapeutics, Inc. will survive the merger as a wholly owned subsidiary of Corvantis Pharmaceuticals” They contain 2 dollar amounts, from $228 to $228, and 0 percentages. They differ in their subject matter: for example 2023-05-08-cuatrecasas-executive-suites-madrid-workspace-not stands out for license, madrid, spain, cuatrecasas. subject transaction consent request proposed corvantis message kestrelbio dear kestrel Kestrel Biotherapeutics, Inc. Corvantis Ridgeline Sub Inc. Corvantis Pharmaceuticals, Inc."
+}

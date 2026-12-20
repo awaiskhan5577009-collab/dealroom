@@ -1,0 +1,505 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/14-0-privacy-cybersecurity-and-data-protection-14-3-privacy-incidents-and-cybers/mailbox",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records",
+ "cluster_phrase": "mailbox",
+ "cluster_slug": "mailbox",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "eml": 2,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "3 documents (2 eml, 1 xlsx) in “14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records” share the phrase “mailbox”. They run from 2022 to 2024-05-17. 1 workbooks with 14 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2024-05-09-ap-mailbox-attachment-triage.eml stands out for attachment, triage, banking, suspicious.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "security",
+   "message",
+   "date",
+   "vendor",
+   "review",
+   "account",
+   "incident",
+   "record",
+   "internal"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2022",
+   "2024-05-17"
+  ],
+  "size_chars": {
+   "smallest": 1195,
+   "largest": 45875
+  },
+  "per_document": [
+   {
+    "doc_id": 20395,
+    "file_name": "2024-05-09-ap-mailbox-attachment-triage.eml",
+    "date": "2024-05-09",
+    "distinct_terms": [
+     "attachment",
+     "triage",
+     "banking",
+     "suspicious",
+     "visible",
+     "invoice",
+     "please",
+     "data"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 20396,
+    "file_name": "2024-05-17-finance-mailbox-forwarding-rule-review.eml",
+    "date": "2024-05-17",
+    "distinct_terms": [
+     "finance",
+     "rule",
+     "forwarding",
+     "unauthorized"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 20424,
+    "file_name": "pr-2022-018-hr-shared-mailbox-phishing-review.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "number",
+     "employee",
+     "text",
+     "reviewed",
+     "case",
+     "contact",
+     "threads",
+     "remediation"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Petroleum Corporation",
+      "HarborGate Managed Security LLC"
+     ],
+     "sheets": [
+      "00_ReadMe_Control",
+      "01_Ticket_Register",
+      "02_Incident_Detail",
+      "03_Timeline"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 14,
+  "formula_status": {
+   "computed": 11,
+   "error": 2,
+   "unsupported": 1
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 20424,
+    "file_name": "pr-2022-018-hr-shared-mailbox-phishing-review.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "00_ReadMe_Control",
+      "rows": 27,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Source Sheet",
+       "Record Type"
+      ],
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=0"
+      }
+     },
+     {
+      "name": "01_Ticket_Register",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Ticket ID",
+       "Ticket Title",
+       "Opened Date",
+       "Opened Display Date",
+       "Incident Date",
+       "Incident Display Date",
+       "Effective Date",
+       "Incident Owner"
+      ],
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=1"
+      }
+     },
+     {
+      "name": "02_Incident_Detail",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "Ticket ID",
+       "Incident Description (long text)",
+       "Security Event",
+       "Affected Population",
+       "Affected Population Count",
+       "Data Elements (long text)",
+       "Reviewed Population Exclusions (long text)",
+       "Containment (long text)"
+      ],
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=2"
+      }
+     },
+     {
+      "name": "03_Timeline",
+      "rows": 17,
+      "columns": 10,
+      "headers": [
+       "Timeline ID",
+       "Ticket ID",
+       "Event Date",
+       "Event Time UTC (time)",
+       "Event Type",
+       "Event Description (long text)",
+       "Party",
+       "Related Sheet"
+      ],
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=3"
+      }
+     },
+     {
+      "name": "04_Mailbox_Events",
+      "rows": 23,
+      "columns": 16,
+      "headers": [
+       "Mailbox Event ID",
+       "Ticket ID",
+       "Event Timestamp UTC",
+       "Event Date",
+       "Mailbox Identifier",
+       "Security Event",
+       "Event Action",
+       "Source Network Type"
+      ],
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=4"
+      }
+     },
+     {
+      "name": "05_Content_Review",
+      "rows": 11,
+      "columns": 12,
+      "headers": [
+       "Review Batch ID",
+       "Ticket ID",
+       "Mailbox Thread Group",
+       "Thread Date Range Start",
+       "Thread Date Range End",
+       "Reviewed Threads Count",
+       "Employee-Contact Records Identified",
+       "Data Elements Present (long text)"
+      ],
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=5"
+      }
+     },
+     {
+      "name": "06_Affected_Population",
+      "rows": 44,
+      "columns": 12,
+      "headers": [
+       "Population Record ID",
+       "Ticket ID",
+       "Source Review Batch ID",
+       "Employee Name Present",
+       "Work Email Present",
+       "Work State Present",
+       "Benefit-Plan Inquiry Category Present",
+       "HR Case Number Present"
+      ],
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=6"
+      }
+     },
+     {
+      "name": "07_Data_Elements",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Data Element ID",
+       "Ticket ID",
+       "Data Element",
+       "Element Status",
+       "Element Group",
+       "Reviewed Message Population Result (long text)",
+       "Population Count Where Present",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=7"
+      }
+     },
+     {
+      "name": "08_Containment_Remediation",
+      "rows": 8,
+      "columns": 11,
+      "headers": [
+       "Action ID",
+       "Ticket ID",
+       "Action Category",
+       "Action Description (long text)",
+       "Action Owner",
+       "Start Date",
+       "Completion Date",
+       "Completion Time UTC (time)"
+      ],
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=8"
+      }
+     },
+     {
+      "name": "09_Vendor_Assistance",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Vendor Assistance ID",
+       "Ticket ID",
+       "Vendor",
+       "Assistance Category",
+       "Assistance Description (long text)",
+       "Start Date",
+       "Completion Date",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=9"
+      }
+     },
+     {
+      "name": "10_Privacy_Impact",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Assessment ID",
+       "Ticket ID",
+       "Assessment Step",
+       "Assessment Field",
+       "Assessment Value (long text)",
+       "Completion Date",
+       "Responsible Party",
+       "Linked Evidence"
+      ],
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=10"
+      }
+     },
+     {
+      "name": "11_Disposition_Closure",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "Disposition ID",
+       "Ticket ID",
+       "Closure Criterion",
+       "Criterion Description (long text)",
+       "Evidence Reference",
+       "Completion Date",
+       "Status",
+       "Disposition Text (long text)"
+      ],
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 11,
+     "error": 2,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "12_Calculations",
+      "sheet_index": 12,
+      "cell": "D2",
+      "formula": "=COUNTIF('06_Affected_Population'!K:K,TRUE)",
+      "status": "computed",
+      "result": "43",
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=12"
+      }
+     },
+     {
+      "sheet": "12_Calculations",
+      "sheet_index": 12,
+      "cell": "D3",
+      "formula": "=SUM('05_Content_Review'!G2:G10)",
+      "status": "computed",
+      "result": "43",
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=12"
+      }
+     },
+     {
+      "sheet": "12_Calculations",
+      "sheet_index": 12,
+      "cell": "D4",
+      "formula": "=SUM('05_Content_Review'!F2:F10)",
+      "status": "computed",
+      "result": "68",
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=12"
+      }
+     },
+     {
+      "sheet": "12_Calculations",
+      "sheet_index": 12,
+      "cell": "D5",
+      "formula": "=COUNTIF('07_Data_Elements'!D:D,\"Found\")",
+      "status": "computed",
+      "result": "5",
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=12"
+      }
+     },
+     {
+      "sheet": "12_Calculations",
+      "sheet_index": 12,
+      "cell": "D6",
+      "formula": "=COUNTIF('07_Data_Elements'!D:D,\"Not found\")",
+      "status": "computed",
+      "result": "5",
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=12"
+      }
+     },
+     {
+      "sheet": "12_Calculations",
+      "sheet_index": 12,
+      "cell": "D7",
+      "formula": "=OR('05_Content_Review'!I2:I10)",
+      "status": "computed",
+      "result": "TRUE",
+      "link": {
+       "doc_id": 20424,
+       "preview": "http://localhost:8765/view/20424",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20424&idx=12"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 20395,
+   "file_name": "2024-05-09-ap-mailbox-attachment-triage.eml",
+   "type": "eml",
+   "date": "2024-05-09",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records/2024-05-09-ap-mailbox-attachment-triage.eml",
+   "preview": "http://localhost:8765/view/20395"
+  },
+  {
+   "doc_id": 20396,
+   "file_name": "2024-05-17-finance-mailbox-forwarding-rule-review.eml",
+   "type": "eml",
+   "date": "2024-05-17",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records/2024-05-17-finance-mailbox-forwarding-rule-review.eml",
+   "preview": "http://localhost:8765/view/20396"
+  },
+  {
+   "doc_id": 20424,
+   "file_name": "pr-2022-018-hr-shared-mailbox-phishing-review.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records/pr-2022-018-hr-shared-mailbox-phishing-review.xlsx",
+   "preview": "http://localhost:8765/view/20424"
+  }
+ ],
+ "search_text": "mailbox oil-gas-horizontal-merger 14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records 3 documents (2 eml, 1 xlsx) in “14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records” share the phrase “mailbox”. They run from 2022 to 2024-05-17. 1 workbooks with 14 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2024-05-09-ap-mailbox-attachment-triage.eml stands out for attachment, triage, banking, suspicious. subject security message date vendor review account incident record internal"
+}

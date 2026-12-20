@@ -1,0 +1,696 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/4-0-tax-4-1-tax-returns-provisions-and-filing-footprint/correspondence",
+ "deal": "grocery-horizontal-merger",
+ "folder": "4.0 Tax/4.1 Tax Returns Provisions and Filing Footprint",
+ "cluster_phrase": "correspondence",
+ "cluster_slug": "correspondence",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “4.0 Tax/4.1 Tax Returns Provisions and Filing Footprint” share the phrase “correspondence”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. Common headings: Exhibit B; Exhibit A; Cottonwood Companies, Inc. 1725 Speer Reservoir Drive Denver. Wording they share: “Cottonwood Companies, Inc. 1725 Speer Reservoir Drive Denver, CO 80211” They contain 393 dollar amounts, from $0 to $70.6B, and 7 percentages. 46 tables in 2 documents. They differ in their subject matter: for example massachusetts-dor-corporate-excise-nexus-correspondence-spec stands out for massachusetts, specialty, corporate, inquiry.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "excise",
+   "state",
+   "audit",
+   "file",
+   "confidential",
+   "document",
+   "control",
+   "table",
+   "field",
+   "information"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [
+   {
+    "heading": "Exhibit B",
+    "documents": 2,
+    "link": {
+     "doc_id": 14976,
+     "preview": "http://localhost:8765/view/14976?q=%22Exhibit+B%22",
+     "line": 353
+    }
+   },
+   {
+    "heading": "Exhibit A",
+    "documents": 2,
+    "link": {
+     "doc_id": 14976,
+     "preview": "http://localhost:8765/view/14976?q=%22Exhibit+A%22",
+     "line": 345
+    }
+   },
+   {
+    "heading": "Cottonwood Companies, Inc. 1725 Speer Reservoir Drive Denver, CO 80211",
+    "documents": 2,
+    "link": {
+     "doc_id": 14976,
+     "preview": "http://localhost:8765/view/14976?q=%22Cottonwood+Companies+Inc.+1725+Speer+Reservoir+Drive+Denver+%22",
+     "line": 140
+    }
+   }
+  ],
+  "sentences": [
+   {
+    "text": "Cottonwood Companies, Inc. 1725 Speer Reservoir Drive Denver, CO 80211",
+    "documents": 2,
+    "link": {
+     "doc_id": 14976,
+     "preview": "http://localhost:8765/view/14976?q=%22Cottonwood+Companies+Inc.+1725+Speer+Reservoir+Drive+Denver%22",
+     "line": 140
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2021"
+  ],
+  "size_chars": {
+   "smallest": 71587,
+   "largest": 99716
+  },
+  "per_document": [
+   {
+    "doc_id": 14976,
+    "file_name": "massachusetts-dor-corporate-excise-nexus-correspondence-specialty-rx-a.docx",
+    "date": null,
+    "distinct_terms": [
+     "massachusetts",
+     "specialty",
+     "corporate",
+     "inquiry",
+     "payroll",
+     "remote",
+     "entity",
+     "years"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Document title",
+      "Subject",
+      "Correspondence Index",
+      "MA-COR-24-219"
+     ],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Specialty Rx, LLC",
+      "Includes Cottonwood Companies, Inc.",
+      "Identifies Cottonwood Companies, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 14989,
+    "file_name": "washington-dor-excise-tax-audit-correspondence-retail-taxability-2021-.docx",
+    "date": "2021",
+    "distinct_terms": [
+     "card",
+     "gift",
+     "food",
+     "online",
+     "deli",
+     "coupon",
+     "snap",
+     "taxability"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: July 26, 2024 File Status Date: August 12, 2024",
+      "Next Response Date: August 16, 2024",
+      "2. Correspondence Register and Audit Chronology",
+      "Chesterton Naidu LLP — Cottonwood tax advisor"
+     ],
+     "numbers": [
+      "$70,600,000,000",
+      "$1.00",
+      "$1.00",
+      "$2.00"
+     ],
+     "companies": [
+      "Cottonwood Companies Inc",
+      "Chief Financial Officer Cottonwood Companies, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 393,
+   "percent": 7
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$70,600,000,000",
+    "context": "For cross-reference only, the total income reported for the Cottonwood consolidated federal group in the FY2020 federal return was $70,600,000,000.",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%2270600000000%22",
+     "line": 110
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$24,421.9M",
+    "context": "SHA-256 prefix ef007911c5a6; retailing gross $24,421.9M",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%2224421.9M%22",
+     "line": 557
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$24,421.9M",
+    "context": "$24,421.9M",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%2224421.9M%22",
+     "line": 627
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$24,421.9M",
+    "context": "$24,421.9M gross receipts for the audit period",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%2224421.9M%22",
+     "line": 1170
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,198.1M",
+    "context": "$15,198.1M",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%2215198.1M%22",
+     "line": 1163
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$9,223.8M",
+    "context": "$9,223.8M",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%229223.8M%22",
+     "line": 630
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$9,223.8M",
+    "context": "$9,223.8M taxable retail sales measure and $945.3M tax collected",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%229223.8M%22",
+     "line": 1182
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$8,360.1M",
+    "context": "$8,360.1M",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%228360.1M%22",
+     "line": 1156
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$8,219.3M",
+    "context": "$8,219.3M",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%228219.3M%22",
+     "line": 1151
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$7,842.5M",
+    "context": "$7,842.5M",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%227842.5M%22",
+     "line": 1146
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5,149.3M",
+    "context": "$5,149.3M",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%225149.3M%22",
+     "line": 1158
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5,138.7M",
+    "context": "$5,138.7M",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%225138.7M%22",
+     "line": 1153
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "10%",
+    "occurrences": 2
+   },
+   {
+    "text": "10.20%",
+    "occurrences": 2
+   },
+   {
+    "text": "10.30%",
+    "occurrences": 2
+   },
+   {
+    "text": "10.10%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$0",
+   "$70.6B"
+  ]
+ },
+ "tables": {
+  "count": 46,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 14989,
+    "file_name": "washington-dor-excise-tax-audit-correspondence-retail-taxability-2021-.docx",
+    "table_index": 18,
+    "rows": 38,
+    "columns": 11,
+    "header": [
+     "Month",
+     "Gross Sales",
+     "Exempt Food Deductions",
+     "Taxable Retail Sales",
+     "Sales Tax Collected",
+     "Retailing B&O Gross",
+     "Wholesaling B&O",
+     "Service & Other B&O",
+     "Use Tax Measure",
+     "Filed Return Date"
+    ],
+    "first_rows": [
+     [
+      "Mar. 2021",
+      "$590.2M",
+      "$369.7M",
+      "$220.5M",
+      "$22.3M",
+      "$590.2M",
+      "$2.8M",
+      "$1.0M"
+     ],
+     [
+      "Apr. 2021",
+      "$604.8M",
+      "$378.9M",
+      "$225.9M",
+      "$22.8M",
+      "$604.8M",
+      "$2.9M",
+      "$1.0M"
+     ]
+    ],
+    "introduced_by": "16.4 Monthly Detail",
+    "summary": "38 rows x 11 columns: Month, Gross Sales, Exempt Food Deductions, Taxable Retail Sales, Sales Tax Collected, Retailing B&O Gross",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%22Month%22"
+    }
+   },
+   {
+    "doc_id": 14989,
+    "file_name": "washington-dor-excise-tax-audit-correspondence-retail-taxability-2021-.docx",
+    "table_index": 26,
+    "rows": 9,
+    "columns": 12,
+    "header": [
+     "Sample",
+     "Transaction ID",
+     "Store",
+     "Date",
+     "SKU",
+     "Category",
+     "Tax Group",
+     "Price",
+     "Discount",
+     "Taxable Amount"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "POS-WA-0506-21-118204",
+      "214",
+      "May 6, 2021",
+      "410028",
+      "Hot deli entrée",
+      "HOT_DELI / T-109",
+      "$8.99"
+     ],
+     [
+      "2",
+      "POS-WA-0717-21-441288",
+      "205",
+      "Jul. 17, 2021",
+      "410114",
+      "Rotisserie chicken",
+      "HOT_DELI / T-109",
+      "$9.99"
+     ]
+    ],
+    "introduced_by": "F.1 Sample Receipts and Extract Rows",
+    "summary": "9 rows x 12 columns: Sample, Transaction ID, Store, Date, SKU, Category",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%22Sample%22"
+    }
+   },
+   {
+    "doc_id": 14989,
+    "file_name": "washington-dor-excise-tax-audit-correspondence-retail-taxability-2021-.docx",
+    "table_index": 5,
+    "rows": 13,
+    "columns": 7,
+    "header": [
+     "File No.",
+     "File Name",
+     "Description",
+     "Date Range",
+     "Row Count",
+     "System Source",
+     "Hash / Control Total"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "01POSHOTDELIPREPAREDFOODLINES.csv",
+      "Washington POS prepared-food and hot-deli transact",
+      "Mar. 1, 2021 – Feb. 29, 2024",
+      "8,486,220",
+      "POS transaction system",
+      "SHA-256 prefix 9f2c4a1178bd; gross sales $1,184.6M"
+     ],
+     [
+      "2",
+      "02ITEMTAXABILITYMASTERHOTDELIT109.xlsx",
+      "Item master and taxability code support for prepar",
+      "Mar. 1, 2021 – Feb. 29, 2024",
+      "42,815",
+      "Item master / tax engine",
+      "SHA-256 prefix 42aa77bd90fe; active SKUs 18,204"
+     ]
+    ],
+    "introduced_by": "11.2 File Manifest Table",
+    "summary": "13 rows x 7 columns: File No., File Name, Description, Date Range, Row Count, System Source",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%22File+No.%22"
+    }
+   },
+   {
+    "doc_id": 14989,
+    "file_name": "washington-dor-excise-tax-audit-correspondence-retail-taxability-2021-.docx",
+    "table_index": 19,
+    "rows": 18,
+    "columns": 5,
+    "header": [
+     "Field Name",
+     "Description",
+     "Data Type",
+     "Source System",
+     "Extract File"
+    ],
+    "first_rows": [
+     [
+      "TRANSACTION_ID",
+      "Unique POS or online transaction identifier",
+      "Text",
+      "POS / E-commerce",
+      "Files 01, 03, 05"
+     ],
+     [
+      "STORE_NUMBER",
+      "Washington store number",
+      "Text",
+      "Store master",
+      "Files 01, 05, 07"
+     ]
+    ],
+    "introduced_by": "17.2 Core Data Fields",
+    "summary": "18 rows x 5 columns: Field Name, Description, Data Type, Source System, Extract File",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%22Field+Name%22"
+    }
+   },
+   {
+    "doc_id": 14989,
+    "file_name": "washington-dor-excise-tax-audit-correspondence-retail-taxability-2021-.docx",
+    "table_index": 7,
+    "rows": 11,
+    "columns": 8,
+    "header": [
+     "Category",
+     "POS Department",
+     "Item Group",
+     "Tax Group",
+     "Taxability Flag",
+     "Channel",
+     "Sample SKU",
+     "Explanation"
+    ],
+    "first_rows": [
+     [
+      "Hot deli entrées",
+      "Deli Prepared Foods",
+      "HOT_ENTREE",
+      "HOT_DELI / T-109",
+      "Taxable",
+      "Store and online pickup",
+      "410028",
+      "Heated entrée sold ready for immediate consumption"
+     ],
+     [
+      "Rotisserie chicken",
+      "Deli Prepared Foods",
+      "ROTISSERIE",
+      "HOT_DELI / T-109",
+      "Taxable",
+      "Store and online pickup",
+      "410114",
+      "Heated rotisserie product maintained in hot case"
+     ]
+    ],
+    "introduced_by": "12.2 Product Category Mapping",
+    "summary": "11 rows x 8 columns: Category, POS Department, Item Group, Tax Group, Taxability Flag, Channel",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%22Category%22"
+    }
+   },
+   {
+    "doc_id": 14989,
+    "file_name": "washington-dor-excise-tax-audit-correspondence-retail-taxability-2021-.docx",
+    "table_index": 29,
+    "rows": 9,
+    "columns": 8,
+    "header": [
+     "Example",
+     "Transaction ID",
+     "Activity Type",
+     "Amount",
+     "Fee",
+     "Redemption",
+     "Tax",
+     "GL Account"
+    ],
+    "first_rows": [
+     [
+      "Issuance",
+      "GC-WA-0410-21-001772",
+      "Gift-card issuance",
+      "$50.00",
+      "$0.00",
+      "$0.00",
+      "$0.00",
+      "235010 Gift Card Liability"
+     ],
+     [
+      "Reload",
+      "GC-WA-0822-21-018335",
+      "Gift-card reload",
+      "$25.00",
+      "$0.00",
+      "$0.00",
+      "$0.00",
+      "235010 Gift Card Liability"
+     ]
+    ],
+    "introduced_by": "I.1 Gift-Card Transaction Examples",
+    "summary": "9 rows x 8 columns: Example, Transaction ID, Activity Type, Amount, Fee, Redemption",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%22Example%22"
+    }
+   },
+   {
+    "doc_id": 14989,
+    "file_name": "washington-dor-excise-tax-audit-correspondence-retail-taxability-2021-.docx",
+    "table_index": 2,
+    "rows": 7,
+    "columns": 10,
+    "header": [
+     "Promotion ID",
+     "Offer Description",
+     "Effective Date",
+     "Expiration Date",
+     "Funding Source",
+     "Product Category",
+     "Coupon Amount",
+     "Tax Calculation Basis",
+     "Gross Receipts / B&O Reporting Treatment",
+     "Example Transaction ID"
+    ],
+    "first_rows": [
+     [
+      "WA-DIG-210315-101",
+      "$1.00 off hot deli entrée",
+      "Mar. 15, 2021",
+      "Apr. 30, 2021",
+      "Retailer",
+      "Hot deli entrée",
+      "$1.00",
+      "Tax calculated on post-coupon selling price"
+     ],
+     [
+      "WA-DIG-211101-204",
+      "App-only $2.00 off prepared meal kit",
+      "Nov. 1, 2021",
+      "Nov. 30, 2021",
+      "Vendor",
+      "Prepared meal kit",
+      "$2.00",
+      "Tax basis supported by funding-source and reimburs"
+     ]
+    ],
+    "introduced_by": "7.3 Support Tables",
+    "summary": "7 rows x 10 columns: Promotion ID, Offer Description, Effective Date, Expiration Date, Funding Source, Product Category",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%22Promotion+ID%22"
+    }
+   },
+   {
+    "doc_id": 14989,
+    "file_name": "washington-dor-excise-tax-audit-correspondence-retail-taxability-2021-.docx",
+    "table_index": 0,
+    "rows": 9,
+    "columns": 7,
+    "header": [
+     "Date",
+     "Sender",
+     "Recipient",
+     "Copied Parties",
+     "Subject",
+     "File Name / Exhibit Number",
+     "Action Status"
+    ],
+    "first_rows": [
+     [
+      "June 18, 2024",
+      "Washington State Department of Revenue",
+      "Cottonwood Retail Operations, LLC",
+      "Chesterton Naidu LLP — Cottonwood tax advisor",
+      "Audit opening notice for Audit No. WADOR-EXC-24-50",
+      "Exhibit A",
+      "Received and logged in tax file"
+     ],
+     [
+      "June 27, 2024",
+      "Washington State Department of Revenue secure port",
+      "Cottonwood Retail Operations, LLC",
+      "Chesterton Naidu LLP — Cottonwood tax advisor",
+      "Secure data exchange setup and preliminary records",
+      "Portal message WADOR-EXC-24-508-062724",
+      "Portal access confirmed; preliminary records list "
+     ]
+    ],
+    "introduced_by": "The following register identifies the audit correspondence and production events maintained in the Cottonwood Washington DOR Retail Taxabili",
+    "summary": "9 rows x 7 columns: Date, Sender, Recipient, Copied Parties, Subject, File Name / Exhibit Number",
+    "link": {
+     "doc_id": 14989,
+     "preview": "http://localhost:8765/view/14989?q=%22Date%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 14976,
+   "file_name": "massachusetts-dor-corporate-excise-nexus-correspondence-specialty-rx-a.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.1 Tax Returns Provisions and Filing Footprint/massachusetts-dor-corporate-excise-nexus-correspondence-specialty-rx-a.docx",
+   "preview": "http://localhost:8765/view/14976"
+  },
+  {
+   "doc_id": 14989,
+   "file_name": "washington-dor-excise-tax-audit-correspondence-retail-taxability-2021-.docx",
+   "type": "docx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.1 Tax Returns Provisions and Filing Footprint/washington-dor-excise-tax-audit-correspondence-retail-taxability-2021-.docx",
+   "preview": "http://localhost:8765/view/14989"
+  }
+ ],
+ "search_text": "correspondence grocery-horizontal-merger 4.0 Tax/4.1 Tax Returns Provisions and Filing Footprint 2 documents (2 docx) in “4.0 Tax/4.1 Tax Returns Provisions and Filing Footprint” share the phrase “correspondence”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. Common headings: Exhibit B; Exhibit A; Cottonwood Companies, Inc. 1725 Speer Reservoir Drive Denver. Wording they share: “Cottonwood Companies, Inc. 1725 Speer Reservoir Drive Denver, CO 80211” They contain 393 dollar amounts, from $0 to $70.6B, and 7 percentages. 46 tables in 2 documents. They differ in their subject matter: for example massachusetts-dor-corporate-excise-nexus-correspondence-spec stands out for massachusetts, specialty, corporate, inquiry. excise state audit file confidential document control table field information Cottonwood Retail Operations, LLC Cottonwood Companies, Inc. Exhibit B Exhibit A Cottonwood Companies, Inc. 1725 Speer Reservoir Drive Denver, CO 80211"
+}

@@ -1,0 +1,81 @@
+# Knowledge graph schema for one data room (deal). Read by pipeline/kg.py, which refuses to run if it is inconsistent.
+# Change a pattern or threshold here and rebuild with:  python3 pipeline/kg.py --all
+version: 1
+
+nodes:
+  Document:
+    from: docs.db rows of type docx, eml and xlsx
+    key: document id
+    properties: {name: str, kind: str}
+    kinds:                       # first match wins, tested on the file name
+      consent_record: 'consent-request|consent-letter|consent-and-waiver|waiver-letter|estoppel'
+      schedule:   'disclosure-schedule|agreement-and-plan-of-merger|merger-agreement'
+      contract:   'agreement|lease|licen[cs]e|contract|amendment|addendum'
+      dispute:    'complaint|claim|demand|litigation|arbitration|investigation|subpoena|violation'
+      permit:     'permit|registration|certificat'
+      other:      '.*'
+    type_kinds:                  # kind decided by the file type instead of the name
+      workbook: xlsx
+  Sheet:
+    from: data/sheets.db (pipeline/sheets.py); only sheets that are linked to another sheet or hold a formula that differs from the number beside it
+    key: workbook document id and sheet index
+    properties: {label: str, doc: int, rows: int, formulas: int, differs: int}
+  Company:
+    key: normalised name (legal suffix removed, fuzzy-merged)
+    properties: {label: str, role: "deal_party | counterparty"}
+  Matter:
+    key: case, docket, CID or matter number
+    properties: {number: str}
+  Amount:
+    key: the dollar figure as written
+    properties: {text: str}
+
+edges:
+  MENTIONS:      {from: Document, to: Company, properties: {count: int}}
+  HAS_MATTER:    {from: Document, to: Matter}
+  HAS_AMOUNT:    {from: Document, to: Amount}
+  NEEDS_CONSENT: {from: Document, to: Company, required: [evidence], properties: {evidence: str, scheduled: bool, requested: bool}}
+  HAS_SHEET:     {from: Document, to: Sheet}
+  REFERS_TO:     {from: Sheet,    to: Sheet, properties: {via: "formula | named", count: int}, note: "a formula names the other sheet or table, or a Related Tab column does; always within one workbook"}
+  LISTED_IN:     {from: Company,  to: Document, note: "company named in the schedule's consent sections"}
+
+extraction:
+  company:
+    pattern: '\b[A-Z][\w&''’-]*(?: (?:&|[A-Z][\w&''’-]*)){0,4},? (?:Inc\.|LLC|Ltd\.|Limited|Corporation|GmbH|S\.A\.|K\.K\.|DAC|LP|AG|AB|B\.V\.|Pte\. Ltd\.|PLC)(?![\w])'
+    suffix: ',? (Inc\.|LLC|Ltd\.|Limited|Corporation|GmbH|S\.A\.|K\.K\.|DAC|LP|AG|AB|B\.V\.|Pte\. Ltd\.|PLC)$'
+    strip_leading: '^(?:(?:The|Tenant|Landlord|Plaintiff|Defendant|Licensee|Licensor|Publisher|Seller|Buyer|After|Before|Between|Lease|Agreement|Amendment|Estoppel Certificate|WHEREAS|Applicant|Assignee|Contact|Confirmed|Initial|Dear|Any)\s+)+'
+    reject: '^(German|Swiss|English|Irish|Delaware|Japanese|French|Canadian|British|American|Public|Holding|Parent|Surviving|Acquiring|Target|Operating|Group|A|An|Employer|Employee|Subject|Plan|Grant|Other|Issuing|Identifies|Identified|Named|Directors|Participant|Meeting|Certification|Confidentiality|Inventions|Trade|Defendants|Counsel|Transferred)\b|^[A-Z][A-Z\s]{8,}'
+    deal_side_share: 0.10        # a company named in more than this share of the deal's documents is the target's own group
+    deal_side_min_documents: 200 # the share rule is only used on data rooms at least this large
+    generic_words: 'a an the any each such said this that foreign general common parent domestic delaware public private holding operating surviving acquiring target subject other corporation company partnership entity limited'
+    title_merge: 'A name that is a more frequent, shorter company name with a few extra words in front (a job title, a role) is that company.'
+    title_merge_max_extra_words: 4
+    title_merge_min_documents: 3
+    merge_ratio: 92              # rapidfuzz ratio on the name without its suffix
+    deal_parties: names in the opening 2,500 characters of the merger agreement and schedules, plus the deal_side_share rule
+  matter:
+    pattern: '(?:Case|Docket|CID|Matter) No\.? ?([A-Z0-9][\w:./-]{4,})'
+  amount:
+    pattern: '\$[\d,]+(?:\.\d+)?(?: (?:million|billion))?'
+    min_dollars: 1000000         # smaller amounts are not graphed
+    min_documents: 2
+  consent:
+    trigger: '(?i)change (of|in) control.{0,200}consent|consent.{0,200}change (of|in) control'
+    holder: companies named in the contract's opening 4,000 characters that are not deal parties
+    contracts_only: true         # only Documents of kind contract
+    min_listed_companies: 1      # the schedule's consent sections must name at least this many companies, or the deal has no consent list to compare with
+    requested: a counterparty named in a Document of kind consent_record, or in a letter, notice or email with a sentence that requests its consent, has had a consent requested
+
+workbooks:
+  text: a workbook's flattened text is read for company names and matter numbers like any other document, after the deal's own parties and sides have been decided from the Word and email documents alone, so adding workbooks does not move that decision
+  amounts: not read from workbooks (numbers in cells are not written as dollar figures)
+  sheets_db: data/sheets.db
+
+constraints:
+  - every NEEDS_CONSENT edge carries evidence
+  - a deal party is never the target of NEEDS_CONSENT
+  - a Company key appears once per deal
+  - every Sheet belongs to one workbook Document, and REFERS_TO joins two sheets of the same workbook
+
+queries:
+  unscheduled_consents: Document -NEEDS_CONSENT-> Company where scheduled = false and requested = false, only when the deal has a consent list

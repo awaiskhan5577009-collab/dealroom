@@ -1,0 +1,520 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/4-0-financial-reporting-and-accounting-4-5-working-capital-debt-like-items-and-l/reserve",
+ "deal": "media-recap",
+ "folder": "4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves",
+ "cluster_phrase": "reserve",
+ "cluster_slug": "reserve",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves” share the phrase “reserve”. They run from 2023 to 2024-06-30. Companies named in many of them: Vistari Studios PLC, Meridian Pictures, Inc., Meridian Media Group, Inc. 2 workbooks with 6 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-year-end-legal-contingency-reserve-schedule.xlsx stands out for disclosure, accrued, recorded, counsel.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "owner",
+   "source",
+   "linked",
+   "reference",
+   "workbook"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Vistari Studios PLC",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Pictures, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024-06-30"
+  ],
+  "size_chars": {
+   "smallest": 19709,
+   "largest": 110373
+  },
+  "per_document": [
+   {
+    "doc_id": 18002,
+    "file_name": "fy2023-year-end-legal-contingency-reserve-schedule.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "disclosure",
+     "accrued",
+     "recorded",
+     "counsel",
+     "input",
+     "true",
+     "legal",
+     "false"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Broadcast Network, LLC",
+      "StreamOne Media Services, LLC",
+      "Meridian Cable Networks Group, LLC"
+     ],
+     "sheets": [
+      "00 Cover & Control",
+      "01 Reserve Summary",
+      "02 Matter Detail",
+      "03 Counsel Input"
+     ]
+    }
+   },
+   {
+    "doc_id": 18011,
+    "file_name": "june-30-2024-meridian-pictures-library-sublicensing-reserve-and-deferr.xlsx",
+    "date": "2024-06-30",
+    "distinct_terms": [
+     "consent",
+     "revenue",
+     "sublicensed",
+     "picture",
+     "holdings",
+     "disputed",
+     "signal",
+     "orchard"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian IP Holdings, LLC"
+     ],
+     "sheets": [
+      "00 Cover and Control",
+      "01 Parties and Roles",
+      "02 Source Agreement and Matter",
+      "03 Disputed Title Schedule"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 6,
+  "formula_status": {
+   "unsupported": 6
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 18609,
+    "refs": 271,
+    "link": {
+     "doc_id": 18609,
+     "preview": "http://localhost:8765/view/18609"
+    }
+   },
+   {
+    "doc_id": 18270,
+    "refs": 42,
+    "link": {
+     "doc_id": 18270,
+     "preview": "http://localhost:8765/view/18270"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 18002,
+    "file_name": "fy2023-year-end-legal-contingency-reserve-schedule.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "00 Cover & Control",
+      "rows": 18,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Owner / Source",
+       "Linked Cell / Formula Reference"
+      ],
+      "link": {
+       "doc_id": 18002,
+       "preview": "http://localhost:8765/view/18002",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18002&idx=0"
+      }
+     },
+     {
+      "name": "01 Reserve Summary",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Matter",
+       "Subsidiary",
+       "Counsel",
+       "Probability Assessment",
+       "Reserve Classification",
+       "Recorded Amount",
+       "Disclosure-Only Flag",
+       "Financial Statement Location"
+      ],
+      "link": {
+       "doc_id": 18002,
+       "preview": "http://localhost:8765/view/18002",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18002&idx=1"
+      }
+     },
+     {
+      "name": "02 Matter Detail",
+      "rows": 9,
+      "columns": 19,
+      "headers": [
+       "Matter ID",
+       "Matter",
+       "Matter Type",
+       "Subsidiary",
+       "Counterparty / Claimant",
+       "Court / Forum",
+       "Case / Reference No.",
+       "Filed / Consolidated Date"
+      ],
+      "link": {
+       "doc_id": 18002,
+       "preview": "http://localhost:8765/view/18002",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18002&idx=2"
+      }
+     },
+     {
+      "name": "03 Counsel Input",
+      "rows": 10,
+      "columns": 12,
+      "headers": [
+       "Input Line ID",
+       "Matter",
+       "Subsidiary",
+       "Counsel",
+       "Input As Of Date",
+       "Probability Assessment",
+       "Reserve Classification",
+       "Counsel Reserve Input"
+      ],
+      "link": {
+       "doc_id": 18002,
+       "preview": "http://localhost:8765/view/18002",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18002&idx=3"
+      }
+     },
+     {
+      "name": "04 Disclosure Support",
+      "rows": 10,
+      "columns": 9,
+      "headers": [
+       "Disclosure Category",
+       "Matter",
+       "Subsidiary",
+       "Reserve Classification",
+       "Recorded Amount",
+       "Disclosure-Only Flag",
+       "Disclosure Amount / Range",
+       "Financial Statement Reference"
+      ],
+      "link": {
+       "doc_id": 18002,
+       "preview": "http://localhost:8765/view/18002",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18002&idx=4"
+      }
+     },
+     {
+      "name": "05 GL Tie-Out",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "Tie-Out Line",
+       "Financial Statement / GL Caption",
+       "Schedule Amount",
+       "Booked Amount",
+       "Difference",
+       "Source Sheet",
+       "Formula / Check"
+      ],
+      "link": {
+       "doc_id": 18002,
+       "preview": "http://localhost:8765/view/18002",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18002&idx=5"
+      }
+     },
+     {
+      "name": "06 Validation Lists",
+      "rows": 27,
+      "columns": 4,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Description",
+       "Used On Sheets"
+      ],
+      "link": {
+       "doc_id": 18002,
+       "preview": "http://localhost:8765/view/18002",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18002&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 6
+    },
+    "formulas": [
+     {
+      "sheet": "00 Cover & Control",
+      "sheet_index": 0,
+      "cell": "D8",
+      "formula": "='03 Counsel Input'!Counsel_Source",
+      "status": "unsupported",
+      "result": "cannot read \"'03 Counsel \"",
+      "link": {
+       "doc_id": 18002,
+       "preview": "http://localhost:8765/view/18002",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18002&idx=0"
+      }
+     },
+     {
+      "sheet": "00 Cover & Control",
+      "sheet_index": 0,
+      "cell": "D9",
+      "formula": "='03 Counsel Input'!Input_As_Of_Date",
+      "status": "unsupported",
+      "result": "cannot read \"'03 Counsel \"",
+      "link": {
+       "doc_id": 18002,
+       "preview": "http://localhost:8765/view/18002",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18002&idx=0"
+      }
+     },
+     {
+      "sheet": "00 Cover & Control",
+      "sheet_index": 0,
+      "cell": "D13",
+      "formula": "='01 Reserve Summary'!Recorded_Reserve_Total",
+      "status": "unsupported",
+      "result": "cannot read \"'01 Reserve \"",
+      "link": {
+       "doc_id": 18002,
+       "preview": "http://localhost:8765/view/18002",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18002&idx=0"
+      }
+     },
+     {
+      "sheet": "00 Cover & Control",
+      "sheet_index": 0,
+      "cell": "D14",
+      "formula": "='05 GL Tie-Out'!Booked_Legal_Reserve_Total",
+      "status": "unsupported",
+      "result": "cannot read \"'05 GL Tie-O\"",
+      "link": {
+       "doc_id": 18002,
+       "preview": "http://localhost:8765/view/18002",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18002&idx=0"
+      }
+     },
+     {
+      "sheet": "00 Cover & Control",
+      "sheet_index": 0,
+      "cell": "D15",
+      "formula": "='05 GL Tie-Out'!GL_Tie_Out_Variance",
+      "status": "unsupported",
+      "result": "cannot read \"'05 GL Tie-O\"",
+      "link": {
+       "doc_id": 18002,
+       "preview": "http://localhost:8765/view/18002",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18002&idx=0"
+      }
+     },
+     {
+      "sheet": "00 Cover & Control",
+      "sheet_index": 0,
+      "cell": "D16",
+      "formula": "='01 Reserve Summary'!Disclosure_Only_Count",
+      "status": "unsupported",
+      "result": "cannot read \"'01 Reserve \"",
+      "link": {
+       "doc_id": 18002,
+       "preview": "http://localhost:8765/view/18002",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18002&idx=0"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 18011,
+    "file_name": "june-30-2024-meridian-pictures-library-sublicensing-reserve-and-deferr.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "00 Cover and Control",
+      "rows": 29,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Display Format",
+       "Linked Sheet or Source"
+      ],
+      "link": {
+       "doc_id": 18011,
+       "preview": "http://localhost:8765/view/18011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18011&idx=0"
+      }
+     },
+     {
+      "name": "01 Parties and Roles",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Party Name",
+       "Short Name",
+       "Workbook Role",
+       "Entity Type",
+       "Jurisdiction",
+       "Address Reference",
+       "Referenced Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 18011,
+       "preview": "http://localhost:8765/view/18011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18011&idx=1"
+      }
+     },
+     {
+      "name": "02 Source Agreement and Matter",
+      "rows": 15,
+      "columns": 7,
+      "headers": [
+       "Reference Type",
+       "Agreement / Matter / Section",
+       "Date",
+       "Party or Section Role",
+       "Statement",
+       "Workbook Use",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 18011,
+       "preview": "http://localhost:8765/view/18011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18011&idx=2"
+      }
+     },
+     {
+      "name": "03 Disputed Title Schedule",
+      "rows": 39,
+      "columns": 12,
+      "headers": [
+       "Population Row No.",
+       "Title ID",
+       "Library Title",
+       "Schedule Source",
+       "Included Picture Designation",
+       "Disputed Sublicensing Identification",
+       "Licensor / Reporting Subsidiary",
+       "Distribution Counterparty"
+      ],
+      "link": {
+       "doc_id": 18011,
+       "preview": "http://localhost:8765/view/18011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18011&idx=3"
+      }
+     },
+     {
+      "name": "04 Revenue Ledger Detail",
+      "rows": 229,
+      "columns": 19,
+      "headers": [
+       "Ledger Row ID",
+       "Fiscal Year",
+       "Fiscal Quarter",
+       "Period Start Date",
+       "Period End Date",
+       "Title ID",
+       "Library Title",
+       "Population Row No."
+      ],
+      "link": {
+       "doc_id": 18011,
+       "preview": "http://localhost:8765/view/18011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18011&idx=4"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 18002,
+   "file_name": "fy2023-year-end-legal-contingency-reserve-schedule.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves/fy2023-year-end-legal-contingency-reserve-schedule.xlsx",
+   "preview": "http://localhost:8765/view/18002"
+  },
+  {
+   "doc_id": 18011,
+   "file_name": "june-30-2024-meridian-pictures-library-sublicensing-reserve-and-deferr.xlsx",
+   "type": "xlsx",
+   "date": "2024-06-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves/june-30-2024-meridian-pictures-library-sublicensing-reserve-and-deferr.xlsx",
+   "preview": "http://localhost:8765/view/18011"
+  }
+ ],
+ "search_text": "reserve media-recap 4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves 2 documents (2 xlsx) in “4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves” share the phrase “reserve”. They run from 2023 to 2024-06-30. Companies named in many of them: Vistari Studios PLC, Meridian Pictures, Inc., Meridian Media Group, Inc. 2 workbooks with 6 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-year-end-legal-contingency-reserve-schedule.xlsx stands out for disclosure, accrued, recorded, counsel. cover control field text value owner source linked reference workbook Vistari Studios PLC Meridian Pictures, Inc. Meridian Media Group, Inc."
+}

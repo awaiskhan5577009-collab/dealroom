@@ -1,0 +1,647 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/10-0-employees-benefits-and-labor-10-1-workforce-census-agreements-and-contingen/and-benefits-eligibility",
+ "deal": "aerospace-vertical-integration",
+ "folder": "10.0 Employees Benefits and Labor/10.1 Workforce Census Agreements and Contingent Labor",
+ "cluster_phrase": "and benefits eligibility",
+ "cluster_slug": "and-benefits-eligibility",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “10.0 Employees Benefits and Labor/10.1 Workforce Census Agreements and Contingent Labor” share the phrase “and benefits eligibility”. Companies named in many of them: Prairie Defense & Space Systems Inc., Prairie Aéronautique Maroc S.A., Prairie Aerostructures UK Ltd., Prairie Aerostructures Operating LLC. 2 workbooks with 16 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example global-site-headcount-and-benefits-eligibility-summary-june- stands out for hourly, salaried, mcalester, part.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "extract",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "workbook",
+   "location",
+   "title",
+   "site"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Prairie Defense & Space Systems Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Prairie Aéronautique Maroc S.A.",
+    "documents": 2
+   },
+   {
+    "name": "Prairie Aerostructures UK Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Prairie Aerostructures Operating LLC",
+    "documents": 2
+   },
+   {
+    "name": "Prairie Aerostructures Kinston LLC",
+    "documents": 2
+   },
+   {
+    "name": "Prairie Aerostructures Holdings, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Legal_Employer",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Code_Description",
+    "workbooks": 2
+   },
+   {
+    "name": "Code",
+    "workbooks": 2
+   },
+   {
+    "name": "Benefits_Eligibility_Code",
+    "workbooks": 2
+   },
+   {
+    "name": "Applies_To",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 37134,
+   "largest": 43502
+  },
+  "per_document": [
+   {
+    "doc_id": 185,
+    "file_name": "global-site-headcount-and-benefits-eligibility-summary-june-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "hourly",
+     "salaried",
+     "mcalester",
+     "part",
+     "medical",
+     "worksite",
+     "street",
+     "parental"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Extract_Info",
+      "Employee_Benefits_Extract",
+      "Site_Headcount_Summary",
+      "Legal_Employer_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 263,
+    "file_name": "payroll-tax-withholding-and-benefits-eligibility-code-extract-h1-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "period",
+     "terminated",
+     "kansas",
+     "during",
+     "payable",
+     "accounts",
+     "nonunion",
+     "none"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Extract Control",
+      "Code Lists",
+      "Legal Employers",
+      "US Payroll"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 16,
+  "formula_status": {
+   "computed": 1,
+   "error": 2,
+   "unsupported": 13
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 185,
+    "file_name": "global-site-headcount-and-benefits-eligibility-summary-june-2024.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Extract_Info",
+      "rows": 9,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook_Location_or_Context"
+      ],
+      "link": {
+       "doc_id": 185,
+       "preview": "http://localhost:8765/view/185",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=185&idx=0"
+      }
+     },
+     {
+      "name": "Employee_Benefits_Extract",
+      "rows": 51,
+      "columns": 17,
+      "headers": [
+       "Extract_As_Of_Date",
+       "Worker_ID",
+       "Worker_Row_Type (enum)",
+       "Legal_Employer",
+       "Legal_Employer_Short_Name",
+       "Worksite",
+       "Worksite_Address",
+       "Worksite_Country"
+      ],
+      "link": {
+       "doc_id": 185,
+       "preview": "http://localhost:8765/view/185",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=185&idx=1"
+      }
+     },
+     {
+      "name": "Site_Headcount_Summary",
+      "rows": 11,
+      "columns": 13,
+      "headers": [
+       "Extract_As_Of_Date",
+       "Worksite",
+       "Country_or_Region",
+       "Legal_Employer_Reference",
+       "Employee_Headcount",
+       "Attributable_JV_Headcount",
+       "Total_Included_Headcount",
+       "Site_Type"
+      ],
+      "link": {
+       "doc_id": 185,
+       "preview": "http://localhost:8765/view/185",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=185&idx=2"
+      }
+     },
+     {
+      "name": "Legal_Employer_Summary",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Extract_As_Of_Date",
+       "Legal_Employer",
+       "Legal_Employer_Short_Name",
+       "Jurisdiction",
+       "Employer_Category",
+       "Worksite_List",
+       "Workforce_Basis",
+       "Headcount_From_Extract"
+      ],
+      "link": {
+       "doc_id": 185,
+       "preview": "http://localhost:8765/view/185",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=185&idx=3"
+      }
+     },
+     {
+      "name": "Status_Benefits_Matrix",
+      "rows": 51,
+      "columns": 8,
+      "headers": [
+       "Extract_As_Of_Date",
+       "Legal_Employer",
+       "Worksite",
+       "Payroll_Status (enum)",
+       "Benefits_Eligibility_Code",
+       "Full_Time_Part_Time_Status (enum)",
+       "Leave_Status (enum)",
+       "Included_Headcount"
+      ],
+      "link": {
+       "doc_id": 185,
+       "preview": "http://localhost:8765/view/185",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=185&idx=4"
+      }
+     },
+     {
+      "name": "Employer_Worksite_Master",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Extract_As_Of_Date",
+       "Legal_Employer",
+       "Legal_Employer_Short_Name",
+       "Jurisdiction",
+       "Worksite",
+       "Worksite_Address",
+       "Workforce_Basis",
+       "Site_Summary_Worksite_Key"
+      ],
+      "link": {
+       "doc_id": 185,
+       "preview": "http://localhost:8765/view/185",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=185&idx=5"
+      }
+     },
+     {
+      "name": "Code_Lookups",
+      "rows": 19,
+      "columns": 6,
+      "headers": [
+       "Code_Set",
+       "Code",
+       "Code_Description",
+       "Applies_To",
+       "Included_In_Headcount",
+       "Benefits_Eligible_Flag"
+      ],
+      "link": {
+       "doc_id": 185,
+       "preview": "http://localhost:8765/view/185",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=185&idx=6"
+      }
+     },
+     {
+      "name": "Totals_Calculations",
+      "rows": 17,
+      "columns": 4,
+      "headers": [
+       "Calculation_Name",
+       "Formula (formula/text)",
+       "Expected_Result",
+       "Source_Sheet"
+      ],
+      "link": {
+       "doc_id": 185,
+       "preview": "http://localhost:8765/view/185",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=185&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 1,
+     "error": 2,
+     "unsupported": 13
+    },
+    "formulas": [
+     {
+      "sheet": "Totals_Calculations",
+      "sheet_index": 7,
+      "cell": "B2",
+      "formula": "=Extract_Info!B2",
+      "status": "computed",
+      "result": "Global Site Headcount and Benefits Eligibility Summary - June 2024",
+      "link": {
+       "doc_id": 185,
+       "preview": "http://localhost:8765/view/185",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=185&idx=7"
+      }
+     },
+     {
+      "sheet": "Totals_Calculations",
+      "sheet_index": 7,
+      "cell": "B3",
+      "formula": "=SUMIFS(Employee_Benefits_Extract[Headcount_Weight],Employee_Benefits_Extract[Included_In_Prairie_Workforce_Total],TRUE)",
+      "status": "unsupported",
+      "result": "table Employee_Benefits_Extract[Headcount_Weight]",
+      "link": {
+       "doc_id": 185,
+       "preview": "http://localhost:8765/view/185",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=185&idx=7"
+      }
+     },
+     {
+      "sheet": "Totals_Calculations",
+      "sheet_index": 7,
+      "cell": "B4",
+      "formula": "=SUMIFS(Site_Headcount_Summary[Total_Included_Headcount],Site_Headcount_Summary[Total_Row_Flag],FALSE)",
+      "status": "unsupported",
+      "result": "table Site_Headcount_Summary[Total_Included_Headcount]",
+      "link": {
+       "doc_id": 185,
+       "preview": "http://localhost:8765/view/185",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=185&idx=7"
+      }
+     },
+     {
+      "sheet": "Totals_Calculations",
+      "sheet_index": 7,
+      "cell": "B5",
+      "formula": "=B3-B4",
+      "status": "error",
+      "result": "#VALUE!",
+      "link": {
+       "doc_id": 185,
+       "preview": "http://localhost:8765/view/185",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=185&idx=7"
+      }
+     },
+     {
+      "sheet": "Totals_Calculations",
+      "sheet_index": 7,
+      "cell": "B6",
+      "formula": "=XLOOKUP(A6,Site_Headcount_Summary[Worksite],Site_Headcount_Summary[Total_Included_Headcount])",
+      "status": "unsupported",
+      "result": "table Site_Headcount_Summary[Worksite]",
+      "link": {
+       "doc_id": 185,
+       "preview": "http://localhost:8765/view/185",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=185&idx=7"
+      }
+     },
+     {
+      "sheet": "Totals_Calculations",
+      "sheet_index": 7,
+      "cell": "B7",
+      "formula": "=XLOOKUP(A7,Site_Headcount_Summary[Worksite],Site_Headcount_Summary[Total_Included_Headcount])",
+      "status": "unsupported",
+      "result": "table Site_Headcount_Summary[Worksite]",
+      "link": {
+       "doc_id": 185,
+       "preview": "http://localhost:8765/view/185",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=185&idx=7"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 263,
+    "file_name": "payroll-tax-withholding-and-benefits-eligibility-code-extract-h1-2024.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Extract Control",
+      "rows": 24,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Format",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 263,
+       "preview": "http://localhost:8765/view/263",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=263&idx=0"
+      }
+     },
+     {
+      "name": "Code Lists",
+      "rows": 57,
+      "columns": 6,
+      "headers": [
+       "Code Domain",
+       "Code",
+       "Code Description",
+       "Applies To",
+       "Effective Start Date",
+       "Effective End Date"
+      ],
+      "link": {
+       "doc_id": 263,
+       "preview": "http://localhost:8765/view/263",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=263&idx=1"
+      }
+     },
+     {
+      "name": "Legal Employers",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Legal Employer",
+       "Short Name",
+       "Employer Role",
+       "Jurisdiction",
+       "Payroll Tab",
+       "Primary Payroll Country/State",
+       "Paid Through",
+       "Included in Current Employee Headcount"
+      ],
+      "link": {
+       "doc_id": 263,
+       "preview": "http://localhost:8765/view/263",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=263&idx=2"
+      }
+     },
+     {
+      "name": "US Payroll",
+      "rows": 22,
+      "columns": 27,
+      "headers": [
+       "Employee ID",
+       "Legal Employer",
+       "Pay Group",
+       "Payroll Country/State",
+       "Work Location/Site",
+       "Tax-Work State/Country",
+       "Resident State/Country",
+       "Withholding Setup Code"
+      ],
+      "link": {
+       "doc_id": 263,
+       "preview": "http://localhost:8765/view/263",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=263&idx=3"
+      }
+     },
+     {
+      "name": "UK Payroll",
+      "rows": 9,
+      "columns": 26,
+      "headers": [
+       "Employee ID",
+       "Legal Employer",
+       "Pay Group",
+       "Payroll Country/State",
+       "Work Location/Site",
+       "Tax-Work State/Country",
+       "Resident State/Country",
+       "Withholding Setup Code"
+      ],
+      "link": {
+       "doc_id": 263,
+       "preview": "http://localhost:8765/view/263",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=263&idx=4"
+      }
+     },
+     {
+      "name": "France Payroll",
+      "rows": 5,
+      "columns": 25,
+      "headers": [
+       "Employee ID",
+       "Legal Employer",
+       "Pay Group",
+       "Payroll Country/State",
+       "Work Location/Site",
+       "Tax-Work State/Country",
+       "Resident State/Country",
+       "Withholding Setup Code"
+      ],
+      "link": {
+       "doc_id": 263,
+       "preview": "http://localhost:8765/view/263",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=263&idx=5"
+      }
+     },
+     {
+      "name": "Morocco Payroll",
+      "rows": 5,
+      "columns": 25,
+      "headers": [
+       "Employee ID",
+       "Legal Employer",
+       "Pay Group",
+       "Payroll Country/State",
+       "Work Location/Site",
+       "Tax-Work State/Country",
+       "Resident State/Country",
+       "Withholding Setup Code"
+      ],
+      "link": {
+       "doc_id": 263,
+       "preview": "http://localhost:8765/view/263",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=263&idx=6"
+      }
+     },
+     {
+      "name": "Malaysia JV Attribution",
+      "rows": 5,
+      "columns": 26,
+      "headers": [
+       "Employee ID",
+       "Legal Employer",
+       "Pay Group",
+       "Payroll Country/State",
+       "Work Location/Site",
+       "Tax-Work State/Country",
+       "Resident State/Country",
+       "Withholding Setup Code"
+      ],
+      "link": {
+       "doc_id": 263,
+       "preview": "http://localhost:8765/view/263",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=263&idx=7"
+      }
+     },
+     {
+      "name": "AP Paid Individuals",
+      "rows": 17,
+      "columns": 21,
+      "headers": [
+       "Employee ID",
+       "Legal Employer / Paying Entity",
+       "AP Worker Record ID",
+       "Paid Through (enum: Accounts Payable)",
+       "Payroll Country/State",
+       "Tax-Work State/Country",
+       "Resident State/Country",
+       "Withholding Setup Code"
+      ],
+      "link": {
+       "doc_id": 263,
+       "preview": "http://localhost:8765/view/263",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=263&idx=8"
+      }
+     },
+     {
+      "name": "Status Benefits Summary",
+      "rows": 56,
+      "columns": 11,
+      "headers": [
+       "Legal Employer",
+       "Payroll Country/State",
+       "Paid Through",
+       "Employee Status Code",
+       "Withholding Setup Code",
+       "Benefits Eligibility Code",
+       "Current Headcount",
+       "Terminated During Period Rows"
+      ],
+      "link": {
+       "doc_id": 263,
+       "preview": "http://localhost:8765/view/263",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=263&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 185,
+   "file_name": "global-site-headcount-and-benefits-eligibility-summary-june-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/10.0 Employees Benefits and Labor/10.1 Workforce Census Agreements and Contingent Labor/global-site-headcount-and-benefits-eligibility-summary-june-2024.xlsx",
+   "preview": "http://localhost:8765/view/185"
+  },
+  {
+   "doc_id": 263,
+   "file_name": "payroll-tax-withholding-and-benefits-eligibility-code-extract-h1-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/10.0 Employees Benefits and Labor/10.1 Workforce Census Agreements and Contingent Labor/payroll-tax-withholding-and-benefits-eligibility-code-extract-h1-2024.xlsx",
+   "preview": "http://localhost:8765/view/263"
+  }
+ ],
+ "search_text": "and benefits eligibility aerospace-vertical-integration 10.0 Employees Benefits and Labor/10.1 Workforce Census Agreements and Contingent Labor 2 documents (2 xlsx) in “10.0 Employees Benefits and Labor/10.1 Workforce Census Agreements and Contingent Labor” share the phrase “and benefits eligibility”. Companies named in many of them: Prairie Defense & Space Systems Inc., Prairie Aéronautique Maroc S.A., Prairie Aerostructures UK Ltd., Prairie Aerostructures Operating LLC. 2 workbooks with 16 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example global-site-headcount-and-benefits-eligibility-summary-june- stands out for hourly, salaried, mcalester, part. extract field text value date number workbook location title site Prairie Defense & Space Systems Inc. Prairie Aéronautique Maroc S.A. Prairie Aerostructures UK Ltd. Prairie Aerostructures Operating LLC Prairie Aerostructures Kinston LLC Prairie Aerostructures Holdings, Inc."
+}

@@ -1,0 +1,690 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/6-0-intellectual-property-and-product-technology-6-1-patent-portfolio-and-invent/patent-ownership",
+ "deal": "enterprise-software-diversification",
+ "folder": "6.0 Intellectual Property and Product Technology/6.1 Patent Portfolio and Invention Assignments",
+ "cluster_phrase": "patent ownership",
+ "cluster_slug": "patent-ownership",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “6.0 Intellectual Property and Product Technology/6.1 Patent Portfolio and Invention Assignments” share the phrase “patent ownership”. Companies named in many of them: Novavault Systems, Inc., Novavault IP Licensing Ltd. Sheets they share: Cover. 2 workbooks with 22 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example atlascloud-collaboration-patent-ownership-and-collateral-sch stands out for atlascloud, govcloud, asset, consent.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "title",
+   "collateral",
+   "meshfabric",
+   "current",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Novavault IP Licensing Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-05-31",
+   "2023-05-31"
+  ],
+  "size_chars": {
+   "smallest": 19908,
+   "largest": 140331
+  },
+  "per_document": [
+   {
+    "doc_id": 8838,
+    "file_name": "atlascloud-collaboration-patent-ownership-and-collateral-schedule-govc.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "atlascloud",
+     "govcloud",
+     "asset",
+     "consent",
+     "restriction",
+     "jointly",
+     "connector",
+     "collaboration"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "AtlasCloud Web Services, Inc."
+     ],
+     "sheets": [
+      "Column Dictionary",
+      "Master Schedule",
+      "GovCloud Connector",
+      "MeshFabric Patents"
+     ]
+    }
+   },
+   {
+    "doc_id": 8902,
+    "file_name": "patent-ownership-schedule-core-platform-families-2023-05-31.xlsx",
+    "date": "2023-05-31",
+    "distinct_terms": [
+     "vollmer",
+     "henrik",
+     "packet",
+     "assignor",
+     "indexed",
+     "form",
+     "extract",
+     "page"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Core Platform Families",
+      "Inventor Assignment Status",
+      "Assignment Packet Index",
+      "Recorded Cover Sheets"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 22,
+  "formula_status": {
+   "text": 2,
+   "unsupported": 11,
+   "computed": 9
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 8852,
+    "refs": 15,
+    "link": {
+     "doc_id": 8852,
+     "preview": "http://localhost:8765/view/8852"
+    }
+   },
+   {
+    "doc_id": 8834,
+    "refs": 1,
+    "link": {
+     "doc_id": 8834,
+     "preview": "http://localhost:8765/view/8834"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 8838,
+    "file_name": "atlascloud-collaboration-patent-ownership-and-collateral-schedule-govc.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=0"
+      }
+     },
+     {
+      "name": "Column Dictionary",
+      "rows": 23,
+      "columns": 5,
+      "headers": [
+       "Column Header",
+       "Data Type",
+       "Applies To Sheet(s)",
+       "Definition / Entry Rule",
+       "Validation Rule"
+      ],
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=1"
+      }
+     },
+     {
+      "name": "Master Schedule",
+      "rows": 3,
+      "columns": 13,
+      "headers": [
+       "Schedule Display Name",
+       "Asset Identifier",
+       "Patent or Invention Title",
+       "Asset Type (enum: issued patent, invention disclosure)",
+       "Product Workstream (enum: GovCloud, MeshFabric)",
+       "Current Owner",
+       "Ownership Percentage",
+       "Agreement Source"
+      ],
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=2"
+      }
+     },
+     {
+      "name": "GovCloud Connector",
+      "rows": 2,
+      "columns": 12,
+      "headers": [
+       "Disclosure Number / Asset Identifier",
+       "Patent or Invention Title",
+       "Product Workstream",
+       "Current Owner",
+       "Ownership Percentage",
+       "Agreement Source",
+       "Related Repositories",
+       "Jointly Developed Technology Notes"
+      ],
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=3"
+      }
+     },
+     {
+      "name": "MeshFabric Patents",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "Schedule Display Name",
+       "Asset Identifier",
+       "Patent or Invention Title",
+       "Product Workstream",
+       "Current Owner",
+       "Ownership Percentage",
+       "Agreement Source",
+       "Related Repositories"
+      ],
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=4"
+      }
+     },
+     {
+      "name": "Agreement Terms Notes",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Note ID",
+       "Agreement Source",
+       "Topic",
+       "Text",
+       "Applies to Workstream",
+       "Referenced Assets",
+       "Consent Restriction Applies"
+      ],
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=5"
+      }
+     },
+     {
+      "name": "Ownership Matrix",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Asset Identifier",
+       "Patent or Invention Title",
+       "Product Workstream",
+       "Owner",
+       "Ownership Percentage",
+       "Ownership Basis",
+       "Portfolio Administrator",
+       "Ownership Total for Asset"
+      ],
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=6"
+      }
+     },
+     {
+      "name": "Repository Map",
+      "rows": 3,
+      "columns": 8,
+      "headers": [
+       "Asset Identifier",
+       "Product Workstream",
+       "Repository Path",
+       "Component / Module",
+       "Related Asset Title",
+       "Source-Code Restriction Note ID",
+       "Consent Requirement",
+       "Operational Use Reference"
+      ],
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=7"
+      }
+     },
+     {
+      "name": "Collateral Consent Summary",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Restriction ID",
+       "Restriction Type",
+       "Assets / Workstreams",
+       "Restriction Text",
+       "Agreement Source",
+       "Consent / Notice Requirement",
+       "Related Schedule Columns"
+      ],
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=8"
+      }
+     },
+     {
+      "name": "Validation Summary",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Metric / Check",
+       "Scope",
+       "Formula / Calculation (formula text)",
+       "Expected Value",
+       "Displayed Result (formula result)",
+       "Source Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 2,
+     "unsupported": 10
+    },
+    "formulas": [
+     {
+      "sheet": "Validation Summary",
+      "sheet_index": 9,
+      "cell": "C2",
+      "formula": "=COUNTA(Master Schedule[Asset Identifier])",
+      "status": "unsupported",
+      "result": "name Master",
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=9"
+      }
+     },
+     {
+      "sheet": "Validation Summary",
+      "sheet_index": 9,
+      "cell": "C3",
+      "formula": "=COUNTIF(Master Schedule[Product Workstream],\"GovCloud\")",
+      "status": "unsupported",
+      "result": "name Master",
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=9"
+      }
+     },
+     {
+      "sheet": "Validation Summary",
+      "sheet_index": 9,
+      "cell": "C4",
+      "formula": "=COUNTIF(Master Schedule[Product Workstream],\"MeshFabric\")",
+      "status": "unsupported",
+      "result": "name Master",
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=9"
+      }
+     },
+     {
+      "sheet": "Validation Summary",
+      "sheet_index": 9,
+      "cell": "C5",
+      "formula": "=COUNTA(Ownership Matrix[Owner])",
+      "status": "unsupported",
+      "result": "name Ownership",
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=9"
+      }
+     },
+     {
+      "sheet": "Validation Summary",
+      "sheet_index": 9,
+      "cell": "C6",
+      "formula": "=SUMIF(Ownership Matrix[Asset Identifier],\"NVLT-AC-2207\",Ownership Matrix[Ownership Percentage])",
+      "status": "unsupported",
+      "result": "name Ownership",
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=9"
+      }
+     },
+     {
+      "sheet": "Validation Summary",
+      "sheet_index": 9,
+      "cell": "C7",
+      "formula": "=SUMIF(Ownership Matrix[Asset Identifier],\"US 10,412,558 B1\",Ownership Matrix[Ownership Percentage])",
+      "status": "unsupported",
+      "result": "name Ownership",
+      "link": {
+       "doc_id": 8838,
+       "preview": "http://localhost:8765/view/8838",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8838&idx=9"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 8902,
+    "file_name": "patent-ownership-schedule-core-platform-families-2023-05-31.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 8902,
+       "preview": "http://localhost:8765/view/8902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8902&idx=0"
+      }
+     },
+     {
+      "name": "Core Platform Families",
+      "rows": 66,
+      "columns": 13,
+      "headers": [
+       "Patent Number",
+       "Family Title / Docket Title",
+       "Product Family",
+       "Portfolio Classification",
+       "Current Recorded Owner / Assignee",
+       "Inventor List",
+       "Inventor Assignment Status",
+       "Vollmer Executed Assignment"
+      ],
+      "link": {
+       "doc_id": 8902,
+       "preview": "http://localhost:8765/view/8902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8902&idx=1"
+      }
+     },
+     {
+      "name": "Inventor Assignment Status",
+      "rows": 81,
+      "columns": 10,
+      "headers": [
+       "Patent Number",
+       "Inventor / Inventor Group",
+       "Current Recorded Owner / Assignee",
+       "Assignment Status",
+       "Executed Assignment Date",
+       "Vollmer Executed Assignment",
+       "Signature Page Present",
+       "Assignor Listed on Recorded Cover Sheet"
+      ],
+      "link": {
+       "doc_id": 8902,
+       "preview": "http://localhost:8765/view/8902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8902&idx=2"
+      }
+     },
+     {
+      "name": "Assignment Packet Index",
+      "rows": 66,
+      "columns": 15,
+      "headers": [
+       "Patent Number",
+       "Packet Form",
+       "Form Effective Date",
+       "Folder Path",
+       "Packet Category",
+       "Schedule A Attached",
+       "Non-Vollmer Executed Inventor Page Count",
+       "Non-Vollmer Executed Page Date"
+      ],
+      "link": {
+       "doc_id": 8902,
+       "preview": "http://localhost:8765/view/8902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8902&idx=3"
+      }
+     },
+     {
+      "name": "Recorded Cover Sheets",
+      "rows": 66,
+      "columns": 11,
+      "headers": [
+       "Patent Number",
+       "Cover Sheet Title",
+       "Nature of Conveyance",
+       "Receiving Party / Assignee",
+       "Receiving Party Address",
+       "Applicant Affiliate / Correspondence Company",
+       "Assignor List Summary",
+       "Dr. Henrik Vollmer Listed as Assignor"
+      ],
+      "link": {
+       "doc_id": 8902,
+       "preview": "http://localhost:8765/view/8902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8902&idx=4"
+      }
+     },
+     {
+      "name": "Collateral Review Summary",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Metric",
+       "Formula / Value (formula/text)",
+       "Basis"
+      ],
+      "link": {
+       "doc_id": 8902,
+       "preview": "http://localhost:8765/view/8902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8902&idx=5"
+      }
+     },
+     {
+      "name": "Reference Lists",
+      "rows": 21,
+      "columns": 4,
+      "headers": [
+       "Reference Category",
+       "Allowed Value / Reference",
+       "Source Document or Record",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 8902,
+       "preview": "http://localhost:8765/view/8902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8902&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 9,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "B13",
+      "formula": "=COUNTA('Core Platform Families'!A2:A1000)",
+      "status": "computed",
+      "result": "65",
+      "link": {
+       "doc_id": 8902,
+       "preview": "http://localhost:8765/view/8902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8902&idx=0"
+      }
+     },
+     {
+      "sheet": "Collateral Review Summary",
+      "sheet_index": 5,
+      "cell": "B3",
+      "formula": "=COUNTA('Core Platform Families'!A2:A1000)",
+      "status": "computed",
+      "result": "65",
+      "link": {
+       "doc_id": 8902,
+       "preview": "http://localhost:8765/view/8902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8902&idx=5"
+      }
+     },
+     {
+      "sheet": "Collateral Review Summary",
+      "sheet_index": 5,
+      "cell": "B4",
+      "formula": "=COUNTIF('Core Platform Families'!E2:E1000,\"Novavault IP Licensing Ltd.\")",
+      "status": "computed",
+      "result": "65",
+      "link": {
+       "doc_id": 8902,
+       "preview": "http://localhost:8765/view/8902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8902&idx=5"
+      }
+     },
+     {
+      "sheet": "Collateral Review Summary",
+      "sheet_index": 5,
+      "cell": "B5",
+      "formula": "=COUNTA(UNIQUE('Core Platform Families'!C2:C1000))",
+      "status": "unsupported",
+      "result": "function UNIQUE",
+      "link": {
+       "doc_id": 8902,
+       "preview": "http://localhost:8765/view/8902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8902&idx=5"
+      }
+     },
+     {
+      "sheet": "Collateral Review Summary",
+      "sheet_index": 5,
+      "cell": "B6",
+      "formula": "=COUNTIFS('Core Platform Families'!F2:F1000,\"*Dr. Henrik Vollmer*\",'Core Platform Families'!H2:H1000,\"\")",
+      "status": "computed",
+      "result": "0",
+      "link": {
+       "doc_id": 8902,
+       "preview": "http://localhost:8765/view/8902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8902&idx=5"
+      }
+     },
+     {
+      "sheet": "Collateral Review Summary",
+      "sheet_index": 5,
+      "cell": "B7",
+      "formula": "=COUNTIFS('Inventor Assignment Status'!B2:B1000,\"Dr. Henrik Vollmer\",'Inventor Assignment Status'!F2:F1000,\"\")",
+      "status": "computed",
+      "result": "0",
+      "link": {
+       "doc_id": 8902,
+       "preview": "http://localhost:8765/view/8902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8902&idx=5"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 8838,
+   "file_name": "atlascloud-collaboration-patent-ownership-and-collateral-schedule-govc.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/6.0 Intellectual Property and Product Technology/6.1 Patent Portfolio and Invention Assignments/atlascloud-collaboration-patent-ownership-and-collateral-schedule-govc.xlsx",
+   "preview": "http://localhost:8765/view/8838"
+  },
+  {
+   "doc_id": 8902,
+   "file_name": "patent-ownership-schedule-core-platform-families-2023-05-31.xlsx",
+   "type": "xlsx",
+   "date": "2023-05-31",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/6.0 Intellectual Property and Product Technology/6.1 Patent Portfolio and Invention Assignments/patent-ownership-schedule-core-platform-families-2023-05-31.xlsx",
+   "preview": "http://localhost:8765/view/8902"
+  }
+ ],
+ "search_text": "patent ownership enterprise-software-diversification 6.0 Intellectual Property and Product Technology/6.1 Patent Portfolio and Invention Assignments 2 documents (2 xlsx) in “6.0 Intellectual Property and Product Technology/6.1 Patent Portfolio and Invention Assignments” share the phrase “patent ownership”. Companies named in many of them: Novavault Systems, Inc., Novavault IP Licensing Ltd. Sheets they share: Cover. 2 workbooks with 22 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example atlascloud-collaboration-patent-ownership-and-collateral-sch stands out for atlascloud, govcloud, asset, consent. cover field text value workbook title collateral meshfabric current effective Novavault Systems, Inc. Novavault IP Licensing Ltd."
+}

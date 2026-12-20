@@ -1,0 +1,808 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/9-0-real-property-and-facilities-9-4-rent-ledgers-invoices-and-access-records/torre-marina",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records",
+ "cluster_phrase": "torre marina",
+ "cluster_slug": "torre-marina",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "xlsx": 2,
+  "eml": 1
+ },
+ "summary": {
+  "text": "3 documents (2 xlsx, 1 eml) in “9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records” share the phrase “torre marina”. They run from 2023 to 2024. Companies named in many of them: Kestrel Suriveña Exploration Ltd., Puerto Corentyne Torre Marina S.A. They contain 12 dollar amounts, from $24,700 to $900,000, and 0 percentages. Sheets they share: Invoice Line Items, Data Dictionary. 2 workbooks with 53 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example torre-marina-2023-service-charge-reconciliation-invoice.xlsx stands out for invoice, reconciliation, payment, line.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "text",
+   "date",
+   "service",
+   "charge",
+   "landlord",
+   "type",
+   "reference",
+   "puerto",
+   "corentyne",
+   "tenant"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Suriveña Exploration Ltd.",
+    "documents": 3
+   },
+   {
+    "name": "Puerto Corentyne Torre Marina S.A.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Invoice Line Items",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Dictionary",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value / Formula",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Rows Included",
+    "workbooks": 2
+   },
+   {
+    "name": "Metric",
+    "workbooks": 2
+   },
+   {
+    "name": "Line No.",
+    "workbooks": 2
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Facility ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Display Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Definition / Calculation",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Currency / Unit",
+    "workbooks": 2
+   },
+   {
+    "name": "Applies To",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 5582,
+   "largest": 22762
+  },
+  "per_document": [
+   {
+    "doc_id": 22979,
+    "file_name": "torre-marina-2023-service-charge-reconciliation-invoice.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "invoice",
+     "reconciliation",
+     "payment",
+     "line",
+     "remittance",
+     "korp",
+     "items",
+     "number"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Header",
+      "Invoice Face",
+      "Reconciliation Detail",
+      "Payment & Remittance"
+     ]
+    }
+   },
+   {
+    "doc_id": 22980,
+    "file_name": "torre-marina-2024-municipal-levy-and-infrastructure-charge-invoice.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "invoice",
+     "line",
+     "korp",
+     "levy",
+     "infrastructure",
+     "items",
+     "municipal",
+     "support"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Scope",
+      "Printable Invoice",
+      "Charge Support",
+      "AP Coding Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 22981,
+    "file_name": "torre-marina-propiedades-s-a-puerto-corentyne-service-charge-cure-noti.eml",
+    "date": null,
+    "distinct_terms": [
+     "cure",
+     "propiedades",
+     "notice",
+     "requested",
+     "content",
+     "administration",
+     "payment",
+     "statement"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Torre Marina Propiedades S.A. - Puerto Corentyne Service Charge Cure Notice - 2024-05-06.pdf",
+      "2. Kestrel Suriveña - 2023 Common-Area and Security Service Charge Statement.pdf",
+      "Content-Transfer-Encoding: 8bit",
+      "TORRE MARINA PROPIEDADES, S.A."
+     ],
+     "numbers": [
+      "$900,000",
+      "$92,500",
+      "$24,700",
+      "$117,200"
+     ],
+     "companies": [
+      "Torre Marina Propiedades, S.A.",
+      "Torre Marina Propiedades S.A."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 3,
+   "money": 12
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$900,000",
+    "context": "Annual base rent: US$900,000.",
+    "link": {
+     "doc_id": 22981,
+     "preview": "http://localhost:8765/view/22981?q=%22900000%22",
+     "line": 15
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$900,000",
+    "context": "Annual base rent: US$900,000",
+    "link": {
+     "doc_id": 22981,
+     "preview": "http://localhost:8765/view/22981?q=%22900000%22",
+     "line": 73
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$117,200",
+    "context": "Total cure amount requested: US$117,200.",
+    "link": {
+     "doc_id": 22981,
+     "preview": "http://localhost:8765/view/22981?q=%22117200%22",
+     "line": 20
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$92,500",
+    "context": "Unpaid 2023 common-area and security service charge: US$92,500.",
+    "link": {
+     "doc_id": 22981,
+     "preview": "http://localhost:8765/view/22981?q=%2292500%22",
+     "line": 18
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$24,700",
+    "context": "Interest and administrative charges: US$24,700.",
+    "link": {
+     "doc_id": 22981,
+     "preview": "http://localhost:8765/view/22981?q=%2224700%22",
+     "line": 19
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$24,700",
+   "$900,000"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 53,
+  "formula_status": {
+   "computed": 41,
+   "ok": 3,
+   "unsupported": 6,
+   "error": 3
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 22979,
+    "file_name": "torre-marina-2023-service-charge-reconciliation-invoice.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover & Header",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Header Field",
+       "Header Value",
+       "Display Value",
+       "Source / Basis"
+      ],
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=0"
+      }
+     },
+     {
+      "name": "Invoice Face",
+      "rows": 19,
+      "columns": 5,
+      "headers": [
+       "Invoice Section",
+       "Label",
+       "Value",
+       "Display Value",
+       "Print Area Placement"
+      ],
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=1"
+      }
+     },
+     {
+      "name": "Invoice Line Items",
+      "rows": 3,
+      "columns": 14,
+      "headers": [
+       "Line No.",
+       "Invoice Number",
+       "Lease Reference",
+       "Facility ID",
+       "Charge Description",
+       "Service-Charge Period Start",
+       "Service-Charge Period End",
+       "Base Amount"
+      ],
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=2"
+      }
+     },
+     {
+      "name": "Reconciliation Detail",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Reconciliation Line No.",
+       "Cost Category",
+       "Category Description",
+       "Service-Charge Period Start",
+       "Service-Charge Period End",
+       "Actual 2023 Allocated Amount",
+       "Estimated 2023 Billed Amount",
+       "Reconciliation Charge / (Credit) (formula)"
+      ],
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=3"
+      }
+     },
+     {
+      "name": "Payment & Remittance",
+      "rows": 17,
+      "columns": 5,
+      "headers": [
+       "Payment Field",
+       "Value",
+       "Display Value",
+       "Currency / Unit",
+       "Instructions / Notes"
+      ],
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=4"
+      }
+     },
+     {
+      "name": "Lease & Premises Reference",
+      "rows": 23,
+      "columns": 4,
+      "headers": [
+       "Reference Field",
+       "Value",
+       "Display / Notes",
+       "Source Workbook / Tab"
+      ],
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=5"
+      }
+     },
+     {
+      "name": "AP Ledger Coding",
+      "rows": 22,
+      "columns": 4,
+      "headers": [
+       "AP Field",
+       "Value",
+       "Currency / Unit",
+       "Basis"
+      ],
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=6"
+      }
+     },
+     {
+      "name": "Invoice Summary",
+      "rows": 22,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Value / Formula",
+       "Currency / Unit",
+       "Rows Included"
+      ],
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=7"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 33,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies To",
+       "Definition / Calculation"
+      ],
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 29,
+     "ok": 1,
+     "unsupported": 6
+    },
+    "formulas": [
+     {
+      "sheet": "Invoice Line Items",
+      "sheet_index": 2,
+      "cell": "K2",
+      "formula": "=H2+I2",
+      "status": "ok",
+      "result": "76300 (76,300)",
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=2"
+      }
+     },
+     {
+      "sheet": "Cover & Header",
+      "sheet_index": 0,
+      "cell": "B14",
+      "formula": "=DATE(2024,2,29)-DATE(2024,1,31)",
+      "status": "unsupported",
+      "result": "function DATE",
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover & Header",
+      "sheet_index": 0,
+      "cell": "B16",
+      "formula": "=SUM('Invoice Line Items'!K2:K2)",
+      "status": "computed",
+      "result": "0",
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=0"
+      }
+     },
+     {
+      "sheet": "Invoice Face",
+      "sheet_index": 1,
+      "cell": "C15",
+      "formula": "=SUM('Reconciliation Detail'!H2:H6)",
+      "status": "computed",
+      "result": "0",
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=1"
+      }
+     },
+     {
+      "sheet": "Invoice Face",
+      "sheet_index": 1,
+      "cell": "C16",
+      "formula": "=SUM('Invoice Line Items'!I2:I2)",
+      "status": "computed",
+      "result": "0",
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=1"
+      }
+     },
+     {
+      "sheet": "Invoice Face",
+      "sheet_index": 1,
+      "cell": "C17",
+      "formula": "=SUM('Invoice Line Items'!K2:K2)",
+      "status": "computed",
+      "result": "0",
+      "link": {
+       "doc_id": 22979,
+       "preview": "http://localhost:8765/view/22979",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22979&idx=1"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 22980,
+    "file_name": "torre-marina-2024-municipal-levy-and-infrastructure-charge-invoice.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover & Scope",
+      "rows": 14,
+      "columns": 4,
+      "headers": [
+       "Control Item",
+       "Value",
+       "Effective Date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 22980,
+       "preview": "http://localhost:8765/view/22980",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22980&idx=0"
+      }
+     },
+     {
+      "name": "Printable Invoice",
+      "rows": 12,
+      "columns": 8,
+      "headers": [
+       "Invoice Area",
+       "Field / Line Item",
+       "Display Value",
+       "Amount",
+       "Currency",
+       "Invoice Date",
+       "Tenant Billing Account",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 22980,
+       "preview": "http://localhost:8765/view/22980",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22980&idx=1"
+      }
+     },
+     {
+      "name": "Invoice Line Items",
+      "rows": 4,
+      "columns": 19,
+      "headers": [
+       "Line No.",
+       "Line Type",
+       "Invoice Reference",
+       "Invoice Date",
+       "Facility ID",
+       "Tenant Billing Account",
+       "Landlord",
+       "Tenant"
+      ],
+      "link": {
+       "doc_id": 22980,
+       "preview": "http://localhost:8765/view/22980",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22980&idx=2"
+      }
+     },
+     {
+      "name": "Charge Support",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Support Line ID",
+       "Facility ID",
+       "Tenant Billing Account",
+       "Charge Year",
+       "Charge Period",
+       "Premises",
+       "Support Description",
+       "Landlord Billed Amount"
+      ],
+      "link": {
+       "doc_id": 22980,
+       "preview": "http://localhost:8765/view/22980",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22980&idx=3"
+      }
+     },
+     {
+      "name": "AP Coding Detail",
+      "rows": 4,
+      "columns": 13,
+      "headers": [
+       "AP Coding Line",
+       "Invoice Reference",
+       "Invoice Date",
+       "Payee / Landlord",
+       "Bill-To Tenant",
+       "Facility ID",
+       "Tenant Billing Account",
+       "Premises"
+      ],
+      "link": {
+       "doc_id": 22980,
+       "preview": "http://localhost:8765/view/22980",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22980&idx=4"
+      }
+     },
+     {
+      "name": "Lease Facility Cross-Ref",
+      "rows": 4,
+      "columns": 15,
+      "headers": [
+       "Reference Source",
+       "Source Effective / Current Date",
+       "Facility ID",
+       "Property Name",
+       "Tenant Legal Name",
+       "Invoice Landlord",
+       "Premises / Address",
+       "Area Amount"
+      ],
+      "link": {
+       "doc_id": 22980,
+       "preview": "http://localhost:8765/view/22980",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22980&idx=5"
+      }
+     },
+     {
+      "name": "Reconciliation Summary",
+      "rows": 12,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Value / Formula",
+       "Currency / Unit",
+       "Rows Included",
+       "Calculation Notes"
+      ],
+      "link": {
+       "doc_id": 22980,
+       "preview": "http://localhost:8765/view/22980",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22980&idx=6"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 22,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies To",
+       "Definition / Calculation"
+      ],
+      "link": {
+       "doc_id": 22980,
+       "preview": "http://localhost:8765/view/22980",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22980&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 12,
+     "error": 3,
+     "ok": 2
+    },
+    "formulas": [
+     {
+      "sheet": "AP Coding Detail",
+      "sheet_index": 4,
+      "cell": "M2",
+      "formula": "=K2",
+      "status": "ok",
+      "result": "31750 (31,750)",
+      "link": {
+       "doc_id": 22980,
+       "preview": "http://localhost:8765/view/22980",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22980&idx=4"
+      }
+     },
+     {
+      "sheet": "AP Coding Detail",
+      "sheet_index": 4,
+      "cell": "M3",
+      "formula": "=K3",
+      "status": "ok",
+      "result": "21150 (21,150)",
+      "link": {
+       "doc_id": 22980,
+       "preview": "http://localhost:8765/view/22980",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22980&idx=4"
+      }
+     },
+     {
+      "sheet": "Printable Invoice",
+      "sheet_index": 1,
+      "cell": "D10",
+      "formula": "=SUM(D8:D9)",
+      "status": "computed",
+      "result": "52900 (52,900)",
+      "link": {
+       "doc_id": 22980,
+       "preview": "http://localhost:8765/view/22980",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22980&idx=1"
+      }
+     },
+     {
+      "sheet": "Invoice Line Items",
+      "sheet_index": 2,
+      "cell": "O4",
+      "formula": "=SUM(O2:O3)",
+      "status": "computed",
+      "result": "52900 (52,900)",
+      "link": {
+       "doc_id": 22980,
+       "preview": "http://localhost:8765/view/22980",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22980&idx=2"
+      }
+     },
+     {
+      "sheet": "Invoice Line Items",
+      "sheet_index": 2,
+      "cell": "S4",
+      "formula": "=O4-SUM(O2:O3)",
+      "status": "error",
+      "result": "#VALUE!",
+      "link": {
+       "doc_id": 22980,
+       "preview": "http://localhost:8765/view/22980",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22980&idx=2"
+      }
+     },
+     {
+      "sheet": "Charge Support",
+      "sheet_index": 3,
+      "cell": "L2",
+      "formula": "=I2-'Invoice Line Items'!O2",
+      "status": "computed",
+      "result": "0",
+      "link": {
+       "doc_id": 22980,
+       "preview": "http://localhost:8765/view/22980",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22980&idx=3"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 22979,
+   "file_name": "torre-marina-2023-service-charge-reconciliation-invoice.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records/torre-marina-2023-service-charge-reconciliation-invoice.xlsx",
+   "preview": "http://localhost:8765/view/22979"
+  },
+  {
+   "doc_id": 22980,
+   "file_name": "torre-marina-2024-municipal-levy-and-infrastructure-charge-invoice.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records/torre-marina-2024-municipal-levy-and-infrastructure-charge-invoice.xlsx",
+   "preview": "http://localhost:8765/view/22980"
+  },
+  {
+   "doc_id": 22981,
+   "file_name": "torre-marina-propiedades-s-a-puerto-corentyne-service-charge-cure-noti.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records/torre-marina-propiedades-s-a-puerto-corentyne-service-charge-cure-noti.eml",
+   "preview": "http://localhost:8765/view/22981"
+  }
+ ],
+ "search_text": "torre marina oil-gas-horizontal-merger 9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records 3 documents (2 xlsx, 1 eml) in “9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records” share the phrase “torre marina”. They run from 2023 to 2024. Companies named in many of them: Kestrel Suriveña Exploration Ltd., Puerto Corentyne Torre Marina S.A. They contain 12 dollar amounts, from $24,700 to $900,000, and 0 percentages. Sheets they share: Invoice Line Items, Data Dictionary. 2 workbooks with 53 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example torre-marina-2023-service-charge-reconciliation-invoice.xlsx stands out for invoice, reconciliation, payment, line. text date service charge landlord type reference puerto corentyne tenant Kestrel Suriveña Exploration Ltd. Puerto Corentyne Torre Marina S.A."
+}

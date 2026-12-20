@@ -1,0 +1,679 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/6-0-tax-6-3-transfer-pricing-and-intercompany/technology-access-fee",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "6.0 Tax/6.3 Transfer Pricing and Intercompany",
+ "cluster_phrase": "technology access fee",
+ "cluster_slug": "technology-access-fee",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 docx) in “6.0 Tax/6.3 Transfer Pricing and Intercompany” share the phrase “technology access fee”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Kestrel Biotherapeutics International GmbH. 7 tables in 1 document. 1 workbooks with 16 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-u-s-ip-royalty-and-technology-access-fee-accrual-ledg stands out for accrual, text, payor, payee.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "value",
+   "date",
+   "number",
+   "currency",
+   "notes",
+   "title",
+   "royalty",
+   "ledger",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Biotherapeutics International GmbH",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 25701,
+   "largest": 69943
+  },
+  "per_document": [
+   {
+    "doc_id": 25371,
+    "file_name": "fy2022-u-s-ip-royalty-and-technology-access-fee-accrual-ledger.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "accrual",
+     "text",
+     "payor",
+     "payee",
+     "kesb",
+     "posting",
+     "fiscal",
+     "sumif"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics K.K.",
+      "Kestrel Biotherapeutics UK Ltd.",
+      "FY2022 Q1 Kestrel Biotherapeutics K.K."
+     ],
+     "sheets": [
+      "Cover",
+      "Agreement Terms",
+      "Source Sales Input",
+      "Accrual Ledger"
+     ]
+    }
+   },
+   {
+    "doc_id": 25404,
+    "file_name": "technology-access-fee-and-royalty-settlement-side-letter.docx",
+    "date": null,
+    "distinct_terms": [
+     "side",
+     "letter",
+     "package",
+     "level",
+     "support",
+     "must",
+     "accounting",
+     "workpapers"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "TECHNOLOGY ACCESS FEE AND ROYALTY SETTLEMENT SIDE LETTER",
+      "Kestrel Biotherapeutics International GmbH a Swiss GmbH as Licensee",
+      "1.  Preamble",
+      "2.  Recitals"
+     ],
+     "numbers": [
+      "10.0%",
+      "10.0%",
+      "3.0%",
+      "3.0%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 40,
+   "quantity": 18
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [
+   {
+    "text": "10.0%",
+    "occurrences": 20
+   },
+   {
+    "text": "3.0%",
+    "occurrences": 19
+   },
+   {
+    "text": "13.0%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 7,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 25404,
+    "file_name": "technology-access-fee-and-royalty-settlement-side-letter.docx",
+    "table_index": 4,
+    "rows": 37,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Required Entry or Description"
+    ],
+    "first_rows": [
+     [
+      "Licensed Product",
+      "Lymvedan, Uroventix or Cerviax"
+     ],
+     [
+      "Country",
+      "Country or local market in which ex-U.S. Net Sales"
+     ]
+    ],
+    "introduced_by": "B.3 Product-Level Net Sales and Settlement Fields",
+    "summary": "37 rows x 2 columns: Field, Required Entry or Description",
+    "link": {
+     "doc_id": 25404,
+     "preview": "http://localhost:8765/view/25404?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 25404,
+    "file_name": "technology-access-fee-and-royalty-settlement-side-letter.docx",
+    "table_index": 6,
+    "rows": 19,
+    "columns": 2,
+    "header": [
+     "Documentation Category",
+     "Retention Item"
+    ],
+    "first_rows": [
+     [
+      "Governing agreement",
+      "Executed Kestrel Switzerland 2019 IP Migration, Co"
+     ],
+     [
+      "Side letter",
+      "Executed Technology Access Fee and Royalty Settlem"
+     ]
+    ],
+    "introduced_by": "This Exhibit D lists annual and quarterly documentation to be retained in Legal and Tax files to support the royalty and technology access f",
+    "summary": "19 rows x 2 columns: Documentation Category, Retention Item",
+    "link": {
+     "doc_id": 25404,
+     "preview": "http://localhost:8765/view/25404?q=%22Documentation+Category%22"
+    }
+   },
+   {
+    "doc_id": 25404,
+    "file_name": "technology-access-fee-and-royalty-settlement-side-letter.docx",
+    "table_index": 1,
+    "rows": 5,
+    "columns": 7,
+    "header": [
+     "Settlement Quarter",
+     "Reporting Period",
+     "Workpaper Preparation Deadline",
+     "Quarterly Settlement Package Due Date",
+     "Payment Due Date",
+     "Required Package Components",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Q1",
+      "January 1 – March 31",
+      "In sufficient time to support review and settlemen",
+      "Within 45 days after March 31",
+      "Within 45 days after March 31",
+      "Product-level Workpapers, royalty calculation, tec",
+      "Includes current-quarter sales and any prior-quart"
+     ],
+     [
+      "Q2",
+      "April 1 – June 30",
+      "In sufficient time to support review and settlemen",
+      "Within 45 days after June 30",
+      "Within 45 days after June 30",
+      "Product-level Workpapers, royalty calculation, tec",
+      "Includes quarter-to-date and year-to-date reconcil"
+     ]
+    ],
+    "introduced_by": "This Exhibit A provides the calendar for preparation, delivery and payment of quarterly royalty and technology-access-fee settlements under ",
+    "summary": "5 rows x 7 columns: Settlement Quarter, Reporting Period, Workpaper Preparation Deadline, Quarterly Settlement Package Due Date, Payment Due Date, Required Package Components",
+    "link": {
+     "doc_id": 25404,
+     "preview": "http://localhost:8765/view/25404?q=%22Settlement+Quarter%22"
+    }
+   },
+   {
+    "doc_id": 25404,
+    "file_name": "technology-access-fee-and-royalty-settlement-side-letter.docx",
+    "table_index": 3,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Required Entry or Description"
+    ],
+    "first_rows": [
+     [
+      "Settlement Quarter",
+      "Identify Q1, Q2, Q3 or Q4 and the applicable year"
+     ],
+     [
+      "Reporting period start date",
+      "Identify the first day of the applicable calendar "
+     ]
+    ],
+    "introduced_by": "B.2 Workpaper Header Fields",
+    "summary": "9 rows x 2 columns: Field, Required Entry or Description",
+    "link": {
+     "doc_id": 25404,
+     "preview": "http://localhost:8765/view/25404?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 25404,
+    "file_name": "technology-access-fee-and-royalty-settlement-side-letter.docx",
+    "table_index": 0,
+    "rows": 8,
+    "columns": 2,
+    "header": [
+     "Document Control Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Agreement type",
+      "Intercompany license side letter"
+     ],
+     [
+      "Subject",
+      "Royalty and technology-access-fee settlement proce"
+     ]
+    ],
+    "introduced_by": "This Side Letter confirms quarterly technology-access fee calculations, royalty settlement materials, product-level ex-U.S. Net Sales workpa",
+    "summary": "8 rows x 2 columns: Document Control Field, Entry",
+    "link": {
+     "doc_id": 25404,
+     "preview": "http://localhost:8765/view/25404?q=%22Document+Control+Field%22"
+    }
+   },
+   {
+    "doc_id": 25404,
+    "file_name": "technology-access-fee-and-royalty-settlement-side-letter.docx",
+    "table_index": 5,
+    "rows": 5,
+    "columns": 2,
+    "header": [
+     "Certification Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Settlement Quarter",
+      "To be completed for the applicable Settlement Quar"
+     ],
+     [
+      "Reporting period",
+      "To be completed for the applicable reporting perio"
+     ]
+    ],
+    "introduced_by": "C.1 Certification Information",
+    "summary": "5 rows x 2 columns: Certification Field, Entry",
+    "link": {
+     "doc_id": 25404,
+     "preview": "http://localhost:8765/view/25404?q=%22Certification+Field%22"
+    }
+   },
+   {
+    "doc_id": 25404,
+    "file_name": "technology-access-fee-and-royalty-settlement-side-letter.docx",
+    "table_index": 2,
+    "rows": 4,
+    "columns": 2,
+    "header": [
+     "Licensed Product",
+     "Workpaper Product Identifier"
+    ],
+    "first_rows": [
+     [
+      "Lymvedan",
+      "Lymvedan"
+     ],
+     [
+      "Uroventix",
+      "Uroventix"
+     ]
+    ],
+    "introduced_by": "The Workpapers must identify product-level sales only for Licensed Products under Schedule 1.1 of the 2019 Agreement. As of the effective da",
+    "summary": "4 rows x 2 columns: Licensed Product, Workpaper Product Identifier",
+    "link": {
+     "doc_id": 25404,
+     "preview": "http://localhost:8765/view/25404?q=%22Licensed+Product%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 16,
+  "formula_status": {
+   "error": 8,
+   "ok": 8
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 25559,
+    "refs": 5,
+    "link": {
+     "doc_id": 25559,
+     "preview": "http://localhost:8765/view/25559"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 25371,
+    "file_name": "fy2022-u-s-ip-royalty-and-technology-access-fee-accrual-ledger.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Currency",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=0"
+      }
+     },
+     {
+      "name": "Agreement Terms",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Term ID",
+       "Agreement Reference",
+       "Term / Value",
+       "Rate or Amount",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=1"
+      }
+     },
+     {
+      "name": "Source Sales Input",
+      "rows": 10,
+      "columns": 10,
+      "headers": [
+       "Fiscal Year",
+       "Quarter",
+       "Accrual Period Start",
+       "Accrual Period End",
+       "Source-Sales Affiliate",
+       "Affiliate Jurisdiction",
+       "Currency",
+       "Included Product Set"
+      ],
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=2"
+      }
+     },
+     {
+      "name": "Accrual Ledger",
+      "rows": 14,
+      "columns": 25,
+      "headers": [
+       "Ledger Line ID",
+       "Fiscal Year",
+       "Quarter",
+       "Accrual Period (quarter text)",
+       "Accrual Period Start",
+       "Accrual Period End",
+       "Payor",
+       "Payor Role"
+      ],
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=3"
+      }
+     },
+     {
+      "name": "Quarterly Summary",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "Fiscal Year",
+       "Quarter",
+       "Accrual Period Start",
+       "Accrual Period End",
+       "Currency",
+       "Ex-U.S. Net Sales Base",
+       "Royalty-Accrual Amount",
+       "Technology-Access Fee Amount"
+      ],
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=4"
+      }
+     },
+     {
+      "name": "Affiliate Summary",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Source-Sales Affiliate",
+       "Affiliate Jurisdiction",
+       "Fiscal Year",
+       "Currency",
+       "Ex-U.S. Net Sales Base",
+       "Royalty-Accrual Amount",
+       "Technology-Access Fee Amount",
+       "Total Accrual Amount"
+      ],
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=5"
+      }
+     },
+     {
+      "name": "GL Posting Matrix",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Posting Scenario",
+       "Posting Entity",
+       "Counterparty",
+       "Account Direction",
+       "GL Account Description",
+       "Amount Source",
+       "Currency",
+       "Posting Frequency"
+      ],
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=6"
+      }
+     },
+     {
+      "name": "Settlement Tracker",
+      "rows": 6,
+      "columns": 16,
+      "headers": [
+       "Fiscal Year",
+       "Quarter",
+       "Accrual Period End",
+       "Payor",
+       "Payor Role",
+       "Payee",
+       "Payee Role",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=7"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Control Total",
+       "Expected Amount",
+       "Ledger Formula (formula/text)",
+       "Variance Formula (formula/text)",
+       "Currency or Unit"
+      ],
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=8"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 26,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Column / Field",
+       "Data Type",
+       "Definition",
+       "Source / Calculation"
+      ],
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "error": 8,
+     "ok": 8
+    },
+    "formulas": [
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 8,
+      "cell": "C2",
+      "formula": "=SUMIF('Accrual Ledger'!A:A,\"KESB-2022-*\",'Accrual Ledger'!S:S)",
+      "status": "ok",
+      "result": "48000000 (48,000,000)",
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=8"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 8,
+      "cell": "C3",
+      "formula": "=SUMIF('Accrual Ledger'!A:A,\"KESB-2022-*\",'Accrual Ledger'!P:P)",
+      "status": "ok",
+      "result": "36923076.92",
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=8"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 8,
+      "cell": "C4",
+      "formula": "=SUMIF('Accrual Ledger'!A:A,\"KESB-2022-*\",'Accrual Ledger'!R:R)",
+      "status": "ok",
+      "result": "11076923.08",
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=8"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 8,
+      "cell": "C5",
+      "formula": "=SUMIF('Accrual Ledger'!A:A,\"KESB-2022-*\",'Accrual Ledger'!N:N)",
+      "status": "ok",
+      "result": "369230769.23",
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=8"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 8,
+      "cell": "C6",
+      "formula": "=SUMIF('Accrual Ledger'!A:A,\"KESB-2022-*\",'Accrual Ledger'!P:P)/SUMIF('Accrual Ledger'!A:A,\"KESB-2022-*\",'Accrual Ledger'!N:N)",
+      "status": "ok",
+      "result": "0.1",
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=8"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 8,
+      "cell": "C7",
+      "formula": "=SUMIF('Accrual Ledger'!A:A,\"KESB-2022-*\",'Accrual Ledger'!R:R)/SUMIF('Accrual Ledger'!A:A,\"KESB-2022-*\",'Accrual Ledger'!N:N)",
+      "status": "ok",
+      "result": "0.03",
+      "link": {
+       "doc_id": 25371,
+       "preview": "http://localhost:8765/view/25371",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25371&idx=8"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25371,
+   "file_name": "fy2022-u-s-ip-royalty-and-technology-access-fee-accrual-ledger.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.3 Transfer Pricing and Intercompany/fy2022-u-s-ip-royalty-and-technology-access-fee-accrual-ledger.xlsx",
+   "preview": "http://localhost:8765/view/25371"
+  },
+  {
+   "doc_id": 25404,
+   "file_name": "technology-access-fee-and-royalty-settlement-side-letter.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.3 Transfer Pricing and Intercompany/technology-access-fee-and-royalty-settlement-side-letter.docx",
+   "preview": "http://localhost:8765/view/25404"
+  }
+ ],
+ "search_text": "technology access fee pharma-pipeline-acquisition 6.0 Tax/6.3 Transfer Pricing and Intercompany 2 documents (1 xlsx, 1 docx) in “6.0 Tax/6.3 Transfer Pricing and Intercompany” share the phrase “technology access fee”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Kestrel Biotherapeutics International GmbH. 7 tables in 1 document. 1 workbooks with 16 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-u-s-ip-royalty-and-technology-access-fee-accrual-ledg stands out for accrual, text, payor, payee. field value date number currency notes title royalty ledger effective Kestrel Biotherapeutics, Inc. Kestrel Biotherapeutics International GmbH"
+}

@@ -1,0 +1,217 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/1-0-transaction-documents-1-3-antitrust-and-regulatory-deal-filings/scheduling-email",
+ "deal": "grocery-horizontal-merger",
+ "folder": "1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings",
+ "cluster_phrase": "scheduling email",
+ "cluster_slug": "scheduling-email",
+ "parent_cluster": "email",
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "eml": 3
+ },
+ "summary": {
+  "text": "3 documents (3 eml) in “1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings” share the phrase “scheduling email”. Companies named in many of them: Washington AG, Meritline Grocers, Inc., Colorado AG. Wording they share: “Washington State Office of the Attorney General” They contain 1 dollar amounts, from $1.3B to $1.3B, and 0 percentages. They differ in their subject matter: for example colorado-ag-expert-discovery-scheduling-email.eml stands out for expert, discovery, denver, reports.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "colorado",
+   "court",
+   "message",
+   "counsel",
+   "office",
+   "attorney",
+   "general",
+   "state",
+   "meritline"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Washington State Office of the Attorney General",
+    "documents": 2,
+    "link": {
+     "doc_id": 13687,
+     "preview": "http://localhost:8765/view/13687?q=%22Washington+State+Office+of+the+Attorney+General%22",
+     "line": 37
+    }
+   },
+   {
+    "text": "Meritline Grocers, Inc., et al., Denver District Court, Case No. 2024CV30414.",
+    "documents": 2,
+    "link": {
+     "doc_id": 13568,
+     "preview": "http://localhost:8765/view/13568?q=%22Meritline+Grocers+Inc.+et+al.+Denver+District+Court%22",
+     "line": 4
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Washington AG",
+    "documents": 3
+   },
+   {
+    "name": "Meritline Grocers, Inc.",
+    "documents": 3
+   },
+   {
+    "name": "Colorado AG",
+    "documents": 3
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 3776,
+   "largest": 10492
+  },
+  "per_document": [
+   {
+    "doc_id": 13568,
+    "file_name": "colorado-ag-expert-discovery-scheduling-email.eml",
+    "date": null,
+    "distinct_terms": [
+     "expert",
+     "discovery",
+     "denver",
+     "reports",
+     "district",
+     "trial",
+     "dates",
+     "time"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Proposed_Expert_Discovery_Schedule_2024CV30414.pdf"
+     ],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Companies, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 13687,
+    "file_name": "state-ag-joint-confidentiality-and-production-scheduling-email.eml",
+    "date": null,
+    "distinct_terms": [
+     "production",
+     "offices",
+     "pharmacy",
+     "participating",
+     "productions",
+     "pricing",
+     "confidentiality",
+     "treatment"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$1.28B"
+     ],
+     "companies": [
+      "State AG",
+      "California AG",
+      "Oregon AG"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 13695,
+    "file_name": "washington-ag-bench-trial-scheduling-email.eml",
+    "date": null,
+    "distinct_terms": [
+     "trial",
+     "findings",
+     "witness",
+     "pretrial",
+     "bench",
+     "lists",
+     "objections",
+     "fact"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "3. Witness_List_Template_24-2-01893-6_SEA.xlsx — Template for party witness disclosures."
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$1.28B",
+    "context": "Production 4 — Labor materials: Friday, April 12, 2024, at 5:00 p.m. Pacific. This production should include Cottonwood labor, workforce, CBA, and integration-planning materials relevant to the merger review; materials i",
+    "link": {
+     "doc_id": 13687,
+     "preview": "http://localhost:8765/view/13687?q=%221.28B%22",
+     "line": 12
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$1.3B",
+   "$1.3B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 13568,
+   "file_name": "colorado-ag-expert-discovery-scheduling-email.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings/colorado-ag-expert-discovery-scheduling-email.eml",
+   "preview": "http://localhost:8765/view/13568"
+  },
+  {
+   "doc_id": 13687,
+   "file_name": "state-ag-joint-confidentiality-and-production-scheduling-email.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings/state-ag-joint-confidentiality-and-production-scheduling-email.eml",
+   "preview": "http://localhost:8765/view/13687"
+  },
+  {
+   "doc_id": 13695,
+   "file_name": "washington-ag-bench-trial-scheduling-email.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings/washington-ag-bench-trial-scheduling-email.eml",
+   "preview": "http://localhost:8765/view/13695"
+  }
+ ],
+ "search_text": "scheduling email grocery-horizontal-merger 1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings 3 documents (3 eml) in “1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings” share the phrase “scheduling email”. Companies named in many of them: Washington AG, Meritline Grocers, Inc., Colorado AG. Wording they share: “Washington State Office of the Attorney General” They contain 1 dollar amounts, from $1.3B to $1.3B, and 0 percentages. They differ in their subject matter: for example colorado-ag-expert-discovery-scheduling-email.eml stands out for expert, discovery, denver, reports. subject colorado court message counsel office attorney general state meritline Washington AG Meritline Grocers, Inc. Colorado AG"
+}

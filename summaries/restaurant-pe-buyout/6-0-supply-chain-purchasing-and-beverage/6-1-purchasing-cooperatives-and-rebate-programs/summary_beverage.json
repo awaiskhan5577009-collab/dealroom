@@ -1,0 +1,483 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/6-0-supply-chain-purchasing-and-beverage-6-1-purchasing-cooperatives-and-rebate/beverage",
+ "deal": "restaurant-pe-buyout",
+ "folder": "6.0 Supply Chain Purchasing and Beverage/6.1 Purchasing Cooperatives and Rebate Programs",
+ "cluster_phrase": "beverage",
+ "cluster_slug": "beverage",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "xlsx": 1,
+  "eml": 2
+ },
+ "summary": {
+  "text": "3 documents (2 eml, 1 xlsx) in “6.0 Supply Chain Purchasing and Beverage/6.1 Purchasing Cooperatives and Rebate Programs” share the phrase “beverage”. Companies named in many of them: Meadowbrook Beverages Corporation, Franchise World Headquarters, LLC, Boardwalk Subs, Inc. They contain 3 dollar amounts, from $5.1M to $5.1M, and 0 percentages. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example beverage-program-approved-supplier-schedule-meadowbrook-and- stands out for transition, text, united, allowance.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "program",
+   "approved",
+   "supplier",
+   "xlsx",
+   "subject",
+   "supply",
+   "chain",
+   "purchasing",
+   "boardwalk",
+   "ifpc"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meadowbrook Beverages Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Franchise World Headquarters, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Boardwalk Subs, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 3988,
+   "largest": 51909
+  },
+  "per_document": [
+   {
+    "doc_id": 33282,
+    "file_name": "beverage-program-approved-supplier-schedule-meadowbrook-and-alpine-tra.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "transition",
+     "text",
+     "united",
+     "allowance",
+     "alpine",
+     "cooperative",
+     "states",
+     "strategic"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover_Control",
+      "01_Parties_Roles",
+      "02_Beverage_Category_Map",
+      "03_Program_Master"
+     ]
+    }
+   },
+   {
+    "doc_id": 33363,
+    "file_name": "meadowbrook-beverage-rebate-reporting-request-q3-2023.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "store",
+     "meadowbrook",
+     "please",
+     "reporting",
+     "allowance",
+     "case",
+     "volume",
+     "reconciliation"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Quarterly summary",
+      "2. Separation by beverage allowance category",
+      "3. Store-level case-equivalent support",
+      "4. Reconciliation to preliminary amount"
+     ],
+     "numbers": [
+      "$5.1 million",
+      "$5.1 million",
+      "$5.1 million"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 33371,
+    "file_name": "supplier-qualification-packet-alpine-springs-beverage.eml",
+    "date": null,
+    "distinct_terms": [
+     "qualification",
+     "alpine",
+     "technical",
+     "packet",
+     "springs",
+     "process",
+     "documentation",
+     "specifications"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Alpine_Boardwalk_Product_Specifications_Fountain_Beverage_SKUs_2023-08-14.pdf",
+      "2. Alpine_Boardwalk_Beverage_Product_Specifications_38_SKU_Index_2023-08-14.xlsx",
+      "3. Alpine_Boardwalk_Allergen_Statements_Beverage_Products_2023-08-14.pdf",
+      "4. Alpine_Boardwalk_QA_Certificates_Beverage_Products_2023-08-14.pdf"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 3
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$5.1 million",
+    "context": "IFPC’s preliminary Q3 2023 Meadowbrook beverage allowance amount is $5.1 million, subject to reconciliation. That figure is a preliminary accrual and working figure only, not a final agreed amount. Final treatment will d",
+    "link": {
+     "doc_id": 33363,
+     "preview": "http://localhost:8765/view/33363?q=%225.1+million%22",
+     "line": 7
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5.1 million",
+    "context": "Please reconcile Meadowbrook’s reporting to IFPC’s preliminary $5.1 million Q3 2023 Meadowbrook beverage allowance amount. Please identify variances by product category, store-level volume, timing / cutoff, payment statu",
+    "link": {
+     "doc_id": 33363,
+     "preview": "http://localhost:8765/view/33363?q=%225.1+million%22",
+     "line": 31
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5.1 million",
+    "context": "- Q3-2023_Meadowbrook_Beverage_Allowance_Reconciliation_Template.xlsx — summary reconciliation template, including tabs for fountain beverage allowances, bottled beverage allowances and cup-related allowances, and a tab ",
+    "link": {
+     "doc_id": 33363,
+     "preview": "http://localhost:8765/view/33363?q=%225.1+million%22",
+     "line": 35
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$5.1M",
+   "$5.1M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 33964,
+    "refs": 35,
+    "link": {
+     "doc_id": 33964,
+     "preview": "http://localhost:8765/view/33964"
+    }
+   },
+   {
+    "doc_id": 33288,
+    "refs": 30,
+    "link": {
+     "doc_id": 33288,
+     "preview": "http://localhost:8765/view/33288"
+    }
+   },
+   {
+    "doc_id": 33308,
+    "refs": 19,
+    "link": {
+     "doc_id": 33308,
+     "preview": "http://localhost:8765/view/33308"
+    }
+   },
+   {
+    "doc_id": 33506,
+    "refs": 4,
+    "link": {
+     "doc_id": 33506,
+     "preview": "http://localhost:8765/view/33506"
+    }
+   },
+   {
+    "doc_id": 33289,
+    "refs": 3,
+    "link": {
+     "doc_id": 33289,
+     "preview": "http://localhost:8765/view/33289"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 33282,
+    "file_name": "beverage-program-approved-supplier-schedule-meadowbrook-and-alpine-tra.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00_Cover_Control",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Control Item",
+       "Control Value",
+       "Record Source",
+       "Effective Date Applies"
+      ],
+      "link": {
+       "doc_id": 33282,
+       "preview": "http://localhost:8765/view/33282",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33282&idx=0"
+      }
+     },
+     {
+      "name": "01_Parties_Roles",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Party Legal Name",
+       "Short Name",
+       "Role in Beverage Schedule",
+       "Program Function",
+       "Jurisdiction",
+       "Primary Address",
+       "Related Agreement / Reference",
+       "Active in Schedule"
+      ],
+      "link": {
+       "doc_id": 33282,
+       "preview": "http://localhost:8765/view/33282",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33282&idx=1"
+      }
+     },
+     {
+      "name": "02_Beverage_Category_Map",
+      "rows": 10,
+      "columns": 11,
+      "headers": [
+       "Beverage Category Code",
+       "Beverage Category",
+       "Approved Product Treatment Source",
+       "Category Group",
+       "Meadowbrook Incumbent Coverage",
+       "Alpine Transition Coverage",
+       "IFPC U.S. Approved Product Treatment",
+       "Supplier Program Code(s)"
+      ],
+      "link": {
+       "doc_id": 33282,
+       "preview": "http://localhost:8765/view/33282",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33282&idx=2"
+      }
+     },
+     {
+      "name": "03_Program_Master",
+      "rows": 14,
+      "columns": 21,
+      "headers": [
+       "Program Row ID",
+       "Supplier Code",
+       "Supplier / Program Counterparty",
+       "Contract Number",
+       "Program Status",
+       "Beverage Category Code",
+       "Beverage Category",
+       "Territory"
+      ],
+      "link": {
+       "doc_id": 33282,
+       "preview": "http://localhost:8765/view/33282",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33282&idx=3"
+      }
+     },
+     {
+      "name": "04_Contracts_References",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Contract / Reference ID",
+       "Document Title",
+       "Effective Date",
+       "Parties / Related Parties",
+       "Program Coverage",
+       "Relevant Section / Schedule",
+       "Used On Supplier Codes",
+       "Status in Schedule"
+      ],
+      "link": {
+       "doc_id": 33282,
+       "preview": "http://localhost:8765/view/33282",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33282&idx=4"
+      }
+     },
+     {
+      "name": "05_Allowance_Economics",
+      "rows": 13,
+      "columns": 17,
+      "headers": [
+       "Economics Row ID",
+       "Supplier Code",
+       "Supplier / Program Counterparty",
+       "Contract Number",
+       "Program Status",
+       "Allowance Type",
+       "Amount / Rate",
+       "Rate Unit"
+      ],
+      "link": {
+       "doc_id": 33282,
+       "preview": "http://localhost:8765/view/33282",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33282&idx=5"
+      }
+     },
+     {
+      "name": "06_IFPC_Coop_Treatment",
+      "rows": 14,
+      "columns": 15,
+      "headers": [
+       "Treatment Row ID",
+       "Supplier Code",
+       "Supplier / Program Counterparty",
+       "Beverage Category Code",
+       "Beverage Category",
+       "Territory",
+       "IFPC Cooperative Treatment",
+       "Economic Benefit Type(s)"
+      ],
+      "link": {
+       "doc_id": 33282,
+       "preview": "http://localhost:8765/view/33282",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33282&idx=6"
+      }
+     },
+     {
+      "name": "07_Terms_Launch",
+      "rows": 9,
+      "columns": 12,
+      "headers": [
+       "Term Row ID",
+       "Supplier Code",
+       "Supplier / Program Counterparty",
+       "Contract Number",
+       "Territory",
+       "Term Description",
+       "Start Date",
+       "End Date"
+      ],
+      "link": {
+       "doc_id": 33282,
+       "preview": "http://localhost:8765/view/33282",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33282&idx=7"
+      }
+     },
+     {
+      "name": "08_Payment_Routing",
+      "rows": 9,
+      "columns": 13,
+      "headers": [
+       "Routing Row ID",
+       "Supplier Code",
+       "Supplier / Program Counterparty",
+       "Contract Number",
+       "Allowance Type",
+       "Payment Routing Field",
+       "Recipient / Deposit Account Field",
+       "Payment Timing"
+      ],
+      "link": {
+       "doc_id": 33282,
+       "preview": "http://localhost:8765/view/33282",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33282&idx=8"
+      }
+     },
+     {
+      "name": "09_Transition_Milestones",
+      "rows": 21,
+      "columns": 13,
+      "headers": [
+       "Milestone ID",
+       "Milestone Date",
+       "Milestone Name",
+       "Supplier / Program Counterparty",
+       "Contract Number",
+       "Territory",
+       "Beverage Category Scope",
+       "Program Action"
+      ],
+      "link": {
+       "doc_id": 33282,
+       "preview": "http://localhost:8765/view/33282",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33282&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 33282,
+   "file_name": "beverage-program-approved-supplier-schedule-meadowbrook-and-alpine-tra.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/6.0 Supply Chain Purchasing and Beverage/6.1 Purchasing Cooperatives and Rebate Programs/beverage-program-approved-supplier-schedule-meadowbrook-and-alpine-tra.xlsx",
+   "preview": "http://localhost:8765/view/33282"
+  },
+  {
+   "doc_id": 33363,
+   "file_name": "meadowbrook-beverage-rebate-reporting-request-q3-2023.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/6.0 Supply Chain Purchasing and Beverage/6.1 Purchasing Cooperatives and Rebate Programs/meadowbrook-beverage-rebate-reporting-request-q3-2023.eml",
+   "preview": "http://localhost:8765/view/33363"
+  },
+  {
+   "doc_id": 33371,
+   "file_name": "supplier-qualification-packet-alpine-springs-beverage.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/6.0 Supply Chain Purchasing and Beverage/6.1 Purchasing Cooperatives and Rebate Programs/supplier-qualification-packet-alpine-springs-beverage.eml",
+   "preview": "http://localhost:8765/view/33371"
+  }
+ ],
+ "search_text": "beverage restaurant-pe-buyout 6.0 Supply Chain Purchasing and Beverage/6.1 Purchasing Cooperatives and Rebate Programs 3 documents (2 eml, 1 xlsx) in “6.0 Supply Chain Purchasing and Beverage/6.1 Purchasing Cooperatives and Rebate Programs” share the phrase “beverage”. Companies named in many of them: Meadowbrook Beverages Corporation, Franchise World Headquarters, LLC, Boardwalk Subs, Inc. They contain 3 dollar amounts, from $5.1M to $5.1M, and 0 percentages. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example beverage-program-approved-supplier-schedule-meadowbrook-and- stands out for transition, text, united, allowance. program approved supplier xlsx subject supply chain purchasing boardwalk ifpc Meadowbrook Beverages Corporation Franchise World Headquarters, LLC Boardwalk Subs, Inc."
+}

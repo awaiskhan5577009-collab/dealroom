@@ -1,0 +1,427 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/8-0-intellectual-property-8-4-software-data-and-digital-ip-rights/companion-diagnostic",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "8.0 Intellectual Property/8.4 Software Data and Digital IP Rights",
+ "cluster_phrase": "companion diagnostic",
+ "cluster_slug": "companion-diagnostic",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "txt": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 txt, 1 docx) in “8.0 Intellectual Property/8.4 Software Data and Digital IP Rights” share the phrase “companion diagnostic”. Companies named in many of them: Sentara Diagnostics Corp., Kestrel Biotherapeutics, Inc. They contain 4 dollar amounts, from $2.0M to $21.0M, and 0 percentages. 17 tables in 1 document. They differ in their subject matter: for example companion-diagnostic-integration-hub-spdx-sample-2023-08-04. stands out for package, spdxref, dependency, spdx.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "integration",
+   "sample",
+   "effective",
+   "date",
+   "document",
+   "software",
+   "manifests",
+   "format",
+   "version",
+   "type"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentara Diagnostics Corp.",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-08-04",
+   "2023-08-04"
+  ],
+  "size_chars": {
+   "smallest": 51715,
+   "largest": 118280
+  },
+  "per_document": [
+   {
+    "doc_id": 26235,
+    "file_name": "companion-diagnostic-integration-hub-spdx-sample-2023-08-04.txt",
+    "date": "2023-08-04",
+    "distinct_terms": [
+     "package",
+     "spdxref",
+     "dependency",
+     "spdx",
+     "repository",
+     "cerviax",
+     "adapter",
+     "herantib"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "2. Repository and Party Identification",
+      "3. Hub Purpose and Interface Coverage",
+      "4. Security and Data Exclusion Statement",
+      "5. SPDX Export Scope and Namespace"
+     ],
+     "numbers": [],
+     "companies": [
+      "Lyric Biosciences, Inc.",
+      "Verdana Diagnostics GmbH",
+      "Kestrel Biotherapeutics International GmbH"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26236,
+    "file_name": "companion-diagnostic-results-gateway-api-terms-sentara-nectin-4-feed.docx",
+    "date": null,
+    "distinct_terms": [
+     "must",
+     "approved",
+     "technical",
+     "correction",
+     "error",
+     "retransmission",
+     "regulatory",
+     "legal"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Parties",
+      "Subject",
+      "Commercial Legal",
+      "Related commercial record"
+     ],
+     "numbers": [
+      "$0",
+      "$2,000,000",
+      "$21,000,000",
+      "$0"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 4
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$21,000,000",
+    "context": "$21,000,000",
+    "link": {
+     "doc_id": 26236,
+     "preview": "http://localhost:8765/view/26236?q=%2221000000%22",
+     "line": 1055
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,000,000",
+    "context": "Except for the carveouts in Section 18.3, each party’s aggregate liability arising out of or relating to these terms will not exceed $2,000,000. The cap applies in the aggregate to all claims arising under these terms, w",
+    "link": {
+     "doc_id": 26236,
+     "preview": "http://localhost:8765/view/26236?q=%222000000%22",
+     "line": 399
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$2.0M",
+   "$21.0M"
+  ]
+ },
+ "tables": {
+  "count": 17,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 26236,
+    "file_name": "companion-diagnostic-results-gateway-api-terms-sentara-nectin-4-feed.docx",
+    "table_index": 7,
+    "rows": 16,
+    "columns": 6,
+    "header": [
+     "Error Category",
+     "Automatic Retry Permitted",
+     "Correction Required",
+     "Maximum Retry Count",
+     "Expected Timing",
+     "Escalation Contact"
+    ],
+    "first_rows": [
+     [
+      "AUTH-001",
+      "No",
+      "Yes",
+      "Not applicable",
+      "Prompt Credential review",
+      "Technical operations, then IT security"
+     ],
+     [
+      "AUTH-002",
+      "No",
+      "Yes",
+      "Not applicable",
+      "Prompt access review",
+      "Technical operations, then IT security"
+     ]
+    ],
+    "introduced_by": "3.2 Retry Matrix",
+    "summary": "16 rows x 6 columns: Error Category, Automatic Retry Permitted, Correction Required, Maximum Retry Count, Expected Timing, Escalation Contact",
+    "link": {
+     "doc_id": 26236,
+     "preview": "http://localhost:8765/view/26236?q=%22Error+Category%22"
+    }
+   },
+   {
+    "doc_id": 26236,
+    "file_name": "companion-diagnostic-results-gateway-api-terms-sentara-nectin-4-feed.docx",
+    "table_index": 4,
+    "rows": 27,
+    "columns": 3,
+    "header": [
+     "Field",
+     "Requirement",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Unique message ID",
+      "Required",
+      "Unique identifier for the record transmission."
+     ],
+     [
+      "Original message ID if correction or retransmissio",
+      "Required when applicable",
+      "Prior message ID being corrected, amended, cancell"
+     ]
+    ],
+    "introduced_by": "Each result record must include the following record-level fields unless Kestrel approves an alternative mapping in Documentation or through",
+    "summary": "27 rows x 3 columns: Field, Requirement, Description",
+    "link": {
+     "doc_id": 26236,
+     "preview": "http://localhost:8765/view/26236?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 26236,
+    "file_name": "companion-diagnostic-results-gateway-api-terms-sentara-nectin-4-feed.docx",
+    "table_index": 6,
+    "rows": 16,
+    "columns": 4,
+    "header": [
+     "Error Code",
+     "Category",
+     "Description",
+     "Typical Disposition"
+    ],
+    "first_rows": [
+     [
+      "AUTH-001",
+      "Authentication",
+      "Invalid or expired Credential.",
+      "Reject; Credential correction required."
+     ],
+     [
+      "AUTH-002",
+      "Authorization",
+      "Unauthorized endpoint or folder.",
+      "Reject; access review required."
+     ]
+    ],
+    "introduced_by": "3.1 Error-Code Table",
+    "summary": "16 rows x 4 columns: Error Code, Category, Description, Typical Disposition",
+    "link": {
+     "doc_id": 26236,
+     "preview": "http://localhost:8765/view/26236?q=%22Error+Code%22"
+    }
+   },
+   {
+    "doc_id": 26236,
+    "file_name": "companion-diagnostic-results-gateway-api-terms-sentara-nectin-4-feed.docx",
+    "table_index": 3,
+    "rows": 15,
+    "columns": 3,
+    "header": [
+     "Field",
+     "Requirement",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Feed name",
+      "Required",
+      "Must identify the feed as Sentara Nectin-4 IHC Res"
+     ],
+     [
+      "Feed version",
+      "Required",
+      "Version of the feed schema or payload format used "
+     ]
+    ],
+    "introduced_by": "Each file, batch, or API message envelope must include the following file-level fields unless Kestrel Documentation specifies that an equiva",
+    "summary": "15 rows x 3 columns: Field, Requirement, Description",
+    "link": {
+     "doc_id": 26236,
+     "preview": "http://localhost:8765/view/26236?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 26236,
+    "file_name": "companion-diagnostic-results-gateway-api-terms-sentara-nectin-4-feed.docx",
+    "table_index": 14,
+    "rows": 17,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Change or onboarding event",
+      "Description of onboarding or System-Version Change"
+     ],
+     [
+      "Kestrel CDx Results Gateway version",
+      "Gateway version tested"
+     ]
+    ],
+    "introduced_by": "Exhibit C — Validation Sign-Off Form",
+    "summary": "17 rows x 2 columns: Field, Entry",
+    "link": {
+     "doc_id": 26236,
+     "preview": "http://localhost:8765/view/26236?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 26236,
+    "file_name": "companion-diagnostic-results-gateway-api-terms-sentara-nectin-4-feed.docx",
+    "table_index": 15,
+    "rows": 16,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Error report ID",
+      "Unique error report identifier"
+     ],
+     [
+      "Date/time",
+      "Date and time with time zone"
+     ]
+    ],
+    "introduced_by": "Exhibit D — Error Report Template",
+    "summary": "16 rows x 2 columns: Field, Entry",
+    "link": {
+     "doc_id": 26236,
+     "preview": "http://localhost:8765/view/26236?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 26236,
+    "file_name": "companion-diagnostic-results-gateway-api-terms-sentara-nectin-4-feed.docx",
+    "table_index": 13,
+    "rows": 13,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Feed name",
+      "Sentara Nectin-4 IHC Result Feed"
+     ],
+     [
+      "Sender",
+      "Sentara Diagnostics Corp."
+     ]
+    ],
+    "introduced_by": "Exhibit B — Transmission Manifest Template",
+    "summary": "13 rows x 2 columns: Field, Entry",
+    "link": {
+     "doc_id": 26236,
+     "preview": "http://localhost:8765/view/26236?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 26236,
+    "file_name": "companion-diagnostic-results-gateway-api-terms-sentara-nectin-4-feed.docx",
+    "table_index": 16,
+    "rows": 13,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Retransmission ID",
+      "Unique retransmission identifier"
+     ],
+     [
+      "Original message ID",
+      "Message ID of original transmission"
+     ]
+    ],
+    "introduced_by": "Exhibit E — User-Initiated Retransmission Log Template",
+    "summary": "13 rows x 2 columns: Field, Entry",
+    "link": {
+     "doc_id": 26236,
+     "preview": "http://localhost:8765/view/26236?q=%22Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 26235,
+   "file_name": "companion-diagnostic-integration-hub-spdx-sample-2023-08-04.txt",
+   "type": "txt",
+   "date": "2023-08-04",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/8.0 Intellectual Property/8.4 Software Data and Digital IP Rights/companion-diagnostic-integration-hub-spdx-sample-2023-08-04.txt",
+   "preview": "http://localhost:8765/view/26235"
+  },
+  {
+   "doc_id": 26236,
+   "file_name": "companion-diagnostic-results-gateway-api-terms-sentara-nectin-4-feed.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/8.0 Intellectual Property/8.4 Software Data and Digital IP Rights/companion-diagnostic-results-gateway-api-terms-sentara-nectin-4-feed.docx",
+   "preview": "http://localhost:8765/view/26236"
+  }
+ ],
+ "search_text": "companion diagnostic pharma-pipeline-acquisition 8.0 Intellectual Property/8.4 Software Data and Digital IP Rights 2 documents (1 txt, 1 docx) in “8.0 Intellectual Property/8.4 Software Data and Digital IP Rights” share the phrase “companion diagnostic”. Companies named in many of them: Sentara Diagnostics Corp., Kestrel Biotherapeutics, Inc. They contain 4 dollar amounts, from $2.0M to $21.0M, and 0 percentages. 17 tables in 1 document. They differ in their subject matter: for example companion-diagnostic-integration-hub-spdx-sample-2023-08-04. stands out for package, spdxref, dependency, spdx. integration sample effective date document software manifests format version type Sentara Diagnostics Corp. Kestrel Biotherapeutics, Inc."
+}

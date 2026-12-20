@@ -1,0 +1,617 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/2-0-transaction-documents-and-signing-records-2-1-merger-agreement-and-core-tran/working-capital",
+ "deal": "media-recap",
+ "folder": "2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents",
+ "cluster_phrase": "working capital",
+ "cluster_slug": "working-capital",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents” share the phrase “working capital”. Companies named in many of them: Meridian Media Group, Inc., Halcyon Pictures Holdings, LLC. 2 workbooks with 9 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example target-net-working-capital-definition-and-closing-adjustment stands out for liabilities, payable, close, closing.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "reference",
+   "workbook",
+   "title",
+   "target",
+   "definitions",
+   "methodology"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Halcyon Pictures Holdings, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Month End",
+    "workbooks": 2
+   },
+   {
+    "name": "Metric",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Amount",
+    "workbooks": 2
+   },
+   {
+    "name": "Agreement Reference",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 5376,
+   "largest": 72246
+  },
+  "per_document": [
+   {
+    "doc_id": 17581,
+    "file_name": "target-net-working-capital-definition-and-closing-adjustment-schedule.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "liabilities",
+     "payable",
+     "close",
+     "closing",
+     "final",
+     "services",
+     "trade",
+     "production"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Coastline Amusements Holdings, LLC",
+      "Coastline Cinemas, LLC",
+      "Net Coastline Cinemas, LLC"
+     ],
+     "sheets": [
+      "00 Cover Index",
+      "01 Defined Terms",
+      "02 Closing Adjustment Summary",
+      "03 NWC Calculation"
+     ]
+    }
+   },
+   {
+    "doc_id": 17582,
+    "file_name": "trailing-twelve-month-working-capital-peg-support-schedule.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "months"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "TTM NWC Summary",
+      "Peg Bridge",
+      "Monthly Rollforward"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 9,
+  "formula_status": {
+   "unsupported": 9
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 17567,
+    "refs": 274,
+    "link": {
+     "doc_id": 17567,
+     "preview": "http://localhost:8765/view/17567"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 17581,
+    "file_name": "target-net-working-capital-definition-and-closing-adjustment-schedule.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00 Cover Index",
+      "rows": 26,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Agreement Reference"
+      ],
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=0"
+      }
+     },
+     {
+      "name": "01 Defined Terms",
+      "rows": 21,
+      "columns": 6,
+      "headers": [
+       "Defined Term / Category",
+       "Treatment in Schedule",
+       "Amount at 2024-06-30",
+       "Included in Target NWC",
+       "Included in Indebtedness",
+       "Agreement Reference"
+      ],
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=1"
+      }
+     },
+     {
+      "name": "02 Closing Adjustment Summary",
+      "rows": 26,
+      "columns": 5,
+      "headers": [
+       "Line No.",
+       "Metric",
+       "Amount",
+       "Source Sheet",
+       "Agreement Reference"
+      ],
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=2"
+      }
+     },
+     {
+      "name": "03 NWC Calculation",
+      "rows": 91,
+      "columns": 14,
+      "headers": [
+       "Line ID",
+       "Balance Sheet Section",
+       "Account Category",
+       "Line Item Description",
+       "Counterparty / Operating Entity",
+       "GAAP Balance at 2024-06-30",
+       "NWC Treatment (included/excluded)",
+       "NWC Sign"
+      ],
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=3"
+      }
+     },
+     {
+      "name": "04 Current Assets Detail",
+      "rows": 37,
+      "columns": 12,
+      "headers": [
+       "Asset Category",
+       "Subledger / Account Description",
+       "Operating Entity",
+       "Counterparty",
+       "Related-Party Flag",
+       "Classification",
+       "Gross Amount at 2024-06-30",
+       "Reserve Amount at 2024-06-30"
+      ],
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=4"
+      }
+     },
+     {
+      "name": "05 Current Liabilities Detail",
+      "rows": 39,
+      "columns": 9,
+      "headers": [
+       "Liability Category",
+       "Subledger / Account Description",
+       "Operating Entity",
+       "Balance at 2024-06-30",
+       "NWC Treatment (included/excluded)",
+       "NWC Amount at 2024-06-30",
+       "Indebtedness Treatment (included/excluded)",
+       "Indebtedness Amount at 2024-06-30"
+      ],
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=5"
+      }
+     },
+     {
+      "name": "06 Excluded Categories Register",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Excluded Category",
+       "NWC Treatment",
+       "Indebtedness Treatment",
+       "Amount at 2024-06-30",
+       "Operating Entity / Segment",
+       "Reference Balance Sheet Line",
+       "Agreement Reference"
+      ],
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=6"
+      }
+     },
+     {
+      "name": "07 Indebtedness Mapping",
+      "rows": 21,
+      "columns": 8,
+      "headers": [
+       "Line ID",
+       "Debt or Liability Category",
+       "Instrument / Liability Description",
+       "Counterparty / Agent",
+       "Amount at 2024-06-30",
+       "Included in Indebtedness",
+       "Excluded by Definition",
+       "Agreement Reference"
+      ],
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=7"
+      }
+     },
+     {
+      "name": "08 Related-Party Receivables",
+      "rows": 16,
+      "columns": 11,
+      "headers": [
+       "Line ID",
+       "Counterparty",
+       "Relationship / Schedule Context",
+       "Operating Entity",
+       "Receivable Classification",
+       "Gross Receivable at 2024-06-30",
+       "Reserve at 2024-06-30",
+       "Net Receivable at 2024-06-30"
+      ],
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=8"
+      }
+     },
+     {
+      "name": "09 Monthly Peg Support",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+       "Month End",
+       "Defined Current Assets",
+       "Defined Current Liabilities",
+       "Excluded Deferred Revenue",
+       "Excluded Distributor Rebates / Service Credits / Carriage-Fee True-Ups",
+       "Included Related-Party Receivables",
+       "Net Working Capital Under Schedule 1.1",
+       "Source / Reference"
+      ],
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=9"
+      }
+     },
+     {
+      "name": "10 Closing Balance Sheet Upload",
+      "rows": 61,
+      "columns": 12,
+      "headers": [
+       "Import Batch ID",
+       "Balance Sheet Date",
+       "Legal Entity",
+       "Account Number",
+       "Account Name",
+       "Account Category",
+       "Balance",
+       "NWC Mapping Code"
+      ],
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=10"
+      }
+     },
+     {
+      "name": "11 Formula Map",
+      "rows": 36,
+      "columns": 4,
+      "headers": [
+       "Named Range / Formula Name",
+       "Formula or Value",
+       "Description",
+       "Used On Sheet"
+      ],
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 9
+    },
+    "formulas": [
+     {
+      "sheet": "11 Formula Map",
+      "sheet_index": 11,
+      "cell": "B6",
+      "formula": "=Defined_Current_Assets_2024_06_30-Defined_Current_Liabilities_2024_06_30",
+      "status": "unsupported",
+      "result": "name Defined_Current_Assets_2024_06_30",
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=11"
+      }
+     },
+     {
+      "sheet": "11 Formula Map",
+      "sheet_index": 11,
+      "cell": "B19",
+      "formula": "=Coastline_Cinemas_Receivable_Gross_2024_06_30-Coastline_Cinemas_Receivable_Reserve_2024_06_30",
+      "status": "unsupported",
+      "result": "name Coastline_Cinemas_Receivable_Gross_2024_06_30",
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=11"
+      }
+     },
+     {
+      "sheet": "11 Formula Map",
+      "sheet_index": 11,
+      "cell": "B20",
+      "formula": "=IF(NWC_Treatment=\"Included\",Balance*NWC_Sign,0)",
+      "status": "unsupported",
+      "result": "name NWC_Treatment",
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=11"
+      }
+     },
+     {
+      "sheet": "11 Formula Map",
+      "sheet_index": 11,
+      "cell": "B21",
+      "formula": "=IF(NWC_Treatment=\"Included\",Balance*NWC_Sign,0)",
+      "status": "unsupported",
+      "result": "name NWC_Treatment",
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=11"
+      }
+     },
+     {
+      "sheet": "11 Formula Map",
+      "sheet_index": 11,
+      "cell": "B26",
+      "formula": "=Estimated_Included_Current_Assets-Estimated_Included_Current_Liabilities",
+      "status": "unsupported",
+      "result": "name Estimated_Included_Current_Assets",
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=11"
+      }
+     },
+     {
+      "sheet": "11 Formula Map",
+      "sheet_index": 11,
+      "cell": "B27",
+      "formula": "=Estimated_Closing_NWC-Target_Net_Working_Capital",
+      "status": "unsupported",
+      "result": "name Estimated_Closing_NWC",
+      "link": {
+       "doc_id": 17581,
+       "preview": "http://localhost:8765/view/17581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17581&idx=11"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 17582,
+    "file_name": "trailing-twelve-month-working-capital-peg-support-schedule.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 17582,
+       "preview": "http://localhost:8765/view/17582",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17582&idx=0"
+      }
+     },
+     {
+      "name": "TTM NWC Summary",
+      "rows": 14,
+      "columns": 7,
+      "headers": [
+       "Month End",
+       "Month Number",
+       "Net Working Capital ($)",
+       "NWC in $mm",
+       "Included in TTM Average",
+       "Reference Balance Sheet Date Flag",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 17582,
+       "preview": "http://localhost:8765/view/17582",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17582&idx=1"
+      }
+     },
+     {
+      "name": "Peg Bridge",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Amount ($)",
+       "Amount in $mm",
+       "Date / Period",
+       "Source Sheet",
+       "Source Row / Formula"
+      ],
+      "link": {
+       "doc_id": 17582,
+       "preview": "http://localhost:8765/view/17582",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17582&idx=2"
+      }
+     },
+     {
+      "name": "Monthly Rollforward",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Month End",
+       "Net Working Capital ($)",
+       "Prior Month NWC ($)",
+       "Monthly Change ($)",
+       "Monthly Change (%)",
+       "Included in TTM Average"
+      ],
+      "link": {
+       "doc_id": 17582,
+       "preview": "http://localhost:8765/view/17582",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17582&idx=3"
+      }
+     },
+     {
+      "name": "NWC Methodology",
+      "rows": 9,
+      "columns": 3,
+      "headers": [
+       "Methodology Item",
+       "Treatment",
+       "Agreement Reference"
+      ],
+      "link": {
+       "doc_id": 17582,
+       "preview": "http://localhost:8765/view/17582",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17582&idx=4"
+      }
+     },
+     {
+      "name": "Checks",
+      "rows": 6,
+      "columns": 5,
+      "headers": [
+       "Check Name",
+       "Expected Value",
+       "Calculated Value",
+       "Result",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 17582,
+       "preview": "http://localhost:8765/view/17582",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17582&idx=5"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 17581,
+   "file_name": "target-net-working-capital-definition-and-closing-adjustment-schedule.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents/target-net-working-capital-definition-and-closing-adjustment-schedule.xlsx",
+   "preview": "http://localhost:8765/view/17581"
+  },
+  {
+   "doc_id": 17582,
+   "file_name": "trailing-twelve-month-working-capital-peg-support-schedule.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents/trailing-twelve-month-working-capital-peg-support-schedule.xlsx",
+   "preview": "http://localhost:8765/view/17582"
+  }
+ ],
+ "search_text": "working capital media-recap 2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents 2 documents (2 xlsx) in “2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents” share the phrase “working capital”. Companies named in many of them: Meridian Media Group, Inc., Halcyon Pictures Holdings, LLC. 2 workbooks with 9 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example target-net-working-capital-definition-and-closing-adjustment stands out for liabilities, payable, close, closing. cover field text value reference workbook title target definitions methodology Meridian Media Group, Inc. Halcyon Pictures Holdings, LLC"
+}

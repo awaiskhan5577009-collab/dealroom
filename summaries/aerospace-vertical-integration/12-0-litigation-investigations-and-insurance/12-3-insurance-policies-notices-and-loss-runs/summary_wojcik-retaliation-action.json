@@ -1,0 +1,276 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/12-0-litigation-investigations-and-insurance-12-3-insurance-policies-notices-and/wojcik-retaliation-action",
+ "deal": "aerospace-vertical-integration",
+ "folder": "12.0 Litigation Investigations and Insurance/12.3 Insurance Policies Notices and Loss Runs",
+ "cluster_phrase": "wojcik retaliation action",
+ "cluster_slug": "wojcik-retaliation-action",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “12.0 Litigation Investigations and Insurance/12.3 Insurance Policies Notices and Loss Runs” share the phrase “wojcik retaliation action”. Companies named in many of them: Prairie Aerostructures Operating LLC. Wording they share: “Prairie Aerostructures Operating LLC, United States District Court for the Western District of Washington, Case No. 2:23-cv-01893-RSL.” They contain 11 dollar amounts, from $2.0M to $89.4M, and 0 percentages. They differ in their subject matter: for example epl-claim-acknowledgment-wojcik-retaliation-action.eml stands out for retention, invoices, guidelines, billing.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "union",
+   "mutual",
+   "claim",
+   "prairie",
+   "aerostructures",
+   "operating",
+   "message",
+   "notice",
+   "prairieaerostructures"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Prairie Aerostructures Operating LLC, United States District Court for the Western District of Washington, Case No. 2:23-cv-01893-RSL.",
+    "documents": 2,
+    "link": {
+     "doc_id": 899,
+     "preview": "http://localhost:8765/view/899?q=%22Prairie+Aerostructures+Operating+LLC+United+States+District+%22",
+     "line": 6
+    }
+   },
+   {
+    "text": "Please confirm receipt at your earliest convenience.",
+    "documents": 2,
+    "link": {
+     "doc_id": 899,
+     "preview": "http://localhost:8765/view/899?q=%22Please+confirm+receipt+at+your+earliest+convenience.%22",
+     "line": 21
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Prairie Aerostructures Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 2998,
+   "largest": 5381
+  },
+  "per_document": [
+   {
+    "doc_id": 899,
+    "file_name": "epl-claim-acknowledgment-wojcik-retaliation-action.eml",
+    "date": null,
+    "distinct_terms": [
+     "retention",
+     "invoices",
+     "guidelines",
+     "billing",
+     "resolution",
+     "consent",
+     "updated",
+     "terms"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$15,000,000",
+      "$2,000,000",
+      "$2,000,000",
+      "$2,000,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 900,
+    "file_name": "epl-notice-wojcik-retaliation-action.eml",
+    "date": null,
+    "distinct_terms": [
+     "components"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Wojcik_Complaint_2023-12-11.pdf",
+      "2. Plaintiffs_Demand_2024-06-25.pdf",
+      "3. Coburn_Reilly_Status_Summary_2024-06-26.pdf",
+      "4. Defense_Costs_and_Budget_Update_2024-06-26.xlsx"
+     ],
+     "numbers": [
+      "$61,800,000",
+      "$18,600,000",
+      "$9,000,000",
+      "$89,400,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 11
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$89,400,000",
+    "context": "The stated components total $89,400,000.",
+    "link": {
+     "doc_id": 900,
+     "preview": "http://localhost:8765/view/900?q=%2289400000%22",
+     "line": 11
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$61,800,000",
+    "context": "- $61,800,000 for back pay and front pay.",
+    "link": {
+     "doc_id": 900,
+     "preview": "http://localhost:8765/view/900?q=%2261800000%22",
+     "line": 8
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$61.8M",
+    "context": "June 25, 2024 plaintiffs’ demand including the $61.8M back pay/front pay, $18.6M liquidated/exemplary relief, and $9.0M fees/notice administration components.",
+    "link": {
+     "doc_id": 900,
+     "preview": "http://localhost:8765/view/900?q=%2261.8M%22",
+     "line": 18
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$18,600,000",
+    "context": "- $18,600,000 for liquidated and exemplary relief.",
+    "link": {
+     "doc_id": 900,
+     "preview": "http://localhost:8765/view/900?q=%2218600000%22",
+     "line": 9
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$18.6M",
+    "context": "June 25, 2024 plaintiffs’ demand including the $61.8M back pay/front pay, $18.6M liquidated/exemplary relief, and $9.0M fees/notice administration components.",
+    "link": {
+     "doc_id": 900,
+     "preview": "http://localhost:8765/view/900?q=%2218.6M%22",
+     "line": 18
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,000,000",
+    "context": "Union Mutual is opening the matter under Union Mutual EPL Policy No. UME-EPL-23-5590. The EPL policy aggregate limit is $15,000,000. The EPL retention is $2,000,000. Claim handling remains subject to the policy’s terms, ",
+    "link": {
+     "doc_id": 899,
+     "preview": "http://localhost:8765/view/899?q=%2215000000%22",
+     "line": 9
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$9,000,000",
+    "context": "- $9,000,000 for fees and notice administration.",
+    "link": {
+     "doc_id": 900,
+     "preview": "http://localhost:8765/view/900?q=%229000000%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$9.0M",
+    "context": "June 25, 2024 plaintiffs’ demand including the $61.8M back pay/front pay, $18.6M liquidated/exemplary relief, and $9.0M fees/notice administration components.",
+    "link": {
+     "doc_id": 900,
+     "preview": "http://localhost:8765/view/900?q=%229.0M%22",
+     "line": 18
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,000,000",
+    "context": "Union Mutual is opening the matter under Union Mutual EPL Policy No. UME-EPL-23-5590. The EPL policy aggregate limit is $15,000,000. The EPL retention is $2,000,000. Claim handling remains subject to the policy’s terms, ",
+    "link": {
+     "doc_id": 899,
+     "preview": "http://localhost:8765/view/899?q=%222000000%22",
+     "line": 9
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,000,000",
+    "context": "Peter, please provide Coburn Reilly’s current rate sheet, matter staffing list, unpaid invoices to date, paid invoices to date, updated litigation budget, next-90-day defense plan, anticipated mediation or settlement mil",
+    "link": {
+     "doc_id": 899,
+     "preview": "http://localhost:8765/view/899?q=%222000000%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,000,000",
+    "context": "Cynthia, please confirm Prairie’s internal claim contact for UME-24-0442, current retention tracking for the $2,000,000 retention, and whether any additional claim materials have been received since the June 26 tender.",
+    "link": {
+     "doc_id": 899,
+     "preview": "http://localhost:8765/view/899?q=%222000000%22",
+     "line": 15
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$2.0M",
+   "$89.4M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 899,
+   "file_name": "epl-claim-acknowledgment-wojcik-retaliation-action.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/12.0 Litigation Investigations and Insurance/12.3 Insurance Policies Notices and Loss Runs/epl-claim-acknowledgment-wojcik-retaliation-action.eml",
+   "preview": "http://localhost:8765/view/899"
+  },
+  {
+   "doc_id": 900,
+   "file_name": "epl-notice-wojcik-retaliation-action.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/12.0 Litigation Investigations and Insurance/12.3 Insurance Policies Notices and Loss Runs/epl-notice-wojcik-retaliation-action.eml",
+   "preview": "http://localhost:8765/view/900"
+  }
+ ],
+ "search_text": "wojcik retaliation action aerospace-vertical-integration 12.0 Litigation Investigations and Insurance/12.3 Insurance Policies Notices and Loss Runs 2 documents (2 eml) in “12.0 Litigation Investigations and Insurance/12.3 Insurance Policies Notices and Loss Runs” share the phrase “wojcik retaliation action”. Companies named in many of them: Prairie Aerostructures Operating LLC. Wording they share: “Prairie Aerostructures Operating LLC, United States District Court for the Western District of Washington, Case No. 2:23-cv-01893-RSL.” They contain 11 dollar amounts, from $2.0M to $89.4M, and 0 percentages. They differ in their subject matter: for example epl-claim-acknowledgment-wojcik-retaliation-action.eml stands out for retention, invoices, guidelines, billing. subject union mutual claim prairie aerostructures operating message notice prairieaerostructures Prairie Aerostructures Operating LLC"
+}

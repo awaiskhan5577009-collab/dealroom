@@ -1,0 +1,693 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/12-0-regulatory-antitrust-and-trade-compliance-12-4-export-controls-sanctions-an/restricted-territory",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "12.0 Regulatory Antitrust and Trade Compliance/12.4 Export Controls Sanctions and Payee Screening",
+ "cluster_phrase": "restricted territory",
+ "cluster_slug": "restricted-territory",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “12.0 Regulatory Antitrust and Trade Compliance/12.4 Export Controls Sanctions and Payee Screening” share the phrase “restricted territory”. Companies named in many of them: Palisade Interactive, Inc. 2 workbooks with 345 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example geo-ip-restricted-territory-billing-exceptions-register-2022 stands out for exceptions, register, month, countifs.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "field",
+   "text",
+   "value",
+   "date",
+   "report",
+   "title",
+   "billing",
+   "through",
+   "identification"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Fiscal Year",
+    "workbooks": 2
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 21022,
+   "largest": 70481
+  },
+  "per_document": [
+   {
+    "doc_id": 10864,
+    "file_name": "geo-ip-restricted-territory-billing-exceptions-register-2022-through-a.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "exceptions",
+     "register",
+     "month",
+     "countifs",
+     "remediation",
+     "country",
+     "timestamp",
+     "version"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Exceptions_Register",
+      "AP_Payee_Screening_Ledger",
+      "Remediation_Status_Codes"
+     ]
+    }
+   },
+   {
+    "doc_id": 10870,
+    "file_name": "restricted-territory-gross-receipts-ledger-2022-through-q2-2023.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "receipts",
+     "digital",
+     "quarter",
+     "purchases",
+     "sales",
+     "update",
+     "mappings",
+     "failed"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Title",
+      "01_Source_System_Ledger",
+      "02_Territory_Summary",
+      "03_Quarter_Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 345,
+  "formula_status": {
+   "text": 126,
+   "unsupported": 213,
+   "ok": 6
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 10864,
+    "file_name": "geo-ip-restricted-territory-billing-exceptions-register-2022-through-a.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Workbook Field",
+       "Value",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=0"
+      }
+     },
+     {
+      "name": "Exceptions_Register",
+      "rows": 2,
+      "columns": 31,
+      "headers": [
+       "Exception Record ID",
+       "Source Ledger (enum: Billing Operations/AP)",
+       "Billing Flow (enum: storefront/in-game wallet/AP payee)",
+       "Account ID Hash (SHA-256 text)",
+       "Transaction ID Hash (SHA-256 text)",
+       "Transaction Timestamp UTC",
+       "Fiscal Year",
+       "Fiscal Month"
+      ],
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=1"
+      }
+     },
+     {
+      "name": "AP_Payee_Screening_Ledger",
+      "rows": 2,
+      "columns": 20,
+      "headers": [
+       "AP Exception Record ID",
+       "Payment Batch ID Hash (SHA-256 text)",
+       "Payee ID Hash (SHA-256 text)",
+       "Payee Type (enum text)",
+       "Paying Entity",
+       "Payment Timestamp UTC",
+       "Bank Country (ISO country/territory code text)",
+       "Payee Account Country (ISO country/territory code text)"
+      ],
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=2"
+      }
+     },
+     {
+      "name": "Remediation_Status_Codes",
+      "rows": 6,
+      "columns": 5,
+      "headers": [
+       "Remediation Status",
+       "Status Meaning",
+       "Posting/Event Trigger",
+       "Closed Flag Default",
+       "Sort Order"
+      ],
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=3"
+      }
+     },
+     {
+      "name": "Exception_Reason_Codes",
+      "rows": 11,
+      "columns": 5,
+      "headers": [
+       "Exception Reason",
+       "Reason Description",
+       "Applies to Billing Flow",
+       "Primary Country Field",
+       "Default Remediation Status"
+      ],
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=4"
+      }
+     },
+     {
+      "name": "Restricted_Territory_Tags",
+      "rows": 22,
+      "columns": 10,
+      "headers": [
+       "Sanctions Territory Tag",
+       "Country/Territory Code",
+       "Country/Territory Label",
+       "Applies to Billing Country",
+       "Applies to IP Country",
+       "Applies to Account Country",
+       "Applies to Bank Country",
+       "Effective From"
+      ],
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=5"
+      }
+     },
+     {
+      "name": "GeoIP_Feed_Versions",
+      "rows": 25,
+      "columns": 8,
+      "headers": [
+       "Geo-IP Vendor Feed Version",
+       "Feed Effective From UTC",
+       "Feed Effective To UTC",
+       "Import Timestamp UTC",
+       "Feed File Hash (SHA-256 text)",
+       "Imported By Function",
+       "Country/Territory Mapping Change Count",
+       "Exception Record Count"
+      ],
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=6"
+      }
+     },
+     {
+      "name": "Storefront_Channel_Map",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Storefront",
+       "Business Unit / Platform",
+       "Billing Flow (enum: storefront/in-game wallet)",
+       "Storefront Billing Exceptions Eligible",
+       "In-Game Wallet Billing Exceptions Eligible",
+       "Typical Product / Title",
+       "Currency Family",
+       "Active From"
+      ],
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=7"
+      }
+     },
+     {
+      "name": "Monthly_Status_Summary",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Fiscal Month",
+       "Billing Flow (enum text)",
+       "Remediation Status (enum: blocked/refunded/reversed/escalated/closed)",
+       "Storefront Billing Exceptions Count",
+       "In-Game Wallet Billing Exceptions Count",
+       "AP Payee Exceptions Count",
+       "Gross Amount (decimal)",
+       "Refunded/Reversed Amount (decimal)"
+      ],
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=8"
+      }
+     },
+     {
+      "name": "Country_Territory_Summary",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "Fiscal Month",
+       "Sanctions Territory Tag",
+       "Billing Country (ISO country/territory code text)",
+       "IP Country (ISO country/territory code text)",
+       "Account Country (ISO country/territory code text)",
+       "Storefront Billing Exceptions Count",
+       "In-Game Wallet Billing Exceptions Count",
+       "Blocked Count"
+      ],
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=9"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 21,
+      "columns": 15,
+      "headers": [
+       "Control Period",
+       "Source Transaction Count",
+       "Billing Exception Record Count",
+       "AP Exception Record Count",
+       "Storefront Billing Exceptions Count",
+       "In-Game Wallet Billing Exceptions Count",
+       "Geo-IP Vendor Feed Versions Used",
+       "Blocked Count"
+      ],
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=10"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 61,
+      "columns": 6,
+      "headers": [
+       "Field Name",
+       "Source Sheet",
+       "Data Type",
+       "Required Field",
+       "Allowed Values / Validation Source",
+       "Field Description"
+      ],
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 126,
+     "unsupported": 211
+    },
+    "formulas": [
+     {
+      "sheet": "Exceptions_Register",
+      "sheet_index": 1,
+      "cell": "A2",
+      "formula": "=LET(n,SEQUENCE(7250),y,YEAR(DATE(2022,1,1)+INT((n-1)*598/7250)),\"GBR-\"&y&\"-\"&TEXT(n,\"000000\"))",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=1"
+      }
+     },
+     {
+      "sheet": "Exceptions_Register",
+      "sheet_index": 1,
+      "cell": "B2",
+      "formula": "=LET(n,SEQUENCE(7250),\"Billing Operations\")",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=1"
+      }
+     },
+     {
+      "sheet": "Exceptions_Register",
+      "sheet_index": 1,
+      "cell": "C2",
+      "formula": "=LET(n,SEQUENCE(7250),i,MOD(n-1,8)+1,IF(ISNUMBER(MATCH(i,{3,4,8},0)),\"in-game wallet\",\"storefront\"))",
+      "status": "unsupported",
+      "result": "cannot read '{3,4,8},0)),'",
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=1"
+      }
+     },
+     {
+      "sheet": "Exceptions_Register",
+      "sheet_index": 1,
+      "cell": "D2",
+      "formula": "=LET(n,SEQUENCE(7250),LOWER(DEC2HEX(MOD(n*2654435761,4294967295),8)&DEC2HEX(MOD(n*2246822519+17,4294967295),8)&DEC2HEX(MOD(n*3266489917+31,4294967295),8)&DEC2HEX(MOD(n*668265263+43,4294967295),8)&DEC2",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=1"
+      }
+     },
+     {
+      "sheet": "Exceptions_Register",
+      "sheet_index": 1,
+      "cell": "E2",
+      "formula": "=LET(n,SEQUENCE(7250),LOWER(DEC2HEX(MOD(n*1103515245+101,4294967295),8)&DEC2HEX(MOD(n*12345+211,4294967295),8)&DEC2HEX(MOD(n*1664525+307,4294967295),8)&DEC2HEX(MOD(n*1013904223+409,4294967295),8)&DEC2",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=1"
+      }
+     },
+     {
+      "sheet": "Exceptions_Register",
+      "sheet_index": 1,
+      "cell": "F2",
+      "formula": "=LET(n,SEQUENCE(7250),d,DATE(2022,1,1)+INT((n-1)*598/7250),s,MOD(n*7919,86400),TEXT(d,\"yyyy-mm-dd\")&\"T\"&TEXT(s/86400,\"hh:mm:ss\")&\"Z\")",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 10864,
+       "preview": "http://localhost:8765/view/10864",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10864&idx=1"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 10870,
+    "file_name": "restricted-territory-gross-receipts-ledger-2022-through-q2-2023.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "00_Title",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 10870,
+       "preview": "http://localhost:8765/view/10870",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10870&idx=0"
+      }
+     },
+     {
+      "name": "01_Source_System_Ledger",
+      "rows": 29,
+      "columns": 12,
+      "headers": [
+       "Quarter",
+       "Fiscal Year",
+       "Period Start",
+       "Period End",
+       "Territory",
+       "Product / Channel",
+       "Transaction Count",
+       "Gross Receipts USD"
+      ],
+      "link": {
+       "doc_id": 10870,
+       "preview": "http://localhost:8765/view/10870",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10870&idx=1"
+      }
+     },
+     {
+      "name": "02_Territory_Summary",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Territory",
+       "Q1 2022 Gross Receipts USD",
+       "Q2 2022 Gross Receipts USD",
+       "Q3 2022 Gross Receipts USD",
+       "Q4 2022 Gross Receipts USD",
+       "Q1 2023 Gross Receipts USD",
+       "Q2 2023 Gross Receipts USD",
+       "Territory Total USD"
+      ],
+      "link": {
+       "doc_id": 10870,
+       "preview": "http://localhost:8765/view/10870",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10870&idx=2"
+      }
+     },
+     {
+      "name": "03_Quarter_Summary",
+      "rows": 8,
+      "columns": 10,
+      "headers": [
+       "Quarter",
+       "Period Start",
+       "Period End",
+       "Iran Gross Receipts USD",
+       "Crimea Gross Receipts USD",
+       "Syria Gross Receipts USD",
+       "Cuba Gross Receipts USD",
+       "Donetsk/Luhansk Gross Receipts USD"
+      ],
+      "link": {
+       "doc_id": 10870,
+       "preview": "http://localhost:8765/view/10870",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10870&idx=3"
+      }
+     },
+     {
+      "name": "04_Reconciliation_Control",
+      "rows": 14,
+      "columns": 6,
+      "headers": [
+       "Control Item",
+       "Reference / Source",
+       "Amount USD",
+       "Formula / Check",
+       "Control Result",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 10870,
+       "preview": "http://localhost:8765/view/10870",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10870&idx=4"
+      }
+     },
+     {
+      "name": "05_Data_Dictionary",
+      "rows": 14,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Allowed / Expected Values",
+       "Definition",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 10870,
+       "preview": "http://localhost:8765/view/10870",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10870&idx=5"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 6,
+     "unsupported": 2
+    },
+    "formulas": [
+     {
+      "sheet": "04_Reconciliation_Control",
+      "sheet_index": 4,
+      "cell": "D2",
+      "formula": "=SUM('01_Source_System_Ledger'!H:H)",
+      "status": "ok",
+      "result": "1027000 (1,027,000)",
+      "link": {
+       "doc_id": 10870,
+       "preview": "http://localhost:8765/view/10870",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10870&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Reconciliation_Control",
+      "sheet_index": 4,
+      "cell": "D3",
+      "formula": "=SUMIFS('01_Source_System_Ledger'!H:H,'01_Source_System_Ledger'!E:E,\"Iran\")",
+      "status": "ok",
+      "result": "530360 (530,360)",
+      "link": {
+       "doc_id": 10870,
+       "preview": "http://localhost:8765/view/10870",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10870&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Reconciliation_Control",
+      "sheet_index": 4,
+      "cell": "D4",
+      "formula": "=SUMIFS('01_Source_System_Ledger'!H:H,'01_Source_System_Ledger'!E:E,\"Crimea\")",
+      "status": "ok",
+      "result": "255550 (255,550)",
+      "link": {
+       "doc_id": 10870,
+       "preview": "http://localhost:8765/view/10870",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10870&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Reconciliation_Control",
+      "sheet_index": 4,
+      "cell": "D5",
+      "formula": "=SUMIFS('01_Source_System_Ledger'!H:H,'01_Source_System_Ledger'!E:E,\"Syria\")",
+      "status": "ok",
+      "result": "86990 (86,990)",
+      "link": {
+       "doc_id": 10870,
+       "preview": "http://localhost:8765/view/10870",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10870&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Reconciliation_Control",
+      "sheet_index": 4,
+      "cell": "D6",
+      "formula": "=SUMIFS('01_Source_System_Ledger'!H:H,'01_Source_System_Ledger'!E:E,\"Cuba\")",
+      "status": "ok",
+      "result": "63600 (63,600)",
+      "link": {
+       "doc_id": 10870,
+       "preview": "http://localhost:8765/view/10870",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10870&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Reconciliation_Control",
+      "sheet_index": 4,
+      "cell": "D7",
+      "formula": "=SUMIFS('01_Source_System_Ledger'!H:H,'01_Source_System_Ledger'!E:E,\"Donetsk/Luhansk\")",
+      "status": "ok",
+      "result": "90500 (90,500)",
+      "link": {
+       "doc_id": 10870,
+       "preview": "http://localhost:8765/view/10870",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10870&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 10864,
+   "file_name": "geo-ip-restricted-territory-billing-exceptions-register-2022-through-a.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/12.0 Regulatory Antitrust and Trade Compliance/12.4 Export Controls Sanctions and Payee Screening/geo-ip-restricted-territory-billing-exceptions-register-2022-through-a.xlsx",
+   "preview": "http://localhost:8765/view/10864"
+  },
+  {
+   "doc_id": 10870,
+   "file_name": "restricted-territory-gross-receipts-ledger-2022-through-q2-2023.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/12.0 Regulatory Antitrust and Trade Compliance/12.4 Export Controls Sanctions and Payee Screening/restricted-territory-gross-receipts-ledger-2022-through-q2-2023.xlsx",
+   "preview": "http://localhost:8765/view/10870"
+  }
+ ],
+ "search_text": "restricted territory gaming-strategic-acquisition 12.0 Regulatory Antitrust and Trade Compliance/12.4 Export Controls Sanctions and Payee Screening 2 documents (2 xlsx) in “12.0 Regulatory Antitrust and Trade Compliance/12.4 Export Controls Sanctions and Payee Screening” share the phrase “restricted territory”. Companies named in many of them: Palisade Interactive, Inc. 2 workbooks with 345 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example geo-ip-restricted-territory-billing-exceptions-register-2022 stands out for exceptions, register, month, countifs. workbook field text value date report title billing through identification Palisade Interactive, Inc."
+}

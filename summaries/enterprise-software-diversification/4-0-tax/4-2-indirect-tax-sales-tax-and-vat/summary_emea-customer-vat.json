@@ -1,0 +1,691 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/4-0-tax-4-2-indirect-tax-sales-tax-and-vat/emea-customer-vat",
+ "deal": "enterprise-software-diversification",
+ "folder": "4.0 Tax/4.2 Indirect Tax Sales Tax and VAT",
+ "cluster_phrase": "emea customer vat",
+ "cluster_slug": "emea-customer-vat",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Tax/4.2 Indirect Tax Sales Tax and VAT” share the phrase “emea customer vat”. They run from 2022 to 2023. Companies named in many of them: Novavault Systems, Inc., Novavault Ireland Ltd., Novavault International Holdings B.V. Sheets they share: Data Validation, Data Dictionary. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-emea-customer-vat-id-validation-and-tax-code-export.x stands out for process, export, sumifs, subscription.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "workbook",
+   "reference",
+   "document",
+   "title",
+   "validation"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Novavault Ireland Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Novavault International Holdings B.V.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data Validation",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Dictionary",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "VAT ID status",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Validation List",
+    "workbooks": 2
+   },
+   {
+    "name": "Used On Sheets",
+    "workbooks": 2
+   },
+   {
+    "name": "Source / Allowed Values",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Tax Code",
+    "workbooks": 2
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Description",
+    "workbooks": 2
+   },
+   {
+    "name": "Definition",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Billing Entity",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 50743,
+   "largest": 52790
+  },
+  "per_document": [
+   {
+    "doc_id": 8049,
+    "file_name": "fy2022-emea-customer-vat-id-validation-and-tax-code-export.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "process",
+     "export",
+     "sumifs",
+     "subscription",
+     "perpetual",
+     "period",
+     "currency",
+     "charges"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Report Parameters",
+      "VAT Validation Summary",
+      "Customer Account VAT Extract"
+     ]
+    }
+   },
+   {
+    "doc_id": 8056,
+    "file_name": "march-2023-emea-customer-vat-validation-refresh.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "active",
+     "registration",
+     "eligible",
+     "nvlt",
+     "evid",
+     "evidence",
+     "matrix",
+     "apac"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook_Control",
+      "Population_Criteria",
+      "Active_Customer_Master_Records",
+      "VAT_Registration_Fields"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 8049,
+    "file_name": "fy2022-emea-customer-vat-id-validation-and-tax-code-export.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 21,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 8049,
+       "preview": "http://localhost:8765/view/8049",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8049&idx=0"
+      }
+     },
+     {
+      "name": "Report Parameters",
+      "rows": 17,
+      "columns": 4,
+      "headers": [
+       "Parameter",
+       "Applied Value",
+       "Applied To",
+       "Parameter Description"
+      ],
+      "link": {
+       "doc_id": 8049,
+       "preview": "http://localhost:8765/view/8049",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8049&idx=1"
+      }
+     },
+     {
+      "name": "VAT Validation Summary",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Customer Master Field",
+       "VAT ID status",
+       "VIES validation result",
+       "Invoice Tax Code",
+       "EMEA Customer Account Count",
+       "2022 Net Charges",
+       "Billing Entity",
+       "Tax Oversight Entity"
+      ],
+      "link": {
+       "doc_id": 8049,
+       "preview": "http://localhost:8765/view/8049",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8049&idx=2"
+      }
+     },
+     {
+      "name": "Customer Account VAT Extract",
+      "rows": 59,
+      "columns": 15,
+      "headers": [
+       "Account Identifier",
+       "Billing Country",
+       "Billing Entity",
+       "Tax Oversight Entity",
+       "VAT ID status",
+       "VIES validation result",
+       "2022 Net Charges",
+       "Invoice Tax Code"
+      ],
+      "link": {
+       "doc_id": 8049,
+       "preview": "http://localhost:8765/view/8049",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8049&idx=3"
+      }
+     },
+     {
+      "name": "Status Tax Code Summary",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "VAT ID status",
+       "VIES validation result",
+       "Invoice Tax Code",
+       "Account Count",
+       "2022 Net Charges",
+       "Average 2022 Net Charges per Account",
+       "Billing Entity",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 8049,
+       "preview": "http://localhost:8765/view/8049",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8049&idx=4"
+      }
+     },
+     {
+      "name": "Billing Country Summary",
+      "rows": 61,
+      "columns": 9,
+      "headers": [
+       "Billing Country",
+       "VAT ID status",
+       "VIES validation result",
+       "Invoice Tax Code",
+       "Account Count",
+       "2022 Net Charges",
+       "Currency",
+       "Billing Entity"
+      ],
+      "link": {
+       "doc_id": 8049,
+       "preview": "http://localhost:8765/view/8049",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8049&idx=5"
+      }
+     },
+     {
+      "name": "Invoice Register Tie-Out",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Tie-Out Item",
+       "Source Population",
+       "Account Count",
+       "2022 Net Charges per Customer Extract",
+       "2022 Net Charges per EMEA Invoice Register",
+       "Difference",
+       "Invoice Tax Code",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 8049,
+       "preview": "http://localhost:8765/view/8049",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8049&idx=6"
+      }
+     },
+     {
+      "name": "VAT Reporting Process Link",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "Process Element",
+       "Entity",
+       "Workbook Field",
+       "Source / Register",
+       "VAT Reporting Application",
+       "2022 Period Coverage",
+       "Invoice Tax Code / Reporting Line",
+       "Amount Field"
+      ],
+      "link": {
+       "doc_id": 8049,
+       "preview": "http://localhost:8765/view/8049",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8049&idx=7"
+      }
+     },
+     {
+      "name": "VAT Reporting Period Map",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "VAT Reporting Period Label",
+       "Period Start Date",
+       "Period End Date",
+       "Billing Entity",
+       "Tax Oversight Entity",
+       "Source Register",
+       "Invoice Date Mapping Formula (formula/text)"
+      ],
+      "link": {
+       "doc_id": 8049,
+       "preview": "http://localhost:8765/view/8049",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8049&idx=8"
+      }
+     },
+     {
+      "name": "Tax Code Map",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Invoice Tax Code",
+       "Tax Code Description",
+       "Billing Entity",
+       "Customer Country / Region",
+       "VAT ID status",
+       "VIES validation result",
+       "VAT Reporting Line Mapping",
+       "Output VAT Rate"
+      ],
+      "link": {
+       "doc_id": 8049,
+       "preview": "http://localhost:8765/view/8049",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8049&idx=9"
+      }
+     },
+     {
+      "name": "Source Files",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Source File / Dataset Name",
+       "Dataset Type",
+       "Extract Date",
+       "Reporting Period Start",
+       "Reporting Period End",
+       "Entity Filter",
+       "Population Description",
+       "Row Count / Population"
+      ],
+      "link": {
+       "doc_id": 8049,
+       "preview": "http://localhost:8765/view/8049",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8049&idx=10"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Control Name",
+       "Formula / Source (formula/text)",
+       "Calculated Value",
+       "Reference Value",
+       "Difference / Match"
+      ],
+      "link": {
+       "doc_id": 8049,
+       "preview": "http://localhost:8765/view/8049",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8049&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 8056,
+    "file_name": "march-2023-emea-customer-vat-validation-refresh.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Effective date",
+       "Source / reference"
+      ],
+      "link": {
+       "doc_id": 8056,
+       "preview": "http://localhost:8765/view/8056",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8056&idx=0"
+      }
+     },
+     {
+      "name": "Population_Criteria",
+      "rows": 12,
+      "columns": 7,
+      "headers": [
+       "Rule ID",
+       "Rule Type",
+       "Population field",
+       "Required value / rule",
+       "Applied to sheet",
+       "Source / reference",
+       "Effective date"
+      ],
+      "link": {
+       "doc_id": 8056,
+       "preview": "http://localhost:8765/view/8056",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8056&idx=1"
+      }
+     },
+     {
+      "name": "Active_Customer_Master_Records",
+      "rows": 16,
+      "columns": 17,
+      "headers": [
+       "Refresh date",
+       "Customer account identifier",
+       "Customer master account status",
+       "Billing entity",
+       "Billing country",
+       "Billing region",
+       "Billing country ISO code",
+       "Customer account scope"
+      ],
+      "link": {
+       "doc_id": 8056,
+       "preview": "http://localhost:8765/view/8056",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8056&idx=2"
+      }
+     },
+     {
+      "name": "VAT_Registration_Fields",
+      "rows": 16,
+      "columns": 12,
+      "headers": [
+       "Refresh date",
+       "Customer account identifier",
+       "Billing country",
+       "Billing country ISO code",
+       "VAT registration country",
+       "VAT registration number",
+       "Normalized VAT registration number",
+       "VAT ID status"
+      ],
+      "link": {
+       "doc_id": 8056,
+       "preview": "http://localhost:8765/view/8056",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8056&idx=3"
+      }
+     },
+     {
+      "name": "Validation_Status",
+      "rows": 16,
+      "columns": 15,
+      "headers": [
+       "Refresh date",
+       "Customer account identifier",
+       "Billing country",
+       "Billing country ISO code",
+       "VAT registration number",
+       "VAT ID status",
+       "Validation date",
+       "Validation source"
+      ],
+      "link": {
+       "doc_id": 8056,
+       "preview": "http://localhost:8765/view/8056",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8056&idx=4"
+      }
+     },
+     {
+      "name": "Validation_Exceptions",
+      "rows": 11,
+      "columns": 15,
+      "headers": [
+       "Exception ID",
+       "Refresh date",
+       "Customer account identifier",
+       "Billing country",
+       "Billing country ISO code",
+       "VAT registration number",
+       "VAT ID status",
+       "Validation date"
+      ],
+      "link": {
+       "doc_id": 8056,
+       "preview": "http://localhost:8765/view/8056",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8056&idx=5"
+      }
+     },
+     {
+      "name": "Invoice_Tax_Code_Crosswalk",
+      "rows": 18,
+      "columns": 16,
+      "headers": [
+       "Jurisdiction group",
+       "Billing country",
+       "Billing country ISO code",
+       "Product Family",
+       "Supply Type",
+       "VAT ID status",
+       "B2B/B2C Classification",
+       "Reverse-Charge Eligibility"
+      ],
+      "link": {
+       "doc_id": 8056,
+       "preview": "http://localhost:8765/view/8056",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8056&idx=6"
+      }
+     },
+     {
+      "name": "EMEA_Invoice_Register_Source_Ma",
+      "rows": 16,
+      "columns": 6,
+      "headers": [
+       "Refresh field",
+       "EMEA invoice register field",
+       "Data type",
+       "Transformation / rule",
+       "Used on sheet",
+       "Effective date"
+      ],
+      "link": {
+       "doc_id": 8056,
+       "preview": "http://localhost:8765/view/8056",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8056&idx=7"
+      }
+     },
+     {
+      "name": "Country_Status_Summary",
+      "rows": 48,
+      "columns": 14,
+      "headers": [
+       "Refresh date",
+       "Jurisdiction group",
+       "Billing country",
+       "Billing country ISO code",
+       "Active customer account rows",
+       "Valid VAT ID rows",
+       "Valid UK VAT number rows",
+       "No VAT ID rows"
+      ],
+      "link": {
+       "doc_id": 8056,
+       "preview": "http://localhost:8765/view/8056",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8056&idx=8"
+      }
+     },
+     {
+      "name": "Tax_Code_Assignment_Summary",
+      "rows": 14,
+      "columns": 9,
+      "headers": [
+       "Refresh date",
+       "Jurisdiction group",
+       "Billing country",
+       "VAT ID status",
+       "Reverse-Charge Eligibility",
+       "Invoice tax code",
+       "Tax-code meaning",
+       "Assigned account rows"
+      ],
+      "link": {
+       "doc_id": 8056,
+       "preview": "http://localhost:8765/view/8056",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8056&idx=9"
+      }
+     },
+     {
+      "name": "Source_References",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Reference name",
+       "Reference sheet / field",
+       "Reference topic",
+       "Workbook application",
+       "Effective date"
+      ],
+      "link": {
+       "doc_id": 8056,
+       "preview": "http://localhost:8765/view/8056",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8056&idx=10"
+      }
+     },
+     {
+      "name": "Data_Validation",
+      "rows": 42,
+      "columns": 4,
+      "headers": [
+       "Validation list",
+       "Allowed value",
+       "Description",
+       "Source / reference"
+      ],
+      "link": {
+       "doc_id": 8056,
+       "preview": "http://localhost:8765/view/8056",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8056&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 8049,
+   "file_name": "fy2022-emea-customer-vat-id-validation-and-tax-code-export.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/4.0 Tax/4.2 Indirect Tax Sales Tax and VAT/fy2022-emea-customer-vat-id-validation-and-tax-code-export.xlsx",
+   "preview": "http://localhost:8765/view/8049"
+  },
+  {
+   "doc_id": 8056,
+   "file_name": "march-2023-emea-customer-vat-validation-refresh.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/4.0 Tax/4.2 Indirect Tax Sales Tax and VAT/march-2023-emea-customer-vat-validation-refresh.xlsx",
+   "preview": "http://localhost:8765/view/8056"
+  }
+ ],
+ "search_text": "emea customer vat enterprise-software-diversification 4.0 Tax/4.2 Indirect Tax Sales Tax and VAT 2 documents (2 xlsx) in “4.0 Tax/4.2 Indirect Tax Sales Tax and VAT” share the phrase “emea customer vat”. They run from 2022 to 2023. Companies named in many of them: Novavault Systems, Inc., Novavault Ireland Ltd., Novavault International Holdings B.V. Sheets they share: Data Validation, Data Dictionary. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-emea-customer-vat-id-validation-and-tax-code-export.x stands out for process, export, sumifs, subscription. field text value date number workbook reference document title validation Novavault Systems, Inc. Novavault Ireland Ltd. Novavault International Holdings B.V."
+}

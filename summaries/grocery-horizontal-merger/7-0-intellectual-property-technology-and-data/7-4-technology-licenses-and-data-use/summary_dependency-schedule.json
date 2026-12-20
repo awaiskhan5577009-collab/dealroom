@@ -1,0 +1,662 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/7-0-intellectual-property-technology-and-data-7-4-technology-licenses-and-data-u/dependency-schedule",
+ "deal": "grocery-horizontal-merger",
+ "folder": "7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use",
+ "cluster_phrase": "dependency schedule",
+ "cluster_slug": "dependency-schedule",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use” share the phrase “dependency schedule”. Sheets they share: Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example pricing-and-promotion-engine-production-dependency-schedule- stands out for weekly, price, promotion, daily.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "notes",
+   "workbook",
+   "title",
+   "production",
+   "review",
+   "date"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Dependency Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Dependency Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Dependency ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Dependency Category",
+    "workbooks": 2
+   },
+   {
+    "name": "Control ID",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-07-15",
+   "2024-07-15"
+  ],
+  "size_chars": {
+   "smallest": 60699,
+   "largest": 103956
+  },
+  "per_document": [
+   {
+    "doc_id": 15951,
+    "file_name": "pricing-and-promotion-engine-production-dependency-schedule-pleasanton.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "weekly",
+     "price",
+     "promotion",
+     "daily",
+     "ironhold",
+     "recommendations",
+     "retail",
+     "pricing"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Retail Operations, LLC",
+      "Cottonwood Companies, Inc."
+     ],
+     "sheets": [
+      "Summary",
+      "Dependency Register",
+      "Licensed Assets",
+      "Production Scope"
+     ]
+    }
+   },
+   {
+    "doc_id": 15959,
+    "file_name": "specialtyrx-connect-portal-oss-dependency-schedule-2024-07-15.xlsx",
+    "date": "2024-07-15",
+    "distinct_terms": [
+     "connect",
+     "portal",
+     "specialtyrx",
+     "specialty",
+     "patient",
+     "cottonwoodpharmacy",
+     "prod",
+     "modified"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Specialty Rx, LLC",
+      "Federated Health Networks, Inc.",
+      "SecureMsg Notifications, LLC"
+     ],
+     "sheets": [
+      "Dependency Inventory",
+      "Modified Files",
+      "Deployment Register",
+      "Access Control"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 15929,
+    "refs": 44,
+    "link": {
+     "doc_id": 15929,
+     "preview": "http://localhost:8765/view/15929"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 15951,
+    "file_name": "pricing-and-promotion-engine-production-dependency-schedule-pleasanton.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 15951,
+       "preview": "http://localhost:8765/view/15951",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15951&idx=0"
+      }
+     },
+     {
+      "name": "Summary",
+      "rows": 21,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Value",
+       "Source Sheet",
+       "Formula / Source Reference",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 15951,
+       "preview": "http://localhost:8765/view/15951",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15951&idx=1"
+      }
+     },
+     {
+      "name": "Dependency Register",
+      "rows": 36,
+      "columns": 18,
+      "headers": [
+       "Dependency ID",
+       "Dependency Name",
+       "Dependency Category",
+       "Provider / Owner",
+       "Consuming Service or Workflow",
+       "Dependency Type",
+       "Production Function",
+       "Workflow Cadence"
+      ],
+      "link": {
+       "doc_id": 15951,
+       "preview": "http://localhost:8765/view/15951",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15951&idx=2"
+      }
+     },
+     {
+      "name": "Licensed Assets",
+      "rows": 10,
+      "columns": 14,
+      "headers": [
+       "Licensed Asset ID",
+       "Licensed Asset Name",
+       "Provider",
+       "Agreement Reference",
+       "Exhibit / Section Reference",
+       "Permitted Field of Use",
+       "Production Use at Pleasanton IT Hub",
+       "Consuming Workflow"
+      ],
+      "link": {
+       "doc_id": 15951,
+       "preview": "http://localhost:8765/view/15951",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15951&idx=3"
+      }
+     },
+     {
+      "name": "Production Scope",
+      "rows": 9,
+      "columns": 12,
+      "headers": [
+       "Scope ID",
+       "Scope Category",
+       "Business Unit / Banner Group",
+       "Store Count",
+       "Geographic Scope",
+       "Scope Status",
+       "Daily Base-Price Recommendations Included",
+       "Weekly Promotional Markdown Recommendations Included"
+      ],
+      "link": {
+       "doc_id": 15951,
+       "preview": "http://localhost:8765/view/15951",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15951&idx=4"
+      }
+     },
+     {
+      "name": "Workflow Map",
+      "rows": 11,
+      "columns": 15,
+      "headers": [
+       "Workflow ID",
+       "Workflow Name",
+       "Workflow Description",
+       "Business Function",
+       "Cadence",
+       "Store Scope",
+       "System Owner",
+       "Scope Status"
+      ],
+      "link": {
+       "doc_id": 15951,
+       "preview": "http://localhost:8765/view/15951",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15951&idx=5"
+      }
+     },
+     {
+      "name": "Service Architecture",
+      "rows": 25,
+      "columns": 15,
+      "headers": [
+       "Architecture Node ID",
+       "Layer",
+       "Service / Component Name",
+       "Owner / Provider",
+       "Component Role",
+       "Production Workflow Supported",
+       "Primary Dependency",
+       "Input Interface"
+      ],
+      "link": {
+       "doc_id": 15951,
+       "preview": "http://localhost:8765/view/15951",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15951&idx=6"
+      }
+     },
+     {
+      "name": "Data Inputs",
+      "rows": 36,
+      "columns": 13,
+      "headers": [
+       "Input ID",
+       "Input Category",
+       "Field / Data Element",
+       "Source Owner",
+       "Used By Workflow",
+       "Used By Dependency",
+       "Refresh Cadence",
+       "Required for Production"
+      ],
+      "link": {
+       "doc_id": 15951,
+       "preview": "http://localhost:8765/view/15951",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15951&idx=7"
+      }
+     },
+     {
+      "name": "Output Files",
+      "rows": 15,
+      "columns": 14,
+      "headers": [
+       "Output ID",
+       "Output Name",
+       "Output Description",
+       "Generating Workflow",
+       "Generating Service",
+       "Licensed Dependency",
+       "Cadence",
+       "Store Scope"
+      ],
+      "link": {
+       "doc_id": 15951,
+       "preview": "http://localhost:8765/view/15951",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15951&idx=8"
+      }
+     },
+     {
+      "name": "Access Controls",
+      "rows": 19,
+      "columns": 14,
+      "headers": [
+       "Control ID",
+       "Controlled Item",
+       "Controlled Item Type",
+       "Owner / Provider",
+       "Permitted User Group",
+       "Permitted Environment",
+       "Access Restriction",
+       "Storage Restriction"
+      ],
+      "link": {
+       "doc_id": 15951,
+       "preview": "http://localhost:8765/view/15951",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15951&idx=9"
+      }
+     },
+     {
+      "name": "Agreement Crosswalk",
+      "rows": 15,
+      "columns": 10,
+      "headers": [
+       "Crosswalk ID",
+       "Dependency / Topic",
+       "Agreement Name",
+       "Effective Date",
+       "Section / Exhibit Reference",
+       "Referenced Term",
+       "Production Schedule Application",
+       "Party / Provider"
+      ],
+      "link": {
+       "doc_id": 15951,
+       "preview": "http://localhost:8765/view/15951",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15951&idx=10"
+      }
+     },
+     {
+      "name": "Operations Cadence",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Cadence ID",
+       "Workflow / Service",
+       "Cadence",
+       "Operating Window",
+       "Dependency",
+       "Required Inputs",
+       "Primary Outputs",
+       "Store Scope"
+      ],
+      "link": {
+       "doc_id": 15951,
+       "preview": "http://localhost:8765/view/15951",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15951&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15959,
+    "file_name": "specialtyrx-connect-portal-oss-dependency-schedule-2024-07-15.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Basis / Source"
+      ],
+      "link": {
+       "doc_id": 15959,
+       "preview": "http://localhost:8765/view/15959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15959&idx=0"
+      }
+     },
+     {
+      "name": "Dependency Inventory",
+      "rows": 26,
+      "columns": 15,
+      "headers": [
+       "Dependency ID",
+       "Product",
+       "Dependency Category",
+       "Component / Dependency Name",
+       "Component Version",
+       "Detected License",
+       "License Source Field",
+       "Production Usage"
+      ],
+      "link": {
+       "doc_id": 15959,
+       "preview": "http://localhost:8765/view/15959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15959&idx=1"
+      }
+     },
+     {
+      "name": "Modified Files",
+      "rows": 13,
+      "columns": 13,
+      "headers": [
+       "Modified File ID",
+       "Product",
+       "Component / Dependency Name",
+       "Component Version",
+       "Detected License",
+       "Modified File Path",
+       "Module Area",
+       "Repository Root"
+      ],
+      "link": {
+       "doc_id": 15959,
+       "preview": "http://localhost:8765/view/15959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15959&idx=2"
+      }
+     },
+     {
+      "name": "Deployment Register",
+      "rows": 9,
+      "columns": 15,
+      "headers": [
+       "Deployment ID",
+       "Product",
+       "Production URL",
+       "URL Presentation",
+       "Production Environment",
+       "Deployment Date",
+       "Deployment Name",
+       "Build / Artifact Identifier"
+      ],
+      "link": {
+       "doc_id": 15959,
+       "preview": "http://localhost:8765/view/15959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15959&idx=3"
+      }
+     },
+     {
+      "name": "Access Control",
+      "rows": 13,
+      "columns": 13,
+      "headers": [
+       "Access Role ID",
+       "Product",
+       "Role Category",
+       "External User Role",
+       "Role Description",
+       "Associated Entity",
+       "Authentication / Access Dependency",
+       "Portal Area"
+      ],
+      "link": {
+       "doc_id": 15959,
+       "preview": "http://localhost:8765/view/15959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15959&idx=4"
+      }
+     },
+     {
+      "name": "Portal Text Capture",
+      "rows": 11,
+      "columns": 15,
+      "headers": [
+       "Capture ID",
+       "Product",
+       "Capture Type",
+       "Component / Page",
+       "Production URL or Path",
+       "Deployment Date",
+       "Portal Operator",
+       "Archived Text"
+      ],
+      "link": {
+       "doc_id": 15959,
+       "preview": "http://localhost:8765/view/15959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15959&idx=5"
+      }
+     },
+     {
+      "name": "License Detail",
+      "rows": 19,
+      "columns": 12,
+      "headers": [
+       "License Detail ID",
+       "Product",
+       "Component / Dependency Name",
+       "Component Version",
+       "Detected License",
+       "License Identifier Type",
+       "License Evidence Location",
+       "Related Modified File Path"
+      ],
+      "link": {
+       "doc_id": 15959,
+       "preview": "http://localhost:8765/view/15959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15959&idx=6"
+      }
+     },
+     {
+      "name": "Dependency Summary",
+      "rows": 17,
+      "columns": 7,
+      "headers": [
+       "Summary Metric",
+       "Product",
+       "Filter / Category",
+       "Calculated Count",
+       "Source Sheet",
+       "Source Formula Description",
+       "Scan Date"
+      ],
+      "link": {
+       "doc_id": 15959,
+       "preview": "http://localhost:8765/view/15959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15959&idx=7"
+      }
+     },
+     {
+      "name": "Third Party and Data Dependenci",
+      "rows": 21,
+      "columns": 13,
+      "headers": [
+       "Dependency ID",
+       "Product",
+       "Dependency Type",
+       "Dependency Name",
+       "Counterparty / Participant",
+       "Production Use",
+       "Access Role Link",
+       "Endpoint / Interface Name"
+      ],
+      "link": {
+       "doc_id": 15959,
+       "preview": "http://localhost:8765/view/15959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15959&idx=8"
+      }
+     },
+     {
+      "name": "Validation Controls",
+      "rows": 25,
+      "columns": 6,
+      "headers": [
+       "Control ID",
+       "Control Name",
+       "Expected Value",
+       "Observed Value or Formula",
+       "Source Sheet",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 15959,
+       "preview": "http://localhost:8765/view/15959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15959&idx=9"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 61,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Column Name",
+       "Data Type",
+       "Definition",
+       "Population Rule"
+      ],
+      "link": {
+       "doc_id": 15959,
+       "preview": "http://localhost:8765/view/15959",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15959&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15951,
+   "file_name": "pricing-and-promotion-engine-production-dependency-schedule-pleasanton.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use/pricing-and-promotion-engine-production-dependency-schedule-pleasanton.xlsx",
+   "preview": "http://localhost:8765/view/15951"
+  },
+  {
+   "doc_id": 15959,
+   "file_name": "specialtyrx-connect-portal-oss-dependency-schedule-2024-07-15.xlsx",
+   "type": "xlsx",
+   "date": "2024-07-15",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use/specialtyrx-connect-portal-oss-dependency-schedule-2024-07-15.xlsx",
+   "preview": "http://localhost:8765/view/15959"
+  }
+ ],
+ "search_text": "dependency schedule grocery-horizontal-merger 7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use 2 documents (2 xlsx) in “7.0 Intellectual Property Technology and Data/7.4 Technology Licenses and Data Use” share the phrase “dependency schedule”. Sheets they share: Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example pricing-and-promotion-engine-production-dependency-schedule- stands out for weekly, price, promotion, daily. cover field text value notes workbook title production review date"
+}

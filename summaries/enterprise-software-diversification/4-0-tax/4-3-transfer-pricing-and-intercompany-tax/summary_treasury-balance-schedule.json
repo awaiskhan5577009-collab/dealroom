@@ -1,0 +1,635 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/4-0-tax-4-3-transfer-pricing-and-intercompany-tax/treasury-balance-schedule",
+ "deal": "enterprise-software-diversification",
+ "folder": "4.0 Tax/4.3 Transfer Pricing and Intercompany Tax",
+ "cluster_phrase": "treasury balance schedule",
+ "cluster_slug": "treasury-balance-schedule",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Tax/4.3 Transfer Pricing and Intercompany Tax” share the phrase “treasury balance schedule”. They run from 2023 to 2024. Companies named in many of them: Novavault IP Licensing Ltd. 2 workbooks with 38 formulas (25 agree with the number beside them, 0 differ). They differ in their subject matter: for example may-2023-treasury-balance-schedule-india-and-bulgaria-r-d-se stands out for close, open, invoice, component.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "formula",
+   "title",
+   "bulgaria",
+   "balances",
+   "schedules"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault IP Licensing Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Schedule Period",
+    "workbooks": 2
+   },
+   {
+    "name": "Legal Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Counterparty",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 35675,
+   "largest": 78987
+  },
+  "per_document": [
+   {
+    "doc_id": 8116,
+    "file_name": "may-2023-treasury-balance-schedule-india-and-bulgaria-r-d-service-bala.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "close",
+     "open",
+     "invoice",
+     "component",
+     "true",
+     "india",
+     "technology",
+     "services"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault India Technology Pvt. Ltd."
+     ],
+     "sheets": [
+      "00 Workbook Control",
+      "01 Parties Currency Ledger Setu",
+      "02 May 2023 Balance Summary",
+      "03 India Receivable Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 8144,
+    "file_name": "q1-fy2024-treasury-balance-schedule-emea-cash-pool-and-short-term-inte.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "international",
+     "holdings",
+     "participant",
+     "subtotal",
+     "income",
+     "expense",
+     "postings",
+     "round"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault International Holdings B.V.",
+      "Novavault Ireland Ltd.",
+      "Novavault Systems, Inc."
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Cash_Pool_Participants",
+      "Rate_and_Currency_Inputs",
+      "EUR_Balances"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 38,
+  "formula_status": {
+   "ok": 25,
+   "text": 11,
+   "unsupported": 2
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 8116,
+    "file_name": "may-2023-treasury-balance-schedule-india-and-bulgaria-r-d-service-bala.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00 Workbook Control",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes / Formula"
+      ],
+      "link": {
+       "doc_id": 8116,
+       "preview": "http://localhost:8765/view/8116",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8116&idx=0"
+      }
+     },
+     {
+      "name": "01 Parties Currency Ledger Setu",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Legal Entity",
+       "Treasury Role",
+       "Jurisdiction",
+       "Registered Office / Address",
+       "Identifier",
+       "Counterparty",
+       "Local Currency",
+       "Ledger Account Treatment"
+      ],
+      "link": {
+       "doc_id": 8116,
+       "preview": "http://localhost:8765/view/8116",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8116&idx=1"
+      }
+     },
+     {
+      "name": "02 May 2023 Balance Summary",
+      "rows": 3,
+      "columns": 13,
+      "headers": [
+       "Schedule Period",
+       "Provider / Receivable Holder",
+       "Payor / Payable Entity",
+       "Balance Type",
+       "Local Currency",
+       "Average R&D Services Receivable",
+       "Ending R&D Services Receivable",
+       "Interest Accrued"
+      ],
+      "link": {
+       "doc_id": 8116,
+       "preview": "http://localhost:8765/view/8116",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8116&idx=2"
+      }
+     },
+     {
+      "name": "03 India Receivable Detail",
+      "rows": 4,
+      "columns": 15,
+      "headers": [
+       "Schedule Period",
+       "Balance Component",
+       "Provider / Receivable Holder",
+       "Payor / Payable Entity",
+       "Local Currency",
+       "Opening R&D Services Receivable",
+       "May Net Activity",
+       "Ending R&D Services Receivable"
+      ],
+      "link": {
+       "doc_id": 8116,
+       "preview": "http://localhost:8765/view/8116",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8116&idx=3"
+      }
+     },
+     {
+      "name": "04 Bulgaria Receivable Detail",
+      "rows": 4,
+      "columns": 15,
+      "headers": [
+       "Schedule Period",
+       "Balance Component",
+       "Provider / Receivable Holder",
+       "Payor / Payable Entity",
+       "Local Currency",
+       "Opening R&D Services Receivable",
+       "May Net Activity",
+       "Ending R&D Services Receivable"
+      ],
+      "link": {
+       "doc_id": 8116,
+       "preview": "http://localhost:8765/view/8116",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8116&idx=4"
+      }
+     },
+     {
+      "name": "05 Invoice Reference Map",
+      "rows": 7,
+      "columns": 14,
+      "headers": [
+       "Schedule Period",
+       "Provider / Receivable Holder",
+       "Payor / Payable Entity",
+       "Local Currency",
+       "Invoice Reference",
+       "Invoice Period",
+       "Balance Component",
+       "Balance Component Amount"
+      ],
+      "link": {
+       "doc_id": 8116,
+       "preview": "http://localhost:8765/view/8116",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8116&idx=5"
+      }
+     },
+     {
+      "name": "06 Aging Settlement Detail",
+      "rows": 7,
+      "columns": 13,
+      "headers": [
+       "Schedule Period",
+       "Provider / Receivable Holder",
+       "Payor / Payable Entity",
+       "Local Currency",
+       "Invoice Reference",
+       "Invoice Date",
+       "Balance Amount",
+       "Days Outstanding at 2023-05-31"
+      ],
+      "link": {
+       "doc_id": 8116,
+       "preview": "http://localhost:8765/view/8116",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8116&idx=6"
+      }
+     },
+     {
+      "name": "07 Interest Calculation",
+      "rows": 3,
+      "columns": 13,
+      "headers": [
+       "Schedule Period",
+       "Provider / Receivable Holder",
+       "Payor / Payable Entity",
+       "Local Currency",
+       "Average R&D Services Receivable",
+       "Annual Interest Rate",
+       "Day Count Numerator",
+       "Day Count Denominator"
+      ],
+      "link": {
+       "doc_id": 8116,
+       "preview": "http://localhost:8765/view/8116",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8116&idx=7"
+      }
+     },
+     {
+      "name": "08 Counterparty Rollforward",
+      "rows": 3,
+      "columns": 16,
+      "headers": [
+       "Schedule Period",
+       "Provider / Receivable Holder",
+       "Payor / Payable Entity",
+       "Local Currency",
+       "Opening Receivable",
+       "May Net Activity",
+       "Interest Accrued",
+       "Ending Receivable"
+      ],
+      "link": {
+       "doc_id": 8116,
+       "preview": "http://localhost:8765/view/8116",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8116&idx=8"
+      }
+     },
+     {
+      "name": "09 Daily Average Support",
+      "rows": 65,
+      "columns": 13,
+      "headers": [
+       "Schedule Period",
+       "Balance Date",
+       "Provider / Receivable Holder",
+       "Payor / Payable Entity",
+       "Local Currency",
+       "Daily Ending R&D Services Receivable",
+       "Daily Invoice Reference(s)",
+       "Daily Service Charge Posting Reference(s)"
+      ],
+      "link": {
+       "doc_id": 8116,
+       "preview": "http://localhost:8765/view/8116",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8116&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 8144,
+    "file_name": "q1-fy2024-treasury-balance-schedule-emea-cash-pool-and-short-term-inte.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Workbook Treatment"
+      ],
+      "link": {
+       "doc_id": 8144,
+       "preview": "http://localhost:8765/view/8144",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8144&idx=0"
+      }
+     },
+     {
+      "name": "Cash_Pool_Participants",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Legal Entity",
+       "Short Name",
+       "Jurisdiction",
+       "Cash-Pool Role",
+       "Pool Currency",
+       "Parent",
+       "Side",
+       "Registered Office"
+      ],
+      "link": {
+       "doc_id": 8144,
+       "preview": "http://localhost:8765/view/8144",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8144&idx=1"
+      }
+     },
+     {
+      "name": "Rate_and_Currency_Inputs",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Fiscal Quarter",
+       "Schedule Period",
+       "Currency",
+       "Rate Type",
+       "Participant / Borrower",
+       "Pool Leader / Lender",
+       "Applied Annual Rate",
+       "Interest Factor"
+      ],
+      "link": {
+       "doc_id": 8144,
+       "preview": "http://localhost:8765/view/8144",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8144&idx=2"
+      }
+     },
+     {
+      "name": "EUR_Balances",
+      "rows": 187,
+      "columns": 14,
+      "headers": [
+       "Row Type",
+       "Fiscal Quarter",
+       "Date or Period",
+       "Pool Leader",
+       "Participant",
+       "Currency",
+       "Pool Leader Position",
+       "Participant Position"
+      ],
+      "link": {
+       "doc_id": 8144,
+       "preview": "http://localhost:8765/view/8144",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8144&idx=3"
+      }
+     },
+     {
+      "name": "BGN_Balances",
+      "rows": 94,
+      "columns": 14,
+      "headers": [
+       "Row Type",
+       "Fiscal Quarter",
+       "Date or Period",
+       "Pool Leader",
+       "Participant",
+       "Currency",
+       "Pool Leader Position",
+       "Participant Position"
+      ],
+      "link": {
+       "doc_id": 8144,
+       "preview": "http://localhost:8765/view/8144",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8144&idx=4"
+      }
+     },
+     {
+      "name": "Interest_Postings",
+      "rows": 12,
+      "columns": 17,
+      "headers": [
+       "Posting ID",
+       "Posting Date",
+       "Fiscal Quarter",
+       "Schedule Period",
+       "Ledger Entity",
+       "Counterparty",
+       "Currency",
+       "Average Balance Basis"
+      ],
+      "link": {
+       "doc_id": 8144,
+       "preview": "http://localhost:8765/view/8144",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8144&idx=5"
+      }
+     },
+     {
+      "name": "Intercompany_Elimination_Refs",
+      "rows": 8,
+      "columns": 15,
+      "headers": [
+       "Elimination Reference",
+       "Fiscal Quarter",
+       "Schedule Period",
+       "Currency",
+       "Pool Leader",
+       "Participant",
+       "Pool Leader Balance Presentation",
+       "Participant Balance Presentation"
+      ],
+      "link": {
+       "doc_id": 8144,
+       "preview": "http://localhost:8765/view/8144",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8144&idx=6"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 16,
+      "columns": 7,
+      "headers": [
+       "Control Total",
+       "Fiscal Quarter",
+       "Currency",
+       "Included Entities",
+       "Formula (formula/text)",
+       "Amount",
+       "Source Tabs"
+      ],
+      "link": {
+       "doc_id": 8144,
+       "preview": "http://localhost:8765/view/8144",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8144&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 25,
+     "text": 11,
+     "unsupported": 2
+    },
+    "formulas": [
+     {
+      "sheet": "EUR_Balances",
+      "sheet_index": 3,
+      "cell": "N2",
+      "formula": "=ROUND(486300000*2.75%*3/12,-3)",
+      "status": "ok",
+      "result": "3343000 (3,343,000)",
+      "link": {
+       "doc_id": 8144,
+       "preview": "http://localhost:8765/view/8144",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8144&idx=3"
+      }
+     },
+     {
+      "sheet": "EUR_Balances",
+      "sheet_index": 3,
+      "cell": "N3",
+      "formula": "=ROUND(155200000*2.75%*3/12,-3)",
+      "status": "ok",
+      "result": "1067000 (1,067,000)",
+      "link": {
+       "doc_id": 8144,
+       "preview": "http://localhost:8765/view/8144",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8144&idx=3"
+      }
+     },
+     {
+      "sheet": "BGN_Balances",
+      "sheet_index": 4,
+      "cell": "N2",
+      "formula": "=ROUND(23800000*3.10%*3/12,-3)",
+      "status": "ok",
+      "result": "184000 (184,000)",
+      "link": {
+       "doc_id": 8144,
+       "preview": "http://localhost:8765/view/8144",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8144&idx=4"
+      }
+     },
+     {
+      "sheet": "Interest_Postings",
+      "sheet_index": 5,
+      "cell": "Q2",
+      "formula": "=ROUND(486300000*2.75%*3/12,-3)",
+      "status": "ok",
+      "result": "3343000 (3,343,000)",
+      "link": {
+       "doc_id": 8144,
+       "preview": "http://localhost:8765/view/8144",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8144&idx=5"
+      }
+     },
+     {
+      "sheet": "Interest_Postings",
+      "sheet_index": 5,
+      "cell": "Q3",
+      "formula": "=ROUND(486300000*2.75%*3/12,-3)",
+      "status": "ok",
+      "result": "3343000 (3,343,000)",
+      "link": {
+       "doc_id": 8144,
+       "preview": "http://localhost:8765/view/8144",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8144&idx=5"
+      }
+     },
+     {
+      "sheet": "Interest_Postings",
+      "sheet_index": 5,
+      "cell": "Q4",
+      "formula": "=ROUND(155200000*2.75%*3/12,-3)",
+      "status": "ok",
+      "result": "1067000 (1,067,000)",
+      "link": {
+       "doc_id": 8144,
+       "preview": "http://localhost:8765/view/8144",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8144&idx=5"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 8116,
+   "file_name": "may-2023-treasury-balance-schedule-india-and-bulgaria-r-d-service-bala.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/4.0 Tax/4.3 Transfer Pricing and Intercompany Tax/may-2023-treasury-balance-schedule-india-and-bulgaria-r-d-service-bala.xlsx",
+   "preview": "http://localhost:8765/view/8116"
+  },
+  {
+   "doc_id": 8144,
+   "file_name": "q1-fy2024-treasury-balance-schedule-emea-cash-pool-and-short-term-inte.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/4.0 Tax/4.3 Transfer Pricing and Intercompany Tax/q1-fy2024-treasury-balance-schedule-emea-cash-pool-and-short-term-inte.xlsx",
+   "preview": "http://localhost:8765/view/8144"
+  }
+ ],
+ "search_text": "treasury balance schedule enterprise-software-diversification 4.0 Tax/4.3 Transfer Pricing and Intercompany Tax 2 documents (2 xlsx) in “4.0 Tax/4.3 Transfer Pricing and Intercompany Tax” share the phrase “treasury balance schedule”. They run from 2023 to 2024. Companies named in many of them: Novavault IP Licensing Ltd. 2 workbooks with 38 formulas (25 agree with the number beside them, 0 differ). They differ in their subject matter: for example may-2023-treasury-balance-schedule-india-and-bulgaria-r-d-se stands out for close, open, invoice, component. workbook control field text value formula title bulgaria balances schedules Novavault IP Licensing Ltd."
+}

@@ -1,0 +1,273 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/8-0-employment-labor-and-benefits-8-4-guilds-residuals-and-collective-bargaining/director-residual",
+ "deal": "media-recap",
+ "folder": "8.0 Employment Labor and Benefits/8.4 Guilds Residuals and Collective Bargaining",
+ "cluster_phrase": "director residual",
+ "cluster_slug": "director-residual",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 xlsx) in “8.0 Employment Labor and Benefits/8.4 Guilds Residuals and Collective Bargaining” share the phrase “director residual”. Companies named in many of them: StreamOne Media Services, LLC, Meridian Pictures, Inc., America, Inc. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example dga-audit-follow-up-director-residual-data-and-title-schedul stands out for audit, data, please, applicable.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "title",
+   "residuals",
+   "meridian",
+   "pictures",
+   "streamone",
+   "media",
+   "services",
+   "directors",
+   "guild"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "StreamOne Media Services, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Pictures, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "America, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2021"
+  ],
+  "size_chars": {
+   "smallest": 8122,
+   "largest": 62847
+  },
+  "per_document": [
+   {
+    "doc_id": 18992,
+    "file_name": "dga-audit-follow-up-director-residual-data-and-title-schedule.eml",
+    "date": null,
+    "distinct_terms": [
+     "audit",
+     "data",
+     "please",
+     "applicable",
+     "provide",
+     "follow",
+     "used",
+     "titles"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 18994,
+    "file_name": "dga-corrected-director-residual-title-schedule-workpaper-2021-2023.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "mcng",
+     "feature",
+     "workpaper",
+     "networks",
+     "master",
+     "tkey",
+     "corrected",
+     "annual"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Cable Networks Group, LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Population_Control",
+      "Source_Crosswalk_Load",
+      "DGA_Rate_Table"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 18270,
+    "refs": 1,
+    "link": {
+     "doc_id": 18270,
+     "preview": "http://localhost:8765/view/18270"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 18994,
+    "file_name": "dga-corrected-director-residual-title-schedule-workpaper-2021-2023.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 25,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 18994,
+       "preview": "http://localhost:8765/view/18994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18994&idx=0"
+      }
+     },
+     {
+      "name": "Population_Control",
+      "rows": 37,
+      "columns": 16,
+      "headers": [
+       "Population Control ID",
+       "Covered Employer",
+       "Reporting Company",
+       "Reuse Category",
+       "Platform / Service / Channel",
+       "Covered Period Start",
+       "Covered Period End",
+       "Exhibition Year"
+      ],
+      "link": {
+       "doc_id": 18994,
+       "preview": "http://localhost:8765/view/18994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18994&idx=1"
+      }
+     },
+     {
+      "name": "Source_Crosswalk_Load",
+      "rows": 37,
+      "columns": 27,
+      "headers": [
+       "Source Load Row ID",
+       "Crosswalk Title Key",
+       "Source-System Title ID",
+       "Source-System Episode ID",
+       "Production Title",
+       "Episode Title",
+       "Season Number",
+       "Episode Number"
+      ],
+      "link": {
+       "doc_id": 18994,
+       "preview": "http://localhost:8765/view/18994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18994&idx=2"
+      }
+     },
+     {
+      "name": "DGA_Rate_Table",
+      "rows": 25,
+      "columns": 17,
+      "headers": [
+       "Rate Table Key",
+       "Guild Recipient",
+       "DGA Residual Category",
+       "Reuse Category",
+       "Platform / Service / Channel",
+       "Program Type",
+       "Domestic / Foreign",
+       "Director Service Category"
+      ],
+      "link": {
+       "doc_id": 18994,
+       "preview": "http://localhost:8765/view/18994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18994&idx=3"
+      }
+     },
+     {
+      "name": "Title_Schedule",
+      "rows": 37,
+      "columns": 33,
+      "headers": [
+       "Schedule Line ID",
+       "Crosswalk Title Key",
+       "Source-System Title ID",
+       "Source-System Episode ID",
+       "Production Entity",
+       "Covered Employer",
+       "Reporting Company",
+       "Production Title"
+      ],
+      "link": {
+       "doc_id": 18994,
+       "preview": "http://localhost:8765/view/18994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18994&idx=4"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 18992,
+   "file_name": "dga-audit-follow-up-director-residual-data-and-title-schedule.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/8.0 Employment Labor and Benefits/8.4 Guilds Residuals and Collective Bargaining/dga-audit-follow-up-director-residual-data-and-title-schedule.eml",
+   "preview": "http://localhost:8765/view/18992"
+  },
+  {
+   "doc_id": 18994,
+   "file_name": "dga-corrected-director-residual-title-schedule-workpaper-2021-2023.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/8.0 Employment Labor and Benefits/8.4 Guilds Residuals and Collective Bargaining/dga-corrected-director-residual-title-schedule-workpaper-2021-2023.xlsx",
+   "preview": "http://localhost:8765/view/18994"
+  }
+ ],
+ "search_text": "director residual media-recap 8.0 Employment Labor and Benefits/8.4 Guilds Residuals and Collective Bargaining 2 documents (1 eml, 1 xlsx) in “8.0 Employment Labor and Benefits/8.4 Guilds Residuals and Collective Bargaining” share the phrase “director residual”. Companies named in many of them: StreamOne Media Services, LLC, Meridian Pictures, Inc., America, Inc. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example dga-audit-follow-up-director-residual-data-and-title-schedul stands out for audit, data, please, applicable. subject title residuals meridian pictures streamone media services directors guild StreamOne Media Services, LLC Meridian Pictures, Inc. America, Inc."
+}

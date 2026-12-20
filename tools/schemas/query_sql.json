@@ -1,0 +1,23 @@
+{
+  "name": "query_sql",
+  "description": "Load all sheets of an .xlsx workbook into an in-memory read-only SQLite database and execute a SELECT/WITH query. Best for clean tabular sheets (customer lists, ledgers, schedules) to compute exact SUM, AVG, GROUP BY, or JOINs. Call list_sheets first to see SQL table and column names.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "workbook": {
+        "type": "string",
+        "description": "Absolute path to the .xlsx workbook."
+      },
+      "sql": {
+        "type": "string",
+        "description": "Read-only SQLite SELECT or WITH query against the workbook's sheet tables."
+      },
+      "max_rows": {
+        "type": "integer",
+        "description": "Maximum rows to return (default 200, max 1000).",
+        "default": 200
+      }
+    },
+    "required": ["workbook", "sql"]
+  }
+}

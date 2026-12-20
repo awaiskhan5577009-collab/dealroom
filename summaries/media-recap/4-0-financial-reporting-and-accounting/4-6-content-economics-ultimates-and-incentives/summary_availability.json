@@ -1,0 +1,488 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/4-0-financial-reporting-and-accounting-4-6-content-economics-ultimates-and-incen/availability",
+ "deal": "media-recap",
+ "folder": "4.0 Financial Reporting and Accounting/4.6 Content Economics Ultimates and Incentives",
+ "cluster_phrase": "availability",
+ "cluster_slug": "availability",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Reporting and Accounting/4.6 Content Economics Ultimates and Incentives” share the phrase “availability”. They run from 2024 to 2024-06-30. Companies named in many of them: StreamOne Media Services, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example junior-jam-kids-hub-content-availability-slate-q3-2024.xlsx stands out for junior, kids, owned, controlled.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "notes",
+   "workbook",
+   "title",
+   "content",
+   "slate"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "StreamOne Media Services, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024-06-30"
+  ],
+  "size_chars": {
+   "smallest": 10323,
+   "largest": 56226
+  },
+  "per_document": [
+   {
+    "doc_id": 18077,
+    "file_name": "junior-jam-kids-hub-content-availability-slate-q3-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "junior",
+     "kids",
+     "owned",
+     "controlled",
+     "mcng",
+     "profiles",
+     "third",
+     "licensed"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Cable Networks Group, LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Validation Lists",
+      "Series Episodes",
+      "Interstitials"
+     ]
+    }
+   },
+   {
+    "doc_id": 18085,
+    "file_name": "on-point-sunday-2024-06-30-episode-platform-availability-extract.xlsx",
+    "date": "2024-06-30",
+    "distinct_terms": [
+     "extract",
+     "sunday",
+     "point",
+     "metadata",
+     "summary",
+     "broadcast",
+     "whitfield",
+     "reference"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Broadcast Network, LLC",
+      "Palisade Networks, Inc."
+     ],
+     "sheets": [
+      "00_Cover",
+      "01_Data_Dictionary",
+      "02_Episode_Metadata",
+      "03_Platform_Availability"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 18077,
+    "file_name": "junior-jam-kids-hub-content-availability-slate-q3-2024.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 18077,
+       "preview": "http://localhost:8765/view/18077",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18077&idx=0"
+      }
+     },
+     {
+      "name": "Validation Lists",
+      "rows": 41,
+      "columns": 4,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Applies To",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 18077,
+       "preview": "http://localhost:8765/view/18077",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18077&idx=1"
+      }
+     },
+     {
+      "name": "Series Episodes",
+      "rows": 61,
+      "columns": 20,
+      "headers": [
+       "Slate Row ID",
+       "Program Title",
+       "Season",
+       "Episode Number",
+       "Episode or Clip ID",
+       "Junior Jam Block Tag (enum)",
+       "Platform Placement (enum: StreamOne kids profiles, Junior Jam Kids Hub)",
+       "Availability Start Date"
+      ],
+      "link": {
+       "doc_id": 18077,
+       "preview": "http://localhost:8765/view/18077",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18077&idx=2"
+      }
+     },
+     {
+      "name": "Interstitials",
+      "rows": 26,
+      "columns": 18,
+      "headers": [
+       "Slate Row ID",
+       "Program Title",
+       "Interstitial Title",
+       "Episode or Clip ID",
+       "Junior Jam Block Tag (enum)",
+       "Platform Placement (enum: StreamOne kids profiles, Junior Jam Kids Hub)",
+       "Availability Start Date",
+       "Availability End Date"
+      ],
+      "link": {
+       "doc_id": 18077,
+       "preview": "http://localhost:8765/view/18077",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18077&idx=3"
+      }
+     },
+     {
+      "name": "Short-Form Clips",
+      "rows": 36,
+      "columns": 18,
+      "headers": [
+       "Slate Row ID",
+       "Program Title",
+       "Parent Series Title",
+       "Episode or Clip ID",
+       "Junior Jam Block Tag (enum)",
+       "Platform Placement (enum: StreamOne kids profiles, Junior Jam Kids Hub)",
+       "Availability Start Date",
+       "Availability End Date"
+      ],
+      "link": {
+       "doc_id": 18077,
+       "preview": "http://localhost:8765/view/18077",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18077&idx=4"
+      }
+     },
+     {
+      "name": "Rotation Changes",
+      "rows": 16,
+      "columns": 20,
+      "headers": [
+       "Change ID",
+       "Program Title",
+       "Episode or Clip ID",
+       "Junior Jam Block Tag (enum)",
+       "Platform Placement (enum: StreamOne kids profiles, Junior Jam Kids Hub)",
+       "Availability Start Date",
+       "Availability End Date",
+       "Territory"
+      ],
+      "link": {
+       "doc_id": 18077,
+       "preview": "http://localhost:8765/view/18077",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18077&idx=5"
+      }
+     },
+     {
+      "name": "Weekly Availability Forecast",
+      "rows": 43,
+      "columns": 12,
+      "headers": [
+       "Week Start Date",
+       "Week End Date",
+       "Content Type",
+       "Platform Placement (enum: StreamOne kids profiles, Junior Jam Kids Hub)",
+       "Territory",
+       "Status (enum: planned, live, rotating, expiring, paused)",
+       "Rights Source (enum: MCNG owned/controlled, third-party licensed content)",
+       "Available Row Count (formula)"
+      ],
+      "link": {
+       "doc_id": 18077,
+       "preview": "http://localhost:8765/view/18077",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18077&idx=6"
+      }
+     },
+     {
+      "name": "Rights and Territory Matrix",
+      "rows": 31,
+      "columns": 10,
+      "headers": [
+       "Content Type",
+       "Platform Placement (enum: StreamOne kids profiles, Junior Jam Kids Hub)",
+       "Territory",
+       "Rights Source (enum: MCNG owned/controlled, third-party licensed content)",
+       "Status (enum: planned, live, rotating, expiring, paused)",
+       "Slate Row Count (formula)",
+       "Unique Program Count (formula)",
+       "Unique Episode or Clip Count (formula)"
+      ],
+      "link": {
+       "doc_id": 18077,
+       "preview": "http://localhost:8765/view/18077",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18077&idx=7"
+      }
+     },
+     {
+      "name": "Dashboard",
+      "rows": 31,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Value (formula/text/number)",
+       "Source Sheet(s)",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 18077,
+       "preview": "http://localhost:8765/view/18077",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18077&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 18085,
+    "file_name": "on-point-sunday-2024-06-30-episode-platform-availability-extract.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "00_Cover",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 18085,
+       "preview": "http://localhost:8765/view/18085",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18085&idx=0"
+      }
+     },
+     {
+      "name": "01_Data_Dictionary",
+      "rows": 28,
+      "columns": 6,
+      "headers": [
+       "Column Name",
+       "Data Type",
+       "Required Field",
+       "Source / Definition",
+       "Example Value",
+       "Use in Workbook"
+      ],
+      "link": {
+       "doc_id": 18085,
+       "preview": "http://localhost:8765/view/18085",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18085&idx=1"
+      }
+     },
+     {
+      "name": "02_Episode_Metadata",
+      "rows": 2,
+      "columns": 12,
+      "headers": [
+       "episode_id",
+       "extract_date",
+       "program",
+       "episode_date",
+       "interview_subject",
+       "program_owner",
+       "original_broadcast_network",
+       "episode_runtime_minutes"
+      ],
+      "link": {
+       "doc_id": 18085,
+       "preview": "http://localhost:8765/view/18085",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18085&idx=2"
+      }
+     },
+     {
+      "name": "03_Platform_Availability",
+      "rows": 3,
+      "columns": 15,
+      "headers": [
+       "availability_row_id",
+       "extract_date",
+       "program",
+       "episode_date",
+       "interview_subject",
+       "program_owner",
+       "platform",
+       "platform_operator"
+      ],
+      "link": {
+       "doc_id": 18085,
+       "preview": "http://localhost:8765/view/18085",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18085&idx=3"
+      }
+     },
+     {
+      "name": "04_Rights_Source_Reference",
+      "rows": 3,
+      "columns": 8,
+      "headers": [
+       "rights_source_document",
+       "rights_source_effective_date",
+       "program",
+       "episode_date",
+       "interview_subject",
+       "program_owner",
+       "release_party",
+       "rights_use_in_extract"
+      ],
+      "link": {
+       "doc_id": 18085,
+       "preview": "http://localhost:8765/view/18085",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18085&idx=4"
+      }
+     },
+     {
+      "name": "05_Availability_Summary",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "program",
+       "episode_date",
+       "interview_subject",
+       "extract_date",
+       "platform_row_count",
+       "live_platform_count",
+       "earliest_availability_start_date",
+       "latest_availability_start_date"
+      ],
+      "link": {
+       "doc_id": 18085,
+       "preview": "http://localhost:8765/view/18085",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18085&idx=5"
+      }
+     },
+     {
+      "name": "06_Extract_Checks",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Check Name",
+       "Check Description",
+       "Formula / Source (formula text)",
+       "Expected Value",
+       "Calculated Value",
+       "Result"
+      ],
+      "link": {
+       "doc_id": 18085,
+       "preview": "http://localhost:8765/view/18085",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18085&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 18077,
+   "file_name": "junior-jam-kids-hub-content-availability-slate-q3-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/4.0 Financial Reporting and Accounting/4.6 Content Economics Ultimates and Incentives/junior-jam-kids-hub-content-availability-slate-q3-2024.xlsx",
+   "preview": "http://localhost:8765/view/18077"
+  },
+  {
+   "doc_id": 18085,
+   "file_name": "on-point-sunday-2024-06-30-episode-platform-availability-extract.xlsx",
+   "type": "xlsx",
+   "date": "2024-06-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/4.0 Financial Reporting and Accounting/4.6 Content Economics Ultimates and Incentives/on-point-sunday-2024-06-30-episode-platform-availability-extract.xlsx",
+   "preview": "http://localhost:8765/view/18085"
+  }
+ ],
+ "search_text": "availability media-recap 4.0 Financial Reporting and Accounting/4.6 Content Economics Ultimates and Incentives 2 documents (2 xlsx) in “4.0 Financial Reporting and Accounting/4.6 Content Economics Ultimates and Incentives” share the phrase “availability”. They run from 2024 to 2024-06-30. Companies named in many of them: StreamOne Media Services, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example junior-jam-kids-hub-content-availability-slate-q3-2024.xlsx stands out for junior, kids, owned, controlled. cover field text value date notes workbook title content slate StreamOne Media Services, LLC"
+}

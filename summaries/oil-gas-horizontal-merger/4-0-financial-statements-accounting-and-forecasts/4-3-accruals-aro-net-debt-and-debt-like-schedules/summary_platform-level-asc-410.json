@@ -1,0 +1,727 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/4-0-financial-statements-accounting-and-forecasts-4-3-accruals-aro-net-debt-and/platform-level-asc-410",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "4.0 Financial Statements Accounting and Forecasts/4.3 Accruals ARO Net Debt and Debt-Like Schedules",
+ "cluster_phrase": "platform level asc 410",
+ "cluster_slug": "platform-level-asc-410",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Statements Accounting and Forecasts/4.3 Accruals ARO Net Debt and Debt-Like Schedules” share the phrase “platform level asc 410”. Companies named in many of them: Kestrel Petroleum Corporation, Kestrel E&P Operating LLC. 2 workbooks with 49 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example gom-platform-level-asc-410-p-a-estimate-roll-up-december-202 stands out for cost, waste, spread, severance.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "amount",
+   "title",
+   "estimate",
+   "december"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel E&P Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Platform ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Discount Rate",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 28088,
+   "largest": 34320
+  },
+  "per_document": [
+   {
+    "doc_id": 21547,
+    "file_name": "gom-platform-level-asc-410-p-a-estimate-roll-up-december-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "cost",
+     "waste",
+     "spread",
+     "severance",
+     "disposal",
+     "conductor",
+     "marine",
+     "project"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Control",
+      "Platform Identifiers",
+      "Well Inventory",
+      "Cost Categories"
+     ]
+    }
+   },
+   {
+    "doc_id": 21549,
+    "file_name": "gulf-of-mexico-platform-level-asc-410-estimate-and-tie-out-december-20.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "detail",
+     "summary",
+     "rollup",
+     "currency",
+     "variance",
+     "annual",
+     "through",
+     "profile"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover_Index",
+      "01_Assumptions_Control",
+      "02_Platform_Register",
+      "03_Component_PV_Rollup"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 49,
+  "formula_status": {
+   "ok": 3,
+   "computed": 20,
+   "text": 3,
+   "unsupported": 23
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 21547,
+    "file_name": "gom-platform-level-asc-410-p-a-estimate-roll-up-december-2023.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Date Value",
+       "Amount Value ($mm, numeric)",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 21547,
+       "preview": "http://localhost:8765/view/21547",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21547&idx=0"
+      }
+     },
+     {
+      "name": "Platform Identifiers",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Platform ID",
+       "Identifier Prefix",
+       "Operator",
+       "Reporting Parent",
+       "Offshore Regulator Referenced",
+       "ASC 410 Roll-Up Included",
+       "Estimate Date",
+       "Platform-Level PV P&A Estimate ($mm, numeric)"
+      ],
+      "link": {
+       "doc_id": 21547,
+       "preview": "http://localhost:8765/view/21547",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21547&idx=1"
+      }
+     },
+     {
+      "name": "Well Inventory",
+      "rows": 18,
+      "columns": 7,
+      "headers": [
+       "Platform ID",
+       "Well Inventory Line No.",
+       "Inventory Scope",
+       "Included in P&A Estimate",
+       "Plugging Scope Included",
+       "Linked Platform PV P&A Estimate ($mm, numeric)",
+       "Source Alignment"
+      ],
+      "link": {
+       "doc_id": 21547,
+       "preview": "http://localhost:8765/view/21547",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21547&idx=2"
+      }
+     },
+     {
+      "name": "Cost Categories",
+      "rows": 33,
+      "columns": 8,
+      "headers": [
+       "Platform ID",
+       "Cost Category",
+       "Cost Category Description",
+       "Undiscounted Estimate Input ($mm, numeric)",
+       "Timing Assumption Key",
+       "Discount Rate",
+       "Present Value Amount ($mm, numeric)",
+       "ASC 410 Mapping"
+      ],
+      "link": {
+       "doc_id": 21547,
+       "preview": "http://localhost:8765/view/21547",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21547&idx=3"
+      }
+     },
+     {
+      "name": "Timing Assumptions",
+      "rows": 33,
+      "columns": 8,
+      "headers": [
+       "Platform ID",
+       "Cost Category",
+       "Timing Assumption Key",
+       "Cash Flow Date",
+       "Years from Estimate Date (numeric)",
+       "Retirement Activity Phase",
+       "Included in PV Model",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 21547,
+       "preview": "http://localhost:8765/view/21547",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21547&idx=4"
+      }
+     },
+     {
+      "name": "Discounting",
+      "rows": 33,
+      "columns": 8,
+      "headers": [
+       "Platform ID",
+       "Cost Category",
+       "Cash Flow Date",
+       "Years from Estimate Date (numeric)",
+       "Undiscounted Cash Flow ($mm, numeric)",
+       "Discount Rate",
+       "PV Factor (numeric)",
+       "Present Value Amount ($mm, numeric)"
+      ],
+      "link": {
+       "doc_id": 21547,
+       "preview": "http://localhost:8765/view/21547",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21547&idx=5"
+      }
+     },
+     {
+      "name": "Platform Roll-Up",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Platform ID",
+       "Present-Value P&A Estimate ($mm, numeric)",
+       "Discount Rate",
+       "Estimate Date",
+       "Share of Total PV Estimate",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 21547,
+       "preview": "http://localhost:8765/view/21547",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21547&idx=6"
+      }
+     },
+     {
+      "name": "ASC 410 ARO Reference",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Reference Item",
+       "Reporting Parent",
+       "Financial Statement Reference",
+       "Reference Date",
+       "Amount ($mm, numeric)",
+       "Disclosure Text"
+      ],
+      "link": {
+       "doc_id": 21547,
+       "preview": "http://localhost:8765/view/21547",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21547&idx=7"
+      }
+     },
+     {
+      "name": "Roll-Up Reconciliation",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Reconciliation Line",
+       "Amount ($mm, numeric)",
+       "Formula (formula/text)",
+       "Reference",
+       "Reporting Parent",
+       "Operator / Preparer"
+      ],
+      "link": {
+       "doc_id": 21547,
+       "preview": "http://localhost:8765/view/21547",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21547&idx=8"
+      }
+     },
+     {
+      "name": "Checks",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Check Name",
+       "Expected Value (numeric/text/date)",
+       "Calculated Value (numeric/text/date)",
+       "Check Formula (formula/text)",
+       "Pass Flag"
+      ],
+      "link": {
+       "doc_id": 21547,
+       "preview": "http://localhost:8765/view/21547",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21547&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 3
+    },
+    "formulas": [
+     {
+      "sheet": "Roll-Up Reconciliation",
+      "sheet_index": 8,
+      "cell": "C2",
+      "formula": "=492.0+431.0+408.0+403.0",
+      "status": "ok",
+      "result": "1734",
+      "link": {
+       "doc_id": 21547,
+       "preview": "http://localhost:8765/view/21547",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21547&idx=8"
+      }
+     },
+     {
+      "sheet": "Roll-Up Reconciliation",
+      "sheet_index": 8,
+      "cell": "C3",
+      "formula": "=1400.0",
+      "status": "ok",
+      "result": "1400",
+      "link": {
+       "doc_id": 21547,
+       "preview": "http://localhost:8765/view/21547",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21547&idx=8"
+      }
+     },
+     {
+      "sheet": "Roll-Up Reconciliation",
+      "sheet_index": 8,
+      "cell": "C4",
+      "formula": "=1734.0-1400.0",
+      "status": "ok",
+      "result": "334",
+      "link": {
+       "doc_id": 21547,
+       "preview": "http://localhost:8765/view/21547",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21547&idx=8"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 21549,
+    "file_name": "gulf-of-mexico-platform-level-asc-410-estimate-and-tie-out-december-20.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 23,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook reference"
+      ],
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=0"
+      }
+     },
+     {
+      "name": "01_Assumptions_Control",
+      "rows": 19,
+      "columns": 8,
+      "headers": [
+       "Input ID",
+       "Assumption category",
+       "Assumption name",
+       "Value",
+       "Unit",
+       "Named range",
+       "Applies to",
+       "Source / owner"
+      ],
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=1"
+      }
+     },
+     {
+      "name": "02_Platform_Register",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "Platform ID",
+       "Business unit",
+       "Operator / asset owner",
+       "Offshore regulator",
+       "Asset category",
+       "Associated operated wells",
+       "Decommissioning window",
+       "Source schedule"
+      ],
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=2"
+      }
+     },
+     {
+      "name": "03_Component_PV_Rollup",
+      "rows": 22,
+      "columns": 9,
+      "headers": [
+       "Platform ID",
+       "P&A component",
+       "Associated operated wells",
+       "Undiscounted abandonment cash flows USD",
+       "Present value USD",
+       "Discount rate",
+       "Component PV share of platform total",
+       "Source schedule"
+      ],
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=3"
+      }
+     },
+     {
+      "name": "04_Platform_Level_Summary",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Summary line",
+       "MC-412 USD",
+       "MC-561 USD",
+       "GC-088 USD",
+       "GC-219 USD",
+       "Total platform-level estimate USD",
+       "Recorded GoM ARO carrying amount USD",
+       "Variance USD"
+      ],
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=4"
+      }
+     },
+     {
+      "name": "05_Source_Schedule_References",
+      "rows": 17,
+      "columns": 8,
+      "headers": [
+       "Reference ID",
+       "Platform ID",
+       "Support schedule title",
+       "Source sheet / cell or line",
+       "Source line item",
+       "Source amount USD",
+       "Linked platform-level field",
+       "Link formula / cross-reference (formula/text)"
+      ],
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=5"
+      }
+     },
+     {
+      "name": "06_FS_ARO_Tie_Out",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "Tie-out ID",
+       "Financial statement / source",
+       "Source note / account",
+       "Date",
+       "Area / category",
+       "Audited carrying amount USD",
+       "Platform-level estimate USD",
+       "Variance USD"
+      ],
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=6"
+      }
+     },
+     {
+      "name": "07_Variance_Bridge",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Bridge line ID",
+       "Bridge line",
+       "Amount USD",
+       "Sign convention",
+       "Formula / source (formula/text)",
+       "Linked sheet"
+      ],
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=7"
+      }
+     },
+     {
+      "name": "08_Annual_Profile_Summary",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Platform ID",
+       "Cash-flow window start year",
+       "Cash-flow window end year",
+       "Cash-flow window",
+       "Undiscounted abandonment cash flows USD",
+       "Present-value P&A estimate USD",
+       "Discount rate",
+       "Weighted discount factor"
+      ],
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=8"
+      }
+     },
+     {
+      "name": "09_Reconciliation_Calcs",
+      "rows": 15,
+      "columns": 6,
+      "headers": [
+       "Reconciliation ID",
+       "Reconciliation item",
+       "Expected value",
+       "Calculated value",
+       "Difference",
+       "Formula / source (formula/text)"
+      ],
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=9"
+      }
+     },
+     {
+      "name": "10_Parties_Responsibilities",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Party / person",
+       "Type",
+       "Employer / entity",
+       "Role in workbook",
+       "Title / capacity",
+       "Workbook section"
+      ],
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=10"
+      }
+     },
+     {
+      "name": "11_Data_Dictionary",
+      "rows": 21,
+      "columns": 4,
+      "headers": [
+       "Field / term",
+       "Definition",
+       "Unit",
+       "Primary sheet(s)"
+      ],
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 20,
+     "text": 3,
+     "unsupported": 23
+    },
+    "formulas": [
+     {
+      "sheet": "04_Platform_Level_Summary",
+      "sheet_index": 4,
+      "cell": "I2",
+      "formula": "=Estimate_Date_Display",
+      "status": "unsupported",
+      "result": "name Estimate_Date_Display",
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Platform_Level_Summary",
+      "sheet_index": 4,
+      "cell": "I3",
+      "formula": "=Discount_Rate",
+      "status": "unsupported",
+      "result": "name Discount_Rate",
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Platform_Level_Summary",
+      "sheet_index": 4,
+      "cell": "I4",
+      "formula": "=Included_Platforms",
+      "status": "unsupported",
+      "result": "name Included_Platforms",
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Platform_Level_Summary",
+      "sheet_index": 4,
+      "cell": "I5",
+      "formula": "=SUM('02_Platform_Register' associated operated wells)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Platform_Level_Summary",
+      "sheet_index": 4,
+      "cell": "I6",
+      "formula": "=SUM(B5:E5)",
+      "status": "computed",
+      "result": "0",
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Platform_Level_Summary",
+      "sheet_index": 4,
+      "cell": "I7",
+      "formula": "=SUM(B6:E6)",
+      "status": "computed",
+      "result": "0",
+      "link": {
+       "doc_id": 21549,
+       "preview": "http://localhost:8765/view/21549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21549&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 21547,
+   "file_name": "gom-platform-level-asc-410-p-a-estimate-roll-up-december-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/4.0 Financial Statements Accounting and Forecasts/4.3 Accruals ARO Net Debt and Debt-Like Schedules/gom-platform-level-asc-410-p-a-estimate-roll-up-december-2023.xlsx",
+   "preview": "http://localhost:8765/view/21547"
+  },
+  {
+   "doc_id": 21549,
+   "file_name": "gulf-of-mexico-platform-level-asc-410-estimate-and-tie-out-december-20.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/4.0 Financial Statements Accounting and Forecasts/4.3 Accruals ARO Net Debt and Debt-Like Schedules/gulf-of-mexico-platform-level-asc-410-estimate-and-tie-out-december-20.xlsx",
+   "preview": "http://localhost:8765/view/21549"
+  }
+ ],
+ "search_text": "platform level asc 410 oil-gas-horizontal-merger 4.0 Financial Statements Accounting and Forecasts/4.3 Accruals ARO Net Debt and Debt-Like Schedules 2 documents (2 xlsx) in “4.0 Financial Statements Accounting and Forecasts/4.3 Accruals ARO Net Debt and Debt-Like Schedules” share the phrase “platform level asc 410”. Companies named in many of them: Kestrel Petroleum Corporation, Kestrel E&P Operating LLC. 2 workbooks with 49 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example gom-platform-level-asc-410-p-a-estimate-roll-up-december-202 stands out for cost, waste, spread, severance. workbook control field text value date amount title estimate december Kestrel Petroleum Corporation Kestrel E&P Operating LLC"
+}

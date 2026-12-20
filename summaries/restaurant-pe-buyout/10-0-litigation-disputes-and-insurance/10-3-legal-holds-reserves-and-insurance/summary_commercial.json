@@ -1,0 +1,789 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/10-0-litigation-disputes-and-insurance-10-3-legal-holds-reserves-and-insurance/commercial",
+ "deal": "restaurant-pe-buyout",
+ "folder": "10.0 Litigation Disputes and Insurance/10.3 Legal Holds Reserves and Insurance",
+ "cluster_phrase": "commercial",
+ "cluster_slug": "commercial",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 xlsx) in “10.0 Litigation Disputes and Insurance/10.3 Legal Holds Reserves and Insurance” share the phrase “commercial”. Companies named in many of them: Meadowbrook Beverages Corporation, Franchise World Headquarters, LLC, Boardwalk Subs, Inc. They contain 51 dollar amounts, from $145,000 to $17.4B, and 1 percentages. 14 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2023-2024-commercial-crime-and-fidelity-bond-covenant-fideli stands out for insured, loss, covered, covenant.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "sheet",
+   "item",
+   "title",
+   "folder",
+   "litigation",
+   "disputes",
+   "insurance",
+   "legal",
+   "holds"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meadowbrook Beverages Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Franchise World Headquarters, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Boardwalk Subs, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 24099,
+   "largest": 87756
+  },
+  "per_document": [
+   {
+    "doc_id": 31323,
+    "file_name": "2023-2024-commercial-crime-and-fidelity-bond-covenant-fidelity.docx",
+    "date": "2023",
+    "distinct_terms": [
+     "insured",
+     "loss",
+     "covered",
+     "covenant",
+     "coverage",
+     "organization",
+     "crime",
+     "employee"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "HARBORVIEW RISK SERVICES LLC",
+      "Discovery Form",
+      "COVENANT FIDELITY & CRIME INSURANCE COMPANY",
+      "Table of Contents and Forms Schedule"
+     ],
+     "numbers": [
+      "$15,000,000",
+      "$250,000",
+      "$145,000",
+      "$15,000,000"
+     ],
+     "companies": [
+      "Founders Associates Inc.",
+      "Harborview Risk Services LLC",
+      "Boardwalk IP Holdings, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 31385,
+    "file_name": "q3-2023-commercial-disputes-reserve-support.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "contingency",
+     "accrual",
+     "register",
+     "tracking",
+     "reserve",
+     "hedge",
+     "recorded",
+     "balance"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Talgrove Foods, Inc.",
+      "Cornhaven Milling LLC",
+      "Verdegrande Produce Distributors, LLC"
+     ],
+     "sheets": [
+      "Title",
+      "Source Link Map",
+      "Reserve Criteria",
+      "Commercial Dispute Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 51,
+   "quantity": 6,
+   "percent": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$17.4B",
+    "context": "$17.4B",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%2217.4B%22",
+     "line": 682
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.9B",
+    "context": "$1.9B",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%221.9B%22",
+     "line": 684
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,000,000",
+    "context": "$15,000,000",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%2215000000%22",
+     "line": 48
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,000,000",
+    "context": "The Aggregate Commercial Crime Limit of Liability: $15,000,000 is the maximum amount Covenant Fidelity & Crime Insurance Company will pay for all covered loss discovered during the Discovery Period, subject to the policy",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%2215000000%22",
+     "line": 186
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,000,000",
+    "context": "The Social Engineering Fraud Sublimit: $1,000,000 is part of, and not in addition to, the $15,000,000 Aggregate Commercial Crime Limit of Liability. Payment under the Social Engineering Fraud Endorsement reduces the Aggr",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%2215000000%22",
+     "line": 188
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,000,000",
+    "context": "Subject to the $15,000,000 Aggregate Commercial Crime Limit of Liability",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%2215000000%22",
+     "line": 197
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,000,000",
+    "context": "$1,000,000 Social Engineering Fraud Sublimit, included within the $15,000,000 Aggregate Commercial Crime Limit of Liability",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%2215000000%22",
+     "line": 217
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,000,000",
+    "context": "Employee Theft is subject to the $15,000,000 Aggregate Commercial Crime Limit of Liability and the $250,000 each-loss deductible. All loss resulting from a single act, series of related acts, or continuous scheme is deem",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%2215000000%22",
+     "line": 314
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,000,000",
+    "context": "Forgery or Alteration coverage is subject to the $15,000,000 Aggregate Commercial Crime Limit of Liability and the $250,000 each-loss deductible unless otherwise endorsed. Defense costs, if payable, erode the applicable ",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%2215000000%22",
+     "line": 326
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,000,000",
+    "context": "Computer Fraud is subject to the $15,000,000 Aggregate Commercial Crime Limit of Liability and the $250,000 each-loss deductible.",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%2215000000%22",
+     "line": 347
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,000,000",
+    "context": "Funds-Transfer Fraud is subject to the $15,000,000 Aggregate Commercial Crime Limit of Liability and the $250,000 each-loss deductible, except where the Social Engineering Fraud Endorsement applies.",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%2215000000%22",
+     "line": 368
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15,000,000",
+    "context": "Money Orders and Counterfeit Currency coverage is subject to the $15,000,000 Aggregate Commercial Crime Limit of Liability and the $250,000 each-loss deductible.",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%2215000000%22",
+     "line": 377
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "99.6%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$145,000",
+   "$17.4B"
+  ]
+ },
+ "tables": {
+  "count": 14,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 31323,
+    "file_name": "2023-2024-commercial-crime-and-fidelity-bond-covenant-fidelity.docx",
+    "table_index": 3,
+    "rows": 25,
+    "columns": 2,
+    "header": [
+     "Order",
+     "Form, Schedule, Endorsement, Notice, or Attachment"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Commercial Crime and Fidelity Bond Declarations"
+     ],
+     [
+      "2",
+      "Named Insured and Subsidiaries Schedule"
+     ]
+    ],
+    "introduced_by": "The following forms, schedules, endorsements, notices, and attachments are made part of Commercial Crime and Fidelity Bond No. CR-23-77109 i",
+    "summary": "25 rows x 2 columns: Order, Form, Schedule, Endorsement, Notice, or Attachment",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%22Order%22"
+    }
+   },
+   {
+    "doc_id": 31323,
+    "file_name": "2023-2024-commercial-crime-and-fidelity-bond-covenant-fidelity.docx",
+    "table_index": 7,
+    "rows": 7,
+    "columns": 4,
+    "header": [
+     "Insuring Agreement",
+     "Coverage Description",
+     "Applicable Limit / Sublimit",
+     "Deductible"
+    ],
+    "first_rows": [
+     [
+      "A",
+      "Employee Theft",
+      "Subject to the $15,000,000 Aggregate Commercial Cr",
+      "$250,000 each loss"
+     ],
+     [
+      "B",
+      "Forgery or Alteration",
+      "Subject to the $15,000,000 Aggregate Commercial Cr",
+      "$250,000 each loss"
+     ]
+    ],
+    "introduced_by": "4. Insuring Agreements Schedule",
+    "summary": "7 rows x 4 columns: Insuring Agreement, Coverage Description, Applicable Limit / Sublimit, Deductible",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%22Insuring+Agreement%22"
+    }
+   },
+   {
+    "doc_id": 31323,
+    "file_name": "2023-2024-commercial-crime-and-fidelity-bond-covenant-fidelity.docx",
+    "table_index": 0,
+    "rows": 12,
+    "columns": 2,
+    "header": [
+     "Filing Item",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "Document Title",
+      "2023-2024 Commercial Crime and Fidelity Bond - Cov"
+     ],
+     [
+      "Risk Management Folder",
+      "10.0 Litigation, Disputes and Insurance / 10.3 Leg"
+     ]
+    ],
+    "introduced_by": "Internal Risk Management Filing Cover Sheet",
+    "summary": "12 rows x 2 columns: Filing Item, Information",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%22Filing+Item%22"
+    }
+   },
+   {
+    "doc_id": 31323,
+    "file_name": "2023-2024-commercial-crime-and-fidelity-bond-covenant-fidelity.docx",
+    "table_index": 4,
+    "rows": 10,
+    "columns": 2,
+    "header": [
+     "Declaration Item",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "Named Insured",
+      "Founders Associates Inc."
+     ],
+     [
+      "Principal Insurance Address",
+      "335 Post Road, Milford, CT 06460"
+     ]
+    ],
+    "introduced_by": "These declarations form part of Commercial Crime and Fidelity Bond No. CR-23-77109 issued by Covenant Fidelity & Crime Insurance Company to ",
+    "summary": "10 rows x 2 columns: Declaration Item, Information",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%22Declaration+Item%22"
+    }
+   },
+   {
+    "doc_id": 31323,
+    "file_name": "2023-2024-commercial-crime-and-fidelity-bond-covenant-fidelity.docx",
+    "table_index": 8,
+    "rows": 10,
+    "columns": 2,
+    "header": [
+     "Covered Organization",
+     "Policy Treatment"
+    ],
+    "first_rows": [
+     [
+      "Boardwalk Subs, Inc.",
+      "Covered subsidiary / insured organization"
+     ],
+     [
+      "Franchise World Headquarters, LLC",
+      "Covered subsidiary / insured organization"
+     ]
+    ],
+    "introduced_by": "For purposes of this policy, Insured Organization means the Named Insured and any subsidiary existing on the inception date in which the Nam",
+    "summary": "10 rows x 2 columns: Covered Organization, Policy Treatment",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%22Covered+Organization%22"
+    }
+   },
+   {
+    "doc_id": 31323,
+    "file_name": "2023-2024-commercial-crime-and-fidelity-bond-covenant-fidelity.docx",
+    "table_index": 2,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Policy Information",
+     "Details"
+    ],
+    "first_rows": [
+     [
+      "Bond Number",
+      "CR-23-77109"
+     ],
+     [
+      "Named Insured",
+      "Founders Associates Inc."
+     ]
+    ],
+    "introduced_by": "2023-2024 Commercial Crime and Fidelity Bond - Covenant Fidelity",
+    "summary": "9 rows x 2 columns: Policy Information, Details",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%22Policy+Information%22"
+    }
+   },
+   {
+    "doc_id": 31323,
+    "file_name": "2023-2024-commercial-crime-and-fidelity-bond-covenant-fidelity.docx",
+    "table_index": 12,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Underwriting Item",
+     "Reported Information"
+    ],
+    "first_rows": [
+     [
+      "FY2022 system-wide franchise sales",
+      "$17.4B"
+     ],
+     [
+      "FY2022 corporate revenue",
+      "$1.9B"
+     ]
+    ],
+    "introduced_by": "4. Financial and Operational Underwriting Facts",
+    "summary": "9 rows x 2 columns: Underwriting Item, Reported Information",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%22Underwriting+Item%22"
+    }
+   },
+   {
+    "doc_id": 31323,
+    "file_name": "2023-2024-commercial-crime-and-fidelity-bond-covenant-fidelity.docx",
+    "table_index": 1,
+    "rows": 8,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "Named Insured",
+      "Founders Associates Inc."
+     ],
+     [
+      "Insurer",
+      "Covenant Fidelity & Crime Insurance Company"
+     ]
+    ],
+    "introduced_by": "The principal policy information is summarized below for your convenience:",
+    "summary": "8 rows x 2 columns: Item, Information",
+    "link": {
+     "doc_id": 31323,
+     "preview": "http://localhost:8765/view/31323?q=%22Item%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 33321,
+    "refs": 8,
+    "link": {
+     "doc_id": 33321,
+     "preview": "http://localhost:8765/view/33321"
+    }
+   },
+   {
+    "doc_id": 33506,
+    "refs": 6,
+    "link": {
+     "doc_id": 33506,
+     "preview": "http://localhost:8765/view/33506"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 31385,
+    "file_name": "q3-2023-commercial-disputes-reserve-support.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Title",
+      "rows": 18,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 31385,
+       "preview": "http://localhost:8765/view/31385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31385&idx=0"
+      }
+     },
+     {
+      "name": "Source Link Map",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "Support Area",
+       "Source Workbook",
+       "Source Sheet",
+       "Source Code / Row",
+       "Source Field",
+       "This Workbook Sheet",
+       "This Workbook Field",
+       "Linkage Use"
+      ],
+      "link": {
+       "doc_id": 31385,
+       "preview": "http://localhost:8765/view/31385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31385&idx=1"
+      }
+     },
+     {
+      "name": "Reserve Criteria",
+      "rows": 9,
+      "columns": 4,
+      "headers": [
+       "Policy Topic",
+       "Workbook Field",
+       "Criteria / Treatment",
+       "Applies To"
+      ],
+      "link": {
+       "doc_id": 31385,
+       "preview": "http://localhost:8765/view/31385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31385&idx=2"
+      }
+     },
+     {
+      "name": "Commercial Dispute Register",
+      "rows": 6,
+      "columns": 15,
+      "headers": [
+       "Commercial Dispute Code",
+       "Q3 2023 Matter Code",
+       "Dispute Category",
+       "Matter / Tracking Name",
+       "Agreement / Reference",
+       "Counterparty",
+       "Company Party",
+       "Notice / Fact Date"
+      ],
+      "link": {
+       "doc_id": 31385,
+       "preview": "http://localhost:8765/view/31385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31385&idx=3"
+      }
+     },
+     {
+      "name": "Unaudited Balance Sheet Support",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Balance Sheet Support Line",
+       "Commercial Dispute Category",
+       "Company Party",
+       "Related Commercial Dispute Code(s)",
+       "Related Q3 2023 Matter Code",
+       "Accrual at 2023-09-30",
+       "Legal Contingency Schedule Status",
+       "Source Support Tab"
+      ],
+      "link": {
+       "doc_id": 31385,
+       "preview": "http://localhost:8765/view/31385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31385&idx=4"
+      }
+     },
+     {
+      "name": "Meadowbrook Notice Support",
+      "rows": 3,
+      "columns": 15,
+      "headers": [
+       "Commercial Dispute Code",
+       "Q3 2023 Matter Code",
+       "Matter Name",
+       "Counterparty",
+       "Company Party",
+       "Notice Date",
+       "Outgoing Agreement Reference",
+       "Related Alpine Springs Reference"
+      ],
+      "link": {
+       "doc_id": 31385,
+       "preview": "http://localhost:8765/view/31385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31385&idx=5"
+      }
+     },
+     {
+      "name": "Beverage Agreement Cross-Refs",
+      "rows": 3,
+      "columns": 9,
+      "headers": [
+       "Agreement Code",
+       "Agreement / MOU Name",
+       "Counterparty",
+       "Company Party",
+       "Agreement / MOU Date",
+       "Term / Status Fact",
+       "Related Commercial Dispute Code",
+       "Related Q3 2023 Matter Code"
+      ],
+      "link": {
+       "doc_id": 31385,
+       "preview": "http://localhost:8765/view/31385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31385&idx=6"
+      }
+     },
+     {
+      "name": "IFPC Purchasing-Coop Monitoring",
+      "rows": 3,
+      "columns": 12,
+      "headers": [
+       "Tracking Code",
+       "Agreement Reference",
+       "Counterparty",
+       "Company Party",
+       "Notice / Fact Date",
+       "Monitoring Item",
+       "Commodity / Subject",
+       "Related Suppliers"
+      ],
+      "link": {
+       "doc_id": 31385,
+       "preview": "http://localhost:8765/view/31385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31385&idx=7"
+      }
+     },
+     {
+      "name": "Supplier Hedge Claim Tracking",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Supplier Tracking Code",
+       "Related IFPC Tracking Code",
+       "Supplier / Counterparty",
+       "Commodity / Supply Category",
+       "Relationship Reference",
+       "Tracking Fact",
+       "Notice / Fact Date",
+       "Accrual at 2023-09-30"
+      ],
+      "link": {
+       "doc_id": 31385,
+       "preview": "http://localhost:8765/view/31385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31385&idx=8"
+      }
+     },
+     {
+      "name": "Subsequent Events Review",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Review Through Date",
+       "Process Milestone",
+       "Event / Notice Date",
+       "Notice / Fact",
+       "Related Counterparty",
+       "Company Party",
+       "Related Agreement / Reference",
+       "Related Commercial Dispute Code"
+      ],
+      "link": {
+       "doc_id": 31385,
+       "preview": "http://localhost:8765/view/31385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31385&idx=9"
+      }
+     },
+     {
+      "name": "Exposure & Disclosure Matrix",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Commercial Dispute Code",
+       "Q3 2023 Matter Code",
+       "Matter / Tracking Name",
+       "Counterparty",
+       "Company Party",
+       "Recorded Accrual 2023-09-30",
+       "Demanded Damages Amount",
+       "Injunctive Relief Fact"
+      ],
+      "link": {
+       "doc_id": 31385,
+       "preview": "http://localhost:8765/view/31385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31385&idx=10"
+      }
+     },
+     {
+      "name": "Audit Response Index",
+      "rows": 4,
+      "columns": 13,
+      "headers": [
+       "Audit Index Line",
+       "Commercial Dispute Code",
+       "Q3 2023 Matter Code",
+       "Matter / Tracking Name",
+       "Counterparty",
+       "Company Party",
+       "Agreement / Reference",
+       "Outside Counsel"
+      ],
+      "link": {
+       "doc_id": 31385,
+       "preview": "http://localhost:8765/view/31385",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31385&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 31323,
+   "file_name": "2023-2024-commercial-crime-and-fidelity-bond-covenant-fidelity.docx",
+   "type": "docx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/10.0 Litigation Disputes and Insurance/10.3 Legal Holds Reserves and Insurance/2023-2024-commercial-crime-and-fidelity-bond-covenant-fidelity.docx",
+   "preview": "http://localhost:8765/view/31323"
+  },
+  {
+   "doc_id": 31385,
+   "file_name": "q3-2023-commercial-disputes-reserve-support.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/10.0 Litigation Disputes and Insurance/10.3 Legal Holds Reserves and Insurance/q3-2023-commercial-disputes-reserve-support.xlsx",
+   "preview": "http://localhost:8765/view/31385"
+  }
+ ],
+ "search_text": "commercial restaurant-pe-buyout 10.0 Litigation Disputes and Insurance/10.3 Legal Holds Reserves and Insurance 2 documents (1 docx, 1 xlsx) in “10.0 Litigation Disputes and Insurance/10.3 Legal Holds Reserves and Insurance” share the phrase “commercial”. Companies named in many of them: Meadowbrook Beverages Corporation, Franchise World Headquarters, LLC, Boardwalk Subs, Inc. They contain 51 dollar amounts, from $145,000 to $17.4B, and 1 percentages. 14 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2023-2024-commercial-crime-and-fidelity-bond-covenant-fideli stands out for insured, loss, covered, covenant. cover sheet item title folder litigation disputes insurance legal holds Meadowbrook Beverages Corporation Franchise World Headquarters, LLC Boardwalk Subs, Inc."
+}

@@ -1,0 +1,927 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/14-0-litigation-investigations-and-insurance-14-1-litigation-docket-and-continge/legal",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "14.0 Litigation Investigations and Insurance/14.1 Litigation Docket and Contingency Reporting",
+ "cluster_phrase": "legal",
+ "cluster_slug": "legal",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 xlsx) in “14.0 Litigation Investigations and Insurance/14.1 Litigation Docket and Contingency Reporting” share the phrase “legal”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Hokusan Pharmaceuticals Ltd. They contain 19 dollar amounts, from $41.8M to $1.2B, and 0 percentages. 21 tables in 1 document. 1 workbooks with 18 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example hokusan-federal-circuit-appeal-and-ptab-ipr-supplemental-leg stands out for hold, custodians, communications, custodian.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "hokusan",
+   "federal",
+   "circuit",
+   "appeal",
+   "ptab",
+   "supplemental",
+   "distribution",
+   "list",
+   "confidential",
+   "attorney"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Hokusan Pharmaceuticals Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 66433,
+   "largest": 105567
+  },
+  "per_document": [
+   {
+    "doc_id": 24044,
+    "file_name": "hokusan-federal-circuit-appeal-and-ptab-ipr-supplemental-legal-hold-di.docx",
+    "date": null,
+    "distinct_terms": [
+     "hold",
+     "custodians",
+     "communications",
+     "custodian",
+     "drafts",
+     "prior",
+     "analyses",
+     "technical"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective April 24, 2023",
+      "1.  Document Control and Matter Snapshot.",
+      "2.  Supplemental Notice Overview.",
+      "3.  Relationship to October 7, 2020 Hokusan Legal Hold."
+     ],
+     "numbers": [
+      "$41,800,000",
+      "$41,800,000",
+      "$41,800,000",
+      "$400M"
+     ],
+     "companies": [
+      "Whitfield General Counsel Kestrel Biotherapeutics, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 24061,
+    "file_name": "master-legal-matters-docket-and-disclosure-schedule-cross-reference-au.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "merger",
+     "health",
+     "reserve",
+     "audit",
+     "government",
+     "regulatory",
+     "liability",
+     "accrual"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Corvantis Pharmaceuticals, Inc.",
+      "Vireo BioSyn LLC",
+      "Orion Generics Inc."
+     ],
+     "sheets": [
+      "00 Cover & Control",
+      "01 Status Legend",
+      "02 Master Matter-Control Log",
+      "03 IP Litigation Status Materia"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 19
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$1.2B",
+    "context": "Materials relating to forward-royalty analysis and settlement communications are covered. Kestrel’s litigation file modeling reflects forward-royalty scenarios valued at $400M–$1.2B in the Hokusan matter.",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%221.2B%22",
+     "line": 219
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.2B",
+    "context": "•  Models reflecting the $400M–$1.2B forward-royalty scenario in the Hokusan matter file.",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%221.2B%22",
+     "line": 351
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.2B",
+    "context": "Hokusan matter file; $400M–$1.2B forward-royalty scenario",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%221.2B%22",
+     "line": 646
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$400M",
+    "context": "Materials relating to forward-royalty analysis and settlement communications are covered. Kestrel’s litigation file modeling reflects forward-royalty scenarios valued at $400M–$1.2B in the Hokusan matter.",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%22400M%22",
+     "line": 219
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$400M",
+    "context": "•  Models reflecting the $400M–$1.2B forward-royalty scenario in the Hokusan matter file.",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%22400M%22",
+     "line": 351
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$400M",
+    "context": "Hokusan matter file; $400M–$1.2B forward-royalty scenario",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%22400M%22",
+     "line": 646
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$41,800,000",
+    "context": "$41,800,000",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%2241800000%22",
+     "line": 82
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$41,800,000",
+    "context": "The supplemental hold also covers materials relating to the April 12, 2022 jury verdict for Kestrel and the $41,800,000 past-damages award, including damages modeling and forward-royalty analysis.",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%2241800000%22",
+     "line": 89
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$41,800,000",
+    "context": "On April 12, 2022, a jury returned a verdict for Kestrel Biotherapeutics, Inc. in the District of Delaware action. The verdict awarded $41,800,000 in past damages to Kestrel. The litigation file reflects a willfulness fi",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%2241800000%22",
+     "line": 199
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$41,800,000",
+    "context": "The underlying District of Delaware case resulted in an April 12, 2022 jury verdict for Kestrel, including a $41,800,000 past-damages award. Materials relating to the verdict, the judgment, damages, post-trial proceeding",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%2241800000%22",
+     "line": 254
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$41,800,000",
+    "context": "•  The $41,800,000 past-damages award.",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%2241800000%22",
+     "line": 285
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$41,800,000",
+    "context": "•  Scenario files relating to the $41,800,000 past-damages award and the forward-royalty workstream.",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%2241800000%22",
+     "line": 440
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$41.8M",
+   "$1.2B"
+  ]
+ },
+ "tables": {
+  "count": 21,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 24044,
+    "file_name": "hokusan-federal-circuit-appeal-and-ptab-ipr-supplemental-legal-hold-di.docx",
+    "table_index": 15,
+    "rows": 11,
+    "columns": 9,
+    "header": [
+     "Notice date",
+     "Recipient",
+     "Recipient group",
+     "Delivery method",
+     "Acknowledgment required",
+     "Acknowledgment received date",
+     "Reminder sent date",
+     "Escalation status",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "April 24, 2023",
+      "Susanna B. Whitfield",
+      "General Counsel",
+      "Email",
+      "Yes",
+      "Pending initial return",
+      "As needed",
+      "No escalation pending"
+     ],
+     [
+      "April 24, 2023",
+      "Kestrel Biotherapeutics, Inc. – IP Litigation Lega",
+      "Internal litigation legal function",
+      "Email / group distribution",
+      "Yes",
+      "Pending initial return",
+      "As needed",
+      "No escalation pending"
+     ]
+    ],
+    "introduced_by": "B.3 Distribution Tracking Log",
+    "summary": "11 rows x 9 columns: Notice date, Recipient, Recipient group, Delivery method, Acknowledgment required, Acknowledgment received date",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%22Notice+date%22"
+    }
+   },
+   {
+    "doc_id": 24044,
+    "file_name": "hokusan-federal-circuit-appeal-and-ptab-ipr-supplemental-legal-hold-di.docx",
+    "table_index": 14,
+    "rows": 11,
+    "columns": 8,
+    "header": [
+     "Custodian / group",
+     "Function",
+     "Original October 7, 2020 hold recipient",
+     "Added by April 24, 2023 supplement",
+     "Workstream",
+     "Preservation categories",
+     "Acknowledgment status",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Susanna B. Whitfield",
+      "General Counsel",
+      "Yes",
+      "Supplemental scope added",
+      "Legal oversight, appeal, PTAB, settlement",
+      "Legal strategy files, appeal communications, PTAB ",
+      "Required",
+      "Supervising legal officer"
+     ],
+     [
+      "Kestrel Biotherapeutics, Inc. – IP Litigation Lega",
+      "Internal litigation legal function",
+      "Yes",
+      "Supplemental scope added",
+      "District court, appeal, PTAB, claim charts, expert",
+      "Litigation matter files, appellate briefs, PTAB fi",
+      "Required; group tracking",
+      "Internal file owner"
+     ]
+    ],
+    "introduced_by": "B.1 Master Distribution List Table",
+    "summary": "11 rows x 8 columns: Custodian / group, Function, Original October 7, 2020 hold recipient, Added by April 24, 2023 supplement, Workstream, Preservation categories",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%22Custodian++group%22"
+    }
+   },
+   {
+    "doc_id": 24044,
+    "file_name": "hokusan-federal-circuit-appeal-and-ptab-ipr-supplemental-legal-hold-di.docx",
+    "table_index": 5,
+    "rows": 8,
+    "columns": 6,
+    "header": [
+     "Custodian / group",
+     "Role",
+     "Original hold status",
+     "Supplemental scope",
+     "Acknowledgment required",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Susanna B. Whitfield, General Counsel, Kestrel",
+      "Legal supervision, litigation oversight",
+      "Already on October 7, 2020 Hokusan hold",
+      "Federal Circuit appeal, PTAB proceedings, settleme",
+      "Yes",
+      "Primary Kestrel legal contact and supervising lega"
+     ],
+     [
+      "Kestrel Biotherapeutics, Inc. – IP Litigation Lega",
+      "Internal litigation file custodian",
+      "Already on original Hokusan hold",
+      "Appellate docket, briefs, PTAB filings, claim char",
+      "Yes",
+      "Internal file owner for substantive litigation rec"
+     ]
+    ],
+    "introduced_by": "10.2 Continuing Patent Litigation Custodians from Original Hokusan Hold",
+    "summary": "8 rows x 6 columns: Custodian / group, Role, Original hold status, Supplemental scope, Acknowledgment required, Notes",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%22Custodian++group%22"
+    }
+   },
+   {
+    "doc_id": 24044,
+    "file_name": "hokusan-federal-circuit-appeal-and-ptab-ipr-supplemental-legal-hold-di.docx",
+    "table_index": 8,
+    "rows": 7,
+    "columns": 5,
+    "header": [
+     "Workstream",
+     "Custodian group",
+     "Covered materials",
+     "Matter identifiers",
+     "Legal hold status"
+    ],
+    "first_rows": [
+     [
+      "Federal Circuit appeal",
+      "Kestrel IP Litigation Legal; Susanna B. Whitfield;",
+      "Appellate briefs, docket materials, appendices, re",
+      "No. 22-1943",
+      "Covered by October 7, 2020 hold as supplemented Ap"
+     ],
+     [
+      "PTAB IPR2023-00418",
+      "Kestrel IP Litigation Legal; patent prosecution cu",
+      "PTAB filings, declarations, prior art, claim chart",
+      "U.S. Patent No. 8,742,613; IPR2023-00418",
+      "Covered by April 24, 2023 supplemental notice"
+     ]
+    ],
+    "introduced_by": "11.1 Workstream Mapping Table",
+    "summary": "7 rows x 5 columns: Workstream, Custodian group, Covered materials, Matter identifiers, Legal hold status",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%22Workstream%22"
+    }
+   },
+   {
+    "doc_id": 24044,
+    "file_name": "hokusan-federal-circuit-appeal-and-ptab-ipr-supplemental-legal-hold-di.docx",
+    "table_index": 1,
+    "rows": 17,
+    "columns": 2,
+    "header": [
+     "Matter item",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Issuing company",
+      "Kestrel Biotherapeutics, Inc."
+     ],
+     [
+      "Adverse party",
+      "Hokusan Pharmaceuticals Ltd."
+     ]
+    ],
+    "introduced_by": "1.2 Matter Snapshot Table",
+    "summary": "17 rows x 2 columns: Matter item, Description",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%22Matter+item%22"
+    }
+   },
+   {
+    "doc_id": 24044,
+    "file_name": "hokusan-federal-circuit-appeal-and-ptab-ipr-supplemental-legal-hold-di.docx",
+    "table_index": 17,
+    "rows": 11,
+    "columns": 2,
+    "header": [
+     "Cross-reference field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Case",
+      "Kestrel Biotherapeutics, Inc. v. Hokusan Pharmaceu"
+     ],
+     [
+      "Underlying court",
+      "United States District Court for the District of D"
+     ]
+    ],
+    "introduced_by": "E.1 Litigation and Appeal Cross-Reference",
+    "summary": "11 rows x 2 columns: Cross-reference field, Entry",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%22Cross-reference+field%22"
+    }
+   },
+   {
+    "doc_id": 24044,
+    "file_name": "hokusan-federal-circuit-appeal-and-ptab-ipr-supplemental-legal-hold-di.docx",
+    "table_index": 0,
+    "rows": 10,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Document title",
+      "Hokusan Federal Circuit Appeal and PTAB IPR Supple"
+     ],
+     [
+      "Effective date",
+      "April 24, 2023"
+     ]
+    ],
+    "introduced_by": "Legal Operations maintains the full population of legal-hold notices, distribution lists, preservation scopes and custodian groups for mater",
+    "summary": "10 rows x 2 columns: Field, Entry",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 24044,
+    "file_name": "hokusan-federal-circuit-appeal-and-ptab-ipr-supplemental-legal-hold-di.docx",
+    "table_index": 6,
+    "rows": 5,
+    "columns": 4,
+    "header": [
+     "Custodian / group",
+     "PTAB declaration role",
+     "Materials to preserve",
+     "Matter identifiers"
+    ],
+    "first_rows": [
+     [
+      "Ronald M. Danforth, M.D.",
+      "PTAB declaration / technical inventor support for ",
+      "Declaration drafts, exhibits, communications with ",
+      "IPR2023-00418; IPR2023-00419"
+     ],
+     [
+      "Priya Ramesh, M.D.",
+      "PTAB declaration / technical inventor support for ",
+      "Declaration drafts, exhibits, communications with ",
+      "IPR2023-00418; IPR2023-00419"
+     ]
+    ],
+    "introduced_by": "The distribution list adds custodians responsible for PTAB declarations. These custodians must preserve drafts, exhibits, source materials, ",
+    "summary": "5 rows x 4 columns: Custodian / group, PTAB declaration role, Materials to preserve, Matter identifiers",
+    "link": {
+     "doc_id": 24044,
+     "preview": "http://localhost:8765/view/24044?q=%22Custodian++group%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 18,
+  "formula_status": {
+   "computed": 5,
+   "text": 5,
+   "unsupported": 8
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 24386,
+    "refs": 187,
+    "link": {
+     "doc_id": 24386,
+     "preview": "http://localhost:8765/view/24386"
+    }
+   },
+   {
+    "doc_id": 24063,
+    "refs": 31,
+    "link": {
+     "doc_id": 24063,
+     "preview": "http://localhost:8765/view/24063"
+    }
+   },
+   {
+    "doc_id": 24042,
+    "refs": 10,
+    "link": {
+     "doc_id": 24042,
+     "preview": "http://localhost:8765/view/24042"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 24061,
+    "file_name": "master-legal-matters-docket-and-disclosure-schedule-cross-reference-au.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "00 Cover & Control",
+      "rows": 18,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference / Workbook Location"
+      ],
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=0"
+      }
+     },
+     {
+      "name": "01 Status Legend",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Status Code",
+       "Status Label",
+       "Definition",
+       "Default Matter Type",
+       "Default Disclosure-Schedule Mapping",
+       "Used In Workbook"
+      ],
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=1"
+      }
+     },
+     {
+      "name": "02 Master Matter-Control Log",
+      "rows": 46,
+      "columns": 16,
+      "headers": [
+       "Matter ID",
+       "Matter Name",
+       "Matter Type / Status Label",
+       "Counterparty or Claimant",
+       "Forum or Agency",
+       "Product or Program",
+       "Kestrel Entity Involved",
+       "Outside Counsel"
+      ],
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=2"
+      }
+     },
+     {
+      "name": "03 IP Litigation Status Materia",
+      "rows": 11,
+      "columns": 13,
+      "headers": [
+       "Matter ID",
+       "Proceeding Level",
+       "Caption / Docket",
+       "Forum",
+       "Counterparty",
+       "Patent / Asset",
+       "Key Date",
+       "Amount / Range"
+      ],
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=3"
+      }
+     },
+     {
+      "name": "04 Arbitration & Commercial Dis",
+      "rows": 7,
+      "columns": 16,
+      "headers": [
+       "Matter ID",
+       "Matter Name",
+       "Agreement / Contract",
+       "Contract No.",
+       "Counterparty",
+       "Forum / Process",
+       "Demand / Event Date",
+       "Product or Program"
+      ],
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=4"
+      }
+     },
+     {
+      "name": "05 Health Regulatory & Governme",
+      "rows": 12,
+      "columns": 14,
+      "headers": [
+       "Matter ID",
+       "Matter Name",
+       "Status Label",
+       "Agency / Government Program",
+       "Counterparty / Vendor",
+       "Product or Program",
+       "Kestrel Entity Involved",
+       "Event Date"
+      ],
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=5"
+      }
+     },
+     {
+      "name": "06 Product Liability & Product ",
+      "rows": 10,
+      "columns": 13,
+      "headers": [
+       "Matter ID",
+       "Summary Matter",
+       "Status Label",
+       "Product / Safety Topic",
+       "Claimant / Agency / Vendor",
+       "Forum or Agency",
+       "Case / Inquiry Count",
+       "Key Event Date"
+      ],
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=6"
+      }
+     },
+     {
+      "name": "07 Disclosure Schedule Cross-Re",
+      "rows": 25,
+      "columns": 8,
+      "headers": [
+       "Matter ID / Rule ID",
+       "Matter Name or Mapping Rule",
+       "Matter Category",
+       "Primary Disclosure Schedule",
+       "Secondary Disclosure Schedule(s)",
+       "Disclosure-Schedule Mapping Field Value",
+       "Workbook Sheet(s)",
+       "Mapping Notes"
+      ],
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=7"
+      }
+     },
+     {
+      "name": "08 Insurance & Indemnity Notes",
+      "rows": 17,
+      "columns": 10,
+      "headers": [
+       "Matter ID",
+       "Matter Name",
+       "Insurance / Indemnity Source",
+       "Policy / Contract Reference",
+       "Limit / Amount",
+       "Retention / SIR",
+       "R&W Policy Reference",
+       "Scheduled Exception / Exclusion"
+      ],
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=8"
+      }
+     },
+     {
+      "name": "09 Reserve & Accrual Control",
+      "rows": 21,
+      "columns": 11,
+      "headers": [
+       "Matter ID",
+       "Matter Name",
+       "Reserve / Accrual Field",
+       "Reserve / Accrual Display",
+       "Amount-at-Issue Field",
+       "Recovery / Verdict Field",
+       "Insurance Field",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=9"
+      }
+     },
+     {
+      "name": "10 Deadline Calendar",
+      "rows": 31,
+      "columns": 9,
+      "headers": [
+       "Matter ID",
+       "Matter Name",
+       "Deadline / Milestone",
+       "Deadline Date",
+       "Responsible Kestrel Owner",
+       "Outside Counsel",
+       "Source Sheet",
+       "Status Label"
+      ],
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=10"
+      }
+     },
+     {
+      "name": "11 Counsel & Owner Matrix",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Responsible Party",
+       "Role",
+       "Matter IDs Covered",
+       "Primary Workstream",
+       "Input Provided To",
+       "Workbook Use",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 5,
+     "text": 5,
+     "unsupported": 8
+    },
+    "formulas": [
+     {
+      "sheet": "12 Data Dictionary & Formula Ma",
+      "sheet_index": 12,
+      "cell": "E21",
+      "formula": "=41,800,000",
+      "status": "unsupported",
+      "result": "unexpected text after the formula",
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=12"
+      }
+     },
+     {
+      "sheet": "12 Data Dictionary & Formula Ma",
+      "sheet_index": 12,
+      "cell": "E23",
+      "formula": "=2",
+      "status": "computed",
+      "result": "2",
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=12"
+      }
+     },
+     {
+      "sheet": "12 Data Dictionary & Formula Ma",
+      "sheet_index": 12,
+      "cell": "E24",
+      "formula": "=185,000,000",
+      "status": "unsupported",
+      "result": "unexpected text after the formula",
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=12"
+      }
+     },
+     {
+      "sheet": "12 Data Dictionary & Formula Ma",
+      "sheet_index": 12,
+      "cell": "E25",
+      "formula": "=185,000,000 * 50% = 92,500,000",
+      "status": "unsupported",
+      "result": "unexpected text after the formula",
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=12"
+      }
+     },
+     {
+      "sheet": "12 Data Dictionary & Formula Ma",
+      "sheet_index": 12,
+      "cell": "E29",
+      "formula": "=47",
+      "status": "computed",
+      "result": "47",
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=12"
+      }
+     },
+     {
+      "sheet": "12 Data Dictionary & Formula Ma",
+      "sheet_index": 12,
+      "cell": "E30",
+      "formula": "=18",
+      "status": "computed",
+      "result": "18",
+      "link": {
+       "doc_id": 24061,
+       "preview": "http://localhost:8765/view/24061",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24061&idx=12"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 24044,
+   "file_name": "hokusan-federal-circuit-appeal-and-ptab-ipr-supplemental-legal-hold-di.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/14.0 Litigation Investigations and Insurance/14.1 Litigation Docket and Contingency Reporting/hokusan-federal-circuit-appeal-and-ptab-ipr-supplemental-legal-hold-di.docx",
+   "preview": "http://localhost:8765/view/24044"
+  },
+  {
+   "doc_id": 24061,
+   "file_name": "master-legal-matters-docket-and-disclosure-schedule-cross-reference-au.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/14.0 Litigation Investigations and Insurance/14.1 Litigation Docket and Contingency Reporting/master-legal-matters-docket-and-disclosure-schedule-cross-reference-au.xlsx",
+   "preview": "http://localhost:8765/view/24061"
+  }
+ ],
+ "search_text": "legal pharma-pipeline-acquisition 14.0 Litigation Investigations and Insurance/14.1 Litigation Docket and Contingency Reporting 2 documents (1 docx, 1 xlsx) in “14.0 Litigation Investigations and Insurance/14.1 Litigation Docket and Contingency Reporting” share the phrase “legal”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Hokusan Pharmaceuticals Ltd. They contain 19 dollar amounts, from $41.8M to $1.2B, and 0 percentages. 21 tables in 1 document. 1 workbooks with 18 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example hokusan-federal-circuit-appeal-and-ptab-ipr-supplemental-leg stands out for hold, custodians, communications, custodian. hokusan federal circuit appeal ptab supplemental distribution list confidential attorney Kestrel Biotherapeutics, Inc. Hokusan Pharmaceuticals Ltd."
+}

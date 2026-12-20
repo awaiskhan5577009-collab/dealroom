@@ -1,0 +1,430 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/1-0-corporate-and-transaction-1-3-public-company-and-stockholder-materials/and-voting",
+ "deal": "enterprise-software-diversification",
+ "folder": "1.0 Corporate and Transaction/1.3 Public Company and Stockholder Materials",
+ "cluster_phrase": "and voting",
+ "cluster_slug": "and-voting",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “1.0 Corporate and Transaction/1.3 Public Company and Stockholder Materials” share the phrase “and voting”. Companies named in many of them: Novavault Systems, Inc. They contain 1 dollar amounts, from $142 to $142, and 1 percentages. 24 tables in 2 documents. They differ in their subject matter: for example 2023-annual-meeting-inspector-certificate-and-voting-report. stands out for tabulation, annual, final, inspector.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "novavault",
+   "systems",
+   "meeting",
+   "stockholders",
+   "record",
+   "delaware",
+   "corporation",
+   "nyse",
+   "nvlt",
+   "middlefield"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 26662,
+   "largest": 34242
+  },
+  "per_document": [
+   {
+    "doc_id": 6574,
+    "file_name": "2023-annual-meeting-inspector-certificate-and-voting-report.docx",
+    "date": "2023",
+    "distinct_terms": [
+     "tabulation",
+     "annual",
+     "final",
+     "inspector",
+     "quorum",
+     "registrar",
+     "present",
+     "reflected"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Inspector Certificate, Quorum Record and Final Voting Report",
+      "Meeting Identification",
+      "Meredith Trask, General Counsel and Corporate Secretary",
+      "Exhibit A — Notice / Agenda of 2023 Annual Meeting"
+     ],
+     "numbers": [
+      "93.22%"
+     ],
+     "companies": [
+      "Pacific Registrar & Tabulation Services LLC",
+      "Corporate Secretary Novavault Systems, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 6586,
+    "file_name": "notice-of-internet-availability-proxy-card-and-voting-instruction-mail.docx",
+    "date": null,
+    "distinct_terms": [
+     "special",
+     "merger",
+     "instruction",
+     "virtual",
+     "form",
+     "internet",
+     "telephone",
+     "card"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Important Notice Regarding the Availability of Proxy Materials",
+      "Special Meeting Date, Time, Record Date and Virtual Format",
+      "Matters to Be Voted On and Board Recommendations",
+      "Proposal 1"
+     ],
+     "numbers": [
+      "$142.50"
+     ],
+     "companies": [
+      "Clearbrook Shareholder Services LLC",
+      "Aurelion Semiconductor Holdings, Inc.",
+      "Vault Merger Sub, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 14,
+   "percent": 1,
+   "money": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$142.50",
+    "context": "On May 26, 2022, Novavault entered into the Agreement and Plan of Merger with Aurelion Semiconductor Holdings, Inc. and Vault Merger Sub, Inc. Under the merger agreement, Vault Merger Sub, Inc. will merge with and into N",
+    "link": {
+     "doc_id": 6586,
+     "preview": "http://localhost:8765/view/6586?q=%22142.50%22",
+     "line": 18
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "93.22%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$142",
+   "$142"
+  ]
+ },
+ "tables": {
+  "count": 24,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 6574,
+    "file_name": "2023-annual-meeting-inspector-certificate-and-voting-report.docx",
+    "table_index": 10,
+    "rows": 4,
+    "columns": 6,
+    "header": [
+     "Director Nominee",
+     "Votes For",
+     "Votes Withheld",
+     "Broker Non-Votes",
+     "Total Shares Reflected",
+     "Result"
+    ],
+    "first_rows": [
+     [
+      "Judge Aurora S. Cabrera (ret.)",
+      "333,902,775",
+      "12,318,905",
+      "52,884,204",
+      "399,105,884",
+      "Elected"
+     ],
+     [
+      "Preston Q. Landry",
+      "329,114,620",
+      "17,107,060",
+      "52,884,204",
+      "399,105,884",
+      "Elected"
+     ]
+    ],
+    "introduced_by": "Proposal 1 — Election of Directors",
+    "summary": "4 rows x 6 columns: Director Nominee, Votes For, Votes Withheld, Broker Non-Votes, Total Shares Reflected, Result",
+    "link": {
+     "doc_id": 6574,
+     "preview": "http://localhost:8765/view/6574?q=%22Director+Nominee%22"
+    }
+   },
+   {
+    "doc_id": 6574,
+    "file_name": "2023-annual-meeting-inspector-certificate-and-voting-report.docx",
+    "table_index": 1,
+    "rows": 11,
+    "columns": 2,
+    "header": [
+     "Section",
+     "Page"
+    ],
+    "first_rows": [
+     [
+      "Corporate Secretary’s Meeting Certificate",
+      "3"
+     ],
+     [
+      "Inspector Appointment, Oath and Acceptance",
+      "5"
+     ]
+    ],
+    "introduced_by": "Table of Contents",
+    "summary": "11 rows x 2 columns: Section, Page",
+    "link": {
+     "doc_id": 6574,
+     "preview": "http://localhost:8765/view/6574?q=%22Section%22"
+    }
+   },
+   {
+    "doc_id": 6574,
+    "file_name": "2023-annual-meeting-inspector-certificate-and-voting-report.docx",
+    "table_index": 3,
+    "rows": 4,
+    "columns": 5,
+    "header": [
+     "Director Nominee",
+     "Votes For",
+     "Votes Withheld",
+     "Broker Non-Votes",
+     "Result"
+    ],
+    "first_rows": [
+     [
+      "Judge Aurora S. Cabrera (ret.)",
+      "333,902,775",
+      "12,318,905",
+      "52,884,204",
+      "Elected"
+     ],
+     [
+      "Preston Q. Landry",
+      "329,114,620",
+      "17,107,060",
+      "52,884,204",
+      "Elected"
+     ]
+    ],
+    "introduced_by": "Each nominee received the number of votes required for election. Based on the final tabulation, Judge Aurora S. Cabrera (ret.), Preston Q. L",
+    "summary": "4 rows x 5 columns: Director Nominee, Votes For, Votes Withheld, Broker Non-Votes, Result",
+    "link": {
+     "doc_id": 6574,
+     "preview": "http://localhost:8765/view/6574?q=%22Director+Nominee%22"
+    }
+   },
+   {
+    "doc_id": 6574,
+    "file_name": "2023-annual-meeting-inspector-certificate-and-voting-report.docx",
+    "table_index": 9,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "Company",
+      "Novavault Systems, Inc."
+     ],
+     [
+      "Meeting",
+      "2023 Annual Meeting of Stockholders"
+     ]
+    ],
+    "introduced_by": "This Detailed Tabulation Worksheet summarizes the final voting results for the 2023 Annual Meeting of Stockholders of Novavault Systems, Inc",
+    "summary": "9 rows x 2 columns: Field, Information",
+    "link": {
+     "doc_id": 6574,
+     "preview": "http://localhost:8765/view/6574?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 6574,
+    "file_name": "2023-annual-meeting-inspector-certificate-and-voting-report.docx",
+    "table_index": 0,
+    "rows": 8,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "Company",
+      "Novavault Systems, Inc."
+     ],
+     [
+      "Jurisdiction of Incorporation",
+      "Delaware"
+     ]
+    ],
+    "introduced_by": "The 2023 Annual Meeting of Stockholders of Novavault Systems, Inc. was convened by Novavault Systems, Inc., as issuer, for the purpose of co",
+    "summary": "8 rows x 2 columns: Item, Information",
+    "link": {
+     "doc_id": 6574,
+     "preview": "http://localhost:8765/view/6574?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 6586,
+    "file_name": "notice-of-internet-availability-proxy-card-and-voting-instruction-mail.docx",
+    "table_index": 1,
+    "rows": 4,
+    "columns": 4,
+    "header": [
+     "Proposal Number",
+     "Proposal Description",
+     "Voting Choices",
+     "Novavault Board Recommendation"
+    ],
+    "first_rows": [
+     [
+      "Proposal 1",
+      "Adoption of the Agreement and Plan of Merger, date",
+      "FOR, AGAINST or ABSTAIN",
+      "The Novavault board recommends that stockholders v"
+     ],
+     [
+      "Proposal 2",
+      "Approval, on a non-binding advisory basis, of the ",
+      "FOR, AGAINST or ABSTAIN",
+      "The Novavault board recommends that stockholders v"
+     ]
+    ],
+    "introduced_by": "At the special meeting, Novavault stockholders will be asked to vote on the following proposals. The Novavault board of directors recommends",
+    "summary": "4 rows x 4 columns: Proposal Number, Proposal Description, Voting Choices, Novavault Board Recommendation",
+    "link": {
+     "doc_id": 6586,
+     "preview": "http://localhost:8765/view/6586?q=%22Proposal+Number%22"
+    }
+   },
+   {
+    "doc_id": 6574,
+    "file_name": "2023-annual-meeting-inspector-certificate-and-voting-report.docx",
+    "table_index": 7,
+    "rows": 7,
+    "columns": 2,
+    "header": [
+     "Proposal",
+     "Total Shares Reflected in Tabulation"
+    ],
+    "first_rows": [
+     [
+      "Proposal 1 — Judge Aurora S. Cabrera (ret.)",
+      "399,105,884"
+     ],
+     [
+      "Proposal 1 — Preston Q. Landry",
+      "399,105,884"
+     ]
+    ],
+    "introduced_by": "Pacific Registrar & Tabulation Services LLC reconciled the vote tabulation for each proposal to the number of shares present or represented ",
+    "summary": "7 rows x 2 columns: Proposal, Total Shares Reflected in Tabulation",
+    "link": {
+     "doc_id": 6574,
+     "preview": "http://localhost:8765/view/6574?q=%22Proposal%22"
+    }
+   },
+   {
+    "doc_id": 6574,
+    "file_name": "2023-annual-meeting-inspector-certificate-and-voting-report.docx",
+    "table_index": 13,
+    "rows": 2,
+    "columns": 7,
+    "header": [
+     "One Year",
+     "Two Years",
+     "Three Years",
+     "Abstentions",
+     "Broker Non-Votes",
+     "Total Shares Reflected",
+     "Stockholder Preference"
+    ],
+    "first_rows": [
+     [
+      "287,440,906",
+      "18,440,722",
+      "40,114,908",
+      "225,144",
+      "52,884,204",
+      "399,105,884",
+      "One Year"
+     ]
+    ],
+    "introduced_by": "Proposal 4 — Advisory Vote on Frequency of Future Advisory Votes to Approve Named Executive Officer Compensation",
+    "summary": "2 rows x 7 columns: One Year, Two Years, Three Years, Abstentions, Broker Non-Votes, Total Shares Reflected",
+    "link": {
+     "doc_id": 6574,
+     "preview": "http://localhost:8765/view/6574?q=%22One+Year%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 6574,
+   "file_name": "2023-annual-meeting-inspector-certificate-and-voting-report.docx",
+   "type": "docx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/1.0 Corporate and Transaction/1.3 Public Company and Stockholder Materials/2023-annual-meeting-inspector-certificate-and-voting-report.docx",
+   "preview": "http://localhost:8765/view/6574"
+  },
+  {
+   "doc_id": 6586,
+   "file_name": "notice-of-internet-availability-proxy-card-and-voting-instruction-mail.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/1.0 Corporate and Transaction/1.3 Public Company and Stockholder Materials/notice-of-internet-availability-proxy-card-and-voting-instruction-mail.docx",
+   "preview": "http://localhost:8765/view/6586"
+  }
+ ],
+ "search_text": "and voting enterprise-software-diversification 1.0 Corporate and Transaction/1.3 Public Company and Stockholder Materials 2 documents (2 docx) in “1.0 Corporate and Transaction/1.3 Public Company and Stockholder Materials” share the phrase “and voting”. Companies named in many of them: Novavault Systems, Inc. They contain 1 dollar amounts, from $142 to $142, and 1 percentages. 24 tables in 2 documents. They differ in their subject matter: for example 2023-annual-meeting-inspector-certificate-and-voting-report. stands out for tabulation, annual, final, inspector. novavault systems meeting stockholders record delaware corporation nyse nvlt middlefield Novavault Systems, Inc."
+}

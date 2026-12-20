@@ -1,0 +1,811 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/13-0-privacy-data-and-it-13-1-privacy-governance-and-cross-border-transfers/clinical-trial",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "13.0 Privacy Data and IT/13.1 Privacy Governance and Cross-Border Transfers",
+ "cluster_phrase": "clinical trial",
+ "cluster_slug": "clinical-trial",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 xlsx) in “13.0 Privacy Data and IT/13.1 Privacy Governance and Cross-Border Transfers” share the phrase “clinical trial”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Kestrel Biotherapeutics UK Ltd., Kestrel Biotherapeutics International GmbH. 34 tables in 1 document. 1 workbooks with 5 formulas (1 agree with the number beside them, 0 differ). They differ in their subject matter: for example cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia stands out for verdana, sample, assay, transfer.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cerviax",
+   "tissue",
+   "factor",
+   "privacy",
+   "assessment",
+   "effective",
+   "date",
+   "subject",
+   "study",
+   "regulatory"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Biotherapeutics UK Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Biotherapeutics International GmbH",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 24186,
+   "largest": 113171
+  },
+  "per_document": [
+   {
+    "doc_id": 23906,
+    "file_name": "cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia.docx",
+    "date": null,
+    "distinct_terms": [
+     "verdana",
+     "sample",
+     "assay",
+     "transfer",
+     "support",
+     "testing",
+     "workflow",
+     "confirmed"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: 2023-01-30",
+      "Primary related contract",
+      "Approval and Sign-Off Page",
+      "Privacy Legal"
+     ],
+     "numbers": [],
+     "companies": [
+      "Verdana Diagnostics GmbH",
+      "Kestrel Inc.",
+      "Controller Approval Kestrel Biotherapeutics International GmbH"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23908,
+    "file_name": "clinical-trial-participant-rights-request-register-2022-annual-archive.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "kesb",
+     "apac",
+     "uroventix",
+     "north",
+     "america",
+     "closed",
+     "herantib",
+     "correction"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics Australia Pty Ltd."
+     ],
+     "sheets": [
+      "Summary",
+      "Status Legend",
+      "Request Type Legend",
+      "Program Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 34,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 23906,
+    "file_name": "cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia.docx",
+    "table_index": 25,
+    "rows": 19,
+    "columns": 8,
+    "header": [
+     "Field Name",
+     "Definition",
+     "Source",
+     "Recipient",
+     "Mandatory / Optional",
+     "Direct Identifier Status",
+     "Purpose",
+     "Retention Notes"
+    ],
+    "first_rows": [
+     [
+      "coded patient ID",
+      "Pseudonymous participant identifier used to link a",
+      "Clinical site or Kestrel-controlled clinical syste",
+      "Kestrel Switzerland, Verdana, authorized Kestrel p",
+      "Mandatory where participant-level testing occurs",
+      "Not a direct identifier; personal data where key-c",
+      "Enrollment support, tissue-factor testing, safety ",
+      "Retained with clinical and assay records"
+     ],
+     [
+      "tissue specimen ID",
+      "Coded identifier for specimen, slide, block or ass",
+      "Site / sample tracking process",
+      "Verdana and authorized program personnel",
+      "Mandatory",
+      "Not a direct identifier; personal data where link ",
+      "Specimen tracking, accessioning, assay processing,",
+      "Retained with sample and assay records"
+     ]
+    ],
+    "introduced_by": "Direct patient identifiers are excluded from routine Verdana processing.",
+    "summary": "19 rows x 8 columns: Field Name, Definition, Source, Recipient, Mandatory / Optional, Direct Identifier Status",
+    "link": {
+     "doc_id": 23906,
+     "preview": "http://localhost:8765/view/23906?q=%22Field+Name%22"
+    }
+   },
+   {
+    "doc_id": 23906,
+    "file_name": "cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia.docx",
+    "table_index": 19,
+    "rows": 11,
+    "columns": 9,
+    "header": [
+     "Ref.",
+     "Processing Scenario",
+     "Data Categories",
+     "Potential Impact to Individuals",
+     "Existing Safeguards",
+     "Additional Controls",
+     "Owner",
+     "Residual Rating",
+     "Status"
+    ],
+    "first_rows": [
+     [
+      "R-001",
+      "Re-identification through key-code exposure",
+      "coded patient ID, tissue specimen ID, diagnosis, t",
+      "Participant identity could be linked to clinical-t",
+      "Limited key-code access, logical separation, acces",
+      "Quarterly key-code access review",
+      "Kestrel Switzerland / clinical site process",
+      "Medium"
+     ],
+     [
+      "R-002",
+      "Unauthorized Verdana lab-recipient access",
+      "all covered data categories",
+      "Unauthorized lab or support personnel could view c",
+      "DPA confidentiality, role-based access, access rev",
+      "Maintain current lab-recipient list",
+      "Verdana",
+      "Medium"
+     ]
+    ],
+    "introduced_by": "Table 10: Privacy Risk Register",
+    "summary": "11 rows x 9 columns: Ref., Processing Scenario, Data Categories, Potential Impact to Individuals, Existing Safeguards, Additional Controls",
+    "link": {
+     "doc_id": 23906,
+     "preview": "http://localhost:8765/view/23906?q=%22Ref.%22"
+    }
+   },
+   {
+    "doc_id": 23906,
+    "file_name": "cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia.docx",
+    "table_index": 26,
+    "rows": 8,
+    "columns": 12,
+    "header": [
+     "Jurisdiction",
+     "Collection Country Configured",
+     "Participant Privacy Notice Confirms Tissue-Factor IHC Testin",
+     "Consent Materials Align with Protocol",
+     "Coded Patient ID Used",
+     "Tissue Specimen ID Used",
+     "Direct Identifiers Excluded from Verdana Assay Files",
+     "Key-Code Access Limited",
+     "Verdana Recipient Access Confirmed",
+     "Transfer Route Documented"
+    ],
+    "first_rows": [
+     [
+      "Germany",
+      "Confirmed",
+      "Confirmed",
+      "Confirmed",
+      "Confirmed",
+      "Confirmed",
+      "Confirmed",
+      "Confirmed"
+     ],
+     [
+      "France",
+      "Confirmed",
+      "Confirmed",
+      "Confirmed",
+      "Confirmed",
+      "Confirmed",
+      "Confirmed",
+      "Confirmed"
+     ]
+    ],
+    "introduced_by": "Appendix C — Jurisdiction Implementation Checklist",
+    "summary": "8 rows x 12 columns: Jurisdiction, Collection Country Configured, Participant Privacy Notice Confirms Tissue-Factor IHC Testin, Consent Materials Align with Protocol, Coded Patient ID Used, Tissue Specimen ID Used",
+    "link": {
+     "doc_id": 23906,
+     "preview": "http://localhost:8765/view/23906?q=%22Jurisdiction%22"
+    }
+   },
+   {
+    "doc_id": 23906,
+    "file_name": "cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia.docx",
+    "table_index": 20,
+    "rows": 8,
+    "columns": 9,
+    "header": [
+     "Jurisdiction",
+     "Kestrel Entity Coverage",
+     "Sample Collection / Data Source",
+     "Verdana Processing",
+     "Privacy Notice Requirements",
+     "Lawful Basis Documentation",
+     "Transfer Route",
+     "Key Local Controls",
+     "Evidence Maintained"
+    ],
+    "first_rows": [
+     [
+      "Germany",
+      "Kestrel Switzerland controller governance",
+      "German clinical site / specimen source",
+      "Verdana in Germany",
+      "Tissue-factor IHC testing, coded data processing a",
+      "EU study records",
+      "German site to Verdana; Verdana to Kestrel Switzer",
+      "Coded transfer, key-code separation, sample dispos"
+     ],
+     [
+      "France",
+      "Kestrel Switzerland controller governance",
+      "French clinical site / specimen source",
+      "Verdana in Germany",
+      "Diagnostic partner testing and coded data processi",
+      "EU study records",
+      "France to Verdana; Verdana to Kestrel Switzerland",
+      "Minimum necessary clinical context and coded ident"
+     ]
+    ],
+    "introduced_by": "Table 11: Jurisdiction Implementation Matrix",
+    "summary": "8 rows x 9 columns: Jurisdiction, Kestrel Entity Coverage, Sample Collection / Data Source, Verdana Processing, Privacy Notice Requirements, Lawful Basis Documentation",
+    "link": {
+     "doc_id": 23906,
+     "preview": "http://localhost:8765/view/23906?q=%22Jurisdiction%22"
+    }
+   },
+   {
+    "doc_id": 23906,
+    "file_name": "cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia.docx",
+    "table_index": 29,
+    "rows": 7,
+    "columns": 10,
+    "header": [
+     "Verdana Recipient Role",
+     "System / Repository",
+     "Permitted Data Fields",
+     "Permitted Purpose",
+     "Access Start Date",
+     "Access End Date",
+     "Training Complete",
+     "Confidentiality Obligation Confirmed",
+     "Last Access Review Date",
+     "Reviewer"
+    ],
+    "first_rows": [
+     [
+      "Accessioning personnel",
+      "Laboratory information system / accessioning recor",
+      "coded patient ID, tissue specimen ID, collection c",
+      "Receive and accession coded specimens",
+      "To be completed",
+      "To be completed",
+      "To be completed",
+      "To be completed"
+     ],
+     [
+      "Assay laboratory personnel",
+      "Assay-analysis system and worklist",
+      "tissue specimen ID, assay run ID, slide ID, staini",
+      "Perform tissue-factor IHC testing",
+      "To be completed",
+      "To be completed",
+      "To be completed",
+      "To be completed"
+     ]
+    ],
+    "introduced_by": "Lab-recipient access is restricted to Cerviax tissue-factor IHC program need-to-know.",
+    "summary": "7 rows x 10 columns: Verdana Recipient Role, System / Repository, Permitted Data Fields, Permitted Purpose, Access Start Date, Access End Date",
+    "link": {
+     "doc_id": 23906,
+     "preview": "http://localhost:8765/view/23906?q=%22Verdana+Recipient+Role%22"
+    }
+   },
+   {
+    "doc_id": 23906,
+    "file_name": "cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia.docx",
+    "table_index": 21,
+    "rows": 11,
+    "columns": 6,
+    "header": [
+     "Control ID",
+     "Control Description",
+     "Owner",
+     "Evidence",
+     "Due Date / Frequency",
+     "Status"
+    ],
+    "first_rows": [
+     [
+      "C-001",
+      "Maintain executed Verdana DPA in contract file",
+      "Kestrel Switzerland / Privacy Legal",
+      "DPA effective November 15, 2021",
+      "Annual review",
+      "Active"
+     ],
+     [
+      "C-002",
+      "Confirm site privacy notice and consent language f",
+      "Clinical Operations / Kestrel Switzerland",
+      "Site privacy notice / consent checklist",
+      "Before site use",
+      "Active before site use"
+     ]
+    ],
+    "introduced_by": "18.1 Control Register",
+    "summary": "11 rows x 6 columns: Control ID, Control Description, Owner, Evidence, Due Date / Frequency, Status",
+    "link": {
+     "doc_id": 23906,
+     "preview": "http://localhost:8765/view/23906?q=%22Control+ID%22"
+    }
+   },
+   {
+    "doc_id": 23906,
+    "file_name": "cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia.docx",
+    "table_index": 5,
+    "rows": 24,
+    "columns": 2,
+    "header": [
+     "Term",
+     "Definition"
+    ],
+    "first_rows": [
+     [
+      "Assessed Jurisdictions",
+      "Germany, France, Italy, Spain, the Netherlands, De"
+     ],
+     [
+      "Cerviax",
+      "Kestrel oncology product associated with the tissu"
+     ]
+    ],
+    "introduced_by": "Abbreviations and Defined Terms",
+    "summary": "24 rows x 2 columns: Term, Definition",
+    "link": {
+     "doc_id": 23906,
+     "preview": "http://localhost:8765/view/23906?q=%22Term%22"
+    }
+   },
+   {
+    "doc_id": 23906,
+    "file_name": "cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia.docx",
+    "table_index": 8,
+    "rows": 8,
+    "columns": 6,
+    "header": [
+     "Jurisdiction",
+     "Clinical Trial / Specimen Collection Jurisdiction",
+     "Kestrel Entity Coverage",
+     "Verdana Laboratory Processing",
+     "Collection Country Recorded",
+     "Local Documentation and File Alignment"
+    ],
+    "first_rows": [
+     [
+      "Germany",
+      "German clinical trial sites or specimen sources",
+      "Kestrel Switzerland oversight for EU jurisdiction",
+      "Verdana processing in Germany",
+      "Germany",
+      "German site documentation, ethics / regulatory fil"
+     ],
+     [
+      "France",
+      "French clinical trial sites or specimen sources",
+      "Kestrel Switzerland oversight for EU jurisdiction",
+      "Verdana processing in Germany",
+      "France",
+      "French site privacy language, informed consent ali"
+     ]
+    ],
+    "introduced_by": "Table 2: Assessed Jurisdictions",
+    "summary": "8 rows x 6 columns: Jurisdiction, Clinical Trial / Specimen Collection Jurisdiction, Kestrel Entity Coverage, Verdana Laboratory Processing, Collection Country Recorded, Local Documentation and File Alignment",
+    "link": {
+     "doc_id": 23906,
+     "preview": "http://localhost:8765/view/23906?q=%22Jurisdiction%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": [
+   {
+    "caption": "Figure 1: Cerviax Tissue-Factor IHC Testing Workflow",
+    "file_name": "cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia.docx",
+    "link": {
+     "doc_id": 23906,
+     "preview": "http://localhost:8765/view/23906?q=%22Figure+1+Cerviax+Tissue-Factor+IHC+Test%22",
+     "line": 459
+    }
+   },
+   {
+    "caption": "Figure 2: Key-Code Separation Model",
+    "file_name": "cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia.docx",
+    "link": {
+     "doc_id": 23906,
+     "preview": "http://localhost:8765/view/23906?q=%22Figure+2+Key-Code+Separation+Model%22",
+     "line": 514
+    }
+   },
+   {
+    "caption": "Figure 3: Sample Return / Destruction Tracking Flow",
+    "file_name": "cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia.docx",
+    "link": {
+     "doc_id": 23906,
+     "preview": "http://localhost:8765/view/23906?q=%22Figure+3+Sample+Return++Destruction+Tr%22",
+     "line": 890
+    }
+   }
+  ]
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 5,
+  "formula_status": {
+   "ok": 1,
+   "unsupported": 4
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 23908,
+    "file_name": "clinical-trial-participant-rights-request-register-2022-annual-archive.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Summary",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=0"
+      }
+     },
+     {
+      "name": "Status Legend",
+      "rows": 6,
+      "columns": 3,
+      "headers": [
+       "Closure Status",
+       "Definition",
+       "Use in Request Tabs"
+      ],
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=1"
+      }
+     },
+     {
+      "name": "Request Type Legend",
+      "rows": 5,
+      "columns": 3,
+      "headers": [
+       "Request Type",
+       "Definition",
+       "Applicable Product Sections"
+      ],
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=2"
+      }
+     },
+     {
+      "name": "Program Summary",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Product Program",
+       "Study / Registry Section",
+       "Study Code or Reference",
+       "Request Types Included",
+       "Regional Scope",
+       "FY2022 Request Count",
+       "Regional Tab Allocation",
+       "Count Formula (formula/text)"
+      ],
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=3"
+      }
+     },
+     {
+      "name": "Controller Reference",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Legal Entity",
+       "Short Name",
+       "Role in Register",
+       "Address",
+       "Region / Country Scope",
+       "Applicable Request Tab(s)",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=4"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Column Name",
+       "Data Type",
+       "Required Field (yes/no)",
+       "Description",
+       "Validation / Formula"
+      ],
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=5"
+      }
+     },
+     {
+      "name": "Document References",
+      "rows": 3,
+      "columns": 6,
+      "headers": [
+       "Product / Study Reference",
+       "Source Document",
+       "Effective Date",
+       "Controller Identity",
+       "Request Channel / Participant Rights Reference",
+       "Participant Data Categories Referenced"
+      ],
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=6"
+      }
+     },
+     {
+      "name": "North America Requests",
+      "rows": 18,
+      "columns": 14,
+      "headers": [
+       "Request ID",
+       "Study Code",
+       "Product Program (single-select text)",
+       "Country",
+       "Responsible Kestrel Entity",
+       "Request Type (single-select text)",
+       "Received Date",
+       "Identity Verification Date"
+      ],
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=7"
+      }
+     },
+     {
+      "name": "EU UK Switzerland Requests",
+      "rows": 17,
+      "columns": 14,
+      "headers": [
+       "Request ID",
+       "Study Code",
+       "Product Program (single-select text)",
+       "Country",
+       "Responsible Kestrel Entity",
+       "Request Type (single-select text)",
+       "Received Date",
+       "Identity Verification Date"
+      ],
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=8"
+      }
+     },
+     {
+      "name": "APAC Requests",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "Request ID",
+       "Study Code",
+       "Product Program (single-select text)",
+       "Country",
+       "Responsible Kestrel Entity",
+       "Request Type (single-select text)",
+       "Received Date",
+       "Identity Verification Date"
+      ],
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=9"
+      }
+     },
+     {
+      "name": "Archive Checks",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Formula / Rule",
+       "Expected Result",
+       "Source Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 1,
+     "unsupported": 4
+    },
+    "formulas": [
+     {
+      "sheet": "Program Summary",
+      "sheet_index": 3,
+      "cell": "H6",
+      "formula": "=SUM(F2:F5)",
+      "status": "ok",
+      "result": "37",
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=3"
+      }
+     },
+     {
+      "sheet": "Program Summary",
+      "sheet_index": 3,
+      "cell": "H2",
+      "formula": "=COUNTIFS('North America Requests'!C:C,\"Lymvedan\",'North America Requests'!G:G,\">=2022-01-01\",'North America Requests'!G:G,\"<=2022-12-31\")",
+      "status": "unsupported",
+      "result": "text comparison in a criterion",
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=3"
+      }
+     },
+     {
+      "sheet": "Program Summary",
+      "sheet_index": 3,
+      "cell": "H3",
+      "formula": "=COUNTIFS('North America Requests'!C:C,\"Uroventix\",'North America Requests'!G:G,\">=2022-01-01\",'North America Requests'!G:G,\"<=2022-12-31\")+COUNTIFS('EU UK Switzerland Requests'!C:C,\"Uroventix\",'EU UK",
+      "status": "unsupported",
+      "result": "text comparison in a criterion",
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=3"
+      }
+     },
+     {
+      "sheet": "Program Summary",
+      "sheet_index": 3,
+      "cell": "H4",
+      "formula": "=COUNTIFS('EU UK Switzerland Requests'!C:C,\"Cerviax\",'EU UK Switzerland Requests'!G:G,\">=2022-01-01\",'EU UK Switzerland Requests'!G:G,\"<=2022-12-31\")",
+      "status": "unsupported",
+      "result": "text comparison in a criterion",
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=3"
+      }
+     },
+     {
+      "sheet": "Program Summary",
+      "sheet_index": 3,
+      "cell": "H5",
+      "formula": "=COUNTIFS('North America Requests'!C:C,\"Herantib\",'North America Requests'!G:G,\">=2022-01-01\",'North America Requests'!G:G,\"<=2022-12-31\")+COUNTIFS('EU UK Switzerland Requests'!C:C,\"Herantib\",'EU UK S",
+      "status": "unsupported",
+      "result": "text comparison in a criterion",
+      "link": {
+       "doc_id": 23908,
+       "preview": "http://localhost:8765/view/23908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23908&idx=3"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 23906,
+   "file_name": "cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/13.0 Privacy Data and IT/13.1 Privacy Governance and Cross-Border Transfers/cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia.docx",
+   "preview": "http://localhost:8765/view/23906"
+  },
+  {
+   "doc_id": 23908,
+   "file_name": "clinical-trial-participant-rights-request-register-2022-annual-archive.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/13.0 Privacy Data and IT/13.1 Privacy Governance and Cross-Border Transfers/clinical-trial-participant-rights-request-register-2022-annual-archive.xlsx",
+   "preview": "http://localhost:8765/view/23908"
+  }
+ ],
+ "search_text": "clinical trial pharma-pipeline-acquisition 13.0 Privacy Data and IT/13.1 Privacy Governance and Cross-Border Transfers 2 documents (1 docx, 1 xlsx) in “13.0 Privacy Data and IT/13.1 Privacy Governance and Cross-Border Transfers” share the phrase “clinical trial”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Kestrel Biotherapeutics UK Ltd., Kestrel Biotherapeutics International GmbH. 34 tables in 1 document. 1 workbooks with 5 formulas (1 agree with the number beside them, 0 differ). They differ in their subject matter: for example cerviax-eu-clinical-trial-and-tissue-factor-ihc-testing-dpia stands out for verdana, sample, assay, transfer. cerviax tissue factor privacy assessment effective date subject study regulatory Kestrel Biotherapeutics, Inc. Kestrel Biotherapeutics UK Ltd. Kestrel Biotherapeutics International GmbH"
+}

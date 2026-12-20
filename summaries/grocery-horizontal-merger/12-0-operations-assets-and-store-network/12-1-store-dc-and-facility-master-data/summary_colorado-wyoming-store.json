@@ -1,0 +1,691 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/12-0-operations-assets-and-store-network-12-1-store-dc-and-facility-master-data/colorado-wyoming-store",
+ "deal": "grocery-horizontal-merger",
+ "folder": "12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data",
+ "cluster_phrase": "colorado wyoming store",
+ "cluster_slug": "colorado-wyoming-store",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data” share the phrase “colorado wyoming store”. Companies named in many of them: Meritline Grocers, Inc., Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 2 workbooks with 33 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example colorado-wyoming-store-and-dc-service-territory-overlap-by-b stands out for service, territory, county, combined.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "reference",
+   "title",
+   "overlap",
+   "banner",
+   "document"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meritline Grocers, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "State",
+    "workbooks": 2
+   },
+   {
+    "name": "Reference",
+    "workbooks": 2
+   },
+   {
+    "name": "Pharmacy count",
+    "workbooks": 2
+   },
+   {
+    "name": "Metric",
+    "workbooks": 2
+   },
+   {
+    "name": "Fuel-center count",
+    "workbooks": 2
+   },
+   {
+    "name": "Banner",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 58055,
+   "largest": 61047
+  },
+  "per_document": [
+   {
+    "doc_id": 14197,
+    "file_name": "colorado-wyoming-store-and-dc-service-territory-overlap-by-banner.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "service",
+     "territory",
+     "county",
+     "combined",
+     "matrix",
+     "attachment",
+     "report",
+     "notification"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Control_Summary",
+      "Colorado-Wyoming Store Overlap ",
+      "Market_Code_Crosswalk"
+     ]
+    }
+   },
+   {
+    "doc_id": 14198,
+    "file_name": "colorado-wyoming-store-overlap-register-by-banner-july-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "active",
+     "division",
+     "register",
+     "western",
+     "ufcw",
+     "local",
+     "union",
+     "northern"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Summary",
+      "Store_Overlap_Register",
+      "Colorado_By_Company_Banner",
+      "Wyoming_By_Company_Banner"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 33,
+  "formula_status": {
+   "text": 4,
+   "unsupported": 29
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 14197,
+    "file_name": "colorado-wyoming-store-and-dc-service-territory-overlap-by-banner.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 26,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 14197,
+       "preview": "http://localhost:8765/view/14197",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14197&idx=0"
+      }
+     },
+     {
+      "name": "Control_Summary",
+      "rows": 22,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Meritline value",
+       "Cottonwood value",
+       "Combined value",
+       "Formula or source",
+       "Antitrust submission flag"
+      ],
+      "link": {
+       "doc_id": 14197,
+       "preview": "http://localhost:8765/view/14197",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14197&idx=1"
+      }
+     },
+     {
+      "name": "Colorado-Wyoming Store Overlap ",
+      "rows": 81,
+      "columns": 12,
+      "headers": [
+       "Company",
+       "Banner",
+       "State",
+       "County",
+       "Store count (grocery stores, number)",
+       "Primary serving DC",
+       "Backup serving DC",
+       "Overlap-market code"
+      ],
+      "link": {
+       "doc_id": 14197,
+       "preview": "http://localhost:8765/view/14197",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14197&idx=2"
+      }
+     },
+     {
+      "name": "Market_Code_Crosswalk",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Overlap-market code",
+       "Overlap-market name",
+       "Region grouping",
+       "State or service territory",
+       "Source service-territory market code",
+       "Meritline primary DC",
+       "Meritline backup DC",
+       "Cottonwood primary DC"
+      ],
+      "link": {
+       "doc_id": 14197,
+       "preview": "http://localhost:8765/view/14197",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14197&idx=3"
+      }
+     },
+     {
+      "name": "DC_Service_Territory",
+      "rows": 11,
+      "columns": 14,
+      "headers": [
+       "Overlap-market code",
+       "State",
+       "Company",
+       "Primary serving DC",
+       "Backup serving DC",
+       "Primary DC facility name",
+       "Backup DC facility name",
+       "Service-territory market code"
+      ],
+      "link": {
+       "doc_id": 14197,
+       "preview": "http://localhost:8765/view/14197",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14197&idx=4"
+      }
+     },
+     {
+      "name": "Pharmacy_Fuel_Service_Territory",
+      "rows": 47,
+      "columns": 13,
+      "headers": [
+       "Company",
+       "Banner",
+       "State",
+       "County",
+       "Pharmacy count",
+       "Fuel-center count",
+       "Primary serving DC",
+       "Backup serving DC"
+      ],
+      "link": {
+       "doc_id": 14197,
+       "preview": "http://localhost:8765/view/14197",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14197&idx=5"
+      }
+     },
+     {
+      "name": "Store_Count_Denominators",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "State",
+       "Company",
+       "Banner",
+       "Grocery store count",
+       "Overlap-market code",
+       "Source service-territory market code",
+       "Antitrust submission flag",
+       "Denominator basis"
+      ],
+      "link": {
+       "doc_id": 14197,
+       "preview": "http://localhost:8765/view/14197",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14197&idx=6"
+      }
+     },
+     {
+      "name": "Antitrust_Submission_View",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Submitted schedule title",
+       "Transaction",
+       "Filed with antitrust materials flag",
+       "Filed materials reference",
+       "Submitted-market label",
+       "Overlap-market code",
+       "Company",
+       "Banner"
+      ],
+      "link": {
+       "doc_id": 14197,
+       "preview": "http://localhost:8765/view/14197",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14197&idx=7"
+      }
+     },
+     {
+      "name": "Source_Map",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Workbook tab",
+       "Primary source document",
+       "Primary source tab or section",
+       "Referenced fields",
+       "Refresh cadence",
+       "As-of date used"
+      ],
+      "link": {
+       "doc_id": 14197,
+       "preview": "http://localhost:8765/view/14197",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14197&idx=8"
+      }
+     },
+     {
+      "name": "Data_Validation",
+      "rows": 50,
+      "columns": 5,
+      "headers": [
+       "Control item",
+       "Expected value",
+       "Workbook value",
+       "Formula",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 14197,
+       "preview": "http://localhost:8765/view/14197",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14197&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 14198,
+    "file_name": "colorado-wyoming-store-overlap-register-by-banner-july-2024.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Summary",
+      "rows": 24,
+      "columns": 5,
+      "headers": [
+       "Section",
+       "Metric",
+       "Value",
+       "Source or Formula",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=0"
+      }
+     },
+     {
+      "name": "Store_Overlap_Register",
+      "rows": 143,
+      "columns": 18,
+      "headers": [
+       "Register Section (controlled text)",
+       "State Group (controlled text)",
+       "Company Group (controlled text)",
+       "Company (controlled text)",
+       "Store Data Source Entity",
+       "Store Number",
+       "Banner (controlled text)",
+       "State"
+      ],
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=1"
+      }
+     },
+     {
+      "name": "Colorado_By_Company_Banner",
+      "rows": 2,
+      "columns": 14,
+      "headers": [
+       "Company Section (controlled text)",
+       "Company (controlled text)",
+       "Store Data Source Entity",
+       "Store Number",
+       "Banner (controlled text)",
+       "State",
+       "DMA or Market",
+       "Division"
+      ],
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=2"
+      }
+     },
+     {
+      "name": "Wyoming_By_Company_Banner",
+      "rows": 2,
+      "columns": 14,
+      "headers": [
+       "Company Section (controlled text)",
+       "Company (controlled text)",
+       "Store Data Source Entity",
+       "Store Number",
+       "Banner (controlled text)",
+       "State",
+       "DMA or Market",
+       "Division"
+      ],
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=3"
+      }
+     },
+     {
+      "name": "Cottonwood_CO_WY_By_Banner",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "State Group (controlled text)",
+       "Banner Group (controlled text)",
+       "Company (controlled text)",
+       "Store Data Source Entity (controlled text)",
+       "Store Number",
+       "Banner (controlled text)",
+       "State",
+       "DMA or Market"
+      ],
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=4"
+      }
+     },
+     {
+      "name": "Meritline_CO_WY_By_Banner",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "State Group (controlled text)",
+       "Banner Group",
+       "Company (controlled text)",
+       "Store Data Source Entity",
+       "Store Number",
+       "Banner",
+       "State",
+       "DMA or Market"
+      ],
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=5"
+      }
+     },
+     {
+      "name": "State_Company_Banner_Summary",
+      "rows": 22,
+      "columns": 10,
+      "headers": [
+       "State",
+       "Company (controlled text)",
+       "Row Type (controlled text)",
+       "Banner or Subtotal Label",
+       "Store Count",
+       "Pharmacy Count",
+       "Fuel-Center Count",
+       "Mountain Division Store Count"
+      ],
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=6"
+      }
+     },
+     {
+      "name": "DMA_Market_Summary",
+      "rows": 18,
+      "columns": 9,
+      "headers": [
+       "State",
+       "DMA or Market",
+       "Company (controlled text)",
+       "Banner",
+       "Store Count",
+       "Pharmacy Count",
+       "Fuel-Center Count",
+       "Mountain Division Store Count"
+      ],
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=7"
+      }
+     },
+     {
+      "name": "Reference_Values",
+      "rows": 30,
+      "columns": 5,
+      "headers": [
+       "Domain",
+       "Allowed Value",
+       "Description",
+       "Source",
+       "Sort Order"
+      ],
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=8"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 22,
+      "columns": 6,
+      "headers": [
+       "Field Name",
+       "Definition",
+       "Data Type",
+       "Required (Yes/No)",
+       "Allowed Values or Format",
+       "Primary Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=9"
+      }
+     },
+     {
+      "name": "Tie_Outs",
+      "rows": 25,
+      "columns": 5,
+      "headers": [
+       "Tie-Out Item",
+       "Stated Value",
+       "Calculated Value or Formula (formula/text)",
+       "Source Sheet",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 4,
+     "unsupported": 29
+    },
+    "formulas": [
+     {
+      "sheet": "Summary",
+      "sheet_index": 0,
+      "cell": "D14",
+      "formula": "=COUNTIFS(Store_Overlap_Register[Company],\"Meritline Grocers, Inc.\",Store_Overlap_Register[State],\"CO\",Store_Overlap_Register[Operating Status],\"Active\")",
+      "status": "unsupported",
+      "result": "table Store_Overlap_Register[Company]",
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=0"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 0,
+      "cell": "D15",
+      "formula": "=COUNTIFS(Store_Overlap_Register[Company],\"Meritline Grocers, Inc.\",Store_Overlap_Register[State],\"WY\",Store_Overlap_Register[Operating Status],\"Active\")",
+      "status": "unsupported",
+      "result": "table Store_Overlap_Register[Company]",
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=0"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 0,
+      "cell": "D16",
+      "formula": "=COUNTIFS(Store_Overlap_Register[Company],\"Cottonwood Companies, Inc.\",Store_Overlap_Register[State],\"CO\",Store_Overlap_Register[Operating Status],\"Active\")",
+      "status": "unsupported",
+      "result": "table Store_Overlap_Register[Company]",
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=0"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 0,
+      "cell": "D17",
+      "formula": "=COUNTIFS(Store_Overlap_Register[Company],\"Cottonwood Companies, Inc.\",Store_Overlap_Register[State],\"WY\",Store_Overlap_Register[Operating Status],\"Active\")",
+      "status": "unsupported",
+      "result": "table Store_Overlap_Register[Company]",
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=0"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 0,
+      "cell": "D18",
+      "formula": "=COUNTIFS(Store_Overlap_Register[State],\"CO\",Store_Overlap_Register[Operating Status],\"Active\")",
+      "status": "unsupported",
+      "result": "table Store_Overlap_Register[State]",
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=0"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 0,
+      "cell": "D19",
+      "formula": "=COUNTIFS(Store_Overlap_Register[State],\"WY\",Store_Overlap_Register[Operating Status],\"Active\")",
+      "status": "unsupported",
+      "result": "table Store_Overlap_Register[State]",
+      "link": {
+       "doc_id": 14198,
+       "preview": "http://localhost:8765/view/14198",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14198&idx=0"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14197,
+   "file_name": "colorado-wyoming-store-and-dc-service-territory-overlap-by-banner.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data/colorado-wyoming-store-and-dc-service-territory-overlap-by-banner.xlsx",
+   "preview": "http://localhost:8765/view/14197"
+  },
+  {
+   "doc_id": 14198,
+   "file_name": "colorado-wyoming-store-overlap-register-by-banner-july-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data/colorado-wyoming-store-overlap-register-by-banner-july-2024.xlsx",
+   "preview": "http://localhost:8765/view/14198"
+  }
+ ],
+ "search_text": "colorado wyoming store grocery-horizontal-merger 12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data 2 documents (2 xlsx) in “12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data” share the phrase “colorado wyoming store”. Companies named in many of them: Meritline Grocers, Inc., Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 2 workbooks with 33 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example colorado-wyoming-store-and-dc-service-territory-overlap-by-b stands out for service, territory, county, combined. field text value date number reference title overlap banner document Meritline Grocers, Inc. Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

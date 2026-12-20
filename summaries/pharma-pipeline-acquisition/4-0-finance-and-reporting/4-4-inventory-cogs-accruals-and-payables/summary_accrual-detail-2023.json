@@ -1,0 +1,452 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-4-inventory-cogs-accruals-and-payables/accrual-detail-2023",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables",
+ "cluster_phrase": "accrual detail 2023",
+ "cluster_slug": "accrual-detail-2023",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables” share the phrase “accrual detail 2023”. They run from 2023 to 2023-07-31. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example bellevue-hq-operating-expense-true-up-accrual-detail-2023-07 stands out for bellevue, realty, crown, tower.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "sheet",
+   "document",
+   "title",
+   "operating",
+   "expense",
+   "true"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Currency",
+    "workbooks": 2
+   },
+   {
+    "name": "Control Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023-07-31"
+  ],
+  "size_chars": {
+   "smallest": 33303,
+   "largest": 47231
+  },
+  "per_document": [
+   {
+    "doc_id": 25107,
+    "file_name": "bellevue-hq-operating-expense-true-up-accrual-detail-2023-07-31.xlsx",
+    "date": "2023-07-31",
+    "distinct_terms": [
+     "bellevue",
+     "realty",
+     "crown",
+     "tower",
+     "ridge",
+     "emerald",
+     "subledger",
+     "landlord"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Pacific Crown Realty LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Accrual Control",
+      "AP Accrual Detail",
+      "AP Aging Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 25113,
+    "file_name": "clinical-trial-accrual-detail-2023-06-close.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "clinical",
+     "lock",
+     "received",
+     "late",
+     "site",
+     "feeds",
+     "trials",
+     "studies"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentara Diagnostics Corp.",
+      "Lyric Biosciences, Inc.",
+      "Verdana Diagnostics GmbH"
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Summary_Reconciliation",
+      "Unbooked_Late_Feeds"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 25107,
+    "file_name": "bellevue-hq-operating-expense-true-up-accrual-detail-2023-07-31.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Linked Sheet / Reference"
+      ],
+      "link": {
+       "doc_id": 25107,
+       "preview": "http://localhost:8765/view/25107",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25107&idx=0"
+      }
+     },
+     {
+      "name": "Accrual Control",
+      "rows": 23,
+      "columns": 5,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Control Amount USD",
+       "Source Sheet",
+       "Tie-Out Status"
+      ],
+      "link": {
+       "doc_id": 25107,
+       "preview": "http://localhost:8765/view/25107",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25107&idx=1"
+      }
+     },
+     {
+      "name": "AP Accrual Detail",
+      "rows": 13,
+      "columns": 20,
+      "headers": [
+       "Accrual ID",
+       "Effective Date",
+       "Reporting Entity",
+       "Tenant / AP Accrual Obligor",
+       "Vendor / Landlord",
+       "Premises",
+       "GL Account",
+       "Account Description"
+      ],
+      "link": {
+       "doc_id": 25107,
+       "preview": "http://localhost:8765/view/25107",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25107&idx=2"
+      }
+     },
+     {
+      "name": "AP Aging Detail",
+      "rows": 19,
+      "columns": 20,
+      "headers": [
+       "Row Type",
+       "Effective Date",
+       "Reporting Entity",
+       "Vendor / Landlord",
+       "Premises",
+       "GL Account",
+       "Account Description",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 25107,
+       "preview": "http://localhost:8765/view/25107",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25107&idx=3"
+      }
+     },
+     {
+      "name": "GL Account Map",
+      "rows": 11,
+      "columns": 11,
+      "headers": [
+       "GL Account",
+       "Account Description",
+       "Financial Statement Line",
+       "Subledger",
+       "Posting Type",
+       "Entity",
+       "Location / Premises",
+       "Vendor / Landlord"
+      ],
+      "link": {
+       "doc_id": 25107,
+       "preview": "http://localhost:8765/view/25107",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25107&idx=4"
+      }
+     },
+     {
+      "name": "Journal Entry Support",
+      "rows": 9,
+      "columns": 14,
+      "headers": [
+       "Journal Entry ID",
+       "Line Number",
+       "Posting Date",
+       "Entity",
+       "Subledger Source",
+       "GL Account",
+       "Account Description",
+       "Debit Amount USD"
+      ],
+      "link": {
+       "doc_id": 25107,
+       "preview": "http://localhost:8765/view/25107",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25107&idx=5"
+      }
+     },
+     {
+      "name": "Vendor & Premises Reference",
+      "rows": 25,
+      "columns": 6,
+      "headers": [
+       "Reference Type",
+       "Reference Field",
+       "Reference Value",
+       "Currency",
+       "Numeric Amount",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 25107,
+       "preview": "http://localhost:8765/view/25107",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25107&idx=6"
+      }
+     },
+     {
+      "name": "Source Documents",
+      "rows": 15,
+      "columns": 9,
+      "headers": [
+       "Source ID",
+       "Source Document / Data Source",
+       "Source Date",
+       "Source Party",
+       "Related Party",
+       "Subject / Description",
+       "Key Amount / Data Point",
+       "Workbook Field Supported"
+      ],
+      "link": {
+       "doc_id": 25107,
+       "preview": "http://localhost:8765/view/25107",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25107&idx=7"
+      }
+     },
+     {
+      "name": "Accrual Rollforward",
+      "rows": 11,
+      "columns": 13,
+      "headers": [
+       "Rollforward Period",
+       "Entity",
+       "Vendor / Landlord",
+       "Premises",
+       "GL Account",
+       "Account Description",
+       "Beginning Accrued Liability USD",
+       "Current Period Additions USD"
+      ],
+      "link": {
+       "doc_id": 25107,
+       "preview": "http://localhost:8765/view/25107",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25107&idx=8"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 13,
+      "columns": 13,
+      "headers": [
+       "Reconciliation ID",
+       "Effective Date",
+       "Entity",
+       "Vendor / Landlord",
+       "Premises",
+       "GL Account",
+       "Account Description",
+       "Source Balance USD"
+      ],
+      "link": {
+       "doc_id": 25107,
+       "preview": "http://localhost:8765/view/25107",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25107&idx=9"
+      }
+     },
+     {
+      "name": "Lookups",
+      "rows": 46,
+      "columns": 5,
+      "headers": [
+       "Lookup Type",
+       "Lookup Code",
+       "Lookup Value",
+       "Description / Mapping",
+       "Active for 2023-07-31"
+      ],
+      "link": {
+       "doc_id": 25107,
+       "preview": "http://localhost:8765/view/25107",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25107&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25113,
+    "file_name": "clinical-trial-accrual-detail-2023-06-close.xlsx",
+    "sheet_count": 3,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 27,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 25113,
+       "preview": "http://localhost:8765/view/25113",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25113&idx=0"
+      }
+     },
+     {
+      "name": "Summary_Reconciliation",
+      "rows": 8,
+      "columns": 14,
+      "headers": [
+       "Summary Line",
+       "Service Month",
+       "Service-Period Cutoff",
+       "Trial",
+       "Vendor Category",
+       "Program",
+       "Currency",
+       "Accrual Basis"
+      ],
+      "link": {
+       "doc_id": 25113,
+       "preview": "http://localhost:8765/view/25113",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25113&idx=1"
+      }
+     },
+     {
+      "name": "Unbooked_Late_Feeds",
+      "rows": 60,
+      "columns": 19,
+      "headers": [
+       "Accrual Line ID",
+       "Feed Received Date",
+       "Ledger Lock Date",
+       "Service Month",
+       "Service-Period Cutoff",
+       "Trial",
+       "Vendor Category",
+       "Program"
+      ],
+      "link": {
+       "doc_id": 25113,
+       "preview": "http://localhost:8765/view/25113",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25113&idx=2"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25107,
+   "file_name": "bellevue-hq-operating-expense-true-up-accrual-detail-2023-07-31.xlsx",
+   "type": "xlsx",
+   "date": "2023-07-31",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables/bellevue-hq-operating-expense-true-up-accrual-detail-2023-07-31.xlsx",
+   "preview": "http://localhost:8765/view/25107"
+  },
+  {
+   "doc_id": 25113,
+   "file_name": "clinical-trial-accrual-detail-2023-06-close.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables/clinical-trial-accrual-detail-2023-06-close.xlsx",
+   "preview": "http://localhost:8765/view/25113"
+  }
+ ],
+ "search_text": "accrual detail 2023 pharma-pipeline-acquisition 4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables 2 documents (2 xlsx) in “4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables” share the phrase “accrual detail 2023”. They run from 2023 to 2023-07-31. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example bellevue-hq-operating-expense-true-up-accrual-detail-2023-07 stands out for bellevue, realty, crown, tower. cover field text value sheet document title operating expense true Kestrel Biotherapeutics, Inc."
+}

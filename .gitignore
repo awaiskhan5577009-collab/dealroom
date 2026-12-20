@@ -1,0 +1,21 @@
+# Source data: a separate clone of harveyai/harvey-labs (has its own .git)
+dealroom_data/
+
+# Generated caches and databases (13G + 4G)
+review-app/cache/
+review-app/data/
+
+# Dependencies and build output
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and OS noise
+.env
+.env.*
+.DS_Store
+
+# Session transcripts contain live API keys (OpenRouter, Nous)
+transcripts/

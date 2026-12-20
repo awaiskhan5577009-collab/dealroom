@@ -1,0 +1,664 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/12-0-operations-assets-and-store-network-12-2-pricing-merchandising-and-loyalty/promotion",
+ "deal": "grocery-horizontal-merger",
+ "folder": "12.0 Operations Assets and Store Network/12.2 Pricing Merchandising and Loyalty Systems",
+ "cluster_phrase": "promotion",
+ "cluster_slug": "promotion",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “12.0 Operations Assets and Store Network/12.2 Pricing Merchandising and Loyalty Systems” share the phrase “promotion”. They run from 2021 to 2024. Companies named in many of them: Cottonwood Retail Operations, LLC. Sheets they share: Data_Dictionary. 2 workbooks with 8 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example online-grocery-tender-promotion-compatibility-rules-snap-ebt stands out for snap, tender, grocery, compatibility.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "text",
+   "value",
+   "date",
+   "applies",
+   "document",
+   "title",
+   "rules",
+   "workbook",
+   "file"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data_Dictionary",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "source_sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "field_name",
+    "workbooks": 2
+   },
+   {
+    "name": "data_type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 9039,
+   "largest": 16979
+  },
+  "per_document": [
+   {
+    "doc_id": 14265,
+    "file_name": "online-grocery-tender-promotion-compatibility-rules-snap-ebt-july-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "snap",
+     "tender",
+     "grocery",
+     "compatibility",
+     "price",
+     "coverage",
+     "mobile",
+     "flags"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover_Metadata",
+      "Tender_Master",
+      "Channel_Coverage",
+      "Rule_Flags_By_Channel"
+     ]
+    }
+   },
+   {
+    "doc_id": 14268,
+    "file_name": "pos-promotion-type-taxability-mapping-vendor-digital-coupons-2021-2023.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "vendor",
+     "vdmfr",
+     "taxable",
+     "table",
+     "snacks",
+     "product",
+     "funded",
+     "period"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Consolidated Snacks Corporation"
+     ],
+     "sheets": [
+      "Cover",
+      "Promotion_Tax_Flag_Table",
+      "Product_Class_Applicability",
+      "Vendor_Sponsor_Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 8,
+  "formula_status": {
+   "unsupported": 8
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 14265,
+    "file_name": "online-grocery-tender-promotion-compatibility-rules-snap-ebt-july-2024.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover_Metadata",
+      "rows": 12,
+      "columns": 3,
+      "headers": [
+       "metadata_key",
+       "metadata_value",
+       "applies_to"
+      ],
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=0"
+      }
+     },
+     {
+      "name": "Tender_Master",
+      "rows": 2,
+      "columns": 6,
+      "headers": [
+       "tender_code",
+       "tender_description",
+       "tender_category",
+       "eligible_item_scope",
+       "non_snap_payment_requirement",
+       "configuration_effective_date"
+      ],
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=1"
+      }
+     },
+     {
+      "name": "Channel_Coverage",
+      "rows": 3,
+      "columns": 6,
+      "headers": [
+       "affected_channel",
+       "channel_coverage_status",
+       "channel_coverage_flag",
+       "tender_code",
+       "configuration_effective_date",
+       "checkout_scope"
+      ],
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=2"
+      }
+     },
+     {
+      "name": "Rule_Flags_By_Channel",
+      "rows": 3,
+      "columns": 8,
+      "headers": [
+       "tender_code",
+       "tender_description",
+       "affected_channel",
+       "configuration_effective_date",
+       "manufacturer_coupon_snap_ebt_eligible",
+       "digital_coupon_tender_compatibility",
+       "loyalty_card_price_snap_ebt_eligible",
+       "configuration_status"
+      ],
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=3"
+      }
+     },
+     {
+      "name": "Tender_Compatibility_Matrix",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "rule_id",
+       "tender_code",
+       "tender_description",
+       "coupon_type",
+       "compatibility_flag",
+       "loyalty_price_flag",
+       "affected_channel",
+       "configuration_effective_date"
+      ],
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=4"
+      }
+     },
+     {
+      "name": "Configuration_Key_Value",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "tender_code",
+       "affected_channel",
+       "configuration_effective_date",
+       "configuration_key",
+       "configuration_value",
+       "value_type"
+      ],
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=5"
+      }
+     },
+     {
+      "name": "Coupon_Type_Definitions",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "coupon_type",
+       "configuration_key",
+       "customer_savings_category",
+       "default_compatibility_flag_for_snap_ebt",
+       "loyalty_price_flag",
+       "configuration_effective_date"
+      ],
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=6"
+      }
+     },
+     {
+      "name": "Schedule_Register_Coverage",
+      "rows": 3,
+      "columns": 8,
+      "headers": [
+       "schedule_id",
+       "affected_channel",
+       "register_scope",
+       "tender_code",
+       "configuration_effective_date",
+       "schedule_start_date",
+       "schedule_end_date",
+       "schedule_status"
+      ],
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=7"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 11,
+      "columns": 5,
+      "headers": [
+       "field_name",
+       "data_type",
+       "allowed_values_or_format",
+       "sheet_location",
+       "field_description"
+      ],
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=8"
+      }
+     },
+     {
+      "name": "Export_Counts",
+      "rows": 9,
+      "columns": 4,
+      "headers": [
+       "count_name",
+       "source_sheet",
+       "calculation_formula (formula/text)",
+       "result_value"
+      ],
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 8
+    },
+    "formulas": [
+     {
+      "sheet": "Export_Counts",
+      "sheet_index": 9,
+      "cell": "C2",
+      "formula": "=COUNTA(Channel_Coverage[affected_channel])",
+      "status": "unsupported",
+      "result": "table Channel_Coverage[affected_channel]",
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=9"
+      }
+     },
+     {
+      "sheet": "Export_Counts",
+      "sheet_index": 9,
+      "cell": "C3",
+      "formula": "=COUNTIFS(Channel_Coverage[affected_channel],\"web grocery\",Channel_Coverage[channel_coverage_status],\"covered by export\")",
+      "status": "unsupported",
+      "result": "table Channel_Coverage[affected_channel]",
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=9"
+      }
+     },
+     {
+      "sheet": "Export_Counts",
+      "sheet_index": 9,
+      "cell": "C4",
+      "formula": "=COUNTIFS(Channel_Coverage[affected_channel],\"mobile grocery\",Channel_Coverage[channel_coverage_status],\"covered by export\")",
+      "status": "unsupported",
+      "result": "table Channel_Coverage[affected_channel]",
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=9"
+      }
+     },
+     {
+      "sheet": "Export_Counts",
+      "sheet_index": 9,
+      "cell": "C5",
+      "formula": "=COUNTIF(Tender_Compatibility_Matrix[tender_code],\"SNAP_EBT\")",
+      "status": "unsupported",
+      "result": "table Tender_Compatibility_Matrix[tender_code]",
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=9"
+      }
+     },
+     {
+      "sheet": "Export_Counts",
+      "sheet_index": 9,
+      "cell": "C6",
+      "formula": "=COUNTIFS(Rule_Flags_By_Channel[manufacturer_coupon_snap_ebt_eligible],FALSE)",
+      "status": "unsupported",
+      "result": "table Rule_Flags_By_Channel[manufacturer_coupon_snap_ebt_eligible]",
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=9"
+      }
+     },
+     {
+      "sheet": "Export_Counts",
+      "sheet_index": 9,
+      "cell": "C7",
+      "formula": "=COUNTIFS(Rule_Flags_By_Channel[digital_coupon_tender_compatibility],FALSE)",
+      "status": "unsupported",
+      "result": "table Rule_Flags_By_Channel[digital_coupon_tender_compatibility]",
+      "link": {
+       "doc_id": 14265,
+       "preview": "http://localhost:8765/view/14265",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14265&idx=9"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 14268,
+    "file_name": "pos-promotion-type-taxability-mapping-vendor-digital-coupons-2021-2023.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Detail",
+       "Folder"
+      ],
+      "link": {
+       "doc_id": 14268,
+       "preview": "http://localhost:8765/view/14268",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14268&idx=0"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 20,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Allowed Values / Format",
+       "Description",
+       "Primary Sheet"
+      ],
+      "link": {
+       "doc_id": 14268,
+       "preview": "http://localhost:8765/view/14268",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14268&idx=1"
+      }
+     },
+     {
+      "name": "Promotion_Tax_Flag_Table",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "promotion_type_code",
+       "promotion_type_description",
+       "vendor_sponsor",
+       "taxable_base_reduction_flag (enum: Y/N)",
+       "product_class",
+       "effective_start_date",
+       "effective_end_date",
+       "record_owner"
+      ],
+      "link": {
+       "doc_id": 14268,
+       "preview": "http://localhost:8765/view/14268",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14268&idx=2"
+      }
+     },
+     {
+      "name": "Product_Class_Applicability",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "promotion_type_code",
+       "promotion_type_description",
+       "product_class",
+       "taxable_product_class_indicator",
+       "taxable_base_reduction_flag (enum: Y/N)",
+       "vendor_sponsor",
+       "application_statement",
+       "effective_start_date"
+      ],
+      "link": {
+       "doc_id": 14268,
+       "preview": "http://localhost:8765/view/14268",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14268&idx=3"
+      }
+     },
+     {
+      "name": "Vendor_Sponsor_Register",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "vendor_sponsor",
+       "vendor_program_name",
+       "record_owner",
+       "promotion_type_code",
+       "promotion_type_description",
+       "coupon_funding_classification",
+       "coupon_channel",
+       "mapped_product_classes"
+      ],
+      "link": {
+       "doc_id": 14268,
+       "preview": "http://localhost:8765/view/14268",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14268&idx=4"
+      }
+     },
+     {
+      "name": "POS_Export_Load_File",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "promotion_type_code",
+       "promotion_type_description",
+       "vendor_sponsor",
+       "taxable_base_reduction_flag (enum: Y/N)",
+       "product_class",
+       "effective_start_date",
+       "effective_end_date",
+       "export_record_id"
+      ],
+      "link": {
+       "doc_id": 14268,
+       "preview": "http://localhost:8765/view/14268",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14268&idx=5"
+      }
+     },
+     {
+      "name": "Effective_Period_Control",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "promotion_type_code",
+       "period_name",
+       "effective_start_date",
+       "effective_end_date",
+       "configuration_period_label",
+       "calendar_days",
+       "configuration_year_count",
+       "record_owner"
+      ],
+      "link": {
+       "doc_id": 14268,
+       "preview": "http://localhost:8765/view/14268",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14268&idx=6"
+      }
+     },
+     {
+      "name": "Taxable_Base_Reduction_Control",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "promotion_type_code",
+       "promotion_type_description",
+       "vendor_sponsor",
+       "taxable_base_reduction_flag (enum: Y/N)",
+       "flag_meaning",
+       "mapped_product_class_count",
+       "mapped_product_classes",
+       "effective_start_date"
+      ],
+      "link": {
+       "doc_id": 14268,
+       "preview": "http://localhost:8765/view/14268",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14268&idx=7"
+      }
+     },
+     {
+      "name": "Source_References",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Source Document Title",
+       "Source Effective Date",
+       "Party / Owner",
+       "Reference Location",
+       "Workbook Use",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 14268,
+       "preview": "http://localhost:8765/view/14268",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14268&idx=8"
+      }
+     },
+     {
+      "name": "Validation_Control",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Control Row ID",
+       "Control Name",
+       "Source Sheet",
+       "Control Formula Description",
+       "Calculated Value",
+       "Linked Rows"
+      ],
+      "link": {
+       "doc_id": 14268,
+       "preview": "http://localhost:8765/view/14268",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14268&idx=9"
+      }
+     },
+     {
+      "name": "Change_Log",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Version",
+       "Change Date",
+       "Owner",
+       "Change Type",
+       "promotion_type_code",
+       "Summary",
+       "effective_start_date",
+       "effective_end_date"
+      ],
+      "link": {
+       "doc_id": 14268,
+       "preview": "http://localhost:8765/view/14268",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14268&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14265,
+   "file_name": "online-grocery-tender-promotion-compatibility-rules-snap-ebt-july-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/12.0 Operations Assets and Store Network/12.2 Pricing Merchandising and Loyalty Systems/online-grocery-tender-promotion-compatibility-rules-snap-ebt-july-2024.xlsx",
+   "preview": "http://localhost:8765/view/14265"
+  },
+  {
+   "doc_id": 14268,
+   "file_name": "pos-promotion-type-taxability-mapping-vendor-digital-coupons-2021-2023.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/12.0 Operations Assets and Store Network/12.2 Pricing Merchandising and Loyalty Systems/pos-promotion-type-taxability-mapping-vendor-digital-coupons-2021-2023.xlsx",
+   "preview": "http://localhost:8765/view/14268"
+  }
+ ],
+ "search_text": "promotion grocery-horizontal-merger 12.0 Operations Assets and Store Network/12.2 Pricing Merchandising and Loyalty Systems 2 documents (2 xlsx) in “12.0 Operations Assets and Store Network/12.2 Pricing Merchandising and Loyalty Systems” share the phrase “promotion”. They run from 2021 to 2024. Companies named in many of them: Cottonwood Retail Operations, LLC. Sheets they share: Data_Dictionary. 2 workbooks with 8 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example online-grocery-tender-promotion-compatibility-rules-snap-ebt stands out for snap, tender, grocery, compatibility. cover text value date applies document title rules workbook file Cottonwood Retail Operations, LLC"
+}

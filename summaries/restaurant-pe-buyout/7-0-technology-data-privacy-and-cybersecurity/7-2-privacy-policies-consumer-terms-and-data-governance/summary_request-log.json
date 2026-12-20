@@ -1,0 +1,596 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/7-0-technology-data-privacy-and-cybersecurity-7-2-privacy-policies-consumer-term/request-log",
+ "deal": "restaurant-pe-buyout",
+ "folder": "7.0 Technology Data Privacy and Cybersecurity/7.2 Privacy Policies Consumer Terms and Data Governance",
+ "cluster_phrase": "request log",
+ "cluster_slug": "request-log",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “7.0 Technology Data Privacy and Cybersecurity/7.2 Privacy Policies Consumer Terms and Data Governance” share the phrase “request log”. Companies named in many of them: Boardwalk Subs, Inc., BSC Technologies, LLC. Sheets they share: Workbook Control. 2 workbooks with 16 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example employee-and-franchisee-privacy-request-log-2023-ytd.xlsx stands out for franchise, world, headquarters, employee.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "source",
+   "title",
+   "privacy"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Boardwalk Subs, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "BSC Technologies, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Workbook Control",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Request ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Received Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Metric",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 18661,
+   "largest": 32828
+  },
+  "per_document": [
+   {
+    "doc_id": 33676,
+    "file_name": "employee-and-franchisee-privacy-request-log-2023-ytd.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "franchise",
+     "world",
+     "headquarters",
+     "employee",
+     "contact",
+     "franchisee",
+     "united",
+     "states"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Franchise World Headquarters, LLC",
+      "Boardwalk UK Franchising Ltd."
+     ],
+     "sheets": [
+      "Controller Matrix",
+      "Request Register",
+      "Request Population Plan",
+      "Summary Dashboard"
+     ]
+    }
+   },
+   {
+    "doc_id": 33692,
+    "file_name": "marketing-preference-and-opt-out-request-log-fall-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "email",
+     "advertising",
+     "targeted",
+     "customer",
+     "matched",
+     "form",
+     "exception",
+     "settings"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Boardwalk Global Marketing Coop, LLC"
+     ],
+     "sheets": [
+      "Request_Log",
+      "Control_Totals",
+      "Category_Source_Matrix",
+      "Daily_Volume"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 16,
+  "formula_status": {
+   "computed": 5,
+   "text": 2,
+   "unsupported": 9
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 33676,
+    "file_name": "employee-and-franchisee-privacy-request-log-2023-ytd.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Use",
+       "Source / Alignment"
+      ],
+      "link": {
+       "doc_id": 33676,
+       "preview": "http://localhost:8765/view/33676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33676&idx=0"
+      }
+     },
+     {
+      "name": "Controller Matrix",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Entity",
+       "Workbook Role",
+       "Record Scope",
+       "Applicable Requesters",
+       "Applicable Jurisdiction",
+       "Intake / Support Context",
+       "Assigned Owner Label"
+      ],
+      "link": {
+       "doc_id": 33676,
+       "preview": "http://localhost:8765/view/33676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33676&idx=1"
+      }
+     },
+     {
+      "name": "Request Register",
+      "rows": 48,
+      "columns": 17,
+      "headers": [
+       "Request ID",
+       "Received Date",
+       "Requester Category (enum: FWH employee; BSC employee; Contractor; Franchisee contact)",
+       "Entity (enum: Franchise World Headquarters, LLC; BSC Technologies, LLC; Boardwalk Canada Franchising ULC; Boardwalk UK Franchising Ltd.)",
+       "Work or Franchisee Jurisdiction",
+       "Request Type (enum: Personnel-data access; Correction; Deletion or anonymization; Marketing or contact-suppression)",
+       "Intake Source",
+       "Verification Status"
+      ],
+      "link": {
+       "doc_id": 33676,
+       "preview": "http://localhost:8765/view/33676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33676&idx=2"
+      }
+     },
+     {
+      "name": "Request Population Plan",
+      "rows": 22,
+      "columns": 9,
+      "headers": [
+       "Segment ID",
+       "Request ID Range",
+       "Requester Category",
+       "Entity",
+       "Work or Franchisee Jurisdiction",
+       "Request Type",
+       "Disposition / Status",
+       "Count"
+      ],
+      "link": {
+       "doc_id": 33676,
+       "preview": "http://localhost:8765/view/33676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33676&idx=3"
+      }
+     },
+     {
+      "name": "Summary Dashboard",
+      "rows": 14,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Filter Criteria",
+       "Workbook Formula",
+       "Reported Count / Value"
+      ],
+      "link": {
+       "doc_id": 33676,
+       "preview": "http://localhost:8765/view/33676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33676&idx=4"
+      }
+     },
+     {
+      "name": "Open Request Tracker",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Request ID",
+       "Requester Category",
+       "Entity",
+       "Request Type",
+       "Received Date",
+       "Due Date",
+       "Days Remaining at 2023-10-31",
+       "Assigned HR or Privacy Owner"
+      ],
+      "link": {
+       "doc_id": 33676,
+       "preview": "http://localhost:8765/view/33676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33676&idx=5"
+      }
+     },
+     {
+      "name": "Reference Lists",
+      "rows": 32,
+      "columns": 5,
+      "headers": [
+       "Reference Group",
+       "Value",
+       "Effective Date",
+       "Workbook Field / Use",
+       "Reference Detail"
+      ],
+      "link": {
+       "doc_id": 33676,
+       "preview": "http://localhost:8765/view/33676",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33676&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 33692,
+    "file_name": "marketing-preference-and-opt-out-request-log-fall-2023.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 18,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=0"
+      }
+     },
+     {
+      "name": "Request_Log",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Request ID",
+       "Customer Identifier Token",
+       "Request Source (enum: BoardwalkNext app settings; U.S. privacy web form; customer support/email)",
+       "Preference Category (enum: Email Opt-Out; SMS Opt-Out; Targeted-Advertising Opt-Out)",
+       "Channel (enum: Email; SMS; Targeted Advertising)",
+       "Received Timestamp",
+       "Processed Timestamp",
+       "Suppression-System Status (enum/text)"
+      ],
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=1"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 15,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Control Value",
+       "Workbook Formula (formula/text)",
+       "Workbook Value",
+       "Status",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=2"
+      }
+     },
+     {
+      "name": "Category_Source_Matrix",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Preference Category",
+       "BoardwalkNext App Settings",
+       "U.S. Privacy Web Form",
+       "Customer Support or Email",
+       "Category Total",
+       "Category Control Total",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=3"
+      }
+     },
+     {
+      "name": "Daily_Volume",
+      "rows": 42,
+      "columns": 10,
+      "headers": [
+       "Received Date",
+       "Total Requests",
+       "Email Opt-Out",
+       "SMS Opt-Out",
+       "Targeted-Advertising Opt-Out",
+       "BoardwalkNext App Settings",
+       "U.S. Privacy Web Form",
+       "Customer Support or Email"
+      ],
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=4"
+      }
+     },
+     {
+      "name": "Preference_Category_Map",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "Preference Category",
+       "Channel",
+       "Covered Request Type",
+       "Control Total",
+       "Consumer-Facing Reference",
+       "Suppression Outcome"
+      ],
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=5"
+      }
+     },
+     {
+      "name": "Request_Source_Map",
+      "rows": 4,
+      "columns": 5,
+      "headers": [
+       "Request Source",
+       "Source System Identifier",
+       "Control Total",
+       "Intake Description",
+       "Consumer-Facing Reference"
+      ],
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=6"
+      }
+     },
+     {
+      "name": "Suppression_Status_Codes",
+      "rows": 6,
+      "columns": 5,
+      "headers": [
+       "Suppression-System Status",
+       "Applies To Preference Category",
+       "Status Meaning",
+       "Processed Timestamp Rule",
+       "Exception Notes Rule"
+      ],
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=7"
+      }
+     },
+     {
+      "name": "Exception_Register",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Request ID",
+       "Customer Identifier Token",
+       "Request Source",
+       "Preference Category",
+       "Channel",
+       "Received Timestamp",
+       "Processed Timestamp",
+       "Suppression-System Status"
+      ],
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=8"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 52,
+      "columns": 6,
+      "headers": [
+       "Sheet Name",
+       "Column Name",
+       "Data Type",
+       "Required (yes/no)",
+       "Allowed Values or Format",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 5,
+     "text": 2,
+     "unsupported": 9
+    },
+    "formulas": [
+     {
+      "sheet": "Request_Log",
+      "sheet_index": 1,
+      "cell": "A2",
+      "formula": "=LET(n,SEQUENCE(2846),day,IF(n<=432,1+QUOTIENT(n-1,72),7+QUOTIENT(n-433,71)),rec,DATE(2023,9,21)+day+TIME(8+MOD(n,12),MOD(n*7,60),MOD(n*13,60)),proc,rec+TIME(0,5+MOD(n*3,40),MOD(n*11,60)),cat,IFS(n<=1",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=1"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 2,
+      "cell": "C2",
+      "formula": "=Workbook_Control!B6",
+      "status": "computed",
+      "result": "2023-11-03",
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=2"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 2,
+      "cell": "C3",
+      "formula": "=Workbook_Control!B7",
+      "status": "computed",
+      "result": "2023-09-22",
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=2"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 2,
+      "cell": "C4",
+      "formula": "=Workbook_Control!B5",
+      "status": "computed",
+      "result": "2023-11-03",
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=2"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 2,
+      "cell": "C5",
+      "formula": "=COUNTA(Request_Log[Request ID])",
+      "status": "unsupported",
+      "result": "table Request_Log[Request ID]",
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=2"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 2,
+      "cell": "C6",
+      "formula": "=COUNTIFS(Request_Log[Preference Category],\"Email Opt-Out\")",
+      "status": "unsupported",
+      "result": "table Request_Log[Preference Category]",
+      "link": {
+       "doc_id": 33692,
+       "preview": "http://localhost:8765/view/33692",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=33692&idx=2"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 33676,
+   "file_name": "employee-and-franchisee-privacy-request-log-2023-ytd.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/7.0 Technology Data Privacy and Cybersecurity/7.2 Privacy Policies Consumer Terms and Data Governance/employee-and-franchisee-privacy-request-log-2023-ytd.xlsx",
+   "preview": "http://localhost:8765/view/33676"
+  },
+  {
+   "doc_id": 33692,
+   "file_name": "marketing-preference-and-opt-out-request-log-fall-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/7.0 Technology Data Privacy and Cybersecurity/7.2 Privacy Policies Consumer Terms and Data Governance/marketing-preference-and-opt-out-request-log-fall-2023.xlsx",
+   "preview": "http://localhost:8765/view/33692"
+  }
+ ],
+ "search_text": "request log restaurant-pe-buyout 7.0 Technology Data Privacy and Cybersecurity/7.2 Privacy Policies Consumer Terms and Data Governance 2 documents (2 xlsx) in “7.0 Technology Data Privacy and Cybersecurity/7.2 Privacy Policies Consumer Terms and Data Governance” share the phrase “request log”. Companies named in many of them: Boardwalk Subs, Inc., BSC Technologies, LLC. Sheets they share: Workbook Control. 2 workbooks with 16 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example employee-and-franchisee-privacy-request-log-2023-ytd.xlsx stands out for franchise, world, headquarters, employee. workbook control field text value date number source title privacy Boardwalk Subs, Inc. BSC Technologies, LLC"
+}

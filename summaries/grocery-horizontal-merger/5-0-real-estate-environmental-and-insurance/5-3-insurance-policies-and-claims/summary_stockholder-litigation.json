@@ -1,0 +1,281 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/5-0-real-estate-environmental-and-insurance-5-3-insurance-policies-and-claims/stockholder-litigation",
+ "deal": "grocery-horizontal-merger",
+ "folder": "5.0 Real Estate Environmental and Insurance/5.3 Insurance Policies and Claims",
+ "cluster_phrase": "stockholder litigation",
+ "cluster_slug": "stockholder-litigation",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “5.0 Real Estate Environmental and Insurance/5.3 Insurance Policies and Claims” share the phrase “stockholder litigation”. They run from 2023-03-09 to 2024-06-30. Companies named in many of them: Seaboard Risk Advisors LLC, Cottonwood Companies, Inc. They contain 25 dollar amounts, from $12 to $6.8B, and 0 percentages. They differ in their subject matter: for example 2023-03-09-d-o-reservation-of-rights-stockholder-litigation. stands out for settlement, policy, provisions, reservation.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "rights",
+   "cottonwood",
+   "companies",
+   "copying",
+   "seaboard",
+   "risk",
+   "advisors",
+   "meridian",
+   "indemnity"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Seaboard Risk Advisors LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-03-09",
+   "2024-06-30"
+  ],
+  "size_chars": {
+   "smallest": 5281,
+   "largest": 6476
+  },
+  "per_document": [
+   {
+    "doc_id": 15297,
+    "file_name": "2023-03-09-d-o-reservation-of-rights-stockholder-litigation.eml",
+    "date": "2023-03-09",
+    "distinct_terms": [
+     "settlement",
+     "policy",
+     "provisions",
+     "reservation",
+     "dividend",
+     "disgorgement",
+     "review",
+     "advancement"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Cc: Seaboard Risk Advisors LLC",
+      "Defense Costs",
+      "Requested continuing updates"
+     ],
+     "numbers": [
+      "$6,850,000,000,",
+      "$11.73",
+      "$1,870,000,000"
+     ],
+     "companies": [
+      "Ironhold Grocery Holdings, LP"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 15311,
+    "file_name": "2024-06-30-d-o-status-update-stockholder-litigation-defense-costs.eml",
+    "date": "2024-06-30",
+    "distinct_terms": [
+     "june",
+     "burn",
+     "tower",
+     "approved",
+     "february",
+     "tracking",
+     "summary",
+     "limit"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$7,600,000",
+      "$6,200,000",
+      "$4,800,000",
+      "$3,100,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 25
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$6,850,000,000,",
+    "context": "Without making any coverage determination at this time, Meridian notes that Cottonwood’s tender materials state that the complaint challenges the January 20, 2023 special dividend, described as $6,850,000,000, or approxi",
+    "link": {
+     "doc_id": 15297,
+     "preview": "http://localhost:8765/view/15297?q=%226850000000%22",
+     "line": 15
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,870,000,000",
+    "context": "Without making any coverage determination at this time, Meridian notes that Cottonwood’s tender materials state that the complaint challenges the January 20, 2023 special dividend, described as $6,850,000,000, or approxi",
+    "link": {
+     "doc_id": 15297,
+     "preview": "http://localhost:8765/view/15297?q=%221870000000%22",
+     "line": 15
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$150,000,000,",
+    "context": "For tower tracking, Cottonwood’s D&O tower reflects a $10,000,000 Side B/C securities claim retention. The D&O aggregate tower limit is $150,000,000, and defense costs erode limits.",
+    "link": {
+     "doc_id": 15311,
+     "preview": "http://localhost:8765/view/15311?q=%22150000000%22",
+     "line": 24
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$150,000,000",
+    "context": "Includes the full burn table through June 30, 2024, shows the $28,900,000 approved defense-cost total, and tracks the $10,000,000 Side B/C securities claim retention and $150,000,000 aggregate D&O tower limit.",
+    "link": {
+     "doc_id": 15311,
+     "preview": "http://localhost:8765/view/15311?q=%22150000000%22",
+     "line": 33
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$121,100,000",
+    "context": "- Remaining scheduled aggregate tower limit after $28,900,000 of limit-eroding defense-cost burn, before any other covered loss entries: $121,100,000",
+    "link": {
+     "doc_id": 15311,
+     "preview": "http://localhost:8765/view/15311?q=%22121100000%22",
+     "line": 29
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$28,900,000",
+    "context": "| Total approved stockholder-litigation defense costs through June 30, 2024 |  | $28,900,000 |",
+    "link": {
+     "doc_id": 15311,
+     "preview": "http://localhost:8765/view/15311?q=%2228900000%22",
+     "line": 22
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$28,900,000",
+    "context": "Approved stockholder-litigation defense costs through June 30, 2024 are $28,900,000.",
+    "link": {
+     "doc_id": 15311,
+     "preview": "http://localhost:8765/view/15311?q=%2228900000%22",
+     "line": 23
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$28,900,000",
+    "context": "- Gross approved defense-cost burn through June 30, 2024: $28,900,000",
+    "link": {
+     "doc_id": 15311,
+     "preview": "http://localhost:8765/view/15311?q=%2228900000%22",
+     "line": 26
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$28,900,000",
+    "context": "- Remaining scheduled aggregate tower limit after $28,900,000 of limit-eroding defense-cost burn, before any other covered loss entries: $121,100,000",
+    "link": {
+     "doc_id": 15311,
+     "preview": "http://localhost:8765/view/15311?q=%2228900000%22",
+     "line": 29
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$28,900,000",
+    "context": "Includes the full burn table through June 30, 2024, shows the $28,900,000 approved defense-cost total, and tracks the $10,000,000 Side B/C securities claim retention and $150,000,000 aggregate D&O tower limit.",
+    "link": {
+     "doc_id": 15311,
+     "preview": "http://localhost:8765/view/15311?q=%2228900000%22",
+     "line": 33
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$18,900,000",
+    "context": "- Amount of approved defense-cost burn above the stated retention, for administrative tracking: $18,900,000",
+    "link": {
+     "doc_id": 15311,
+     "preview": "http://localhost:8765/view/15311?q=%2218900000%22",
+     "line": 28
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$10,000,000",
+    "context": "For tower tracking, Cottonwood’s D&O tower reflects a $10,000,000 Side B/C securities claim retention. The D&O aggregate tower limit is $150,000,000, and defense costs erode limits.",
+    "link": {
+     "doc_id": 15311,
+     "preview": "http://localhost:8765/view/15311?q=%2210000000%22",
+     "line": 24
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$12",
+   "$6.8B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 15297,
+   "file_name": "2023-03-09-d-o-reservation-of-rights-stockholder-litigation.eml",
+   "type": "eml",
+   "date": "2023-03-09",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/5.0 Real Estate Environmental and Insurance/5.3 Insurance Policies and Claims/2023-03-09-d-o-reservation-of-rights-stockholder-litigation.eml",
+   "preview": "http://localhost:8765/view/15297"
+  },
+  {
+   "doc_id": 15311,
+   "file_name": "2024-06-30-d-o-status-update-stockholder-litigation-defense-costs.eml",
+   "type": "eml",
+   "date": "2024-06-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/5.0 Real Estate Environmental and Insurance/5.3 Insurance Policies and Claims/2024-06-30-d-o-status-update-stockholder-litigation-defense-costs.eml",
+   "preview": "http://localhost:8765/view/15311"
+  }
+ ],
+ "search_text": "stockholder litigation grocery-horizontal-merger 5.0 Real Estate Environmental and Insurance/5.3 Insurance Policies and Claims 2 documents (2 eml) in “5.0 Real Estate Environmental and Insurance/5.3 Insurance Policies and Claims” share the phrase “stockholder litigation”. They run from 2023-03-09 to 2024-06-30. Companies named in many of them: Seaboard Risk Advisors LLC, Cottonwood Companies, Inc. They contain 25 dollar amounts, from $12 to $6.8B, and 0 percentages. They differ in their subject matter: for example 2023-03-09-d-o-reservation-of-rights-stockholder-litigation. stands out for settlement, policy, provisions, reservation. subject rights cottonwood companies copying seaboard risk advisors meridian indemnity Seaboard Risk Advisors LLC Cottonwood Companies, Inc."
+}

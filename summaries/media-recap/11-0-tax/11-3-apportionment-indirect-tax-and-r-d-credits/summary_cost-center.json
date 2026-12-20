@@ -1,0 +1,613 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/11-0-tax-11-3-apportionment-indirect-tax-and-r-d-credits/cost-center",
+ "deal": "media-recap",
+ "folder": "11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits",
+ "cluster_phrase": "cost center",
+ "cluster_slug": "cost-center",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits” share the phrase “cost center”. They run from 2021 to 2024. Companies named in many of them: StreamOne Media Services, LLC, Meridian Pictures, Inc., Meridian Media Group, Inc. Sheets they share: Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-fy2023-section-174-research-cost-center-rollforward.x stands out for form, domestic, development, line.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "title",
+   "effective",
+   "date",
+   "consolidated",
+   "taxpayer"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "StreamOne Media Services, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Pictures, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Tax Year",
+    "workbooks": 2
+   },
+   {
+    "name": "Legal Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 61568,
+   "largest": 71066
+  },
+  "per_document": [
+   {
+    "doc_id": 17140,
+    "file_name": "fy2021-fy2023-section-174-research-cost-center-rollforward.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "form",
+     "domestic",
+     "development",
+     "line",
+     "statement",
+     "appendix",
+     "subscriber",
+     "systems"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cost Center Mapping",
+      "Rollforward Detail",
+      "Annual Pool Summary",
+      "Legal Entity Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 17165,
+    "file_name": "fy2024-r-d-cost-center-mapping-engineering-payroll-locations.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "headcount",
+     "department",
+     "wage",
+     "hris",
+     "population",
+     "census",
+     "mapped",
+     "sumifs"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Source_References",
+      "Entity_Coverage",
+      "Location_Code_Map",
+      "HRIS_to_GL_Cost_Centers"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 17170,
+    "refs": 79,
+    "link": {
+     "doc_id": 17170,
+     "preview": "http://localhost:8765/view/17170"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 17140,
+    "file_name": "fy2021-fy2023-section-174-research-cost-center-rollforward.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 18,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 17140,
+       "preview": "http://localhost:8765/view/17140",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17140&idx=0"
+      }
+     },
+     {
+      "name": "Cost Center Mapping",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "Pool Designation",
+       "Legal Entity",
+       "Cost Center",
+       "Location / Support Center",
+       "Project Code Prefix",
+       "Business Activity",
+       "Source Workpaper Reference",
+       "Tax Years Used"
+      ],
+      "link": {
+       "doc_id": 17140,
+       "preview": "http://localhost:8765/view/17140",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17140&idx=1"
+      }
+     },
+     {
+      "name": "Rollforward Detail",
+      "rows": 106,
+      "columns": 13,
+      "headers": [
+       "Tax Year",
+       "Legal Entity",
+       "Domestic or Foreign Designation",
+       "Cost Center",
+       "Location / Support Center",
+       "Project Code",
+       "Project Description",
+       "Cost Category"
+      ],
+      "link": {
+       "doc_id": 17140,
+       "preview": "http://localhost:8765/view/17140",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17140&idx=2"
+      }
+     },
+     {
+      "name": "Annual Pool Summary",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Tax Year",
+       "Domestic Research / Software Development Costs",
+       "Foreign Research / Software Development Costs",
+       "Total Research / Software Development Costs",
+       "Federal Return Line Description",
+       "Section 174 Capitalized Asset Schedule Amount",
+       "Section 174 Amortization Deduction Amount",
+       "Federal Return Reference"
+      ],
+      "link": {
+       "doc_id": 17140,
+       "preview": "http://localhost:8765/view/17140",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17140&idx=3"
+      }
+     },
+     {
+      "name": "Legal Entity Summary",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "Tax Year",
+       "Legal Entity",
+       "Domestic or Foreign Designation",
+       "Total Research/Software Development Cost",
+       "Annual Pool Total",
+       "Entity Share of Annual Pool",
+       "Federal Return Placement"
+      ],
+      "link": {
+       "doc_id": 17140,
+       "preview": "http://localhost:8765/view/17140",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17140&idx=4"
+      }
+     },
+     {
+      "name": "GL Detail Load",
+      "rows": 22,
+      "columns": 15,
+      "headers": [
+       "Tax Year",
+       "Legal Entity",
+       "GL Extract Name",
+       "GL Period",
+       "GL Account",
+       "Account Description",
+       "Cost Center",
+       "Project Code"
+      ],
+      "link": {
+       "doc_id": 17140,
+       "preview": "http://localhost:8765/view/17140",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17140&idx=5"
+      }
+     },
+     {
+      "name": "GL Extract Index",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Tax Year",
+       "Legal Entity",
+       "Extract / Workpaper Reference",
+       "Extract Description",
+       "Covered Cost Centers",
+       "Covered Locations",
+       "Total Included Amount",
+       "Rollforward Amount"
+      ],
+      "link": {
+       "doc_id": 17140,
+       "preview": "http://localhost:8765/view/17140",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17140&idx=6"
+      }
+     },
+     {
+      "name": "Federal Return Reconciliation",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Tax Year",
+       "Federal Return Package",
+       "Return Package Date / Status",
+       "Return Reference",
+       "Rollforward Domestic Amount",
+       "Rollforward Foreign Amount",
+       "Rollforward Total Amount",
+       "Return Package Amount"
+      ],
+      "link": {
+       "doc_id": 17140,
+       "preview": "http://localhost:8765/view/17140",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17140&idx=7"
+      }
+     },
+     {
+      "name": "Project Code Lookup",
+      "rows": 29,
+      "columns": 8,
+      "headers": [
+       "Project Code",
+       "Project Code Prefix",
+       "Cost Center",
+       "Legal Entity",
+       "Domestic or Foreign Designation",
+       "Project Description",
+       "Primary Cost Categories",
+       "Valid Tax Years"
+      ],
+      "link": {
+       "doc_id": 17140,
+       "preview": "http://localhost:8765/view/17140",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17140&idx=8"
+      }
+     },
+     {
+      "name": "Return Cross-Reference Index",
+      "rows": 20,
+      "columns": 6,
+      "headers": [
+       "Tax Year",
+       "Return Package / Workpaper",
+       "Reference Location",
+       "Referenced Amount",
+       "Workbook Sheet",
+       "Workbook Field / Formula"
+      ],
+      "link": {
+       "doc_id": 17140,
+       "preview": "http://localhost:8765/view/17140",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17140&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 17165,
+    "file_name": "fy2024-r-d-cost-center-mapping-engineering-payroll-locations.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 18,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 17165,
+       "preview": "http://localhost:8765/view/17165",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17165&idx=0"
+      }
+     },
+     {
+      "name": "Source_References",
+      "rows": 14,
+      "columns": 8,
+      "headers": [
+       "Source ID",
+       "Source Workbook",
+       "Source Sheet",
+       "Source Effective Date",
+       "Source Field(s)",
+       "Relevant Criteria",
+       "Source Total",
+       "Used For"
+      ],
+      "link": {
+       "doc_id": 17165,
+       "preview": "http://localhost:8765/view/17165",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17165&idx=1"
+      }
+     },
+     {
+      "name": "Entity_Coverage",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Legal Entity",
+       "Short Name",
+       "Coverage Role",
+       "Principal / Production Technology Employer Designation",
+       "Jurisdiction",
+       "Parent / Reporting Parent",
+       "Covered Location Codes",
+       "Covered HRIS Department Families"
+      ],
+      "link": {
+       "doc_id": 17165,
+       "preview": "http://localhost:8765/view/17165",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17165&idx=2"
+      }
+     },
+     {
+      "name": "Location_Code_Map",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "Location Code",
+       "Location Code Definition",
+       "Country",
+       "State / Province",
+       "Payroll Tax State / Region",
+       "City / Location Group",
+       "Primary Worksite Address",
+       "Covered Employer(s)"
+      ],
+      "link": {
+       "doc_id": 17165,
+       "preview": "http://localhost:8765/view/17165",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17165&idx=3"
+      }
+     },
+     {
+      "name": "HRIS_to_GL_Cost_Centers",
+      "rows": 20,
+      "columns": 16,
+      "headers": [
+       "HRIS Department Code",
+       "HRIS Department Name",
+       "Legal Employer",
+       "Employer Role",
+       "Location Code",
+       "Source Worksite / Location Group",
+       "Source Function / Department",
+       "GL Cost Center"
+      ],
+      "link": {
+       "doc_id": 17165,
+       "preview": "http://localhost:8765/view/17165",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17165&idx=4"
+      }
+     },
+     {
+      "name": "GL_Cost_Center_Master",
+      "rows": 7,
+      "columns": 13,
+      "headers": [
+       "GL Cost Center",
+       "Cost Center Name",
+       "Legal Entity Owner",
+       "Operating Segment",
+       "R&D Workpaper Category",
+       "Location Codes Assigned",
+       "Mapped HRIS Department Codes",
+       "Primary Wage Accounts"
+      ],
+      "link": {
+       "doc_id": 17165,
+       "preview": "http://localhost:8765/view/17165",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17165&idx=5"
+      }
+     },
+     {
+      "name": "Payroll_Population_Map",
+      "rows": 28,
+      "columns": 17,
+      "headers": [
+       "Tax Year",
+       "As-of Date",
+       "Legal Employer",
+       "HRIS Department Code",
+       "GL Cost Center",
+       "Location Code",
+       "Country",
+       "Payroll Tax State / Region"
+      ],
+      "link": {
+       "doc_id": 17165,
+       "preview": "http://localhost:8765/view/17165",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17165&idx=6"
+      }
+     },
+     {
+      "name": "R&D_Location_Summary",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Location Code",
+       "Location Definition",
+       "Covered Employer(s)",
+       "Mapped HRIS Department Count",
+       "Mapped GL Cost Center Count",
+       "Mapped Headcount",
+       "Source Census Total",
+       "Mapped Headcount % of Source Total"
+      ],
+      "link": {
+       "doc_id": 17165,
+       "preview": "http://localhost:8765/view/17165",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17165&idx=7"
+      }
+     },
+     {
+      "name": "QRE_Workpaper_Setup",
+      "rows": 20,
+      "columns": 15,
+      "headers": [
+       "Tax Year",
+       "GL Cost Center",
+       "HRIS Department Code",
+       "Legal Employer",
+       "Location Code",
+       "Wage Location Category",
+       "R&D Cost Center Category",
+       "QRE Wage Pull Flag"
+      ],
+      "link": {
+       "doc_id": 17165,
+       "preview": "http://localhost:8765/view/17165",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17165&idx=8"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 17,
+      "columns": 11,
+      "headers": [
+       "Reconciliation ID",
+       "Reconciliation Type",
+       "Mapped Population / Control",
+       "Source Workbook",
+       "Source Sheet",
+       "Source Criteria",
+       "Expected Source Total",
+       "Mapped Total Formula (formula/text)"
+      ],
+      "link": {
+       "doc_id": 17165,
+       "preview": "http://localhost:8765/view/17165",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17165&idx=9"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 26,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Description",
+       "Allowed Values / Source"
+      ],
+      "link": {
+       "doc_id": 17165,
+       "preview": "http://localhost:8765/view/17165",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17165&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 17140,
+   "file_name": "fy2021-fy2023-section-174-research-cost-center-rollforward.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits/fy2021-fy2023-section-174-research-cost-center-rollforward.xlsx",
+   "preview": "http://localhost:8765/view/17140"
+  },
+  {
+   "doc_id": 17165,
+   "file_name": "fy2024-r-d-cost-center-mapping-engineering-payroll-locations.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits/fy2024-r-d-cost-center-mapping-engineering-payroll-locations.xlsx",
+   "preview": "http://localhost:8765/view/17165"
+  }
+ ],
+ "search_text": "cost center media-recap 11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits 2 documents (2 xlsx) in “11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits” share the phrase “cost center”. They run from 2021 to 2024. Companies named in many of them: StreamOne Media Services, LLC, Meridian Pictures, Inc., Meridian Media Group, Inc. Sheets they share: Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-fy2023-section-174-research-cost-center-rollforward.x stands out for form, domestic, development, line. cover field text value workbook title effective date consolidated taxpayer StreamOne Media Services, LLC Meridian Pictures, Inc. Meridian Media Group, Inc."
+}

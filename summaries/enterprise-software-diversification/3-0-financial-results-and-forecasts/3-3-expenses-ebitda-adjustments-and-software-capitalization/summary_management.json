@@ -1,0 +1,750 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/3-0-financial-results-and-forecasts-3-3-expenses-ebitda-adjustments-and-software/management",
+ "deal": "enterprise-software-diversification",
+ "folder": "3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization",
+ "cluster_phrase": "management",
+ "cluster_slug": "management",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization” share the phrase “management”. They run from 2023 to 2024. Companies named in many of them: Novavault Systems, Inc., AtlasCloud Web Services, Inc. 2 workbooks with 54 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2024-operating-budget-v6-management-approved.xlsx stands out for engineering, nvlt, departmental, vollmer.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "reference",
+   "workbook",
+   "title",
+   "operating",
+   "budget"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "AtlasCloud Web Services, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Sheet Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Parties",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 40113,
+   "largest": 85582
+  },
+  "per_document": [
+   {
+    "doc_id": 7897,
+    "file_name": "fy2024-operating-budget-v6-management-approved.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "engineering",
+     "nvlt",
+     "departmental",
+     "vollmer",
+     "henrik",
+     "matrix",
+     "toriello",
+     "rafael"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover_Control",
+      "01_Planning_Cycle_Index",
+      "02_Source_Documents",
+      "03_Cost_Center_Map"
+     ]
+    }
+   },
+   {
+    "doc_id": 7907,
+    "file_name": "june-2023-management-forecast-model-fy2024-outlook.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "cash",
+     "flow",
+     "baseline",
+     "free",
+     "year",
+     "full",
+     "helios",
+     "account"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Bellwether Networks, Inc.",
+      "Meridian Servers Holdings Ltd.",
+      "Helios Cloud Platform LLC"
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Workbook_Index",
+      "Forecast_Metadata",
+      "Source_Tie_Outs"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 54,
+  "formula_status": {
+   "ok": 3,
+   "text": 47,
+   "unsupported": 4
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 8278,
+    "refs": 1,
+    "link": {
+     "doc_id": 8278,
+     "preview": "http://localhost:8765/view/8278"
+    }
+   },
+   {
+    "doc_id": 8245,
+    "refs": 1,
+    "link": {
+     "doc_id": 8245,
+     "preview": "http://localhost:8765/view/8245"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 7897,
+    "file_name": "fy2024-operating-budget-v6-management-approved.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "00_Cover_Control",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Control Reference"
+      ],
+      "link": {
+       "doc_id": 7897,
+       "preview": "http://localhost:8765/view/7897",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7897&idx=0"
+      }
+     },
+     {
+      "name": "01_Planning_Cycle_Index",
+      "rows": 19,
+      "columns": 8,
+      "headers": [
+       "Model Area",
+       "Sheet Name",
+       "Planning Cycle",
+       "Owner / Function",
+       "Budget Population",
+       "Primary Mapping Source",
+       "Included in Adjusted EBITDA Plan?",
+       "Included in OpEx Budget?"
+      ],
+      "link": {
+       "doc_id": 7897,
+       "preview": "http://localhost:8765/view/7897",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7897&idx=1"
+      }
+     },
+     {
+      "name": "02_Source_Documents",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Source ID",
+       "Source Name",
+       "Effective / Period Date",
+       "Parties",
+       "Supported Area",
+       "Relevant Amount $M",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 7897,
+       "preview": "http://localhost:8765/view/7897",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7897&idx=2"
+      }
+     },
+     {
+      "name": "03_Cost_Center_Map",
+      "rows": 34,
+      "columns": 12,
+      "headers": [
+       "Cost Center Code",
+       "Cost Center",
+       "Parent Cost Center Group",
+       "Department",
+       "Cost Center Owner",
+       "Primary Legal Entity",
+       "Planning Category",
+       "Recurring OpEx?"
+      ],
+      "link": {
+       "doc_id": 7897,
+       "preview": "http://localhost:8765/view/7897",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7897&idx=3"
+      }
+     },
+     {
+      "name": "04_Expense_Category_Map",
+      "rows": 42,
+      "columns": 9,
+      "headers": [
+       "Expense Category Code",
+       "Expense Category",
+       "Parent Category",
+       "P&L Classification",
+       "Adjusted EBITDA Treatment",
+       "Default Cost Center Code",
+       "Default Cost Center",
+       "Source Mapping"
+      ],
+      "link": {
+       "doc_id": 7897,
+       "preview": "http://localhost:8765/view/7897",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7897&idx=4"
+      }
+     },
+     {
+      "name": "05_Budget_Executive_Summary",
+      "rows": 25,
+      "columns": 10,
+      "headers": [
+       "Summary Line ID",
+       "Model Area",
+       "Line Item",
+       "FY2024 Budget Amount $M",
+       "Q1 FY2024 $M",
+       "Q2 FY2024 $M",
+       "Q3 FY2024 $M",
+       "Q4 FY2024 $M"
+      ],
+      "link": {
+       "doc_id": 7897,
+       "preview": "http://localhost:8765/view/7897",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7897&idx=5"
+      }
+     },
+     {
+      "name": "06_Engineering_Product_OpEx",
+      "rows": 31,
+      "columns": 16,
+      "headers": [
+       "Budget Line ID",
+       "Department",
+       "Cost Center Code",
+       "Cost Center",
+       "Expense Category Code",
+       "Expense Category",
+       "Cost Center Owner",
+       "Planning Category"
+      ],
+      "link": {
+       "doc_id": 7897,
+       "preview": "http://localhost:8765/view/7897",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7897&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 3,
+     "text": 18,
+     "unsupported": 3
+    },
+    "formulas": [
+     {
+      "sheet": "05_Budget_Executive_Summary",
+      "sheet_index": 5,
+      "cell": "J16",
+      "formula": "=72.0+37.5+80.0+39.8",
+      "status": "ok",
+      "result": "229.3",
+      "link": {
+       "doc_id": 7897,
+       "preview": "http://localhost:8765/view/7897",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7897&idx=5"
+      }
+     },
+     {
+      "sheet": "05_Budget_Executive_Summary",
+      "sheet_index": 5,
+      "cell": "J21",
+      "formula": "=229.3+48.0",
+      "status": "ok",
+      "result": "277.3",
+      "link": {
+       "doc_id": 7897,
+       "preview": "http://localhost:8765/view/7897",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7897&idx=5"
+      }
+     },
+     {
+      "sheet": "05_Budget_Executive_Summary",
+      "sheet_index": 5,
+      "cell": "J24",
+      "formula": "=116.4+54.7+83.2+41.6",
+      "status": "ok",
+      "result": "295.9",
+      "link": {
+       "doc_id": 7897,
+       "preview": "http://localhost:8765/view/7897",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7897&idx=5"
+      }
+     },
+     {
+      "sheet": "05_Budget_Executive_Summary",
+      "sheet_index": 5,
+      "cell": "J2",
+      "formula": "=SUMIFS Engineering recurring OpEx",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7897,
+       "preview": "http://localhost:8765/view/7897",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7897&idx=5"
+      }
+     },
+     {
+      "sheet": "05_Budget_Executive_Summary",
+      "sheet_index": 5,
+      "cell": "J3",
+      "formula": "=SUMIFS Customer Success recurring OpEx",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7897,
+       "preview": "http://localhost:8765/view/7897",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7897&idx=5"
+      }
+     },
+     {
+      "sheet": "05_Budget_Executive_Summary",
+      "sheet_index": 5,
+      "cell": "J4",
+      "formula": "=SUMIFS Sales recurring OpEx",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7897,
+       "preview": "http://localhost:8765/view/7897",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7897&idx=5"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 7907,
+    "file_name": "june-2023-management-forecast-model-fy2024-outlook.xlsx",
+    "sheet_count": 17,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 25,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Date Value",
+       "Amount Value USD",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=0"
+      }
+     },
+     {
+      "name": "Workbook_Index",
+      "rows": 18,
+      "columns": 6,
+      "headers": [
+       "Tab Order",
+       "Sheet Name",
+       "Content Area",
+       "Period Covered",
+       "Primary Metric / Output",
+       "Primary Tie-Out"
+      ],
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=1"
+      }
+     },
+     {
+      "name": "Forecast_Metadata",
+      "rows": 34,
+      "columns": 6,
+      "headers": [
+       "Metadata Category",
+       "Metadata Field",
+       "Metadata Value",
+       "Date Value",
+       "Numeric Value",
+       "Applies To Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=2"
+      }
+     },
+     {
+      "name": "Source_Tie_Outs",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Source Document / Schedule",
+       "Effective or As-Of Date",
+       "Parties",
+       "Workbook Tab / Cell Group",
+       "Metric / Schedule Area",
+       "Tie-Out Value",
+       "Reconciliation Rule",
+       "Link Status"
+      ],
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=3"
+      }
+     },
+     {
+      "name": "Period_Assumptions",
+      "rows": 19,
+      "columns": 8,
+      "headers": [
+       "Period Label",
+       "Period Type",
+       "Period Scope",
+       "Start Date",
+       "End Date",
+       "Revenue Forecast USD",
+       "Adjusted EBITDA Forecast USD",
+       "Free Cash Flow Forecast USD"
+      ],
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=4"
+      }
+     },
+     {
+      "name": "Forecast_Summary",
+      "rows": 26,
+      "columns": 10,
+      "headers": [
+       "Metric",
+       "Q1 FY2024 Forecast USD",
+       "FY2024 Forecast USD",
+       "Q2-Q4 Remaining USD",
+       "Q1 Margin / Rate (%)",
+       "FY2024 Margin / Rate (%)",
+       "Source Sheet - Q1",
+       "Source Sheet - FY2024"
+      ],
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=5"
+      }
+     },
+     {
+      "name": "Q1_Revenue_Forecast",
+      "rows": 52,
+      "columns": 10,
+      "headers": [
+       "Line No.",
+       "Forecast Period",
+       "Revenue Stream",
+       "Product / Channel Group",
+       "Customer / Channel",
+       "Forecast Revenue USD",
+       "Mix of Q1 Revenue (%)",
+       "Source / Input"
+      ],
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=6"
+      }
+     },
+     {
+      "name": "FY2024_Revenue_Forecast",
+      "rows": 52,
+      "columns": 10,
+      "headers": [
+       "Line No.",
+       "Forecast Period",
+       "Revenue Stream",
+       "Product / Channel Group",
+       "Customer / Channel",
+       "Forecast Revenue USD",
+       "Mix of FY2024 Revenue (%)",
+       "Q1 Forecast Revenue USD"
+      ],
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=7"
+      }
+     },
+     {
+      "name": "Q1_Adjusted_EBITDA",
+      "rows": 25,
+      "columns": 9,
+      "headers": [
+       "Bridge Line",
+       "Forecast Period",
+       "Forecast Amount USD",
+       "Revenue Percentage (%)",
+       "Add-Back Category",
+       "Source / Input",
+       "Income Statement Mapping",
+       "Tie-Out Target"
+      ],
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=8"
+      }
+     },
+     {
+      "name": "FY2024_Adjusted_EBITDA",
+      "rows": 25,
+      "columns": 9,
+      "headers": [
+       "Bridge Line",
+       "Forecast Period",
+       "Forecast Amount USD",
+       "Revenue Percentage (%)",
+       "Q1 Forecast Amount USD",
+       "Q2-Q4 Remaining Amount USD",
+       "Add-Back Category",
+       "Source / Input"
+      ],
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=9"
+      }
+     },
+     {
+      "name": "Q1_Free_Cash_Flow",
+      "rows": 27,
+      "columns": 9,
+      "headers": [
+       "Cash Flow Line",
+       "Forecast Period",
+       "Forecast Amount USD",
+       "Section",
+       "Source / Input",
+       "Formula / Basis",
+       "Tie-Out Target",
+       "Revenue Percentage (%)"
+      ],
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=10"
+      }
+     },
+     {
+      "name": "FY2024_Free_Cash_Flow",
+      "rows": 27,
+      "columns": 9,
+      "headers": [
+       "Cash Flow Line",
+       "Forecast Period",
+       "Forecast Amount USD",
+       "Q1 Forecast Amount USD",
+       "Q2-Q4 Remaining Amount USD",
+       "Section",
+       "Source / Input",
+       "Formula / Basis"
+      ],
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 29,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Model_Checks",
+      "sheet_index": 16,
+      "cell": "C2",
+      "formula": "=Q1_Revenue_Forecast total revenue",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=16"
+      }
+     },
+     {
+      "sheet": "Model_Checks",
+      "sheet_index": 16,
+      "cell": "C3",
+      "formula": "=Q1_Adjusted_EBITDA adjusted EBITDA",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=16"
+      }
+     },
+     {
+      "sheet": "Model_Checks",
+      "sheet_index": 16,
+      "cell": "C4",
+      "formula": "=Q1_Free_Cash_Flow free cash flow",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=16"
+      }
+     },
+     {
+      "sheet": "Model_Checks",
+      "sheet_index": 16,
+      "cell": "C5",
+      "formula": "=FY2024_Revenue_Forecast total revenue",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=16"
+      }
+     },
+     {
+      "sheet": "Model_Checks",
+      "sheet_index": 16,
+      "cell": "C6",
+      "formula": "=FY2024_Adjusted_EBITDA adjusted EBITDA",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=16"
+      }
+     },
+     {
+      "sheet": "Model_Checks",
+      "sheet_index": 16,
+      "cell": "C7",
+      "formula": "=FY2024_Free_Cash_Flow free cash flow",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7907,
+       "preview": "http://localhost:8765/view/7907",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7907&idx=16"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7897,
+   "file_name": "fy2024-operating-budget-v6-management-approved.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization/fy2024-operating-budget-v6-management-approved.xlsx",
+   "preview": "http://localhost:8765/view/7897"
+  },
+  {
+   "doc_id": 7907,
+   "file_name": "june-2023-management-forecast-model-fy2024-outlook.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization/june-2023-management-forecast-model-fy2024-outlook.xlsx",
+   "preview": "http://localhost:8765/view/7907"
+  }
+ ],
+ "search_text": "management enterprise-software-diversification 3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization 2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization” share the phrase “management”. They run from 2023 to 2024. Companies named in many of them: Novavault Systems, Inc., AtlasCloud Web Services, Inc. 2 workbooks with 54 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2024-operating-budget-v6-management-approved.xlsx stands out for engineering, nvlt, departmental, vollmer. cover control field text value reference workbook title operating budget Novavault Systems, Inc. AtlasCloud Web Services, Inc."
+}

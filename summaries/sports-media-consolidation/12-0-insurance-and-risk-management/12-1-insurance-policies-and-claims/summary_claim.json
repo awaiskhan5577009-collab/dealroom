@@ -1,0 +1,376 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/12-0-insurance-and-risk-management-12-1-insurance-policies-and-claims/claim",
+ "deal": "sports-media-consolidation",
+ "folder": "12.0 Insurance and Risk Management/12.1 Insurance Policies and Claims",
+ "cluster_phrase": "claim",
+ "cluster_slug": "claim",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "eml": 3
+ },
+ "summary": {
+  "text": "3 documents (3 eml) in “12.0 Insurance and Risk Management/12.1 Insurance Policies and Claims” share the phrase “claim”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc., Performance Center Kentucky, LLC, Ironclad Productions, LLC, Bluegrass Environmental Partners, LLC. They contain 31 dollar amounts, from $48,000 to $18.7M, and 0 percentages. They differ in their subject matter: for example broker-open-claims-status-update-insurance-claim-matrix-july stands out for open, matrix, file, titan.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "claims",
+   "message",
+   "danielle",
+   "ironclad",
+   "wrestling",
+   "enterprises",
+   "insured",
+   "risk",
+   "management"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 3
+   },
+   {
+    "name": "Performance Center Kentucky, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Ironclad Productions, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Bluegrass Environmental Partners, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "$835,000",
+    "kind": "money",
+    "documents": 2,
+    "context": "| 9 | Event cancellation | Grand Rumble Fan Fest Tampa cancellation and refund-credit response. Insured event: Grand Rumble Fan Fest Tampa, also referenced as G",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%22835000%22",
+     "line": 22
+    }
+   },
+   {
+    "text": "$650,000",
+    "kind": "money",
+    "documents": 2,
+    "context": "| 8 | Environmental liability / pollution legal liability | Bardstown Road Vapor Monitoring Matter. Property: Performance Center — Bardstown Road Campus. Addres",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%22650000%22",
+     "line": 21
+    }
+   },
+   {
+    "text": "$48,000",
+    "kind": "money",
+    "documents": 2,
+    "context": "| 8 | Environmental liability / pollution legal liability | Bardstown Road Vapor Monitoring Matter. Property: Performance Center — Bardstown Road Campus. Addres",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%2248000%22",
+     "line": 21
+    }
+   },
+   {
+    "text": "$120,000",
+    "kind": "money",
+    "documents": 2,
+    "context": "| 9 | Event cancellation | Grand Rumble Fan Fest Tampa cancellation and refund-credit response. Insured event: Grand Rumble Fan Fest Tampa, also referenced as G",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%22120000%22",
+     "line": 22
+    }
+   },
+   {
+    "text": "$1,750,000",
+    "kind": "money",
+    "documents": 2,
+    "context": "| 8 | Environmental liability / pollution legal liability | Bardstown Road Vapor Monitoring Matter. Property: Performance Center — Bardstown Road Campus. Addres",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%221750000%22",
+     "line": 21
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 3891,
+   "largest": 19191
+  },
+  "per_document": [
+   {
+    "doc_id": 34931,
+    "file_name": "broker-open-claims-status-update-insurance-claim-matrix-july-2023.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "open",
+     "matrix",
+     "file",
+     "titan",
+     "listed",
+     "demand",
+     "halcyon",
+     "track"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Open Claims Matrix — Summary as of July 21, 2023"
+     ],
+     "numbers": [
+      "$18,700,000",
+      "$17,500,000,",
+      "$10,000,000",
+      "$18,700,000"
+     ],
+     "companies": [
+      "MarSand Holdings, LLC",
+      "Zenith Combat Holdings, LLC",
+      "Lydian Digital Forensics LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 34985,
+    "file_name": "notice-of-environmental-claim-bardstown-road-vapor-monitoring-matter.eml",
+    "date": null,
+    "distinct_terms": [
+     "environmental",
+     "vapor",
+     "performance",
+     "monitoring",
+     "center",
+     "kentucky",
+     "bardstown",
+     "road"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Phase I Environmental Site Assessment - Performance Center Bardstown Road Campus.pdf",
+      "3. Bardstown Road Current Environmental Cost Estimate.pdf",
+      "4. Site plan / Building B and monitoring locations excerpt.pdf"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 34986,
+    "file_name": "notice-of-event-cancellation-claim-grand-rumble-fan-fest-tampa.eml",
+    "date": null,
+    "distinct_terms": [
+     "event",
+     "tampa",
+     "rumble",
+     "grand",
+     "credit",
+     "cancellation",
+     "fest",
+     "preliminary"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$0"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 31
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$18,700,000",
+    "context": "The largest listed asserted third-party demand in the matrix is Titan Interactive’s $18,700,000 royalty-audit refund / credit amount. Halcyon’s Halo+ demand is separately listed at $17,500,000, and the other files are sh",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%2218700000%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$18,700,000",
+    "context": "| 5 | Media liability / E&O | Titan Interactive royalty audit and allocation dispute. Counterparty: Titan Interactive, Inc. Underlying agreement: Titan Interactive Decade Series Publishing and Interactive Rights Agreemen",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%2218700000%22",
+     "line": 18
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$18,700,000",
+    "context": "Please send through any additional carrier acknowledgements, claim numbers, billing guidelines, ROR letters, consent correspondence or updated demand materials that should be added before the matrix is posted. As summari",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%2218700000%22",
+     "line": 23
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$18,700,000",
+    "context": "- IWE_Open_Claims_Matrix_July_2023_2023-07-21.xlsx — full broker open claims matrix as of July 21, 2023, including the nine open claim-file rows summarized above; the Grady D&O claim with primary carrier reservation-of-r",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%2218700000%22",
+     "line": 25
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$17,500,000,",
+    "context": "The largest listed asserted third-party demand in the matrix is Titan Interactive’s $18,700,000 royalty-audit refund / credit amount. Halcyon’s Halo+ demand is separately listed at $17,500,000, and the other files are sh",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%2217500000%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$17,500,000",
+    "context": "| 6 | Media liability / technology E&O | Halcyon Halo+ February 2023 Premium Live Event streaming outage. Counterparty: Halcyon Media Group, Inc. Demand concerns February 2023 Premium Live Event on Halo+ and related stre",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%2217500000%22",
+     "line": 19
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$10,000,000",
+    "context": "| 1 | Primary D&O | Grady v. Marchetti et al.; related governmental inquiry D&O notices: SEC Section 21(a) informal inquiry, File No. HO-14827; USAO-SDNY grand-jury subpoena / inquiry. Civil action: Grady v. Marchetti et",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%2210000000%22",
+     "line": 14
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$8,600,000",
+    "context": "| 6 | Media liability / technology E&O | Halcyon Halo+ February 2023 Premium Live Event streaming outage. Counterparty: Halcyon Media Group, Inc. Demand concerns February 2023 Premium Live Event on Halo+ and related stre",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%228600000%22",
+     "line": 19
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5,600,000",
+    "context": "| 6 | Media liability / technology E&O | Halcyon Halo+ February 2023 Premium Live Event streaming outage. Counterparty: Halcyon Media Group, Inc. Demand concerns February 2023 Premium Live Event on Halo+ and related stre",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%225600000%22",
+     "line": 19
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,300,000,",
+    "context": "| 6 | Media liability / technology E&O | Halcyon Halo+ February 2023 Premium Live Event streaming outage. Counterparty: Halcyon Media Group, Inc. Demand concerns February 2023 Premium Live Event on Halo+ and related stre",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%223300000%22",
+     "line": 19
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000",
+    "context": "| 8 | Environmental liability / pollution legal liability | Bardstown Road Vapor Monitoring Matter. Property: Performance Center — Bardstown Road Campus. Address: 8451 Bardstown Road, Louisville, Kentucky 40291. Owner / ",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%222400000%22",
+     "line": 21
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,750,000",
+    "context": "| 8 | Environmental liability / pollution legal liability | Bardstown Road Vapor Monitoring Matter. Property: Performance Center — Bardstown Road Campus. Address: 8451 Bardstown Road, Louisville, Kentucky 40291. Owner / ",
+    "link": {
+     "doc_id": 34931,
+     "preview": "http://localhost:8765/view/34931?q=%221750000%22",
+     "line": 21
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$48,000",
+   "$18.7M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 34931,
+   "file_name": "broker-open-claims-status-update-insurance-claim-matrix-july-2023.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/12.0 Insurance and Risk Management/12.1 Insurance Policies and Claims/broker-open-claims-status-update-insurance-claim-matrix-july-2023.eml",
+   "preview": "http://localhost:8765/view/34931"
+  },
+  {
+   "doc_id": 34985,
+   "file_name": "notice-of-environmental-claim-bardstown-road-vapor-monitoring-matter.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/12.0 Insurance and Risk Management/12.1 Insurance Policies and Claims/notice-of-environmental-claim-bardstown-road-vapor-monitoring-matter.eml",
+   "preview": "http://localhost:8765/view/34985"
+  },
+  {
+   "doc_id": 34986,
+   "file_name": "notice-of-event-cancellation-claim-grand-rumble-fan-fest-tampa.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/12.0 Insurance and Risk Management/12.1 Insurance Policies and Claims/notice-of-event-cancellation-claim-grand-rumble-fan-fest-tampa.eml",
+   "preview": "http://localhost:8765/view/34986"
+  }
+ ],
+ "search_text": "claim sports-media-consolidation 12.0 Insurance and Risk Management/12.1 Insurance Policies and Claims 3 documents (3 eml) in “12.0 Insurance and Risk Management/12.1 Insurance Policies and Claims” share the phrase “claim”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc., Performance Center Kentucky, LLC, Ironclad Productions, LLC, Bluegrass Environmental Partners, LLC. They contain 31 dollar amounts, from $48,000 to $18.7M, and 0 percentages. They differ in their subject matter: for example broker-open-claims-status-update-insurance-claim-matrix-july stands out for open, matrix, file, titan. subject claims message danielle ironclad wrestling enterprises insured risk management Ironclad Wrestling Enterprises, Inc. Performance Center Kentucky, LLC Ironclad Productions, LLC Bluegrass Environmental Partners, LLC"
+}

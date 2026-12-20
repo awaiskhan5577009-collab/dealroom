@@ -1,0 +1,771 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/14-0-privacy-cybersecurity-and-data-protection-14-2-data-transfer-retention-and/inventory-2024",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "14.0 Privacy Cybersecurity and Data Protection/14.2 Data Transfer Retention and Legacy Data",
+ "cluster_phrase": "inventory 2024",
+ "cluster_slug": "inventory-2024",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “14.0 Privacy Cybersecurity and Data Protection/14.2 Data Transfer Retention and Legacy Data” share the phrase “inventory 2024”. They run from 2024-02-29 to 2024-04-30. Companies named in many of them: Kestrel Petroleum Corporation. 2 workbooks with 58 formulas (12 agree with the number beside them, 0 differ). They differ in their subject matter: for example aurantia-and-amsterdam-shared-data-archive-inventory-2024-04 stands out for aurantia, finance, amsterdam, personnel.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "owner",
+   "reference",
+   "workbook",
+   "title",
+   "data"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Minimum Retention Period",
+    "workbooks": 2
+   },
+   {
+    "name": "Metric",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-02-29",
+   "2024-04-30"
+  ],
+  "size_chars": {
+   "smallest": 41259,
+   "largest": 45998
+  },
+  "per_document": [
+   {
+    "doc_id": 20355,
+    "file_name": "aurantia-and-amsterdam-shared-data-archive-inventory-2024-04-30.xlsx",
+    "date": "2024-04-30",
+    "distinct_terms": [
+     "aurantia",
+     "finance",
+     "amsterdam",
+     "personnel",
+     "concession",
+     "shared",
+     "holdings",
+     "drive"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Aurantia Holdings B.V.",
+      "Kestrel Suriveña Exploration Ltd."
+     ],
+     "sheets": [
+      "00 Cover and Control",
+      "01 Archive Inventory",
+      "02 Data Categories by Archive",
+      "03 Retention Classification Mat"
+     ]
+    }
+   },
+   {
+    "doc_id": 20356,
+    "file_name": "bramford-retail-divestiture-transition-records-inventory-2024-02-29.xlsx",
+    "date": "2024-02-29",
+    "distinct_terms": [
+     "liability",
+     "environmental",
+     "retail",
+     "site",
+     "transition",
+     "divestiture",
+     "closing",
+     "dataset"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Legacy Environmental LLC",
+      "Bramford Refining & Marketing, Inc."
+     ],
+     "sheets": [
+      "Control",
+      "Parties and Scope",
+      "Inventory Register",
+      "Record Category Mapping"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 58,
+  "formula_status": {
+   "computed": 24,
+   "ok": 12,
+   "text": 11,
+   "unsupported": 11
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 20362,
+    "refs": 28,
+    "link": {
+     "doc_id": 20362,
+     "preview": "http://localhost:8765/view/20362"
+    }
+   },
+   {
+    "doc_id": 20358,
+    "refs": 15,
+    "link": {
+     "doc_id": 20358,
+     "preview": "http://localhost:8765/view/20358"
+    }
+   },
+   {
+    "doc_id": 20367,
+    "refs": 4,
+    "link": {
+     "doc_id": 20367,
+     "preview": "http://localhost:8765/view/20367"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 20355,
+    "file_name": "aurantia-and-amsterdam-shared-data-archive-inventory-2024-04-30.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "00 Cover and Control",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Owner or Reference"
+      ],
+      "link": {
+       "doc_id": 20355,
+       "preview": "http://localhost:8765/view/20355",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20355&idx=0"
+      }
+     },
+     {
+      "name": "01 Archive Inventory",
+      "rows": 7,
+      "columns": 20,
+      "headers": [
+       "Archive ID",
+       "Archive Name",
+       "Archive Line Type",
+       "Data Owner (entity)",
+       "Asset Data Contributor (entity)",
+       "Enterprise Records Owner (entity)",
+       "Source Location",
+       "Repository or System"
+      ],
+      "link": {
+       "doc_id": 20355,
+       "preview": "http://localhost:8765/view/20355",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20355&idx=1"
+      }
+     },
+     {
+      "name": "02 Data Categories by Archive",
+      "rows": 21,
+      "columns": 14,
+      "headers": [
+       "Category Row ID",
+       "Archive ID",
+       "Archive Name",
+       "Data Category",
+       "Example Data Elements",
+       "Data Subjects or Record Subjects",
+       "Functional Domain",
+       "Source Entity (entity)"
+      ],
+      "link": {
+       "doc_id": 20355,
+       "preview": "http://localhost:8765/view/20355",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20355&idx=2"
+      }
+     },
+     {
+      "name": "03 Retention Classification Mat",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Classification Code",
+       "Retention Classification",
+       "Record Types Covered",
+       "Primary Owner Function",
+       "Minimum Retention Period",
+       "Policy Reference",
+       "Disposition Approval Requirement",
+       "Legal-Hold Rule"
+      ],
+      "link": {
+       "doc_id": 20355,
+       "preview": "http://localhost:8765/view/20355",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20355&idx=3"
+      }
+     },
+     {
+      "name": "04 Systems Locations Data Flows",
+      "rows": 7,
+      "columns": 14,
+      "headers": [
+       "Flow ID",
+       "Archive ID",
+       "Archive Name",
+       "Source Entity (entity)",
+       "Source Location",
+       "Destination Entity or Repository Owner (entity)",
+       "Destination Location or System",
+       "Transfer or Hosting Method"
+      ],
+      "link": {
+       "doc_id": 20355,
+       "preview": "http://localhost:8765/view/20355",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20355&idx=4"
+      }
+     },
+     {
+      "name": "05 Access Review Controls",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Access Control ID",
+       "Archive ID",
+       "Archive Name",
+       "Restricted Data Categories",
+       "Authorized Personnel Groups",
+       "Approval Owner",
+       "Review Cadence Months",
+       "Last Review Date"
+      ],
+      "link": {
+       "doc_id": 20355,
+       "preview": "http://localhost:8765/view/20355",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20355&idx=5"
+      }
+     },
+     {
+      "name": "06 Disposition Hold Tracker",
+      "rows": 8,
+      "columns": 13,
+      "headers": [
+       "Tracker ID",
+       "Archive ID",
+       "Archive Name",
+       "Retention Classification",
+       "Retention Trigger",
+       "Trigger Date",
+       "Retention Period Rule",
+       "Calculated Expiration Date (formula/text)"
+      ],
+      "link": {
+       "doc_id": 20355,
+       "preview": "http://localhost:8765/view/20355",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20355&idx=6"
+      }
+     },
+     {
+      "name": "07 Summary Counts",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Formula or Source (formula/text)",
+       "Expected or Displayed Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 20355,
+       "preview": "http://localhost:8765/view/20355",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20355&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 2,
+     "ok": 12,
+     "text": 11,
+     "unsupported": 8
+    },
+    "formulas": [
+     {
+      "sheet": "07 Summary Counts",
+      "sheet_index": 7,
+      "cell": "B3",
+      "formula": "=COUNTA('01 Archive Inventory'!A:A)-1",
+      "status": "ok",
+      "result": "6",
+      "link": {
+       "doc_id": 20355,
+       "preview": "http://localhost:8765/view/20355",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20355&idx=7"
+      }
+     },
+     {
+      "sheet": "07 Summary Counts",
+      "sheet_index": 7,
+      "cell": "B4",
+      "formula": "=COUNTIF('01 Archive Inventory'!C:C,\"Archive summary\")",
+      "status": "ok",
+      "result": "3",
+      "link": {
+       "doc_id": 20355,
+       "preview": "http://localhost:8765/view/20355",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20355&idx=7"
+      }
+     },
+     {
+      "sheet": "07 Summary Counts",
+      "sheet_index": 7,
+      "cell": "B5",
+      "formula": "=COUNTIF('01 Archive Inventory'!B:B,\"Amsterdam HR and finance administration archive\")",
+      "status": "ok",
+      "result": "4",
+      "link": {
+       "doc_id": 20355,
+       "preview": "http://localhost:8765/view/20355",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20355&idx=7"
+      }
+     },
+     {
+      "sheet": "07 Summary Counts",
+      "sheet_index": 7,
+      "cell": "B6",
+      "formula": "=COUNTIF('01 Archive Inventory'!B:B,\"Aurantia intercompany approval archive\")",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 20355,
+       "preview": "http://localhost:8765/view/20355",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20355&idx=7"
+      }
+     },
+     {
+      "sheet": "07 Summary Counts",
+      "sheet_index": 7,
+      "cell": "B7",
+      "formula": "=COUNTIF('01 Archive Inventory'!B:B,\"Aurantia shared-drive geological and commercial archive\")",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 20355,
+       "preview": "http://localhost:8765/view/20355",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20355&idx=7"
+      }
+     },
+     {
+      "sheet": "07 Summary Counts",
+      "sheet_index": 7,
+      "cell": "B8",
+      "formula": "=COUNTA('02 Data Categories by Archive'!A:A)-1",
+      "status": "ok",
+      "result": "20",
+      "link": {
+       "doc_id": 20355,
+       "preview": "http://localhost:8765/view/20355",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20355&idx=7"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 20356,
+    "file_name": "bramford-retail-divestiture-transition-records-inventory-2024-02-29.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Control",
+      "rows": 24,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=0"
+      }
+     },
+     {
+      "name": "Parties and Scope",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Party / Function",
+       "Role in Inventory",
+       "Entity Type / Function",
+       "Address / Location",
+       "Scope Notes"
+      ],
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=1"
+      }
+     },
+     {
+      "name": "Inventory Register",
+      "rows": 5,
+      "columns": 25,
+      "headers": [
+       "Dataset ID",
+       "Dataset Name",
+       "Archive Group",
+       "Record Category",
+       "Dataset Description",
+       "Seller Records Owner",
+       "Retained-Liability Records Owner",
+       "Referenced Counterparty"
+      ],
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=2"
+      }
+     },
+     {
+      "name": "Record Category Mapping",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Record Category",
+       "Inventory Dataset ID",
+       "Inventory Dataset Name",
+       "2015 Retail-Network Divestiture Records Classification",
+       "Retention Treatment",
+       "Primary Owner",
+       "Legal-Hold Treatment",
+       "Disposition Review Requirement"
+      ],
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=3"
+      }
+     },
+     {
+      "name": "Retention and Hold Matrix",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Retention Class ID",
+       "Assigned Retention Class",
+       "Policy / Schedule Source",
+       "Minimum Retention Period",
+       "Applies To Dataset IDs",
+       "Legal Hold Applies Values Allowed",
+       "Legal-Hold Preservation Rule",
+       "Disposition Review Rule"
+      ],
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=4"
+      }
+     },
+     {
+      "name": "Disposition Review",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Dataset ID",
+       "Dataset Name",
+       "Disposition Review Date",
+       "Next Disposition Review Date",
+       "Retention Class ID",
+       "Legal Hold Applies (Yes/No/Partial)",
+       "Disposition Gate (formula/text)",
+       "Eligible Disposition Action"
+      ],
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=5"
+      }
+     },
+     {
+      "name": "Archive Contents",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Dataset ID",
+       "Dataset Name",
+       "Content Group",
+       "Content Description",
+       "Format Types",
+       "Physical / Electronic",
+       "Archive-Only Dataset (Yes/No)",
+       "Official Record Copy Location"
+      ],
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=6"
+      }
+     },
+     {
+      "name": "Data Sensitivity",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Dataset ID",
+       "Dataset Name",
+       "Consumer Information Present (Yes/No/Unknown)",
+       "Bank-Account Data Present (Yes/No/Unknown)",
+       "Tax Identifiers Present (Yes/No/Unknown)",
+       "Health Information Present (Yes/No/Unknown)",
+       "Confidential Counterparty Materials Present (Yes/No/Unknown)",
+       "Environmental / UST Materials Present (Yes/No)"
+      ],
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=7"
+      }
+     },
+     {
+      "name": "Access and Owners",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Dataset ID",
+       "Dataset Name",
+       "Business Owner",
+       "Record Owner",
+       "Technical / Repository Support",
+       "Access Group Description",
+       "Access Review Cadence",
+       "Last Access Review Date"
+      ],
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=8"
+      }
+     },
+     {
+      "name": "Legal Hold Detail",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Dataset ID",
+       "Dataset Name",
+       "Legal Hold Applies (Yes/No/Partial)",
+       "Litigation Hold Status",
+       "Hold Scope",
+       "Preservation Instruction",
+       "Hold Release Requirement",
+       "Legal-Hold Check Date"
+      ],
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=9"
+      }
+     },
+     {
+      "name": "Policy References",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Reference ID",
+       "Document / Reference Name",
+       "Effective Date",
+       "Section / Reference",
+       "Used For",
+       "Inventory Field Supported",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=10"
+      }
+     },
+     {
+      "name": "Validation",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Formula / Logic (formula/text)",
+       "Expected Result",
+       "Actual Result (formula/number)",
+       "Status (formula/text)"
+      ],
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 22,
+     "unsupported": 3
+    },
+    "formulas": [
+     {
+      "sheet": "Validation",
+      "sheet_index": 11,
+      "cell": "C2",
+      "formula": "=COUNTIF('Inventory Register'!J:J,DATE(2024,2,29))",
+      "status": "unsupported",
+      "result": "function DATE",
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=11"
+      }
+     },
+     {
+      "sheet": "Validation",
+      "sheet_index": 11,
+      "cell": "C3",
+      "formula": "=COUNTIF('Inventory Register'!B:B,\"Retail Divestiture Transaction-Record Archive\")+COUNTIF('Inventory Register'!B:B,\"Retail Site Asset-Transfer Records Archive\")+COUNTIF('Inventory Register'!B:B,\"Tran",
+      "status": "computed",
+      "result": "4",
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=11"
+      }
+     },
+     {
+      "sheet": "Validation",
+      "sheet_index": 11,
+      "cell": "C4",
+      "formula": "=COUNTIF('Inventory Register'!K:K,\"Yes\")",
+      "status": "computed",
+      "result": "4",
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=11"
+      }
+     },
+     {
+      "sheet": "Validation",
+      "sheet_index": 11,
+      "cell": "C5",
+      "formula": "=COUNTA('Inventory Register'!L2:L5)",
+      "status": "computed",
+      "result": "4",
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=11"
+      }
+     },
+     {
+      "sheet": "Validation",
+      "sheet_index": 11,
+      "cell": "C6",
+      "formula": "=COUNTA('Inventory Register'!M2:M5)",
+      "status": "computed",
+      "result": "4",
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=11"
+      }
+     },
+     {
+      "sheet": "Validation",
+      "sheet_index": 11,
+      "cell": "C7",
+      "formula": "=COUNTA('Inventory Register'!P2:P5)",
+      "status": "computed",
+      "result": "4",
+      "link": {
+       "doc_id": 20356,
+       "preview": "http://localhost:8765/view/20356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20356&idx=11"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 20355,
+   "file_name": "aurantia-and-amsterdam-shared-data-archive-inventory-2024-04-30.xlsx",
+   "type": "xlsx",
+   "date": "2024-04-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/14.0 Privacy Cybersecurity and Data Protection/14.2 Data Transfer Retention and Legacy Data/aurantia-and-amsterdam-shared-data-archive-inventory-2024-04-30.xlsx",
+   "preview": "http://localhost:8765/view/20355"
+  },
+  {
+   "doc_id": 20356,
+   "file_name": "bramford-retail-divestiture-transition-records-inventory-2024-02-29.xlsx",
+   "type": "xlsx",
+   "date": "2024-02-29",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/14.0 Privacy Cybersecurity and Data Protection/14.2 Data Transfer Retention and Legacy Data/bramford-retail-divestiture-transition-records-inventory-2024-02-29.xlsx",
+   "preview": "http://localhost:8765/view/20356"
+  }
+ ],
+ "search_text": "inventory 2024 oil-gas-horizontal-merger 14.0 Privacy Cybersecurity and Data Protection/14.2 Data Transfer Retention and Legacy Data 2 documents (2 xlsx) in “14.0 Privacy Cybersecurity and Data Protection/14.2 Data Transfer Retention and Legacy Data” share the phrase “inventory 2024”. They run from 2024-02-29 to 2024-04-30. Companies named in many of them: Kestrel Petroleum Corporation. 2 workbooks with 58 formulas (12 agree with the number beside them, 0 differ). They differ in their subject matter: for example aurantia-and-amsterdam-shared-data-archive-inventory-2024-04 stands out for aurantia, finance, amsterdam, personnel. control field text value date owner reference workbook title data Kestrel Petroleum Corporation"
+}

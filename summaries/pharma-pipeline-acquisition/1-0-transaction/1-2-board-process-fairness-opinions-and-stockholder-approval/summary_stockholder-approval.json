@@ -1,0 +1,406 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/1-0-transaction-1-2-board-process-fairness-opinions-and-stockholder-approval/stockholder-approval",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "1.0 Transaction/1.2 Board Process Fairness Opinions and Stockholder Approval",
+ "cluster_phrase": "stockholder approval",
+ "cluster_slug": "stockholder-approval",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "pptx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 pptx) in “1.0 Transaction/1.2 Board Process Fairness Opinions and Stockholder Approval” share the phrase “stockholder approval”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Ridgeline Sub Inc., Corvantis Pharmaceuticals, Inc. They contain 40 dollar amounts, from $164 to $42.6B, and 8 percentages. 2 tables in 1 document. They differ in their subject matter: for example corporate-secretary-certificate-of-stockholder-approval-corv stands out for proposal, votes, records, certified.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "certificate",
+   "corvantis",
+   "merger",
+   "june",
+   "counsel",
+   "kestrel",
+   "biotherapeutics",
+   "nasdaq",
+   "ticker",
+   "kesb"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Corvantis Ridgeline Sub Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Corvantis Pharmaceuticals, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "$228.00",
+    "kind": "money",
+    "documents": 2,
+    "context": "The Merger Agreement provides for a reverse triangular merger in which Merger Sub will merge with and into the Company, with the Company surviving the Merger as",
+    "link": {
+     "doc_id": 23013,
+     "preview": "http://localhost:8765/view/23013?q=%22228.00%22",
+     "line": 20
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 11167,
+   "largest": 16676
+  },
+  "per_document": [
+   {
+    "doc_id": 23013,
+    "file_name": "corporate-secretary-certificate-of-stockholder-approval-corvantis-merg.docx",
+    "date": null,
+    "distinct_terms": [
+     "proposal",
+     "votes",
+     "records",
+     "certified",
+     "inspector",
+     "report",
+     "solutions",
+     "corporate"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "June 22, 2023",
+      "Opening Certification",
+      "Background of the Merger Agreement",
+      "Stockholder Approval at the June 22, 2023 Special Meeting"
+     ],
+     "numbers": [],
+     "companies": [
+      "Broadridge Financial Solutions, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23036,
+    "file_name": "post-signing-stockholder-approval-and-transaction-workstream-update-ma.pptx",
+    "date": null,
+    "distinct_terms": [
+     "antitrust",
+     "million",
+     "marchetti",
+     "legal",
+     "closing",
+     "billion",
+     "approximately",
+     "workstream"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Section 6.1 addresses proxy statement and meeting process.",
+      "Section 6.3 addresses Board recommendation and no-solicitation framework.",
+      "Workstream Ownership and Governance",
+      "Section 2.4 governs Company Equity Awards."
+     ],
+     "numbers": [
+      "$41.8 billion",
+      "$0.8 billion",
+      "$42.6 billion",
+      "100%"
+     ],
+     "companies": [
+      "Piedmont Standard Securities LLC",
+      "Nordholm Union Bank AG"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 40,
+   "quantity": 9,
+   "percent": 8
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$42.6 billion",
+    "context": "Implied enterprise value: approximately $42.6 billion.",
+    "link": {
+     "doc_id": 23036,
+     "preview": "http://localhost:8765/view/23036?q=%2242.6+billion%22",
+     "line": 42
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$41.8 billion",
+    "context": "Implied equity value: approximately $41.8 billion.",
+    "link": {
+     "doc_id": 23036,
+     "preview": "http://localhost:8765/view/23036?q=%2241.8+billion%22",
+     "line": 40
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$28.0 billion",
+    "context": "Financing: cash, $28.0 billion bridge and planned bond take-out.",
+    "link": {
+     "doc_id": 23036,
+     "preview": "http://localhost:8765/view/23036?q=%2228.0+billion%22",
+     "line": 91
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$28.0 billion",
+    "context": "Committed bridge facility: $28.0 billion senior unsecured bridge.",
+    "link": {
+     "doc_id": 23036,
+     "preview": "http://localhost:8765/view/23036?q=%2228.0+billion%22",
+     "line": 156
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6.0 billion",
+    "context": "Uroventix peak-sales expectation: $4.5 billion to $6.0 billion.",
+    "link": {
+     "doc_id": 23036,
+     "preview": "http://localhost:8765/view/23036?q=%226.0+billion%22",
+     "line": 220
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.5 billion",
+    "context": "Uroventix peak-sales expectation: $4.5 billion to $6.0 billion.",
+    "link": {
+     "doc_id": 23036,
+     "preview": "http://localhost:8765/view/23036?q=%224.5+billion%22",
+     "line": 220
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.35 billion",
+    "context": "FY2023 pre-signing revenue guidance: $2.20 billion to $2.35 billion.",
+    "link": {
+     "doc_id": 23036,
+     "preview": "http://localhost:8765/view/23036?q=%222.35+billion%22",
+     "line": 215
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.20 billion",
+    "context": "FY2023 pre-signing revenue guidance: $2.20 billion to $2.35 billion.",
+    "link": {
+     "doc_id": 23036,
+     "preview": "http://localhost:8765/view/23036?q=%222.20+billion%22",
+     "line": 215
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.20 billion",
+    "context": "Section 8.3: $1.485 billion Kestrel fee; $2.20 billion Corvantis antitrust reverse fee.",
+    "link": {
+     "doc_id": 23036,
+     "preview": "http://localhost:8765/view/23036?q=%222.20+billion%22",
+     "line": 273
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.94 billion",
+    "context": "FY2022 revenue: $1.94 billion.",
+    "link": {
+     "doc_id": 23036,
+     "preview": "http://localhost:8765/view/23036?q=%221.94+billion%22",
+     "line": 214
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.6 billion",
+    "context": "Herantib peak-sales expectation: $1.2 billion to $1.6 billion.",
+    "link": {
+     "doc_id": 23036,
+     "preview": "http://localhost:8765/view/23036?q=%221.6+billion%22",
+     "line": 221
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.55 billion",
+    "context": "Cash and equivalents at signing: $1.55 billion.",
+    "link": {
+     "doc_id": 23036,
+     "preview": "http://localhost:8765/view/23036?q=%221.55+billion%22",
+     "line": 164
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "100%",
+    "occurrences": 1
+   },
+   {
+    "text": "97%",
+    "occurrences": 1
+   },
+   {
+    "text": "3.1%",
+    "occurrences": 1
+   },
+   {
+    "text": "11.4%",
+    "occurrences": 1
+   },
+   {
+    "text": "8.6%",
+    "occurrences": 1
+   },
+   {
+    "text": "6.9%",
+    "occurrences": 1
+   },
+   {
+    "text": "5%",
+    "occurrences": 1
+   },
+   {
+    "text": "1.375%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$164",
+   "$42.6B"
+  ]
+ },
+ "tables": {
+  "count": 2,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 23013,
+    "file_name": "corporate-secretary-certificate-of-stockholder-approval-corvantis-merg.docx",
+    "table_index": 0,
+    "rows": 2,
+    "columns": 8,
+    "header": [
+     "Proposal",
+     "Shares Entitled to Vote",
+     "Vote Required",
+     "Votes For",
+     "Votes Against",
+     "Abstentions",
+     "Broker Non-Votes",
+     "Result"
+    ],
+    "first_rows": [
+     [
+      "Proposal No. 1 - Adoption of the Agreement and Pla",
+      "177,742,018",
+      "88,871,010 affirmative votes",
+      "132,448,912",
+      "15,920,118",
+      "1,017,694",
+      "0",
+      "Approved"
+     ]
+    ],
+    "introduced_by": "The following table sets forth the certified final vote tabulation for Proposal No. 1 - Adoption of the Merger Agreement, as reflected in th",
+    "summary": "2 rows x 8 columns: Proposal, Shares Entitled to Vote, Vote Required, Votes For, Votes Against, Abstentions",
+    "link": {
+     "doc_id": 23013,
+     "preview": "http://localhost:8765/view/23013?q=%22Proposal%22"
+    }
+   },
+   {
+    "doc_id": 23013,
+    "file_name": "corporate-secretary-certificate-of-stockholder-approval-corvantis-merg.docx",
+    "table_index": 1,
+    "rows": 2,
+    "columns": 8,
+    "header": [
+     "Proposal",
+     "Shares Entitled to Vote",
+     "Vote Required",
+     "Votes For",
+     "Votes Against",
+     "Abstentions",
+     "Broker Non-Votes",
+     "Result"
+    ],
+    "first_rows": [
+     [
+      "Proposal No. 1 - Adoption of the Agreement and Pla",
+      "177,742,018",
+      "88,871,010 affirmative votes",
+      "132,448,912",
+      "15,920,118",
+      "1,017,694",
+      "0",
+      "Approved"
+     ]
+    ],
+    "introduced_by": "Final Tabulation",
+    "summary": "2 rows x 8 columns: Proposal, Shares Entitled to Vote, Vote Required, Votes For, Votes Against, Abstentions",
+    "link": {
+     "doc_id": 23013,
+     "preview": "http://localhost:8765/view/23013?q=%22Proposal%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 23013,
+   "file_name": "corporate-secretary-certificate-of-stockholder-approval-corvantis-merg.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.2 Board Process Fairness Opinions and Stockholder Approval/corporate-secretary-certificate-of-stockholder-approval-corvantis-merg.docx",
+   "preview": "http://localhost:8765/view/23013"
+  },
+  {
+   "doc_id": 23036,
+   "file_name": "post-signing-stockholder-approval-and-transaction-workstream-update-ma.pptx",
+   "type": "pptx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.2 Board Process Fairness Opinions and Stockholder Approval/post-signing-stockholder-approval-and-transaction-workstream-update-ma.pptx",
+   "preview": "http://localhost:8765/view/23036"
+  }
+ ],
+ "search_text": "stockholder approval pharma-pipeline-acquisition 1.0 Transaction/1.2 Board Process Fairness Opinions and Stockholder Approval 2 documents (1 docx, 1 pptx) in “1.0 Transaction/1.2 Board Process Fairness Opinions and Stockholder Approval” share the phrase “stockholder approval”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Ridgeline Sub Inc., Corvantis Pharmaceuticals, Inc. They contain 40 dollar amounts, from $164 to $42.6B, and 8 percentages. 2 tables in 1 document. They differ in their subject matter: for example corporate-secretary-certificate-of-stockholder-approval-corv stands out for proposal, votes, records, certified. certificate corvantis merger june counsel kestrel biotherapeutics nasdaq ticker kesb Kestrel Biotherapeutics, Inc. Corvantis Ridgeline Sub Inc. Corvantis Pharmaceuticals, Inc."
+}

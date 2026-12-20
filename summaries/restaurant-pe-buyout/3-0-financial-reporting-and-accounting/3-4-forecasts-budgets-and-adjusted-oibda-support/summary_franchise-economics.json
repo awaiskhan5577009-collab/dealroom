@@ -1,0 +1,562 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/3-0-financial-reporting-and-accounting-3-4-forecasts-budgets-and-adjusted-oibda/franchise-economics",
+ "deal": "restaurant-pe-buyout",
+ "folder": "3.0 Financial Reporting and Accounting/3.4 Forecasts Budgets and Adjusted OIBDA Support",
+ "cluster_phrase": "franchise economics",
+ "cluster_slug": "franchise-economics",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Reporting and Accounting/3.4 Forecasts Budgets and Adjusted OIBDA Support” share the phrase “franchise economics”. They run from 2022 to 2024. Companies named in many of them: Franchise World Headquarters, LLC, Boardwalk Subs, Inc., Boardwalk IP Holdings, Inc., BSC Technologies, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-u-s-franchise-economics-model-contract-version-mappin stands out for form, template, active, domestic.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "text",
+   "date",
+   "workbook",
+   "title",
+   "model",
+   "mapping",
+   "effective",
+   "fiscal",
+   "year"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Franchise World Headquarters, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Boardwalk Subs, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Boardwalk IP Holdings, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "BSC Technologies, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 26487,
+   "largest": 113320
+  },
+  "per_document": [
+   {
+    "doc_id": 32566,
+    "file_name": "fy2022-u-s-franchise-economics-model-contract-version-mapping.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "form",
+     "template",
+     "active",
+     "domestic",
+     "legacy",
+     "mandatory",
+     "standard",
+     "detail"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Boardwalk Global Marketing Coop, LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Inputs",
+      "ContractVersion Mapping",
+      "SubBrand Mapping"
+     ]
+    }
+   },
+   {
+    "doc_id": 32572,
+    "file_name": "fy2024-international-franchise-economics-forecast-model.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "revenue",
+     "canada",
+     "initial",
+     "forecast",
+     "international",
+     "brazil",
+     "licensing",
+     "mexico"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Boardwalk UK Franchising Ltd.",
+      "Boardwalk Brasil Empreendimentos S.A."
+     ],
+     "sheets": [
+      "Cover_Metadata",
+      "Entity_Role_Map",
+      "Model_Control",
+      "Unit_Count_Inputs"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 33119,
+    "refs": 1,
+    "link": {
+     "doc_id": 33119,
+     "preview": "http://localhost:8765/view/33119"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 32566,
+    "file_name": "fy2022-u-s-franchise-economics-model-contract-version-mapping.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "CoverField",
+       "CoverValue",
+       "AppliesTo"
+      ],
+      "link": {
+       "doc_id": 32566,
+       "preview": "http://localhost:8765/view/32566",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32566&idx=0"
+      }
+     },
+     {
+      "name": "Inputs",
+      "rows": 43,
+      "columns": 8,
+      "headers": [
+       "InputKey",
+       "InputLabel",
+       "InputValue",
+       "Unit",
+       "SourceEntity",
+       "AppliesTo",
+       "EffectiveDate",
+       "ModelUse"
+      ],
+      "link": {
+       "doc_id": 32566,
+       "preview": "http://localhost:8765/view/32566",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32566&idx=1"
+      }
+     },
+     {
+      "name": "ContractVersion Mapping",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "ContractVersion",
+       "FormEffectiveStartDate",
+       "FormEffectiveEndDate",
+       "DefaultRoyaltyRate",
+       "DefaultAdFundRate",
+       "BoardwalkNext POS fee status",
+       "TemplateReference",
+       "EncroachmentRadiusMiles"
+      ],
+      "link": {
+       "doc_id": 32566,
+       "preview": "http://localhost:8765/view/32566",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32566&idx=2"
+      }
+     },
+     {
+      "name": "SubBrand Mapping",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "SubBrand",
+       "ContractVersion",
+       "DefaultRoyaltyRate",
+       "DefaultAdFundRate",
+       "BoardwalkNext POS fee status",
+       "SubBrandCounterparty",
+       "AffiliatedFranchiseeCountReference",
+       "MappingEffectiveDate"
+      ],
+      "link": {
+       "doc_id": 32566,
+       "preview": "http://localhost:8765/view/32566",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32566&idx=3"
+      }
+     },
+     {
+      "name": "Unit Detail",
+      "rows": 15,
+      "columns": 24,
+      "headers": [
+       "Store_ID",
+       "UnitStatus",
+       "Country",
+       "State",
+       "ContractVersion_Source",
+       "ContractVersion",
+       "SubBrand",
+       "RoyaltyRate"
+      ],
+      "link": {
+       "doc_id": 32566,
+       "preview": "http://localhost:8765/view/32566",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32566&idx=4"
+      }
+     },
+     {
+      "name": "Summary Output",
+      "rows": 22,
+      "columns": 16,
+      "headers": [
+       "ContractVersion",
+       "SubBrand",
+       "ActiveUnitCount",
+       "FY2022NetFranchiseSales",
+       "FY2022SalesSubjectToRoyalty",
+       "WeightedAvgRoyaltyRate",
+       "FY2022RoyaltyEconomics",
+       "FY2022SalesSubjectToAdFund"
+      ],
+      "link": {
+       "doc_id": 32566,
+       "preview": "http://localhost:8765/view/32566",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32566&idx=5"
+      }
+     },
+     {
+      "name": "Controls",
+      "rows": 29,
+      "columns": 6,
+      "headers": [
+       "ControlName",
+       "ControlFormula (formula/text)",
+       "ExpectedValue",
+       "CalculatedValue",
+       "ControlEntity",
+       "ControlDate"
+      ],
+      "link": {
+       "doc_id": 32566,
+       "preview": "http://localhost:8765/view/32566",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32566&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 32572,
+    "file_name": "fy2024-international-franchise-economics-forecast-model.xlsx",
+    "sheet_count": 20,
+    "sheets": [
+     {
+      "name": "Cover_Metadata",
+      "rows": 23,
+      "columns": 3,
+      "headers": [
+       "metadata_field",
+       "metadata_value",
+       "notes"
+      ],
+      "link": {
+       "doc_id": 32572,
+       "preview": "http://localhost:8765/view/32572",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32572&idx=0"
+      }
+     },
+     {
+      "name": "Entity_Role_Map",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "full_legal_name",
+       "short_name",
+       "role_in_model",
+       "jurisdiction",
+       "forecast_territory_or_scope",
+       "revenue_categories_supported",
+       "primary_currency_input",
+       "consolidation_treatment"
+      ],
+      "link": {
+       "doc_id": 32572,
+       "preview": "http://localhost:8765/view/32572",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32572&idx=1"
+      }
+     },
+     {
+      "name": "Model_Control",
+      "rows": 21,
+      "columns": 6,
+      "headers": [
+       "control_id",
+       "control_parameter",
+       "control_value",
+       "unit_of_measure",
+       "applies_to_sheet",
+       "formula_or_linkage"
+      ],
+      "link": {
+       "doc_id": 32572,
+       "preview": "http://localhost:8765/view/32572",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32572&idx=2"
+      }
+     },
+     {
+      "name": "Unit_Count_Inputs",
+      "rows": 16,
+      "columns": 10,
+      "headers": [
+       "territory_key",
+       "territory_name",
+       "country_or_group_count",
+       "unit_count_restaurants",
+       "reporting_entity",
+       "master_franchise_counterparty",
+       "included_in_international_forecast",
+       "currency_input_group"
+      ],
+      "link": {
+       "doc_id": 32572,
+       "preview": "http://localhost:8765/view/32572",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32572&idx=3"
+      }
+     },
+     {
+      "name": "Currency",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "currency_code",
+       "currency_name",
+       "denominated_forecast_inputs",
+       "territories_or_entities",
+       "revenue_categories",
+       "local_amount_column_reference",
+       "budget_fx_rate_to_usd (decimal/formula)",
+       "translated_output_sheet"
+      ],
+      "link": {
+       "doc_id": 32572,
+       "preview": "http://localhost:8765/view/32572",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32572&idx=4"
+      }
+     },
+     {
+      "name": "FX_Translation",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "fiscal_year",
+       "territory_key",
+       "territory_name",
+       "reporting_entity",
+       "revenue_category",
+       "local_currency",
+       "local_amount_m",
+       "fx_rate_to_usd (decimal/formula)"
+      ],
+      "link": {
+       "doc_id": 32572,
+       "preview": "http://localhost:8765/view/32572",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32572&idx=5"
+      }
+     },
+     {
+      "name": "Revenue_Category_Map",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "revenue_category_code",
+       "revenue_category",
+       "category_description",
+       "primary_billing_or_licensing_party",
+       "calculation_basis",
+       "used_in_sheets"
+      ],
+      "link": {
+       "doc_id": 32572,
+       "preview": "http://localhost:8765/view/32572",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32572&idx=6"
+      }
+     },
+     {
+      "name": "Canada_Revenue_Forecast",
+      "rows": 41,
+      "columns": 14,
+      "headers": [
+       "fiscal_year",
+       "period",
+       "territory_key",
+       "territory_name",
+       "reporting_entity",
+       "unit_count_restaurants",
+       "local_currency",
+       "revenue_category_code"
+      ],
+      "link": {
+       "doc_id": 32572,
+       "preview": "http://localhost:8765/view/32572",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32572&idx=7"
+      }
+     },
+     {
+      "name": "UK_Revenue_Forecast",
+      "rows": 41,
+      "columns": 14,
+      "headers": [
+       "fiscal_year",
+       "period",
+       "territory_key",
+       "territory_name",
+       "reporting_entity",
+       "unit_count_restaurants",
+       "local_currency",
+       "revenue_category_code"
+      ],
+      "link": {
+       "doc_id": 32572,
+       "preview": "http://localhost:8765/view/32572",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32572&idx=8"
+      }
+     },
+     {
+      "name": "Boardwalk_Brasil_Forecast",
+      "rows": 43,
+      "columns": 13,
+      "headers": [
+       "fiscal_year",
+       "period",
+       "territory_key",
+       "territory_name",
+       "master_franchise_counterparty",
+       "reporting_entity_or_platform_party",
+       "unit_count_restaurants",
+       "local_currency"
+      ],
+      "link": {
+       "doc_id": 32572,
+       "preview": "http://localhost:8765/view/32572",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32572&idx=9"
+      }
+     },
+     {
+      "name": "ROW_Revenue_Forecast",
+      "rows": 125,
+      "columns": 15,
+      "headers": [
+       "fiscal_year",
+       "period",
+       "territory_key",
+       "territory_component",
+       "country_or_group_count",
+       "unit_count_restaurants",
+       "reporting_entity",
+       "local_currency"
+      ],
+      "link": {
+       "doc_id": 32572,
+       "preview": "http://localhost:8765/view/32572",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32572&idx=10"
+      }
+     },
+     {
+      "name": "POS_Platform_Forecast",
+      "rows": 17,
+      "columns": 11,
+      "headers": [
+       "fiscal_year",
+       "territory_key",
+       "territory_name",
+       "platform_billing_party",
+       "unit_count_restaurants",
+       "platform_unit_driver",
+       "local_currency",
+       "local_platform_revenue_m"
+      ],
+      "link": {
+       "doc_id": 32572,
+       "preview": "http://localhost:8765/view/32572",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32572&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 32566,
+   "file_name": "fy2022-u-s-franchise-economics-model-contract-version-mapping.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.4 Forecasts Budgets and Adjusted OIBDA Support/fy2022-u-s-franchise-economics-model-contract-version-mapping.xlsx",
+   "preview": "http://localhost:8765/view/32566"
+  },
+  {
+   "doc_id": 32572,
+   "file_name": "fy2024-international-franchise-economics-forecast-model.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.4 Forecasts Budgets and Adjusted OIBDA Support/fy2024-international-franchise-economics-forecast-model.xlsx",
+   "preview": "http://localhost:8765/view/32572"
+  }
+ ],
+ "search_text": "franchise economics restaurant-pe-buyout 3.0 Financial Reporting and Accounting/3.4 Forecasts Budgets and Adjusted OIBDA Support 2 documents (2 xlsx) in “3.0 Financial Reporting and Accounting/3.4 Forecasts Budgets and Adjusted OIBDA Support” share the phrase “franchise economics”. They run from 2022 to 2024. Companies named in many of them: Franchise World Headquarters, LLC, Boardwalk Subs, Inc., Boardwalk IP Holdings, Inc., BSC Technologies, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-u-s-franchise-economics-model-contract-version-mappin stands out for form, template, active, domestic. cover text date workbook title model mapping effective fiscal year Franchise World Headquarters, LLC Boardwalk Subs, Inc. Boardwalk IP Holdings, Inc. BSC Technologies, LLC"
+}

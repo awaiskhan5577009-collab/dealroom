@@ -1,0 +1,350 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/2-0-corporate-organization-and-governance-2-4-founder-family-holder-records/founder-family-holder",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "2.0 Corporate Organization and Governance/2.4 Founder-Family Holder Records",
+ "cluster_phrase": "founder family holder",
+ "cluster_slug": "founder-family-holder",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 xlsx) in “2.0 Corporate Organization and Governance/2.4 Founder-Family Holder Records” share the phrase “founder family holder”. Companies named in many of them: Kestrel Petroleum Corporation, Kestrel Family Holdings LLC. They contain 1 dollar amounts, from $0 to $0, and 0 percentages. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example kfh-email-founder-family-holder-correspondence-vdr-transmitt stands out for transfer, corr, correspondence, continental.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "account",
+   "kestrel",
+   "transaction",
+   "folder",
+   "corporate",
+   "organization",
+   "governance",
+   "records",
+   "administered"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Family Holdings LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 6821,
+   "largest": 17400
+  },
+  "per_document": [
+   {
+    "doc_id": 21258,
+    "file_name": "kfh-email-founder-family-holder-correspondence-vdr-transmittal-2024-05.eml",
+    "date": "2024",
+    "distinct_terms": [
+     "transfer",
+     "corr",
+     "correspondence",
+     "continental",
+     "proxy",
+     "administration",
+     "transmittal",
+     "investor"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$0.01"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 21261,
+    "file_name": "kfh-founder-family-holder-schedule-and-administered-trust-account-mapp.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "text",
+     "david",
+     "beneficial",
+     "foundation",
+     "ownership",
+     "member",
+     "unit",
+     "register"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Notes",
+      "Security Reference",
+      "Founder-Family Holdings",
+      "Administered Account Mapping"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$0.01",
+    "context": "| KFH-CORR-0005 | Schedule 13D transmittal | October 31, 2023 | KFH Investor Administration to Priya Balachandran | KFH email — Schedule 13D Amendment No. 12 holder-account transmittal. Forwards the SEC EDGAR acceptance ",
+    "link": {
+     "doc_id": 21258,
+     "preview": "http://localhost:8765/view/21258?q=%220.01%22",
+     "line": 11
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$0",
+   "$0"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 21261,
+    "file_name": "kfh-founder-family-holder-schedule-and-administered-trust-account-mapp.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover & Notes",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Placement / Note"
+      ],
+      "link": {
+       "doc_id": 21261,
+       "preview": "http://localhost:8765/view/21261",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21261&idx=0"
+      }
+     },
+     {
+      "name": "Security Reference",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "As-of Date",
+       "Issuer",
+       "Security Description",
+       "Ticker",
+       "Exchange",
+       "Denominator Description",
+       "Kestrel Common Stock Denominator",
+       "Use in Workbook"
+      ],
+      "link": {
+       "doc_id": 21261,
+       "preview": "http://localhost:8765/view/21261",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21261&idx=1"
+      }
+     },
+     {
+      "name": "Founder-Family Holdings",
+      "rows": 8,
+      "columns": 15,
+      "headers": [
+       "Row Type",
+       "As-of Date",
+       "Holder / Account Name",
+       "Holder / Account Type",
+       "KFH Administered Account Flag",
+       "Scheduled Security",
+       "Ticker",
+       "Kestrel Common Shares Held"
+      ],
+      "link": {
+       "doc_id": 21261,
+       "preview": "http://localhost:8765/view/21261",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21261&idx=2"
+      }
+     },
+     {
+      "name": "Administered Account Mapping",
+      "rows": 6,
+      "columns": 15,
+      "headers": [
+       "As-of Date",
+       "Administered Account Name",
+       "Administered Account Type",
+       "Corresponding October 2023 Unit Register Member / Holder Name",
+       "Corresponding Unit Register Holder Type",
+       "KFH Capacity / Role from October 2023 Unit Register",
+       "Class A Units Held per October 2023 Unit Register",
+       "Class B Units Held per October 2023 Unit Register"
+      ],
+      "link": {
+       "doc_id": 21261,
+       "preview": "http://localhost:8765/view/21261",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21261&idx=3"
+      }
+     },
+     {
+      "name": "Unit Register Crosswalk",
+      "rows": 8,
+      "columns": 15,
+      "headers": [
+       "Row Type",
+       "As-of Date",
+       "October 2023 Unit Register Member / Holder Name",
+       "Holder Type",
+       "KFH Capacity / Role",
+       "Class A Units Held",
+       "Class B Units Held",
+       "Total Units Held"
+      ],
+      "link": {
+       "doc_id": 21261,
+       "preview": "http://localhost:8765/view/21261",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21261&idx=4"
+      }
+     },
+     {
+      "name": "Beneficial Ownership Summary",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Summary Line Item",
+       "As-of Date",
+       "Security",
+       "Ticker",
+       "Share Amount",
+       "Formula / Source",
+       "Kestrel Common Stock Denominator",
+       "Calculated Percentage"
+      ],
+      "link": {
+       "doc_id": 21261,
+       "preview": "http://localhost:8765/view/21261",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21261&idx=5"
+      }
+     },
+     {
+      "name": "Address & Role Matrix",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "As-of Date",
+       "Holder / Account Name",
+       "Account Role in Workbook",
+       "KFH Registered Office Address Used",
+       "Address Applies to Administered Account",
+       "Manager",
+       "Founder-Family Beneficial Owner for KFH Holder-Record Purposes",
+       "Scheduled Security"
+      ],
+      "link": {
+       "doc_id": 21261,
+       "preview": "http://localhost:8765/view/21261",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21261&idx=6"
+      }
+     },
+     {
+      "name": "Control Footings",
+      "rows": 15,
+      "columns": 7,
+      "headers": [
+       "Control Item",
+       "Stated Amount / Text",
+       "Calculated Amount / Text",
+       "Variance / Check Result",
+       "As-of Date",
+       "Source Sheets",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 21261,
+       "preview": "http://localhost:8765/view/21261",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21261&idx=7"
+      }
+     },
+     {
+      "name": "Diligence Notes",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Context Item",
+       "Entry",
+       "Related Sheet / Cell Reference"
+      ],
+      "link": {
+       "doc_id": 21261,
+       "preview": "http://localhost:8765/view/21261",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21261&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 21258,
+   "file_name": "kfh-email-founder-family-holder-correspondence-vdr-transmittal-2024-05.eml",
+   "type": "eml",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/2.0 Corporate Organization and Governance/2.4 Founder-Family Holder Records/kfh-email-founder-family-holder-correspondence-vdr-transmittal-2024-05.eml",
+   "preview": "http://localhost:8765/view/21258"
+  },
+  {
+   "doc_id": 21261,
+   "file_name": "kfh-founder-family-holder-schedule-and-administered-trust-account-mapp.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/2.0 Corporate Organization and Governance/2.4 Founder-Family Holder Records/kfh-founder-family-holder-schedule-and-administered-trust-account-mapp.xlsx",
+   "preview": "http://localhost:8765/view/21261"
+  }
+ ],
+ "search_text": "founder family holder oil-gas-horizontal-merger 2.0 Corporate Organization and Governance/2.4 Founder-Family Holder Records 2 documents (1 eml, 1 xlsx) in “2.0 Corporate Organization and Governance/2.4 Founder-Family Holder Records” share the phrase “founder family holder”. Companies named in many of them: Kestrel Petroleum Corporation, Kestrel Family Holdings LLC. They contain 1 dollar amounts, from $0 to $0, and 0 percentages. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example kfh-email-founder-family-holder-correspondence-vdr-transmitt stands out for transfer, corr, correspondence, continental. subject account kestrel transaction folder corporate organization governance records administered Kestrel Petroleum Corporation Kestrel Family Holdings LLC"
+}

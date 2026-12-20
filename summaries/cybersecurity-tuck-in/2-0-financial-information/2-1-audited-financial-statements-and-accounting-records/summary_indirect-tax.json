@@ -1,0 +1,691 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/2-0-financial-information-2-1-audited-financial-statements-and-accounting-record/indirect-tax",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "2.0 Financial Information/2.1 Audited Financial Statements and Accounting Records",
+ "cluster_phrase": "indirect tax",
+ "cluster_slug": "indirect-tax",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “2.0 Financial Information/2.1 Audited Financial Statements and Accounting Records” share the phrase “indirect tax”. Companies named in many of them: Sentinel Cloud Security, Inc. 2 workbooks with 2 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example international-indirect-tax-support-uk-vat-and-singapore-gst- stands out for marcellus, singapore, insurance, holdings.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "index",
+   "field",
+   "text",
+   "value",
+   "notes",
+   "title",
+   "support",
+   "package",
+   "type"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Product Description",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Month",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Contract Number",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 24467,
+   "largest": 27375
+  },
+  "per_document": [
+   {
+    "doc_id": 3620,
+    "file_name": "international-indirect-tax-support-uk-vat-and-singapore-gst-fy2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "marcellus",
+     "singapore",
+     "insurance",
+     "holdings",
+     "false",
+     "apac",
+     "true",
+     "emea"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud UK Ltd.",
+      "Sentinel Cloud Singapore Pte. Ltd."
+     ],
+     "sheets": [
+      "00 Workbook Index",
+      "01 UK Contract Summary",
+      "02 UK Marcellus Invoice Registe",
+      "03 UK VAT Return Extracts"
+     ]
+    }
+   },
+   {
+    "doc_id": 3651,
+    "file_name": "u-s-indirect-tax-returns-and-saas-invoice-register-support-fy2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "sales",
+     "chicago",
+     "texas",
+     "athenium",
+     "novastar",
+     "illinois",
+     "york",
+     "dallas"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "NovaStar Logistics Corp."
+     ],
+     "sheets": [
+      "00 Cover Index",
+      "01 Taxability Matrix",
+      "02 Return Summary",
+      "03 Registrations Certs"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 2,
+  "formula_status": {
+   "unsupported": 2
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 3620,
+    "file_name": "international-indirect-tax-support-uk-vat-and-singapore-gst-fy2024.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00 Workbook Index",
+      "rows": 26,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3620,
+       "preview": "http://localhost:8765/view/3620",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3620&idx=0"
+      }
+     },
+     {
+      "name": "01 UK Contract Summary",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Currency",
+       "Source / Location"
+      ],
+      "link": {
+       "doc_id": 3620,
+       "preview": "http://localhost:8765/view/3620",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3620&idx=1"
+      }
+     },
+     {
+      "name": "02 UK Marcellus Invoice Registe",
+      "rows": 14,
+      "columns": 14,
+      "headers": [
+       "Invoice Month",
+       "Supplier Legal Name",
+       "Customer Legal Name",
+       "Contract Number",
+       "Invoice Description",
+       "Invoice Net Amount GBP",
+       "Fees Currency",
+       "VAT Rate Field"
+      ],
+      "link": {
+       "doc_id": 3620,
+       "preview": "http://localhost:8765/view/3620",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3620&idx=2"
+      }
+     },
+     {
+      "name": "03 UK VAT Return Extracts",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "VAT Return Period",
+       "Period Start Date",
+       "Period End Date",
+       "Marcellus Contract Number",
+       "Marcellus Invoice Months Covered",
+       "Marcellus Net Amount GBP",
+       "Marcellus VAT Amount on Invoices GBP",
+       "Box 1 Output VAT Attributable to MIH-SENTINEL-UK-2024-0063 GBP"
+      ],
+      "link": {
+       "doc_id": 3620,
+       "preview": "http://localhost:8765/view/3620",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3620&idx=3"
+      }
+     },
+     {
+      "name": "04 UK VAT Reconciliation",
+      "rows": 18,
+      "columns": 10,
+      "headers": [
+       "Invoice Month",
+       "Contract Number",
+       "Customer Legal Name",
+       "Invoice Net Amount GBP",
+       "VAT Rate Field",
+       "VAT Amount GBP",
+       "VAT Reconciliation Workpaper Tax Code",
+       "VAT Return Period"
+      ],
+      "link": {
+       "doc_id": 3620,
+       "preview": "http://localhost:8765/view/3620",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3620&idx=4"
+      }
+     },
+     {
+      "name": "05 UK VAT Estimate",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Description",
+       "Contract Number",
+       "Customer Legal Name",
+       "Taxable Base GBP",
+       "VAT Rate Used for Estimate",
+       "VAT Amount Invoiced GBP",
+       "UK VAT Estimate Before Interest and Penalties GBP"
+      ],
+      "link": {
+       "doc_id": 3620,
+       "preview": "http://localhost:8765/view/3620",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3620&idx=5"
+      }
+     },
+     {
+      "name": "06 Singapore GST Registration",
+      "rows": 8,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Date",
+       "Entity",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3620,
+       "preview": "http://localhost:8765/view/3620",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3620&idx=6"
+      }
+     },
+     {
+      "name": "07 Singapore APAC Invoice Regis",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Invoice Month",
+       "Supplier Legal Name",
+       "Product Description",
+       "APAC SaaS Invoice Amount SGD",
+       "GST Rate Field",
+       "Tax Amount SGD",
+       "GST Registration Number Present on Invoice",
+       "GST Registration Effective Date"
+      ],
+      "link": {
+       "doc_id": 3620,
+       "preview": "http://localhost:8765/view/3620",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3620&idx=7"
+      }
+     },
+     {
+      "name": "08 Indirect Tax Reserve",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Reserve Line Item",
+       "Entity",
+       "Tax Jurisdiction",
+       "Currency",
+       "Recorded Reserve Amount",
+       "Period End Date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3620,
+       "preview": "http://localhost:8765/view/3620",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3620&idx=8"
+      }
+     },
+     {
+      "name": "09 Singapore GST Estimate",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Description",
+       "Supplier Legal Name",
+       "Period Covered",
+       "APAC SaaS Invoice Base SGD",
+       "GST Rate Used for Estimate",
+       "Tax Amount Invoiced SGD",
+       "Uncollected GST Estimate Before Interest and Penalties SGD"
+      ],
+      "link": {
+       "doc_id": 3620,
+       "preview": "http://localhost:8765/view/3620",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3620&idx=9"
+      }
+     },
+     {
+      "name": "10 Taxability Matrix",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Jurisdiction",
+       "Scenario",
+       "Entity",
+       "Product / Service",
+       "Taxability Matrix Treatment",
+       "Tax Code",
+       "Effective Date / Period"
+      ],
+      "link": {
+       "doc_id": 3620,
+       "preview": "http://localhost:8765/view/3620",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3620&idx=10"
+      }
+     },
+     {
+      "name": "11 Cross-Reference Summary",
+      "rows": 41,
+      "columns": 6,
+      "headers": [
+       "Topic",
+       "Required Fact / Data Point",
+       "Primary Sheet",
+       "Primary Column or Formula",
+       "Currency",
+       "Amount / Date / Text"
+      ],
+      "link": {
+       "doc_id": 3620,
+       "preview": "http://localhost:8765/view/3620",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3620&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 3651,
+    "file_name": "u-s-indirect-tax-returns-and-saas-invoice-register-support-fy2024.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "00 Cover Index",
+      "rows": 24,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Cross-Reference"
+      ],
+      "link": {
+       "doc_id": 3651,
+       "preview": "http://localhost:8765/view/3651",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3651&idx=0"
+      }
+     },
+     {
+      "name": "01 Taxability Matrix",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Matrix Date",
+       "Jurisdiction",
+       "Product / Offering",
+       "Product Category",
+       "Taxability Conclusion",
+       "Effective Date",
+       "Invoice Tax Code",
+       "Tax Amount Rule"
+      ],
+      "link": {
+       "doc_id": 3651,
+       "preview": "http://localhost:8765/view/3651",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3651&idx=1"
+      }
+     },
+     {
+      "name": "02 Return Summary",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Return Jurisdiction",
+       "Return Period",
+       "Filing Package Status",
+       "Product Category",
+       "Gross Sales / Gross Receipts",
+       "Taxable Sales / Taxable Receipts",
+       "Tax Due",
+       "Excluded Account"
+      ],
+      "link": {
+       "doc_id": 3651,
+       "preview": "http://localhost:8765/view/3651",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3651&idx=2"
+      }
+     },
+     {
+      "name": "03 Registrations Certs",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Jurisdiction / Customer",
+       "Schedule or Folder",
+       "Account Number",
+       "Certificate / Registration Status",
+       "Contract Reference",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3651,
+       "preview": "http://localhost:8765/view/3651",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3651&idx=3"
+      }
+     },
+     {
+      "name": "04 Customer Master",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Customer",
+       "Contract Number",
+       "Customer Role",
+       "Billing Address",
+       "Service Address / Location Reference",
+       "FY2024 Subscription / Recurring Fee",
+       "Invoice Cadence",
+       "Product Description"
+      ],
+      "link": {
+       "doc_id": 3651,
+       "preview": "http://localhost:8765/view/3651",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3651&idx=4"
+      }
+     },
+     {
+      "name": "05 NY Invoice Extract",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Quarter",
+       "Invoice Date Range",
+       "Receipt Jurisdiction",
+       "Product Description",
+       "Tax Code Applied",
+       "Tax Code Effective Date",
+       "Gross Receipts",
+       "Taxable Receipts"
+      ],
+      "link": {
+       "doc_id": 3651,
+       "preview": "http://localhost:8765/view/3651",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3651&idx=5"
+      }
+     },
+     {
+      "name": "06 NovaStar Invoices",
+      "rows": 14,
+      "columns": 10,
+      "headers": [
+       "Customer",
+       "Contract Number",
+       "Billing Address",
+       "Service Address",
+       "Invoice Month",
+       "Invoice Period Start",
+       "Invoice Period End",
+       "Product Description"
+      ],
+      "link": {
+       "doc_id": 3651,
+       "preview": "http://localhost:8765/view/3651",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3651&idx=6"
+      }
+     },
+     {
+      "name": "07 Athenium Invoices",
+      "rows": 14,
+      "columns": 10,
+      "headers": [
+       "Customer",
+       "Contract Number",
+       "Billing Address",
+       "BAA Reference",
+       "Invoice Month",
+       "Invoice Period Start",
+       "Invoice Period End",
+       "Product Description"
+      ],
+      "link": {
+       "doc_id": 3651,
+       "preview": "http://localhost:8765/view/3651",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3651&idx=7"
+      }
+     },
+     {
+      "name": "08 Pinnacle Invoices",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Customer",
+       "Contract Number",
+       "Invoice Group",
+       "Product / Services",
+       "FY2024 Subscription Invoice Amount",
+       "Tax Line Summary",
+       "Contract Clause Reference",
+       "Invoice Total Check"
+      ],
+      "link": {
+       "doc_id": 3651,
+       "preview": "http://localhost:8765/view/3651",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3651&idx=8"
+      }
+     },
+     {
+      "name": "09 Contract Clauses",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Customer",
+       "Contract Number",
+       "Document / Section",
+       "Clause or Record Text",
+       "Address / Location Context",
+       "Related Invoice Total",
+       "Tax Line / Application"
+      ],
+      "link": {
+       "doc_id": 3651,
+       "preview": "http://localhost:8765/view/3651",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3651&idx=9"
+      }
+     },
+     {
+      "name": "10 Exposure Estimates",
+      "rows": 3,
+      "columns": 9,
+      "headers": [
+       "Customer",
+       "Contract Number",
+       "Jurisdiction / Tax Type",
+       "FY2024 Receipts / Subscription Base",
+       "Taxable Base Percentage",
+       "Tax Rate",
+       "Exposure Estimate Before Interest and Penalties",
+       "Formula"
+      ],
+      "link": {
+       "doc_id": 3651,
+       "preview": "http://localhost:8765/view/3651",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3651&idx=10"
+      }
+     },
+     {
+      "name": "11 GL Reserve Recon",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Account / Schedule",
+       "Line Item / Description",
+       "As-of Date",
+       "GL Balance",
+       "Current Tax",
+       "Reserve Balance",
+       "Related Customer / Jurisdiction",
+       "Workpaper Note"
+      ],
+      "link": {
+       "doc_id": 3651,
+       "preview": "http://localhost:8765/view/3651",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3651&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 2
+    },
+    "formulas": [
+     {
+      "sheet": "10 Exposure Estimates",
+      "sheet_index": 10,
+      "cell": "H2",
+      "formula": "=ROUND($1,500,000*80.00%*8.25%,0)",
+      "status": "unsupported",
+      "result": "cannot read '$1,500,000*8'",
+      "link": {
+       "doc_id": 3651,
+       "preview": "http://localhost:8765/view/3651",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3651&idx=10"
+      }
+     },
+     {
+      "sheet": "10 Exposure Estimates",
+      "sheet_index": 10,
+      "cell": "H3",
+      "formula": "=ROUND($2,400,000*100.00%*9.00%,0)",
+      "status": "unsupported",
+      "result": "cannot read '$2,400,000*1'",
+      "link": {
+       "doc_id": 3651,
+       "preview": "http://localhost:8765/view/3651",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3651&idx=10"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3620,
+   "file_name": "international-indirect-tax-support-uk-vat-and-singapore-gst-fy2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.1 Audited Financial Statements and Accounting Records/international-indirect-tax-support-uk-vat-and-singapore-gst-fy2024.xlsx",
+   "preview": "http://localhost:8765/view/3620"
+  },
+  {
+   "doc_id": 3651,
+   "file_name": "u-s-indirect-tax-returns-and-saas-invoice-register-support-fy2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.1 Audited Financial Statements and Accounting Records/u-s-indirect-tax-returns-and-saas-invoice-register-support-fy2024.xlsx",
+   "preview": "http://localhost:8765/view/3651"
+  }
+ ],
+ "search_text": "indirect tax cybersecurity-tuck-in 2.0 Financial Information/2.1 Audited Financial Statements and Accounting Records 2 documents (2 xlsx) in “2.0 Financial Information/2.1 Audited Financial Statements and Accounting Records” share the phrase “indirect tax”. Companies named in many of them: Sentinel Cloud Security, Inc. 2 workbooks with 2 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example international-indirect-tax-support-uk-vat-and-singapore-gst- stands out for marcellus, singapore, insurance, holdings. workbook index field text value notes title support package type Sentinel Cloud Security, Inc."
+}

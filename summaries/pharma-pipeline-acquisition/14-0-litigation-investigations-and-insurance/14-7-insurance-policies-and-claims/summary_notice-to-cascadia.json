@@ -1,0 +1,287 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/14-0-litigation-investigations-and-insurance-14-7-insurance-policies-and-claims/notice-to-cascadia",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "14.0 Litigation Investigations and Insurance/14.7 Insurance Policies and Claims",
+ "cluster_phrase": "notice to cascadia",
+ "cluster_slug": "notice-to-cascadia",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “14.0 Litigation Investigations and Insurance/14.7 Insurance Policies and Claims” share the phrase “notice to cascadia”. They run from 2023-06-20 to 2023-07-18. Companies named in many of them: Kestrel Biotherapeutics, Inc., Cascadia Environmental Underwriters LLC, Briarcliff Risk Advisors LLC. They contain 13 dollar amounts, from $650,000 to $41.8M, and 0 percentages. They differ in their subject matter: for example 2023-06-20-everett-pfas-notice-to-cascadia-environmental-und stands out for everett, pfas, construction, seaway.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "matter",
+   "kestrelbio",
+   "kestrel",
+   "environmental",
+   "underwriters",
+   "claims",
+   "biotherapeutics",
+   "pollution",
+   "legal"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Cascadia Environmental Underwriters LLC",
+    "documents": 2
+   },
+   {
+    "name": "Briarcliff Risk Advisors LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-06-20",
+   "2023-07-18"
+  ],
+  "size_chars": {
+   "smallest": 3954,
+   "largest": 4239
+  },
+  "per_document": [
+   {
+    "doc_id": 24448,
+    "file_name": "2023-06-20-everett-pfas-notice-to-cascadia-environmental-underwriters.eml",
+    "date": "2023-06-20",
+    "distinct_terms": [
+     "everett",
+     "pfas",
+     "construction",
+     "seaway",
+     "boulevard",
+     "utility",
+     "response",
+     "preliminary"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. May 26, 2023 Everett Phase II environmental site assessment",
+      "2. Everett PFAS preliminary cost estimate / response-cost summary",
+      "Filename: Everett_Loading_Dock_Utility_Corridor_Site_Figure.pdf"
+     ],
+     "numbers": [
+      "$14,600,000",
+      "$7,100,000",
+      "$3,000,000",
+      "$1,200,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 24452,
+    "file_name": "2023-07-18-bothell-environmental-claim-notice-to-cascadia-environmenta.eml",
+    "date": "2023-07-18",
+    "distinct_terms": [
+     "monitoring",
+     "bothell",
+     "campus",
+     "vapor",
+     "remediation",
+     "intrusion",
+     "north",
+     "creek"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$6,400,000",
+      "$3,400,000",
+      "$650,000",
+      "$650,000"
+     ],
+     "companies": [
+      "SoundEarth Environmental LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 13,
+   "quantity": 4
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$41,800,000",
+    "context": "For transaction-file coordination, Kestrel notes that environmental and pollution-condition matters are tracked separately from the Corvantis Kestrel Transaction R&W Insurance Policy, Policy No. NTR-23-RWI-4107, includin",
+    "link": {
+     "doc_id": 24452,
+     "preview": "http://localhost:8765/view/24452?q=%2241800000%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$24,700,000,",
+    "context": "The listed capital response estimates total $24,700,000, before annual operations and maintenance. Estimated operations and maintenance would be $6,000,000 over 5 years at $1,200,000 per year, if included in the current ",
+    "link": {
+     "doc_id": 24448,
+     "preview": "http://localhost:8765/view/24448?q=%2224700000%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$14,600,000",
+    "context": "| PFAS source-area excavation and off-site disposal estimate | $14,600,000 |",
+    "link": {
+     "doc_id": 24448,
+     "preview": "http://localhost:8765/view/24448?q=%2214600000%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$7,100,000",
+    "context": "| Groundwater treatment system estimate | $7,100,000 |",
+    "link": {
+     "doc_id": 24448,
+     "preview": "http://localhost:8765/view/24448?q=%227100000%22",
+     "line": 13
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,500,000",
+    "context": "At $650,000 per year for 10 years, groundwater monitoring represents an estimated monitoring spend of $6,500,000 over the stated duration, before any changes in scope, regulator comments, or field conditions.",
+    "link": {
+     "doc_id": 24452,
+     "preview": "http://localhost:8765/view/24452?q=%226500000%22",
+     "line": 13
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,400,000",
+    "context": "| Soil-vapor extraction system upgrade | $6,400,000 |",
+    "link": {
+     "doc_id": 24452,
+     "preview": "http://localhost:8765/view/24452?q=%226400000%22",
+     "line": 9
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,000,000",
+    "context": "The listed capital response estimates total $24,700,000, before annual operations and maintenance. Estimated operations and maintenance would be $6,000,000 over 5 years at $1,200,000 per year, if included in the current ",
+    "link": {
+     "doc_id": 24448,
+     "preview": "http://localhost:8765/view/24448?q=%226000000%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,400,000",
+    "context": "| Sub-slab depressurization installation | $3,400,000 |",
+    "link": {
+     "doc_id": 24452,
+     "preview": "http://localhost:8765/view/24452?q=%223400000%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,000,000",
+    "context": "| Permitting, design and construction contingency estimate | $3,000,000 |",
+    "link": {
+     "doc_id": 24448,
+     "preview": "http://localhost:8765/view/24448?q=%223000000%22",
+     "line": 14
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,200,000",
+    "context": "| Operations and maintenance estimate | $1,200,000 per year |",
+    "link": {
+     "doc_id": 24448,
+     "preview": "http://localhost:8765/view/24448?q=%221200000%22",
+     "line": 15
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,200,000",
+    "context": "The listed capital response estimates total $24,700,000, before annual operations and maintenance. Estimated operations and maintenance would be $6,000,000 over 5 years at $1,200,000 per year, if included in the current ",
+    "link": {
+     "doc_id": 24448,
+     "preview": "http://localhost:8765/view/24448?q=%221200000%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$650,000",
+    "context": "| Groundwater monitoring | $650,000 per year |",
+    "link": {
+     "doc_id": 24452,
+     "preview": "http://localhost:8765/view/24452?q=%22650000%22",
+     "line": 11
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$650,000",
+   "$41.8M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 24448,
+   "file_name": "2023-06-20-everett-pfas-notice-to-cascadia-environmental-underwriters.eml",
+   "type": "eml",
+   "date": "2023-06-20",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/14.0 Litigation Investigations and Insurance/14.7 Insurance Policies and Claims/2023-06-20-everett-pfas-notice-to-cascadia-environmental-underwriters.eml",
+   "preview": "http://localhost:8765/view/24448"
+  },
+  {
+   "doc_id": 24452,
+   "file_name": "2023-07-18-bothell-environmental-claim-notice-to-cascadia-environmenta.eml",
+   "type": "eml",
+   "date": "2023-07-18",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/14.0 Litigation Investigations and Insurance/14.7 Insurance Policies and Claims/2023-07-18-bothell-environmental-claim-notice-to-cascadia-environmenta.eml",
+   "preview": "http://localhost:8765/view/24452"
+  }
+ ],
+ "search_text": "notice to cascadia pharma-pipeline-acquisition 14.0 Litigation Investigations and Insurance/14.7 Insurance Policies and Claims 2 documents (2 eml) in “14.0 Litigation Investigations and Insurance/14.7 Insurance Policies and Claims” share the phrase “notice to cascadia”. They run from 2023-06-20 to 2023-07-18. Companies named in many of them: Kestrel Biotherapeutics, Inc., Cascadia Environmental Underwriters LLC, Briarcliff Risk Advisors LLC. They contain 13 dollar amounts, from $650,000 to $41.8M, and 0 percentages. They differ in their subject matter: for example 2023-06-20-everett-pfas-notice-to-cascadia-environmental-und stands out for everett, pfas, construction, seaway. subject matter kestrelbio kestrel environmental underwriters claims biotherapeutics pollution legal Kestrel Biotherapeutics, Inc. Cascadia Environmental Underwriters LLC Briarcliff Risk Advisors LLC"
+}

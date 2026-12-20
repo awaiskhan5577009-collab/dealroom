@@ -1,0 +1,723 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/11-0-privacy-cybersecurity-and-it-11-2-systems-access-retention-and-data-flows/access",
+ "deal": "aerospace-vertical-integration",
+ "folder": "11.0 Privacy Cybersecurity and IT/11.2 Systems Access Retention and Data Flows",
+ "cluster_phrase": "access",
+ "cluster_slug": "access",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “11.0 Privacy Cybersecurity and IT/11.2 Systems Access Retention and Data Flows” share the phrase “access”. Companies named in many of them: Trentwood Aerospace Corporation, Prairie Aerostructures Operating LLC. 2 workbooks with 18 formulas (18 agree with the number beside them, 0 differ). They differ in their subject matter: for example hris-cross-system-recipient-and-access-role-matrix-workday-k stands out for recipient, site, employee, hris.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "text",
+   "value",
+   "effective",
+   "date",
+   "applies",
+   "location",
+   "reference",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Trentwood Aerospace Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Prairie Aerostructures Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Flow ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 66719,
+   "largest": 80731
+  },
+  "per_document": [
+   {
+    "doc_id": 684,
+    "file_name": "hris-cross-system-recipient-and-access-role-matrix-workday-kronos-skil.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "recipient",
+     "site",
+     "employee",
+     "hris",
+     "skills",
+     "transition",
+     "team",
+     "clean"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Prairie Aerostructures Holdings, Inc."
+     ],
+     "sheets": [
+      "00_Workbook_Control",
+      "01_Ownership_Contacts",
+      "02_Source_System_Coverage",
+      "03_Extract_Catalog"
+     ]
+    }
+   },
+   {
+    "doc_id": 704,
+    "file_name": "quality-escape-portal-access-matrix-external-users-and-sso-roles-2024-.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "action",
+     "corrective",
+     "supplier",
+     "portal",
+     "request",
+     "response",
+     "workflow",
+     "nonconformance"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "FastenCore Industries, Inc.",
+      "Meridian Composite Materials LLC",
+      "Katahdin Titanium Forgings, Inc."
+     ],
+     "sheets": [
+      "01 Document Control",
+      "02 Application Profile",
+      "03 Party User Groups",
+      "04 Role Permission Matrix"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 18,
+  "formula_status": {
+   "ok": 18
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 684,
+    "file_name": "hris-cross-system-recipient-and-access-role-matrix-workday-kronos-skil.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "00_Workbook_Control",
+      "rows": 19,
+      "columns": 5,
+      "headers": [
+       "Attribute",
+       "Value",
+       "Effective Date",
+       "Applies To",
+       "Workbook Location / Reference"
+      ],
+      "link": {
+       "doc_id": 684,
+       "preview": "http://localhost:8765/view/684",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=684&idx=0"
+      }
+     },
+     {
+      "name": "01_Ownership_Contacts",
+      "rows": 11,
+      "columns": 11,
+      "headers": [
+       "Role",
+       "Assigned Party or Person",
+       "Legal Entity / Employer",
+       "Title or Entity Function",
+       "Matrix Responsibility",
+       "Source System Scope",
+       "Extract Identifier Scope",
+       "Access Category"
+      ],
+      "link": {
+       "doc_id": 684,
+       "preview": "http://localhost:8765/view/684",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=684&idx=1"
+      }
+     },
+     {
+      "name": "02_Source_System_Coverage",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Coverage Row ID",
+       "Source System",
+       "Source Workbook / Field Map",
+       "Source Effective Date",
+       "System Owner / Administrator",
+       "Data Business Owner",
+       "Primary Source Template / Tab",
+       "Extract Identifier"
+      ],
+      "link": {
+       "doc_id": 684,
+       "preview": "http://localhost:8765/view/684",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=684&idx=2"
+      }
+     },
+     {
+      "name": "03_Extract_Catalog",
+      "rows": 5,
+      "columns": 18,
+      "headers": [
+       "Extract Identifier",
+       "Extract Name",
+       "Source System",
+       "Source Workbook / Template",
+       "Primary Source Key",
+       "Key Fields Included",
+       "Recipient Organizations",
+       "Eligible User Groups"
+      ],
+      "link": {
+       "doc_id": 684,
+       "preview": "http://localhost:8765/view/684",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=684&idx=3"
+      }
+     },
+     {
+      "name": "04_Access_Role_Matrix",
+      "rows": 13,
+      "columns": 19,
+      "headers": [
+       "Access Role ID",
+       "Access Role",
+       "Access Category",
+       "Source System",
+       "Recipient Organization",
+       "User Group",
+       "Extract Identifier(s)",
+       "Permitted Access Type"
+      ],
+      "link": {
+       "doc_id": 684,
+       "preview": "http://localhost:8765/view/684",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=684&idx=4"
+      }
+     },
+     {
+      "name": "05_Access_Code_Sets",
+      "rows": 41,
+      "columns": 8,
+      "headers": [
+       "Code Set Name",
+       "Matrix Field",
+       "Allowed Value / Code",
+       "Value Description",
+       "Applies To",
+       "Owning Party / Person",
+       "Effective Date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 684,
+       "preview": "http://localhost:8765/view/684",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=684&idx=5"
+      }
+     },
+     {
+      "name": "06_Recipient_Field_Scope",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Scope Row ID",
+       "Extract Identifier",
+       "Source System",
+       "Recipient Role / User Group",
+       "Fields / Tabs Included",
+       "Fields Restricted or Limited",
+       "Transformation / Redaction",
+       "Population / Site Scope"
+      ],
+      "link": {
+       "doc_id": 684,
+       "preview": "http://localhost:8765/view/684",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=684&idx=6"
+      }
+     },
+     {
+      "name": "07_Data_Flows_Delivery",
+      "rows": 13,
+      "columns": 15,
+      "headers": [
+       "Flow ID",
+       "Source System",
+       "Extract Identifier",
+       "Source Workbook / Tab",
+       "Export Owner",
+       "Approval Gate",
+       "Recipient Organization",
+       "User Group"
+      ],
+      "link": {
+       "doc_id": 684,
+       "preview": "http://localhost:8765/view/684",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=684&idx=7"
+      }
+     },
+     {
+      "name": "08_Approval_Review_Log",
+      "rows": 11,
+      "columns": 13,
+      "headers": [
+       "Review Item ID",
+       "Matrix Object",
+       "Source System / Extract",
+       "Recipient Organization",
+       "User Group",
+       "Export Owner",
+       "Executive Sponsor",
+       "Legal Approver"
+      ],
+      "link": {
+       "doc_id": 684,
+       "preview": "http://localhost:8765/view/684",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=684&idx=8"
+      }
+     },
+     {
+      "name": "09_Validation_Rules",
+      "rows": 16,
+      "columns": 10,
+      "headers": [
+       "Rule ID",
+       "Rule Area",
+       "Field(s)",
+       "Validation Formula / Logic (formula/text)",
+       "Expected Result",
+       "Applies To",
+       "Owner",
+       "Legal Approver"
+      ],
+      "link": {
+       "doc_id": 684,
+       "preview": "http://localhost:8765/view/684",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=684&idx=9"
+      }
+     },
+     {
+      "name": "10_Matrix_Summary",
+      "rows": 16,
+      "columns": 6,
+      "headers": [
+       "Summary Metric",
+       "Source / Formula (formula/text)",
+       "Expected Output",
+       "Review Date",
+       "Owner",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 684,
+       "preview": "http://localhost:8765/view/684",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=684&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 704,
+    "file_name": "quality-escape-portal-access-matrix-external-users-and-sso-roles-2024-.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "01 Document Control",
+      "rows": 24,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Record Detail"
+      ],
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=0"
+      }
+     },
+     {
+      "name": "02 Application Profile",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Application Name",
+       "Application Description",
+       "Portal Owner",
+       "Portal Business Owner",
+       "Owner Role",
+       "Workflow Scope",
+       "Primary Internal Function",
+       "External Access Included"
+      ],
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=1"
+      }
+     },
+     {
+      "name": "03 Party User Groups",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "User Group Name",
+       "Group Category",
+       "Party / Organization",
+       "User Population Description",
+       "Portal Role",
+       "Access Method",
+       "Authentication Route",
+       "Data Scope"
+      ],
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=2"
+      }
+     },
+     {
+      "name": "04 Role Permission Matrix",
+      "rows": 36,
+      "columns": 11,
+      "headers": [
+       "Permission Area",
+       "Permission / Activity",
+       "Workflow Object",
+       "Data Scope",
+       "internal Prairie quality administrator (permission)",
+       "Prairie quality reviewer (permission)",
+       "Trentwood quality user (permission)",
+       "FAA read-only user (permission)"
+      ],
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=3"
+      }
+     },
+     {
+      "name": "05 External Access Map",
+      "rows": 10,
+      "columns": 12,
+      "headers": [
+       "External User Group",
+       "External Party",
+       "External User Type",
+       "Portal Role",
+       "Access Method",
+       "Authentication Route",
+       "Record Scope",
+       "Workflow Scope"
+      ],
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=4"
+      }
+     },
+     {
+      "name": "06 SSO Role Mapping",
+      "rows": 14,
+      "columns": 12,
+      "headers": [
+       "SSO Group Name",
+       "Portal Role",
+       "User Group Name",
+       "Party / Organization",
+       "Access Method",
+       "Authentication Route",
+       "Default Landing View",
+       "Default Record Scope"
+      ],
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=5"
+      }
+     },
+     {
+      "name": "07 Workflow Access Matrix",
+      "rows": 25,
+      "columns": 10,
+      "headers": [
+       "Workflow Family",
+       "Workflow Step",
+       "Record Type",
+       "internal Prairie quality administrator (permission)",
+       "Prairie quality reviewer (permission)",
+       "Trentwood quality user (permission)",
+       "FAA read-only user (permission)",
+       "supplier corrective-action user (permission)"
+      ],
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=6"
+      }
+     },
+     {
+      "name": "08 Record Scope Catalog",
+      "rows": 16,
+      "columns": 10,
+      "headers": [
+       "Record Object",
+       "Record Description",
+       "Primary Workflow",
+       "Internal Prairie Scope",
+       "Trentwood Scope",
+       "FAA Scope",
+       "Supplier Scope",
+       "Sensitive Field Handling"
+      ],
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=7"
+      }
+     },
+     {
+      "name": "09 Provisioning Lifecycle",
+      "rows": 21,
+      "columns": 11,
+      "headers": [
+       "Lifecycle Event",
+       "Applies To User Group",
+       "Portal Role",
+       "Request Source",
+       "Approval Owner",
+       "Provisioning Owner",
+       "Access Method",
+       "Required Evidence"
+      ],
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=8"
+      }
+     },
+     {
+      "name": "10 Group Access Register",
+      "rows": 26,
+      "columns": 13,
+      "headers": [
+       "Register ID",
+       "User Group Name",
+       "Party / Organization",
+       "Portal Role",
+       "SSO Group Name",
+       "Access Method",
+       "Authentication Route",
+       "Assigned Record Scope"
+      ],
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=9"
+      }
+     },
+     {
+      "name": "11 Access Control Totals",
+      "rows": 19,
+      "columns": 7,
+      "headers": [
+       "Control Total Name",
+       "Source Sheet",
+       "Formula / Method",
+       "Value Type",
+       "Expected Basis",
+       "Calculated Value",
+       "Effective Date"
+      ],
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=10"
+      }
+     },
+     {
+      "name": "12 Data Flow Map",
+      "rows": 17,
+      "columns": 11,
+      "headers": [
+       "Flow ID",
+       "Source User Group",
+       "Source Party",
+       "Access Route",
+       "Authentication Route",
+       "Application / Workflow",
+       "Record Object",
+       "Permitted Action"
+      ],
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 18
+    },
+    "formulas": [
+     {
+      "sheet": "11 Access Control Totals",
+      "sheet_index": 10,
+      "cell": "C2",
+      "formula": "=COUNTIF('05 External Access Map'!L:L,\"Active\")",
+      "status": "ok",
+      "result": "9",
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=10"
+      }
+     },
+     {
+      "sheet": "11 Access Control Totals",
+      "sheet_index": 10,
+      "cell": "C3",
+      "formula": "=COUNTIF('05 External Access Map'!E:E,\"web portal / SSO\")",
+      "status": "ok",
+      "result": "9",
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=10"
+      }
+     },
+     {
+      "sheet": "11 Access Control Totals",
+      "sheet_index": 10,
+      "cell": "C4",
+      "formula": "=COUNTA('04 Role Permission Matrix'!E1:I1)",
+      "status": "ok",
+      "result": "5",
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=10"
+      }
+     },
+     {
+      "sheet": "11 Access Control Totals",
+      "sheet_index": 10,
+      "cell": "C5",
+      "formula": "=COUNTIF('06 SSO Role Mapping'!L:L,\"Active\")",
+      "status": "ok",
+      "result": "13",
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=10"
+      }
+     },
+     {
+      "sheet": "11 Access Control Totals",
+      "sheet_index": 10,
+      "cell": "C6",
+      "formula": "=COUNTIFS('06 SSO Role Mapping'!D:D,\"<>Prairie Aerostructures Operating LLC\",'06 SSO Role Mapping'!E:E,\"web portal / SSO\")",
+      "status": "ok",
+      "result": "9",
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=10"
+      }
+     },
+     {
+      "sheet": "11 Access Control Totals",
+      "sheet_index": 10,
+      "cell": "C7",
+      "formula": "=COUNTIF('10 Group Access Register'!M:M,\"Active\")",
+      "status": "ok",
+      "result": "25",
+      "link": {
+       "doc_id": 704,
+       "preview": "http://localhost:8765/view/704",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=704&idx=10"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 684,
+   "file_name": "hris-cross-system-recipient-and-access-role-matrix-workday-kronos-skil.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/11.0 Privacy Cybersecurity and IT/11.2 Systems Access Retention and Data Flows/hris-cross-system-recipient-and-access-role-matrix-workday-kronos-skil.xlsx",
+   "preview": "http://localhost:8765/view/684"
+  },
+  {
+   "doc_id": 704,
+   "file_name": "quality-escape-portal-access-matrix-external-users-and-sso-roles-2024-.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/11.0 Privacy Cybersecurity and IT/11.2 Systems Access Retention and Data Flows/quality-escape-portal-access-matrix-external-users-and-sso-roles-2024-.xlsx",
+   "preview": "http://localhost:8765/view/704"
+  }
+ ],
+ "search_text": "access aerospace-vertical-integration 11.0 Privacy Cybersecurity and IT/11.2 Systems Access Retention and Data Flows 2 documents (2 xlsx) in “11.0 Privacy Cybersecurity and IT/11.2 Systems Access Retention and Data Flows” share the phrase “access”. Companies named in many of them: Trentwood Aerospace Corporation, Prairie Aerostructures Operating LLC. 2 workbooks with 18 formulas (18 agree with the number beside them, 0 differ). They differ in their subject matter: for example hris-cross-system-recipient-and-access-role-matrix-workday-k stands out for recipient, site, employee, hris. workbook control text value effective date applies location reference title Trentwood Aerospace Corporation Prairie Aerostructures Operating LLC"
+}

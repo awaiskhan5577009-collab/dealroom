@@ -1,0 +1,696 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/3-0-financial-results-and-forecasts-3-3-expenses-ebitda-adjustments-and-software/compensation",
+ "deal": "enterprise-software-diversification",
+ "folder": "3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization",
+ "cluster_phrase": "compensation",
+ "cluster_slug": "compensation",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization” share the phrase “compensation”. They run from 2023 to 2024. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 2,184 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2024-compensation-and-equity-expense-budget.xlsx stands out for gross, bonus, benefits, recurring.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "reference",
+   "title",
+   "equity",
+   "expense",
+   "budget"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Award Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Award Purpose",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 46768,
+   "largest": 95454
+  },
+  "per_document": [
+   {
+    "doc_id": 7895,
+    "file_name": "fy2024-compensation-and-equity-expense-budget.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "gross",
+     "bonus",
+     "benefits",
+     "recurring",
+     "engineering",
+     "remote",
+     "global",
+     "federal"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Halcyon Technologies Corp."
+     ],
+     "sheets": [
+      "Cover",
+      "Control_and_Sources",
+      "Budget_Assumptions",
+      "Department_Cost_Center_Map"
+     ]
+    }
+   },
+   {
+    "doc_id": 7908,
+    "file_name": "may-2023-equity-award-activity-and-unrecognized-compensation-cost-roll.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "role",
+     "revenue",
+     "shares",
+     "nvlt",
+     "batch",
+     "tieout",
+     "units",
+     "unrec"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover_Index",
+      "01_Plan_Award_Map",
+      "02_Grant_Detail",
+      "03_Award_RollForward"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 2184,
+  "formula_status": {
+   "unsupported": 2184
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 7895,
+    "file_name": "fy2024-compensation-and-equity-expense-budget.xlsx",
+    "sheet_count": 17,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=0"
+      }
+     },
+     {
+      "name": "Control_and_Sources",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Source ID",
+       "Source Title",
+       "Effective Date",
+       "Party / Owner",
+       "Input Area",
+       "Refresh Basis",
+       "Workbook Tab Using Source"
+      ],
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=1"
+      }
+     },
+     {
+      "name": "Budget_Assumptions",
+      "rows": 46,
+      "columns": 7,
+      "headers": [
+       "Assumption ID",
+       "Category",
+       "Metric",
+       "Value",
+       "Unit",
+       "Applies To",
+       "Source / Basis"
+      ],
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=2"
+      }
+     },
+     {
+      "name": "Department_Cost_Center_Map",
+      "rows": 36,
+      "columns": 8,
+      "headers": [
+       "Department Group",
+       "Department",
+       "Cost Center",
+       "Executive Owner",
+       "Primary Entity",
+       "Primary Location / Region",
+       "OpEx Category",
+       "Software Capitalization Flag"
+      ],
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=3"
+      }
+     },
+     {
+      "name": "Headcount_Plan",
+      "rows": 36,
+      "columns": 14,
+      "headers": [
+       "Department Group",
+       "Department",
+       "Entity",
+       "Location / Site",
+       "Region",
+       "Employee Type",
+       "Opening Headcount",
+       "Planned Hires"
+      ],
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=4"
+      }
+     },
+     {
+      "name": "Salary_Budget_By_Dept",
+      "rows": 36,
+      "columns": 24,
+      "headers": [
+       "Department Group",
+       "Department",
+       "Cost Center",
+       "Entity",
+       "Location / Region",
+       "Average Headcount",
+       "Average Annual Base Salary",
+       "Merit Increase %"
+      ],
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=5"
+      }
+     },
+     {
+      "name": "Benefits_Budget_By_Dept",
+      "rows": 36,
+      "columns": 26,
+      "headers": [
+       "Department Group",
+       "Department",
+       "Cost Center",
+       "Entity",
+       "Location / Region",
+       "FY2024 Gross Salary Budget",
+       "Health and Welfare Rate %",
+       "Retirement / Pension Rate %"
+      ],
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=6"
+      }
+     },
+     {
+      "name": "Bonus_Budget_By_Dept",
+      "rows": 36,
+      "columns": 24,
+      "headers": [
+       "Department Group",
+       "Department",
+       "Cost Center",
+       "Entity",
+       "Plan Type",
+       "Eligible Salary Base",
+       "Target Bonus %",
+       "Performance Factor"
+      ],
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=7"
+      }
+     },
+     {
+      "name": "SBC_Assumptions",
+      "rows": 11,
+      "columns": 11,
+      "headers": [
+       "Award Purpose",
+       "Award Type",
+       "Recurring / Non-recurring",
+       "FY2024 Budgeted Expense",
+       "Unit",
+       "New Grant Fair Value Input",
+       "Vesting Term Months",
+       "Forfeiture Rate %"
+      ],
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=8"
+      }
+     },
+     {
+      "name": "SBC_Award_Purpose_Budget",
+      "rows": 10,
+      "columns": 19,
+      "headers": [
+       "Award Purpose",
+       "Award Type",
+       "Recurring / Non-recurring",
+       "FY2024 Annual Expense",
+       "Unit",
+       "FY2024 M1 Expense",
+       "FY2024 M2 Expense",
+       "FY2024 M3 Expense"
+      ],
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=9"
+      }
+     },
+     {
+      "name": "SBC_By_Department",
+      "rows": 36,
+      "columns": 23,
+      "headers": [
+       "Department Group",
+       "Department",
+       "Cost Center",
+       "Entity",
+       "Award Purpose",
+       "Award Type",
+       "Allocation Driver",
+       "Allocation %"
+      ],
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=10"
+      }
+     },
+     {
+      "name": "Transaction_Retention_Equity",
+      "rows": 17,
+      "columns": 25,
+      "headers": [
+       "Retention Pool",
+       "Award Purpose",
+       "Population Group",
+       "Approximate Population",
+       "Department Group",
+       "Department",
+       "Award Type",
+       "Cash / Equity Flag"
+      ],
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 2184
+    },
+    "formulas": [
+     {
+      "sheet": "Salary_Budget_By_Dept",
+      "sheet_index": 5,
+      "cell": "M2",
+      "formula": "=Annual/12",
+      "status": "unsupported",
+      "result": "name Annual",
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=5"
+      }
+     },
+     {
+      "sheet": "Salary_Budget_By_Dept",
+      "sheet_index": 5,
+      "cell": "N2",
+      "formula": "=Annual/12",
+      "status": "unsupported",
+      "result": "name Annual",
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=5"
+      }
+     },
+     {
+      "sheet": "Salary_Budget_By_Dept",
+      "sheet_index": 5,
+      "cell": "O2",
+      "formula": "=Annual/12",
+      "status": "unsupported",
+      "result": "name Annual",
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=5"
+      }
+     },
+     {
+      "sheet": "Salary_Budget_By_Dept",
+      "sheet_index": 5,
+      "cell": "P2",
+      "formula": "=Annual/12",
+      "status": "unsupported",
+      "result": "name Annual",
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=5"
+      }
+     },
+     {
+      "sheet": "Salary_Budget_By_Dept",
+      "sheet_index": 5,
+      "cell": "Q2",
+      "formula": "=Annual/12",
+      "status": "unsupported",
+      "result": "name Annual",
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=5"
+      }
+     },
+     {
+      "sheet": "Salary_Budget_By_Dept",
+      "sheet_index": 5,
+      "cell": "R2",
+      "formula": "=Annual/12",
+      "status": "unsupported",
+      "result": "name Annual",
+      "link": {
+       "doc_id": 7895,
+       "preview": "http://localhost:8765/view/7895",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7895&idx=5"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 7908,
+    "file_name": "may-2023-equity-award-activity-and-unrecognized-compensation-cost-roll.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 26,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Linked Sheet or Source"
+      ],
+      "link": {
+       "doc_id": 7908,
+       "preview": "http://localhost:8765/view/7908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7908&idx=0"
+      }
+     },
+     {
+      "name": "01_Plan_Award_Map",
+      "rows": 27,
+      "columns": 8,
+      "headers": [
+       "Plan Reference",
+       "Award Type",
+       "Award Type Definition",
+       "Award Purpose",
+       "FY2024 Equity-Compensation Budget Category",
+       "Eligible Participant Group",
+       "Expense Category Mapping",
+       "Vesting or Settlement Terminology"
+      ],
+      "link": {
+       "doc_id": 7908,
+       "preview": "http://localhost:8765/view/7908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7908&idx=1"
+      }
+     },
+     {
+      "name": "02_Grant_Detail",
+      "rows": 25,
+      "columns": 23,
+      "headers": [
+       "Award Record ID",
+       "Participant Identifier",
+       "Employer Entity",
+       "Award Type",
+       "Award Purpose",
+       "FY2024 Equity-Compensation Budget Category",
+       "Expense Category",
+       "Grant Date"
+      ],
+      "link": {
+       "doc_id": 7908,
+       "preview": "http://localhost:8765/view/7908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7908&idx=2"
+      }
+     },
+     {
+      "name": "03_Award_RollForward",
+      "rows": 30,
+      "columns": 14,
+      "headers": [
+       "Award Purpose",
+       "Award Type",
+       "FY2024 Equity-Compensation Budget Category",
+       "Expense Category",
+       "Opening Unvested Awards at 2023-04-30 (shares/units)",
+       "New Awards (shares/units)",
+       "Vesting (shares/units)",
+       "Forfeitures (shares/units)"
+      ],
+      "link": {
+       "doc_id": 7908,
+       "preview": "http://localhost:8765/view/7908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7908&idx=3"
+      }
+     },
+     {
+      "name": "04_Unrec_Cost",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Award Purpose",
+       "Award Type",
+       "FY2024 Equity-Compensation Budget Category",
+       "Opening Unrecognized Compensation Cost at 2023-04-30",
+       "New Grant Cost Added in May 2023",
+       "May 2023 Expense Recognized",
+       "Forfeiture and Cancellation Reversal",
+       "Modification Incremental Cost"
+      ],
+      "link": {
+       "doc_id": 7908,
+       "preview": "http://localhost:8765/view/7908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7908&idx=4"
+      }
+     },
+     {
+      "name": "05_Expense_By_Purpose",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Award Purpose",
+       "Award Type",
+       "FY2024 Equity-Compensation Budget Category",
+       "Cost of Subscription/SaaS Revenue SBC",
+       "Cost of Perpetual and Support Revenue SBC",
+       "Cost of Services Revenue SBC",
+       "Research and Development SBC",
+       "Sales and Marketing SBC"
+      ],
+      "link": {
+       "doc_id": 7908,
+       "preview": "http://localhost:8765/view/7908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7908&idx=5"
+      }
+     },
+     {
+      "name": "06_GL_TieOut_May2023",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "GL Account Type",
+       "GL Account Description",
+       "Linked Expense Category",
+       "Source Period",
+       "May 2023 Posted Debit",
+       "May 2023 Posted Credit",
+       "Net Stock-Based Compensation Expense",
+       "Roll-Forward Amount"
+      ],
+      "link": {
+       "doc_id": 7908,
+       "preview": "http://localhost:8765/view/7908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7908&idx=6"
+      }
+     },
+     {
+      "name": "07_FY2024_Budget_TieOut",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "FY2024 Equity-Compensation Budget Category",
+       "Award Purpose",
+       "Award Type",
+       "May 2023 SBC Expense",
+       "Ending Unrecognized Compensation Cost at 2023-05-31",
+       "Remaining FY2024 Recognition from Award Ledger",
+       "FY2024 Budget Amount",
+       "Budget Consumption Through May 2023"
+      ],
+      "link": {
+       "doc_id": 7908,
+       "preview": "http://localhost:8765/view/7908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7908&idx=7"
+      }
+     },
+     {
+      "name": "08_Future_Recognition",
+      "rows": 81,
+      "columns": 9,
+      "headers": [
+       "Award Purpose",
+       "Award Type",
+       "Recognition Fiscal Period",
+       "Beginning Unrecognized Compensation Cost",
+       "Scheduled Stock-Based Compensation Expense",
+       "Forfeiture and Cancellation Adjustment",
+       "Modification Incremental Cost Adjustment",
+       "Ending Unrecognized Compensation Cost"
+      ],
+      "link": {
+       "doc_id": 7908,
+       "preview": "http://localhost:8765/view/7908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7908&idx=8"
+      }
+     },
+     {
+      "name": "09_Reconciliation",
+      "rows": 14,
+      "columns": 6,
+      "headers": [
+       "Reconciliation Item",
+       "Formula or Source",
+       "Expected Amount",
+       "Calculated Amount",
+       "Difference",
+       "Linked Sheets"
+      ],
+      "link": {
+       "doc_id": 7908,
+       "preview": "http://localhost:8765/view/7908",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7908&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7895,
+   "file_name": "fy2024-compensation-and-equity-expense-budget.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization/fy2024-compensation-and-equity-expense-budget.xlsx",
+   "preview": "http://localhost:8765/view/7895"
+  },
+  {
+   "doc_id": 7908,
+   "file_name": "may-2023-equity-award-activity-and-unrecognized-compensation-cost-roll.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization/may-2023-equity-award-activity-and-unrecognized-compensation-cost-roll.xlsx",
+   "preview": "http://localhost:8765/view/7908"
+  }
+ ],
+ "search_text": "compensation enterprise-software-diversification 3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization 2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization” share the phrase “compensation”. They run from 2023 to 2024. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 2,184 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2024-compensation-and-equity-expense-budget.xlsx stands out for gross, bonus, benefits, recurring. cover field text value workbook reference title equity expense budget Novavault Systems, Inc."
+}

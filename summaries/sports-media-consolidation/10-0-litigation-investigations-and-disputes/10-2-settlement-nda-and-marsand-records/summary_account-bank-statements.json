@@ -1,0 +1,558 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/10-0-litigation-investigations-and-disputes-10-2-settlement-nda-and-marsand-reco/account-bank-statements",
+ "deal": "sports-media-consolidation",
+ "folder": "10.0 Litigation Investigations and Disputes/10.2 Settlement NDA and MarSand Records",
+ "cluster_phrase": "account bank statements",
+ "cluster_slug": "account-bank-statements",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “10.0 Litigation Investigations and Disputes/10.2 Settlement NDA and MarSand Records” share the phrase “account bank statements”. They run from 2015 to 2022. Companies named in many of them: Ironclad Wrestling Enterprises, Inc. Sheets they share: Reimbursement Receipts, Bank Statement Extracts, Account Profile. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example iwe-executive-legal-account-bank-statements-2015-reimburseme stands out for executive, activity, transfer, interest.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "document",
+   "index",
+   "field",
+   "text",
+   "value",
+   "date",
+   "amount",
+   "reference",
+   "title",
+   "legal"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Reimbursement Receipts",
+    "workbooks": 2
+   },
+   {
+    "name": "Bank Statement Extracts",
+    "workbooks": 2
+   },
+   {
+    "name": "Account Profile",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Transaction Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Transaction Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Statement Period",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Receipt Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Matter Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Masked Account Number",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Disbursement Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Description",
+    "workbooks": 2
+   },
+   {
+    "name": "Depository Bank",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2015",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 8808,
+   "largest": 38301
+  },
+  "per_document": [
+   {
+    "doc_id": 34534,
+    "file_name": "iwe-executive-legal-account-bank-statements-2015-reimbursement-support.xlsx",
+    "date": "2015",
+    "distinct_terms": [
+     "executive",
+     "activity",
+     "transfer",
+     "interest",
+     "wire",
+     "vendor",
+     "august",
+     "april"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Fairfield Tax Advisory LLC",
+      "SecureVault Hosting LLC"
+     ],
+     "sheets": [
+      "Document Index",
+      "Transaction Register",
+      "Reimbursement Rollforward",
+      "Matter Coding Support"
+     ]
+    }
+   },
+   {
+    "doc_id": 34536,
+    "file_name": "iwe-stamford-operating-account-bank-statements-2022-reimbursement-supp.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "office",
+     "settlements",
+     "stamford",
+     "jaylene",
+     "grady",
+     "extract",
+     "selected",
+     "recipient"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Index",
+      "Payment Disbursement",
+      "Matter Coding and GL",
+      "Cash Tie-Out"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 34534,
+    "file_name": "iwe-executive-legal-account-bank-statements-2015-reimbursement-support.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Document Index",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 34534,
+       "preview": "http://localhost:8765/view/34534",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34534&idx=0"
+      }
+     },
+     {
+      "name": "Account Profile",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "Account Name",
+       "Account Holder",
+       "Depository Bank",
+       "Masked Account Number",
+       "Last Four Digits",
+       "Currency",
+       "Primary Coding Use",
+       "Coverage Start Date"
+      ],
+      "link": {
+       "doc_id": 34534,
+       "preview": "http://localhost:8765/view/34534",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34534&idx=1"
+      }
+     },
+     {
+      "name": "Transaction Register",
+      "rows": 57,
+      "columns": 19,
+      "headers": [
+       "Transaction Date",
+       "Posted Date",
+       "Statement Period",
+       "Account Name",
+       "Account Holder",
+       "Depository Bank",
+       "Masked Account Number",
+       "Transaction Type"
+      ],
+      "link": {
+       "doc_id": 34534,
+       "preview": "http://localhost:8765/view/34534",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34534&idx=2"
+      }
+     },
+     {
+      "name": "Bank Statement Extracts",
+      "rows": 26,
+      "columns": 13,
+      "headers": [
+       "Statement Period",
+       "Statement Start Date",
+       "Statement End Date",
+       "Depository Bank",
+       "Account Holder",
+       "Masked Account Number",
+       "Transaction Date",
+       "Posted Date"
+      ],
+      "link": {
+       "doc_id": 34534,
+       "preview": "http://localhost:8765/view/34534",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34534&idx=3"
+      }
+     },
+     {
+      "name": "Reimbursement Receipts",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "Receipt Date",
+       "Posted Date",
+       "Received From",
+       "Received By Account Holder",
+       "Depository Bank",
+       "Masked Account Number",
+       "Receipt Amount (amount)",
+       "Payment Method"
+      ],
+      "link": {
+       "doc_id": 34534,
+       "preview": "http://localhost:8765/view/34534",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34534&idx=4"
+      }
+     },
+     {
+      "name": "Reimbursement Rollforward",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Line Type",
+       "Date",
+       "Description",
+       "Debit / Disbursement (amount)",
+       "Credit / Reimbursement (amount)",
+       "Cumulative Reimbursements (amount)",
+       "Net Unreimbursed Balance (amount)",
+       "Counterparty"
+      ],
+      "link": {
+       "doc_id": 34534,
+       "preview": "http://localhost:8765/view/34534",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34534&idx=5"
+      }
+     },
+     {
+      "name": "Matter Coding Support",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Matter Name",
+       "Agreement Reference",
+       "Agreement Date",
+       "Disbursement Date",
+       "Disbursement Amount (amount)",
+       "Payor Account",
+       "Account Holder",
+       "Depository Bank"
+      ],
+      "link": {
+       "doc_id": 34534,
+       "preview": "http://localhost:8765/view/34534",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34534&idx=6"
+      }
+     },
+     {
+      "name": "Source Crosswalk",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Source ID",
+       "Source Type",
+       "Source Date",
+       "Party / Account",
+       "Key Amount (amount)",
+       "Workbook Sheet",
+       "Workbook Row Reference",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 34534,
+       "preview": "http://localhost:8765/view/34534",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34534&idx=7"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 8,
+      "columns": 5,
+      "headers": [
+       "Control Item",
+       "Formula Basis",
+       "Amount (amount)",
+       "Expected Amount (amount)",
+       "Difference (amount)"
+      ],
+      "link": {
+       "doc_id": 34534,
+       "preview": "http://localhost:8765/view/34534",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34534&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 34536,
+    "file_name": "iwe-stamford-operating-account-bank-statements-2022-reimbursement-supp.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Workbook Index",
+      "rows": 16,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 34536,
+       "preview": "http://localhost:8765/view/34536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34536&idx=0"
+      }
+     },
+     {
+      "name": "Account Profile",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Account Holder",
+       "Depository Bank",
+       "Account Name",
+       "Masked Account Number",
+       "Visible Last Four Digits",
+       "Currency",
+       "Office / Account Location",
+       "Statement Coverage Start"
+      ],
+      "link": {
+       "doc_id": 34536,
+       "preview": "http://localhost:8765/view/34536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34536&idx=1"
+      }
+     },
+     {
+      "name": "Bank Statement Extracts",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "Statement Period",
+       "Line No.",
+       "Transaction Date",
+       "Posting Date",
+       "Transaction Type",
+       "Debit",
+       "Credit",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 34536,
+       "preview": "http://localhost:8765/view/34536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34536&idx=2"
+      }
+     },
+     {
+      "name": "Payment Disbursement",
+      "rows": 2,
+      "columns": 14,
+      "headers": [
+       "Matter",
+       "Settlement Agreement",
+       "Agreement Execution Date",
+       "Agreement Section",
+       "Payment Clause",
+       "Disbursement Date",
+       "Payment Recipient Reference",
+       "Payor Account Holder"
+      ],
+      "link": {
+       "doc_id": 34536,
+       "preview": "http://localhost:8765/view/34536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34536&idx=3"
+      }
+     },
+     {
+      "name": "Reimbursement Receipts",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Receipt Date",
+       "Reimbursing Party",
+       "Receiving Account Holder",
+       "Depository Bank",
+       "Masked Account Number",
+       "Matter",
+       "Receipt Description",
+       "Receipt Amount"
+      ],
+      "link": {
+       "doc_id": 34536,
+       "preview": "http://localhost:8765/view/34536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34536&idx=4"
+      }
+     },
+     {
+      "name": "Matter Coding and GL",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Matter Year",
+       "Matter Name",
+       "Transaction Date",
+       "Transaction Direction",
+       "Amount",
+       "Payment Recipient / Reimbursing Party",
+       "Account Holder",
+       "Depository Bank"
+      ],
+      "link": {
+       "doc_id": 34536,
+       "preview": "http://localhost:8765/view/34536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34536&idx=5"
+      }
+     },
+     {
+      "name": "Cash Tie-Out",
+      "rows": 8,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Source",
+       "Amount",
+       "Formula Description"
+      ],
+      "link": {
+       "doc_id": 34536,
+       "preview": "http://localhost:8765/view/34536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34536&idx=6"
+      }
+     },
+     {
+      "name": "Source References",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Source Type",
+       "Document / Statement",
+       "Date",
+       "Section / Period",
+       "Relevant Entry",
+       "Amount",
+       "Related Sheet"
+      ],
+      "link": {
+       "doc_id": 34536,
+       "preview": "http://localhost:8765/view/34536",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34536&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 34534,
+   "file_name": "iwe-executive-legal-account-bank-statements-2015-reimbursement-support.xlsx",
+   "type": "xlsx",
+   "date": "2015",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/10.0 Litigation Investigations and Disputes/10.2 Settlement NDA and MarSand Records/iwe-executive-legal-account-bank-statements-2015-reimbursement-support.xlsx",
+   "preview": "http://localhost:8765/view/34534"
+  },
+  {
+   "doc_id": 34536,
+   "file_name": "iwe-stamford-operating-account-bank-statements-2022-reimbursement-supp.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/10.0 Litigation Investigations and Disputes/10.2 Settlement NDA and MarSand Records/iwe-stamford-operating-account-bank-statements-2022-reimbursement-supp.xlsx",
+   "preview": "http://localhost:8765/view/34536"
+  }
+ ],
+ "search_text": "account bank statements sports-media-consolidation 10.0 Litigation Investigations and Disputes/10.2 Settlement NDA and MarSand Records 2 documents (2 xlsx) in “10.0 Litigation Investigations and Disputes/10.2 Settlement NDA and MarSand Records” share the phrase “account bank statements”. They run from 2015 to 2022. Companies named in many of them: Ironclad Wrestling Enterprises, Inc. Sheets they share: Reimbursement Receipts, Bank Statement Extracts, Account Profile. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example iwe-executive-legal-account-bank-statements-2015-reimburseme stands out for executive, activity, transfer, interest. document index field text value date amount reference title legal Ironclad Wrestling Enterprises, Inc."
+}

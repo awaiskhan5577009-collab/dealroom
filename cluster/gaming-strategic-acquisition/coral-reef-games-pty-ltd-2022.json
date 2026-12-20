@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "gaming-strategic-acquisition",
+ "company": "Coral Reef Games Pty Ltd",
+ "company_names_in_group": ["Coral Reef Games Pty Ltd"],
+ "year": 2022,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 3, "rows": 74, "formulas": 29, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 0, "most_common_sheet_names": [["00_Cover_Index", 1], ["01_Scope_Source_Map", 1], ["02_RTP_Comparison", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":12510,"file_name":"fy2022-section-174-return-to-provision-summary.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/5.0 Tax/5.4 Credits NOLs and Research Expenditures/fy2022-section-174-return-to-provision-summary.xlsx","sheet_count":3,"formulas":29,"formulas_that_differ":0,"sheets":[{"index":0,"name":"00_Cover_Index","rows":40,"columns":6,"column_headers":["Section","Field","Value","Data Type","Source / Cross-Reference","Formula / Link"],"formulas":7,"formulas_that_differ":0},{"index":1,"name":"01_Scope_Source_Map","rows":17,"columns":12,"column_headers":["Scope Line ID","Legal Entity","Short Name","Jurisdiction","Parent","FY2022 Section 174 RTP Scope","Federal Return Scope Status","Provision Scope Status","Provision Source","Return Source","Review Status","Formula / Link"],"formulas":6,"formulas_that_differ":0},{"index":2,"name":"02_RTP_Comparison","rows":17,"columns":12,"column_headers":["Comparison Line ID","Tax Treatment Item","Treatment Category","Provision Amount USD","Return Amount USD","Return-to-Provision Difference USD","Provision Workpaper Reference","Return Workpaper Reference","Reviewer Comments","Final-Return Package Index","Carryforward Notes","Formula / Link"],"formulas":16,"formulas_that_differ":0}],"sheet_links":[]}
+ ]
+}

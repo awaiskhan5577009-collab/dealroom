@@ -1,0 +1,543 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/6-0-intellectual-property-and-product-technology-6-4-product-roadmaps-source-map/access-matrix",
+ "deal": "enterprise-software-diversification",
+ "folder": "6.0 Intellectual Property and Product Technology/6.4 Product Roadmaps Source Mapping and Repository Evidence",
+ "cluster_phrase": "access matrix",
+ "cluster_slug": "access-matrix",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “6.0 Intellectual Property and Product Technology/6.4 Product Roadmaps Source Mapping and Repository Evidence” share the phrase “access matrix”. Companies named in many of them: Novavault IP Licensing Ltd. 2 workbooks with 15 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example cork-and-amsterdam-source-access-matrix-ip-holding-and-emea- stands out for ireland, cork, number, tessera.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "effective",
+   "workbook",
+   "title",
+   "source",
+   "engineering",
+   "june"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault IP Licensing Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 32868,
+   "largest": 34273
+  },
+  "per_document": [
+   {
+    "doc_id": 9135,
+    "file_name": "cork-and-amsterdam-source-access-matrix-ip-holding-and-emea-engineerin.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "ireland",
+     "cork",
+     "number",
+     "tessera",
+     "build",
+     "amsterdam",
+     "tooling",
+     "emea"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault Ireland Ltd.",
+      "Novavault International Holdings B.V.",
+      "Onyxguard Security, LLC"
+     ],
+     "sheets": [
+      "Cover_Metadata",
+      "Source_Inputs",
+      "Employee_Population",
+      "User_Access_Matrix"
+     ]
+    }
+   },
+   {
+    "doc_id": 9161,
+    "file_name": "novavault-federal-controlled-repository-access-matrix-fedramp-and-il5-.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "federal",
+     "acknowledgment",
+     "parent",
+     "disa",
+     "govcloud",
+     "fedramp",
+     "package",
+     "administrator"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault Federal Systems, Inc.",
+      "Novavault Systems, Inc.",
+      "AtlasCloud Web Services, Inc."
+     ],
+     "sheets": [
+      "Workbook Control",
+      "User Directory by ID"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 15,
+  "formula_status": {
+   "text": 3,
+   "unsupported": 12
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 9143,
+    "refs": 4,
+    "link": {
+     "doc_id": 9143,
+     "preview": "http://localhost:8765/view/9143"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 9135,
+    "file_name": "cork-and-amsterdam-source-access-matrix-ip-holding-and-emea-engineerin.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover_Metadata",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Effective Date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=0"
+      }
+     },
+     {
+      "name": "Source_Inputs",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "Source Record ID",
+       "Source Title / Dataset",
+       "Source Effective Date",
+       "Source Field(s)",
+       "Mapped Workbook Field(s)",
+       "Mapped Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=1"
+      }
+     },
+     {
+      "name": "Employee_Population",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Matrix Effective Date",
+       "Employee ID",
+       "Employee Affiliate",
+       "Legal Employer Jurisdiction",
+       "Work Location",
+       "City / Metro",
+       "Department",
+       "Job Family"
+      ],
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=2"
+      }
+     },
+     {
+      "name": "User_Access_Matrix",
+      "rows": 2,
+      "columns": 17,
+      "headers": [
+       "Matrix Effective Date",
+       "Employee ID",
+       "Employee Affiliate",
+       "Work Location",
+       "Department",
+       "Repository Group",
+       "Access Level",
+       "Release-Owner Role"
+      ],
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=3"
+      }
+     },
+     {
+      "name": "Repository_Group_List",
+      "rows": 9,
+      "columns": 11,
+      "headers": [
+       "Repository Group",
+       "Repository Path / Prefix",
+       "Product Area",
+       "Repository Owner",
+       "Engineering / Operations Contributor",
+       "Primary Work Location Scope",
+       "Access Levels Available",
+       "Release-Owner Roles Available"
+      ],
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=4"
+      }
+     },
+     {
+      "name": "Access_Level_Taxonomy",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Access Level",
+       "Permission Scope",
+       "Write Capability",
+       "Release Capability",
+       "Eligible Release-Owner Roles",
+       "Review Cadence Months",
+       "Applies to Repository Groups"
+      ],
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=5"
+      }
+     },
+     {
+      "name": "Release_Owner_Role_Map",
+      "rows": 29,
+      "columns": 10,
+      "headers": [
+       "Matrix Effective Date",
+       "Repository Group",
+       "Release-Owner Role",
+       "Owning Employee Affiliate",
+       "Owning Department",
+       "Work Location",
+       "Minimum Access Level",
+       "Product Area"
+      ],
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=6"
+      }
+     },
+     {
+      "name": "Repository_Access_Summary",
+      "rows": 9,
+      "columns": 15,
+      "headers": [
+       "Repository Group",
+       "Product Area",
+       "Repository Owner",
+       "Unique Employee IDs (formula number)",
+       "Total Assignments (formula number)",
+       "Read Assignments (formula number)",
+       "Write Assignments (formula number)",
+       "Maintainer Assignments (formula number)"
+      ],
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=7"
+      }
+     },
+     {
+      "name": "Department_Location_Summary",
+      "rows": 15,
+      "columns": 13,
+      "headers": [
+       "Matrix Effective Date",
+       "Employee Affiliate",
+       "Work Location",
+       "City / Metro",
+       "Department",
+       "Unique Employee IDs (formula number)",
+       "Access Assignment Count (formula number)",
+       "Read Assignments (formula number)"
+      ],
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=8"
+      }
+     },
+     {
+      "name": "Agreement_Form_Map",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Employee Affiliate",
+       "Work Location",
+       "HRIS Agreement Version",
+       "Entity-Specific Employment Document",
+       "Proprietary Information / Invention Assignment Document",
+       "IP Undertaking Version",
+       "Prior Invention Schedule Field",
+       "Applies to Employee IDs Count (formula number)"
+      ],
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=9"
+      }
+     },
+     {
+      "name": "Census_Location_Reconcile",
+      "rows": 3,
+      "columns": 10,
+      "headers": [
+       "Census As Of Date",
+       "Matrix Effective Date",
+       "Census Site / Population",
+       "Census Legal Employer(s)",
+       "Work Location",
+       "City / Metro",
+       "Census Active Headcount",
+       "Matrix Unique Employee IDs (formula number)"
+      ],
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=10"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Control Name",
+       "Formula / Source",
+       "Calculated Value",
+       "Reference Value",
+       "Difference / Status (formula number/text)"
+      ],
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 3,
+     "unsupported": 12
+    },
+    "formulas": [
+     {
+      "sheet": "Employee_Population",
+      "sheet_index": 2,
+      "cell": "A2",
+      "formula": "=LET(n,SEQUENCE(286),typ,IF(n<=30,\"IP\",IF(n<=232,\"IE\",\"BV\")),m,IF(typ=\"IP\",n,IF(typ=\"IE\",n-30,n-232)),id,IF(typ=\"IP\",\"NVLT-IP-\"&TEXT(m,\"0000\"),IF(typ=\"IE\",\"NVLT-IE-\"&TEXT(m,\"0000\"),\"NVLT-BV-\"&TEXT(m,\"",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=2"
+      }
+     },
+     {
+      "sheet": "User_Access_Matrix",
+      "sheet_index": 3,
+      "cell": "A2",
+      "formula": "=LET(n,SEQUENCE(612),tot,{128;150;120;76;54;36;24;24},cum,SCAN(0,tot,LAMBDA(a,b,a+b)),r,XMATCH(n,cum,1),j,n-IF(r=1,0,INDEX(cum,r-1)),repo,CHOOSE(r,\"/tessera/control\",\"/vNexus/release-engineering\",\"/em",
+      "status": "unsupported",
+      "result": "cannot read '{128;150;120'",
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=3"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 11,
+      "cell": "B3",
+      "formula": "=COUNTA(UNIQUE(Employee_Population[Employee ID]))",
+      "status": "unsupported",
+      "result": "function UNIQUE",
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=11"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 11,
+      "cell": "B4",
+      "formula": "=COUNTA(User_Access_Matrix[Repository Group])",
+      "status": "unsupported",
+      "result": "table User_Access_Matrix[Repository Group]",
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=11"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 11,
+      "cell": "B5",
+      "formula": "=COUNTA(UNIQUE(User_Access_Matrix[Employee ID]))",
+      "status": "unsupported",
+      "result": "function UNIQUE",
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=11"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 11,
+      "cell": "B6",
+      "formula": "=COUNTIFS(Employee_Population[City / Metro],\"Cork\",Employee_Population[Source Access User],TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 9135,
+       "preview": "http://localhost:8765/view/9135",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9135&idx=11"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 9161,
+    "file_name": "novavault-federal-controlled-repository-access-matrix-fedramp-and-il5-.xlsx",
+    "sheet_count": 2,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 21,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Record Category"
+      ],
+      "link": {
+       "doc_id": 9161,
+       "preview": "http://localhost:8765/view/9161",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9161&idx=0"
+      }
+     },
+     {
+      "name": "User Directory by ID",
+      "rows": 97,
+      "columns": 12,
+      "headers": [
+       "User ID",
+       "Employer",
+       "Employer Role",
+       "Worker Type",
+       "Start Date",
+       "Agreement Form Status",
+       "Location Class",
+       "U.S. Person Flag"
+      ],
+      "link": {
+       "doc_id": 9161,
+       "preview": "http://localhost:8765/view/9161",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9161&idx=1"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 9135,
+   "file_name": "cork-and-amsterdam-source-access-matrix-ip-holding-and-emea-engineerin.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/6.0 Intellectual Property and Product Technology/6.4 Product Roadmaps Source Mapping and Repository Evidence/cork-and-amsterdam-source-access-matrix-ip-holding-and-emea-engineerin.xlsx",
+   "preview": "http://localhost:8765/view/9135"
+  },
+  {
+   "doc_id": 9161,
+   "file_name": "novavault-federal-controlled-repository-access-matrix-fedramp-and-il5-.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/6.0 Intellectual Property and Product Technology/6.4 Product Roadmaps Source Mapping and Repository Evidence/novavault-federal-controlled-repository-access-matrix-fedramp-and-il5-.xlsx",
+   "preview": "http://localhost:8765/view/9161"
+  }
+ ],
+ "search_text": "access matrix enterprise-software-diversification 6.0 Intellectual Property and Product Technology/6.4 Product Roadmaps Source Mapping and Repository Evidence 2 documents (2 xlsx) in “6.0 Intellectual Property and Product Technology/6.4 Product Roadmaps Source Mapping and Repository Evidence” share the phrase “access matrix”. Companies named in many of them: Novavault IP Licensing Ltd. 2 workbooks with 15 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example cork-and-amsterdam-source-access-matrix-ip-holding-and-emea- stands out for ireland, cork, number, tessera. field text value date effective workbook title source engineering june Novavault IP Licensing Ltd."
+}

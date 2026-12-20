@@ -1,0 +1,366 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/4-0-tax-4-2-indirect-tax-sales-tax-and-vat/saas-and-hosted-subscription-receipts-extract-2020-may-2023",
+ "deal": "enterprise-software-diversification",
+ "folder": "4.0 Tax/4.2 Indirect Tax Sales Tax and VAT",
+ "cluster_phrase": "saas and hosted subscription receipts extract 2020 may 2023",
+ "cluster_slug": "saas-and-hosted-subscription-receipts-extract-2020-may-2023",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Tax/4.2 Indirect Tax Sales Tax and VAT” share the phrase “saas and hosted subscription receipts extract 2020 may 2023”. Companies named in many of them: Novavault Systems, Inc. Sheets they share: Tax Collection Summary, Extract Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example new-york-saas-and-hosted-subscription-receipts-extract-2020- stands out for york, receipt, full.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "title",
+   "document",
+   "kind",
+   "indirect",
+   "revenue"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Tax Collection Summary",
+    "workbooks": 2
+   },
+   {
+    "name": "Extract Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Seller / Taxpayer",
+    "workbooks": 2
+   },
+   {
+    "name": "Period Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Period Start Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Period End Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Included in Extract",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Destination / Customer State",
+    "workbooks": 2
+   },
+   {
+    "name": "Covered Periods",
+    "workbooks": 2
+   },
+   {
+    "name": "Calendar Year",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2020",
+   "2020"
+  ],
+  "size_chars": {
+   "smallest": 3041,
+   "largest": 3923
+  },
+  "per_document": [
+   {
+    "doc_id": 8057,
+    "file_name": "new-york-saas-and-hosted-subscription-receipts-extract-2020-may-2023.xlsx",
+    "date": "2020",
+    "distinct_terms": [
+     "york",
+     "receipt",
+     "full"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Period Coverage",
+      "NY Receipts Extract",
+      "Field Definitions"
+     ]
+    }
+   },
+   {
+    "doc_id": 8076,
+    "file_name": "texas-saas-and-hosted-subscription-receipts-extract-2020-may-2023.xlsx",
+    "date": "2020",
+    "distinct_terms": [
+     "texas"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "TX Receipts Detail",
+      "Period Definitions"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 8057,
+    "file_name": "new-york-saas-and-hosted-subscription-receipts-extract-2020-may-2023.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Extract Cover",
+      "rows": 9,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 8057,
+       "preview": "http://localhost:8765/view/8057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8057&idx=0"
+      }
+     },
+     {
+      "name": "Period Coverage",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Period Label",
+       "Period Start Date",
+       "Period End Date",
+       "Calendar Year",
+       "Period Type",
+       "Included in Extract"
+      ],
+      "link": {
+       "doc_id": 8057,
+       "preview": "http://localhost:8765/view/8057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8057&idx=1"
+      }
+     },
+     {
+      "name": "NY Receipts Extract",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Line ID",
+       "Seller / Taxpayer",
+       "Destination / Customer State",
+       "Reporting Period",
+       "Period Start Date",
+       "Period End Date",
+       "Calendar Year",
+       "Receipt Category"
+      ],
+      "link": {
+       "doc_id": 8057,
+       "preview": "http://localhost:8765/view/8057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8057&idx=2"
+      }
+     },
+     {
+      "name": "Tax Collection Summary",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "Seller / Taxpayer",
+       "Destination / Customer State",
+       "Extract Start Date",
+       "Extract End Date",
+       "Covered Periods",
+       "Listed Receipts USD",
+       "New York sales tax collected on the listed receipts",
+       "Collection Rate"
+      ],
+      "link": {
+       "doc_id": 8057,
+       "preview": "http://localhost:8765/view/8057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8057&idx=3"
+      }
+     },
+     {
+      "name": "Field Definitions",
+      "rows": 8,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Definition",
+       "Data Type",
+       "Example Value"
+      ],
+      "link": {
+       "doc_id": 8057,
+       "preview": "http://localhost:8765/view/8057",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8057&idx=4"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 8076,
+    "file_name": "texas-saas-and-hosted-subscription-receipts-extract-2020-may-2023.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "Extract Cover",
+      "rows": 14,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 8076,
+       "preview": "http://localhost:8765/view/8076",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8076&idx=0"
+      }
+     },
+     {
+      "name": "TX Receipts Detail",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Seller / Taxpayer",
+       "Destination / Customer State",
+       "Reporting Period Label",
+       "Period Start Date",
+       "Period End Date",
+       "Calendar Year",
+       "Product / Revenue Category",
+       "Receipts Amount USD"
+      ],
+      "link": {
+       "doc_id": 8076,
+       "preview": "http://localhost:8765/view/8076",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8076&idx=1"
+      }
+     },
+     {
+      "name": "Tax Collection Summary",
+      "rows": 2,
+      "columns": 7,
+      "headers": [
+       "Seller / Taxpayer",
+       "Destination / Customer State",
+       "Covered Periods",
+       "Product / Revenue Category",
+       "Listed Receipts Total USD",
+       "Texas Sales Tax Collected on Listed Receipts USD",
+       "Collection Rate on Listed Receipts"
+      ],
+      "link": {
+       "doc_id": 8076,
+       "preview": "http://localhost:8765/view/8076",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8076&idx=2"
+      }
+     },
+     {
+      "name": "Period Definitions",
+      "rows": 5,
+      "columns": 5,
+      "headers": [
+       "Reporting Period Label",
+       "Period Start Date",
+       "Period End Date",
+       "Period Type",
+       "Included in Extract"
+      ],
+      "link": {
+       "doc_id": 8076,
+       "preview": "http://localhost:8765/view/8076",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8076&idx=3"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 8057,
+   "file_name": "new-york-saas-and-hosted-subscription-receipts-extract-2020-may-2023.xlsx",
+   "type": "xlsx",
+   "date": "2020",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/4.0 Tax/4.2 Indirect Tax Sales Tax and VAT/new-york-saas-and-hosted-subscription-receipts-extract-2020-may-2023.xlsx",
+   "preview": "http://localhost:8765/view/8057"
+  },
+  {
+   "doc_id": 8076,
+   "file_name": "texas-saas-and-hosted-subscription-receipts-extract-2020-may-2023.xlsx",
+   "type": "xlsx",
+   "date": "2020",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/4.0 Tax/4.2 Indirect Tax Sales Tax and VAT/texas-saas-and-hosted-subscription-receipts-extract-2020-may-2023.xlsx",
+   "preview": "http://localhost:8765/view/8076"
+  }
+ ],
+ "search_text": "saas and hosted subscription receipts extract 2020 may 2023 enterprise-software-diversification 4.0 Tax/4.2 Indirect Tax Sales Tax and VAT 2 documents (2 xlsx) in “4.0 Tax/4.2 Indirect Tax Sales Tax and VAT” share the phrase “saas and hosted subscription receipts extract 2020 may 2023”. Companies named in many of them: Novavault Systems, Inc. Sheets they share: Tax Collection Summary, Extract Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example new-york-saas-and-hosted-subscription-receipts-extract-2020- stands out for york, receipt, full. cover field text value date title document kind indirect revenue Novavault Systems, Inc."
+}

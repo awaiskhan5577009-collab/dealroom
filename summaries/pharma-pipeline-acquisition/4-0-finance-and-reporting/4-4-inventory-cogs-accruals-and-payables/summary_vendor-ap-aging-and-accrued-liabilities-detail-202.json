@@ -1,0 +1,718 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-4-inventory-cogs-accruals-and-payables/vendor-ap-aging-and-accrued-liabilities-detail-202",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables",
+ "cluster_phrase": "vendor ap aging and accrued liabilities detail 202",
+ "cluster_slug": "vendor-ap-aging-and-accrued-liabilities-detail-202",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables” share the phrase “vendor ap aging and accrued liabilities detail 202”. Companies named in many of them: Helvetica Bioworks AG. Sheets they share: AP Aging Detail, Accrued Liabilities Detail. 2 workbooks with 6 formulas (3 agree with the number beside them, 2 differ). They differ in their subject matter: for example kestrel-switzerland-vendor-ap-aging-and-accrued-liabilities- stands out for gmbh, international, kesb, unbilled.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "workbook",
+   "title",
+   "kestrel",
+   "biotherapeutics"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Helvetica Bioworks AG",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "AP Aging Detail",
+    "workbooks": 2
+   },
+   {
+    "name": "Accrued Liabilities Detail",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Vendor Number",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Purchase Order",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Number",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Control Account",
+    "workbooks": 2
+   },
+   {
+    "name": "As Of Date",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 33506,
+   "largest": 60189
+  },
+  "per_document": [
+   {
+    "doc_id": 25152,
+    "file_name": "kestrel-switzerland-vendor-ap-aging-and-accrued-liabilities-detail-202.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "gmbh",
+     "international",
+     "kesb",
+     "unbilled",
+     "cerviax",
+     "posted",
+     "verdana",
+     "rent"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics International GmbH",
+      "Alpvista Immobilien AG",
+      "Verdana Diagnostics GmbH"
+     ],
+     "sheets": [
+      "Cover & Parameters",
+      "Vendor Master",
+      "FX Rates",
+      "AP Aging Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 25154,
+    "file_name": "kestrel-us-material-vendor-ap-aging-and-accrued-liabilities-detail-202.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "accounts",
+     "operations",
+     "unaccrued",
+     "multiple",
+     "invoiced",
+     "oncology",
+     "health",
+     "business"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics, Inc.",
+      "Longview Biologics Ltd.",
+      "Lyric Biosciences, Inc."
+     ],
+     "sheets": [
+      "Cover",
+      "Control Summary",
+      "CMO Vendors",
+      "Diagnostics Vendors"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 6,
+  "formula_status": {
+   "differs": 2,
+   "ok": 3,
+   "text": 1
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 25714,
+    "refs": 1,
+    "link": {
+     "doc_id": 25714,
+     "preview": "http://localhost:8765/view/25714"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 25152,
+    "file_name": "kestrel-switzerland-vendor-ap-aging-and-accrued-liabilities-detail-202.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover & Parameters",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Role"
+      ],
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=0"
+      }
+     },
+     {
+      "name": "Vendor Master",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Vendor Number",
+       "Vendor Legal Name",
+       "Vendor Role",
+       "Jurisdiction / Location",
+       "Default Invoice Currency",
+       "Primary Agreement / Facility",
+       "Contract Number",
+       "Agreement Date or Lease Expiration"
+      ],
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=1"
+      }
+     },
+     {
+      "name": "FX Rates",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "Currency",
+       "Currency Description",
+       "Rate to CHF",
+       "Rate Type",
+       "As Of Date",
+       "Used In"
+      ],
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=2"
+      }
+     },
+     {
+      "name": "AP Aging Detail",
+      "rows": 33,
+      "columns": 22,
+      "headers": [
+       "Invoice Number",
+       "Purchase Order",
+       "Vendor Number",
+       "Vendor Legal Name",
+       "Contract / Facility Reference",
+       "Work Order / Service Period",
+       "Invoice Date",
+       "Due Date"
+      ],
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=3"
+      }
+     },
+     {
+      "name": "AP Aging Summary",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Vendor Number",
+       "Vendor Legal Name",
+       "Current CHF",
+       "1-30 CHF",
+       "31-60 CHF",
+       "61-90 CHF",
+       ">90 CHF",
+       "Total Open AP CHF"
+      ],
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=4"
+      }
+     },
+     {
+      "name": "Accrued Liabilities Detail",
+      "rows": 25,
+      "columns": 21,
+      "headers": [
+       "Accrual ID",
+       "Invoice Number / Accrual Reference",
+       "Purchase Order",
+       "Vendor Number",
+       "Vendor Legal Name",
+       "Contract / Facility Reference",
+       "Service Period Start",
+       "Service Period End"
+      ],
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=5"
+      }
+     },
+     {
+      "name": "Rent Accrual Calculation",
+      "rows": 4,
+      "columns": 13,
+      "headers": [
+       "Facility",
+       "Vendor Number",
+       "Landlord / Vendor",
+       "Lease Address",
+       "Annual Base Rent Currency",
+       "Annual Base Rent",
+       "Months Per Year",
+       "Monthly Base Rent Accrual CHF"
+      ],
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=6"
+      }
+     },
+     {
+      "name": "Accrual Summary",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Vendor Number",
+       "Vendor Legal Name",
+       "Manufacturing Accrual CHF",
+       "Diagnostics Accrual CHF",
+       "Rent Accrual CHF",
+       "Other Accrual CHF",
+       "Total Accrued Liabilities CHF",
+       "Accrual Status"
+      ],
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=7"
+      }
+     },
+     {
+      "name": "Control Account Tie-Out",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Control Account",
+       "Account Name",
+       "Entity",
+       "As Of Date",
+       "Source Detail Sheet",
+       "Detail Amount CHF",
+       "General Ledger Control Balance CHF",
+       "Variance CHF"
+      ],
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=8"
+      }
+     },
+     {
+      "name": "GL & Cost Center Map",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "GL Account",
+       "GL Account Name",
+       "Control / Expense Type",
+       "Cost Center",
+       "Cost Center Description",
+       "Allowed Vendors",
+       "Used In Sheets"
+      ],
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "differs": 2,
+     "ok": 3,
+     "text": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Rent Accrual Calculation",
+      "sheet_index": 6,
+      "cell": "I3",
+      "formula": "=SUMIF('Accrued Liabilities Detail'!D:D,\"V-CH-ALP-0002\",'Accrued Liabilities Detail'!L:L)",
+      "status": "differs",
+      "result": "683334 (683,334)",
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=6"
+      }
+     },
+     {
+      "sheet": "Rent Accrual Calculation",
+      "sheet_index": 6,
+      "cell": "I4",
+      "formula": "=ROUND(4100000/12,0)-SUMIF('Accrued Liabilities Detail'!D:D,\"V-CH-ALP-0002\",'Accrued Liabilities Detail'!L:L)",
+      "status": "differs",
+      "result": "-341667 (-341,667)",
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=6"
+      }
+     },
+     {
+      "sheet": "Rent Accrual Calculation",
+      "sheet_index": 6,
+      "cell": "I2",
+      "formula": "=ROUND(4100000/12,0)",
+      "status": "ok",
+      "result": "341667 (341,667)",
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=6"
+      }
+     },
+     {
+      "sheet": "Control Account Tie-Out",
+      "sheet_index": 8,
+      "cell": "I2",
+      "formula": "=SUMIFS('AP Aging Detail'!M:M,'AP Aging Detail'!O:O,\"Current\")+SUMIFS('AP Aging Detail'!M:M,'AP Aging Detail'!O:O,\"1-30\")+SUMIFS('AP Aging Detail'!M:M,'AP Aging Detail'!O:O,\"31-60\")+SUMIFS('AP Aging D",
+      "status": "ok",
+      "result": "27800000 (27,800,000)",
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=8"
+      }
+     },
+     {
+      "sheet": "Control Account Tie-Out",
+      "sheet_index": 8,
+      "cell": "I3",
+      "formula": "=SUMIFS('Accrued Liabilities Detail'!L:L,'Accrued Liabilities Detail'!M:M,\"Unbilled current\")",
+      "status": "ok",
+      "result": "12700000 (12,700,000)",
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=8"
+      }
+     },
+     {
+      "sheet": "Control Account Tie-Out",
+      "sheet_index": 8,
+      "cell": "I4",
+      "formula": "=SUM(detail amounts for 200100 and 210100 control rows)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25152,
+       "preview": "http://localhost:8765/view/25152",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25152&idx=8"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 25154,
+    "file_name": "kestrel-us-material-vendor-ap-aging-and-accrued-liabilities-detail-202.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 21,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Linked Sheet / Reference"
+      ],
+      "link": {
+       "doc_id": 25154,
+       "preview": "http://localhost:8765/view/25154",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25154&idx=0"
+      }
+     },
+     {
+      "name": "Control Summary",
+      "rows": 36,
+      "columns": 6,
+      "headers": [
+       "Summary Section",
+       "Metric / Category",
+       "Amount USD",
+       "Source Sheet",
+       "Formula / Source Logic",
+       "Control Account / Reference"
+      ],
+      "link": {
+       "doc_id": 25154,
+       "preview": "http://localhost:8765/view/25154",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25154&idx=1"
+      }
+     },
+     {
+      "name": "AP Aging Detail",
+      "rows": 56,
+      "columns": 19,
+      "headers": [
+       "Row Type",
+       "Reporting Entity",
+       "As Of Date",
+       "Vendor Category",
+       "Vendor",
+       "Vendor Number",
+       "Invoice Number",
+       "Invoice Date"
+      ],
+      "link": {
+       "doc_id": 25154,
+       "preview": "http://localhost:8765/view/25154",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25154&idx=2"
+      }
+     },
+     {
+      "name": "Accrued Liabilities Detail",
+      "rows": 45,
+      "columns": 20,
+      "headers": [
+       "Row Type",
+       "Reporting Entity",
+       "As Of Date",
+       "Vendor Category",
+       "Vendor",
+       "Vendor Number",
+       "Invoice Number",
+       "Accrual Reference"
+      ],
+      "link": {
+       "doc_id": 25154,
+       "preview": "http://localhost:8765/view/25154",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25154&idx=3"
+      }
+     },
+     {
+      "name": "CMO Vendors",
+      "rows": 4,
+      "columns": 16,
+      "headers": [
+       "Record Type",
+       "Reporting Entity",
+       "As Of Date",
+       "Vendor",
+       "Vendor Number",
+       "Invoice Number",
+       "Accrual Reference",
+       "Purchase Order"
+      ],
+      "link": {
+       "doc_id": 25154,
+       "preview": "http://localhost:8765/view/25154",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25154&idx=4"
+      }
+     },
+     {
+      "name": "Diagnostics Vendors",
+      "rows": 5,
+      "columns": 16,
+      "headers": [
+       "Record Type",
+       "Reporting Entity",
+       "As Of Date",
+       "Vendor",
+       "Vendor Number",
+       "Invoice Number",
+       "Accrual Reference",
+       "Purchase Order"
+      ],
+      "link": {
+       "doc_id": 25154,
+       "preview": "http://localhost:8765/view/25154",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25154&idx=5"
+      }
+     },
+     {
+      "name": "Legal Vendors",
+      "rows": 5,
+      "columns": 16,
+      "headers": [
+       "Record Type",
+       "Reporting Entity",
+       "As Of Date",
+       "Vendor",
+       "Vendor Number",
+       "Invoice Number",
+       "Accrual Reference",
+       "Purchase Order"
+      ],
+      "link": {
+       "doc_id": 25154,
+       "preview": "http://localhost:8765/view/25154",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25154&idx=6"
+      }
+     },
+     {
+      "name": "Commercial Ops Vendors",
+      "rows": 5,
+      "columns": 16,
+      "headers": [
+       "Record Type",
+       "Reporting Entity",
+       "As Of Date",
+       "Vendor",
+       "Vendor Number",
+       "Invoice Number",
+       "Accrual Reference",
+       "Purchase Order"
+      ],
+      "link": {
+       "doc_id": 25154,
+       "preview": "http://localhost:8765/view/25154",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25154&idx=7"
+      }
+     },
+     {
+      "name": "Aging Pivot",
+      "rows": 20,
+      "columns": 10,
+      "headers": [
+       "Vendor Category",
+       "Vendor",
+       "Vendor Number",
+       "Business Unit",
+       "Remittance Currency",
+       "Current USD",
+       "1-30 Days Past Due USD",
+       "31-60 Days Past Due USD"
+      ],
+      "link": {
+       "doc_id": 25154,
+       "preview": "http://localhost:8765/view/25154",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25154&idx=8"
+      }
+     },
+     {
+      "name": "GL Tie-Out",
+      "rows": 14,
+      "columns": 10,
+      "headers": [
+       "Tie-Out ID",
+       "Reporting Entity",
+       "As Of Date",
+       "Control Account",
+       "Control Account Description",
+       "Ledger Period-End Balance USD",
+       "Supporting Detail Balance USD",
+       "Difference USD"
+      ],
+      "link": {
+       "doc_id": 25154,
+       "preview": "http://localhost:8765/view/25154",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25154&idx=9"
+      }
+     },
+     {
+      "name": "Lookups",
+      "rows": 64,
+      "columns": 6,
+      "headers": [
+       "Lookup Type",
+       "Code",
+       "Description",
+       "Vendor / Account / Business Unit",
+       "Category / Mapping",
+       "Active as of 2023-07-31"
+      ],
+      "link": {
+       "doc_id": 25154,
+       "preview": "http://localhost:8765/view/25154",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25154&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25152,
+   "file_name": "kestrel-switzerland-vendor-ap-aging-and-accrued-liabilities-detail-202.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables/kestrel-switzerland-vendor-ap-aging-and-accrued-liabilities-detail-202.xlsx",
+   "preview": "http://localhost:8765/view/25152"
+  },
+  {
+   "doc_id": 25154,
+   "file_name": "kestrel-us-material-vendor-ap-aging-and-accrued-liabilities-detail-202.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables/kestrel-us-material-vendor-ap-aging-and-accrued-liabilities-detail-202.xlsx",
+   "preview": "http://localhost:8765/view/25154"
+  }
+ ],
+ "search_text": "vendor ap aging and accrued liabilities detail 202 pharma-pipeline-acquisition 4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables 2 documents (2 xlsx) in “4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables” share the phrase “vendor ap aging and accrued liabilities detail 202”. Companies named in many of them: Helvetica Bioworks AG. Sheets they share: AP Aging Detail, Accrued Liabilities Detail. 2 workbooks with 6 formulas (3 agree with the number beside them, 2 differ). They differ in their subject matter: for example kestrel-switzerland-vendor-ap-aging-and-accrued-liabilities- stands out for gmbh, international, kesb, unbilled. cover field text value number date workbook title kestrel biotherapeutics Helvetica Bioworks AG"
+}

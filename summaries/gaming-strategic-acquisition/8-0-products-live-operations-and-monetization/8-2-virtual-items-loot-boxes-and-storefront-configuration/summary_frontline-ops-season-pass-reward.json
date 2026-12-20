@@ -1,0 +1,545 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/8-0-products-live-operations-and-monetization-8-2-virtual-items-loot-boxes-and-s/frontline-ops-season-pass-reward",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "8.0 Products Live Operations and Monetization/8.2 Virtual Items Loot Boxes and Storefront Configuration",
+ "cluster_phrase": "frontline ops season pass reward",
+ "cluster_slug": "frontline-ops-season-pass-reward",
+ "parent_cluster": "frontline ops",
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "docx": 1,
+  "txt": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "3 documents (1 docx, 1 txt, 1 xlsx) in “8.0 Products Live Operations and Monetization/8.2 Virtual Items Loot Boxes and Storefront Configuration” share the phrase “frontline ops season pass reward”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc. 9 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example frontline-ops-season-pass-reward-crate-odds-and-item-terms-v stands out for terms, purchase, applicable, premium.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "effective",
+   "date",
+   "vermillion",
+   "publishing",
+   "publisher",
+   "palisade",
+   "interactive",
+   "account",
+   "items",
+   "value"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Vermillion Publishing LLC",
+    "documents": 3
+   },
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 3
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 34994,
+   "largest": 124546
+  },
+  "per_document": [
+   {
+    "doc_id": 13070,
+    "file_name": "frontline-ops-season-pass-reward-crate-odds-and-item-terms-v9-5.docx",
+    "date": null,
+    "distinct_terms": [
+     "terms",
+     "purchase",
+     "applicable",
+     "premium",
+     "crate",
+     "tier",
+     "credits",
+     "rewards"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Version and Publication Summary",
+      "Important Notice",
+      "Table of Contents",
+      "1. Parties; Product Scope; Incorporated Terms"
+     ],
+     "numbers": [
+      "1.5%",
+      "7.5%",
+      "21.0%",
+      "70.0%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 13071,
+    "file_name": "frontline-ops-season-pass-reward-crate-probability-audit-jan-jun-2023.txt",
+    "date": "2023",
+    "distinct_terms": [
+     "abcdef",
+     "legendary",
+     "blueprint",
+     "count",
+     "configured",
+     "audit",
+     "crate",
+     "roll"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "PARTIES_AND_PRODUCT_SCOPE",
+      "SOURCE_SYSTEM_EXTRACTION_WINDOW_AND_DATA_LINEAGE",
+      "EXPORT_SCHEMA_AND_FIELD_DICTIONARY",
+      "LOOT_TABLE_CONFIGURATION"
+     ],
+     "numbers": [
+      "58.0%",
+      "25.0%",
+      "14.0%",
+      "3.0%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 13072,
+    "file_name": "frontline-ops-season-pass-reward-qa-export-season-8.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "track",
+     "platforms",
+     "supported",
+     "fops",
+     "premium",
+     "free",
+     "cache",
+     "combat"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Export Summary",
+      "Field Dictionary",
+      "Validation Lists",
+      "Tier Coverage Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 41,
+   "quantity": 2
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [
+   {
+    "text": "1.5%",
+    "occurrences": 7
+   },
+   {
+    "text": "7.5%",
+    "occurrences": 6
+   },
+   {
+    "text": "21.0%",
+    "occurrences": 6
+   },
+   {
+    "text": "70.0%",
+    "occurrences": 6
+   },
+   {
+    "text": "3.02%",
+    "occurrences": 5
+   },
+   {
+    "text": "100.0%",
+    "occurrences": 3
+   },
+   {
+    "text": "58.0%",
+    "occurrences": 2
+   },
+   {
+    "text": "25.0%",
+    "occurrences": 2
+   }
+  ],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 9,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 13070,
+    "file_name": "frontline-ops-season-pass-reward-crate-odds-and-item-terms-v9-5.docx",
+    "table_index": 6,
+    "rows": 18,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Configuration Guidance"
+    ],
+    "first_rows": [
+     [
+      "SKU identifier",
+      "Internal or platform SKU identifier for the Season"
+     ],
+     [
+      "Display name",
+      "User-facing product name displayed in Frontline Op"
+     ]
+    ],
+    "introduced_by": "Season 7 storefront and reward-track configurations should include the following fields where supported by the applicable platform or produc",
+    "summary": "18 rows x 2 columns: Field, Configuration Guidance",
+    "link": {
+     "doc_id": 13070,
+     "preview": "http://localhost:8765/view/13070?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 13070,
+    "file_name": "frontline-ops-season-pass-reward-crate-odds-and-item-terms-v9-5.docx",
+    "table_index": 5,
+    "rows": 4,
+    "columns": 5,
+    "header": [
+     "SKU Name",
+     "Product",
+     "Price",
+     "Effective Date",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Season 7 Premium Season Pass",
+      "Frontline Ops Season 7 Premium Season Pass",
+      "950 War Credits",
+      "May 15, 2023",
+      "Premium reward-track access for Season 7"
+     ],
+     [
+      "Season 7 Reward Crate",
+      "Frontline Ops Season 7 Season Pass reward crate",
+      "Included as disclosed in Season Pass reward track",
+      "May 15, 2023",
+      "Randomized cosmetic item crate"
+     ]
+    ],
+    "introduced_by": "A.1 SKU Table",
+    "summary": "4 rows x 5 columns: SKU Name, Product, Price, Effective Date, Notes",
+    "link": {
+     "doc_id": 13070,
+     "preview": "http://localhost:8765/view/13070?q=%22SKU+Name%22"
+    }
+   },
+   {
+    "doc_id": 13070,
+    "file_name": "frontline-ops-season-pass-reward-crate-odds-and-item-terms-v9-5.docx",
+    "table_index": 1,
+    "rows": 2,
+    "columns": 6,
+    "header": [
+     "Version",
+     "Effective Date",
+     "Product",
+     "Publisher",
+     "Terms Sponsor",
+     "Change Summary"
+    ],
+    "first_rows": [
+     [
+      "v9.5",
+      "May 15, 2023",
+      "Frontline Ops",
+      "Vermillion Publishing LLC",
+      "Palisade Interactive, Inc.",
+      "Season 7 Premium Season Pass pricing in War Credit"
+     ]
+    ],
+    "introduced_by": "Legal and Product publish and maintain these terms, odds disclosures, item-pool disclosures, storefront disclosures and reward-track terms f",
+    "summary": "2 rows x 6 columns: Version, Effective Date, Product, Publisher, Terms Sponsor, Change Summary",
+    "link": {
+     "doc_id": 13070,
+     "preview": "http://localhost:8765/view/13070?q=%22Version%22"
+    }
+   },
+   {
+    "doc_id": 13070,
+    "file_name": "frontline-ops-season-pass-reward-crate-odds-and-item-terms-v9-5.docx",
+    "table_index": 4,
+    "rows": 6,
+    "columns": 2,
+    "header": [
+     "Reward Category",
+     "Chance per Season Pass Reward Crate Draw"
+    ],
+    "first_rows": [
+     [
+      "Ultra-rare weapon skin",
+      "1.5%"
+     ],
+     [
+      "Epic weapon skin",
+      "7.5%"
+     ]
+    ],
+    "introduced_by": "Frontline Ops Season 7 Season Pass Reward Crate Odds — Effective May 15, 2023",
+    "summary": "6 rows x 2 columns: Reward Category, Chance per Season Pass Reward Crate Draw",
+    "link": {
+     "doc_id": 13070,
+     "preview": "http://localhost:8765/view/13070?q=%22Reward+Category%22"
+    }
+   },
+   {
+    "doc_id": 13070,
+    "file_name": "frontline-ops-season-pass-reward-crate-odds-and-item-terms-v9-5.docx",
+    "table_index": 7,
+    "rows": 6,
+    "columns": 2,
+    "header": [
+     "Reward Category",
+     "Chance per Season Pass Reward Crate Draw"
+    ],
+    "first_rows": [
+     [
+      "Ultra-rare weapon skin",
+      "1.5%"
+     ],
+     [
+      "Epic weapon skin",
+      "7.5%"
+     ]
+    ],
+    "introduced_by": "B.1 Season 7 Reward Crate Odds",
+    "summary": "6 rows x 2 columns: Reward Category, Chance per Season Pass Reward Crate Draw",
+    "link": {
+     "doc_id": 13070,
+     "preview": "http://localhost:8765/view/13070?q=%22Reward+Category%22"
+    }
+   },
+   {
+    "doc_id": 13070,
+    "file_name": "frontline-ops-season-pass-reward-crate-odds-and-item-terms-v9-5.docx",
+    "table_index": 3,
+    "rows": 2,
+    "columns": 4,
+    "header": [
+     "Season Pass Item",
+     "Price",
+     "Effective Date",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Frontline Ops Season 7 Premium Season Pass",
+      "950 War Credits",
+      "May 15, 2023",
+      "Unlocks Season 7 premium reward-track access for t"
+     ]
+    ],
+    "introduced_by": "The 950 War Credits price applies to the Frontline Ops Season 7 Premium Season Pass under version v9.5, effective May 15, 2023.",
+    "summary": "2 rows x 4 columns: Season Pass Item, Price, Effective Date, Notes",
+    "link": {
+     "doc_id": 13070,
+     "preview": "http://localhost:8765/view/13070?q=%22Season+Pass+Item%22"
+    }
+   },
+   {
+    "doc_id": 13070,
+    "file_name": "frontline-ops-season-pass-reward-crate-odds-and-item-terms-v9-5.docx",
+    "table_index": 8,
+    "rows": 2,
+    "columns": 4,
+    "header": [
+     "Version",
+     "Effective Date",
+     "Product",
+     "Summary"
+    ],
+    "first_rows": [
+     [
+      "v9.5",
+      "May 15, 2023",
+      "Frontline Ops Season 7 Premium Season Pass",
+      "Premium Season Pass price of 950 War Credits, Seas"
+     ]
+    ],
+    "introduced_by": "G.1 Version Record",
+    "summary": "2 rows x 4 columns: Version, Effective Date, Product, Summary",
+    "link": {
+     "doc_id": 13070,
+     "preview": "http://localhost:8765/view/13070?q=%22Version%22"
+    }
+   },
+   {
+    "doc_id": 13070,
+    "file_name": "frontline-ops-season-pass-reward-crate-odds-and-item-terms-v9-5.docx",
+    "table_index": 0,
+    "rows": 5,
+    "columns": 1,
+    "header": [
+     "Key Season 7 Premium Season Pass Disclosures"
+    ],
+    "first_rows": [
+     [
+      "The Premium Season Pass costs 950 War Credits."
+     ],
+     [
+      "Season Pass reward crates contain cosmetic items o"
+     ]
+    ],
+    "introduced_by": "These terms apply to the purchase, activation, use, rewards, randomized reward crates, tier skips, expiration and account treatment of the F",
+    "summary": "5 rows x 1 columns: Key Season 7 Premium Season Pass Disclosures",
+    "link": {
+     "doc_id": 13070,
+     "preview": "http://localhost:8765/view/13070?q=%22Key+Season+7+Premium+Season+Pass+Disclosures%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 13072,
+    "file_name": "frontline-ops-season-pass-reward-qa-export-season-8.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "Export Summary",
+      "rows": 25,
+      "columns": 3,
+      "headers": [
+       "field",
+       "value",
+       "source/use"
+      ],
+      "link": {
+       "doc_id": 13072,
+       "preview": "http://localhost:8765/view/13072",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13072&idx=0"
+      }
+     },
+     {
+      "name": "Field Dictionary",
+      "rows": 22,
+      "columns": 6,
+      "headers": [
+       "column name",
+       "data type",
+       "required",
+       "allowed values or format",
+       "applies to sheet(s)",
+       "description"
+      ],
+      "link": {
+       "doc_id": 13072,
+       "preview": "http://localhost:8765/view/13072",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13072&idx=1"
+      }
+     },
+     {
+      "name": "Validation Lists",
+      "rows": 27,
+      "columns": 4,
+      "headers": [
+       "list name",
+       "allowed value",
+       "display order",
+       "applies to columns"
+      ],
+      "link": {
+       "doc_id": 13072,
+       "preview": "http://localhost:8765/view/13072",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13072&idx=2"
+      }
+     },
+     {
+      "name": "Tier Coverage Register",
+      "rows": 201,
+      "columns": 13,
+      "headers": [
+       "catalog row id",
+       "product",
+       "live season",
+       "export date",
+       "reward track (enum)",
+       "reward tier",
+       "expected reward",
+       "platform scope"
+      ],
+      "link": {
+       "doc_id": 13072,
+       "preview": "http://localhost:8765/view/13072",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13072&idx=3"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 13070,
+   "file_name": "frontline-ops-season-pass-reward-crate-odds-and-item-terms-v9-5.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/8.0 Products Live Operations and Monetization/8.2 Virtual Items Loot Boxes and Storefront Configuration/frontline-ops-season-pass-reward-crate-odds-and-item-terms-v9-5.docx",
+   "preview": "http://localhost:8765/view/13070"
+  },
+  {
+   "doc_id": 13071,
+   "file_name": "frontline-ops-season-pass-reward-crate-probability-audit-jan-jun-2023.txt",
+   "type": "txt",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/8.0 Products Live Operations and Monetization/8.2 Virtual Items Loot Boxes and Storefront Configuration/frontline-ops-season-pass-reward-crate-probability-audit-jan-jun-2023.txt",
+   "preview": "http://localhost:8765/view/13071"
+  },
+  {
+   "doc_id": 13072,
+   "file_name": "frontline-ops-season-pass-reward-qa-export-season-8.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/8.0 Products Live Operations and Monetization/8.2 Virtual Items Loot Boxes and Storefront Configuration/frontline-ops-season-pass-reward-qa-export-season-8.xlsx",
+   "preview": "http://localhost:8765/view/13072"
+  }
+ ],
+ "search_text": "frontline ops season pass reward gaming-strategic-acquisition 8.0 Products Live Operations and Monetization/8.2 Virtual Items Loot Boxes and Storefront Configuration 3 documents (1 docx, 1 txt, 1 xlsx) in “8.0 Products Live Operations and Monetization/8.2 Virtual Items Loot Boxes and Storefront Configuration” share the phrase “frontline ops season pass reward”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc. 9 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example frontline-ops-season-pass-reward-crate-odds-and-item-terms-v stands out for terms, purchase, applicable, premium. effective date vermillion publishing publisher palisade interactive account items value Vermillion Publishing LLC Palisade Interactive, Inc."
+}

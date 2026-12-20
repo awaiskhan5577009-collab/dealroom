@@ -1,0 +1,789 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/10-0-employees-benefits-and-labor-10-2-contractors-and-alternative-workforce/invoice-support",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "10.0 Employees Benefits and Labor/10.2 Contractors and Alternative Workforce",
+ "cluster_phrase": "invoice support",
+ "cluster_slug": "invoice-support",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “10.0 Employees Benefits and Labor/10.2 Contractors and Alternative Workforce” share the phrase “invoice support”. They run from 2022 to 2023. 2 workbooks with 20 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example meridian-motion-capture-session-performer-invoice-support-fy stands out for capture, motion, voice, meridian.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "currency",
+   "location",
+   "title",
+   "contractor"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Workbook Location",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Service Recipient",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Count",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Cost Center",
+    "workbooks": 2
+   },
+   {
+    "name": "Check ID",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 89544,
+   "largest": 95110
+  },
+  "per_document": [
+   {
+    "doc_id": 10294,
+    "file_name": "meridian-motion-capture-session-performer-invoice-support-fy2023-ytd.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "capture",
+     "motion",
+     "voice",
+     "meridian",
+     "studios",
+     "interactive",
+     "aftra",
+     "palisade"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Studios LLC",
+      "Palisade Interactive, Inc."
+     ],
+     "sheets": [
+      "Workbook_Control",
+      "Invoice_Register",
+      "Invoice_Summary",
+      "Project_Title_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 10353,
+    "file_name": "vermillion-canada-contract-art-and-localization-invoice-support-fy2022.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "vermillion",
+     "canada",
+     "contract",
+     "localization",
+     "publishing",
+     "colin",
+     "beaumont",
+     "frontline"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Vermillion Canada Inc.",
+      "Vermillion Publishing LLC"
+     ],
+     "sheets": [
+      "00 Cover_Control",
+      "01 Invoice_Register",
+      "02 Vendor_Master",
+      "03 Title_Coding"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 20,
+  "formula_status": {
+   "text": 12,
+   "unsupported": 8
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 10927,
+    "refs": 86,
+    "link": {
+     "doc_id": 10927,
+     "preview": "http://localhost:8765/view/10927"
+    }
+   },
+   {
+    "doc_id": 10275,
+    "refs": 33,
+    "link": {
+     "doc_id": 10275,
+     "preview": "http://localhost:8765/view/10275"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 10294,
+    "file_name": "meridian-motion-capture-session-performer-invoice-support-fy2023-ytd.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Location / Use"
+      ],
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=0"
+      }
+     },
+     {
+      "name": "Invoice_Register",
+      "rows": 113,
+      "columns": 29,
+      "headers": [
+       "Line ID",
+       "Performer/Vendor ID",
+       "Contractor Population",
+       "Service Recipient",
+       "Payor",
+       "Union Framework",
+       "Union Coverage",
+       "Session Date"
+      ],
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=1"
+      }
+     },
+     {
+      "name": "Invoice_Summary",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Summary Section",
+       "Group",
+       "Invoice Count",
+       "Session Fee Total",
+       "Other Fees and Reimbursable Expenses",
+       "Invoice Total",
+       "Percent of FY2023 YTD Total"
+      ],
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=2"
+      }
+     },
+     {
+      "name": "Project_Title_Summary",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Title Family",
+       "Primary Project Codes",
+       "Invoice Count",
+       "Voice Invoice Total",
+       "Motion-Capture Invoice Total",
+       "Invoice Total",
+       "Service Recipient",
+       "Payor"
+      ],
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=3"
+      }
+     },
+     {
+      "name": "Payment_Status",
+      "rows": 10,
+      "columns": 10,
+      "headers": [
+       "AP Batch ID",
+       "Payor",
+       "Payment Date",
+       "Payment Status",
+       "Invoice Count",
+       "Invoice Total",
+       "Payment Method",
+       "AP Approval Owner"
+      ],
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=4"
+      }
+     },
+     {
+      "name": "Call_Sheet_Session_Index",
+      "rows": 30,
+      "columns": 16,
+      "headers": [
+       "Call-Sheet Reference",
+       "Session Date",
+       "Service Recipient",
+       "Title Family",
+       "Project Code",
+       "Performer/Vendor ID",
+       "Service Category",
+       "Session Location"
+      ],
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=5"
+      }
+     },
+     {
+      "name": "Performer_Vendor_Index",
+      "rows": 69,
+      "columns": 12,
+      "headers": [
+       "Performer/Vendor ID",
+       "Contractor Population",
+       "Union Framework",
+       "Service Recipient",
+       "Payor",
+       "Service Categories Used FY2023 YTD",
+       "Invoice Count",
+       "YTD Session Fee Total"
+      ],
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=6"
+      }
+     },
+     {
+      "name": "Account_Coding",
+      "rows": 11,
+      "columns": 13,
+      "headers": [
+       "Cost Center",
+       "GL Account",
+       "Project Code",
+       "Title Family",
+       "Service Category",
+       "Service Recipient",
+       "Payor",
+       "Union Contribution Coding"
+      ],
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=7"
+      }
+     },
+     {
+      "name": "Approval_Owners",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Approval Owner",
+       "Employer / Office",
+       "Approval Role",
+       "Covered Service Categories",
+       "Invoice Count",
+       "Invoice Total",
+       "First Approval Date",
+       "Last Approval Date"
+      ],
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=8"
+      }
+     },
+     {
+      "name": "Source_Doc_References",
+      "rows": 11,
+      "columns": 5,
+      "headers": [
+       "Source Document / Agreement",
+       "Effective Date",
+       "Section or Attachment Reference",
+       "Workbook Field Supported",
+       "Entity / Party"
+      ],
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=9"
+      }
+     },
+     {
+      "name": "Reconciliation_Checks",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Check ID",
+       "Reconciliation Item",
+       "Formula / Calculation",
+       "Control Value",
+       "Calculated Value",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 3,
+     "unsupported": 4
+    },
+    "formulas": [
+     {
+      "sheet": "Reconciliation_Checks",
+      "sheet_index": 10,
+      "cell": "C2",
+      "formula": "=SUM(Invoice_Register[Invoice Total])",
+      "status": "unsupported",
+      "result": "table Invoice_Register[Invoice Total]",
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=10"
+      }
+     },
+     {
+      "sheet": "Reconciliation_Checks",
+      "sheet_index": 10,
+      "cell": "C3",
+      "formula": "=COUNTIF(Invoice_Register[Service Recipient],\"Meridian Studios LLC\")",
+      "status": "unsupported",
+      "result": "table Invoice_Register[Service Recipient]",
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=10"
+      }
+     },
+     {
+      "sheet": "Reconciliation_Checks",
+      "sheet_index": 10,
+      "cell": "C4",
+      "formula": "=COUNTIF(Invoice_Register[Payor],\"Palisade Interactive, Inc.\")",
+      "status": "unsupported",
+      "result": "table Invoice_Register[Payor]",
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=10"
+      }
+     },
+     {
+      "sheet": "Reconciliation_Checks",
+      "sheet_index": 10,
+      "cell": "C5",
+      "formula": "=COUNTIFS(Invoice_Register[Union Coverage],\"Covered\",Invoice_Register[Union Framework],\"SAG-AFTRA\")",
+      "status": "unsupported",
+      "result": "table Invoice_Register[Union Coverage]",
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=10"
+      }
+     },
+     {
+      "sheet": "Reconciliation_Checks",
+      "sheet_index": 10,
+      "cell": "C6",
+      "formula": "=COUNTBLANK(required field ranges for Performer/Vendor ID, Session Date, Project Code, Call-Sheet Reference, Invoice Number, Session Fee, Approval Owner, Payment Date, Payment Status)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=10"
+      }
+     },
+     {
+      "sheet": "Reconciliation_Checks",
+      "sheet_index": 10,
+      "cell": "C7",
+      "formula": "=SUM(Payment_Status[Invoice Total]) excluding duplicated total row",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 10294,
+       "preview": "http://localhost:8765/view/10294",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10294&idx=10"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 10353,
+    "file_name": "vermillion-canada-contract-art-and-localization-invoice-support-fy2022.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00 Cover_Control",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Location",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=0"
+      }
+     },
+     {
+      "name": "01 Invoice_Register",
+      "rows": 54,
+      "columns": 29,
+      "headers": [
+       "Vendor ID",
+       "Vendor Population",
+       "Invoice Number",
+       "Fiscal Year",
+       "Service Recipient",
+       "Studio Sponsor",
+       "Workstream (list: Contract Art, Localization)",
+       "Supported Title"
+      ],
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=1"
+      }
+     },
+     {
+      "name": "02 Vendor_Master",
+      "rows": 20,
+      "columns": 13,
+      "headers": [
+       "Vendor ID",
+       "Vendor Population",
+       "Vendor Category (list: Contract Art, Localization)",
+       "Service Recipient",
+       "Studio Sponsor",
+       "Default Currency",
+       "Default AP Account",
+       "Default Payment Terms"
+      ],
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=2"
+      }
+     },
+     {
+      "name": "03 Title_Coding",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Title Code",
+       "Supported Title",
+       "Franchise/Title Group",
+       "Title Support Coding",
+       "Studio Sponsor",
+       "Default Workstreams",
+       "Default Cost Center",
+       "FY2022 Invoice Count"
+      ],
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=3"
+      }
+     },
+     {
+      "name": "04 Deliverable_Line_Support",
+      "rows": 121,
+      "columns": 19,
+      "headers": [
+       "Invoice Number",
+       "Vendor ID",
+       "Line Number",
+       "Service Recipient",
+       "Studio Sponsor",
+       "Workstream (list: Contract Art, Localization)",
+       "Deliverable Type",
+       "Deliverable Description"
+      ],
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=4"
+      }
+     },
+     {
+      "name": "05 AP_Account_Coding",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "AP Account",
+       "Account Name",
+       "Workstream",
+       "Service Recipient",
+       "Studio Sponsor",
+       "Applicable Title Codes",
+       "Cost Center",
+       "FY2022 Invoice Count"
+      ],
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=5"
+      }
+     },
+     {
+      "name": "06 Payment_Reconciliation",
+      "rows": 57,
+      "columns": 17,
+      "headers": [
+       "Invoice Number",
+       "Vendor ID",
+       "Invoice Date",
+       "Service Period",
+       "Invoice Amount CAD",
+       "Tax Amount CAD",
+       "Gross Invoice Amount CAD",
+       "AP Account"
+      ],
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=6"
+      }
+     },
+     {
+      "name": "07 Summary",
+      "rows": 38,
+      "columns": 7,
+      "headers": [
+       "Summary View",
+       "Category",
+       "Invoice Count",
+       "Invoice Amount CAD",
+       "% of Total",
+       "Paid Amount CAD",
+       "Open/Accrued Amount CAD"
+      ],
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=7"
+      }
+     },
+     {
+      "name": "08 Source_SOW_Crosswalk",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Source Document",
+       "Effective Date",
+       "Section / Exhibit",
+       "Source Requirement or Field",
+       "Workbook Sheet / Column",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=8"
+      }
+     },
+     {
+      "name": "09 Validation_Checks",
+      "rows": 14,
+      "columns": 5,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Formula / Rule",
+       "Expected Result",
+       "Workbook Range"
+      ],
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 9,
+     "unsupported": 4
+    },
+    "formulas": [
+     {
+      "sheet": "09 Validation_Checks",
+      "sheet_index": 9,
+      "cell": "C2",
+      "formula": "=COUNTIF(Invoice_Register[Service Recipient],Cover_Control!B4)=52",
+      "status": "unsupported",
+      "result": "table Invoice_Register[Service Recipient]",
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=9"
+      }
+     },
+     {
+      "sheet": "09 Validation_Checks",
+      "sheet_index": 9,
+      "cell": "C3",
+      "formula": "=COUNTIF(Invoice_Register[Studio Sponsor],Cover_Control!B5)=52",
+      "status": "unsupported",
+      "result": "table Invoice_Register[Studio Sponsor]",
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=9"
+      }
+     },
+     {
+      "sheet": "09 Validation_Checks",
+      "sheet_index": 9,
+      "cell": "C4",
+      "formula": "=SUM(Invoice_Register[Invoice Amount CAD])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=9"
+      }
+     },
+     {
+      "sheet": "09 Validation_Checks",
+      "sheet_index": 9,
+      "cell": "C5",
+      "formula": "=COUNTBLANK(Invoice_Register[Vendor ID])+COUNTBLANK(Invoice_Register[Invoice Number])+COUNTBLANK(Invoice_Register[Deliverable Description])+COUNTBLANK(Invoice_Register[Title Code])+COUNTBLANK(Invoice_",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=9"
+      }
+     },
+     {
+      "sheet": "09 Validation_Checks",
+      "sheet_index": 9,
+      "cell": "C6",
+      "formula": "=SUMPRODUCT(--ISNA(MATCH(Invoice_Register[Title Code],Title_Coding[Title Code],0)))",
+      "status": "unsupported",
+      "result": "function SUMPRODUCT",
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=9"
+      }
+     },
+     {
+      "sheet": "09 Validation_Checks",
+      "sheet_index": 9,
+      "cell": "C7",
+      "formula": "=SUM(Deliverable_Line_Support[Extended Amount CAD])=SUM(Invoice_Register[Invoice Amount CAD])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 10353,
+       "preview": "http://localhost:8765/view/10353",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10353&idx=9"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 10294,
+   "file_name": "meridian-motion-capture-session-performer-invoice-support-fy2023-ytd.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/10.0 Employees Benefits and Labor/10.2 Contractors and Alternative Workforce/meridian-motion-capture-session-performer-invoice-support-fy2023-ytd.xlsx",
+   "preview": "http://localhost:8765/view/10294"
+  },
+  {
+   "doc_id": 10353,
+   "file_name": "vermillion-canada-contract-art-and-localization-invoice-support-fy2022.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/10.0 Employees Benefits and Labor/10.2 Contractors and Alternative Workforce/vermillion-canada-contract-art-and-localization-invoice-support-fy2022.xlsx",
+   "preview": "http://localhost:8765/view/10353"
+  }
+ ],
+ "search_text": "invoice support gaming-strategic-acquisition 10.0 Employees Benefits and Labor/10.2 Contractors and Alternative Workforce 2 documents (2 xlsx) in “10.0 Employees Benefits and Labor/10.2 Contractors and Alternative Workforce” share the phrase “invoice support”. They run from 2022 to 2023. 2 workbooks with 20 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example meridian-motion-capture-session-performer-invoice-support-fy stands out for capture, motion, voice, meridian. workbook control field text value date currency location title contractor"
+}

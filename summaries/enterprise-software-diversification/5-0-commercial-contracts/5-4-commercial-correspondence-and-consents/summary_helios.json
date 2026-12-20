@@ -1,0 +1,558 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/5-0-commercial-contracts-5-4-commercial-correspondence-and-consents/helios",
+ "deal": "enterprise-software-diversification",
+ "folder": "5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents",
+ "cluster_phrase": "helios",
+ "cluster_slug": "helios",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 10,
+ "document_types": {
+  "eml": 10
+ },
+ "summary": {
+  "text": "10 documents (10 eml) in “5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents” share the phrase “helios”. Companies named in many of them: Helios Cloud Platform LLC, Novavault Systems, Inc., Aurelion Semiconductor Holdings, Inc. Wording they share: “From: Meredith Trask <meredith.trask@novavault.com>” They contain 14 dollar amounts, from $142 to $69.0B, and 2 percentages. They differ in their subject matter: for example helios-api-and-trademark-license-review-notice.eml stands out for license, review, alliance, trademark.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "cloud",
+   "message",
+   "platform",
+   "novavault",
+   "please",
+   "notice",
+   "systems",
+   "transaction",
+   "rights"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 3,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "From: Meredith Trask <meredith.trask@novavault.com>",
+    "documents": 3,
+    "link": {
+     "doc_id": 8609,
+     "preview": "http://localhost:8765/view/8609?q=%22From+Meredith+Trask+meredith.trasknovavault.com%22",
+     "line": 21
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Helios Cloud Platform LLC",
+    "documents": 10
+   },
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 9
+   },
+   {
+    "name": "Aurelion Semiconductor Holdings, Inc.",
+    "documents": 7
+   }
+  ],
+  "numbers": [
+   {
+    "text": "$155,000,000",
+    "kind": "money",
+    "documents": 2,
+    "context": "The attached Helios letter is dated June 14, 2023. It states: “Helios reserves all rights arising from Novavault's failure to provide the contractually required",
+    "link": {
+     "doc_id": 8609,
+     "preview": "http://localhost:8765/view/8609?q=%22155000000%22",
+     "line": 13
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 10,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 1737,
+   "largest": 7087
+  },
+  "per_document": [
+   {
+    "doc_id": 8598,
+    "file_name": "helios-api-and-trademark-license-review-notice.eml",
+    "date": null,
+    "distinct_terms": [
+     "license",
+     "review",
+     "alliance",
+     "trademark",
+     "notice",
+     "consent",
+     "time",
+     "transaction"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 8599,
+    "file_name": "helios-cloud-credits-renewal-statement.eml",
+    "date": null,
+    "distinct_terms": [
+     "renewal",
+     "year",
+     "contract",
+     "invoice",
+     "addendum",
+     "term",
+     "purchase",
+     "statement"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$185,000,000",
+      "$370,000,000",
+      "$46,250,000",
+      "$46,250,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 8609,
+    "file_name": "helios-collaboration-services-notice.eml",
+    "date": null,
+    "distinct_terms": [
+     "notice",
+     "transition",
+     "services",
+     "transaction",
+     "aurelion",
+     "legal",
+     "release",
+     "press"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Background",
+      "2. Reservation of Rights",
+      "3. Transition Credits Demand",
+      "4. Termination Effective Date if Not Resolved"
+     ],
+     "numbers": [
+      "$61.0 billion",
+      "$69.0 billion",
+      "$142.50"
+     ],
+     "companies": [
+      "Semiconductor Holdings, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 8610,
+    "file_name": "helios-dpa-transaction-notice-and-response-thread.eml",
+    "date": null,
+    "distinct_terms": [
+     "data",
+     "aurelion",
+     "personal",
+     "transaction",
+     "notice",
+     "security",
+     "closing",
+     "location"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "4. Novavault will cooperate with Helios's security review and audit requests.",
+      "Message-ID: <20220707091700.notice-aurelion-transaction@novavault.com>"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 8611,
+    "file_name": "helios-marketplace-co-sell-pipeline-update.eml",
+    "date": null,
+    "distinct_terms": [
+     "sell",
+     "marketplace",
+     "pipeline",
+     "listing",
+     "regional",
+     "enablement",
+     "mapping",
+     "update"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Marketplace listing operations",
+      "Regional enablement",
+      "Joint account mapping"
+     ],
+     "numbers": [
+      "$92,000,000",
+      "$92,000,000",
+      "$92,000,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 8612,
+    "file_name": "helios-notice-regarding-change-of-control-announcement-timing.eml",
+    "date": null,
+    "distinct_terms": [
+     "notice",
+     "marketplace",
+     "aurelion",
+     "transaction",
+     "systems",
+     "notices",
+     "collaboration",
+     "legal"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 8613,
+    "file_name": "helios-platform-fee-credit-reservation.eml",
+    "date": null,
+    "distinct_terms": [
+     "asserted",
+     "invoices",
+     "credit",
+     "fees",
+     "aurelion",
+     "announcement",
+     "credits"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "18%",
+      "18%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 8614,
+    "file_name": "helios-privacy-and-security-change-of-control-notice.eml",
+    "date": null,
+    "distinct_terms": [
+     "data",
+     "security",
+     "notice",
+     "personal",
+     "aurelion",
+     "july",
+     "transaction",
+     "subprocessors"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 8615,
+    "file_name": "helios-section-12-7-transition-credit-notice.eml",
+    "date": null,
+    "distinct_terms": [
+     "transition",
+     "notice",
+     "rights",
+     "credits",
+     "termination",
+     "marketplace",
+     "effective",
+     "credit"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Copy: Rafael Toriello, Chief Revenue Officer"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 8616,
+    "file_name": "helios-section-14-6-platform-fee-credit-notice.eml",
+    "date": null,
+    "distinct_terms": [
+     "invoices",
+     "credit",
+     "statements",
+     "mechanics",
+     "applying",
+     "reconciliation",
+     "notice",
+     "issued"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 14,
+   "percent": 2
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$69.0 billion",
+    "context": "Aurelion and Novavault announced that they entered into a definitive transaction. Aurelion will acquire Novavault in a cash-and-stock transaction. The transaction was announced publicly through the joint press release ti",
+    "link": {
+     "doc_id": 8609,
+     "preview": "http://localhost:8765/view/8609?q=%2269.0+billion%22",
+     "line": 29
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$61.0 billion",
+    "context": "Aurelion and Novavault announced that they entered into a definitive transaction. Aurelion will acquire Novavault in a cash-and-stock transaction. The transaction was announced publicly through the joint press release ti",
+    "link": {
+     "doc_id": 8609,
+     "preview": "http://localhost:8765/view/8609?q=%2261.0+billion%22",
+     "line": 29
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$370,000,000",
+    "context": "The applicable commitment is: “Minimum Annual Cloud Credits Commitment: $185,000,000 per Contract Year.” This commitment applies to each Contract Year during the Renewal Term, for a Renewal Term total of $370,000,000 acr",
+    "link": {
+     "doc_id": 8599,
+     "preview": "http://localhost:8765/view/8599?q=%22370000000%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$185,000,000",
+    "context": "The applicable commitment is: “Minimum Annual Cloud Credits Commitment: $185,000,000 per Contract Year.” This commitment applies to each Contract Year during the Renewal Term, for a Renewal Term total of $370,000,000 acr",
+    "link": {
+     "doc_id": 8599,
+     "preview": "http://localhost:8765/view/8599?q=%22185000000%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$155,000,000",
+    "context": "The attached Helios letter is dated June 14, 2023. It states: “Helios reserves all rights arising from Novavault's failure to provide the contractually required 24-hour pre-announcement notice.” The letter demands transi",
+    "link": {
+     "doc_id": 8609,
+     "preview": "http://localhost:8765/view/8609?q=%22155000000%22",
+     "line": 13
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$155,000,000",
+    "context": "Helios demands transition credits of $155,000,000.",
+    "link": {
+     "doc_id": 8609,
+     "preview": "http://localhost:8765/view/8609?q=%22155000000%22",
+     "line": 77
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$155,000,000",
+    "context": "Helios demands transition credits in the amount of $155,000,000. Helios expects Novavault to confirm how the transition credits will be applied, credited, or otherwise accounted for under the Agreement. This demand is wi",
+    "link": {
+     "doc_id": 8615,
+     "preview": "http://localhost:8765/view/8615?q=%22155000000%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$155,000,000",
+    "context": "Please confirm receipt of this notice and identify the legal and commercial contacts responsible for resolving the Section 12.7 dispute. Please also provide any written notice or other materials Novavault contends satisf",
+    "link": {
+     "doc_id": 8615,
+     "preview": "http://localhost:8765/view/8615?q=%22155000000%22",
+     "line": 19
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$92,000,000",
+    "context": "Helios Cloud Platform LLC is sharing the current marketplace co-sell pipeline update for the Novavault Cloud on Helios co-sell program. As of May 30, 2023, the qualified co-sell pipeline currently stands at $92,000,000.",
+    "link": {
+     "doc_id": 8611,
+     "preview": "http://localhost:8765/view/8611?q=%2292000000%22",
+     "line": 4
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$92,000,000",
+    "context": "- Qualified co-sell pipeline: $92,000,000",
+    "link": {
+     "doc_id": 8611,
+     "preview": "http://localhost:8765/view/8611?q=%2292000000%22",
+     "line": 7
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$92,000,000",
+    "context": "We have attached Helios_Novavault_Cloud_on_Helios_Co-Sell_Pipeline_Update_2023-05-30.xlsx, which provides the marketplace co-sell pipeline roll-up for Novavault Cloud on Helios. The workbook includes sections for marketp",
+    "link": {
+     "doc_id": 8611,
+     "preview": "http://localhost:8765/view/8611?q=%2292000000%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$46,250,000",
+    "context": "As reflected in Schedule 1 of the Addendum, each full Contract Year is invoiced in four quarterly installments of $46,250,000. Helios is issuing the first Contract Year 3 renewal-term invoice dated June 1, 2023 in the am",
+    "link": {
+     "doc_id": 8599,
+     "preview": "http://localhost:8765/view/8599?q=%2246250000%22",
+     "line": 13
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "18%",
+    "occurrences": 2
+   }
+  ],
+  "dollar_range": [
+   "$142",
+   "$69.0B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 8598,
+   "file_name": "helios-api-and-trademark-license-review-notice.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/helios-api-and-trademark-license-review-notice.eml",
+   "preview": "http://localhost:8765/view/8598"
+  },
+  {
+   "doc_id": 8599,
+   "file_name": "helios-cloud-credits-renewal-statement.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/helios-cloud-credits-renewal-statement.eml",
+   "preview": "http://localhost:8765/view/8599"
+  },
+  {
+   "doc_id": 8609,
+   "file_name": "helios-collaboration-services-notice.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/helios-collaboration-services-notice.eml",
+   "preview": "http://localhost:8765/view/8609"
+  },
+  {
+   "doc_id": 8610,
+   "file_name": "helios-dpa-transaction-notice-and-response-thread.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/helios-dpa-transaction-notice-and-response-thread.eml",
+   "preview": "http://localhost:8765/view/8610"
+  },
+  {
+   "doc_id": 8611,
+   "file_name": "helios-marketplace-co-sell-pipeline-update.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/helios-marketplace-co-sell-pipeline-update.eml",
+   "preview": "http://localhost:8765/view/8611"
+  },
+  {
+   "doc_id": 8612,
+   "file_name": "helios-notice-regarding-change-of-control-announcement-timing.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/helios-notice-regarding-change-of-control-announcement-timing.eml",
+   "preview": "http://localhost:8765/view/8612"
+  },
+  {
+   "doc_id": 8613,
+   "file_name": "helios-platform-fee-credit-reservation.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/helios-platform-fee-credit-reservation.eml",
+   "preview": "http://localhost:8765/view/8613"
+  },
+  {
+   "doc_id": 8614,
+   "file_name": "helios-privacy-and-security-change-of-control-notice.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/helios-privacy-and-security-change-of-control-notice.eml",
+   "preview": "http://localhost:8765/view/8614"
+  },
+  {
+   "doc_id": 8615,
+   "file_name": "helios-section-12-7-transition-credit-notice.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/helios-section-12-7-transition-credit-notice.eml",
+   "preview": "http://localhost:8765/view/8615"
+  },
+  {
+   "doc_id": 8616,
+   "file_name": "helios-section-14-6-platform-fee-credit-notice.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/helios-section-14-6-platform-fee-credit-notice.eml",
+   "preview": "http://localhost:8765/view/8616"
+  }
+ ],
+ "search_text": "helios enterprise-software-diversification 5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents 10 documents (10 eml) in “5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents” share the phrase “helios”. Companies named in many of them: Helios Cloud Platform LLC, Novavault Systems, Inc., Aurelion Semiconductor Holdings, Inc. Wording they share: “From: Meredith Trask <meredith.trask@novavault.com>” They contain 14 dollar amounts, from $142 to $69.0B, and 2 percentages. They differ in their subject matter: for example helios-api-and-trademark-license-review-notice.eml stands out for license, review, alliance, trademark. subject cloud message platform novavault please notice systems transaction rights Helios Cloud Platform LLC Novavault Systems, Inc. Aurelion Semiconductor Holdings, Inc."
+}

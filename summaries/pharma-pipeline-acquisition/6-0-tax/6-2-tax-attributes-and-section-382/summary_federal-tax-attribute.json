@@ -1,0 +1,761 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/6-0-tax-6-2-tax-attributes-and-section-382/federal-tax-attribute",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "6.0 Tax/6.2 Tax Attributes and Section 382",
+ "cluster_phrase": "federal tax attribute",
+ "cluster_slug": "federal-tax-attribute",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “6.0 Tax/6.2 Tax Attributes and Section 382” share the phrase “federal tax attribute”. They run from 2021 to 2023. Companies named in many of them: Kestrel Biotherapeutics, Inc., Cascadia Oncology Corp. 2 workbooks with 30 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-federal-tax-attribute-schedule-and-carryforward-rollf stands out for unrestricted, computation, import, balanced.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "source",
+   "link",
+   "workbook",
+   "title",
+   "carryforward"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Cascadia Oncology Corp.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Reference",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Attribute Type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 102759,
+   "largest": 113614
+  },
+  "per_document": [
+   {
+    "doc_id": 25334,
+    "file_name": "fy2021-federal-tax-attribute-schedule-and-carryforward-rollforward.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "unrestricted",
+     "computation",
+     "import",
+     "balanced",
+     "operating",
+     "open",
+     "return",
+     "tcja"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00 Cover",
+      "01 Source Links",
+      "02 Carryforward Summary",
+      "03 NOL Rollforward"
+     ]
+    }
+   },
+   {
+    "doc_id": 25343,
+    "file_name": "q2-2023-federal-tax-attribute-rollforward-and-deal-model-export.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "united",
+     "states",
+     "export",
+     "model",
+     "transaction",
+     "deal",
+     "inputs",
+     "vintage"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Securities LLC",
+      "Kestrel Research Services LLC",
+      "Kestrel GmbH"
+     ],
+     "sheets": [
+      "00_Cover_Index",
+      "01_Group_Scope",
+      "02_Opening_Balance_Links",
+      "03_H1_Taxable_Loss_Estimate"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 30,
+  "formula_status": {
+   "computed": 2,
+   "ok": 6,
+   "unsupported": 22
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 25334,
+    "file_name": "fy2021-federal-tax-attribute-schedule-and-carryforward-rollforward.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "00 Cover",
+      "rows": 33,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source or Link"
+      ],
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=0"
+      }
+     },
+     {
+      "name": "01 Source Links",
+      "rows": 31,
+      "columns": 8,
+      "headers": [
+       "Source ID",
+       "Source Document",
+       "Source Effective Date",
+       "Source Sheet or Range",
+       "Attribute Category",
+       "Linked Amount",
+       "Link Formula (formula/text)",
+       "Link Status"
+      ],
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=1"
+      }
+     },
+     {
+      "name": "02 Carryforward Summary",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Attribute Category",
+       "Opening Balance from FY2020 Schedule",
+       "FY2021 Current-Year Generation or Addition",
+       "FY2021 Adjustments",
+       "FY2021 Utilization",
+       "Carryforward at 2021-12-31",
+       "Primary Restriction Code",
+       "Detail Tab"
+      ],
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=2"
+      }
+     },
+     {
+      "name": "03 NOL Rollforward",
+      "rows": 40,
+      "columns": 12,
+      "headers": [
+       "NOL Pool ID",
+       "Attribute Type",
+       "Origination Period",
+       "Entity Source",
+       "Opening Balance from FY2020 Schedule",
+       "FY2021 Federal Taxable Loss Addition",
+       "FY2021 NOL Utilization",
+       "FY2021 Other Adjustments"
+      ],
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=3"
+      }
+     },
+     {
+      "name": "04 NOL Detail by Year",
+      "rows": 62,
+      "columns": 12,
+      "headers": [
+       "NOL Detail ID",
+       "Origination Year",
+       "Rule Period",
+       "Source Entity",
+       "Opening Balance",
+       "Current-Year Addition",
+       "Utilization",
+       "Adjustment"
+      ],
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=4"
+      }
+     },
+     {
+      "name": "05 Credit Rollforward",
+      "rows": 34,
+      "columns": 12,
+      "headers": [
+       "Credit Pool ID",
+       "Credit Type",
+       "Origination Period",
+       "Entity Source",
+       "Opening Balance from FY2020 Schedule",
+       "FY2021 Current-Year Credit",
+       "FY2021 Credit Utilization",
+       "FY2021 Other Adjustments"
+      ],
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=5"
+      }
+     },
+     {
+      "name": "06 Credit Detail by Year",
+      "rows": 52,
+      "columns": 12,
+      "headers": [
+       "Credit Detail ID",
+       "Origination Year",
+       "Credit Category",
+       "Source Entity",
+       "Opening Balance",
+       "Current-Year Credit",
+       "Utilization",
+       "Adjustment"
+      ],
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=6"
+      }
+     },
+     {
+      "name": "07 163j Rollforward",
+      "rows": 27,
+      "columns": 11,
+      "headers": [
+       "163j Pool ID",
+       "Attribute Type",
+       "Origination Period",
+       "Entity Source",
+       "Opening Balance from FY2020 Schedule",
+       "FY2021 Disallowed Business Interest Addition",
+       "FY2021 Utilization",
+       "FY2021 Other Adjustments"
+      ],
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=7"
+      }
+     },
+     {
+      "name": "08 Entity Source Tracking",
+      "rows": 76,
+      "columns": 11,
+      "headers": [
+       "Entity Legal Name",
+       "EIN",
+       "Consolidated Role",
+       "Included Period Start",
+       "Included Period End",
+       "Attribute Category",
+       "Opening Source Amount",
+       "FY2021 Source Amount"
+      ],
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=8"
+      }
+     },
+     {
+      "name": "09 Restriction Code Register",
+      "rows": 16,
+      "columns": 7,
+      "headers": [
+       "Restriction Code",
+       "Restriction Code Description",
+       "Attribute Categories Covered",
+       "Entity Scope",
+       "Effective Date",
+       "Applies Through",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=9"
+      }
+     },
+     {
+      "name": "10 Source Data Import",
+      "rows": 109,
+      "columns": 10,
+      "headers": [
+       "Source Line ID",
+       "Entity Legal Name",
+       "EIN",
+       "Attribute Category",
+       "Source Period Type",
+       "Source Line Description",
+       "Amount",
+       "Source Document"
+      ],
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=10"
+      }
+     },
+     {
+      "name": "11 Reconciliations",
+      "rows": 46,
+      "columns": 7,
+      "headers": [
+       "Reconciliation Item",
+       "Expected Amount",
+       "Actual Amount",
+       "Difference",
+       "Status",
+       "Formula Reference",
+       "Linked Detail Tab"
+      ],
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 2,
+     "ok": 6,
+     "unsupported": 22
+    },
+    "formulas": [
+     {
+      "sheet": "01 Source Links",
+      "sheet_index": 1,
+      "cell": "G19",
+      "formula": "='10 Source Data Import'!$G$80",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=1"
+      }
+     },
+     {
+      "sheet": "01 Source Links",
+      "sheet_index": 1,
+      "cell": "G20",
+      "formula": "='10 Source Data Import'!$G$81",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=1"
+      }
+     },
+     {
+      "sheet": "01 Source Links",
+      "sheet_index": 1,
+      "cell": "G26",
+      "formula": "='04 NOL Detail by Year'!$I$62",
+      "status": "ok",
+      "result": "3272100000 (3,272,100,000)",
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=1"
+      }
+     },
+     {
+      "sheet": "01 Source Links",
+      "sheet_index": 1,
+      "cell": "G27",
+      "formula": "='06 Credit Detail by Year'!$I$52",
+      "status": "ok",
+      "result": "245500000 (245,500,000)",
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=1"
+      }
+     },
+     {
+      "sheet": "01 Source Links",
+      "sheet_index": 1,
+      "cell": "G28",
+      "formula": "='07 163j Rollforward'!$I$27",
+      "status": "ok",
+      "result": "54800000 (54,800,000)",
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=1"
+      }
+     },
+     {
+      "sheet": "01 Source Links",
+      "sheet_index": 1,
+      "cell": "G31",
+      "formula": "=SUM('11 Reconciliations'!$D:$D)",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 25334,
+       "preview": "http://localhost:8765/view/25334",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25334&idx=1"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 25343,
+    "file_name": "q2-2023-federal-tax-attribute-rollforward-and-deal-model-export.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 46,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Reference",
+       "Effective Date",
+       "Folder"
+      ],
+      "link": {
+       "doc_id": 25343,
+       "preview": "http://localhost:8765/view/25343",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25343&idx=0"
+      }
+     },
+     {
+      "name": "01_Group_Scope",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Legal Entity Name",
+       "Short Name",
+       "Federal Tax Role",
+       "Legal Jurisdiction",
+       "Parent Entity",
+       "Federal Consolidated Group Inclusion",
+       "US EIN",
+       "Delaware File No."
+      ],
+      "link": {
+       "doc_id": 25343,
+       "preview": "http://localhost:8765/view/25343",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25343&idx=1"
+      }
+     },
+     {
+      "name": "02_Opening_Balance_Links",
+      "rows": 36,
+      "columns": 11,
+      "headers": [
+       "Attribute Type",
+       "Jurisdiction",
+       "Entity / Group",
+       "Opening Balance Label",
+       "FY2022 Source Schedule",
+       "Source Effective Date",
+       "Beginning FY2023 Carryforward USD",
+       "Source Link Type"
+      ],
+      "link": {
+       "doc_id": 25343,
+       "preview": "http://localhost:8765/view/25343",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25343&idx=2"
+      }
+     },
+     {
+      "name": "03_H1_Taxable_Loss_Estimate",
+      "rows": 27,
+      "columns": 11,
+      "headers": [
+       "Line ID",
+       "Estimate Component",
+       "Entity / Group",
+       "Jurisdiction",
+       "Period",
+       "Source Sheet / Input",
+       "Federal Taxable Income / (Loss) USD",
+       "Federal NOL Addition USD"
+      ],
+      "link": {
+       "doc_id": 25343,
+       "preview": "http://localhost:8765/view/25343",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25343&idx=3"
+      }
+     },
+     {
+      "name": "04_Federal_NOL_Rollforward",
+      "rows": 26,
+      "columns": 13,
+      "headers": [
+       "Attribute Class",
+       "Jurisdiction",
+       "Entity / Group",
+       "Vintage / Period",
+       "Restriction Code Ref",
+       "Attribute Source Label",
+       "Beginning Carryforward USD",
+       "Generated in H1 2023 USD"
+      ],
+      "link": {
+       "doc_id": 25343,
+       "preview": "http://localhost:8765/view/25343",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25343&idx=4"
+      }
+     },
+     {
+      "name": "05_Federal_Credit_Rollforward",
+      "rows": 19,
+      "columns": 12,
+      "headers": [
+       "Credit Attribute Type",
+       "Jurisdiction",
+       "Entity / Group",
+       "Period / Vintage",
+       "Restriction Code Ref",
+       "Attribute Source Label",
+       "Beginning Carryforward USD",
+       "Generated in H1 2023 USD"
+      ],
+      "link": {
+       "doc_id": 25343,
+       "preview": "http://localhost:8765/view/25343",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25343&idx=5"
+      }
+     },
+     {
+      "name": "06_Section163j_Rollforward",
+      "rows": 15,
+      "columns": 13,
+      "headers": [
+       "Interest Attribute Type",
+       "Jurisdiction",
+       "Entity / Group",
+       "Period / Vintage",
+       "Restriction Code Ref",
+       "Attribute Source Label",
+       "Beginning Carryforward USD",
+       "Current-Year Disallowed Interest USD"
+      ],
+      "link": {
+       "doc_id": 25343,
+       "preview": "http://localhost:8765/view/25343",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25343&idx=6"
+      }
+     },
+     {
+      "name": "07_Restriction_Code_Matrix",
+      "rows": 39,
+      "columns": 12,
+      "headers": [
+       "Restriction Matrix Row ID",
+       "Attribute Type",
+       "Entity / Group",
+       "FY2022 Restriction Code",
+       "FY2022 Restriction Code Description",
+       "FY2022 Code Source",
+       "Q2 2023 Attribute Balance USD",
+       "Balance Date"
+      ],
+      "link": {
+       "doc_id": 25343,
+       "preview": "http://localhost:8765/view/25343",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25343&idx=7"
+      }
+     },
+     {
+      "name": "08_Attribute_Source_Register",
+      "rows": 47,
+      "columns": 10,
+      "headers": [
+       "Attribute Source Label",
+       "Attribute Type",
+       "Source Category",
+       "Source Document / Workbook",
+       "Source Effective Date",
+       "Entity / Group",
+       "Jurisdiction",
+       "Amount USD"
+      ],
+      "link": {
+       "doc_id": 25343,
+       "preview": "http://localhost:8765/view/25343",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25343&idx=8"
+      }
+     },
+     {
+      "name": "09_Deal_Model_Export",
+      "rows": 43,
+      "columns": 9,
+      "headers": [
+       "Export Field Name",
+       "Export Field Description",
+       "Value",
+       "Unit",
+       "Data Type",
+       "As-of Date",
+       "Source Sheet",
+       "Restriction Matrix Ref"
+      ],
+      "link": {
+       "doc_id": 25343,
+       "preview": "http://localhost:8765/view/25343",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25343&idx=9"
+      }
+     },
+     {
+      "name": "10_Section382_Input_Status",
+      "rows": 44,
+      "columns": 10,
+      "headers": [
+       "Input Category",
+       "Input Field",
+       "Value",
+       "Unit",
+       "Source / Reference",
+       "As-of Date",
+       "Model Use",
+       "Restriction Matrix Link"
+      ],
+      "link": {
+       "doc_id": 25343,
+       "preview": "http://localhost:8765/view/25343",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25343&idx=10"
+      }
+     },
+     {
+      "name": "11_Control_Checks",
+      "rows": 51,
+      "columns": 7,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Source A",
+       "Source B",
+       "Amount / Value A",
+       "Amount / Value B",
+       "Difference / Result"
+      ],
+      "link": {
+       "doc_id": 25343,
+       "preview": "http://localhost:8765/view/25343",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25343&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25334,
+   "file_name": "fy2021-federal-tax-attribute-schedule-and-carryforward-rollforward.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.2 Tax Attributes and Section 382/fy2021-federal-tax-attribute-schedule-and-carryforward-rollforward.xlsx",
+   "preview": "http://localhost:8765/view/25334"
+  },
+  {
+   "doc_id": 25343,
+   "file_name": "q2-2023-federal-tax-attribute-rollforward-and-deal-model-export.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.2 Tax Attributes and Section 382/q2-2023-federal-tax-attribute-rollforward-and-deal-model-export.xlsx",
+   "preview": "http://localhost:8765/view/25343"
+  }
+ ],
+ "search_text": "federal tax attribute pharma-pipeline-acquisition 6.0 Tax/6.2 Tax Attributes and Section 382 2 documents (2 xlsx) in “6.0 Tax/6.2 Tax Attributes and Section 382” share the phrase “federal tax attribute”. They run from 2021 to 2023. Companies named in many of them: Kestrel Biotherapeutics, Inc., Cascadia Oncology Corp. 2 workbooks with 30 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-federal-tax-attribute-schedule-and-carryforward-rollf stands out for unrestricted, computation, import, balanced. cover field text value date source link workbook title carryforward Kestrel Biotherapeutics, Inc. Cascadia Oncology Corp."
+}

@@ -1,0 +1,655 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/3-0-financial-information-3-1-audited-financials-budgets-and-management-reportin/and-retail-media",
+ "deal": "grocery-horizontal-merger",
+ "folder": "3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting",
+ "cluster_phrase": "and retail media",
+ "cluster_slug": "and-retail-media",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting” share the phrase “and retail media”. They run from 2021 to 2024. Companies named in many of them: Northwind Beverages Bottling, Inc., Cottonwood Retail Operations, LLC, Consolidated Snacks Corporation. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-fy2023-vendor-spend-threshold-and-retail-media-accoun stands out for receipts, account, factor, excl.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "effective",
+   "date",
+   "title",
+   "vendor",
+   "spend"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Northwind Beverages Bottling, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Consolidated Snacks Corporation",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Unit",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula or Source",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 31921,
+   "largest": 59752
+  },
+  "per_document": [
+   {
+    "doc_id": 14659,
+    "file_name": "fy2021-fy2023-vendor-spend-threshold-and-retail-media-account-48210-gl.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "receipts",
+     "account",
+     "factor",
+     "excl",
+     "posting",
+     "credit",
+     "quarterly",
+     "accrual"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook_Control",
+      "Entity_Account_Coverage",
+      "Vendor_Master",
+      "FY2023_Gross_Purchases"
+     ]
+    }
+   },
+   {
+    "doc_id": 14690,
+    "file_name": "fy2024-vendor-allowance-and-retail-media-income-budget.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "budget",
+     "platform",
+     "allowance",
+     "program",
+     "funding",
+     "monthly",
+     "programs",
+     "coupon"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Companies, Inc."
+     ],
+     "sheets": [
+      "00 Cover & Control",
+      "01 Fiscal Calendar",
+      "02 Executive Summary",
+      "03 Income Category Map"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 15381,
+    "refs": 16,
+    "link": {
+     "doc_id": 15381,
+     "preview": "http://localhost:8765/view/15381"
+    }
+   },
+   {
+    "doc_id": 15382,
+    "refs": 5,
+    "link": {
+     "doc_id": 15382,
+     "preview": "http://localhost:8765/view/15382"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 14659,
+    "file_name": "fy2021-fy2023-vendor-spend-threshold-and-retail-media-account-48210-gl.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 17,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Effective Date / As-of Date",
+       "Workbook Note"
+      ],
+      "link": {
+       "doc_id": 14659,
+       "preview": "http://localhost:8765/view/14659",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14659&idx=0"
+      }
+     },
+     {
+      "name": "Entity_Account_Coverage",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "Reporting Entity",
+       "Fiscal Years Covered",
+       "Account Number",
+       "Account Name",
+       "Account Type",
+       "Receipt Type",
+       "GL Coverage Description",
+       "Default Apportionment Category"
+      ],
+      "link": {
+       "doc_id": 14659,
+       "preview": "http://localhost:8765/view/14659",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14659&idx=1"
+      }
+     },
+     {
+      "name": "Vendor_Master",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Vendor Legal Name",
+       "Short Name",
+       "Counterparty Type",
+       "Business Relationship",
+       "FY2023 Gross Purchases USD millions",
+       "Account 48210 Annual Fees Covered",
+       "Fiscal Years for Account 48210 Coverage"
+      ],
+      "link": {
+       "doc_id": 14659,
+       "preview": "http://localhost:8765/view/14659",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14659&idx=2"
+      }
+     },
+     {
+      "name": "FY2023_Gross_Purchases",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Reporting Entity",
+       "Fiscal Year",
+       "Vendor Legal Name",
+       "Vendor Short Name",
+       "Spend Type",
+       "Gross Purchases USD millions",
+       "Source Population"
+      ],
+      "link": {
+       "doc_id": 14659,
+       "preview": "http://localhost:8765/view/14659",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14659&idx=3"
+      }
+     },
+     {
+      "name": "Account_48210_GL_Detail",
+      "rows": 46,
+      "columns": 14,
+      "headers": [
+       "Reporting Entity",
+       "Fiscal Year",
+       "Fiscal Period / Close Reference",
+       "Vendor Legal Name",
+       "Vendor Short Name",
+       "Account Number",
+       "Account Name",
+       "Receipt Type"
+      ],
+      "link": {
+       "doc_id": 14659,
+       "preview": "http://localhost:8765/view/14659",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14659&idx=4"
+      }
+     },
+     {
+      "name": "Account_48210_Annual_Summary",
+      "rows": 10,
+      "columns": 9,
+      "headers": [
+       "Reporting Entity",
+       "Fiscal Year",
+       "Vendor Legal Name",
+       "Vendor Short Name",
+       "Account Number",
+       "Account Name",
+       "Fee Description",
+       "Account 48210 Fees USD millions"
+      ],
+      "link": {
+       "doc_id": 14659,
+       "preview": "http://localhost:8765/view/14659",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14659&idx=5"
+      }
+     },
+     {
+      "name": "Apportionment_Category_Map",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Reporting Entity",
+       "Fiscal Year",
+       "Account Number",
+       "Account Name",
+       "Account 48210 Receipts USD millions",
+       "Apportionment Category",
+       "California Sales-Factor Numerator USD millions",
+       "Colorado Sales-Factor Numerator USD millions"
+      ],
+      "link": {
+       "doc_id": 14659,
+       "preview": "http://localhost:8765/view/14659",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14659&idx=6"
+      }
+     },
+     {
+      "name": "State_Numerator_Detail",
+      "rows": 16,
+      "columns": 8,
+      "headers": [
+       "Reporting Entity",
+       "Fiscal Year",
+       "State",
+       "Account Number",
+       "Account Name",
+       "Apportionment Category",
+       "Account 48210 Receipts USD millions",
+       "Sales-Factor Numerator USD millions"
+      ],
+      "link": {
+       "doc_id": 14659,
+       "preview": "http://localhost:8765/view/14659",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14659&idx=7"
+      }
+     },
+     {
+      "name": "Customer_Impression_Mix",
+      "rows": 8,
+      "columns": 4,
+      "headers": [
+       "Location Category",
+       "Customer-Impression Mix Percentage",
+       "Location Group",
+       "Report Context"
+      ],
+      "link": {
+       "doc_id": 14659,
+       "preview": "http://localhost:8765/view/14659",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14659&idx=8"
+      }
+     },
+     {
+      "name": "Reconciliation_Controls",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Control Name",
+       "Fiscal Year / Period",
+       "Formula or Source",
+       "Result",
+       "Unit"
+      ],
+      "link": {
+       "doc_id": 14659,
+       "preview": "http://localhost:8765/view/14659",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14659&idx=9"
+      }
+     },
+     {
+      "name": "Disclosure_Schedule_Crosswalk",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Vendor Legal Name",
+       "Short Name",
+       "Workbook Coverage",
+       "Company Disclosure Schedule Section",
+       "Schedule Category / Relationship",
+       "Related Workbook Sheet"
+      ],
+      "link": {
+       "doc_id": 14659,
+       "preview": "http://localhost:8765/view/14659",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14659&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 14690,
+    "file_name": "fy2024-vendor-allowance-and-retail-media-income-budget.xlsx",
+    "sheet_count": 16,
+    "sheets": [
+     {
+      "name": "00 Cover & Control",
+      "rows": 26,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Source or Link",
+       "Responsible Party"
+      ],
+      "link": {
+       "doc_id": 14690,
+       "preview": "http://localhost:8765/view/14690",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14690&idx=0"
+      }
+     },
+     {
+      "name": "01 Fiscal Calendar",
+      "rows": 14,
+      "columns": 7,
+      "headers": [
+       "Fiscal Period",
+       "Quarter",
+       "Period Start Date",
+       "Period End Date",
+       "Weeks",
+       "Monthly Budget Column",
+       "Income Budget Column"
+      ],
+      "link": {
+       "doc_id": 14690,
+       "preview": "http://localhost:8765/view/14690",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14690&idx=1"
+      }
+     },
+     {
+      "name": "02 Executive Summary",
+      "rows": 38,
+      "columns": 8,
+      "headers": [
+       "Metric",
+       "FY2023 Actual or Reference",
+       "FY2024 Budget",
+       "Unit",
+       "Change vs FY2023 or Reference",
+       "Change %",
+       "Source Sheet",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 14690,
+       "preview": "http://localhost:8765/view/14690",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14690&idx=2"
+      }
+     },
+     {
+      "name": "03 Income Category Map",
+      "rows": 12,
+      "columns": 8,
+      "headers": [
+       "Income Category",
+       "Income Family",
+       "P&L Presentation",
+       "Program Term Label",
+       "Retail Media Platform Component",
+       "FY2024 Budget $M",
+       "Primary Source Sheet",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 14690,
+       "preview": "http://localhost:8765/view/14690",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14690&idx=3"
+      }
+     },
+     {
+      "name": "04 Category Summary",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "Income Category",
+       "Income Family",
+       "FY2024 Budget $M",
+       "Percent of Total",
+       "P&L Mapping",
+       "Retail Media Platform Component",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 14690,
+       "preview": "http://localhost:8765/view/14690",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14690&idx=4"
+      }
+     },
+     {
+      "name": "05 Counterparty Budget",
+      "rows": 19,
+      "columns": 13,
+      "headers": [
+       "Program ID",
+       "Counterparty Name",
+       "Counterparty Short Name",
+       "Program / Budget Line",
+       "Scan-back Allowances $M",
+       "Slotting $M",
+       "Feature/Display Payments $M",
+       "Category-Captain Services $M"
+      ],
+      "link": {
+       "doc_id": 14690,
+       "preview": "http://localhost:8765/view/14690",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14690&idx=5"
+      }
+     },
+     {
+      "name": "06 Monthly Category Budget",
+      "rows": 10,
+      "columns": 16,
+      "headers": [
+       "Income Category",
+       "P&L Mapping",
+       "P01 $M",
+       "P02 $M",
+       "P03 $M",
+       "P04 $M",
+       "P05 $M",
+       "P06 $M"
+      ],
+      "link": {
+       "doc_id": 14690,
+       "preview": "http://localhost:8765/view/14690",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14690&idx=6"
+      }
+     },
+     {
+      "name": "07 ConSnack Detail",
+      "rows": 15,
+      "columns": 9,
+      "headers": [
+       "Component ID",
+       "Counterparty Name",
+       "Counterparty Short Name",
+       "Agreement / Program Reference",
+       "Income Category",
+       "FY2023 Ledger Reference",
+       "FY2024 Budget $M",
+       "P&L Mapping"
+      ],
+      "link": {
+       "doc_id": 14690,
+       "preview": "http://localhost:8765/view/14690",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14690&idx=7"
+      }
+     },
+     {
+      "name": "08 Riverwell Detail",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Component ID",
+       "Counterparty Name",
+       "Counterparty Short Name",
+       "Agreement / Program Reference",
+       "Income Category",
+       "FY2024 Budget $M",
+       "P&L Mapping",
+       "Source / Cross-Reference"
+      ],
+      "link": {
+       "doc_id": 14690,
+       "preview": "http://localhost:8765/view/14690",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14690&idx=8"
+      }
+     },
+     {
+      "name": "09 Northwind Detail",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Component ID",
+       "Counterparty Name",
+       "Counterparty Short Name",
+       "Agreement / Program Reference",
+       "Income Category",
+       "FY2024 Budget $M",
+       "P&L Mapping",
+       "Source / Cross-Reference"
+      ],
+      "link": {
+       "doc_id": 14690,
+       "preview": "http://localhost:8765/view/14690",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14690&idx=9"
+      }
+     },
+     {
+      "name": "10 Retail Media Platform",
+      "rows": 16,
+      "columns": 17,
+      "headers": [
+       "Retail Media ID",
+       "Program Component",
+       "Counterparty / Program Group",
+       "P01 $M",
+       "P02 $M",
+       "P03 $M",
+       "P04 $M",
+       "P05 $M"
+      ],
+      "link": {
+       "doc_id": 14690,
+       "preview": "http://localhost:8765/view/14690",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14690&idx=10"
+      }
+     },
+     {
+      "name": "11 Monthly Counterparty",
+      "rows": 13,
+      "columns": 16,
+      "headers": [
+       "Counterparty / Program Group",
+       "Budget Line",
+       "P01 $M",
+       "P02 $M",
+       "P03 $M",
+       "P04 $M",
+       "P05 $M",
+       "P06 $M"
+      ],
+      "link": {
+       "doc_id": 14690,
+       "preview": "http://localhost:8765/view/14690",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14690&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14659,
+   "file_name": "fy2021-fy2023-vendor-spend-threshold-and-retail-media-account-48210-gl.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting/fy2021-fy2023-vendor-spend-threshold-and-retail-media-account-48210-gl.xlsx",
+   "preview": "http://localhost:8765/view/14659"
+  },
+  {
+   "doc_id": 14690,
+   "file_name": "fy2024-vendor-allowance-and-retail-media-income-budget.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting/fy2024-vendor-allowance-and-retail-media-income-budget.xlsx",
+   "preview": "http://localhost:8765/view/14690"
+  }
+ ],
+ "search_text": "and retail media grocery-horizontal-merger 3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting 2 documents (2 xlsx) in “3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting” share the phrase “and retail media”. They run from 2021 to 2024. Companies named in many of them: Northwind Beverages Bottling, Inc., Cottonwood Retail Operations, LLC, Consolidated Snacks Corporation. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-fy2023-vendor-spend-threshold-and-retail-media-accoun stands out for receipts, account, factor, excl. workbook control field text value effective date title vendor spend Northwind Beverages Bottling, Inc. Cottonwood Retail Operations, LLC Consolidated Snacks Corporation"
+}

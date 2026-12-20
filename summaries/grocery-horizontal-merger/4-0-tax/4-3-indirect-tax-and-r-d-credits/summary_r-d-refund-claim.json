@@ -1,0 +1,180 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/4-0-tax-4-3-indirect-tax-and-r-d-credits/r-d-refund-claim",
+ "deal": "grocery-horizontal-merger",
+ "folder": "4.0 Tax/4.3 Indirect Tax and R&D Credits",
+ "cluster_phrase": "r d refund claim",
+ "cluster_slug": "r-d-refund-claim",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “r d refund claim”. They run from 2024-06-28 to 2024-07-30. Companies named in many of them: Cottonwood Companies, Inc. They contain 3 dollar amounts, from $9.4M to $242.3M, and 0 percentages. They differ in their subject matter: for example 2024-07-30-r-d-refund-claim-exam-readiness-correspondence.em stands out for systems, owner, matrix, source.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "substantiation",
+   "message",
+   "type",
+   "following",
+   "support",
+   "status",
+   "cottonwood",
+   "amended",
+   "federal"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-06-28",
+   "2024-07-30"
+  ],
+  "size_chars": {
+   "smallest": 1276,
+   "largest": 7538
+  },
+  "per_document": [
+   {
+    "doc_id": 15050,
+    "file_name": "2024-06-28-r-d-refund-claim-support-follow-up.eml",
+    "date": "2024-06-28",
+    "distinct_terms": [
+     "projects",
+     "diligence"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$9,400,000",
+      "$13,200,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 15053,
+    "file_name": "2024-07-30-r-d-refund-claim-exam-readiness-correspondence.eml",
+    "date": "2024-07-30",
+    "distinct_terms": [
+     "systems",
+     "owner",
+     "matrix",
+     "source",
+     "review",
+     "return",
+     "credit",
+     "table"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Amended return copies",
+      "2. Amended-claim project matrix",
+      "3. Cost-center GL tie-outs",
+      "4. Technical interview summaries"
+     ],
+     "numbers": [
+      "$242,300,000"
+     ],
+     "companies": [
+      "Cottonwood Retail Operations, LLC",
+      "Cottonwood IP Holdings, LLC",
+      "Cottonwood Companies Inc"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 3
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$242,300,000",
+    "context": "- filed federal income tax after credits: $242,300,000",
+    "link": {
+     "doc_id": 15053,
+     "preview": "http://localhost:8765/view/15053?q=%22242300000%22",
+     "line": 21
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$13,200,000",
+    "context": "For the current amended federal R&D refund claim files, the 2020 amended claim seeks $9,400,000 and the 2021 amended claim seeks $13,200,000. The 2020 amended federal R&D refund claim package lists six projects; the 2021",
+    "link": {
+     "doc_id": 15050,
+     "preview": "http://localhost:8765/view/15050?q=%2213200000%22",
+     "line": 7
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$9,400,000",
+    "context": "For the current amended federal R&D refund claim files, the 2020 amended claim seeks $9,400,000 and the 2021 amended claim seeks $13,200,000. The 2020 amended federal R&D refund claim package lists six projects; the 2021",
+    "link": {
+     "doc_id": 15050,
+     "preview": "http://localhost:8765/view/15050?q=%229400000%22",
+     "line": 7
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$9.4M",
+   "$242.3M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 15050,
+   "file_name": "2024-06-28-r-d-refund-claim-support-follow-up.eml",
+   "type": "eml",
+   "date": "2024-06-28",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/2024-06-28-r-d-refund-claim-support-follow-up.eml",
+   "preview": "http://localhost:8765/view/15050"
+  },
+  {
+   "doc_id": 15053,
+   "file_name": "2024-07-30-r-d-refund-claim-exam-readiness-correspondence.eml",
+   "type": "eml",
+   "date": "2024-07-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/2024-07-30-r-d-refund-claim-exam-readiness-correspondence.eml",
+   "preview": "http://localhost:8765/view/15053"
+  }
+ ],
+ "search_text": "r d refund claim grocery-horizontal-merger 4.0 Tax/4.3 Indirect Tax and R&D Credits 2 documents (2 eml) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “r d refund claim”. They run from 2024-06-28 to 2024-07-30. Companies named in many of them: Cottonwood Companies, Inc. They contain 3 dollar amounts, from $9.4M to $242.3M, and 0 percentages. They differ in their subject matter: for example 2024-07-30-r-d-refund-claim-exam-readiness-correspondence.em stands out for systems, owner, matrix, source. subject substantiation message type following support status cottonwood amended federal Cottonwood Companies, Inc."
+}

@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "restaurant-pe-buyout",
+ "company": "Meridian House Studio Ltd.",
+ "company_names_in_group": ["Meridian House Studio Ltd."],
+ "year": 2023,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 4, "rows": 226, "formulas": 0, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 0, "most_common_sheet_names": [["Cover & Control", 1], ["Parties & Roles", 1], ["Agreement References", 1], ["Master Asset Register", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":31718,"file_name":"international-local-market-campaign-asset-register-2022-2023.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/12.0 Marketing Advertising Funds and Consumer Product Compliance/12.1 Advertising Funds and Campaign Assets/international-local-market-campaign-asset-register-2022-2023.xlsx","sheet_count":4,"formulas":0,"formulas_that_differ":0,"sheets":[{"index":0,"name":"Cover & Control","rows":23,"columns":3,"column_headers":["Field","Value","Linked Sheet or Named Range"],"formulas":0,"formulas_that_differ":0},{"index":1,"name":"Parties & Roles","rows":9,"columns":6,"column_headers":["Name","Type","Role in Register","Market or Scope","Workbook Responsibility","Primary Sheet References"],"formulas":0,"formulas_that_differ":0},{"index":2,"name":"Agreement References","rows":13,"columns":5,"column_headers":["Document","Effective Date","Section or Schedule","Register Field or Process Supported","Workbook Implementation"],"formulas":0,"formulas_that_differ":0},{"index":3,"name":"Master Asset Register","rows":181,"columns":30,"column_headers":["Market","Campaign Name","Asset Family ID","Asset ID","Language","Language Version","Asset Type","Local User Entity","Funding Source","Permitted Territory","Storage Location","Approval Status (status)","Global Brand Approver","Localization Studio","Regional Advertising Subaccount"],"formulas":0,"formulas_that_differ":0}],"sheet_links":[]}
+ ]
+}

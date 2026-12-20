@@ -1,0 +1,629 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/8-0-pharmacy-healthcare-and-regulated-operations-8-2-pbm-340b-and-pharmacy-reimb/pharmacy",
+ "deal": "grocery-horizontal-merger",
+ "folder": "8.0 Pharmacy Healthcare and Regulated Operations/8.2 PBM 340B and Pharmacy Reimbursement",
+ "cluster_phrase": "pharmacy",
+ "cluster_slug": "pharmacy",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “8.0 Pharmacy Healthcare and Regulated Operations/8.2 PBM 340B and Pharmacy Reimbursement” share the phrase “pharmacy”. Companies named in many of them: Cottonwood Retail Operations, LLC. They contain 111 dollar amounts, from $1 to $4.2M, and 10 percentages. 31 tables in 2 documents. They differ in their subject matter: for example western-labor-health-plan-pharmacy-reversal-audit-april-2024 stands out for lines, reconciliation, holdback, matching.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "western",
+   "labor",
+   "health",
+   "plan",
+   "reversal",
+   "audit",
+   "april",
+   "recoupment",
+   "notices",
+   "notice"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 82884,
+   "largest": 88952
+  },
+  "per_document": [
+   {
+    "doc_id": 16112,
+    "file_name": "western-labor-health-plan-pharmacy-reversal-audit-april-2024.docx",
+    "date": "2024",
+    "distinct_terms": [
+     "lines",
+     "reconciliation",
+     "holdback",
+     "matching",
+     "replacement",
+     "workbook",
+     "credit",
+     "production"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Cover Summary",
+      "Packet Contents",
+      "1.  Incoming pharmacy reversal audit notice from Western Labor Health Plan.",
+      "2.  Preliminary claim population and summary schedules."
+     ],
+     "numbers": [
+      "$4,200,000",
+      "$750,000",
+      "$4,200,000",
+      "$750,000"
+     ],
+     "companies": [
+      "Federated Health Networks, Inc.",
+      "PSAO Alliance Cooperative, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 16113,
+    "file_name": "western-states-pharmacy-benefit-administrators-retail-pharmacy-network.docx",
+    "date": null,
+    "distinct_terms": [
+     "states",
+     "drug",
+     "dispensing",
+     "eligible",
+     "participating",
+     "means",
+     "manual",
+     "rules"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "RETAIL PHARMACY NETWORK AGREEMENT",
+      "Effective as of April 1, 2022",
+      "Preamble",
+      "Recitals"
+     ],
+     "numbers": [
+      "16.10%",
+      "11.25%",
+      "$1.00",
+      "$6.50"
+     ],
+     "companies": [
+      "Western States Pharmacy Benefit Administrators, Inc.",
+      "Cottonwood Specialty Rx, LLC",
+      "Cottonwood Companies, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 111,
+   "percent": 10,
+   "quantity": 4
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$4,200,000",
+    "context": "$4,200,000",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%224200000%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4,200,000",
+    "context": "Re: Western Labor Health Plan Pharmacy Reversal Audit Notice — Audit Period January 1, 2022 through December 31, 2023 — Preliminary Reversal Audit Amount $4,200,000",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%224200000%22",
+     "line": 197
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4,200,000,",
+    "context": "This correspondence concerns retail pharmacy claim reversals, member reimbursement reversals and payer-remittance matching for union-plan retail pharmacy claims submitted by Cottonwood Retail Operations, LLC network phar",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%224200000%22",
+     "line": 200
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4,200,000",
+    "context": "The preliminary reversal audit amount is $4,200,000.",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%224200000%22",
+     "line": 234
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4,200,000",
+    "context": "The preliminary category totals tie to the $4,200,000 preliminary reversal audit amount stated in the April 18, 2024 notice. The Plan has not made a final claim-by-claim determination before review of Cottonwood’s respon",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%224200000%22",
+     "line": 352
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4,200,000",
+    "context": "The detailed claim schedule ties to the $4,200,000 preliminary amount. The electronic claim population master is organized using the following fields. Cottonwood should preserve these fields in its response workbook and ",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%224200000%22",
+     "line": 355
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4,200,000",
+    "context": "The following sample extract illustrates the claim population format used in the electronic schedule. The full claim population is provided through secure file transfer and reconciles to the $4,200,000 preliminary amount",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%224200000%22",
+     "line": 422
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4,200,000,",
+    "context": "Cottonwood understands that the audit is made under the Western Labor Health Plan pharmacy services agreement and concerns union-plan retail pharmacy claims submitted by Cottonwood Retail Operations, LLC network pharmaci",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%224200000%22",
+     "line": 825
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4,200,000",
+    "context": "Cottonwood Retail Operations, LLC submits this response to Western Labor Health Plan’s April 18, 2024 pharmacy reversal audit notice. The preliminary reversal audit amount stated in the notice is $4,200,000.",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%224200000%22",
+     "line": 863
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4,200,000",
+    "context": "2.  The holdback would not be treated as final settlement of the $4,200,000 preliminary reversal audit amount.",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%224200000%22",
+     "line": 878
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4,200,000",
+    "context": "Cottonwood proposes a $750,000 documentation holdback while claim-level support is reviewed. The holdback applies during review of unresolved claim lines and is not a final admission of the $4,200,000 preliminary reversa",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%224200000%22",
+     "line": 1032
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4,200,000",
+    "context": "The original $4,200,000 preliminary reversal audit amount",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%224200000%22",
+     "line": 1044
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "16.10%",
+    "occurrences": 5
+   },
+   {
+    "text": "11.25%",
+    "occurrences": 5
+   }
+  ],
+  "dollar_range": [
+   "$1",
+   "$4.2M"
+  ]
+ },
+ "tables": {
+  "count": 31,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 16113,
+    "file_name": "western-states-pharmacy-benefit-administrators-retail-pharmacy-network.docx",
+    "table_index": 2,
+    "rows": 21,
+    "columns": 10,
+    "header": [
+     "Store No.",
+     "Pharmacy Name",
+     "Address",
+     "City/State/ZIP",
+     "NPI",
+     "NCPDP/NABP No.",
+     "State Pharmacy Permit",
+     "DEA Registration",
+     "Effective Date",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "0101",
+      "Cottonwood Pharmacy Denver Speer",
+      "1725 Speer Reservoir Drive",
+      "Denver, CO 80211",
+      "1841290764",
+      "0624517",
+      "CO-PH-010331",
+      "FC7312104"
+     ],
+     [
+      "0102",
+      "Cottonwood Pharmacy Capitol Hill",
+      "901 E Colfax Avenue",
+      "Denver, CO 80218",
+      "1972584302",
+      "0624529",
+      "CO-PH-010344",
+      "FC7312116"
+     ]
+    ],
+    "introduced_by": "The following locations are Participating Pharmacies for purposes of the Agreement, subject to credentialing and ongoing network eligibility",
+    "summary": "21 rows x 10 columns: Store No., Pharmacy Name, Address, City/State/ZIP, NPI, NCPDP/NABP No.",
+    "link": {
+     "doc_id": 16113,
+     "preview": "http://localhost:8765/view/16113?q=%22Store+No.%22"
+    }
+   },
+   {
+    "doc_id": 16112,
+    "file_name": "western-labor-health-plan-pharmacy-reversal-audit-april-2024.docx",
+    "table_index": 1,
+    "rows": 54,
+    "columns": 2,
+    "header": [
+     "Section",
+     "Title"
+    ],
+    "first_rows": [
+     [
+      "Cover",
+      "Document Cover Page"
+     ],
+     [
+      "TOC",
+      "Table of Contents"
+     ]
+    ],
+    "introduced_by": "Table of Contents",
+    "summary": "54 rows x 2 columns: Section, Title",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%22Section%22"
+    }
+   },
+   {
+    "doc_id": 16112,
+    "file_name": "western-labor-health-plan-pharmacy-reversal-audit-april-2024.docx",
+    "table_index": 7,
+    "rows": 4,
+    "columns": 21,
+    "header": [
+     "Western Labor Health Plan Claim Control Number",
+     "Cottonwood Pharmacy Claim Reference",
+     "Store Identifier",
+     "Prescription Number",
+     "Fill Number",
+     "Member Identifier, Masked",
+     "Date of Service",
+     "Original Paid Date",
+     "Original Paid Amount",
+     "Reversal Transaction Date"
+    ],
+    "first_rows": [
+     [
+      "WLHP-2022-0001842",
+      "CWD-RX-22-491884",
+      "DEN-0142",
+      "7391842",
+      "1",
+      "MBR-4821XX",
+      "2022-02-14",
+      "2022-02-18"
+     ],
+     [
+      "WLHP-2022-0007730",
+      "CWD-RX-22-883110",
+      "SLC-0208",
+      "8401130",
+      "0",
+      "MBR-7194XX",
+      "2022-07-05",
+      "2022-07-08"
+     ]
+    ],
+    "introduced_by": "The following sample extract illustrates the claim population format used in the electronic schedule. The full claim population is provided ",
+    "summary": "4 rows x 21 columns: Western Labor Health Plan Claim Control Number, Cottonwood Pharmacy Claim Reference, Store Identifier, Prescription Number, Fill Number, Member Identifier, Masked",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%22Western+Labor+Health+Plan+Claim+Control+Number%22"
+    }
+   },
+   {
+    "doc_id": 16112,
+    "file_name": "western-labor-health-plan-pharmacy-reversal-audit-april-2024.docx",
+    "table_index": 24,
+    "rows": 7,
+    "columns": 10,
+    "header": [
+     "File Name",
+     "File Description",
+     "Transmission Date",
+     "Sender",
+     "Recipient",
+     "Secure Transfer Method",
+     "Record Count",
+     "Hash or File Integrity Reference",
+     "PHI Flag",
+     "Confirmation Received"
+    ],
+    "first_rows": [
+     [
+      "CWDWLHPClaimPopulationMaster_20240520.xlsx",
+      "Claim population master with Cottonwood response s",
+      "May 20, 2024",
+      "Cottonwood Secure Exchange Administrator",
+      "Western Labor Health Plan Audit Administration",
+      "Encrypted SFTP",
+      "10,665",
+      "SHA256-8f4c9a31d27b44a6"
+     ],
+     [
+      "CWDWLHPNCPDPReversalLogs2022202320240520.zip",
+      "NCPDP B1/B2 transaction logs, reversal timestamps,",
+      "May 20, 2024",
+      "Cottonwood Secure Exchange Administrator",
+      "Western Labor Health Plan Audit Administration",
+      "Encrypted SFTP",
+      "4,875",
+      "SHA256-2bc7e91a04d8f62e"
+     ]
+    ],
+    "introduced_by": "The following secure file transmission log records the files transmitted in connection with Cottonwood’s May 20, 2024 response. Files contai",
+    "summary": "7 rows x 10 columns: File Name, File Description, Transmission Date, Sender, Recipient, Secure Transfer Method",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%22File+Name%22"
+    }
+   },
+   {
+    "doc_id": 16112,
+    "file_name": "western-labor-health-plan-pharmacy-reversal-audit-april-2024.docx",
+    "table_index": 6,
+    "rows": 22,
+    "columns": 3,
+    "header": [
+     "Field No.",
+     "Claim Population Field",
+     "Description and Use"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Western Labor Health Plan claim control number",
+      "Plan-assigned claim control identifier used as the"
+     ],
+     [
+      "2",
+      "Cottonwood pharmacy claim reference",
+      "Cottonwood claim reference from pharmacy adjudicat"
+     ]
+    ],
+    "introduced_by": "The detailed claim schedule ties to the $4,200,000 preliminary amount. The electronic claim population master is organized using the followi",
+    "summary": "22 rows x 3 columns: Field No., Claim Population Field, Description and Use",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%22Field+No.%22"
+    }
+   },
+   {
+    "doc_id": 16112,
+    "file_name": "western-labor-health-plan-pharmacy-reversal-audit-april-2024.docx",
+    "table_index": 10,
+    "rows": 6,
+    "columns": 9,
+    "header": [
+     "Claim Control Number",
+     "Remittance Advice Number",
+     "EFT Batch",
+     "Claim Paid Amount",
+     "Reversal Amount",
+     "Offset Amount",
+     "Adjustment Code",
+     "Unmatched Amount",
+     "Preliminary Recoupment Amount"
+    ],
+    "first_rows": [
+     [
+      "WLHP-2022-0005129",
+      "RA-22-0527-02",
+      "EFT-22-0527-A",
+      "$742.18",
+      "$742.18",
+      "$0.00",
+      "PR-UNM",
+      "$742.18"
+     ],
+     [
+      "WLHP-2022-0011886",
+      "RA-22-1014-06",
+      "EFT-22-1014-C",
+      "$1,302.70",
+      "$1,302.70",
+      "$750.00",
+      "PR-PART",
+      "$552.70"
+     ]
+    ],
+    "introduced_by": "The payer-remittance matching schedule identifies claim lines where Plan payment records, Cottonwood pharmacy claim records and payer remitt",
+    "summary": "6 rows x 9 columns: Claim Control Number, Remittance Advice Number, EFT Batch, Claim Paid Amount, Reversal Amount, Offset Amount",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%22Claim+Control+Number%22"
+    }
+   },
+   {
+    "doc_id": 16112,
+    "file_name": "western-labor-health-plan-pharmacy-reversal-audit-april-2024.docx",
+    "table_index": 8,
+    "rows": 7,
+    "columns": 7,
+    "header": [
+     "Original Claim Paid Date",
+     "Reversal Submitted Date",
+     "Reversal Accepted Date",
+     "Elapsed Days",
+     "Expected Reversal Window",
+     "Reason Code",
+     "Preliminary Amount"
+    ],
+    "first_rows": [
+     [
+      "2022-02-18",
+      "2022-03-29",
+      "2022-03-29",
+      "39",
+      "Standard reversal timing window",
+      "RT-LATE",
+      "$612.44"
+     ],
+     [
+      "2022-06-10",
+      "2022-06-14",
+      "2022-06-21",
+      "11",
+      "Standard reversal timing window",
+      "RT-REJ-RESUB",
+      "$934.21"
+     ]
+    ],
+    "introduced_by": "The reversal timing exception schedule identifies claim lines for which the Plan’s records show a paid claim followed by a reversal or adjus",
+    "summary": "7 rows x 7 columns: Original Claim Paid Date, Reversal Submitted Date, Reversal Accepted Date, Elapsed Days, Expected Reversal Window, Reason Code",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%22Original+Claim+Paid+Date%22"
+    }
+   },
+   {
+    "doc_id": 16112,
+    "file_name": "western-labor-health-plan-pharmacy-reversal-audit-april-2024.docx",
+    "table_index": 9,
+    "rows": 7,
+    "columns": 7,
+    "header": [
+     "Member Reimbursement Request Date",
+     "Reimbursement Paid Date",
+     "Reimbursement Reversal Date",
+     "Void, Reissue or Credit Status",
+     "Member Communication Reference",
+     "Related Pharmacy Claim",
+     "Preliminary Amount"
+    ],
+    "first_rows": [
+     [
+      "2022-03-02",
+      "2022-03-08",
+      "2022-03-15",
+      "Voided before settlement",
+      "MRC-22-0302-144",
+      "WLHP-2022-0002401",
+      "$198.55"
+     ],
+     [
+      "2022-07-11",
+      "2022-07-15",
+      "2022-08-04",
+      "Reissued to corrected claim",
+      "MRC-22-0711-082",
+      "WLHP-2022-0007730",
+      "$284.17"
+     ]
+    ],
+    "introduced_by": "The member reimbursement reversal schedule identifies member reimbursement claims or direct-member payment events that were later reversed, ",
+    "summary": "7 rows x 7 columns: Member Reimbursement Request Date, Reimbursement Paid Date, Reimbursement Reversal Date, Void, Reissue or Credit Status, Member Communication Reference, Related Pharmacy Claim",
+    "link": {
+     "doc_id": 16112,
+     "preview": "http://localhost:8765/view/16112?q=%22Member+Reimbursement+Request+Date%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 16112,
+   "file_name": "western-labor-health-plan-pharmacy-reversal-audit-april-2024.docx",
+   "type": "docx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/8.0 Pharmacy Healthcare and Regulated Operations/8.2 PBM 340B and Pharmacy Reimbursement/western-labor-health-plan-pharmacy-reversal-audit-april-2024.docx",
+   "preview": "http://localhost:8765/view/16112"
+  },
+  {
+   "doc_id": 16113,
+   "file_name": "western-states-pharmacy-benefit-administrators-retail-pharmacy-network.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/8.0 Pharmacy Healthcare and Regulated Operations/8.2 PBM 340B and Pharmacy Reimbursement/western-states-pharmacy-benefit-administrators-retail-pharmacy-network.docx",
+   "preview": "http://localhost:8765/view/16113"
+  }
+ ],
+ "search_text": "pharmacy grocery-horizontal-merger 8.0 Pharmacy Healthcare and Regulated Operations/8.2 PBM 340B and Pharmacy Reimbursement 2 documents (2 docx) in “8.0 Pharmacy Healthcare and Regulated Operations/8.2 PBM 340B and Pharmacy Reimbursement” share the phrase “pharmacy”. Companies named in many of them: Cottonwood Retail Operations, LLC. They contain 111 dollar amounts, from $1 to $4.2M, and 10 percentages. 31 tables in 2 documents. They differ in their subject matter: for example western-labor-health-plan-pharmacy-reversal-audit-april-2024 stands out for lines, reconciliation, holdback, matching. western labor health plan reversal audit april recoupment notices notice Cottonwood Retail Operations, LLC"
+}

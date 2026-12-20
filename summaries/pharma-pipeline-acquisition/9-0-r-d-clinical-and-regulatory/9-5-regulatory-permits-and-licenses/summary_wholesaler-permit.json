@@ -1,0 +1,259 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/9-0-r-d-clinical-and-regulatory-9-5-regulatory-permits-and-licenses/wholesaler-permit",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses",
+ "cluster_phrase": "wholesaler permit",
+ "cluster_slug": "wholesaler-permit",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses” share the phrase “wholesaler permit”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Common headings: Grant of Permit and Authorization. 4 tables in 2 documents. They differ in their subject matter: for example arizona-nonresident-wholesaler-permit-az-nw-184770.docx stands out for arizona, product, oncology, facility.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "state",
+   "board",
+   "pharmacy",
+   "nonresident",
+   "prescription",
+   "drug",
+   "wholesale",
+   "distribution",
+   "authority",
+   "certificate"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [
+   {
+    "heading": "Grant of Permit and Authorization",
+    "documents": 2,
+    "link": {
+     "doc_id": 26773,
+     "preview": "http://localhost:8765/view/26773?q=%22Grant+of+Permit+and+Authorization%22",
+     "line": 26
+    }
+   }
+  ],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 6482,
+   "largest": 7610
+  },
+  "per_document": [
+   {
+    "doc_id": 26773,
+    "file_name": "arizona-nonresident-wholesaler-permit-az-nw-184770.docx",
+    "date": null,
+    "distinct_terms": [
+     "arizona",
+     "product",
+     "oncology",
+     "facility",
+     "business",
+     "documentation",
+     "distributed"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "AZ-NW-184770",
+      "Permittee Identification",
+      "Authorized Scope of Distribution",
+      "Term of Permit"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26825,
+    "file_name": "north-carolina-prescription-drug-wholesaler-permit-nc-wh-673510.docx",
+    "date": null,
+    "distinct_terms": [
+     "carolina",
+     "maintained",
+     "legal"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Permit Category: Prescription Drug Wholesaler",
+      "NC-WH-673510",
+      "Permittee Address",
+      "Scope of Permitted Activity"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 4,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 26825,
+    "file_name": "north-carolina-prescription-drug-wholesaler-permit-nc-wh-673510.docx",
+    "table_index": 0,
+    "rows": 11,
+    "columns": 2,
+    "header": [
+     "Permit Information",
+     "Certificate Details"
+    ],
+    "first_rows": [
+     [
+      "Permit Number",
+      "NC-WH-673510"
+     ],
+     [
+      "Permit Category",
+      "Prescription Drug Wholesaler"
+     ]
+    ],
+    "introduced_by": "This certificate is issued in the ordinary course by the North Carolina Board of Pharmacy to evidence the authority of the named permittee t",
+    "summary": "11 rows x 2 columns: Permit Information, Certificate Details",
+    "link": {
+     "doc_id": 26825,
+     "preview": "http://localhost:8765/view/26825?q=%22Permit+Information%22"
+    }
+   },
+   {
+    "doc_id": 26773,
+    "file_name": "arizona-nonresident-wholesaler-permit-az-nw-184770.docx",
+    "table_index": 0,
+    "rows": 8,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Content"
+    ],
+    "first_rows": [
+     [
+      "Permit Number",
+      "AZ-NW-184770"
+     ],
+     [
+      "Permit Type",
+      "Nonresident Wholesaler"
+     ]
+    ],
+    "introduced_by": "Permit Identification",
+    "summary": "8 rows x 2 columns: Field, Content",
+    "link": {
+     "doc_id": 26773,
+     "preview": "http://localhost:8765/view/26773?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 26773,
+    "file_name": "arizona-nonresident-wholesaler-permit-az-nw-184770.docx",
+    "table_index": 1,
+    "rows": 4,
+    "columns": 3,
+    "header": [
+     "Facility / Business Location",
+     "Address",
+     "Role"
+    ],
+    "first_rows": [
+     [
+      "Kestrel Biotherapeutics, Inc. headquarters",
+      "Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue",
+      "Permittee business headquarters"
+     ],
+     [
+      "Kestrel Bothell manufacturing campus",
+      "19200 North Creek Parkway, Bothell, WA 98011, USA",
+      "Drug substance / manufacturing location associated"
+     ]
+    ],
+    "introduced_by": "Licensed and Responsible Facility Information",
+    "summary": "4 rows x 3 columns: Facility / Business Location, Address, Role",
+    "link": {
+     "doc_id": 26773,
+     "preview": "http://localhost:8765/view/26773?q=%22Facility++Business+Location%22"
+    }
+   },
+   {
+    "doc_id": 26825,
+    "file_name": "north-carolina-prescription-drug-wholesaler-permit-nc-wh-673510.docx",
+    "table_index": 1,
+    "rows": 5,
+    "columns": 2,
+    "header": [
+     "Term Item",
+     "Date or Requirement"
+    ],
+    "first_rows": [
+     [
+      "Effective Date",
+      "January 1, 2023"
+     ],
+     [
+      "Expiration Date",
+      "December 31, 2023"
+     ]
+    ],
+    "introduced_by": "Permit Term",
+    "summary": "5 rows x 2 columns: Term Item, Date or Requirement",
+    "link": {
+     "doc_id": 26825,
+     "preview": "http://localhost:8765/view/26825?q=%22Term+Item%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 26773,
+   "file_name": "arizona-nonresident-wholesaler-permit-az-nw-184770.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses/arizona-nonresident-wholesaler-permit-az-nw-184770.docx",
+   "preview": "http://localhost:8765/view/26773"
+  },
+  {
+   "doc_id": 26825,
+   "file_name": "north-carolina-prescription-drug-wholesaler-permit-nc-wh-673510.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses/north-carolina-prescription-drug-wholesaler-permit-nc-wh-673510.docx",
+   "preview": "http://localhost:8765/view/26825"
+  }
+ ],
+ "search_text": "wholesaler permit pharma-pipeline-acquisition 9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses 2 documents (2 docx) in “9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses” share the phrase “wholesaler permit”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Common headings: Grant of Permit and Authorization. 4 tables in 2 documents. They differ in their subject matter: for example arizona-nonresident-wholesaler-permit-az-nw-184770.docx stands out for arizona, product, oncology, facility. state board pharmacy nonresident prescription drug wholesale distribution authority certificate Kestrel Biotherapeutics, Inc. Grant of Permit and Authorization"
+}

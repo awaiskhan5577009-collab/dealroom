@@ -1,0 +1,751 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/4-0-tax-4-2-tax-attributes-transfer-pricing-and-intercompany/state",
+ "deal": "grocery-horizontal-merger",
+ "folder": "4.0 Tax/4.2 Tax Attributes Transfer Pricing and Intercompany",
+ "cluster_phrase": "state",
+ "cluster_slug": "state",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Tax/4.2 Tax Attributes Transfer Pricing and Intercompany” share the phrase “state”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. Sheets they share: 02_Source_Index. 2 workbooks with 187 formulas (21 agree with the number beside them, 0 differ). They differ in their subject matter: for example california-and-colorado-nol-utilization-and-state-section-38 stands out for limitation, utilization, federal, annual.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "document",
+   "title",
+   "california",
+   "colorado",
+   "kind"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "02_Source_Index",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Source Document / Schedule",
+    "workbooks": 2
+   },
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Parent",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Entity Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Entity Legal Name",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 22392,
+   "largest": 51082
+  },
+  "per_document": [
+   {
+    "doc_id": 14990,
+    "file_name": "california-and-colorado-nol-utilization-and-state-section-382-limitati.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "limitation",
+     "utilization",
+     "federal",
+     "annual",
+     "exposure",
+     "combined",
+     "baseline",
+     "deduction"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Tax Holdings, LLC",
+      "Cottonwood Shared Services, LLC"
+     ],
+     "sheets": [
+      "00_Control",
+      "01_Group",
+      "03_State382_Baseline",
+      "04_CA_NOL_Utilization"
+     ]
+    }
+   },
+   {
+    "doc_id": 15044,
+    "file_name": "merrimack-divestiture-state-gain-sourcing-workpaper-expanded-apa.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "gain",
+     "allocation",
+     "sourcing",
+     "goodwill",
+     "model",
+     "asset",
+     "merrimack",
+     "store"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood IP Holdings, LLC",
+      "Cottonwood Specialty Rx, LLC"
+     ],
+     "sheets": [
+      "00_Cover_Control",
+      "01_Entity_Inclusion",
+      "03_APA_Consideration_Allocation",
+      "04_Tax_Basis_Tieout"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 187,
+  "formula_status": {
+   "computed": 98,
+   "error": 68,
+   "ok": 21
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 14990,
+    "file_name": "california-and-colorado-nol-utilization-and-state-section-382-limitati.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00_Control",
+      "rows": 25,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 14990,
+       "preview": "http://localhost:8765/view/14990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14990&idx=0"
+      }
+     },
+     {
+      "name": "01_Group",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Entity Legal Name",
+       "Short Name",
+       "Entity Type",
+       "Jurisdiction",
+       "Parent",
+       "Role in Schedule",
+       "California Included",
+       "Colorado Included"
+      ],
+      "link": {
+       "doc_id": 14990,
+       "preview": "http://localhost:8765/view/14990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14990&idx=1"
+      }
+     },
+     {
+      "name": "02_Source_Index",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Source Document / Schedule",
+       "Effective Date or Tax Year",
+       "Relevant Section / Reference",
+       "Data Used",
+       "Linked Workbook Sheet"
+      ],
+      "link": {
+       "doc_id": 14990,
+       "preview": "http://localhost:8765/view/14990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14990&idx=2"
+      }
+     },
+     {
+      "name": "03_State382_Baseline",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "State",
+       "State Combined Taxpayer",
+       "State Combined Group Member Included",
+       "Ownership Change Date",
+       "Annual State NOL Limitation ($M)",
+       "RBIG Uplift Included ($M)",
+       "Limitation Computation Treatment",
+       "Baseline Source"
+      ],
+      "link": {
+       "doc_id": 14990,
+       "preview": "http://localhost:8765/view/14990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14990&idx=3"
+      }
+     },
+     {
+      "name": "04_CA_NOL_Utilization",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "State",
+       "Fiscal Year",
+       "State Combined Taxpayer",
+       "State Combined Group Member Included",
+       "NOL Deduction Claimed ($M)",
+       "Annual State NOL Limitation ($M)",
+       "NOL Deduction Above Annual Limitation ($M)",
+       "Tax Rate Shown on Return Computation"
+      ],
+      "link": {
+       "doc_id": 14990,
+       "preview": "http://localhost:8765/view/14990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14990&idx=4"
+      }
+     },
+     {
+      "name": "05_CO_NOL_Utilization",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "State",
+       "Fiscal Year",
+       "State Combined Taxpayer",
+       "State Combined Group Member Included",
+       "NOL Deduction Claimed ($M)",
+       "Annual State NOL Limitation ($M)",
+       "NOL Deduction Above Annual Limitation ($M)",
+       "Tax Rate Shown on Return Computation"
+      ],
+      "link": {
+       "doc_id": 14990,
+       "preview": "http://localhost:8765/view/14990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14990&idx=5"
+      }
+     },
+     {
+      "name": "06_Exposure_Summary",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+       "State",
+       "Fiscal Year",
+       "NOL Deduction Claimed ($M)",
+       "Annual State NOL Limitation ($M)",
+       "NOL Deduction Above Annual Limitation ($M)",
+       "Tax Rate",
+       "State Income-Tax Exposure Before Interest and Penalties ($M)",
+       "Display Amount ($M)"
+      ],
+      "link": {
+       "doc_id": 14990,
+       "preview": "http://localhost:8765/view/14990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14990&idx=6"
+      }
+     },
+     {
+      "name": "07_State_Rollforward",
+      "rows": 14,
+      "columns": 12,
+      "headers": [
+       "State",
+       "Fiscal Year",
+       "Beginning State NOL Carryforward ($M)",
+       "Current-Year Additions ($M)",
+       "Return NOL Deduction Claimed ($M)",
+       "Annual State NOL Limitation ($M)",
+       "Utilization Within Annual Limitation ($M)",
+       "NOL Deduction Above Annual Limitation ($M)"
+      ],
+      "link": {
+       "doc_id": 14990,
+       "preview": "http://localhost:8765/view/14990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14990&idx=7"
+      }
+     },
+     {
+      "name": "08_Tax_Rate_Computation",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "State",
+       "Fiscal Year",
+       "Tax Rate Shown on Return Computation",
+       "NOL Deduction Above Annual Limitation ($M)",
+       "Tax Effect Before Interest and Penalties ($M)",
+       "Rate Source"
+      ],
+      "link": {
+       "doc_id": 14990,
+       "preview": "http://localhost:8765/view/14990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14990&idx=8"
+      }
+     },
+     {
+      "name": "09_Federal_Attribute_Link",
+      "rows": 9,
+      "columns": 4,
+      "headers": [
+       "Reference Item",
+       "Reference Value",
+       "Related Schedule",
+       "State Workbook Use"
+      ],
+      "link": {
+       "doc_id": 14990,
+       "preview": "http://localhost:8765/view/14990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14990&idx=9"
+      }
+     },
+     {
+      "name": "10_Data_Checks",
+      "rows": 20,
+      "columns": 6,
+      "headers": [
+       "Check Name",
+       "Expected Value",
+       "Calculated Value",
+       "Difference",
+       "Status",
+       "Linked Sheets"
+      ],
+      "link": {
+       "doc_id": 14990,
+       "preview": "http://localhost:8765/view/14990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14990&idx=10"
+      }
+     },
+     {
+      "name": "11_Print_Package",
+      "rows": 18,
+      "columns": 5,
+      "headers": [
+       "Line",
+       "Summary Item",
+       "California",
+       "Colorado",
+       "Combined / Notes"
+      ],
+      "link": {
+       "doc_id": 14990,
+       "preview": "http://localhost:8765/view/14990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14990&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15044,
+    "file_name": "merrimack-divestiture-state-gain-sourcing-workpaper-expanded-apa.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "00_Cover_Control",
+      "rows": 25,
+      "columns": 5,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Unit",
+       "Source / Reference",
+       "Workbook Link"
+      ],
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=0"
+      }
+     },
+     {
+      "name": "01_Entity_Inclusion",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Entity Legal Name",
+       "Short Name",
+       "Role in Workpaper",
+       "Entity Type",
+       "Jurisdiction",
+       "Parent",
+       "Identifier / Reference",
+       "Workpaper Inclusion"
+      ],
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=1"
+      }
+     },
+     {
+      "name": "02_Source_Index",
+      "rows": 14,
+      "columns": 7,
+      "headers": [
+       "Source ID",
+       "Source Name",
+       "Effective Date / Period",
+       "Key Amount / Data Point",
+       "Source Sheet / Section",
+       "Workbook Tabs Using Source",
+       "Source Type"
+      ],
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=2"
+      }
+     },
+     {
+      "name": "03_APA_Consideration_Allocation",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Line No.",
+       "Allocation Category",
+       "Transferred Asset Scope",
+       "Primary Legal Owner / Asset Owner",
+       "Allocated Consideration USD",
+       "Allocated Consideration USD mm (formula)",
+       "Percent of Total Consideration (formula)",
+       "Allocation Source"
+      ],
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=3"
+      }
+     },
+     {
+      "name": "04_Tax_Basis_Tieout",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Line No.",
+       "Transferred Asset Category",
+       "Primary Legal Owner / Asset Owner",
+       "Tax Basis USD",
+       "Tax Basis USD mm (formula)",
+       "Tax-Basis Source Workbook / Schedule",
+       "Tax-Basis Source Sheet",
+       "Allocation Link"
+      ],
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=4"
+      }
+     },
+     {
+      "name": "05_Asset_Gain_Computation",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Line No.",
+       "Transferred Asset Category",
+       "Allocated Consideration USD",
+       "Tax Basis USD",
+       "Projected Gain Before Transaction Costs USD (formula)",
+       "Projected Gain Before Transaction Costs USD mm (formula)",
+       "Gain Sourcing Treatment",
+       "Allocation Source"
+      ],
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=5"
+      }
+     },
+     {
+      "name": "06_Goodwill_State_Allocation",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Line No.",
+       "Jurisdiction / Group",
+       "Transferred Asset Category",
+       "Store Goodwill Allocation USD",
+       "Store Goodwill Allocation USD mm (formula)",
+       "Percent of Store Goodwill Allocation (formula)",
+       "Allocation Source",
+       "Included in Expanded Merrimack Divestiture"
+      ],
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=6"
+      }
+     },
+     {
+      "name": "07_State_Gain_Sourcing_Model",
+      "rows": 8,
+      "columns": 10,
+      "headers": [
+       "Line No.",
+       "Model Line",
+       "Sourcing Jurisdiction / Group",
+       "Store Goodwill Gain USD",
+       "Model Sourcing Assumption",
+       "Sourcing Percentage",
+       "Sourced Store Goodwill Gain USD (formula)",
+       "State Tax Provision Recorded USD"
+      ],
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=7"
+      }
+     },
+     {
+      "name": "08_State_Apportionment_Framewor",
+      "rows": 8,
+      "columns": 12,
+      "headers": [
+       "Jurisdiction / Group",
+       "State / DC Code",
+       "Cottonwood Presence / Reference",
+       "Filing Framework Source",
+       "Included Entities Reference",
+       "Sales Factor Source Tab",
+       "Payroll Factor Source Tab",
+       "Property Factor Source Tab"
+      ],
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=8"
+      }
+     },
+     {
+      "name": "09_State_Return_Model_Entries",
+      "rows": 10,
+      "columns": 12,
+      "headers": [
+       "Entry No.",
+       "Jurisdiction / Group",
+       "State / DC Code",
+       "Return Type / Model Area",
+       "Model Line",
+       "Gross Gain Amount USD",
+       "Sourcing Percentage",
+       "Sourced Amount USD"
+      ],
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=9"
+      }
+     },
+     {
+      "name": "10_Control_Checks",
+      "rows": 33,
+      "columns": 6,
+      "headers": [
+       "Control Check",
+       "Expected Amount / Percentage",
+       "Calculated Amount / Percentage",
+       "Check Difference (formula)",
+       "Unit",
+       "Source Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=10"
+      }
+     },
+     {
+      "name": "11_Source_Cross_Reference",
+      "rows": 27,
+      "columns": 8,
+      "headers": [
+       "Line No.",
+       "Data Element",
+       "Amount / Percentage / Text",
+       "Unit",
+       "Source Document / Schedule",
+       "Source Sheet / Schedule Section",
+       "Workbook Sheet Using Amount",
+       "Source Type"
+      ],
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 98,
+     "error": 68,
+     "ok": 21
+    },
+    "formulas": [
+     {
+      "sheet": "04_Tax_Basis_Tieout",
+      "sheet_index": 4,
+      "cell": "E5",
+      "formula": "=D5/1000000",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=4"
+      }
+     },
+     {
+      "sheet": "10_Control_Checks",
+      "sheet_index": 10,
+      "cell": "C3",
+      "formula": "='03_APA_Consideration_Allocation'!E2",
+      "status": "ok",
+      "result": "710000000 (710,000,000)",
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=10"
+      }
+     },
+     {
+      "sheet": "10_Control_Checks",
+      "sheet_index": 10,
+      "cell": "C4",
+      "formula": "='03_APA_Consideration_Allocation'!E3",
+      "status": "ok",
+      "result": "1050000000 (1,050,000,000)",
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=10"
+      }
+     },
+     {
+      "sheet": "10_Control_Checks",
+      "sheet_index": 10,
+      "cell": "C5",
+      "formula": "='03_APA_Consideration_Allocation'!E4",
+      "status": "ok",
+      "result": "220000000 (220,000,000)",
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=10"
+      }
+     },
+     {
+      "sheet": "10_Control_Checks",
+      "sheet_index": 10,
+      "cell": "C6",
+      "formula": "='03_APA_Consideration_Allocation'!E5",
+      "status": "ok",
+      "result": "920000000 (920,000,000)",
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=10"
+      }
+     },
+     {
+      "sheet": "10_Control_Checks",
+      "sheet_index": 10,
+      "cell": "C8",
+      "formula": "='04_Tax_Basis_Tieout'!D2",
+      "status": "ok",
+      "result": "660000000 (660,000,000)",
+      "link": {
+       "doc_id": 15044,
+       "preview": "http://localhost:8765/view/15044",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15044&idx=10"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14990,
+   "file_name": "california-and-colorado-nol-utilization-and-state-section-382-limitati.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.2 Tax Attributes Transfer Pricing and Intercompany/california-and-colorado-nol-utilization-and-state-section-382-limitati.xlsx",
+   "preview": "http://localhost:8765/view/14990"
+  },
+  {
+   "doc_id": 15044,
+   "file_name": "merrimack-divestiture-state-gain-sourcing-workpaper-expanded-apa.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.2 Tax Attributes Transfer Pricing and Intercompany/merrimack-divestiture-state-gain-sourcing-workpaper-expanded-apa.xlsx",
+   "preview": "http://localhost:8765/view/15044"
+  }
+ ],
+ "search_text": "state grocery-horizontal-merger 4.0 Tax/4.2 Tax Attributes Transfer Pricing and Intercompany 2 documents (2 xlsx) in “4.0 Tax/4.2 Tax Attributes Transfer Pricing and Intercompany” share the phrase “state”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. Sheets they share: 02_Source_Index. 2 workbooks with 187 formulas (21 agree with the number beside them, 0 differ). They differ in their subject matter: for example california-and-colorado-nol-utilization-and-state-section-38 stands out for limitation, utilization, federal, annual. control field text value workbook document title california colorado kind Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

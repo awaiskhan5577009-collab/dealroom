@@ -1,0 +1,237 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/4-0-commercial-contracts-4-2-customer-notices-account-correspondence-and-tenders/meridian",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "4.0 Commercial Contracts/4.2 Customer Notices Account Correspondence and Tenders",
+ "cluster_phrase": "meridian",
+ "cluster_slug": "meridian",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “4.0 Commercial Contracts/4.2 Customer Notices Account Correspondence and Tenders” share the phrase “meridian”. Companies named in many of them: Sentinel Cloud Security, Inc. They contain 9 dollar amounts, from $185,000 to $840,000, and 0 percentages. They differ in their subject matter: for example meridian-retail-group-dev-test-module-churn-notice-january-2 stands out for test, workload, renewal, production.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "modules",
+   "message",
+   "hello",
+   "sentinel",
+   "team",
+   "written",
+   "cloud",
+   "security",
+   "current"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2025",
+   "2025"
+  ],
+  "size_chars": {
+   "smallest": 1797,
+   "largest": 4592
+  },
+  "per_document": [
+   {
+    "doc_id": 4483,
+    "file_name": "meridian-retail-group-dev-test-module-churn-notice-january-2025.eml",
+    "date": "2025",
+    "distinct_terms": [
+     "test",
+     "workload",
+     "renewal",
+     "production",
+     "tenants",
+     "retail",
+     "notice",
+     "group"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$620,000",
+      "$840,000",
+      "$840,000"
+     ],
+     "companies": [
+      "Meridian Retail Group, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 4484,
+    "file_name": "meridian-university-security-research-tenant-invoice-clarification-jan.eml",
+    "date": null,
+    "distinct_terms": [
+     "invoice",
+     "tenant",
+     "research",
+     "subscription",
+     "university",
+     "quarterly",
+     "sciences",
+     "muhs"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Invoice Amount: $185,000",
+      "> - MUHS-CLIN-SEC",
+      "> - MUHS-RES-CLD"
+     ],
+     "numbers": [
+      "$185,000",
+      "$185,000",
+      "$185,000",
+      "$185,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 9
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$840,000",
+    "context": "Meridian will retain production workload coverage, which represents $840,000 of ARR. Accordingly, the renewal should continue for production modules only.",
+    "link": {
+     "doc_id": 4483,
+     "preview": "http://localhost:8765/view/4483?q=%22840000%22",
+     "line": 6
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$840,000",
+    "context": "Please prepare and send a revised renewal order covering production modules only. The revised order should remove the dev/test workload modules and associated ARR from the renewal scope and reflect the retained productio",
+    "link": {
+     "doc_id": 4483,
+     "preview": "http://localhost:8765/view/4483?q=%22840000%22",
+     "line": 8
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$620,000",
+    "context": "Meridian will not renew the dev/test workload modules after the current term. The non-renewed dev/test workload modules represent $620,000 of ARR.",
+    "link": {
+     "doc_id": 4483,
+     "preview": "http://localhost:8765/view/4483?q=%22620000%22",
+     "line": 5
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$185,000",
+    "context": "The quarterly subscription invoice amount is $185,000.",
+    "link": {
+     "doc_id": 4484,
+     "preview": "http://localhost:8765/view/4484?q=%22185000%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$185,000",
+    "context": "The $185,000 quarterly subscription invoice is recorded as one quarterly subscription charge for the clinical security tenant and research tenant modules under the same order form. For billing-description purposes, the r",
+    "link": {
+     "doc_id": 4484,
+     "preview": "http://localhost:8765/view/4484?q=%22185000%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$185,000",
+    "context": "Invoice Amount: $185,000",
+    "link": {
+     "doc_id": 4484,
+     "preview": "http://localhost:8765/view/4484?q=%22185000%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$185,000",
+    "context": "This coding update will be added to future invoice descriptions for Meridian University Health Sciences and does not change the current $185,000 quarterly subscription invoice amount or the fact that the modules are bill",
+    "link": {
+     "doc_id": 4484,
+     "preview": "http://localhost:8765/view/4484?q=%22185000%22",
+     "line": 27
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$185,000",
+    "context": "> Meridian University Health Sciences is processing Sentinel’s quarterly subscription invoice. The quarterly subscription invoice amount is $185,000.",
+    "link": {
+     "doc_id": 4484,
+     "preview": "http://localhost:8765/view/4484?q=%22185000%22",
+     "line": 42
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$185,000",
+   "$840,000"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 4483,
+   "file_name": "meridian-retail-group-dev-test-module-churn-notice-january-2025.eml",
+   "type": "eml",
+   "date": "2025",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/4.0 Commercial Contracts/4.2 Customer Notices Account Correspondence and Tenders/meridian-retail-group-dev-test-module-churn-notice-january-2025.eml",
+   "preview": "http://localhost:8765/view/4483"
+  },
+  {
+   "doc_id": 4484,
+   "file_name": "meridian-university-security-research-tenant-invoice-clarification-jan.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/4.0 Commercial Contracts/4.2 Customer Notices Account Correspondence and Tenders/meridian-university-security-research-tenant-invoice-clarification-jan.eml",
+   "preview": "http://localhost:8765/view/4484"
+  }
+ ],
+ "search_text": "meridian cybersecurity-tuck-in 4.0 Commercial Contracts/4.2 Customer Notices Account Correspondence and Tenders 2 documents (2 eml) in “4.0 Commercial Contracts/4.2 Customer Notices Account Correspondence and Tenders” share the phrase “meridian”. Companies named in many of them: Sentinel Cloud Security, Inc. They contain 9 dollar amounts, from $185,000 to $840,000, and 0 percentages. They differ in their subject matter: for example meridian-retail-group-dev-test-module-churn-notice-january-2 stands out for test, workload, renewal, production. subject modules message hello sentinel team written cloud security current Sentinel Cloud Security, Inc."
+}

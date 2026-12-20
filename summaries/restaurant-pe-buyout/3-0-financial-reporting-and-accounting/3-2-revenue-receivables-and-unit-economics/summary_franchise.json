@@ -1,0 +1,510 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/3-0-financial-reporting-and-accounting-3-2-revenue-receivables-and-unit-economic/franchise",
+ "deal": "restaurant-pe-buyout",
+ "folder": "3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics",
+ "cluster_phrase": "franchise",
+ "cluster_slug": "franchise",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics” share the phrase “franchise”. Companies named in many of them: Boardwalk UK Franchising Ltd., Boardwalk IP Holdings, Inc. Sheets they share: Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example international-franchise-receivables-aging-non-brazil-septemb stands out for emea, open, licensing, receivable.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "workbook",
+   "title",
+   "international",
+   "receivables",
+   "brazil"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Boardwalk UK Franchising Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Boardwalk IP Holdings, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 24621,
+   "largest": 49619
+  },
+  "per_document": [
+   {
+    "doc_id": 32450,
+    "file_name": "international-franchise-receivables-aging-non-brazil-september-2023-cl.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "emea",
+     "open",
+     "licensing",
+     "receivable",
+     "terr",
+     "license",
+     "aging",
+     "royalty"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Boardwalk Brasil Empreendimentos S.A."
+     ],
+     "sheets": [
+      "Entity Scope Register",
+      "FX Rates",
+      "Aging Bucket Definitions",
+      "Entity Aging Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 32464,
+    "file_name": "september-2023-franchise-fee-deposits-and-deferred-revenue-rollforward.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "domestic",
+     "unopened",
+     "deposits",
+     "world",
+     "headquarters",
+     "deferred",
+     "form",
+     "opening"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Franchise World Headquarters, LLC",
+      "BSC Technologies, LLC",
+      "Boardwalk Subs, Inc."
+     ],
+     "sheets": [
+      "Source Crosswalk",
+      "Summary Rollforward",
+      "Fee Classification Summary",
+      "Domestic Deposit Subledger"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 32918,
+    "refs": 1,
+    "link": {
+     "doc_id": 32918,
+     "preview": "http://localhost:8765/view/32918"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 32450,
+    "file_name": "international-franchise-receivables-aging-non-brazil-september-2023-cl.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 32450,
+       "preview": "http://localhost:8765/view/32450",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32450&idx=0"
+      }
+     },
+     {
+      "name": "Entity Scope Register",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Line Type",
+       "Reporting Entity / Account Population",
+       "Short Name",
+       "Role",
+       "Jurisdiction",
+       "Local Currency",
+       "Receivable Population",
+       "Licensing Affiliate"
+      ],
+      "link": {
+       "doc_id": 32450,
+       "preview": "http://localhost:8765/view/32450",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32450&idx=1"
+      }
+     },
+     {
+      "name": "FX Rates",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "As of Date",
+       "Reporting Entity",
+       "Local Currency",
+       "Local Receivables Balance",
+       "USD FX Rate",
+       "USD Reporting Equivalent",
+       "USD Reporting Equivalent Display",
+       "Rate Effective Date"
+      ],
+      "link": {
+       "doc_id": 32450,
+       "preview": "http://localhost:8765/view/32450",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32450&idx=2"
+      }
+     },
+     {
+      "name": "Aging Bucket Definitions",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Bucket Sort",
+       "Aging Bucket",
+       "Days Past Due Lower Bound",
+       "Days Past Due Upper Bound",
+       "Bucket Formula Condition",
+       "As of Date",
+       "Included in Aging Total"
+      ],
+      "link": {
+       "doc_id": 32450,
+       "preview": "http://localhost:8765/view/32450",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32450&idx=3"
+      }
+     },
+     {
+      "name": "Entity Aging Summary",
+      "rows": 5,
+      "columns": 18,
+      "headers": [
+       "As of Date",
+       "Reporting Entity",
+       "Short Name",
+       "Local Currency",
+       "Current Local",
+       "1-30 Local",
+       "31-60 Local",
+       "61-90 Local"
+      ],
+      "link": {
+       "doc_id": 32450,
+       "preview": "http://localhost:8765/view/32450",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32450&idx=4"
+      }
+     },
+     {
+      "name": "Bucket Entity Matrix",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "As of Date",
+       "Aging Bucket",
+       "Days Past Due Range",
+       "Boardwalk UK Local GBP",
+       "Boardwalk UK USD Eq",
+       "Boardwalk Canada Local CAD",
+       "Boardwalk Canada USD Eq",
+       "Boardwalk Lux Local EUR"
+      ],
+      "link": {
+       "doc_id": 32450,
+       "preview": "http://localhost:8765/view/32450",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32450&idx=5"
+      }
+     },
+     {
+      "name": "AR Aging Detail",
+      "rows": 76,
+      "columns": 23,
+      "headers": [
+       "Aging Line ID",
+       "As of Date",
+       "Reporting Entity",
+       "Short Name",
+       "Customer Account Identifier",
+       "Store / Territory Identifier",
+       "Country / Territory Code",
+       "Invoice Number"
+      ],
+      "link": {
+       "doc_id": 32450,
+       "preview": "http://localhost:8765/view/32450",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32450&idx=6"
+      }
+     },
+     {
+      "name": "Account Index",
+      "rows": 76,
+      "columns": 13,
+      "headers": [
+       "Reporting Entity",
+       "Short Name",
+       "Customer Account Identifier",
+       "Store / Territory Identifier",
+       "Country / Territory Code",
+       "Local Currency",
+       "Active in Source Ledger",
+       "Included in September 2023 Aging"
+      ],
+      "link": {
+       "doc_id": 32450,
+       "preview": "http://localhost:8765/view/32450",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32450&idx=7"
+      }
+     },
+     {
+      "name": "Source Ledger Map",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Source Reference",
+       "Effective Date",
+       "Reporting Entity / Party",
+       "Currency",
+       "Fields Used in Aging",
+       "Aging Use",
+       "Amount Referenced",
+       "Included in Non-Brazil Total"
+      ],
+      "link": {
+       "doc_id": 32450,
+       "preview": "http://localhost:8765/view/32450",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32450&idx=8"
+      }
+     },
+     {
+      "name": "Brazil Exclusion",
+      "rows": 2,
+      "columns": 7,
+      "headers": [
+       "As of Date",
+       "Excluded Account Population",
+       "Maintained In",
+       "Included in Non-Brazil Aging",
+       "Non-Brazil Total Impact USD",
+       "Related Party / Account Reference",
+       "Reference Source"
+      ],
+      "link": {
+       "doc_id": 32450,
+       "preview": "http://localhost:8765/view/32450",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32450&idx=9"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Control ID",
+       "Control Area",
+       "Currency / Unit",
+       "Control Amount or Count",
+       "Workbook Amount or Count",
+       "Variance",
+       "Formula / Source",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 32450,
+       "preview": "http://localhost:8765/view/32450",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32450&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 32464,
+    "file_name": "september-2023-franchise-fee-deposits-and-deferred-revenue-rollforward.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 23,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 32464,
+       "preview": "http://localhost:8765/view/32464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32464&idx=0"
+      }
+     },
+     {
+      "name": "Source Crosswalk",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Source Document / Ledger",
+       "Effective Date / Period End",
+       "Parties / Entities",
+       "Classification Field Supported",
+       "Workbook Sheet Using Source",
+       "Source Key Used"
+      ],
+      "link": {
+       "doc_id": 32464,
+       "preview": "http://localhost:8765/view/32464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32464&idx=1"
+      }
+     },
+     {
+      "name": "Summary Rollforward",
+      "rows": 10,
+      "columns": 13,
+      "headers": [
+       "Line Item",
+       "Responsible Entity",
+       "Revenue / Deferred Revenue Category",
+       "Geography",
+       "Fee Classification",
+       "Opening Balance (USD number)",
+       "Invoices / Billings (USD number)",
+       "Cash Receipts (USD number)"
+      ],
+      "link": {
+       "doc_id": 32464,
+       "preview": "http://localhost:8765/view/32464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32464&idx=2"
+      }
+     },
+     {
+      "name": "Fee Classification Summary",
+      "rows": 17,
+      "columns": 11,
+      "headers": [
+       "Category",
+       "Fee Type",
+       "Schedule Owner / Billing Entity",
+       "Geography",
+       "Opening Balance (USD number)",
+       "Invoices / Billings (USD number)",
+       "Cash Receipts (USD number)",
+       "Revenue Recognized (USD number)"
+      ],
+      "link": {
+       "doc_id": 32464,
+       "preview": "http://localhost:8765/view/32464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32464&idx=3"
+      }
+     },
+     {
+      "name": "Domestic Deposit Subledger",
+      "rows": 30,
+      "columns": 19,
+      "headers": [
+       "Schedule Owner",
+       "Customer Account ID",
+       "Franchise Agreement ID",
+       "Store / Development ID",
+       "U.S. Market / State",
+       "Agreement Effective Date",
+       "Agreement Form",
+       "Fee Type"
+      ],
+      "link": {
+       "doc_id": 32464,
+       "preview": "http://localhost:8765/view/32464",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32464&idx=4"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 32450,
+   "file_name": "international-franchise-receivables-aging-non-brazil-september-2023-cl.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics/international-franchise-receivables-aging-non-brazil-september-2023-cl.xlsx",
+   "preview": "http://localhost:8765/view/32450"
+  },
+  {
+   "doc_id": 32464,
+   "file_name": "september-2023-franchise-fee-deposits-and-deferred-revenue-rollforward.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics/september-2023-franchise-fee-deposits-and-deferred-revenue-rollforward.xlsx",
+   "preview": "http://localhost:8765/view/32464"
+  }
+ ],
+ "search_text": "franchise restaurant-pe-buyout 3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics 2 documents (2 xlsx) in “3.0 Financial Reporting and Accounting/3.2 Revenue Receivables and Unit Economics” share the phrase “franchise”. Companies named in many of them: Boardwalk UK Franchising Ltd., Boardwalk IP Holdings, Inc. Sheets they share: Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example international-franchise-receivables-aging-non-brazil-septemb stands out for emea, open, licensing, receivable. cover field text value date workbook title international receivables brazil Boardwalk UK Franchising Ltd. Boardwalk IP Holdings, Inc."
+}

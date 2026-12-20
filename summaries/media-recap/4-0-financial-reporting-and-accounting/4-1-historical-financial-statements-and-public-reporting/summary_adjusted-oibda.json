@@ -1,0 +1,707 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/4-0-financial-reporting-and-accounting-4-1-historical-financial-statements-and-p/adjusted-oibda",
+ "deal": "media-recap",
+ "folder": "4.0 Financial Reporting and Accounting/4.1 Historical Financial Statements and Public Reporting",
+ "cluster_phrase": "adjusted oibda",
+ "cluster_slug": "adjusted-oibda",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Reporting and Accounting/4.1 Historical Financial Statements and Public Reporting” share the phrase “adjusted oibda”. They run from 2023 to 2024-06-30. Companies named in many of them: Meridian Media Group, Inc. Sheets they share: Cover. 2 workbooks with 74 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-adjusted-oibda-reconciliation-and-cost-center-trend-s stands out for streamone, cost, center, trend.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "text",
+   "value",
+   "date",
+   "detail",
+   "workbook",
+   "title",
+   "reconciliation",
+   "support",
+   "quarterly"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024-06-30"
+  ],
+  "size_chars": {
+   "smallest": 26211,
+   "largest": 38283
+  },
+  "per_document": [
+   {
+    "doc_id": 17768,
+    "file_name": "fy2023-adjusted-oibda-reconciliation-and-cost-center-trend-support.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "streamone",
+     "cost",
+     "center",
+     "trend",
+     "distributor",
+     "segment",
+     "acquisition",
+     "reserve"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Broadcast Network, LLC",
+      "Meridian Pictures, Inc.",
+      "StreamOne Media Services, LLC"
+     ],
+     "sheets": [
+      "Workbook Index",
+      "FY2023 OIBDA Tie-Out",
+      "Adjustment Detail",
+      "Cost Center Trend"
+     ]
+    }
+   },
+   {
+    "doc_id": 17770,
+    "file_name": "ltm-june-30-2024-adjusted-oibda-and-transaction-expense-support.xlsx",
+    "date": "2024-06-30",
+    "distinct_terms": [
+     "retention",
+     "transaction",
+     "july",
+     "case",
+     "advisor",
+     "june",
+     "board",
+     "advisory"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Ironford Advisors LLC"
+     ],
+     "sheets": [
+      "Source Index",
+      "LTM OIBDA Bridge",
+      "Transaction Expense Detail",
+      "Advisor Fee Detail"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 74,
+  "formula_status": {
+   "computed": 65,
+   "ok": 8,
+   "unsupported": 1
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 17768,
+    "file_name": "fy2023-adjusted-oibda-reconciliation-and-cost-center-trend-support.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Detail"
+      ],
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=0"
+      }
+     },
+     {
+      "name": "Workbook Index",
+      "rows": 12,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Sheet Purpose",
+       "Primary Supported Amount",
+       "Feeds FY2023 Tie-Out",
+       "Primary Link"
+      ],
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=1"
+      }
+     },
+     {
+      "name": "FY2023 OIBDA Tie-Out",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Line No.",
+       "Reconciliation Line Item",
+       "FY2023 Amount $m",
+       "Sign Convention",
+       "Formula / Link (formula/text)",
+       "Source Caption",
+       "Tie Status"
+      ],
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=2"
+      }
+     },
+     {
+      "name": "Adjustment Detail",
+      "rows": 14,
+      "columns": 8,
+      "headers": [
+       "Adjustment ID",
+       "Adjustment Caption",
+       "Fiscal Year",
+       "Amount $m",
+       "Segment / Business",
+       "Cost Center Category",
+       "Tie-Out Row",
+       "Formula / Link (formula/text)"
+      ],
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=3"
+      }
+     },
+     {
+      "name": "Cost Center Trend",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Cost Center / Adjustment Caption",
+       "Fiscal Year",
+       "Amount $m",
+       "OIBDA Treatment",
+       "Source Support Tab",
+       "FY2023 Tie-Out Link",
+       "YoY Change $m (formula)",
+       "YoY Change % (formula)"
+      ],
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=4"
+      }
+     },
+     {
+      "name": "Segment OIBDA Bridge",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Segment",
+       "Legal Entity / Business",
+       "FY2023 Revenue $m",
+       "FY2023 OIBDA $m",
+       "OIBDA Margin % (formula)",
+       "Source Caption",
+       "Tie-Out Reference"
+      ],
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=5"
+      }
+     },
+     {
+      "name": "Content Impairment Detail",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Fiscal Year",
+       "Cost Center Caption",
+       "Segment / Business",
+       "Amount $m",
+       "Statement Classification",
+       "Trend Link",
+       "FY2023 Tie-Out Link"
+      ],
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=6"
+      }
+     },
+     {
+      "name": "StreamOne Acquisition Detail",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Fiscal Year",
+       "Cost Center Caption",
+       "Segment / Business",
+       "Amount $m",
+       "Expense Category",
+       "Trend Link",
+       "FY2023 Tie-Out Link"
+      ],
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=7"
+      }
+     },
+     {
+      "name": "Distributor Reserve Detail",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Fiscal Year",
+       "Cost Center Caption",
+       "Segment / Business",
+       "Amount $m",
+       "Reserve Category",
+       "Trend Link",
+       "FY2023 Tie-Out Link"
+      ],
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=8"
+      }
+     },
+     {
+      "name": "Source Crosswalk",
+      "rows": 27,
+      "columns": 8,
+      "headers": [
+       "Workbook Amount / Caption",
+       "Workbook Sheet",
+       "Workbook Row Reference",
+       "Source Document / Support",
+       "Source Section / Caption",
+       "Source Amount $m",
+       "Workbook Amount $m",
+       "Variance $m (formula)"
+      ],
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=9"
+      }
+     },
+     {
+      "name": "Check Totals",
+      "rows": 18,
+      "columns": 7,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Expected Amount $m",
+       "Calculated Amount $m",
+       "Variance $m (formula)",
+       "Status",
+       "Referenced Sheets"
+      ],
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 65,
+     "ok": 8,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "FY2023 OIBDA Tie-Out",
+      "sheet_index": 2,
+      "cell": "E9",
+      "formula": "=143.0 + 92.0 + 68.0",
+      "status": "ok",
+      "result": "303",
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=2"
+      }
+     },
+     {
+      "sheet": "FY2023 OIBDA Tie-Out",
+      "sheet_index": 2,
+      "cell": "E10",
+      "formula": "=620.0 + 143.0 + 92.0 + 68.0 + 62.0 - 20.0",
+      "status": "ok",
+      "result": "965",
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=2"
+      }
+     },
+     {
+      "sheet": "FY2023 OIBDA Tie-Out",
+      "sheet_index": 2,
+      "cell": "E11",
+      "formula": "=1635.0 + 620.0 + 143.0 + 92.0 + 68.0 + 62.0 - 20.0",
+      "status": "ok",
+      "result": "2600",
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=2"
+      }
+     },
+     {
+      "sheet": "Adjustment Detail",
+      "sheet_index": 3,
+      "cell": "H5",
+      "formula": "=82.0 + 37.0 + 24.0",
+      "status": "ok",
+      "result": "143",
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=3"
+      }
+     },
+     {
+      "sheet": "Adjustment Detail",
+      "sheet_index": 3,
+      "cell": "H9",
+      "formula": "=38.0 + 31.0 + 23.0",
+      "status": "ok",
+      "result": "92",
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=3"
+      }
+     },
+     {
+      "sheet": "Adjustment Detail",
+      "sheet_index": 3,
+      "cell": "H13",
+      "formula": "=29.0 + 25.5 + 13.5",
+      "status": "ok",
+      "result": "68",
+      "link": {
+       "doc_id": 17768,
+       "preview": "http://localhost:8765/view/17768",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17768&idx=3"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 17770,
+    "file_name": "ltm-june-30-2024-adjusted-oibda-and-transaction-expense-support.xlsx",
+    "sheet_count": 15,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Item",
+       "Workbook Value",
+       "Linked Sheet or Named Range"
+      ],
+      "link": {
+       "doc_id": 17770,
+       "preview": "http://localhost:8765/view/17770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17770&idx=0"
+      }
+     },
+     {
+      "name": "Source Index",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Source ID",
+       "Source Description",
+       "Source Date",
+       "Prepared By / Party",
+       "Used In Sheet",
+       "Primary Metric Supported",
+       "Linked Amount or Caption"
+      ],
+      "link": {
+       "doc_id": 17770,
+       "preview": "http://localhost:8765/view/17770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17770&idx=1"
+      }
+     },
+     {
+      "name": "LTM OIBDA Bridge",
+      "rows": 18,
+      "columns": 10,
+      "headers": [
+       "Bridge Section",
+       "Line Item",
+       "Q3 2023",
+       "Q4 2023",
+       "Q1 2024",
+       "Q2 2024",
+       "LTM June 30 2024",
+       "Add-back Included"
+      ],
+      "link": {
+       "doc_id": 17770,
+       "preview": "http://localhost:8765/view/17770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17770&idx=2"
+      }
+     },
+     {
+      "name": "Transaction Expense Detail",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Expense Component",
+       "Advisor / Component",
+       "Amount",
+       "Within M&A Transaction Expenses Add-back",
+       "Support Sheet",
+       "Trial Balance Tie-Out Reference",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 17770,
+       "preview": "http://localhost:8765/view/17770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17770&idx=3"
+      }
+     },
+     {
+      "name": "Advisor Fee Detail",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Advisor / Component",
+       "Role or Fee Category",
+       "Fee Component",
+       "Amount in Add-back",
+       "Accrued at June 30 2024",
+       "Support Reference",
+       "Formula or Link"
+      ],
+      "link": {
+       "doc_id": 17770,
+       "preview": "http://localhost:8765/view/17770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17770&idx=4"
+      }
+     },
+     {
+      "name": "Trial Balance Tie-Out",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+       "Trial Balance Date",
+       "Entity",
+       "Account / Accrual Category",
+       "Line Item",
+       "Trial Balance Amount",
+       "Support Amount",
+       "Difference",
+       "Support Sheet"
+      ],
+      "link": {
+       "doc_id": 17770,
+       "preview": "http://localhost:8765/view/17770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17770&idx=5"
+      }
+     },
+     {
+      "name": "FY2024E OIBDA Bridge",
+      "rows": 12,
+      "columns": 7,
+      "headers": [
+       "Bridge Section",
+       "Line Item",
+       "Amount",
+       "Amount Display",
+       "Add-back Included",
+       "Support Sheet",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 17770,
+       "preview": "http://localhost:8765/view/17770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17770&idx=6"
+      }
+     },
+     {
+      "name": "Retention Support",
+      "rows": 19,
+      "columns": 6,
+      "headers": [
+       "Retention Program Item",
+       "Value",
+       "Unit",
+       "Timing",
+       "Support Sheet",
+       "Formula or Use"
+      ],
+      "link": {
+       "doc_id": 17770,
+       "preview": "http://localhost:8765/view/17770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17770&idx=7"
+      }
+     },
+     {
+      "name": "Payroll Accrual Detail",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Period End Date",
+       "Period Description",
+       "Entity",
+       "Payroll Accrual Line Item",
+       "Expense Recorded",
+       "Accrued Liability",
+       "Support Sheet",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 17770,
+       "preview": "http://localhost:8765/view/17770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17770&idx=8"
+      }
+     },
+     {
+      "name": "Board Case Tie-Out",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Board Case Date",
+       "Board Case Workbook",
+       "Metric Caption",
+       "Amount",
+       "Amount Display",
+       "Linked Sheet",
+       "Note"
+      ],
+      "link": {
+       "doc_id": 17770,
+       "preview": "http://localhost:8765/view/17770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17770&idx=9"
+      }
+     },
+     {
+      "name": "Q2 Monthly Close",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Period",
+       "Month End Date",
+       "Budgeted Adjusted OIBDA",
+       "Actual Adjusted OIBDA",
+       "Variance",
+       "Source Package",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 17770,
+       "preview": "http://localhost:8765/view/17770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17770&idx=10"
+      }
+     },
+     {
+      "name": "July Flash Results",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Period",
+       "Month End Date",
+       "Budgeted Adjusted OIBDA",
+       "Flash Actual Adjusted OIBDA",
+       "Variance",
+       "Source Package",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 17770,
+       "preview": "http://localhost:8765/view/17770",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17770&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 17768,
+   "file_name": "fy2023-adjusted-oibda-reconciliation-and-cost-center-trend-support.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/4.0 Financial Reporting and Accounting/4.1 Historical Financial Statements and Public Reporting/fy2023-adjusted-oibda-reconciliation-and-cost-center-trend-support.xlsx",
+   "preview": "http://localhost:8765/view/17768"
+  },
+  {
+   "doc_id": 17770,
+   "file_name": "ltm-june-30-2024-adjusted-oibda-and-transaction-expense-support.xlsx",
+   "type": "xlsx",
+   "date": "2024-06-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/4.0 Financial Reporting and Accounting/4.1 Historical Financial Statements and Public Reporting/ltm-june-30-2024-adjusted-oibda-and-transaction-expense-support.xlsx",
+   "preview": "http://localhost:8765/view/17770"
+  }
+ ],
+ "search_text": "adjusted oibda media-recap 4.0 Financial Reporting and Accounting/4.1 Historical Financial Statements and Public Reporting 2 documents (2 xlsx) in “4.0 Financial Reporting and Accounting/4.1 Historical Financial Statements and Public Reporting” share the phrase “adjusted oibda”. They run from 2023 to 2024-06-30. Companies named in many of them: Meridian Media Group, Inc. Sheets they share: Cover. 2 workbooks with 74 formulas (8 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-adjusted-oibda-reconciliation-and-cost-center-trend-s stands out for streamone, cost, center, trend. cover text value date detail workbook title reconciliation support quarterly Meridian Media Group, Inc."
+}

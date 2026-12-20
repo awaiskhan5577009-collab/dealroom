@@ -1,0 +1,717 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/4-0-tax-4-3-transfer-pricing-and-intercompany-tax/invoicing-workpaper",
+ "deal": "enterprise-software-diversification",
+ "folder": "4.0 Tax/4.3 Transfer Pricing and Intercompany Tax",
+ "cluster_phrase": "invoicing workpaper",
+ "cluster_slug": "invoicing-workpaper",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Tax/4.3 Transfer Pricing and Intercompany Tax” share the phrase “invoicing workpaper”. Companies named in many of them: Novavault International Holdings B.V. 2 workbooks with 32 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-non-us-ip-royalty-invoicing-workpaper.xlsx stands out for royalty, license, subscription, united.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "text",
+   "value",
+   "workbook",
+   "reference",
+   "title",
+   "document",
+   "kind",
+   "intercompany",
+   "workpapers"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault International Holdings B.V.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Reconciliation Line",
+    "workbooks": 2
+   },
+   {
+    "name": "Currency",
+    "workbooks": 2
+   },
+   {
+    "name": "Applies To",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 16746,
+   "largest": 20686
+  },
+  "per_document": [
+   {
+    "doc_id": 8102,
+    "file_name": "fy2022-non-us-ip-royalty-invoicing-workpaper.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "royalty",
+     "license",
+     "subscription",
+     "united",
+     "states",
+     "outside",
+     "ireland",
+     "revenue"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault IP Licensing Ltd.",
+      "Novavault Ireland Ltd."
+     ],
+     "sheets": [
+      "00_Cover_Control",
+      "01_Parties_and_Terms",
+      "02_Quarterly_Summary",
+      "03_Royalty_Base_Build"
+     ]
+    }
+   },
+   {
+    "doc_id": 8110,
+    "file_name": "fy2022-usd-cash-pool-interest-invoicing-workpaper.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "interest",
+     "systems",
+     "cash",
+     "pool",
+     "receivable",
+     "comparable",
+     "rates",
+     "expense"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault Systems, Inc."
+     ],
+     "sheets": [
+      "00_Control",
+      "01_Parties_Accounts",
+      "02_Rates_and_Inputs",
+      "03_Balance_Schedule"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 32,
+  "formula_status": {
+   "computed": 2,
+   "text": 13,
+   "unsupported": 14,
+   "ok": 3
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 8102,
+    "file_name": "fy2022-non-us-ip-royalty-invoicing-workpaper.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "00_Cover_Control",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=0"
+      }
+     },
+     {
+      "name": "01_Parties_and_Terms",
+      "rows": 12,
+      "columns": 7,
+      "headers": [
+       "Party / Term ID",
+       "Category",
+       "Legal Name / Term",
+       "Role / Definition",
+       "Jurisdiction / Scope",
+       "Applies To",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=1"
+      }
+     },
+     {
+      "name": "02_Quarterly_Summary",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Fiscal Year",
+       "Quarter",
+       "Period Start",
+       "Period End",
+       "Licensee Scope",
+       "Net Non-U.S. License and Subscription Revenue (€ number)",
+       "Royalty Rate",
+       "Calculated Royalty at 18.0% (€ number)"
+      ],
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=2"
+      }
+     },
+     {
+      "name": "03_Royalty_Base_Build",
+      "rows": 38,
+      "columns": 14,
+      "headers": [
+       "Line Type",
+       "Fiscal Year",
+       "Quarter",
+       "Licensee",
+       "Customer Geography",
+       "Revenue Stream",
+       "Gross License Revenue (€ number)",
+       "Gross Support Revenue (€ number)"
+      ],
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=3"
+      }
+     },
+     {
+      "name": "04_Invoice_Register",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Support Line ID",
+       "Fiscal Year",
+       "Quarter",
+       "Period End",
+       "Licensor",
+       "Licensee Scope",
+       "Invoice Description",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=4"
+      }
+     },
+     {
+      "name": "05_GL_Posting_Map",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Fiscal Year",
+       "Quarter",
+       "Posting Entity",
+       "Licensee Scope",
+       "Book / Currency",
+       "Booked Royalty Charge (€ number)",
+       "General Ledger Account",
+       "Amount Source Sheet"
+      ],
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=5"
+      }
+     },
+     {
+      "name": "06_Annual_Reconciliation",
+      "rows": 6,
+      "columns": 5,
+      "headers": [
+       "Reconciliation Line",
+       "Formula / Basis",
+       "FY2022 Amount (€ number)",
+       "Rate",
+       "Linked Workbook Fields"
+      ],
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=6"
+      }
+     },
+     {
+      "name": "07_Formula_Map",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Named Field",
+       "Sheet",
+       "Definition",
+       "Formula",
+       "Output / Expected Amount"
+      ],
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=7"
+      }
+     },
+     {
+      "name": "08_Data_Dictionary",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Definition",
+       "Used In Sheet(s)",
+       "Format"
+      ],
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 2,
+     "text": 4,
+     "unsupported": 9
+    },
+    "formulas": [
+     {
+      "sheet": "07_Formula_Map",
+      "sheet_index": 7,
+      "cell": "D2",
+      "formula": "=18.0%",
+      "status": "computed",
+      "result": "0.18",
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=7"
+      }
+     },
+     {
+      "sheet": "07_Formula_Map",
+      "sheet_index": 7,
+      "cell": "D3",
+      "formula": "=SUMIFS(03_Royalty_Base_Build[Net Non-U.S. License and Subscription Revenue],03_Royalty_Base_Build[Quarter],\"Q1\",03_Royalty_Base_Build[Line Type],\"Quarter subtotal\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=7"
+      }
+     },
+     {
+      "sheet": "07_Formula_Map",
+      "sheet_index": 7,
+      "cell": "D4",
+      "formula": "=SUMIFS(03_Royalty_Base_Build[Net Non-U.S. License and Subscription Revenue],03_Royalty_Base_Build[Quarter],\"Q2\",03_Royalty_Base_Build[Line Type],\"Quarter subtotal\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=7"
+      }
+     },
+     {
+      "sheet": "07_Formula_Map",
+      "sheet_index": 7,
+      "cell": "D5",
+      "formula": "=SUMIFS(03_Royalty_Base_Build[Net Non-U.S. License and Subscription Revenue],03_Royalty_Base_Build[Quarter],\"Q3\",03_Royalty_Base_Build[Line Type],\"Quarter subtotal\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=7"
+      }
+     },
+     {
+      "sheet": "07_Formula_Map",
+      "sheet_index": 7,
+      "cell": "D6",
+      "formula": "=SUMIFS(03_Royalty_Base_Build[Net Non-U.S. License and Subscription Revenue],03_Royalty_Base_Build[Quarter],\"Q4\",03_Royalty_Base_Build[Line Type],\"Quarter subtotal\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=7"
+      }
+     },
+     {
+      "sheet": "07_Formula_Map",
+      "sheet_index": 7,
+      "cell": "D7",
+      "formula": "=SUM(base_Q1,base_Q2,base_Q3,base_Q4)",
+      "status": "unsupported",
+      "result": "name base_Q1",
+      "link": {
+       "doc_id": 8102,
+       "preview": "http://localhost:8765/view/8102",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8102&idx=7"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 8110,
+    "file_name": "fy2022-usd-cash-pool-interest-invoicing-workpaper.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00_Control",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Control item",
+       "Value",
+       "Workbook location"
+      ],
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=0"
+      }
+     },
+     {
+      "name": "01_Parties_Accounts",
+      "rows": 3,
+      "columns": 8,
+      "headers": [
+       "Party full legal name",
+       "Short name",
+       "Entity type / jurisdiction",
+       "Cash-pool role",
+       "Counterparty on USD receivable",
+       "Receivable / payable position",
+       "Ledger account caption",
+       "Ledger entry direction"
+      ],
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=1"
+      }
+     },
+     {
+      "name": "02_Rates_and_Inputs",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Input item",
+       "Value",
+       "Unit",
+       "Applies to",
+       "Source location",
+       "Calculation use"
+      ],
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=2"
+      }
+     },
+     {
+      "name": "03_Balance_Schedule",
+      "rows": 15,
+      "columns": 11,
+      "headers": [
+       "Period",
+       "Lender",
+       "Borrower",
+       "Currency",
+       "Opening receivable",
+       "Receivable additions",
+       "Receivable reductions",
+       "Closing receivable"
+      ],
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=3"
+      }
+     },
+     {
+      "name": "04_Booked_Interest",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Line item",
+       "Lender",
+       "Borrower",
+       "Interest basis",
+       "Principal base",
+       "Annual interest rate",
+       "Day-count / period",
+       "Interest amount"
+      ],
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=4"
+      }
+     },
+     {
+      "name": "05_Invoice_Register",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Invoice support line",
+       "Invoice date / support date",
+       "Period covered",
+       "Issuer / lender",
+       "Recipient / borrower",
+       "Cash-pool direction",
+       "Currency",
+       "Average receivable"
+      ],
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=5"
+      }
+     },
+     {
+      "name": "06_Intercompany_Ledger_Recon",
+      "rows": 8,
+      "columns": 11,
+      "headers": [
+       "Reconciliation line",
+       "Source tab or ledger",
+       "Entity",
+       "Counterparty",
+       "Ledger account caption",
+       "Debit amount",
+       "Credit amount",
+       "Signed amount"
+      ],
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=6"
+      }
+     },
+     {
+      "name": "07_Comparable_Rates",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Benchmark rate point",
+       "Instrument",
+       "Borrower",
+       "Lender",
+       "Average USD receivable",
+       "Benchmark rate",
+       "Interest at benchmark rate",
+       "Booked interest"
+      ],
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=7"
+      }
+     },
+     {
+      "name": "08_Source_Tie_Out",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Source item",
+       "Effective date / period",
+       "Parties / entity",
+       "Workbook value tied",
+       "Sheet location",
+       "Calculation impact"
+      ],
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=8"
+      }
+     },
+     {
+      "name": "09_Print_Summary",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Summary metric",
+       "Value",
+       "Unit",
+       "Formula / source sheet"
+      ],
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 3,
+     "text": 9,
+     "unsupported": 5
+    },
+    "formulas": [
+     {
+      "sheet": "04_Booked_Interest",
+      "sheet_index": 4,
+      "cell": "J2",
+      "formula": "=2850000000*0.50%",
+      "status": "ok",
+      "result": "14250000 (14,250,000)",
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Booked_Interest",
+      "sheet_index": 4,
+      "cell": "J6",
+      "formula": "=2850000000*0.50%",
+      "status": "ok",
+      "result": "14250000 (14,250,000)",
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Booked_Interest",
+      "sheet_index": 4,
+      "cell": "J7",
+      "formula": "=14250000-14250000",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Booked_Interest",
+      "sheet_index": 4,
+      "cell": "J3",
+      "formula": "=Principal base*Annual interest rate",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Booked_Interest",
+      "sheet_index": 4,
+      "cell": "J4",
+      "formula": "=Principal base*Annual interest rate",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Booked_Interest",
+      "sheet_index": 4,
+      "cell": "J5",
+      "formula": "=Booked interest amount carried to 05_Invoice_Register",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 8110,
+       "preview": "http://localhost:8765/view/8110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8110&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 8102,
+   "file_name": "fy2022-non-us-ip-royalty-invoicing-workpaper.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/4.0 Tax/4.3 Transfer Pricing and Intercompany Tax/fy2022-non-us-ip-royalty-invoicing-workpaper.xlsx",
+   "preview": "http://localhost:8765/view/8102"
+  },
+  {
+   "doc_id": 8110,
+   "file_name": "fy2022-usd-cash-pool-interest-invoicing-workpaper.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/4.0 Tax/4.3 Transfer Pricing and Intercompany Tax/fy2022-usd-cash-pool-interest-invoicing-workpaper.xlsx",
+   "preview": "http://localhost:8765/view/8110"
+  }
+ ],
+ "search_text": "invoicing workpaper enterprise-software-diversification 4.0 Tax/4.3 Transfer Pricing and Intercompany Tax 2 documents (2 xlsx) in “4.0 Tax/4.3 Transfer Pricing and Intercompany Tax” share the phrase “invoicing workpaper”. Companies named in many of them: Novavault International Holdings B.V. 2 workbooks with 32 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-non-us-ip-royalty-invoicing-workpaper.xlsx stands out for royalty, license, subscription, united. control text value workbook reference title document kind intercompany workpapers Novavault International Holdings B.V."
+}

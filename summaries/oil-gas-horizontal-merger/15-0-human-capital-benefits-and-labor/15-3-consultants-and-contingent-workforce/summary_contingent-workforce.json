@@ -1,0 +1,529 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/15-0-human-capital-benefits-and-labor-15-3-consultants-and-contingent-workforce/contingent-workforce",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "15.0 Human Capital Benefits and Labor/15.3 Consultants and Contingent Workforce",
+ "cluster_phrase": "contingent workforce",
+ "cluster_slug": "contingent-workforce",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “15.0 Human Capital Benefits and Labor/15.3 Consultants and Contingent Workforce” share the phrase “contingent workforce”. Companies named in many of them: Kestrel E&P Operating LLC. 2 workbooks with 24 formulas (12 agree with the number beside them, 0 differ). They differ in their subject matter: for example may-2024-contingent-workforce-renewal-tracker-technical-and- stands out for renewal, budget, expiring, engagements.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "currency",
+   "workbook",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel E&P Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Scope category",
+    "workbooks": 2
+   },
+   {
+    "name": "Masked Worker ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Function",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Engaging affiliate",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 19805,
+   "largest": 77575
+  },
+  "per_document": [
+   {
+    "doc_id": 20632,
+    "file_name": "may-2024-contingent-workforce-renewal-tracker-technical-and-operations.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "renewal",
+     "budget",
+     "expiring",
+     "engagements",
+     "procurement",
+     "action",
+     "approved",
+     "scheduled"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Petroleum Corporation",
+      "Kestrel Sulawan Pte. Ltd.",
+      "Kestrel Suriveña Exploration Ltd."
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Source_Roster_Map",
+      "Active_Engagements",
+      "Expiration_Bucket_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 20639,
+    "file_name": "q1-2024-us-operations-contingent-workforce-roster-field-support-and-re.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "daily",
+     "maintenance",
+     "balfour",
+     "legacy",
+     "isla",
+     "plant",
+     "planning",
+     "documentation"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Ptarmigan Midstream LP",
+      "Kestrel Legacy Environmental LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Summary",
+      "Roster",
+      "Worksite Function Reference"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 24,
+  "formula_status": {
+   "error": 12,
+   "ok": 12
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 20632,
+    "file_name": "may-2024-contingent-workforce-renewal-tracker-technical-and-operations.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 26,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Use"
+      ],
+      "link": {
+       "doc_id": 20632,
+       "preview": "http://localhost:8765/view/20632",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20632&idx=0"
+      }
+     },
+     {
+      "name": "Source_Roster_Map",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Source roster",
+       "Source effective date",
+       "Imported population",
+       "Engaging affiliate(s)",
+       "Functions imported",
+       "Imported active engagement count",
+       "Expiring on or before 2024-06-30",
+       "Expiring 2024-07-01 through 2024-08-31"
+      ],
+      "link": {
+       "doc_id": 20632,
+       "preview": "http://localhost:8765/view/20632",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20632&idx=1"
+      }
+     },
+     {
+      "name": "Active_Engagements",
+      "rows": 97,
+      "columns": 24,
+      "headers": [
+       "Masked Worker ID",
+       "Source roster",
+       "Source roster effective date",
+       "Engaging affiliate",
+       "Work location",
+       "Function",
+       "Scope category",
+       "Worker type / classification"
+      ],
+      "link": {
+       "doc_id": 20632,
+       "preview": "http://localhost:8765/view/20632",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20632&idx=2"
+      }
+     },
+     {
+      "name": "Expiration_Bucket_Summary",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Expiration bucket",
+       "Date range",
+       "Active engagement count",
+       "June 2024 renewal spend (USD)",
+       "July 2024 renewal spend (USD)",
+       "August 2024 renewal spend (USD)",
+       "September 2024 renewal spend (USD)",
+       "June-September forecast renewal spend (USD)"
+      ],
+      "link": {
+       "doc_id": 20632,
+       "preview": "http://localhost:8765/view/20632",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20632&idx=3"
+      }
+     },
+     {
+      "name": "Renewal_Status_Summary",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Renewal workflow status",
+       "Renewal recommendation grouping",
+       "Active engagement count",
+       "Procurement status value(s)",
+       "Legal status value(s)",
+       "June-September forecast renewal spend (USD)"
+      ],
+      "link": {
+       "doc_id": 20632,
+       "preview": "http://localhost:8765/view/20632",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20632&idx=4"
+      }
+     },
+     {
+      "name": "Renewal_Forecast_Jun_Sep",
+      "rows": 29,
+      "columns": 8,
+      "headers": [
+       "Forecast month",
+       "Forecast month end date",
+       "Source roster",
+       "Engaging affiliate",
+       "Function / function group",
+       "Engagement count with forecast spend",
+       "Forecast renewal spend (USD)",
+       "Calculation basis"
+      ],
+      "link": {
+       "doc_id": 20632,
+       "preview": "http://localhost:8765/view/20632",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20632&idx=5"
+      }
+     },
+     {
+      "name": "Budget_Owner_Function_Summary",
+      "rows": 12,
+      "columns": 12,
+      "headers": [
+       "Budget owner",
+       "Engaging affiliate",
+       "Work location",
+       "Function / function group",
+       "Active engagement count",
+       "Expiring on or before 2024-06-30",
+       "Expiring 2024-07-01 through 2024-08-31",
+       "Expiring on or after 2024-09-01"
+      ],
+      "link": {
+       "doc_id": 20632,
+       "preview": "http://localhost:8765/view/20632",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20632&idx=6"
+      }
+     },
+     {
+      "name": "Lookups_Validation",
+      "rows": 72,
+      "columns": 5,
+      "headers": [
+       "Lookup category",
+       "Allowed / standard value",
+       "Applies to sheet",
+       "Applies to column",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 20632,
+       "preview": "http://localhost:8765/view/20632",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20632&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 20639,
+    "file_name": "q1-2024-us-operations-contingent-workforce-roster-field-support-and-re.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 12,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 20639,
+       "preview": "http://localhost:8765/view/20639",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20639&idx=0"
+      }
+     },
+     {
+      "name": "Summary",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Function Group",
+       "Function Key",
+       "Engaging Affiliate",
+       "Primary Worksite",
+       "Active Worker Count",
+       "Q1 2024 Expected Spend",
+       "Average Q1 Spend per Worker",
+       "Roster Row Range"
+      ],
+      "link": {
+       "doc_id": 20639,
+       "preview": "http://localhost:8765/view/20639",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20639&idx=1"
+      }
+     },
+     {
+      "name": "Roster",
+      "rows": 43,
+      "columns": 17,
+      "headers": [
+       "Masked Worker ID",
+       "Engaging Affiliate",
+       "Worksite",
+       "Site Assignment",
+       "Function",
+       "Scope Category",
+       "Engagement Type / Worker Type",
+       "Supervisor Cost Center"
+      ],
+      "link": {
+       "doc_id": 20639,
+       "preview": "http://localhost:8765/view/20639",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20639&idx=2"
+      }
+     },
+     {
+      "name": "Worksite Function Reference",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Function Group",
+       "Function Key",
+       "Engaging Affiliate",
+       "Worksite",
+       "Site Assignment",
+       "Scope Category",
+       "Engagement Type / Worker Type",
+       "Supervisor Cost Center"
+      ],
+      "link": {
+       "doc_id": 20639,
+       "preview": "http://localhost:8765/view/20639",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20639&idx=3"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Control Total",
+       "Actual Formula (formula)",
+       "Expected Value",
+       "Difference Formula (formula)"
+      ],
+      "link": {
+       "doc_id": 20639,
+       "preview": "http://localhost:8765/view/20639",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20639&idx=4"
+      }
+     }
+    ],
+    "formula_status": {
+     "error": 12,
+     "ok": 12
+    },
+    "formulas": [
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 4,
+      "cell": "B2",
+      "formula": "=COUNTIFS(Roster!$P:$P,\"Active\")",
+      "status": "ok",
+      "result": "42",
+      "link": {
+       "doc_id": 20639,
+       "preview": "http://localhost:8765/view/20639",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20639&idx=4"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 4,
+      "cell": "B3",
+      "formula": "=SUMIFS(Roster!$N:$N,Roster!$P:$P,\"Active\")",
+      "status": "ok",
+      "result": "3700000 (3,700,000)",
+      "link": {
+       "doc_id": 20639,
+       "preview": "http://localhost:8765/view/20639",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20639&idx=4"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 4,
+      "cell": "B4",
+      "formula": "=COUNTIFS(Roster!$E:$E,\"Ptarmigan HSE Advisor\",Roster!$P:$P,\"Active\")",
+      "status": "ok",
+      "result": "12",
+      "link": {
+       "doc_id": 20639,
+       "preview": "http://localhost:8765/view/20639",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20639&idx=4"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 4,
+      "cell": "B5",
+      "formula": "=SUMIFS(Roster!$N:$N,Roster!$E:$E,\"Ptarmigan HSE Advisor\",Roster!$P:$P,\"Active\")",
+      "status": "ok",
+      "result": "1260000 (1,260,000)",
+      "link": {
+       "doc_id": 20639,
+       "preview": "http://localhost:8765/view/20639",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20639&idx=4"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 4,
+      "cell": "B6",
+      "formula": "=COUNTIFS(Roster!$E:$E,\"Land Lease Records Specialist\",Roster!$P:$P,\"Active\")",
+      "status": "ok",
+      "result": "9",
+      "link": {
+       "doc_id": 20639,
+       "preview": "http://localhost:8765/view/20639",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20639&idx=4"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 4,
+      "cell": "B7",
+      "formula": "=SUMIFS(Roster!$N:$N,Roster!$E:$E,\"Land Lease Records Specialist\",Roster!$P:$P,\"Active\")",
+      "status": "ok",
+      "result": "540000 (540,000)",
+      "link": {
+       "doc_id": 20639,
+       "preview": "http://localhost:8765/view/20639",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20639&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 20632,
+   "file_name": "may-2024-contingent-workforce-renewal-tracker-technical-and-operations.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/15.0 Human Capital Benefits and Labor/15.3 Consultants and Contingent Workforce/may-2024-contingent-workforce-renewal-tracker-technical-and-operations.xlsx",
+   "preview": "http://localhost:8765/view/20632"
+  },
+  {
+   "doc_id": 20639,
+   "file_name": "q1-2024-us-operations-contingent-workforce-roster-field-support-and-re.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/15.0 Human Capital Benefits and Labor/15.3 Consultants and Contingent Workforce/q1-2024-us-operations-contingent-workforce-roster-field-support-and-re.xlsx",
+   "preview": "http://localhost:8765/view/20639"
+  }
+ ],
+ "search_text": "contingent workforce oil-gas-horizontal-merger 15.0 Human Capital Benefits and Labor/15.3 Consultants and Contingent Workforce 2 documents (2 xlsx) in “15.0 Human Capital Benefits and Labor/15.3 Consultants and Contingent Workforce” share the phrase “contingent workforce”. Companies named in many of them: Kestrel E&P Operating LLC. 2 workbooks with 24 formulas (12 agree with the number beside them, 0 differ). They differ in their subject matter: for example may-2024-contingent-workforce-renewal-tracker-technical-and- stands out for renewal, budget, expiring, engagements. cover control field text value number date currency workbook title Kestrel E&P Operating LLC"
+}

@@ -1,0 +1,588 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/10-0-real-estate-and-facilities-10-3-colocation-and-fedramp-enclave-facilities/rack-a-17",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "10.0 Real Estate and Facilities/10.3 Colocation and FedRAMP Enclave Facilities",
+ "cluster_phrase": "rack a 17",
+ "cluster_slug": "rack-a-17",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “10.0 Real Estate and Facilities/10.3 Colocation and FedRAMP Enclave Facilities” share the phrase “rack a 17”. Companies named in many of them: Sentinel Cloud Security, Inc., Driftwood Data Centers LLC. They contain 76 dollar amounts, from $500 to $40,750, and 0 percentages. 38 tables in 2 documents; a layout with columns field, information repeats in 2 documents. They differ in their subject matter: for example sentinel-rack-a-17-battery-replacement-status-update-2025-01 stands out for enersure, next, interim, manifest.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "sentinel",
+   "battery",
+   "replacement",
+   "status",
+   "update",
+   "customer",
+   "colocation",
+   "provider",
+   "notice",
+   "response"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Driftwood Data Centers LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "$34,750,",
+    "kind": "money",
+    "documents": 2,
+    "context": "2.  Invoice No. DDC-INV-2024-1206-A17, in the amount of $34,750, due January 15, 2025.",
+    "link": {
+     "doc_id": 3401,
+     "preview": "http://localhost:8765/view/3401?q=%2234750%22",
+     "line": 52
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2025-01-15",
+   "2025-01-15"
+  ],
+  "size_chars": {
+   "smallest": 54704,
+   "largest": 73393
+  },
+  "per_document": [
+   {
+    "doc_id": 3401,
+    "file_name": "sentinel-rack-a-17-battery-replacement-status-update-2025-01-15.docx",
+    "date": "2025-01-15",
+    "distinct_terms": [
+     "enersure",
+     "next",
+     "interim",
+     "manifest",
+     "supervised",
+     "critical",
+     "processing",
+     "requests"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Notice Date: January 15, 2025",
+      "DOCX",
+      "Subject",
+      "UPS Maintenance Vendor"
+     ],
+     "numbers": [],
+     "companies": [
+      "EnerSure Critical Power, Inc.",
+      "NOC EnerSure Critical Power, Inc.",
+      "Mid-Atlantic Environmental Response LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 3405,
+    "file_name": "ups-battery-incident-notice-and-follow-up-rack-a-17.docx",
+    "date": null,
+    "distinct_terms": [
+     "closeout",
+     "default",
+     "cage",
+     "handbook",
+     "administration",
+     "reminder",
+     "tickets",
+     "packet"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "UPS Battery Incident Notice and Follow-Up - Rack A-17",
+      "Customer recipient",
+      "Related service schedule",
+      "Related handbook"
+     ],
+     "numbers": [
+      "$500",
+      "$500",
+      "$6,850",
+      "$14,900"
+     ],
+     "companies": [
+      "Blue Ridge Environmental Response, LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 76,
+   "quantity": 3
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$40,750",
+    "context": "$34,750 unpaid cleanup invoice + $6,000 accrued default fees = $40,750",
+    "link": {
+     "doc_id": 3405,
+     "preview": "http://localhost:8765/view/3405?q=%2240750%22",
+     "line": 701
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$40,750,",
+    "context": "As of January 27, 2025, the current account total stated for this incident is $40,750, consisting of the $34,750 unpaid cleanup invoice and $6,000 in default fees accrued through January 27, 2025. This total excludes any",
+    "link": {
+     "doc_id": 3405,
+     "preview": "http://localhost:8765/view/3405?q=%2240750%22",
+     "line": 744
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34,750,",
+    "context": "2.  Invoice No. DDC-INV-2024-1206-A17, in the amount of $34,750, due January 15, 2025.",
+    "link": {
+     "doc_id": 3401,
+     "preview": "http://localhost:8765/view/3401?q=%2234750%22",
+     "line": 52
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34,750",
+    "context": "Sentinel routed the $34,750 containment and cleanup invoice for accounts-payable processing.",
+    "link": {
+     "doc_id": 3401,
+     "preview": "http://localhost:8765/view/3401?q=%2234750%22",
+     "line": 65
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34,750,",
+    "context": "This update responds to and supplements the prior operational and formal notice record concerning the Rack A-17 UPS Battery Event. Driftwood previously issued Driftwood Data Centers - Rack A-17 Battery Event Notice and I",
+    "link": {
+     "doc_id": 3401,
+     "preview": "http://localhost:8765/view/3401?q=%2234750%22",
+     "line": 106
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34,750",
+    "context": "4.  Sentinel routed the $34,750 containment and cleanup invoice for accounts-payable processing.",
+    "link": {
+     "doc_id": 3401,
+     "preview": "http://localhost:8765/view/3401?q=%2234750%22",
+     "line": 112
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34,750,",
+    "context": "Driftwood’s December 6 notice further described initial containment and cleanup activities by Driftwood personnel and Mid-Atlantic Environmental Response LLC. The notice required removal of the four affected UPS battery ",
+    "link": {
+     "doc_id": 3401,
+     "preview": "http://localhost:8765/view/3401?q=%2234750%22",
+     "line": 124
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34,750",
+    "context": "$34,750",
+    "link": {
+     "doc_id": 3401,
+     "preview": "http://localhost:8765/view/3401?q=%2234750%22",
+     "line": 323
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34,750",
+    "context": "4.  Invoice amount: $34,750.",
+    "link": {
+     "doc_id": 3401,
+     "preview": "http://localhost:8765/view/3401?q=%2234750%22",
+     "line": 337
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34,750",
+    "context": "This packet also includes the supporting incident record for the December 4, 2024 event, the invoice issued to Sentinel in the amount of $34,750 for initial containment and cleanup, and required removal instructions for ",
+    "link": {
+     "doc_id": 3405,
+     "preview": "http://localhost:8765/view/3405?q=%2234750%22",
+     "line": 69
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34,750",
+    "context": "The packet also includes Driftwood’s follow-up reminder dated January 27, 2025. The follow-up reminder states that, as of January 27, 2025, the $34,750 cleanup invoice remained unpaid. It further states that two of the f",
+    "link": {
+     "doc_id": 3405,
+     "preview": "http://localhost:8765/view/3405?q=%2234750%22",
+     "line": 71
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34,750",
+    "context": "Driftwood issued invoice for $34,750 for initial containment and cleanup.",
+    "link": {
+     "doc_id": 3405,
+     "preview": "http://localhost:8765/view/3405?q=%2234750%22",
+     "line": 91
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$500",
+   "$40,750"
+  ]
+ },
+ "tables": {
+  "count": 38,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 3405,
+    "file_name": "ups-battery-incident-notice-and-follow-up-rack-a-17.docx",
+    "table_index": 10,
+    "rows": 5,
+    "columns": 16,
+    "header": [
+     "Battery pack identifier",
+     "Cabinet / rack identifier",
+     "Manufacturer",
+     "Model",
+     "Serial number or asset ID",
+     "Installation date if known",
+     "Approved cabinet confirmation",
+     "Condition observed",
+     "Leakage observed",
+     "Alarm status"
+    ],
+    "first_rows": [
+     [
+      "UPS Battery Pack 1",
+      "Rack A-17",
+      "Eaton",
+      "9PX EBM 72V",
+      "SCS-A17-BP1-2209",
+      "September 14, 2023",
+      "To be confirmed in work-ticket closeout",
+      "Affected; included in incident review"
+     ],
+     [
+      "UPS Battery Pack 2",
+      "Rack A-17",
+      "Eaton",
+      "9PX EBM 72V",
+      "SCS-A17-BP2-2209",
+      "September 14, 2023",
+      "To be confirmed in work-ticket closeout",
+      "Affected; included in incident review"
+     ]
+    ],
+    "introduced_by": "Battery Pack Log Table",
+    "summary": "5 rows x 16 columns: Battery pack identifier, Cabinet / rack identifier, Manufacturer, Model, Serial number or asset ID, Installation date if known",
+    "link": {
+     "doc_id": 3405,
+     "preview": "http://localhost:8765/view/3405?q=%22Battery+pack+identifier%22"
+    }
+   },
+   {
+    "doc_id": 3405,
+    "file_name": "ups-battery-incident-notice-and-follow-up-rack-a-17.docx",
+    "table_index": 17,
+    "rows": 5,
+    "columns": 9,
+    "header": [
+     "Battery pack identifier",
+     "Rack location",
+     "Initial condition",
+     "Current status",
+     "Removal work ticket number",
+     "Removal date",
+     "Disposal or recycling documentation",
+     "Driftwood closeout status",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Battery Pack 1",
+      "Rack A-17",
+      "Affected in initial notice",
+      "Removed; no longer in Rack A-17",
+      "DDC-WT-2025-0117-A17-01",
+      "January 20, 2025",
+      "Recycling receipt pending final customer submissio",
+      "Closeout pending final documentation review"
+     ],
+     [
+      "Battery Pack 2",
+      "Rack A-17",
+      "Affected in initial notice",
+      "Removed; no longer in Rack A-17",
+      "DDC-WT-2025-0117-A17-01",
+      "January 20, 2025",
+      "Recycling receipt pending final customer submissio",
+      "Closeout pending final documentation review"
+     ]
+    ],
+    "introduced_by": "Updated Battery Pack Table",
+    "summary": "5 rows x 9 columns: Battery pack identifier, Rack location, Initial condition, Current status, Removal work ticket number, Removal date",
+    "link": {
+     "doc_id": 3405,
+     "preview": "http://localhost:8765/view/3405?q=%22Battery+pack+identifier%22"
+    }
+   },
+   {
+    "doc_id": 3401,
+    "file_name": "sentinel-rack-a-17-battery-replacement-status-update-2025-01-15.docx",
+    "table_index": 0,
+    "rows": 22,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "Document Type",
+      "Customer Status Update / Colocation Provider Notic"
+     ],
+     [
+      "Document Format",
+      "DOCX"
+     ]
+    ],
+    "introduced_by": "Document Control",
+    "summary": "22 rows x 2 columns: Field, Information",
+    "link": {
+     "doc_id": 3401,
+     "preview": "http://localhost:8765/view/3401?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 3405,
+    "file_name": "ups-battery-incident-notice-and-follow-up-rack-a-17.docx",
+    "table_index": 4,
+    "rows": 11,
+    "columns": 4,
+    "header": [
+     "Time / Date",
+     "Action",
+     "Party Performing Action",
+     "Status"
+    ],
+    "first_rows": [
+     [
+      "December 4, 2024, 09:18 Eastern",
+      "Facility observation of visible electrolyte leakag",
+      "Driftwood Facility Operations",
+      "Completed"
+     ],
+     [
+      "December 4, 2024, 09:25 Eastern",
+      "Immediate work area around Rack A-17 restricted pe",
+      "Driftwood Facility Operations and Site Security",
+      "Completed"
+     ]
+    ],
+    "introduced_by": "Response Actions Table",
+    "summary": "11 rows x 4 columns: Time / Date, Action, Party Performing Action, Status",
+    "link": {
+     "doc_id": 3405,
+     "preview": "http://localhost:8765/view/3405?q=%22Time++Date%22"
+    }
+   },
+   {
+    "doc_id": 3405,
+    "file_name": "ups-battery-incident-notice-and-follow-up-rack-a-17.docx",
+    "table_index": 18,
+    "rows": 14,
+    "columns": 3,
+    "header": [
+     "Checklist Item",
+     "Required Status",
+     "Completion Notes"
+    ],
+    "first_rows": [
+     [
+      "Driftwood-approved work ticket opened.",
+      "Required",
+      "Work ticket must identify Rack A-17 and the remain"
+     ],
+     [
+      "Removal date and time scheduled.",
+      "Required",
+      "Date and time window must be approved by Driftwood"
+     ]
+    ],
+    "introduced_by": "This checklist applies to closeout of the two remaining affected UPS battery packs in Rack A-17 within Sentinel’s FedRAMP cage as of January",
+    "summary": "14 rows x 3 columns: Checklist Item, Required Status, Completion Notes",
+    "link": {
+     "doc_id": 3405,
+     "preview": "http://localhost:8765/view/3405?q=%22Checklist+Item%22"
+    }
+   },
+   {
+    "doc_id": 3401,
+    "file_name": "sentinel-rack-a-17-battery-replacement-status-update-2025-01-15.docx",
+    "table_index": 5,
+    "rows": 10,
+    "columns": 4,
+    "header": [
+     "Item",
+     "Responsible Party",
+     "Status as of January 15, 2025",
+     "Requested / Target Timing"
+    ],
+    "first_rows": [
+     [
+      "Removal of A17-BAT-01 and A17-BAT-02",
+      "Sentinel / EnerSure",
+      "Completed removal of two affected UPS battery pack",
+      "Reflected in interim status update"
+     ],
+     [
+      "Disposal documentation for A17-BAT-01 and A17-BAT-",
+      "Sentinel / EnerSure",
+      "To be provided",
+      "Through support ticket DDC-SUP-2024-1216-A17"
+     ]
+    ],
+    "introduced_by": "The following table summarizes the current open items and action ownership as of January 15, 2025. Sentinel will update this table in suppor",
+    "summary": "10 rows x 4 columns: Item, Responsible Party, Status as of January 15, 2025, Requested / Target Timing",
+    "link": {
+     "doc_id": 3401,
+     "preview": "http://localhost:8765/view/3401?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 3405,
+    "file_name": "ups-battery-incident-notice-and-follow-up-rack-a-17.docx",
+    "table_index": 15,
+    "rows": 13,
+    "columns": 3,
+    "header": [
+     "Date",
+     "Daily Fee",
+     "Cumulative Default Fee"
+    ],
+    "first_rows": [
+     [
+      "January 16, 2025",
+      "$500",
+      "$500"
+     ],
+     [
+      "January 17, 2025",
+      "$500",
+      "$1,000"
+     ]
+    ],
+    "introduced_by": "Daily Default Fee Detail Through January 27, 2025",
+    "summary": "13 rows x 3 columns: Date, Daily Fee, Cumulative Default Fee",
+    "link": {
+     "doc_id": 3405,
+     "preview": "http://localhost:8765/view/3405?q=%22Date%22"
+    }
+   },
+   {
+    "doc_id": 3405,
+    "file_name": "ups-battery-incident-notice-and-follow-up-rack-a-17.docx",
+    "table_index": 1,
+    "rows": 9,
+    "columns": 4,
+    "header": [
+     "Date",
+     "Event",
+     "Document Reference",
+     "Status"
+    ],
+    "first_rows": [
+     [
+      "December 4, 2024",
+      "Driftwood facility staff observed electrolyte leak",
+      "Attachment A — Rack A-17 UPS Battery Incident Reco",
+      "Observed and documented"
+     ],
+     [
+      "December 4, 2024",
+      "Initial containment and cleanup performed by Drift",
+      "Initial Incident Notice; Attachment A",
+      "Completed for initial response"
+     ]
+    ],
+    "introduced_by": "Chronology Table",
+    "summary": "9 rows x 4 columns: Date, Event, Document Reference, Status",
+    "link": {
+     "doc_id": 3405,
+     "preview": "http://localhost:8765/view/3405?q=%22Date%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": [
+   {
+    "header": [
+     "field",
+     "information"
+    ],
+    "documents": 2
+   }
+  ]
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 3401,
+   "file_name": "sentinel-rack-a-17-battery-replacement-status-update-2025-01-15.docx",
+   "type": "docx",
+   "date": "2025-01-15",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/10.0 Real Estate and Facilities/10.3 Colocation and FedRAMP Enclave Facilities/sentinel-rack-a-17-battery-replacement-status-update-2025-01-15.docx",
+   "preview": "http://localhost:8765/view/3401"
+  },
+  {
+   "doc_id": 3405,
+   "file_name": "ups-battery-incident-notice-and-follow-up-rack-a-17.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/10.0 Real Estate and Facilities/10.3 Colocation and FedRAMP Enclave Facilities/ups-battery-incident-notice-and-follow-up-rack-a-17.docx",
+   "preview": "http://localhost:8765/view/3405"
+  }
+ ],
+ "search_text": "rack a 17 cybersecurity-tuck-in 10.0 Real Estate and Facilities/10.3 Colocation and FedRAMP Enclave Facilities 2 documents (2 docx) in “10.0 Real Estate and Facilities/10.3 Colocation and FedRAMP Enclave Facilities” share the phrase “rack a 17”. Companies named in many of them: Sentinel Cloud Security, Inc., Driftwood Data Centers LLC. They contain 76 dollar amounts, from $500 to $40,750, and 0 percentages. 38 tables in 2 documents; a layout with columns field, information repeats in 2 documents. They differ in their subject matter: for example sentinel-rack-a-17-battery-replacement-status-update-2025-01 stands out for enersure, next, interim, manifest. sentinel battery replacement status update customer colocation provider notice response Sentinel Cloud Security, Inc. Driftwood Data Centers LLC"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "run_analysis",
+  "description": "Execute a read-only Python analysis snippet over parsed workbook sheets (`sheets` dict of sheet_name -> list of row dicts, `raw_rows` dict). Assign output to `result`. Ideal for messy financial schedules requiring custom math (e.g., fleet age vs. useful life, runway/capex modeling).",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "workbook": {
+        "type": "string",
+        "description": "Absolute path to the .xlsx workbook."
+      },
+      "code": {
+        "type": "string",
+        "description": "Read-only Python code assigning the output to `result`."
+      }
+    },
+    "required": ["workbook", "code"]
+  }
+}

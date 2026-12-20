@@ -1,0 +1,641 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/5-0-commercial-contracts-and-claims-5-4-supplier-procurement-and-development-agr/services",
+ "deal": "aerospace-vertical-integration",
+ "folder": "5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements",
+ "cluster_phrase": "services",
+ "cluster_slug": "services",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 5,
+ "document_types": {
+  "xlsx": 2,
+  "eml": 3
+ },
+ "summary": {
+  "text": "5 documents (3 eml, 2 xlsx) in “5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements” share the phrase “services”. Companies named in many of them: Prairie Aerostructures Operating LLC. They contain 6 dollar amounts, from $185 to $5.2M, and 2 percentages. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example aerostaff-quality-services-ap-invoice-detail-renton-wichita- stands out for quality, aerostaff, renton, support.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "prairie",
+   "aerostructures",
+   "subject",
+   "period",
+   "support",
+   "operating",
+   "site",
+   "field",
+   "wichita",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Prairie Aerostructures Operating LLC",
+    "documents": 4
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 5,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 1495,
+   "largest": 61008
+  },
+  "per_document": [
+   {
+    "doc_id": 1789,
+    "file_name": "aerostaff-quality-services-ap-invoice-detail-renton-wichita-quality-su.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "quality",
+     "aerostaff",
+     "renton",
+     "support",
+     "wichita",
+     "labor",
+     "north",
+     "logan"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "AeroStaff Quality Services LLC"
+     ],
+     "sheets": [
+      "Control",
+      "Register Summary",
+      "Weekly Totals",
+      "AP Invoice Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 1790,
+    "file_name": "aerotherm-autoclave-services-letter-belfast-service-capacity-hold.eml",
+    "date": null,
+    "distinct_terms": [
+     "service",
+     "belfast",
+     "autoclave",
+     "aerotherm",
+     "capacity",
+     "maintenance",
+     "windows",
+     "calendar"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Subject: Belfast Autoclave Maintenance and Field-Service Capacity Hold",
+      "Monthly service retainer: £175,000"
+     ],
+     "numbers": [
+      "10%",
+      "10%"
+     ],
+     "companies": [
+      "AeroTherm Autoclave Services Ltd.",
+      "Prairie Aerostructures UK Ltd."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 1840,
+    "file_name": "pinnacle-tooling-services-gage-refurbishment-and-calibration-release-s.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "tool",
+     "gage",
+     "text",
+     "sets",
+     "tooling",
+     "release",
+     "calibration",
+     "service"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Pinnacle Tooling Services, Inc.",
+      "Prairie Aerostructures Kinston LLC"
+     ],
+     "sheets": [
+      "Contract Metadata",
+      "Demand Locations",
+      "Service Catalog & Rates",
+      "Tool Family & Calibration Matri"
+     ]
+    }
+   },
+   {
+    "doc_id": 1842,
+    "file_name": "red-river-machining-services-letter-cnc-capacity-reservation.eml",
+    "date": null,
+    "distinct_terms": [
+     "river",
+     "machining",
+     "letter",
+     "capacity",
+     "reserved",
+     "attached",
+     "wing",
+     "tulsa"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$185",
+      "$5,200,000"
+     ],
+     "companies": [
+      "Red River Machining Services, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 1846,
+    "file_name": "tri-state-ndt-services-letter-inspection-capacity-reservation.eml",
+    "date": null,
+    "distinct_terms": [
+     "state",
+     "quality",
+     "inspection",
+     "capacity",
+     "instructions",
+     "august",
+     "renton",
+     "support"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$2,950,000",
+      "$590,000",
+      "$2,950,000",
+      "$590,000"
+     ],
+     "companies": [
+      "Tri-State NDT Services, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 2,
+   "money": 6
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$5,200,000",
+    "context": "The attached letter identifies reserved CNC machining capacity for Tulsa wing and McAlester nacelle components and states that Red River reserved 14,000 machine hours per month for the period July 2024 through September ",
+    "link": {
+     "doc_id": 1842,
+     "preview": "http://localhost:8765/view/1842?q=%225200000%22",
+     "line": 5
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,950,000",
+    "context": "The attached letter identifies reserved inspection technician capacity for Prairie’s Wichita support needs and Renton quality support coverage. Tri-State NDT Services states that 42 inspection technicians are reserved, w",
+    "link": {
+     "doc_id": 1846,
+     "preview": "http://localhost:8765/view/1846?q=%222950000%22",
+     "line": 5
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,950,000",
+    "context": "The reserved capacity amount is $2,950,000. The monthly minimum charge is $590,000 per month, and the capacity reservation covers a five-month period. These amounts are Tri-State NDT Services, Inc.’s reservation and mini",
+    "link": {
+     "doc_id": 1846,
+     "preview": "http://localhost:8765/view/1846?q=%222950000%22",
+     "line": 21
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$590,000",
+    "context": "The attached letter identifies reserved inspection technician capacity for Prairie’s Wichita support needs and Renton quality support coverage. Tri-State NDT Services states that 42 inspection technicians are reserved, w",
+    "link": {
+     "doc_id": 1846,
+     "preview": "http://localhost:8765/view/1846?q=%22590000%22",
+     "line": 5
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$590,000",
+    "context": "The reserved capacity amount is $2,950,000. The monthly minimum charge is $590,000 per month, and the capacity reservation covers a five-month period. These amounts are Tri-State NDT Services, Inc.’s reservation and mini",
+    "link": {
+     "doc_id": 1846,
+     "preview": "http://localhost:8765/view/1846?q=%22590000%22",
+     "line": 21
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$185",
+    "context": "The attached letter identifies reserved CNC machining capacity for Tulsa wing and McAlester nacelle components and states that Red River reserved 14,000 machine hours per month for the period July 2024 through September ",
+    "link": {
+     "doc_id": 1842,
+     "preview": "http://localhost:8765/view/1842?q=%22185%22",
+     "line": 5
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "10%",
+    "occurrences": 2
+   }
+  ],
+  "dollar_range": [
+   "$185",
+   "$5.2M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 1789,
+    "file_name": "aerostaff-quality-services-ap-invoice-detail-renton-wichita-quality-su.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Control",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 1789,
+       "preview": "http://localhost:8765/view/1789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1789&idx=0"
+      }
+     },
+     {
+      "name": "Register Summary",
+      "rows": 42,
+      "columns": 16,
+      "headers": [
+       "Supplier Invoice No.",
+       "Invoice Date",
+       "Week Start",
+       "Week End",
+       "SOW Service Provider",
+       "Bill-To / AP Entity",
+       "Work Site",
+       "Work Site Address"
+      ],
+      "link": {
+       "doc_id": 1789,
+       "preview": "http://localhost:8765/view/1789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1789&idx=1"
+      }
+     },
+     {
+      "name": "Weekly Totals",
+      "rows": 22,
+      "columns": 8,
+      "headers": [
+       "Week Start",
+       "Week End",
+       "Weekly Total Gross USD",
+       "Renton Gross USD",
+       "Wichita Gross USD",
+       "Payment Status as of 2024-06-30",
+       "Paid Total USD",
+       "Open Total USD"
+      ],
+      "link": {
+       "doc_id": 1789,
+       "preview": "http://localhost:8765/view/1789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1789&idx=2"
+      }
+     },
+     {
+      "name": "AP Invoice Detail",
+      "rows": 44,
+      "columns": 19,
+      "headers": [
+       "Detail Line ID",
+       "Supplier Invoice No.",
+       "Invoice Date",
+       "Week Start",
+       "Week End",
+       "SOW Service Provider",
+       "Bill-To / AP Entity",
+       "Work Site"
+      ],
+      "link": {
+       "doc_id": 1789,
+       "preview": "http://localhost:8765/view/1789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1789&idx=3"
+      }
+     },
+     {
+      "name": "Worker Rate Map",
+      "rows": 129,
+      "columns": 9,
+      "headers": [
+       "Worker ID",
+       "SOW Service Provider",
+       "Bill-To / AP Entity",
+       "Work Site",
+       "Work Site Address",
+       "Worker Role",
+       "Straight-Time Hourly Rate USD",
+       "Active From"
+      ],
+      "link": {
+       "doc_id": 1789,
+       "preview": "http://localhost:8765/view/1789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1789&idx=4"
+      }
+     },
+     {
+      "name": "Payment Reconciliation",
+      "rows": 12,
+      "columns": 7,
+      "headers": [
+       "Period Month",
+       "Work Site",
+       "Gross Invoice Amount USD",
+       "Paid Amount USD",
+       "Open Amount USD",
+       "Invoice Count",
+       "Detail Line Count"
+      ],
+      "link": {
+       "doc_id": 1789,
+       "preview": "http://localhost:8765/view/1789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1789&idx=5"
+      }
+     },
+     {
+      "name": "Data Validation Lists",
+      "rows": 10,
+      "columns": 3,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 1789,
+       "preview": "http://localhost:8765/view/1789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1789&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 1840,
+    "file_name": "pinnacle-tooling-services-gage-refurbishment-and-calibration-release-s.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Contract Metadata",
+      "rows": 21,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Link / Notes"
+      ],
+      "link": {
+       "doc_id": 1840,
+       "preview": "http://localhost:8765/view/1840",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1840&idx=0"
+      }
+     },
+     {
+      "name": "Demand Locations",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Demand Location",
+       "Entity / Operator",
+       "Geography",
+       "Address",
+       "Site Type",
+       "Size Sq Ft",
+       "Headcount",
+       "PC-0704 Schedule Population"
+      ],
+      "link": {
+       "doc_id": 1840,
+       "preview": "http://localhost:8765/view/1840",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1840&idx=1"
+      }
+     },
+     {
+      "name": "Service Catalog & Rates",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Service Package ID",
+       "Service Category",
+       "Covered Service Description",
+       "Unit of Measure",
+       "Unit Rate USD",
+       "Currency",
+       "Effective Date",
+       "Rate Basis"
+      ],
+      "link": {
+       "doc_id": 1840,
+       "preview": "http://localhost:8765/view/1840",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1840&idx=2"
+      }
+     },
+     {
+      "name": "Tool Family & Calibration Matri",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Tool Family",
+       "Tool Set Description",
+       "Calibration Interval Source",
+       "Applicable Demand Locations",
+       "Service Package ID",
+       "Included Service Components",
+       "Unit of Measure"
+      ],
+      "link": {
+       "doc_id": 1840,
+       "preview": "http://localhost:8765/view/1840",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1840&idx=3"
+      }
+     },
+     {
+      "name": "Minimum Volume Schedule",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Contract Year",
+       "Effective Date",
+       "Supplier",
+       "Buyer",
+       "Annual Minimum Service Volume",
+       "Unit of Measure",
+       "Standard Unit Rate USD",
+       "Annual Minimum Value USD (formula/currency)"
+      ],
+      "link": {
+       "doc_id": 1840,
+       "preview": "http://localhost:8765/view/1840",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1840&idx=4"
+      }
+     },
+     {
+      "name": "Open Release Register",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "Release Period",
+       "Quarter",
+       "Release Status",
+       "Service Package ID",
+       "Demand Location Scope",
+       "Tool Sets Released",
+       "Unit Rate USD",
+       "Release Value USD (formula/currency)"
+      ],
+      "link": {
+       "doc_id": 1840,
+       "preview": "http://localhost:8765/view/1840",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1840&idx=5"
+      }
+     },
+     {
+      "name": "H2 2024 Release Summary",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Q3 2024",
+       "Q4 2024",
+       "H2 2024",
+       "Unit",
+       "Formula / Linkage"
+      ],
+      "link": {
+       "doc_id": 1840,
+       "preview": "http://localhost:8765/view/1840",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1840&idx=6"
+      }
+     },
+     {
+      "name": "Data Validation & Named Ranges",
+      "rows": 21,
+      "columns": 5,
+      "headers": [
+       "Named Range / Validation",
+       "Data Type",
+       "Value / List",
+       "Workbook Use",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 1840,
+       "preview": "http://localhost:8765/view/1840",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1840&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 1789,
+   "file_name": "aerostaff-quality-services-ap-invoice-detail-renton-wichita-quality-su.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements/aerostaff-quality-services-ap-invoice-detail-renton-wichita-quality-su.xlsx",
+   "preview": "http://localhost:8765/view/1789"
+  },
+  {
+   "doc_id": 1790,
+   "file_name": "aerotherm-autoclave-services-letter-belfast-service-capacity-hold.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements/aerotherm-autoclave-services-letter-belfast-service-capacity-hold.eml",
+   "preview": "http://localhost:8765/view/1790"
+  },
+  {
+   "doc_id": 1840,
+   "file_name": "pinnacle-tooling-services-gage-refurbishment-and-calibration-release-s.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements/pinnacle-tooling-services-gage-refurbishment-and-calibration-release-s.xlsx",
+   "preview": "http://localhost:8765/view/1840"
+  },
+  {
+   "doc_id": 1842,
+   "file_name": "red-river-machining-services-letter-cnc-capacity-reservation.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements/red-river-machining-services-letter-cnc-capacity-reservation.eml",
+   "preview": "http://localhost:8765/view/1842"
+  },
+  {
+   "doc_id": 1846,
+   "file_name": "tri-state-ndt-services-letter-inspection-capacity-reservation.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements/tri-state-ndt-services-letter-inspection-capacity-reservation.eml",
+   "preview": "http://localhost:8765/view/1846"
+  }
+ ],
+ "search_text": "services aerospace-vertical-integration 5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements 5 documents (3 eml, 2 xlsx) in “5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements” share the phrase “services”. Companies named in many of them: Prairie Aerostructures Operating LLC. They contain 6 dollar amounts, from $185 to $5.2M, and 2 percentages. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example aerostaff-quality-services-ap-invoice-detail-renton-wichita- stands out for quality, aerostaff, renton, support. prairie aerostructures subject period support operating site field wichita effective Prairie Aerostructures Operating LLC"
+}

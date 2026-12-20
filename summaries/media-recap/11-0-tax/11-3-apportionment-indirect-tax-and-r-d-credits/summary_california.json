@@ -1,0 +1,678 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/11-0-tax-11-3-apportionment-indirect-tax-and-r-d-credits/california",
+ "deal": "media-recap",
+ "folder": "11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits",
+ "cluster_phrase": "california",
+ "cluster_slug": "california",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits” share the phrase “california”. They run from 2021 to 2023. Companies named in many of them: StreamOne Media Services, LLC, Meridian Media Group, Inc. 2 workbooks with 18 formulas (13 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-fy2023-california-r-d-wage-qre-location-workpaper.xls stands out for employees, nonca, ties, pools.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "workbook",
+   "title",
+   "wage",
+   "location"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "StreamOne Media Services, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Payroll Location Code",
+    "workbooks": 2
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Cost Center Description",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 30584,
+   "largest": 100524
+  },
+  "per_document": [
+   {
+    "doc_id": 17136,
+    "file_name": "fy2021-fy2023-california-r-d-wage-qre-location-workpaper.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "employees",
+     "nonca",
+     "ties",
+     "pools",
+     "outside",
+     "ontario",
+     "video",
+     "search"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Source Index",
+      "Location Code Map",
+      "Cost Center Allocation"
+     ]
+    }
+   },
+   {
+    "doc_id": 17162,
+    "file_name": "fy2023-r-d-qre-trial-balance-tie-out-federal-and-california-studies.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "pictures",
+     "contract",
+     "cloud",
+     "operating",
+     "expenses",
+     "wages",
+     "development",
+     "supplies"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Pictures, Inc."
+     ],
+     "sheets": [
+      "Cover & Control",
+      "QRE Input Summary",
+      "QRE Category GL Map",
+      "FY2023 TB Extract"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 18,
+  "formula_status": {
+   "computed": 5,
+   "ok": 13
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 17136,
+    "file_name": "fy2021-fy2023-california-r-d-wage-qre-location-workpaper.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 17136,
+       "preview": "http://localhost:8765/view/17136",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17136&idx=0"
+      }
+     },
+     {
+      "name": "Source Index",
+      "rows": 5,
+      "columns": 5,
+      "headers": [
+       "Source Document / Workbook",
+       "Effective Date",
+       "Parties / Subject Entity",
+       "Alignment Fields",
+       "Destination Sheet"
+      ],
+      "link": {
+       "doc_id": 17136,
+       "preview": "http://localhost:8765/view/17136",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17136&idx=1"
+      }
+     },
+     {
+      "name": "Location Code Map",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Payroll Location Code",
+       "Employee Work Location",
+       "Employee Location Category",
+       "Payroll Country / Region",
+       "StreamOne Wage Pool",
+       "California Credit Study Inclusion Status",
+       "California R&D Study Mapping Note",
+       "Source Alignment"
+      ],
+      "link": {
+       "doc_id": 17136,
+       "preview": "http://localhost:8765/view/17136",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17136&idx=2"
+      }
+     },
+     {
+      "name": "Cost Center Allocation",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Project Cost Center",
+       "Cost Center Description",
+       "Engineering Wage Pool",
+       "Allocation Percentage",
+       "Included Tax Years",
+       "California Credit Study Inclusion Status"
+      ],
+      "link": {
+       "doc_id": 17136,
+       "preview": "http://localhost:8765/view/17136",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17136&idx=3"
+      }
+     },
+     {
+      "name": "Wage QRE Detail",
+      "rows": 76,
+      "columns": 10,
+      "headers": [
+       "Tax Year",
+       "Payroll Location Code",
+       "Employee Work Location",
+       "Project Cost Center",
+       "Cost Center Description",
+       "Wage QRE Amount",
+       "California Credit Study Inclusion Status",
+       "Subject Entity"
+      ],
+      "link": {
+       "doc_id": 17136,
+       "preview": "http://localhost:8765/view/17136",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17136&idx=4"
+      }
+     },
+     {
+      "name": "Year Location Summary",
+      "rows": 16,
+      "columns": 8,
+      "headers": [
+       "Tax Year",
+       "Payroll Location Code",
+       "Employee Work Location",
+       "Employee Location Category",
+       "California R&D Study Wage QREs Included",
+       "California Credit Study Inclusion Status",
+       "Detail Row Count",
+       "Summary Key"
+      ],
+      "link": {
+       "doc_id": 17136,
+       "preview": "http://localhost:8765/view/17136",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17136&idx=5"
+      }
+     },
+     {
+      "name": "Year Cost Center Summary",
+      "rows": 19,
+      "columns": 7,
+      "headers": [
+       "Tax Year",
+       "Project Cost Center",
+       "Cost Center Description",
+       "California R&D Study Wage QREs Included",
+       "Percent of Annual Included Wage QREs",
+       "Detail Row Count",
+       "California Credit Study Inclusion Status"
+      ],
+      "link": {
+       "doc_id": 17136,
+       "preview": "http://localhost:8765/view/17136",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17136&idx=6"
+      }
+     },
+     {
+      "name": "Annual Location Totals",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "Summary Type",
+       "Tax Year",
+       "Payroll Location Code",
+       "Employee Work Location",
+       "California R&D Study Wage QREs Included",
+       "Percent of Three-Year Total",
+       "California Credit Study Inclusion Status"
+      ],
+      "link": {
+       "doc_id": 17136,
+       "preview": "http://localhost:8765/view/17136",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17136&idx=7"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 26,
+      "columns": 5,
+      "headers": [
+       "Reconciliation Item",
+       "Formula / Method",
+       "Expected Value",
+       "Calculated Value",
+       "Tie-Out Status"
+      ],
+      "link": {
+       "doc_id": 17136,
+       "preview": "http://localhost:8765/view/17136",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17136&idx=8"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Description",
+       "Allowed Values / Source"
+      ],
+      "link": {
+       "doc_id": 17136,
+       "preview": "http://localhost:8765/view/17136",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17136&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 17162,
+    "file_name": "fy2023-r-d-qre-trial-balance-tie-out-federal-and-california-studies.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover & Control",
+      "rows": 26,
+      "columns": 3,
+      "headers": [
+       "control-field",
+       "control-value",
+       "workbook-use"
+      ],
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=0"
+      }
+     },
+     {
+      "name": "QRE Input Summary",
+      "rows": 18,
+      "columns": 11,
+      "headers": [
+       "summary-line-id",
+       "entity",
+       "federal-qre-category",
+       "qre-input-before-study-adjustments",
+       "federal-tb-tie-out-amount",
+       "tie-out-difference",
+       "california-wage-location-amount",
+       "streamone-qre-detail-cross-reference"
+      ],
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=1"
+      }
+     },
+     {
+      "name": "QRE Category GL Map",
+      "rows": 31,
+      "columns": 14,
+      "headers": [
+       "qre-category",
+       "gl-account-number-or-range",
+       "gl-account-description",
+       "tb-section",
+       "normal-balance",
+       "subject-entity-use",
+       "cost-center-pattern",
+       "federal-study-use"
+      ],
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=2"
+      }
+     },
+     {
+      "name": "FY2023 TB Extract",
+      "rows": 82,
+      "columns": 15,
+      "headers": [
+       "period-end",
+       "entity",
+       "segment",
+       "cost-center",
+       "gl-account-number",
+       "gl-account-description",
+       "tb-section",
+       "debit-usd"
+      ],
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=3"
+      }
+     },
+     {
+      "name": "Federal Study Tie-Out",
+      "rows": 52,
+      "columns": 15,
+      "headers": [
+       "line-id",
+       "entity",
+       "federal-qre-category",
+       "cost-center-group",
+       "gl-account-number",
+       "gl-account-description",
+       "trial-balance-account-section",
+       "qre-input-before-study-adjustments"
+      ],
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=4"
+      }
+     },
+     {
+      "name": "Cost Center Project Roll-Up",
+      "rows": 48,
+      "columns": 14,
+      "headers": [
+       "entity",
+       "cost-center",
+       "cost-center-description",
+       "project-support-area",
+       "primary-location",
+       "wage-qre-input",
+       "contract-research-qre-input",
+       "supplies-qre-input"
+      ],
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=5"
+      }
+     },
+     {
+      "name": "Contract Research Tie-Out",
+      "rows": 36,
+      "columns": 14,
+      "headers": [
+       "contract-research-line-id",
+       "entity",
+       "contract-research-group",
+       "cost-center-group",
+       "gl-account-number",
+       "gl-account-description",
+       "fy2023-tb-extract-amount",
+       "contract-research-costs-included-in-qres"
+      ],
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=6"
+      }
+     },
+     {
+      "name": "California Study Tie-Out",
+      "rows": 37,
+      "columns": 18,
+      "headers": [
+       "line-id",
+       "entity",
+       "payroll-location-category",
+       "payroll-location-code",
+       "payroll-city",
+       "payroll-state-or-province",
+       "payroll-country",
+       "payroll-field-used"
+      ],
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=7"
+      }
+     },
+     {
+      "name": "Payroll Field Dictionary",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+       "field-name",
+       "data-type",
+       "source-record",
+       "use-in-california-study-tie-out",
+       "value-example",
+       "california-location-treatment",
+       "workbook-sheet",
+       "source-cross-reference"
+      ],
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=8"
+      }
+     },
+     {
+      "name": "Source Cross-Refs",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "source-ref-id",
+       "source-document-or-workbook",
+       "document-id",
+       "effective-date",
+       "parties",
+       "referenced-amount",
+       "use-in-workbook",
+       "workbook-cross-reference-columns-or-sheets"
+      ],
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=9"
+      }
+     },
+     {
+      "name": "Control Checks",
+      "rows": 19,
+      "columns": 6,
+      "headers": [
+       "check-id",
+       "check-name",
+       "formula",
+       "expected-result",
+       "actual-result",
+       "control-result"
+      ],
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 5,
+     "ok": 13
+    },
+    "formulas": [
+     {
+      "sheet": "Control Checks",
+      "sheet_index": 10,
+      "cell": "C7",
+      "formula": "=XLOOKUP(\"STR-TOTAL\",'QRE Input Summary'!A:A,'QRE Input Summary'!D:D)",
+      "status": "ok",
+      "result": "188400000 (188,400,000)",
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=10"
+      }
+     },
+     {
+      "sheet": "Control Checks",
+      "sheet_index": 10,
+      "cell": "C8",
+      "formula": "=XLOOKUP(\"PIC-TOTAL\",'QRE Input Summary'!A:A,'QRE Input Summary'!D:D)",
+      "status": "ok",
+      "result": "58600000 (58,600,000)",
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=10"
+      }
+     },
+     {
+      "sheet": "Control Checks",
+      "sheet_index": 10,
+      "cell": "C9",
+      "formula": "=XLOOKUP(\"CONSOLIDATED-TOTAL\",'QRE Input Summary'!A:A,'QRE Input Summary'!D:D)",
+      "status": "ok",
+      "result": "247000000 (247,000,000)",
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=10"
+      }
+     },
+     {
+      "sheet": "Control Checks",
+      "sheet_index": 10,
+      "cell": "C10",
+      "formula": "=XLOOKUP(\"CAT-WAGE\",'QRE Input Summary'!A:A,'QRE Input Summary'!D:D)",
+      "status": "ok",
+      "result": "163000000 (163,000,000)",
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=10"
+      }
+     },
+     {
+      "sheet": "Control Checks",
+      "sheet_index": 10,
+      "cell": "C11",
+      "formula": "=XLOOKUP(\"CR-TOTAL\",'Contract Research Tie-Out'!A:A,'Contract Research Tie-Out'!H:H)",
+      "status": "ok",
+      "result": "34600000 (34,600,000)",
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=10"
+      }
+     },
+     {
+      "sheet": "Control Checks",
+      "sheet_index": 10,
+      "cell": "C12",
+      "formula": "=XLOOKUP(\"CAT-SUPPLIES\",'QRE Input Summary'!A:A,'QRE Input Summary'!D:D)",
+      "status": "ok",
+      "result": "13700000 (13,700,000)",
+      "link": {
+       "doc_id": 17162,
+       "preview": "http://localhost:8765/view/17162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17162&idx=10"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 17136,
+   "file_name": "fy2021-fy2023-california-r-d-wage-qre-location-workpaper.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits/fy2021-fy2023-california-r-d-wage-qre-location-workpaper.xlsx",
+   "preview": "http://localhost:8765/view/17136"
+  },
+  {
+   "doc_id": 17162,
+   "file_name": "fy2023-r-d-qre-trial-balance-tie-out-federal-and-california-studies.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits/fy2023-r-d-qre-trial-balance-tie-out-federal-and-california-studies.xlsx",
+   "preview": "http://localhost:8765/view/17162"
+  }
+ ],
+ "search_text": "california media-recap 11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits 2 documents (2 xlsx) in “11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits” share the phrase “california”. They run from 2021 to 2023. Companies named in many of them: StreamOne Media Services, LLC, Meridian Media Group, Inc. 2 workbooks with 18 formulas (13 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-fy2023-california-r-d-wage-qre-location-workpaper.xls stands out for employees, nonca, ties, pools. cover field text value date number workbook title wage location StreamOne Media Services, LLC Meridian Media Group, Inc."
+}

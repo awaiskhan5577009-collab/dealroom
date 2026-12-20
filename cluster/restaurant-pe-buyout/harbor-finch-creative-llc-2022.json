@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "restaurant-pe-buyout",
+ "company": "Harbor & Finch Creative LLC",
+ "company_names_in_group": ["Harbor & Finch Creative LLC"],
+ "year": 2022,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 2, "rows": 150, "formulas": 0, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 0, "most_common_sheet_names": [["00 Cover", 1], ["01 Master Asset Register", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":31667,"file_name":"2022-boardwalknext-adoption-and-loyalty-campaign-asset-register.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/12.0 Marketing Advertising Funds and Consumer Product Compliance/12.1 Advertising Funds and Campaign Assets/2022-boardwalknext-adoption-and-loyalty-campaign-asset-register.xlsx","sheet_count":2,"formulas":0,"formulas_that_differ":0,"sheets":[{"index":0,"name":"00 Cover","rows":17,"columns":3,"column_headers":["Field","Value","Notes"],"formulas":0,"formulas_that_differ":0},{"index":1,"name":"01 Master Asset Register","rows":133,"columns":30,"column_headers":["Asset ID","Asset Family (enum)","Asset Category (enum)","Asset Name","Channel (enum)","App-Screen Reference","Release-Version Reference","BoardwalkNext Module / Feature","Funding Source","Campaign Fund Administrator (entity)","Creative Agency (entity)","Campaign Owner (person)","Platform Review Contact (person)","Franchisor Operations User (entity)","Storage Path (path)"],"formulas":0,"formulas_that_differ":0}],"sheet_links":[]}
+ ]
+}

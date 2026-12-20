@@ -1,0 +1,209 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/4-0-commercial-contracts-4-2-customer-notices-account-correspondence-and-tenders/request",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "4.0 Commercial Contracts/4.2 Customer Notices Account Correspondence and Tenders",
+ "cluster_phrase": "request",
+ "cluster_slug": "request",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “4.0 Commercial Contracts/4.2 Customer Notices Account Correspondence and Tenders” share the phrase “request”. They contain 6 dollar amounts, from $250,000 to $1.2M, and 0 percentages. They differ in their subject matter: for example ironpeak-financial-services-module-de-scope-request-march-20 stands out for ironpeak, modules, scope, revised.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "services",
+   "renewal",
+   "message",
+   "sentinel",
+   "team",
+   "writing",
+   "regarding",
+   "pricing",
+   "current"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2025",
+   "2025"
+  ],
+  "size_chars": {
+   "smallest": 1625,
+   "largest": 2344
+  },
+  "per_document": [
+   {
+    "doc_id": 4470,
+    "file_name": "ironpeak-financial-services-module-de-scope-request-march-2025.eml",
+    "date": "2025",
+    "distinct_terms": [
+     "ironpeak",
+     "modules",
+     "scope",
+     "revised",
+     "financial",
+     "prioritization",
+     "posture",
+     "management"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$1,200,000",
+      "$900,000",
+      "$900,000"
+     ],
+     "companies": [
+      "IronPeak Financial Services LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 4508,
+    "file_name": "redwood-university-medical-center-connector-service-credit-request-feb.eml",
+    "date": null,
+    "distinct_terms": [
+     "redwood",
+     "connector",
+     "deployment",
+     "healthcare",
+     "credit",
+     "workstream",
+     "invoice",
+     "delayed"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Sentinel’s position on the requested $250,000 service credit;"
+     ],
+     "numbers": [
+      "$1,100,000,",
+      "$250,000",
+      "$250,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 6
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$1,200,000",
+    "context": "IronPeak’s current ARR with Sentinel is $1,200,000. For the next order term, IronPeak is requesting that the renewal be revised to $900,000 in ARR.",
+    "link": {
+     "doc_id": 4470,
+     "preview": "http://localhost:8765/view/4470?q=%221200000%22",
+     "line": 5
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,100,000,",
+    "context": "Redwood University Medical Center is sending this email on February 6, 2025, to document our request regarding the delayed healthcare connector deployment under Redwood’s subscription to Sentinel’s cloud security service",
+    "link": {
+     "doc_id": 4508,
+     "preview": "http://localhost:8765/view/4508?q=%221100000%22",
+     "line": 4
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$900,000",
+    "context": "IronPeak’s current ARR with Sentinel is $1,200,000. For the next order term, IronPeak is requesting that the renewal be revised to $900,000 in ARR.",
+    "link": {
+     "doc_id": 4470,
+     "preview": "http://localhost:8765/view/4470?q=%22900000%22",
+     "line": 5
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$900,000",
+    "context": "- Renewal ARR of $900,000;",
+    "link": {
+     "doc_id": 4470,
+     "preview": "http://localhost:8765/view/4470?q=%22900000%22",
+     "line": 9
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$250,000",
+    "context": "In light of the delayed healthcare connector deployment timing, Redwood is requesting a $250,000 service credit. We request that this credit be applied against Redwood’s next invoice, or against Redwood’s renewal fees if",
+    "link": {
+     "doc_id": 4508,
+     "preview": "http://localhost:8765/view/4508?q=%22250000%22",
+     "line": 6
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$250,000",
+    "context": "1. Sentinel’s position on the requested $250,000 service credit;",
+    "link": {
+     "doc_id": 4508,
+     "preview": "http://localhost:8765/view/4508?q=%22250000%22",
+     "line": 9
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$250,000",
+   "$1.2M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 4470,
+   "file_name": "ironpeak-financial-services-module-de-scope-request-march-2025.eml",
+   "type": "eml",
+   "date": "2025",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/4.0 Commercial Contracts/4.2 Customer Notices Account Correspondence and Tenders/ironpeak-financial-services-module-de-scope-request-march-2025.eml",
+   "preview": "http://localhost:8765/view/4470"
+  },
+  {
+   "doc_id": 4508,
+   "file_name": "redwood-university-medical-center-connector-service-credit-request-feb.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/4.0 Commercial Contracts/4.2 Customer Notices Account Correspondence and Tenders/redwood-university-medical-center-connector-service-credit-request-feb.eml",
+   "preview": "http://localhost:8765/view/4508"
+  }
+ ],
+ "search_text": "request cybersecurity-tuck-in 4.0 Commercial Contracts/4.2 Customer Notices Account Correspondence and Tenders 2 documents (2 eml) in “4.0 Commercial Contracts/4.2 Customer Notices Account Correspondence and Tenders” share the phrase “request”. They contain 6 dollar amounts, from $250,000 to $1.2M, and 0 percentages. They differ in their subject matter: for example ironpeak-financial-services-module-de-scope-request-march-20 stands out for ironpeak, modules, scope, revised. subject services renewal message sentinel team writing regarding pricing current"
+}

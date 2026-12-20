@@ -1,0 +1,556 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/5-0-tax-5-3-sales-use-vat-and-indirect-tax/tax-registration-matrix",
+ "deal": "sports-media-consolidation",
+ "folder": "5.0 Tax/5.3 Sales Use VAT and Indirect Tax",
+ "cluster_phrase": "tax registration matrix",
+ "cluster_slug": "tax-registration-matrix",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “5.0 Tax/5.3 Sales Use VAT and Indirect Tax” share the phrase “tax registration matrix”. Sheets they share: Validation Lists, Registration Matrix. 2 workbooks with 7 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example ironclad-non-u-s-vat-and-indirect-tax-registration-matrix-uk stands out for sereva, local, services, team.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "workbook",
+   "location",
+   "title",
+   "ironclad",
+   "indirect"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Validation Lists",
+    "workbooks": 2
+   },
+   {
+    "name": "Registration Matrix",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Registration Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Metric",
+    "workbooks": 2
+   },
+   {
+    "name": "Legal Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Filing Frequency",
+    "workbooks": 2
+   },
+   {
+    "name": "Entity Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Allowed Value",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 13740,
+   "largest": 20457
+  },
+  "per_document": [
+   {
+    "doc_id": 35970,
+    "file_name": "ironclad-non-u-s-vat-and-indirect-tax-registration-matrix-uk-mexico-an.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "sereva",
+     "local",
+     "services",
+     "team",
+     "finance",
+     "portal",
+     "mexico",
+     "kingdom"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Ironclad International Ltd.",
+      "Ironclad Al-Qassar Events LLC"
+     ],
+     "sheets": [
+      "Cover & Control",
+      "2023 Filing Calendar",
+      "Return Status Log",
+      "Owners & Roles"
+     ]
+    }
+   },
+   {
+    "doc_id": 35971,
+    "file_name": "iwe-sales-and-use-tax-registration-matrix-core-u-s-event-states-2022-y.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "wrestling",
+     "enterprises",
+     "productions",
+     "kentucky",
+     "york",
+     "texas",
+     "connecticut",
+     "operations"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Ironclad Wrestling Enterprises, Inc.",
+      "Ironclad Productions, LLC",
+      "Performance Center Kentucky, LLC"
+     ],
+     "sheets": [
+      "Cover & Scope",
+      "Covered Entities",
+      "2022 Filing Calendar",
+      "Owner & Status Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 7,
+  "formula_status": {
+   "ok": 6,
+   "unsupported": 1
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 35970,
+    "file_name": "ironclad-non-u-s-vat-and-indirect-tax-registration-matrix-uk-mexico-an.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover & Control",
+      "rows": 10,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 35970,
+       "preview": "http://localhost:8765/view/35970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35970&idx=0"
+      }
+     },
+     {
+      "name": "Registration Matrix",
+      "rows": 4,
+      "columns": 19,
+      "headers": [
+       "Legal Entity",
+       "Jurisdiction",
+       "Tax Type",
+       "Registration ID Type",
+       "Registration ID",
+       "Company Registration ID Type",
+       "Company Registration ID",
+       "Registration Effective Date"
+      ],
+      "link": {
+       "doc_id": 35970,
+       "preview": "http://localhost:8765/view/35970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35970&idx=1"
+      }
+     },
+     {
+      "name": "2023 Filing Calendar",
+      "rows": 29,
+      "columns": 19,
+      "headers": [
+       "Calendar Year",
+       "Legal Entity",
+       "Jurisdiction",
+       "Tax Type",
+       "Registration ID",
+       "Period Label",
+       "Period Start",
+       "Period End"
+      ],
+      "link": {
+       "doc_id": 35970,
+       "preview": "http://localhost:8765/view/35970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35970&idx=2"
+      }
+     },
+     {
+      "name": "Return Status Log",
+      "rows": 4,
+      "columns": 15,
+      "headers": [
+       "Legal Entity",
+       "Jurisdiction",
+       "Tax Type",
+       "Registration ID",
+       "Last Return Period",
+       "Period Start",
+       "Period End",
+       "Filing Frequency"
+      ],
+      "link": {
+       "doc_id": 35970,
+       "preview": "http://localhost:8765/view/35970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35970&idx=3"
+      }
+     },
+     {
+      "name": "Owners & Roles",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Legal Entity",
+       "Jurisdiction",
+       "Tax Type",
+       "Registration ID",
+       "Compliance Owner",
+       "U.S. Oversight Owner",
+       "Filing Coordinator",
+       "Filing Coordinator Basis"
+      ],
+      "link": {
+       "doc_id": 35970,
+       "preview": "http://localhost:8765/view/35970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35970&idx=4"
+      }
+     },
+     {
+      "name": "Entity Reference",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Legal Entity",
+       "Short Name",
+       "Entity Type",
+       "Entity Jurisdiction",
+       "Operating Location",
+       "Address",
+       "Employee Count",
+       "Indirect-Tax Registration ID"
+      ],
+      "link": {
+       "doc_id": 35970,
+       "preview": "http://localhost:8765/view/35970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35970&idx=5"
+      }
+     },
+     {
+      "name": "Summary",
+      "rows": 8,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Formula / Link (formula/text)",
+       "Displayed Value",
+       "Workbook Range"
+      ],
+      "link": {
+       "doc_id": 35970,
+       "preview": "http://localhost:8765/view/35970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35970&idx=6"
+      }
+     },
+     {
+      "name": "Validation Lists",
+      "rows": 32,
+      "columns": 4,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Applies To",
+       "Sort Order"
+      ],
+      "link": {
+       "doc_id": 35970,
+       "preview": "http://localhost:8765/view/35970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35970&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 6,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Summary",
+      "sheet_index": 6,
+      "cell": "B2",
+      "formula": "=COUNTA('Registration Matrix'!A2:A4)",
+      "status": "ok",
+      "result": "3",
+      "link": {
+       "doc_id": 35970,
+       "preview": "http://localhost:8765/view/35970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35970&idx=6"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 6,
+      "cell": "B3",
+      "formula": "=COUNTIF('Registration Matrix'!N:N,\"Active\")",
+      "status": "ok",
+      "result": "3",
+      "link": {
+       "doc_id": 35970,
+       "preview": "http://localhost:8765/view/35970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35970&idx=6"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 6,
+      "cell": "B4",
+      "formula": "=COUNTIF('Registration Matrix'!I:I,\"*Quarterly Making Tax Digital*\")",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 35970,
+       "preview": "http://localhost:8765/view/35970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35970&idx=6"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 6,
+      "cell": "B5",
+      "formula": "=COUNTIF('Registration Matrix'!I:I,\"Monthly*\")",
+      "status": "ok",
+      "result": "2",
+      "link": {
+       "doc_id": 35970,
+       "preview": "http://localhost:8765/view/35970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35970&idx=6"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 6,
+      "cell": "B6",
+      "formula": "=COUNTIF('Registration Matrix'!Q:Q,\"IWE Tax\")",
+      "status": "ok",
+      "result": "3",
+      "link": {
+       "doc_id": 35970,
+       "preview": "http://localhost:8765/view/35970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35970&idx=6"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 6,
+      "cell": "B8",
+      "formula": "=COUNTIF('Return Status Log'!J:J,\"Filed\")",
+      "status": "ok",
+      "result": "3",
+      "link": {
+       "doc_id": 35970,
+       "preview": "http://localhost:8765/view/35970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35970&idx=6"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 35971,
+    "file_name": "iwe-sales-and-use-tax-registration-matrix-core-u-s-event-states-2022-y.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Cover & Scope",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 35971,
+       "preview": "http://localhost:8765/view/35971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35971&idx=0"
+      }
+     },
+     {
+      "name": "Covered Entities",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Legal Entity",
+       "Short Name",
+       "Covered Role",
+       "Entity Type",
+       "Jurisdiction of Organization",
+       "Parent / Relationship",
+       "Workbook Scope"
+      ],
+      "link": {
+       "doc_id": 35971,
+       "preview": "http://localhost:8765/view/35971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35971&idx=1"
+      }
+     },
+     {
+      "name": "Registration Matrix",
+      "rows": 6,
+      "columns": 15,
+      "headers": [
+       "Taxpayer Group Parent",
+       "Legal Entity",
+       "Jurisdiction",
+       "State Abbreviation",
+       "Registration / Account Number",
+       "Registration Type",
+       "Registration Effective Date",
+       "Registration Status"
+      ],
+      "link": {
+       "doc_id": 35971,
+       "preview": "http://localhost:8765/view/35971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35971&idx=2"
+      }
+     },
+     {
+      "name": "2022 Filing Calendar",
+      "rows": 45,
+      "columns": 11,
+      "headers": [
+       "Taxpayer Group Parent",
+       "Legal Entity",
+       "Jurisdiction",
+       "State Abbreviation",
+       "Registration / Account Number",
+       "Filing Frequency",
+       "Return Type",
+       "Filing Method"
+      ],
+      "link": {
+       "doc_id": 35971,
+       "preview": "http://localhost:8765/view/35971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35971&idx=3"
+      }
+     },
+     {
+      "name": "Owner & Status Summary",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Metric",
+       "Value",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 35971,
+       "preview": "http://localhost:8765/view/35971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35971&idx=4"
+      }
+     },
+     {
+      "name": "Validation Lists",
+      "rows": 10,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Allowed Value",
+       "Applies To Sheet",
+       "Applies To Column"
+      ],
+      "link": {
+       "doc_id": 35971,
+       "preview": "http://localhost:8765/view/35971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35971&idx=5"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 35970,
+   "file_name": "ironclad-non-u-s-vat-and-indirect-tax-registration-matrix-uk-mexico-an.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/5.0 Tax/5.3 Sales Use VAT and Indirect Tax/ironclad-non-u-s-vat-and-indirect-tax-registration-matrix-uk-mexico-an.xlsx",
+   "preview": "http://localhost:8765/view/35970"
+  },
+  {
+   "doc_id": 35971,
+   "file_name": "iwe-sales-and-use-tax-registration-matrix-core-u-s-event-states-2022-y.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/5.0 Tax/5.3 Sales Use VAT and Indirect Tax/iwe-sales-and-use-tax-registration-matrix-core-u-s-event-states-2022-y.xlsx",
+   "preview": "http://localhost:8765/view/35971"
+  }
+ ],
+ "search_text": "tax registration matrix sports-media-consolidation 5.0 Tax/5.3 Sales Use VAT and Indirect Tax 2 documents (2 xlsx) in “5.0 Tax/5.3 Sales Use VAT and Indirect Tax” share the phrase “tax registration matrix”. Sheets they share: Validation Lists, Registration Matrix. 2 workbooks with 7 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example ironclad-non-u-s-vat-and-indirect-tax-registration-matrix-uk stands out for sereva, local, services, team. cover field text value date workbook location title ironclad indirect"
+}

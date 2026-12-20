@@ -1,0 +1,791 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/3-0-financial-results-and-forecasts-3-4-working-capital-cash-flow-and-net-debt/onyxguard",
+ "deal": "enterprise-software-diversification",
+ "folder": "3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt",
+ "cluster_phrase": "onyxguard",
+ "cluster_slug": "onyxguard",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt” share the phrase “onyxguard”. Companies named in many of them: Onyxguard Security, LLC, Novavault Systems, Inc. 2 workbooks with 129 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example acquisition-contingent-consideration-support-onyxguard-earno stands out for earnout, payment, merger, rollforward.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "type",
+   "reference",
+   "source",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Onyxguard Security, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Reporting Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula (formula text)",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Currency",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 12501,
+   "largest": 58795
+  },
+  "per_document": [
+   {
+    "doc_id": 7915,
+    "file_name": "acquisition-contingent-consideration-support-onyxguard-earnout.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "earnout",
+     "payment",
+     "merger",
+     "rollforward",
+     "reconciliation",
+     "transaction",
+     "remaining",
+     "checks"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cedarview Shareholder Representative LLC",
+      "Aurelion Semiconductor Holdings, Inc.",
+      "Vault Merger Sub, Inc."
+     ],
+     "sheets": [
+      "00 Workbook Control",
+      "01 Contract Parameters",
+      "02 Earnout Cap Rollforward",
+      "03 Period Calendar"
+     ]
+    }
+   },
+   {
+    "doc_id": 7944,
+    "file_name": "legacy-onyxguard-iia-grant-liability-support-fy2023-close.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "principal",
+     "legacy",
+     "herzliya",
+     "authority",
+     "center",
+     "project",
+     "israel",
+     "telemetry"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault IP Licensing Ltd."
+     ],
+     "sheets": [
+      "Cover_Metadata",
+      "Parties_and_Roles",
+      "Grant_Register",
+      "Grant_Principal_Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 129,
+  "formula_status": {
+   "text": 70,
+   "unsupported": 59
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 7915,
+    "file_name": "acquisition-contingent-consideration-support-onyxguard-earnout.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "00 Workbook Control",
+      "rows": 26,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Data Type",
+       "Reference / Source",
+       "Used In"
+      ],
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=0"
+      }
+     },
+     {
+      "name": "01 Contract Parameters",
+      "rows": 31,
+      "columns": 8,
+      "headers": [
+       "Parameter ID",
+       "Parameter Group",
+       "Parameter Name",
+       "Value",
+       "Currency / Unit",
+       "Agreement Reference",
+       "Workbook Use",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=1"
+      }
+     },
+     {
+      "name": "02 Earnout Cap Rollforward",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Line No.",
+       "Rollforward Line",
+       "Earnout Year",
+       "Period Start",
+       "Period End",
+       "Amount",
+       "Cumulative Earnout Payments Made",
+       "Maximum Remaining Earnout Amount"
+      ],
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=2"
+      }
+     },
+     {
+      "name": "03 Period Calendar",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Earnout Year",
+       "Period Start",
+       "Period End",
+       "Earnout Statement Delivery Deadline",
+       "Days After Period End",
+       "Payment Amount",
+       "Payment Status",
+       "Support Date"
+      ],
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=3"
+      }
+     },
+     {
+      "name": "04 Balance Sheet Support",
+      "rows": 26,
+      "columns": 12,
+      "headers": [
+       "Support ID",
+       "Balance Sheet Area",
+       "Caption / Support Line",
+       "Reporting Entity",
+       "Acquisition",
+       "Counterparty / Representative",
+       "Trial Balance / Subledger Amount",
+       "Earnout Cap Support Amount"
+      ],
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=4"
+      }
+     },
+     {
+      "name": "05 Change of Control Mechanics",
+      "rows": 16,
+      "columns": 9,
+      "headers": [
+       "Reference ID",
+       "Source Document",
+       "Section",
+       "Topic",
+       "Text / Fact",
+       "Related Party",
+       "Amount Impact",
+       "Workbook Link (formula text)"
+      ],
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=5"
+      }
+     },
+     {
+      "name": "06 Transaction Structure Refere",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Reference ID",
+       "Source Document",
+       "Section",
+       "Transaction Fact",
+       "Entity 1",
+       "Entity 2",
+       "Parent / Owner",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=6"
+      }
+     },
+     {
+      "name": "07 Source Documents",
+      "rows": 26,
+      "columns": 8,
+      "headers": [
+       "Source ID",
+       "Source Document",
+       "Source Date",
+       "Section / Sheet / Reference",
+       "Source Topic",
+       "Source Value",
+       "Workbook Area",
+       "Source Link / Notes"
+      ],
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=7"
+      }
+     },
+     {
+      "name": "08 Reconciliation Checks",
+      "rows": 24,
+      "columns": 9,
+      "headers": [
+       "Check ID",
+       "Reconciliation Area",
+       "Expected Value",
+       "Source Sheet Value",
+       "Comparison Sheet Value",
+       "Difference",
+       "Formula (formula text)",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=8"
+      }
+     },
+     {
+      "name": "09 Posting and Close Log",
+      "rows": 16,
+      "columns": 10,
+      "headers": [
+       "Log ID",
+       "Date",
+       "Workbook Area",
+       "Action",
+       "Party / Function",
+       "Amount",
+       "Currency",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=9"
+      }
+     },
+     {
+      "name": "10 Data Dictionary",
+      "rows": 47,
+      "columns": 6,
+      "headers": [
+       "Field / Named Range",
+       "Definition",
+       "Data Type",
+       "Source Sheet",
+       "Used In",
+       "Validation Rule"
+      ],
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 50,
+     "unsupported": 59
+    },
+    "formulas": [
+     {
+      "sheet": "02 Earnout Cap Rollforward",
+      "sheet_index": 2,
+      "cell": "I2",
+      "formula": "='01 Contract Parameters' value for CP-003",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=2"
+      }
+     },
+     {
+      "sheet": "02 Earnout Cap Rollforward",
+      "sheet_index": 2,
+      "cell": "I3",
+      "formula": "='01 Contract Parameters' value for CP-004",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=2"
+      }
+     },
+     {
+      "sheet": "02 Earnout Cap Rollforward",
+      "sheet_index": 2,
+      "cell": "I5",
+      "formula": "='01 Contract Parameters' value for CP-005",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=2"
+      }
+     },
+     {
+      "sheet": "02 Earnout Cap Rollforward",
+      "sheet_index": 2,
+      "cell": "I7",
+      "formula": "='01 Contract Parameters' value for CP-006",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=2"
+      }
+     },
+     {
+      "sheet": "02 Earnout Cap Rollforward",
+      "sheet_index": 2,
+      "cell": "I9",
+      "formula": "=SUM(2020 earnout payment line:2022 earnout payment line)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=2"
+      }
+     },
+     {
+      "sheet": "02 Earnout Cap Rollforward",
+      "sheet_index": 2,
+      "cell": "I11",
+      "formula": "=MAX(0, $450,000,000 - $285,000,000)",
+      "status": "unsupported",
+      "result": "cannot read ' $450,000,00'",
+      "link": {
+       "doc_id": 7915,
+       "preview": "http://localhost:8765/view/7915",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7915&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 7944,
+    "file_name": "legacy-onyxguard-iia-grant-liability-support-fy2023-close.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover_Metadata",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=0"
+      }
+     },
+     {
+      "name": "Parties_and_Roles",
+      "rows": 5,
+      "columns": 5,
+      "headers": [
+       "Party / Entity",
+       "Short Name",
+       "Role in Schedule",
+       "Jurisdiction / Location",
+       "Relationship to IIA Grant Support"
+      ],
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=1"
+      }
+     },
+     {
+      "name": "Grant_Register",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Grant ID",
+       "Funding Authority",
+       "Grant-Obligation Holder",
+       "Funded Entity / Site",
+       "Funded Project Description",
+       "Project Category",
+       "Approved Grant Principal NIS",
+       "Principal Outstanding at 2023-01-28 NIS"
+      ],
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=2"
+      }
+     },
+     {
+      "name": "Grant_Principal_Summary",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "Summary Row Label",
+       "Funded Entity / Site",
+       "Grant Count",
+       "Grant IDs Included",
+       "Outstanding IIA Grant Principal Recorded NIS",
+       "Approved Grant Principal Total NIS",
+       "Balance Date",
+       "Source Formula (formula/text)"
+      ],
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=3"
+      }
+     },
+     {
+      "name": "BS_Accrual_Support",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Support Row Description",
+       "Close Date",
+       "Reporting Entity",
+       "Obligation Holder",
+       "Balance Sheet Account / Caption",
+       "Component Type",
+       "Currency",
+       "Ending Balance NIS"
+      ],
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=4"
+      }
+     },
+     {
+      "name": "Accrual_Detail",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Accrual Component",
+       "Accrual Category",
+       "Reporting Entity",
+       "Obligation Holder",
+       "Funded Entity / Site",
+       "Currency",
+       "Accrual Amount NIS",
+       "Balance Date"
+      ],
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=5"
+      }
+     },
+     {
+      "name": "Account_Mapping",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Component",
+       "Balance Sheet Caption",
+       "Account Type",
+       "Currency",
+       "FY2023 Close Amount NIS",
+       "Supporting Sheet",
+       "Tie-Out Formula (formula/text)"
+      ],
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=6"
+      }
+     },
+     {
+      "name": "IP_Obligation_Map",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "Map Item",
+       "Funded Entity / Site",
+       "Grant-Obligation Holder",
+       "Reporting Entity",
+       "Grant Authority",
+       "IP Affiliate",
+       "Supported Project / Know-How Description",
+       "Related Grant IDs"
+      ],
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=7"
+      }
+     },
+     {
+      "name": "Condition_Reference",
+      "rows": 3,
+      "columns": 5,
+      "headers": [
+       "Condition Reference",
+       "Condition Text",
+       "Applicable Grants",
+       "Funded Entity / Site",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=8"
+      }
+     },
+     {
+      "name": "Source_Document_Index",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "Source Document / Record",
+       "Document Kind",
+       "Effective Date",
+       "Parties / Relevant Entities",
+       "Referenced For",
+       "Folder / Location"
+      ],
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=9"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Control Name",
+       "Source Sheet",
+       "Formula (formula/text)",
+       "Calculated Amount NIS",
+       "Expected Amount NIS",
+       "Difference NIS"
+      ],
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 20
+    },
+    "formulas": [
+     {
+      "sheet": "Grant_Principal_Summary",
+      "sheet_index": 3,
+      "cell": "H2",
+      "formula": "=SUM(Grant_Register[Principal Outstanding at 2023-01-28 NIS])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=3"
+      }
+     },
+     {
+      "sheet": "BS_Accrual_Support",
+      "sheet_index": 4,
+      "cell": "J2",
+      "formula": "=Grant_Principal_Summary[Outstanding IIA Grant Principal Recorded NIS]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=4"
+      }
+     },
+     {
+      "sheet": "BS_Accrual_Support",
+      "sheet_index": 4,
+      "cell": "J3",
+      "formula": "=SUMIFS(Accrual_Detail[Accrual Amount NIS],Accrual_Detail[Accrual Component],\"IIA royalty underreporting liability\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=4"
+      }
+     },
+     {
+      "sheet": "BS_Accrual_Support",
+      "sheet_index": 4,
+      "cell": "J4",
+      "formula": "=SUMIFS(Accrual_Detail[Accrual Amount NIS],Accrual_Detail[Accrual Component],\"IIA CPI and interest liability\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=4"
+      }
+     },
+     {
+      "sheet": "BS_Accrual_Support",
+      "sheet_index": 4,
+      "cell": "J5",
+      "formula": "=SUMIFS(Accrual_Detail[Accrual Amount NIS],Accrual_Detail[Accrual Component],\"IIA late-report penalty\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=4"
+      }
+     },
+     {
+      "sheet": "BS_Accrual_Support",
+      "sheet_index": 4,
+      "cell": "J6",
+      "formula": "=SUM(BS_Accrual_Support[Ending Balance NIS])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7944,
+       "preview": "http://localhost:8765/view/7944",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7944&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7915,
+   "file_name": "acquisition-contingent-consideration-support-onyxguard-earnout.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt/acquisition-contingent-consideration-support-onyxguard-earnout.xlsx",
+   "preview": "http://localhost:8765/view/7915"
+  },
+  {
+   "doc_id": 7944,
+   "file_name": "legacy-onyxguard-iia-grant-liability-support-fy2023-close.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt/legacy-onyxguard-iia-grant-liability-support-fy2023-close.xlsx",
+   "preview": "http://localhost:8765/view/7944"
+  }
+ ],
+ "search_text": "onyxguard enterprise-software-diversification 3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt 2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.4 Working Capital Cash Flow and Net Debt” share the phrase “onyxguard”. Companies named in many of them: Onyxguard Security, LLC, Novavault Systems, Inc. 2 workbooks with 129 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example acquisition-contingent-consideration-support-onyxguard-earno stands out for earnout, payment, merger, rollforward. workbook control field text value date type reference source title Onyxguard Security, LLC Novavault Systems, Inc."
+}

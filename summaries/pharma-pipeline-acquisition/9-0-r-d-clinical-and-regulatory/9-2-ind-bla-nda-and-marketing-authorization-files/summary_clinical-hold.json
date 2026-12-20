@@ -1,0 +1,292 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/9-0-r-d-clinical-and-regulatory-9-2-ind-bla-nda-and-marketing-authorization-file/clinical-hold",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files",
+ "cluster_phrase": "clinical hold",
+ "cluster_slug": "clinical-hold",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files” share the phrase “clinical hold”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Common headings: FDA Contact Information. Wording they share: “Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, WA 98004, USA” 4 tables in 2 documents. They differ in their subject matter: for example kb-3172-ind-149906-clinical-hold-release-letter.docx stands out for amended, restart, file, defined.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "kestrel",
+   "regulatory",
+   "affairs",
+   "information",
+   "document",
+   "release",
+   "letter",
+   "type",
+   "correspondence",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [
+   {
+    "heading": "FDA Contact Information",
+    "documents": 2,
+    "link": {
+     "doc_id": 26450,
+     "preview": "http://localhost:8765/view/26450?q=%22FDA+Contact+Information%22",
+     "line": 125
+    }
+   }
+  ],
+  "sentences": [
+   {
+    "text": "Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, WA 98004, USA",
+    "documents": 2,
+    "link": {
+     "doc_id": 26450,
+     "preview": "http://localhost:8765/view/26450?q=%22Emerald+Ridge+Tower+900+Bellevue+Way+NE+Bellevue%22",
+     "line": 19
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 21681,
+   "largest": 43826
+  },
+  "per_document": [
+   {
+    "doc_id": 26450,
+    "file_name": "kb-3172-ind-149906-clinical-hold-release-letter.docx",
+    "date": null,
+    "distinct_terms": [
+     "amended",
+     "restart",
+     "file",
+     "defined",
+     "site",
+     "restarted",
+     "issues",
+     "post"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Primary Kestrel owners",
+      "Matter summary",
+      "Filing Note",
+      "FDA tracking language"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26464,
+    "file_name": "kb-5035-ind-158802-partial-clinical-hold-letter.docx",
+    "date": null,
+    "distinct_terms": [
+     "partial",
+     "weeks",
+     "every",
+     "ocular",
+     "hematologic",
+     "follow",
+     "disease",
+     "pulmonary"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Regulatory Basis for the Partial Clinical Hold",
+      "Background of IND 158802 and KB-5035 Clinical Program",
+      "Scope of the Partial Clinical Hold",
+      "Activities Placed on Hold"
+     ],
+     "numbers": [],
+     "companies": [
+      "R&D Kestrel Biotherapeutics, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 4,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 26464,
+    "file_name": "kb-5035-ind-158802-partial-clinical-hold-letter.docx",
+    "table_index": 1,
+    "rows": 31,
+    "columns": 4,
+    "header": [
+     "Item",
+     "Required complete response element",
+     "Included in submission",
+     "Location in submission"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Integrated safety summary for all subjects exposed",
+      "To be completed by sponsor",
+      "To be completed by sponsor"
+     ],
+     [
+      "2",
+      "Subject-level exposure dataset by protocol, cohort",
+      "To be completed by sponsor",
+      "To be completed by sponsor"
+     ]
+    ],
+    "introduced_by": "Kestrel should use this checklist to ensure that the complete response to the partial clinical hold addresses each required element. The com",
+    "summary": "31 rows x 4 columns: Item, Required complete response element, Included in submission, Location in submission",
+    "link": {
+     "doc_id": 26464,
+     "preview": "http://localhost:8765/view/26464?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 26464,
+    "file_name": "kb-5035-ind-158802-partial-clinical-hold-letter.docx",
+    "table_index": 0,
+    "rows": 10,
+    "columns": 6,
+    "header": [
+     "Protocol part / cohort",
+     "Dose and schedule",
+     "Status under partial clinical hold",
+     "Activities permitted",
+     "Activities prohibited",
+     "Conditions for future reopening"
+    ],
+    "first_rows": [
+     [
+      "Part A Cohort A1",
+      "0.3 mg/kg every 3 weeks",
+      "Not held for already enrolled subjects, subject to",
+      "Safety follow-up and continued dosing may proceed ",
+      "No intra-subject dose escalation; no dosing outsid",
+      "Continued activity must comply with updated safety"
+     ],
+     [
+      "Part A Cohort A2",
+      "0.6 mg/kg every 3 weeks",
+      "Not held for already enrolled subjects, subject to",
+      "Safety follow-up and continued dosing may proceed ",
+      "No intra-subject dose escalation; no dosing outsid",
+      "Continued activity must comply with updated safety"
+     ]
+    ],
+    "introduced_by": "Enclosure A — Protocol KB-5035-101 Cohorts and Hold Status",
+    "summary": "10 rows x 6 columns: Protocol part / cohort, Dose and schedule, Status under partial clinical hold, Activities permitted, Activities prohibited, Conditions for future reopening",
+    "link": {
+     "doc_id": 26464,
+     "preview": "http://localhost:8765/view/26464?q=%22Protocol+part++cohort%22"
+    }
+   },
+   {
+    "doc_id": 26450,
+    "file_name": "kb-3172-ind-149906-clinical-hold-release-letter.docx",
+    "table_index": 0,
+    "rows": 12,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Filing Information"
+    ],
+    "first_rows": [
+     [
+      "Document title",
+      "KB-3172 IND 149906 Clinical Hold Release Letter"
+     ],
+     [
+      "Document type",
+      "FDA correspondence / clinical hold release letter"
+     ]
+    ],
+    "introduced_by": "Kestrel Regulatory Affairs File Cover Sheet",
+    "summary": "12 rows x 2 columns: Field, Filing Information",
+    "link": {
+     "doc_id": 26450,
+     "preview": "http://localhost:8765/view/26450?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 26450,
+    "file_name": "kb-3172-ind-149906-clinical-hold-release-letter.docx",
+    "table_index": 1,
+    "rows": 7,
+    "columns": 2,
+    "header": [
+     "Administrative Item",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "IND",
+      "149906"
+     ],
+     [
+      "Product",
+      "KB-3172"
+     ]
+    ],
+    "introduced_by": "April 18, 2022",
+    "summary": "7 rows x 2 columns: Administrative Item, Information",
+    "link": {
+     "doc_id": 26450,
+     "preview": "http://localhost:8765/view/26450?q=%22Administrative+Item%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 26450,
+   "file_name": "kb-3172-ind-149906-clinical-hold-release-letter.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files/kb-3172-ind-149906-clinical-hold-release-letter.docx",
+   "preview": "http://localhost:8765/view/26450"
+  },
+  {
+   "doc_id": 26464,
+   "file_name": "kb-5035-ind-158802-partial-clinical-hold-letter.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files/kb-5035-ind-158802-partial-clinical-hold-letter.docx",
+   "preview": "http://localhost:8765/view/26464"
+  }
+ ],
+ "search_text": "clinical hold pharma-pipeline-acquisition 9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files 2 documents (2 docx) in “9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files” share the phrase “clinical hold”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Common headings: FDA Contact Information. Wording they share: “Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, WA 98004, USA” 4 tables in 2 documents. They differ in their subject matter: for example kb-3172-ind-149906-clinical-hold-release-letter.docx stands out for amended, restart, file, defined. kestrel regulatory affairs information document release letter type correspondence effective Kestrel Biotherapeutics, Inc. FDA Contact Information"
+}

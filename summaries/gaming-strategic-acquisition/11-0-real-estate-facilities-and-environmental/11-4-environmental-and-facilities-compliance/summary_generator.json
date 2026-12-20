@@ -1,0 +1,490 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/11-0-real-estate-facilities-and-environmental-11-4-environmental-and-facilities/generator",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "11.0 Real Estate Facilities and Environmental/11.4 Environmental and Facilities Compliance",
+ "cluster_phrase": "generator",
+ "cluster_slug": "generator",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 docx) in “11.0 Real Estate Facilities and Environmental/11.4 Environmental and Facilities Compliance” share the phrase “generator”. Companies named in many of them: Vermillion Canada Inc., False Creek Waterfront Holdings Ltd. Wording they share: “555 Cambie Street, Vancouver, BC V6B 2N7” They contain 1 dollar amounts, from $5.8M to $5.8M, and 1 percentages. 69 tables in 1 document. They differ in their subject matter: for example vancouver-office-generator-and-hazardous-materials-complianc stands out for storage, response, appendix, spill.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "vancouver",
+   "fire",
+   "panel",
+   "inspection",
+   "load",
+   "bank",
+   "test",
+   "false",
+   "creek"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "555 Cambie Street, Vancouver, BC V6B 2N7",
+    "documents": 2,
+    "link": {
+     "doc_id": 10640,
+     "preview": "http://localhost:8765/view/10640?q=%22555+Cambie+Street+Vancouver+BC+V6B+2N7%22",
+     "line": 32
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Vermillion Canada Inc.",
+    "documents": 2
+   },
+   {
+    "name": "False Creek Waterfront Holdings Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 3085,
+   "largest": 153152
+  },
+  "per_document": [
+   {
+    "doc_id": 10640,
+    "file_name": "false-creek-waterfront-vancouver-fire-panel-and-generator-test-coordin.eml",
+    "date": null,
+    "distinct_terms": [
+     "pacific",
+     "walkdown",
+     "tones",
+     "please",
+     "impairment",
+     "hour"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "3. Pre-Test Generator Walkdown Record - 555 Cambie - May 2023.pdf"
+     ],
+     "numbers": [
+      "80%"
+     ],
+     "companies": [
+      "Pacific Compliance Services Ltd."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 10679,
+    "file_name": "vancouver-office-generator-and-hazardous-materials-compliance-binder-2.docx",
+    "date": null,
+    "distinct_terms": [
+     "storage",
+     "response",
+     "appendix",
+     "spill",
+     "material",
+     "battery",
+     "personnel",
+     "service"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Binder Subject",
+      "Folder Location",
+      "Review cycle",
+      "Related lease / real estate source documents"
+     ],
+     "numbers": [
+      "$5,800,000"
+     ],
+     "companies": [
+      "Harbourview EHS Services Ltd.",
+      "Notify False Creek Waterfront Holdings Ltd.",
+      "Use False Creek Waterfront Holdings Ltd."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 1,
+   "quantity": 3,
+   "money": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$5,800,000",
+    "context": "CAD $5,800,000",
+    "link": {
+     "doc_id": 10679,
+     "preview": "http://localhost:8765/view/10679?q=%225800000%22",
+     "line": 348
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "80%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$5.8M",
+   "$5.8M"
+  ]
+ },
+ "tables": {
+  "count": 69,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 10679,
+    "file_name": "vancouver-office-generator-and-hazardous-materials-compliance-binder-2.docx",
+    "table_index": 2,
+    "rows": 85,
+    "columns": 3,
+    "header": [
+     "Section",
+     "Title",
+     "Page"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Facility Profile and Scope",
+      "__"
+     ],
+     [
+      "1.1",
+      "Facility Identification",
+      "__"
+     ]
+    ],
+    "introduced_by": "Table of Contents",
+    "summary": "85 rows x 3 columns: Section, Title, Page",
+    "link": {
+     "doc_id": 10679,
+     "preview": "http://localhost:8765/view/10679?q=%22Section%22"
+    }
+   },
+   {
+    "doc_id": 10679,
+    "file_name": "vancouver-office-generator-and-hazardous-materials-compliance-binder-2.docx",
+    "table_index": 23,
+    "rows": 4,
+    "columns": 30,
+    "header": [
+     "Incident ID",
+     "Date and Time Discovered",
+     "Reported By",
+     "Location",
+     "Material Involved",
+     "Release Type",
+     "Estimated Quantity",
+     "Area Affected",
+     "Source / Suspected Source",
+     "Immediate Response Taken"
+    ],
+    "first_rows": [
+     [
+      "INC-2023-001",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__"
+     ],
+     [
+      "INC-2023-002",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__"
+     ]
+    ],
+    "introduced_by": "10.2 Incident-Log Table",
+    "summary": "4 rows x 30 columns: Incident ID, Date and Time Discovered, Reported By, Location, Material Involved, Release Type",
+    "link": {
+     "doc_id": 10679,
+     "preview": "http://localhost:8765/view/10679?q=%22Incident+ID%22"
+    }
+   },
+   {
+    "doc_id": 10679,
+    "file_name": "vancouver-office-generator-and-hazardous-materials-compliance-binder-2.docx",
+    "table_index": 16,
+    "rows": 8,
+    "columns": 14,
+    "header": [
+     "Inventory ID",
+     "Material Name",
+     "Category",
+     "Storage Location",
+     "Container Type",
+     "Maximum On-Site Quantity",
+     "SDS Available",
+     "SDS Cabinet / Electronic SDS Location",
+     "Secondary Containment",
+     "Compatible Storage Group"
+    ],
+    "first_rows": [
+     [
+      "MAT-FUEL-001",
+      "Emergency-generator fuel",
+      "Fuel / petroleum product",
+      "Generator-associated fuel-storage area",
+      "Approved generator fuel tank or day tank",
+      "Approved tank capacity recorded in Appendix C",
+      "Yes",
+      "SDS cabinet or electronic SDS access point; Append"
+     ],
+     [
+      "MAT-OIL-001",
+      "Generator lubricating oil",
+      "Lubricant",
+      "Generator area only where stored; otherwise contra",
+      "Original container, service container, or generato",
+      "Service quantity only where maintained on site",
+      "Yes, where stored or used on site",
+      "SDS cabinet or electronic SDS access point; Append"
+     ]
+    ],
+    "introduced_by": "6.2 Materials Inventory Table",
+    "summary": "8 rows x 14 columns: Inventory ID, Material Name, Category, Storage Location, Container Type, Maximum On-Site Quantity",
+    "link": {
+     "doc_id": 10679,
+     "preview": "http://localhost:8765/view/10679?q=%22Inventory+ID%22"
+    }
+   },
+   {
+    "doc_id": 10679,
+    "file_name": "vancouver-office-generator-and-hazardous-materials-compliance-binder-2.docx",
+    "table_index": 14,
+    "rows": 7,
+    "columns": 14,
+    "header": [
+     "Register ID",
+     "Approval Category",
+     "Covered Equipment / Area",
+     "Approval or Permit Description",
+     "Issuing or Approving Party",
+     "Permit / Approval Reference Number",
+     "Issue Date",
+     "Effective Date",
+     "Expiry / Renewal Date",
+     "Status"
+    ],
+    "first_rows": [
+     [
+      "EGEN-001",
+      "Emergency-generator",
+      "Emergency generator serving the Vermillion Canada ",
+      "Emergency-generator approval record and equipment ",
+      "Applicable authority and building-management coord",
+      "VC-VAN-EGEN-2023-001",
+      "July 31, 2023",
+      "July 31, 2023"
+     ],
+     [
+      "FUEL-001",
+      "Fuel-storage",
+      "Emergency-generator fuel storage and related conta",
+      "Fuel-storage approval record for generator-associa",
+      "Applicable authority and building-management coord",
+      "VC-VAN-FUEL-2023-001",
+      "July 31, 2023",
+      "July 31, 2023"
+     ]
+    ],
+    "introduced_by": "5.2 Permit-Register Table",
+    "summary": "7 rows x 14 columns: Register ID, Approval Category, Covered Equipment / Area, Approval or Permit Description, Issuing or Approving Party, Permit / Approval Reference Number",
+    "link": {
+     "doc_id": 10679,
+     "preview": "http://localhost:8765/view/10679?q=%22Register+ID%22"
+    }
+   },
+   {
+    "doc_id": 10679,
+    "file_name": "vancouver-office-generator-and-hazardous-materials-compliance-binder-2.docx",
+    "table_index": 17,
+    "rows": 32,
+    "columns": 3,
+    "header": [
+     "Checklist Field",
+     "Response",
+     "Observation / Comments"
+    ],
+    "first_rows": [
+     [
+      "Inspection month",
+      "____",
+      "____"
+     ],
+     [
+      "Inspection date",
+      "____",
+      "____"
+     ]
+    ],
+    "introduced_by": "Facility: 555 Cambie Street, Vancouver, BC V6B 2N7 Response options: OK; Attention Required; Not Applicable; Corrected During Inspection",
+    "summary": "32 rows x 3 columns: Checklist Field, Response, Observation / Comments",
+    "link": {
+     "doc_id": 10679,
+     "preview": "http://localhost:8765/view/10679?q=%22Checklist+Field%22"
+    }
+   },
+   {
+    "doc_id": 10679,
+    "file_name": "vancouver-office-generator-and-hazardous-materials-compliance-binder-2.docx",
+    "table_index": 46,
+    "rows": 32,
+    "columns": 3,
+    "header": [
+     "Field",
+     "Response / Entry",
+     "Comments"
+    ],
+    "first_rows": [
+     [
+      "Inspection month",
+      "July 2023",
+      ""
+     ],
+     [
+      "Inspection date",
+      "____",
+      "____"
+     ]
+    ],
+    "introduced_by": "July 2023 Monthly Inspection Form",
+    "summary": "32 rows x 3 columns: Field, Response / Entry, Comments",
+    "link": {
+     "doc_id": 10679,
+     "preview": "http://localhost:8765/view/10679?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 10679,
+    "file_name": "vancouver-office-generator-and-hazardous-materials-compliance-binder-2.docx",
+    "table_index": 51,
+    "rows": 32,
+    "columns": 3,
+    "header": [
+     "Field",
+     "Response / Entry",
+     "Comments"
+    ],
+    "first_rows": [
+     [
+      "Inspection month",
+      "December 2023",
+      ""
+     ],
+     [
+      "Inspection date",
+      "____",
+      "____"
+     ]
+    ],
+    "introduced_by": "December 2023 Monthly Inspection Form",
+    "summary": "32 rows x 3 columns: Field, Response / Entry, Comments",
+    "link": {
+     "doc_id": 10679,
+     "preview": "http://localhost:8765/view/10679?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 10679,
+    "file_name": "vancouver-office-generator-and-hazardous-materials-compliance-binder-2.docx",
+    "table_index": 39,
+    "rows": 13,
+    "columns": 7,
+    "header": [
+     "Month",
+     "Inspection Completed",
+     "Inspection Date",
+     "Corrective Actions Opened",
+     "Corrective Actions Closed",
+     "Reviewer Initials",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "January 2023",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__"
+     ],
+     [
+      "February 2023",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__"
+     ]
+    ],
+    "introduced_by": "2023 Annual Inspection Summary",
+    "summary": "13 rows x 7 columns: Month, Inspection Completed, Inspection Date, Corrective Actions Opened, Corrective Actions Closed, Reviewer Initials",
+    "link": {
+     "doc_id": 10679,
+     "preview": "http://localhost:8765/view/10679?q=%22Month%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 10640,
+   "file_name": "false-creek-waterfront-vancouver-fire-panel-and-generator-test-coordin.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/11.0 Real Estate Facilities and Environmental/11.4 Environmental and Facilities Compliance/false-creek-waterfront-vancouver-fire-panel-and-generator-test-coordin.eml",
+   "preview": "http://localhost:8765/view/10640"
+  },
+  {
+   "doc_id": 10679,
+   "file_name": "vancouver-office-generator-and-hazardous-materials-compliance-binder-2.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/11.0 Real Estate Facilities and Environmental/11.4 Environmental and Facilities Compliance/vancouver-office-generator-and-hazardous-materials-compliance-binder-2.docx",
+   "preview": "http://localhost:8765/view/10679"
+  }
+ ],
+ "search_text": "generator gaming-strategic-acquisition 11.0 Real Estate Facilities and Environmental/11.4 Environmental and Facilities Compliance 2 documents (1 eml, 1 docx) in “11.0 Real Estate Facilities and Environmental/11.4 Environmental and Facilities Compliance” share the phrase “generator”. Companies named in many of them: Vermillion Canada Inc., False Creek Waterfront Holdings Ltd. Wording they share: “555 Cambie Street, Vancouver, BC V6B 2N7” They contain 1 dollar amounts, from $5.8M to $5.8M, and 1 percentages. 69 tables in 1 document. They differ in their subject matter: for example vancouver-office-generator-and-hazardous-materials-complianc stands out for storage, response, appendix, spill. subject vancouver fire panel inspection load bank test false creek Vermillion Canada Inc. False Creek Waterfront Holdings Ltd."
+}

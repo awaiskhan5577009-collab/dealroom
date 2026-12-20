@@ -1,0 +1,398 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/13-0-sanctions-export-controls-and-international-compliance-13-1-sanctions-and-e/international",
+ "deal": "restaurant-pe-buyout",
+ "folder": "13.0 Sanctions Export Controls and International Compliance/13.1 Sanctions and Export Control Records",
+ "cluster_phrase": "international",
+ "cluster_slug": "international",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 docx) in “13.0 Sanctions Export Controls and International Compliance/13.1 Sanctions and Export Control Records” share the phrase “international”. 18 tables in 1 document. They differ in their subject matter: for example beneficial-owner-data-collection-international-franchise-net stands out for collection, beneficial, recommend, forms.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "franchise",
+   "network",
+   "data",
+   "plan",
+   "sanctions",
+   "screening",
+   "message",
+   "version",
+   "content"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 8334,
+   "largest": 84534
+  },
+  "per_document": [
+   {
+    "doc_id": 31860,
+    "file_name": "beneficial-owner-data-collection-international-franchise-network.eml",
+    "date": null,
+    "distinct_terms": [
+     "collection",
+     "beneficial",
+     "recommend",
+     "forms",
+     "ownership",
+     "prospective",
+     "franchisees",
+     "emea"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Beneficial owner name field",
+      "2. Beneficial owner percentage ownership field",
+      "3. Beneficial owner nationality field",
+      "4. Government ownership field"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 31897,
+    "file_name": "international-software-release-export-controls-policy-v1-0.docx",
+    "date": null,
+    "distinct_terms": [
+     "release",
+     "deployment",
+     "territory",
+     "restricted",
+     "ticket",
+     "covered",
+     "receiving",
+     "software"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Running Header, Cover Page, and Document Control",
+      "Primary Records Folder",
+      "Related Policies / Procedures",
+      "February 10, 2023"
+     ],
+     "numbers": [],
+     "companies": [
+      "BSC Technologies, LLC",
+      "Boardwalk Subs, Inc.",
+      "Franchise World Headquarters, LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 18,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 31897,
+    "file_name": "international-software-release-export-controls-policy-v1-0.docx",
+    "table_index": 7,
+    "rows": 4,
+    "columns": 28,
+    "header": [
+     "Review date",
+     "Covered entity",
+     "Release manager",
+     "Release version",
+     "Ticket ID",
+     "Release title / description",
+     "BoardwalkNext module",
+     "International deployment: yes/no",
+     "Receiving territory group",
+     "Territory code"
+    ],
+    "first_rows": [
+     [
+      "____",
+      "____",
+      "____",
+      "____",
+      "____",
+      "____",
+      "____",
+      "____"
+     ],
+     [
+      "____",
+      "____",
+      "____",
+      "____",
+      "____",
+      "____",
+      "____",
+      "____"
+     ]
+    ],
+    "introduced_by": "The following template may be used to index release reviews and support periodic monitoring. The log does not replace the release ticket or ",
+    "summary": "4 rows x 28 columns: Review date, Covered entity, Release manager, Release version, Ticket ID, Release title / description",
+    "link": {
+     "doc_id": 31897,
+     "preview": "http://localhost:8765/view/31897?q=%22Review+date%22"
+    }
+   },
+   {
+    "doc_id": 31897,
+    "file_name": "international-software-release-export-controls-policy-v1-0.docx",
+    "table_index": 17,
+    "rows": 33,
+    "columns": 2,
+    "header": [
+     "Index Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Covered entity",
+      "________"
+     ],
+     [
+      "Release manager",
+      "________"
+     ]
+    ],
+    "introduced_by": "The release ticket index supports consistent file naming, searching, and record retrieval. The index may be completed in the release ticket,",
+    "summary": "33 rows x 2 columns: Index Field, Entry",
+    "link": {
+     "doc_id": 31897,
+     "preview": "http://localhost:8765/view/31897?q=%22Index+Field%22"
+    }
+   },
+   {
+    "doc_id": 31897,
+    "file_name": "international-software-release-export-controls-policy-v1-0.docx",
+    "table_index": 6,
+    "rows": 21,
+    "columns": 3,
+    "header": [
+     "Step",
+     "Checklist Item",
+     "Completed"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Confirm whether the release involves Covered Softw",
+      "Yes / No"
+     ],
+     [
+      "2",
+      "Identify Covered Software module: BoardwalkNext PO",
+      "Complete / Pending"
+     ]
+    ],
+    "introduced_by": "This checklist is used to support the release-ticket record for Covered Software releases subject to this policy. The completed checklist sh",
+    "summary": "21 rows x 3 columns: Step, Checklist Item, Completed",
+    "link": {
+     "doc_id": 31897,
+     "preview": "http://localhost:8765/view/31897?q=%22Step%22"
+    }
+   },
+   {
+    "doc_id": 31897,
+    "file_name": "international-software-release-export-controls-policy-v1-0.docx",
+    "table_index": 15,
+    "rows": 7,
+    "columns": 5,
+    "header": [
+     "Covered Entity",
+     "Entity Type / Role",
+     "Jurisdiction",
+     "Identifier",
+     "Primary Address / Office"
+    ],
+    "first_rows": [
+     [
+      "BSC Technologies, LLC",
+      "Policy owner; technology subsidiary; BoardwalkNext",
+      "Delaware",
+      "Delaware File No. 5620884; EIN 46-3921550",
+      "2900 Brickell Bay Drive, Miami, FL 33131"
+     ],
+     [
+      "Boardwalk Subs, Inc.",
+      "Legal compliance oversight through BSI Legal",
+      "Delaware",
+      "Delaware File No. 0665218; EIN 06-0847231",
+      "1440 Barnum Avenue, Stratford, CT 06614"
+     ]
+    ],
+    "introduced_by": "Appendix D — Covered Entity Reference Table",
+    "summary": "7 rows x 5 columns: Covered Entity, Entity Type / Role, Jurisdiction, Identifier, Primary Address / Office",
+    "link": {
+     "doc_id": 31897,
+     "preview": "http://localhost:8765/view/31897?q=%22Covered+Entity%22"
+    }
+   },
+   {
+    "doc_id": 31897,
+    "file_name": "international-software-release-export-controls-policy-v1-0.docx",
+    "table_index": 0,
+    "rows": 12,
+    "columns": 2,
+    "header": [
+     "Document Control Item",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "Policy Title",
+      "International Software Release Export Controls Pol"
+     ],
+     [
+      "Effective Date",
+      "February 10, 2023"
+     ]
+    ],
+    "introduced_by": "1.3 Document Control Table",
+    "summary": "12 rows x 2 columns: Document Control Item, Information",
+    "link": {
+     "doc_id": 31897,
+     "preview": "http://localhost:8765/view/31897?q=%22Document+Control+Item%22"
+    }
+   },
+   {
+    "doc_id": 31897,
+    "file_name": "international-software-release-export-controls-policy-v1-0.docx",
+    "table_index": 16,
+    "rows": 8,
+    "columns": 3,
+    "header": [
+     "Module / Function",
+     "Examples in Release Ticket",
+     "Review Treatment"
+    ],
+    "first_rows": [
+     [
+      "Encryption",
+      "Authentication, encrypted communication, secure AP",
+      "Flag for Legal review before international deploym"
+     ],
+     [
+      "Payment transport",
+      "Payment message routing, token transmission, settl",
+      "Flag for Legal review before international deploym"
+     ]
+    ],
+    "introduced_by": "Appendix E — Module Flag Reference Table",
+    "summary": "8 rows x 3 columns: Module / Function, Examples in Release Ticket, Review Treatment",
+    "link": {
+     "doc_id": 31897,
+     "preview": "http://localhost:8765/view/31897?q=%22Module++Function%22"
+    }
+   },
+   {
+    "doc_id": 31897,
+    "file_name": "international-software-release-export-controls-policy-v1-0.docx",
+    "table_index": 3,
+    "rows": 7,
+    "columns": 3,
+    "header": [
+     "Covered Entity",
+     "Role in Policy",
+     "Jurisdiction / Identifier"
+    ],
+    "first_rows": [
+     [
+      "BSC Technologies, LLC",
+      "Policy owner; BoardwalkNext platform owner and rel",
+      "Delaware; Delaware File No. 5620884; EIN 46-392155"
+     ],
+     [
+      "Boardwalk Subs, Inc.",
+      "Legal compliance oversight through BSI Legal",
+      "Delaware; Delaware File No. 0665218; EIN 06-084723"
+     ]
+    ],
+    "introduced_by": "The covered entities have different roles in the Boardwalk international software release process. Some entities own or support the Boardwal",
+    "summary": "7 rows x 3 columns: Covered Entity, Role in Policy, Jurisdiction / Identifier",
+    "link": {
+     "doc_id": 31897,
+     "preview": "http://localhost:8765/view/31897?q=%22Covered+Entity%22"
+    }
+   },
+   {
+    "doc_id": 31897,
+    "file_name": "international-software-release-export-controls-policy-v1-0.docx",
+    "table_index": 12,
+    "rows": 10,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Response"
+    ],
+    "first_rows": [
+     [
+      "Restricted-territory escalation indicator",
+      "Yes / No / Pending"
+     ],
+     [
+      "Sanctions-list or restricted-party indicator, if a",
+      "________"
+     ]
+    ],
+    "introduced_by": "C.5 Escalation Indicators and Current Status",
+    "summary": "10 rows x 2 columns: Field, Response",
+    "link": {
+     "doc_id": 31897,
+     "preview": "http://localhost:8765/view/31897?q=%22Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 31860,
+   "file_name": "beneficial-owner-data-collection-international-franchise-network.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/13.0 Sanctions Export Controls and International Compliance/13.1 Sanctions and Export Control Records/beneficial-owner-data-collection-international-franchise-network.eml",
+   "preview": "http://localhost:8765/view/31860"
+  },
+  {
+   "doc_id": 31897,
+   "file_name": "international-software-release-export-controls-policy-v1-0.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/13.0 Sanctions Export Controls and International Compliance/13.1 Sanctions and Export Control Records/international-software-release-export-controls-policy-v1-0.docx",
+   "preview": "http://localhost:8765/view/31897"
+  }
+ ],
+ "search_text": "international restaurant-pe-buyout 13.0 Sanctions Export Controls and International Compliance/13.1 Sanctions and Export Control Records 2 documents (1 eml, 1 docx) in “13.0 Sanctions Export Controls and International Compliance/13.1 Sanctions and Export Control Records” share the phrase “international”. 18 tables in 1 document. They differ in their subject matter: for example beneficial-owner-data-collection-international-franchise-net stands out for collection, beneficial, recommend, forms. subject franchise network data plan sanctions screening message version content"
+}

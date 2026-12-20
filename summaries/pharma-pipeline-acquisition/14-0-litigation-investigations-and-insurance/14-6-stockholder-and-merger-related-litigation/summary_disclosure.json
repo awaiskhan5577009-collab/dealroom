@@ -1,0 +1,340 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/14-0-litigation-investigations-and-insurance-14-6-stockholder-and-merger-related/disclosure",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "14.0 Litigation Investigations and Insurance/14.6 Stockholder and Merger-Related Litigation",
+ "cluster_phrase": "disclosure",
+ "cluster_slug": "disclosure",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "eml": 3
+ },
+ "summary": {
+  "text": "3 documents (3 eml) in “14.0 Litigation Investigations and Insurance/14.6 Stockholder and Merger-Related Litigation” share the phrase “disclosure”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Pharmaceuticals, Inc., Guggenmeier Partners LLC, Corvantis Ridgeline Sub Inc. Wording they share: “Corvantis Ridgeline Sub Inc. will merge with and into Kestrel, with Kestrel surviving as a wholly owned subsidiary of Corvantis.” They contain 13 dollar amounts, from $228 to $6.0B, and 0 percentages. They differ in their subject matter: for example plaintiffs-counsel-joint-disclosure-request-matrix.eml stands out for matrix, assumptions, value, timing.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "kestrel",
+   "complaint",
+   "message",
+   "hyates",
+   "marchettivandenburg",
+   "mime",
+   "version",
+   "content",
+   "type"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Corvantis Ridgeline Sub Inc. will merge with and into Kestrel, with Kestrel surviving as a wholly owned subsidiary of Corvantis.",
+    "documents": 2,
+    "link": {
+     "doc_id": 24414,
+     "preview": "http://localhost:8765/view/24414?q=%22Corvantis+Ridgeline+Sub+Inc.+will+merge+with+and%22",
+     "line": 10
+    }
+   },
+   {
+    "text": "Content-Type: text/plain; charset=\"UTF-8\"",
+    "documents": 2,
+    "link": {
+     "doc_id": 24411,
+     "preview": "http://localhost:8765/view/24411?q=%22Content-Type+textplain+charsetUTF-8%22",
+     "line": 4
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 3
+   },
+   {
+    "name": "Corvantis Pharmaceuticals, Inc.",
+    "documents": 3
+   },
+   {
+    "name": "Guggenmeier Partners LLC",
+    "documents": 2
+   },
+   {
+    "name": "Corvantis Ridgeline Sub Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "$228.00",
+    "kind": "money",
+    "documents": 2,
+    "context": "As reflected in the proxy materials, the proposed merger is governed by the Agreement and Plan of Merger dated March 12, 2023, by and among Corvantis Pharmaceut",
+    "link": {
+     "doc_id": 24414,
+     "preview": "http://localhost:8765/view/24414?q=%22228.00%22",
+     "line": 10
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 3237,
+   "largest": 10923
+  },
+  "per_document": [
+   {
+    "doc_id": 24411,
+    "file_name": "kestrel-response-to-cho-merger-disclosure-complaint.eml",
+    "date": null,
+    "distinct_terms": [
+     "marked",
+     "list",
+     "process",
+     "coordinated"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 24414,
+    "file_name": "plaintiffs-counsel-joint-disclosure-request-matrix.eml",
+    "date": null,
+    "distinct_terms": [
+     "matrix",
+     "assumptions",
+     "value",
+     "timing",
+     "joint",
+     "requests",
+     "projections",
+     "sales"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$4.5 billion",
+      "$6.0 billion",
+      "$1.2 billion",
+      "$1.6 billion"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 24419,
+    "file_name": "supplemental-disclosure-claims-closing-file-summary.eml",
+    "date": null,
+    "distinct_terms": [
+     "letter",
+     "file",
+     "closing",
+     "mootness",
+     "demand",
+     "dated",
+     "summary",
+     "sought"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Content-Type: application/pdf",
+      "Content-Type: application/pdf"
+     ],
+     "numbers": [
+      "$1,100,000",
+      "$900,000",
+      "$750,000",
+      "$2,750,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 13
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$6.0 billion",
+    "context": "3. Kestrel management projections, including revenue projections; gross profit projections; R&D expense projections; SG&A projections; adjusted operating income or loss projections; unlevered free cash flow projections; ",
+    "link": {
+     "doc_id": 24414,
+     "preview": "http://localhost:8765/view/24414?q=%226.0+billion%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.5 billion",
+    "context": "3. Kestrel management projections, including revenue projections; gross profit projections; R&D expense projections; SG&A projections; adjusted operating income or loss projections; unlevered free cash flow projections; ",
+    "link": {
+     "doc_id": 24414,
+     "preview": "http://localhost:8765/view/24414?q=%224.5+billion%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.6 billion",
+    "context": "3. Kestrel management projections, including revenue projections; gross profit projections; R&D expense projections; SG&A projections; adjusted operating income or loss projections; unlevered free cash flow projections; ",
+    "link": {
+     "doc_id": 24414,
+     "preview": "http://localhost:8765/view/24414?q=%221.6+billion%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.2 billion",
+    "context": "3. Kestrel management projections, including revenue projections; gross profit projections; R&D expense projections; SG&A projections; adjusted operating income or loss projections; unlevered free cash flow projections; ",
+    "link": {
+     "doc_id": 24414,
+     "preview": "http://localhost:8765/view/24414?q=%221.2+billion%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5,000,000",
+    "context": "The closing file includes the D&O policy declarations and insurer correspondence. The D&O policy declarations show a $5,000,000 Securities Claim Retention. The insurer's June 1, 2023 correspondence states that mootness-f",
+    "link": {
+     "doc_id": 24419,
+     "preview": "http://localhost:8765/view/24419?q=%225000000%22",
+     "line": 28
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,750,000",
+    "context": "Each mootness-fee payment is due within thirty (30) days after dismissal or withdrawal of the related claim. Total agreed mootness-fee payments for the supplemental disclosure matters are $2,750,000.",
+    "link": {
+     "doc_id": 24419,
+     "preview": "http://localhost:8765/view/24419?q=%222750000%22",
+     "line": 27
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,100,000",
+    "context": "- One mootness-fee agreement provides for a $1,100,000 payment.",
+    "link": {
+     "doc_id": 24419,
+     "preview": "http://localhost:8765/view/24419?q=%221100000%22",
+     "line": 24
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$900,000",
+    "context": "- One mootness-fee agreement provides for a $900,000 payment.",
+    "link": {
+     "doc_id": 24419,
+     "preview": "http://localhost:8765/view/24419?q=%22900000%22",
+     "line": 25
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$750,000",
+    "context": "- One mootness-fee agreement provides for a $750,000 payment.",
+    "link": {
+     "doc_id": 24419,
+     "preview": "http://localhost:8765/view/24419?q=%22750000%22",
+     "line": 26
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "As reflected in the proxy materials, the proposed merger is governed by the Agreement and Plan of Merger dated March 12, 2023, by and among Corvantis Pharmaceuticals, Inc., Corvantis Ridgeline Sub Inc., and Kestrel Bioth",
+    "link": {
+     "doc_id": 24414,
+     "preview": "http://localhost:8765/view/24414?q=%22228.00%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "4. The background and timing of merger discussions, including the chronology of discussions between Kestrel and Corvantis; timing of Corvantis’s initial expression of interest; timing of board meetings and management dis",
+    "link": {
+     "doc_id": 24414,
+     "preview": "http://localhost:8765/view/24414?q=%22228.00%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "For transaction context, the matters relate to the proposed merger under the Agreement and Plan of Merger dated March 12, 2023, by and among Corvantis Pharmaceuticals, Inc., Corvantis Ridgeline Sub Inc. and Kestrel Bioth",
+    "link": {
+     "doc_id": 24419,
+     "preview": "http://localhost:8765/view/24419?q=%22228.00%22",
+     "line": 10
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$228",
+   "$6.0B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 24411,
+   "file_name": "kestrel-response-to-cho-merger-disclosure-complaint.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/14.0 Litigation Investigations and Insurance/14.6 Stockholder and Merger-Related Litigation/kestrel-response-to-cho-merger-disclosure-complaint.eml",
+   "preview": "http://localhost:8765/view/24411"
+  },
+  {
+   "doc_id": 24414,
+   "file_name": "plaintiffs-counsel-joint-disclosure-request-matrix.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/14.0 Litigation Investigations and Insurance/14.6 Stockholder and Merger-Related Litigation/plaintiffs-counsel-joint-disclosure-request-matrix.eml",
+   "preview": "http://localhost:8765/view/24414"
+  },
+  {
+   "doc_id": 24419,
+   "file_name": "supplemental-disclosure-claims-closing-file-summary.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/14.0 Litigation Investigations and Insurance/14.6 Stockholder and Merger-Related Litigation/supplemental-disclosure-claims-closing-file-summary.eml",
+   "preview": "http://localhost:8765/view/24419"
+  }
+ ],
+ "search_text": "disclosure pharma-pipeline-acquisition 14.0 Litigation Investigations and Insurance/14.6 Stockholder and Merger-Related Litigation 3 documents (3 eml) in “14.0 Litigation Investigations and Insurance/14.6 Stockholder and Merger-Related Litigation” share the phrase “disclosure”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Pharmaceuticals, Inc., Guggenmeier Partners LLC, Corvantis Ridgeline Sub Inc. Wording they share: “Corvantis Ridgeline Sub Inc. will merge with and into Kestrel, with Kestrel surviving as a wholly owned subsidiary of Corvantis.” They contain 13 dollar amounts, from $228 to $6.0B, and 0 percentages. They differ in their subject matter: for example plaintiffs-counsel-joint-disclosure-request-matrix.eml stands out for matrix, assumptions, value, timing. subject kestrel complaint message hyates marchettivandenburg mime version content type Kestrel Biotherapeutics, Inc. Corvantis Pharmaceuticals, Inc. Guggenmeier Partners LLC Corvantis Ridgeline Sub Inc."
+}

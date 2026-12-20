@@ -1,0 +1,390 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/5-0-commercial-contracts-5-4-commercial-correspondence-and-consents/reconciliation",
+ "deal": "enterprise-software-diversification",
+ "folder": "5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents",
+ "cluster_phrase": "reconciliation",
+ "cluster_slug": "reconciliation",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "eml": 2,
+  "docx": 1
+ },
+ "summary": {
+  "text": "3 documents (2 eml, 1 docx) in “5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents” share the phrase “reconciliation”. Companies named in many of them: Novavault Systems, Inc. They contain 72 dollar amounts, from $56,505 to $87.4M, and 0 percentages. 2 tables in 1 document. They differ in their subject matter: for example halcyon-oem-preferred-partner-receivables-reconciliation.eml stands out for halcyon, account, preferred, rebate.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "novavault",
+   "items",
+   "applied",
+   "invoices",
+   "supporting",
+   "support",
+   "records",
+   "summary",
+   "proposed"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 2336,
+   "largest": 12900
+  },
+  "per_document": [
+   {
+    "doc_id": 8588,
+    "file_name": "halcyon-oem-preferred-partner-receivables-reconciliation.eml",
+    "date": null,
+    "distinct_terms": [
+     "halcyon",
+     "account",
+     "preferred",
+     "rebate",
+     "credit",
+     "shipment",
+     "provisional",
+     "order"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Halcyon sends the current reconciliation workbook and available backup.",
+      "3. Novavault and Halcyon compare purchase-order, shipment and rebate records."
+     ],
+     "numbers": [
+      "$24,600,000",
+      "$24,600,000",
+      "$24,600,000",
+      "$24,600,000"
+     ],
+     "companies": [
+      "Halcyon Technologies Corp."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 8627,
+    "file_name": "meridian-fy2023-volume-rebate-reconciliation.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "meridian",
+     "volume",
+     "channel",
+     "apac",
+     "rebate",
+     "purchases",
+     "accrued",
+     "unpaid"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$28,400,000",
+      "$28,400,000",
+      "$28,400,000",
+      "$28,400,000"
+     ],
+     "companies": [
+      "Meridian Servers Holdings Ltd."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 8648,
+    "file_name": "peninsula-anchor-realty-operating-expense-reconciliation-letter-may-24.docx",
+    "date": null,
+    "distinct_terms": [
+     "realty",
+     "peninsula",
+     "anchor",
+     "lease",
+     "property",
+     "operating",
+     "landlord",
+     "review"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Attention: Novavault Finance Department",
+      "PENINSULA ANCHOR REALTY LP",
+      "Date: May 24, 2023",
+      "Enclosure A — 2022 Operating-Expense Reconciliation Summary"
+     ],
+     "numbers": [
+      "$6,375,842,",
+      "$87.4 million",
+      "$6,375,842",
+      "$20,114,640"
+     ],
+     "companies": [
+      "Peninsula Anchor Realty LP",
+      "Aurelion Semiconductor Holdings, Inc.",
+      "Vault Merger Sub, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 72
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$87.4 million",
+    "context": "The property is Novavault’s Palo Alto headquarters campus at 1600 Middlefield Way, Palo Alto, California 94304, consisting of seven buildings totaling approximately 1.24 million square feet. Peninsula Anchor Realty LP is",
+    "link": {
+     "doc_id": 8648,
+     "preview": "http://localhost:8765/view/8648?q=%2287.4+million%22",
+     "line": 14
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$52,502,902",
+    "context": "$52,502,902",
+    "link": {
+     "doc_id": 8648,
+     "preview": "http://localhost:8765/view/8648?q=%2252502902%22",
+     "line": 55
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$52,502,902",
+    "context": "Total 2022 actual reimbursable costs: $52,502,902 Total 2022 estimated / paid amounts: $46,127,060 Total 2022 operating-expense reconciliation amount: $6,375,842",
+    "link": {
+     "doc_id": 8648,
+     "preview": "http://localhost:8765/view/8648?q=%2252502902%22",
+     "line": 126
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$46,127,060",
+    "context": "$46,127,060",
+    "link": {
+     "doc_id": 8648,
+     "preview": "http://localhost:8765/view/8648?q=%2246127060%22",
+     "line": 56
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$46,127,060",
+    "context": "Total 2022 actual reimbursable costs: $52,502,902 Total 2022 estimated / paid amounts: $46,127,060 Total 2022 operating-expense reconciliation amount: $6,375,842",
+    "link": {
+     "doc_id": 8648,
+     "preview": "http://localhost:8765/view/8648?q=%2246127060%22",
+     "line": 126
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$28,400,000",
+    "context": "As of May 31, 2023, Meridian’s records show an accrued unpaid volume rebate balance of $28,400,000. The balance relates to qualifying APAC channel purchases of Novavault appliance offerings distributed by Meridian during",
+    "link": {
+     "doc_id": 8627,
+     "preview": "http://localhost:8765/view/8627?q=%2228400000%22",
+     "line": 5
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$28,400,000",
+    "context": "| FY2023 accrued volume rebates on APAC channel purchases | $28,400,000 |",
+    "link": {
+     "doc_id": 8627,
+     "preview": "http://localhost:8765/view/8627?q=%2228400000%22",
+     "line": 8
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$28,400,000",
+    "context": "| Accrued unpaid volume rebate balance per Meridian records as of May 31, 2023 | $28,400,000 |",
+    "link": {
+     "doc_id": 8627,
+     "preview": "http://localhost:8765/view/8627?q=%2228400000%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$28,400,000",
+    "context": "Please provide a reconciliation schedule and proposed payment date for the $28,400,000 accrued unpaid volume rebate balance. The reconciliation schedule should include:",
+    "link": {
+     "doc_id": 8627,
+     "preview": "http://localhost:8765/view/8627?q=%2228400000%22",
+     "line": 11
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$28,400,000",
+    "context": "For reference, we are attaching Meridian_APAC_Channel_Purchases_FY2023_Rebate_Support_2023-05-31.xlsx, Meridian’s supporting workbook for APAC channel purchase volumes and rebate accrual through May 31, 2023, and Meridia",
+    "link": {
+     "doc_id": 8627,
+     "preview": "http://localhost:8765/view/8627?q=%2228400000%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$24,600,000",
+    "context": "To keep the account current while the parties complete the reconciliation, Halcyon requests that Novavault apply a provisional credit of $24,600,000 to open preferred-OEM account items. The credit should be applied again",
+    "link": {
+     "doc_id": 8588,
+     "preview": "http://localhost:8765/view/8588?q=%2224600000%22",
+     "line": 5
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$24,600,000",
+    "context": "- Halcyon_Preferred_OEM_Rebate_Backup_2023-04-18.pdf — rebate support tied to the Halcyon OEM Preferred Partner Agreement and the $24,600,000 provisional credit request.",
+    "link": {
+     "doc_id": 8588,
+     "preview": "http://localhost:8765/view/8588?q=%2224600000%22",
+     "line": 10
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$56,505",
+   "$87.4M"
+  ]
+ },
+ "tables": {
+  "count": 2,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 8648,
+    "file_name": "peninsula-anchor-realty-operating-expense-reconciliation-letter-may-24.docx",
+    "table_index": 0,
+    "rows": 10,
+    "columns": 4,
+    "header": [
+     "Category",
+     "2022 Actual Reimbursable Costs",
+     "2022 Estimated / Paid Amounts",
+     "Reconciliation Variance"
+    ],
+    "first_rows": [
+     [
+      "Property taxes and assessments",
+      "$20,114,640",
+      "$18,920,000",
+      "$1,194,640"
+     ],
+     [
+      "Insurance",
+      "$2,287,460",
+      "$1,980,000",
+      "$307,460"
+     ]
+    ],
+    "introduced_by": "A summary schedule of the reconciliation amount is provided below for discussion and review:",
+    "summary": "10 rows x 4 columns: Category, 2022 Actual Reimbursable Costs, 2022 Estimated / Paid Amounts, Reconciliation Variance",
+    "link": {
+     "doc_id": 8648,
+     "preview": "http://localhost:8765/view/8648?q=%22Category%22"
+    }
+   },
+   {
+    "doc_id": 8648,
+    "file_name": "peninsula-anchor-realty-operating-expense-reconciliation-letter-may-24.docx",
+    "table_index": 1,
+    "rows": 10,
+    "columns": 4,
+    "header": [
+     "Category",
+     "2022 Actual Reimbursable Costs",
+     "2022 Estimated / Paid Amounts",
+     "Reconciliation Variance"
+    ],
+    "first_rows": [
+     [
+      "Property taxes and assessments",
+      "$20,114,640",
+      "$18,920,000",
+      "$1,194,640"
+     ],
+     [
+      "Insurance",
+      "$2,287,460",
+      "$1,980,000",
+      "$307,460"
+     ]
+    ],
+    "introduced_by": "This summary sets forth Peninsula Anchor Realty LP’s reconciliation of 2022 actual reimbursable operating expenses against amounts previousl",
+    "summary": "10 rows x 4 columns: Category, 2022 Actual Reimbursable Costs, 2022 Estimated / Paid Amounts, Reconciliation Variance",
+    "link": {
+     "doc_id": 8648,
+     "preview": "http://localhost:8765/view/8648?q=%22Category%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 8588,
+   "file_name": "halcyon-oem-preferred-partner-receivables-reconciliation.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/halcyon-oem-preferred-partner-receivables-reconciliation.eml",
+   "preview": "http://localhost:8765/view/8588"
+  },
+  {
+   "doc_id": 8627,
+   "file_name": "meridian-fy2023-volume-rebate-reconciliation.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/meridian-fy2023-volume-rebate-reconciliation.eml",
+   "preview": "http://localhost:8765/view/8627"
+  },
+  {
+   "doc_id": 8648,
+   "file_name": "peninsula-anchor-realty-operating-expense-reconciliation-letter-may-24.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/peninsula-anchor-realty-operating-expense-reconciliation-letter-may-24.docx",
+   "preview": "http://localhost:8765/view/8648"
+  }
+ ],
+ "search_text": "reconciliation enterprise-software-diversification 5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents 3 documents (2 eml, 1 docx) in “5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents” share the phrase “reconciliation”. Companies named in many of them: Novavault Systems, Inc. They contain 72 dollar amounts, from $56,505 to $87.4M, and 0 percentages. 2 tables in 1 document. They differ in their subject matter: for example halcyon-oem-preferred-partner-receivables-reconciliation.eml stands out for halcyon, account, preferred, rebate. subject novavault items applied invoices supporting support records summary proposed Novavault Systems, Inc."
+}

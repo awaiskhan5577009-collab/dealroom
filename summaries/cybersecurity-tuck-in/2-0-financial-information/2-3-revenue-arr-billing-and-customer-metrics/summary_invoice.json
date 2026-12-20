@@ -1,0 +1,405 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/2-0-financial-information-2-3-revenue-arr-billing-and-customer-metrics/invoice",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics",
+ "cluster_phrase": "invoice",
+ "cluster_slug": "invoice",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics” share the phrase “invoice”. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example sentinel-singapore-apac-saas-invoice-register-january-to-nov stands out for singapore, issuer, monthly, month.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "workbook",
+   "title",
+   "sentinel",
+   "apac"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Revenue Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Product Description",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 11981,
+   "largest": 35121
+  },
+  "per_document": [
+   {
+    "doc_id": 3718,
+    "file_name": "sentinel-singapore-apac-saas-invoice-register-january-to-november-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "singapore",
+     "issuer",
+     "monthly",
+     "month",
+     "scsg",
+     "covered",
+     "treatment",
+     "registration"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud Singapore Pte. Ltd."
+     ],
+     "sheets": [
+      "Cover",
+      "Invoice Register",
+      "Monthly Summary",
+      "Tax and GST Treatment"
+     ]
+    }
+   },
+   {
+    "doc_id": 3724,
+    "file_name": "u-s-enterprise-subscription-invoice-tax-code-export-fy-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "united",
+     "states",
+     "security",
+     "export",
+     "master",
+     "software",
+     "platform",
+     "sent"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud Security, Inc.",
+      "Westbrook Defense Systems, Inc.",
+      "Hudson River Capital LLC"
+     ],
+     "sheets": [
+      "Cover & Control",
+      "Source Index",
+      "Export Parameters & Filters",
+      "Product Category Mapping"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 3718,
+    "file_name": "sentinel-singapore-apac-saas-invoice-register-january-to-november-2024.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 3718,
+       "preview": "http://localhost:8765/view/3718",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3718&idx=0"
+      }
+     },
+     {
+      "name": "Invoice Register",
+      "rows": 12,
+      "columns": 16,
+      "headers": [
+       "Invoice ID",
+       "Invoice Month",
+       "Invoice Date",
+       "Invoice Period Start",
+       "Invoice Period End",
+       "Invoice Issuer Legal Name",
+       "Issuer UEN",
+       "Region"
+      ],
+      "link": {
+       "doc_id": 3718,
+       "preview": "http://localhost:8765/view/3718",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3718&idx=1"
+      }
+     },
+     {
+      "name": "Monthly Summary",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Month",
+       "Period Start",
+       "Period End",
+       "Invoice Issuer Legal Name",
+       "Product Description",
+       "Currency",
+       "Invoice Count",
+       "Net Invoice Amount SGD"
+      ],
+      "link": {
+       "doc_id": 3718,
+       "preview": "http://localhost:8765/view/3718",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3718&idx=2"
+      }
+     },
+     {
+      "name": "Tax and GST Treatment",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Invoice Date From",
+       "Invoice Date Through",
+       "Invoice Issuer Legal Name",
+       "Region",
+       "Product Description",
+       "Currency",
+       "Tax Code",
+       "Tax Rate"
+      ],
+      "link": {
+       "doc_id": 3718,
+       "preview": "http://localhost:8765/view/3718",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3718&idx=3"
+      }
+     },
+     {
+      "name": "Product Lookup",
+      "rows": 2,
+      "columns": 7,
+      "headers": [
+       "Product Description",
+       "Service Category",
+       "Region",
+       "Invoice Issuer Legal Name",
+       "Issuer UEN",
+       "Currency",
+       "Revenue Type"
+      ],
+      "link": {
+       "doc_id": 3718,
+       "preview": "http://localhost:8765/view/3718",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3718&idx=4"
+      }
+     },
+     {
+      "name": "Reconciliation Summary",
+      "rows": 10,
+      "columns": 3,
+      "headers": [
+       "Reconciliation Item",
+       "Workbook Value",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 3718,
+       "preview": "http://localhost:8765/view/3718",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3718&idx=5"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 37,
+      "columns": 4,
+      "headers": [
+       "Sheet Name",
+       "Column Name",
+       "Data Type",
+       "Definition / Source Logic"
+      ],
+      "link": {
+       "doc_id": 3718,
+       "preview": "http://localhost:8765/view/3718",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3718&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 3724,
+    "file_name": "u-s-enterprise-subscription-invoice-tax-code-export-fy-2024.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Cover & Control",
+      "rows": 27,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Data Type",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 3724,
+       "preview": "http://localhost:8765/view/3724",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3724&idx=0"
+      }
+     },
+     {
+      "name": "Source Index",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Source ID",
+       "Source Title / Record",
+       "Source Type",
+       "Exact Reference",
+       "Effective Date or Period",
+       "Data Points Used"
+      ],
+      "link": {
+       "doc_id": 3724,
+       "preview": "http://localhost:8765/view/3724",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3724&idx=1"
+      }
+     },
+     {
+      "name": "Export Parameters & Filters",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Parameter ID",
+       "Parameter Name",
+       "Included Value / Rule",
+       "Source Field",
+       "Application in Workbook"
+      ],
+      "link": {
+       "doc_id": 3724,
+       "preview": "http://localhost:8765/view/3724",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3724&idx=2"
+      }
+     },
+     {
+      "name": "Product Category Mapping",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+       "Product SKU",
+       "Product Description",
+       "Revenue Type",
+       "Default Billing Frequency",
+       "Product Family",
+       "Principal Product Category",
+       "Included in U.S. Enterprise Subscription Export",
+       "Source Catalog"
+      ],
+      "link": {
+       "doc_id": 3724,
+       "preview": "http://localhost:8765/view/3724",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3724&idx=3"
+      }
+     },
+     {
+      "name": "U.S. Enterprise Subscription Re",
+      "rows": 37,
+      "columns": 33,
+      "headers": [
+       "Master Export Row ID",
+       "Invoice Number",
+       "Invoice Line Number",
+       "Invoice Date",
+       "Billing Entity Legal Name",
+       "Customer Legal Name",
+       "Customer Account Code / ID",
+       "Customer Billing Country"
+      ],
+      "link": {
+       "doc_id": 3724,
+       "preview": "http://localhost:8765/view/3724",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3724&idx=4"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3718,
+   "file_name": "sentinel-singapore-apac-saas-invoice-register-january-to-november-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics/sentinel-singapore-apac-saas-invoice-register-january-to-november-2024.xlsx",
+   "preview": "http://localhost:8765/view/3718"
+  },
+  {
+   "doc_id": 3724,
+   "file_name": "u-s-enterprise-subscription-invoice-tax-code-export-fy-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics/u-s-enterprise-subscription-invoice-tax-code-export-fy-2024.xlsx",
+   "preview": "http://localhost:8765/view/3724"
+  }
+ ],
+ "search_text": "invoice cybersecurity-tuck-in 2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics 2 documents (2 xlsx) in “2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics” share the phrase “invoice”. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example sentinel-singapore-apac-saas-invoice-register-january-to-nov stands out for singapore, issuer, monthly, month. cover field text value date number workbook title sentinel apac"
+}

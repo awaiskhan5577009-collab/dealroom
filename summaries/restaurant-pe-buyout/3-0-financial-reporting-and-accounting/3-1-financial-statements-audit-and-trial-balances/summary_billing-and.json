@@ -1,0 +1,867 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/3-0-financial-reporting-and-accounting-3-1-financial-statements-audit-and-trial/billing-and",
+ "deal": "restaurant-pe-buyout",
+ "folder": "3.0 Financial Reporting and Accounting/3.1 Financial Statements Audit and Trial Balances",
+ "cluster_phrase": "billing and",
+ "cluster_slug": "billing-and",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Reporting and Accounting/3.1 Financial Statements Audit and Trial Balances” share the phrase “billing and”. Sheets they share: Delivery_Log, Cover_Workbook_Control. 2 workbooks with 219 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example indirect-tax-billing-and-return-support-2020-2022.xlsx stands out for return, boardwalknext, technologies, franchising.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "reference",
+   "owner",
+   "recipient",
+   "document"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Delivery_Log",
+    "workbooks": 2
+   },
+   {
+    "name": "Cover_Workbook_Control",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Workbook Reference",
+    "workbooks": 2
+   },
+   {
+    "name": "Version Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Validation / Formula",
+    "workbooks": 2
+   },
+   {
+    "name": "Request Title",
+    "workbooks": 2
+   },
+   {
+    "name": "Recipient",
+    "workbooks": 2
+   },
+   {
+    "name": "Log ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Dictionary Item",
+    "workbooks": 2
+   },
+   {
+    "name": "Deliverable / Support Schedule",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2020",
+   "2020"
+  ],
+  "size_chars": {
+   "smallest": 57991,
+   "largest": 98794
+  },
+  "per_document": [
+   {
+    "doc_id": 32366,
+    "file_name": "indirect-tax-billing-and-return-support-2020-2022.xlsx",
+    "date": "2020",
+    "distinct_terms": [
+     "return",
+     "boardwalknext",
+     "technologies",
+     "franchising",
+     "code",
+     "saas",
+     "line",
+     "customer"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "BSC Technologies, LLC",
+      "Boardwalk UK Franchising Ltd."
+     ],
+     "sheets": [
+      "Indirect_Tax_Request_Index",
+      "Indirect_Tax_Schedule_Register",
+      "US_BoardwalkNext_SaaS",
+      "US_Return_Package_Register"
+     ]
+    }
+   },
+   {
+    "doc_id": 32393,
+    "file_name": "royalty-billing-and-unit-count-reconciliation-support.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "royalty",
+     "unit",
+     "store",
+     "same",
+     "restaurant",
+     "world",
+     "headquarters",
+     "signing"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Franchise World Headquarters, LLC",
+      "Boardwalk Subs, Inc.",
+      "Founders Associates Inc."
+     ],
+     "sheets": [
+      "Workbook_Index",
+      "Audit_Request_Linkage",
+      "Source_Data_Register",
+      "U.S._Royalty_Billing_Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 219,
+  "formula_status": {
+   "text": 161,
+   "unsupported": 55,
+   "ok": 3
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 32366,
+    "file_name": "indirect-tax-billing-and-return-support-2020-2022.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover_Workbook_Control",
+      "rows": 21,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference",
+       "Owner / Recipient"
+      ],
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=0"
+      }
+     },
+     {
+      "name": "Indirect_Tax_Request_Index",
+      "rows": 13,
+      "columns": 15,
+      "headers": [
+       "Audit Request ID",
+       "Request Title",
+       "Audit Area",
+       "Controller Support Schedule ID",
+       "Support Schedule Tab",
+       "Billing Entity / Reporting Entity",
+       "Jurisdiction / Region",
+       "Period Covered"
+      ],
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=1"
+      }
+     },
+     {
+      "name": "Indirect_Tax_Schedule_Register",
+      "rows": 11,
+      "columns": 13,
+      "headers": [
+       "Schedule ID",
+       "Schedule Title",
+       "Audit Request IDs",
+       "Worksheet Tab",
+       "Entity",
+       "Period Covered",
+       "Currency",
+       "Support Total"
+      ],
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=2"
+      }
+     },
+     {
+      "name": "US_BoardwalkNext_SaaS",
+      "rows": 19,
+      "columns": 14,
+      "headers": [
+       "State",
+       "Tax Year",
+       "Billing Entity",
+       "Product / Fee",
+       "Customer Invoice Tax Code",
+       "SaaS Receipts USD mm",
+       "Sales Tax Charged USD mm",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=3"
+      }
+     },
+     {
+      "name": "US_Return_Package_Register",
+      "rows": 10,
+      "columns": 13,
+      "headers": [
+       "Row Type",
+       "Tax Year",
+       "Return Jurisdiction(s)",
+       "Billing Entity",
+       "Package Included",
+       "Package / Support Reference",
+       "Return Jurisdiction Detail",
+       "Taxable Sales Line Support"
+      ],
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=4"
+      }
+     },
+     {
+      "name": "US_Tax_Code_Master",
+      "rows": 9,
+      "columns": 11,
+      "headers": [
+       "Billing Entity",
+       "Fee Description",
+       "Customer Invoice Tax Code",
+       "Effective Start Date",
+       "Effective End Date",
+       "Applies To Jurisdictions",
+       "Invoice System Field",
+       "Audit Request ID"
+      ],
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=5"
+      }
+     },
+     {
+      "name": "Canada_GSTHST_Billing",
+      "rows": 9,
+      "columns": 12,
+      "headers": [
+       "Province",
+       "Fiscal Year",
+       "Billing Entity",
+       "Billing Category",
+       "Currency",
+       "Fees Billed CAD mm",
+       "Invoice Tax Code",
+       "Audit Request ID"
+      ],
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=6"
+      }
+     },
+     {
+      "name": "Canada_GSTHST_Return",
+      "rows": 7,
+      "columns": 13,
+      "headers": [
+       "Fiscal Year",
+       "Billing Entity",
+       "Return / Form",
+       "Return Line",
+       "Line Description",
+       "Currency",
+       "Reported Amount CAD mm",
+       "Reported Supplies Description"
+      ],
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=7"
+      }
+     },
+     {
+      "name": "UK_VAT_Billing",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "Billing Entity",
+       "Billing Category",
+       "Currency",
+       "Fees Billed GBP mm",
+       "VAT Code",
+       "VAT Charged GBP mm",
+       "Audit Request ID"
+      ],
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=8"
+      }
+     },
+     {
+      "name": "UK_VAT_Return",
+      "rows": 7,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "Billing Entity",
+       "VAT Return Box",
+       "Return Line Description",
+       "Currency",
+       "Reported Amount GBP mm",
+       "Workpaper Note",
+       "Audit Request ID"
+      ],
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=9"
+      }
+     },
+     {
+      "name": "GL_Return_Tie_Out",
+      "rows": 26,
+      "columns": 12,
+      "headers": [
+       "Reconciliation ID",
+       "Entity",
+       "Period",
+       "Currency",
+       "Source Schedule",
+       "Source Amount",
+       "GL / Return Amount",
+       "Variance"
+      ],
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=10"
+      }
+     },
+     {
+      "name": "Source_Data_Dictionary",
+      "rows": 46,
+      "columns": 5,
+      "headers": [
+       "Dictionary Item",
+       "Allowed Value / Definition",
+       "Applies To Sheets",
+       "Data Type",
+       "Validation / Formula"
+      ],
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 26,
+     "unsupported": 37
+    },
+    "formulas": [
+     {
+      "sheet": "Indirect_Tax_Schedule_Register",
+      "sheet_index": 2,
+      "cell": "M2",
+      "formula": "=SUM(US_BoardwalkNext_SaaS[SaaS Receipts USD mm])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=2"
+      }
+     },
+     {
+      "sheet": "Indirect_Tax_Schedule_Register",
+      "sheet_index": 2,
+      "cell": "M3",
+      "formula": "=COUNTIFS(US_Return_Package_Register[Row Type],\"Jurisdiction package\",US_Return_Package_Register[Package Included],\"Included\")",
+      "status": "unsupported",
+      "result": "table US_Return_Package_Register[Row Type]",
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=2"
+      }
+     },
+     {
+      "sheet": "Indirect_Tax_Schedule_Register",
+      "sheet_index": 2,
+      "cell": "M4",
+      "formula": "=COUNTIF(US_Tax_Code_Master[Customer Invoice Tax Code],\"SaaS-NONTAX\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=2"
+      }
+     },
+     {
+      "sheet": "Indirect_Tax_Schedule_Register",
+      "sheet_index": 2,
+      "cell": "M5",
+      "formula": "=SUM(Canada_GSTHST_Billing[Fees Billed CAD mm])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=2"
+      }
+     },
+     {
+      "sheet": "Indirect_Tax_Schedule_Register",
+      "sheet_index": 2,
+      "cell": "M6",
+      "formula": "=SUMIFS(Canada_GSTHST_Return[Reported Amount CAD mm],Canada_GSTHST_Return[Return Line],\"Line 105\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=2"
+      }
+     },
+     {
+      "sheet": "Indirect_Tax_Schedule_Register",
+      "sheet_index": 2,
+      "cell": "M7",
+      "formula": "=SUMIFS(UK_VAT_Billing[Fees Billed GBP mm],UK_VAT_Billing[Billing Category],\"Listed UK franchisee billings total\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 32366,
+       "preview": "http://localhost:8765/view/32366",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32366&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 32393,
+    "file_name": "royalty-billing-and-unit-count-reconciliation-support.xlsx",
+    "sheet_count": 16,
+    "sheets": [
+     {
+      "name": "Cover_Workbook_Control",
+      "rows": 25,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference",
+       "Source / Owner"
+      ],
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=0"
+      }
+     },
+     {
+      "name": "Workbook_Index",
+      "rows": 17,
+      "columns": 6,
+      "headers": [
+       "Sheet Name",
+       "Purpose",
+       "Primary Source",
+       "Mapped Audit Request ID(s)",
+       "Key Output",
+       "Approximate Row Count"
+      ],
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=1"
+      }
+     },
+     {
+      "name": "Audit_Request_Linkage",
+      "rows": 9,
+      "columns": 12,
+      "headers": [
+       "Audit Request ID",
+       "Upstream Schedule ID",
+       "Upstream Support Schedule Tab",
+       "Request Title",
+       "Audit Area",
+       "FY2022 FS Statement / Note Cross-Reference",
+       "Support Tab in This Workbook",
+       "Entity / Scope"
+      ],
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=2"
+      }
+     },
+     {
+      "name": "Source_Data_Register",
+      "rows": 16,
+      "columns": 13,
+      "headers": [
+       "Source Extract ID",
+       "Source-System",
+       "Entity",
+       "Extract / File Name",
+       "Population Filter",
+       "Period Start",
+       "Period End",
+       "Snapshot Date"
+      ],
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=3"
+      }
+     },
+     {
+      "name": "U.S._Royalty_Billing_Summary",
+      "rows": 21,
+      "columns": 14,
+      "headers": [
+       "Metric ID",
+       "Audit Request ID",
+       "Upstream Schedule ID",
+       "Entity",
+       "Geography",
+       "Period Label",
+       "Period Start",
+       "Period End"
+      ],
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=4"
+      }
+     },
+     {
+      "name": "Royalty_Ledger_Tie_Out",
+      "rows": 41,
+      "columns": 15,
+      "headers": [
+       "Record Level",
+       "Period Label",
+       "Period Start",
+       "Period End",
+       "Entity",
+       "Geography",
+       "Billing Source Population",
+       "Net Royalty Billings (USD thousands)"
+      ],
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=5"
+      }
+     },
+     {
+      "name": "Royalty_Revenue_Bridge",
+      "rows": 21,
+      "columns": 15,
+      "headers": [
+       "Bridge ID",
+       "Period Label",
+       "Geography",
+       "Measure",
+       "System-Wide Franchise Sales (USD thousands)",
+       "Royalty Rate",
+       "Collectible Base Factor",
+       "Calculated Royalty Amount (USD thousands)"
+      ],
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=6"
+      }
+     },
+     {
+      "name": "Management_Presentation_Metrics",
+      "rows": 13,
+      "columns": 13,
+      "headers": [
+       "Metric ID",
+       "Presentation / Effective Date",
+       "Presentation Source",
+       "Entity / Group",
+       "Geography",
+       "Period Label",
+       "Metric",
+       "Metric Value"
+      ],
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=7"
+      }
+     },
+     {
+      "name": "Same_Store_Sales_Support",
+      "rows": 25,
+      "columns": 16,
+      "headers": [
+       "SSS Metric ID",
+       "Presentation Source",
+       "Entity / Group",
+       "Geography",
+       "Period Label",
+       "Current Period Start",
+       "Current Period End",
+       "Prior Period Start"
+      ],
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=8"
+      }
+     },
+     {
+      "name": "SSS_Population_Methodology",
+      "rows": 16,
+      "columns": 7,
+      "headers": [
+       "Rule ID",
+       "Methodology Area",
+       "Criterion",
+       "Workbook Treatment",
+       "Formula / Filter (formula text)",
+       "Applies To Sheet",
+       "Source-System"
+      ],
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=9"
+      }
+     },
+     {
+      "name": "U.S._Unit_Count_Recon",
+      "rows": 25,
+      "columns": 15,
+      "headers": [
+       "Recon ID",
+       "Geography",
+       "Measurement Date",
+       "Measurement Label",
+       "Unit Count",
+       "Unit Count Display",
+       "Source-System",
+       "Source Extract ID"
+      ],
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=10"
+      }
+     },
+     {
+      "name": "Restaurant_Master_Control",
+      "rows": 33,
+      "columns": 16,
+      "headers": [
+       "Record Type",
+       "Snapshot Date",
+       "Entity",
+       "Geography",
+       "Restaurant Status",
+       "Ownership Type",
+       "Counted in Unit Count",
+       "Units"
+      ],
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 3,
+     "text": 135,
+     "unsupported": 18
+    },
+    "formulas": [
+     {
+      "sheet": "U.S._Unit_Count_Recon",
+      "sheet_index": 10,
+      "cell": "M9",
+      "formula": "=317+29+7-696-231-47",
+      "status": "ok",
+      "result": "-621",
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=10"
+      }
+     },
+     {
+      "sheet": "Restaurant_Master_Control",
+      "sheet_index": 11,
+      "cell": "L31",
+      "formula": "=317+29+7-696-231-47",
+      "status": "ok",
+      "result": "-621",
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=11"
+      }
+     },
+     {
+      "sheet": "Restaurant_Master_Control",
+      "sheet_index": 11,
+      "cell": "L32",
+      "formula": "=22511-621",
+      "status": "ok",
+      "result": "21890 (21,890)",
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=11"
+      }
+     },
+     {
+      "sheet": "Royalty_Ledger_Tie_Out",
+      "sheet_index": 5,
+      "cell": "O2",
+      "formula": "=Net Royalty Billings less General Ledger Amount",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=5"
+      }
+     },
+     {
+      "sheet": "Royalty_Ledger_Tie_Out",
+      "sheet_index": 5,
+      "cell": "O3",
+      "formula": "=SUM transaction population roll-up for month",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=5"
+      }
+     },
+     {
+      "sheet": "Royalty_Ledger_Tie_Out",
+      "sheet_index": 5,
+      "cell": "O4",
+      "formula": "=Net Royalty Billings less General Ledger Amount",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 32393,
+       "preview": "http://localhost:8765/view/32393",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32393&idx=5"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 32366,
+   "file_name": "indirect-tax-billing-and-return-support-2020-2022.xlsx",
+   "type": "xlsx",
+   "date": "2020",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.1 Financial Statements Audit and Trial Balances/indirect-tax-billing-and-return-support-2020-2022.xlsx",
+   "preview": "http://localhost:8765/view/32366"
+  },
+  {
+   "doc_id": 32393,
+   "file_name": "royalty-billing-and-unit-count-reconciliation-support.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.1 Financial Statements Audit and Trial Balances/royalty-billing-and-unit-count-reconciliation-support.xlsx",
+   "preview": "http://localhost:8765/view/32393"
+  }
+ ],
+ "search_text": "billing and restaurant-pe-buyout 3.0 Financial Reporting and Accounting/3.1 Financial Statements Audit and Trial Balances 2 documents (2 xlsx) in “3.0 Financial Reporting and Accounting/3.1 Financial Statements Audit and Trial Balances” share the phrase “billing and”. Sheets they share: Delivery_Log, Cover_Workbook_Control. 2 workbooks with 219 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example indirect-tax-billing-and-return-support-2020-2022.xlsx stands out for return, boardwalknext, technologies, franchising. cover workbook control field text value reference owner recipient document"
+}

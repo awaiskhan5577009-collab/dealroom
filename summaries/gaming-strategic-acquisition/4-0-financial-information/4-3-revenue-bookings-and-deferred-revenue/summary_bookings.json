@@ -1,0 +1,711 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/4-0-financial-information-4-3-revenue-bookings-and-deferred-revenue/bookings",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "4.0 Financial Information/4.3 Revenue Bookings and Deferred Revenue",
+ "cluster_phrase": "bookings",
+ "cluster_slug": "bookings",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Information/4.3 Revenue Bookings and Deferred Revenue” share the phrase “bookings”. They run from 2022 to 2023. Companies named in many of them: Palisade Interactive, Inc. 2 workbooks with 55 formulas (36 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-consolidated-bookings-and-distribution-partner-concen stands out for yamato, kirin, remitted, partner.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "source",
+   "workbook",
+   "note",
+   "title",
+   "consolidated",
+   "distribution",
+   "concentration"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Unit",
+    "workbooks": 2
+   },
+   {
+    "name": "Metric",
+    "workbooks": 2
+   },
+   {
+    "name": "Fiscal Year",
+    "workbooks": 2
+   },
+   {
+    "name": "Definition",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 17181,
+   "largest": 55817
+  },
+  "per_document": [
+   {
+    "doc_id": 12063,
+    "file_name": "fy2022-consolidated-bookings-and-distribution-partner-concentration-su.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "yamato",
+     "kirin",
+     "remitted",
+     "partner",
+     "million",
+     "statement",
+     "corporation",
+     "annual"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Yamato Interactive Corporation"
+     ],
+     "sheets": [
+      "Cover",
+      "Parameters",
+      "Management Statement",
+      "Executive Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 12073,
+    "file_name": "fy2023-h1-bookings-bridge-by-label-and-product-cohort.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "bridge",
+     "publishing",
+     "recognized",
+     "acct",
+     "payers",
+     "baseline",
+     "number",
+     "studios"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Vermillion Publishing LLC",
+      "Meridian Studios LLC",
+      "Confetti Mobile Ltd."
+     ],
+     "sheets": [
+      "Summary",
+      "Period Controls",
+      "FY2022 Baseline",
+      "H1 Bookings Bridge"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 55,
+  "formula_status": {
+   "computed": 13,
+   "ok": 36,
+   "unsupported": 6
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 12063,
+    "file_name": "fy2022-consolidated-bookings-and-distribution-partner-concentration-su.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source or Workbook Note"
+      ],
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=0"
+      }
+     },
+     {
+      "name": "Parameters",
+      "rows": 10,
+      "columns": 5,
+      "headers": [
+       "Parameter",
+       "Value (mixed)",
+       "Unit",
+       "Defined Name",
+       "Formula or Source Reference"
+      ],
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=1"
+      }
+     },
+     {
+      "name": "Management Statement",
+      "rows": 4,
+      "columns": 5,
+      "headers": [
+       "Statement Line",
+       "Statement Item",
+       "Statement Text",
+       "Numerical Value",
+       "Source or Reference"
+      ],
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=2"
+      }
+     },
+     {
+      "name": "Executive Summary",
+      "rows": 6,
+      "columns": 5,
+      "headers": [
+       "Summary Line Item",
+       "Amount (USD millions)",
+       "Percentage or Statement (mixed)",
+       "Display Text",
+       "Formula or Reference"
+      ],
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=3"
+      }
+     },
+     {
+      "name": "Settlement Summary",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Settlement Period",
+       "Distribution Platform",
+       "Product Scope",
+       "Gross Consumer Billings (USD millions)",
+       "Platform Fees (USD millions)",
+       "Refunds (USD millions)",
+       "Taxes Withheld (USD millions)",
+       "FY2022 Net Bookings Remitted to Palisade (USD millions)"
+      ],
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=4"
+      }
+     },
+     {
+      "name": "Monthly Detail",
+      "rows": 27,
+      "columns": 10,
+      "headers": [
+       "Fiscal Year",
+       "Month",
+       "Distribution Platform",
+       "Product Scope",
+       "Gross Consumer Billings (USD millions)",
+       "Platform Fees (USD millions)",
+       "Refunds (USD millions)",
+       "Taxes Withheld (USD millions)"
+      ],
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=5"
+      }
+     },
+     {
+      "name": "Revenue Denominator",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Fiscal Year",
+       "Revenue Line Item",
+       "Operating Label or Product Scope",
+       "Amount (USD millions)",
+       "Percentage of FY2022 Consolidated Revenue",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=6"
+      }
+     },
+     {
+      "name": "Concentration Calc",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Concentration Line Item",
+       "Distribution Platform(s)",
+       "Amount (USD millions)",
+       "Denominator (USD millions)",
+       "Percentage of FY2022 Consolidated Revenue",
+       "Display Text",
+       "Formula or Reference"
+      ],
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=7"
+      }
+     },
+     {
+      "name": "Source Map",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Workbook Line Item",
+       "Source Document",
+       "Source Tab or Section",
+       "Source Line Item",
+       "Source Effective Date",
+       "Linked Amount or Value (mixed)",
+       "Unit"
+      ],
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=8"
+      }
+     },
+     {
+      "name": "FY2022 Metrics",
+      "rows": 8,
+      "columns": 5,
+      "headers": [
+       "Metric Group",
+       "Metric",
+       "Amount or Rate (mixed)",
+       "Unit",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=9"
+      }
+     },
+     {
+      "name": "Cohort Definitions",
+      "rows": 9,
+      "columns": 4,
+      "headers": [
+       "Term",
+       "Definition",
+       "Calculation Use",
+       "Format"
+      ],
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=10"
+      }
+     },
+     {
+      "name": "Tie-Outs",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Tie-Out Item",
+       "Formula",
+       "Tie-Out Value (mixed)",
+       "Unit",
+       "Linked Sheets"
+      ],
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 13,
+     "ok": 36,
+     "unsupported": 6
+    },
+    "formulas": [
+     {
+      "sheet": "Executive Summary",
+      "sheet_index": 3,
+      "cell": "E6",
+      "formula": "='Revenue Denominator'!D7",
+      "status": "ok",
+      "result": "7500",
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=3"
+      }
+     },
+     {
+      "sheet": "Monthly Detail",
+      "sheet_index": 5,
+      "cell": "J2",
+      "formula": "=E2-F2-G2-H2",
+      "status": "ok",
+      "result": "95",
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=5"
+      }
+     },
+     {
+      "sheet": "Monthly Detail",
+      "sheet_index": 5,
+      "cell": "J3",
+      "formula": "=E3-F3-G3-H3",
+      "status": "ok",
+      "result": "90",
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=5"
+      }
+     },
+     {
+      "sheet": "Monthly Detail",
+      "sheet_index": 5,
+      "cell": "J4",
+      "formula": "=E4-F4-G4-H4",
+      "status": "ok",
+      "result": "98",
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=5"
+      }
+     },
+     {
+      "sheet": "Monthly Detail",
+      "sheet_index": 5,
+      "cell": "J5",
+      "formula": "=E5-F5-G5-H5",
+      "status": "ok",
+      "result": "102",
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=5"
+      }
+     },
+     {
+      "sheet": "Monthly Detail",
+      "sheet_index": 5,
+      "cell": "J6",
+      "formula": "=E6-F6-G6-H6",
+      "status": "ok",
+      "result": "110",
+      "link": {
+       "doc_id": 12063,
+       "preview": "http://localhost:8765/view/12063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12063&idx=5"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 12073,
+    "file_name": "fy2023-h1-bookings-bridge-by-label-and-product-cohort.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Summary",
+      "rows": 17,
+      "columns": 5,
+      "headers": [
+       "Section",
+       "Metric",
+       "Value",
+       "Source Sheet",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 12073,
+       "preview": "http://localhost:8765/view/12073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12073&idx=0"
+      }
+     },
+     {
+      "name": "Period Controls",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Period Key",
+       "Period Start",
+       "Period End",
+       "Fiscal Year",
+       "Fiscal Quarter",
+       "H1 Flag",
+       "Data Cutoff",
+       "Refresh Status"
+      ],
+      "link": {
+       "doc_id": 12073,
+       "preview": "http://localhost:8765/view/12073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12073&idx=1"
+      }
+     },
+     {
+      "name": "FY2022 Baseline",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Label",
+       "Reporting Entity",
+       "Product Cohort",
+       "Products / Titles",
+       "FY2022 Revenue USD B",
+       "Percent of Palisade FY2022 Revenue",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 12073,
+       "preview": "http://localhost:8765/view/12073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12073&idx=2"
+      }
+     },
+     {
+      "name": "H1 Bookings Bridge",
+      "rows": 31,
+      "columns": 11,
+      "headers": [
+       "Bridge Sort",
+       "Label",
+       "Reporting Entity",
+       "Product Cohort",
+       "Metric Basis",
+       "FY2022 H1 Value",
+       "FY2023 H1 Value",
+       "YoY Change"
+      ],
+      "link": {
+       "doc_id": 12073,
+       "preview": "http://localhost:8765/view/12073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12073&idx=3"
+      }
+     },
+     {
+      "name": "Label-Cohort Detail",
+      "rows": 94,
+      "columns": 12,
+      "headers": [
+       "Period",
+       "Entity",
+       "Label",
+       "Product / Franchise",
+       "Product Cohort",
+       "Revenue / Bookings Metric",
+       "Value",
+       "Unit"
+      ],
+      "link": {
+       "doc_id": 12073,
+       "preview": "http://localhost:8765/view/12073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12073&idx=4"
+      }
+     },
+     {
+      "name": "Payer Cohorts",
+      "rows": 36,
+      "columns": 12,
+      "headers": [
+       "Period",
+       "Label",
+       "Product",
+       "Cohort Segment",
+       "Accounts / Users",
+       "Payers",
+       "Conversion %",
+       "ARPU USD / Month"
+      ],
+      "link": {
+       "doc_id": 12073,
+       "preview": "http://localhost:8765/view/12073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12073&idx=5"
+      }
+     },
+     {
+      "name": "Product Metrics",
+      "rows": 21,
+      "columns": 14,
+      "headers": [
+       "Period",
+       "Label",
+       "Product",
+       "MAU M",
+       "DAU M",
+       "Peak Concurrent M",
+       "Blended ARPU USD / Month",
+       "Nova Console ARPU USD / Month"
+      ],
+      "link": {
+       "doc_id": 12073,
+       "preview": "http://localhost:8765/view/12073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12073&idx=6"
+      }
+     },
+     {
+      "name": "Deferred Revenue Roll-Forward",
+      "rows": 25,
+      "columns": 10,
+      "headers": [
+       "Period",
+       "Label",
+       "Reporting Entity",
+       "Product Cohort",
+       "Opening Deferred Revenue USD",
+       "Bookings / Billings USD",
+       "Revenue Recognized USD",
+       "Ending Deferred Revenue USD"
+      ],
+      "link": {
+       "doc_id": 12073,
+       "preview": "http://localhost:8765/view/12073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12073&idx=7"
+      }
+     },
+     {
+      "name": "Customer Concentration",
+      "rows": 53,
+      "columns": 9,
+      "headers": [
+       "Period",
+       "Rank",
+       "Customer / Account Identifier",
+       "Label Exposure",
+       "Product Cohort Exposure",
+       "Bookings USD",
+       "Percent of Period Bookings",
+       "Cumulative Percent"
+      ],
+      "link": {
+       "doc_id": 12073,
+       "preview": "http://localhost:8765/view/12073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12073&idx=8"
+      }
+     },
+     {
+      "name": "Bridge Notes",
+      "rows": 21,
+      "columns": 8,
+      "headers": [
+       "Note ID",
+       "Label",
+       "Product Cohort",
+       "Period",
+       "Bridge Driver",
+       "Amount Type",
+       "Note Text",
+       "Linked Sheet / Rows"
+      ],
+      "link": {
+       "doc_id": 12073,
+       "preview": "http://localhost:8765/view/12073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12073&idx=9"
+      }
+     },
+     {
+      "name": "Data Dictionary & Formula Map",
+      "rows": 36,
+      "columns": 5,
+      "headers": [
+       "Field / Term",
+       "Definition",
+       "Data Type",
+       "Applies To Sheets",
+       "Formula / Rule"
+      ],
+      "link": {
+       "doc_id": 12073,
+       "preview": "http://localhost:8765/view/12073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12073&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 12063,
+   "file_name": "fy2022-consolidated-bookings-and-distribution-partner-concentration-su.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.3 Revenue Bookings and Deferred Revenue/fy2022-consolidated-bookings-and-distribution-partner-concentration-su.xlsx",
+   "preview": "http://localhost:8765/view/12063"
+  },
+  {
+   "doc_id": 12073,
+   "file_name": "fy2023-h1-bookings-bridge-by-label-and-product-cohort.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.3 Revenue Bookings and Deferred Revenue/fy2023-h1-bookings-bridge-by-label-and-product-cohort.xlsx",
+   "preview": "http://localhost:8765/view/12073"
+  }
+ ],
+ "search_text": "bookings gaming-strategic-acquisition 4.0 Financial Information/4.3 Revenue Bookings and Deferred Revenue 2 documents (2 xlsx) in “4.0 Financial Information/4.3 Revenue Bookings and Deferred Revenue” share the phrase “bookings”. They run from 2022 to 2023. Companies named in many of them: Palisade Interactive, Inc. 2 workbooks with 55 formulas (36 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-consolidated-bookings-and-distribution-partner-concen stands out for yamato, kirin, remitted, partner. field text value source workbook note title consolidated distribution concentration Palisade Interactive, Inc."
+}

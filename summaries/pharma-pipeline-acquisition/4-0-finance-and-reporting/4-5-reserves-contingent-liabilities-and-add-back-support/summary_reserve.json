@@ -1,0 +1,522 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-5-reserves-contingent-liabilities-and-add-back-suppo/reserve",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.5 Reserves Contingent Liabilities and Add-Back Support",
+ "cluster_phrase": "reserve",
+ "cluster_slug": "reserve",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Finance and Reporting/4.5 Reserves Contingent Liabilities and Add-Back Support” share the phrase “reserve”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Workbook Control. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example q2-2023-gross-to-net-reserve-roll-forward-payer-and-gpo-clai stands out for oncology, carepath, claims, true.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "statement",
+   "gross",
+   "june",
+   "government",
+   "pricing"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Workbook Control",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Claim Period",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 13517,
+   "largest": 99152
+  },
+  "per_document": [
+   {
+    "doc_id": 25188,
+    "file_name": "q2-2023-gross-to-net-reserve-roll-forward-payer-and-gpo-claims.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "oncology",
+     "carepath",
+     "claims",
+     "true",
+     "compliance",
+     "northlight",
+     "meridian",
+     "roll"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Oncology Network LLC",
+      "CarePath Oncology Alliance, Inc.",
+      "Northlight Health Plan, Inc."
+     ],
+     "sheets": [
+      "Claims Summary",
+      "Reserve Roll-Forward",
+      "MFN True-Up Review",
+      "Management-Review Signoff"
+     ]
+    }
+   },
+   {
+    "doc_id": 25190,
+    "file_name": "q2-2023-medicaid-best-price-audit-reserve-schedule-ca-ny-tx.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "medicaid",
+     "matter",
+     "exposure",
+     "california",
+     "through",
+     "york",
+     "texas",
+     "allocation"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Matter Summary",
+      "Product-Matter Scope",
+      "Claim Period Detail"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 25188,
+    "file_name": "q2-2023-gross-to-net-reserve-roll-forward-payer-and-gpo-claims.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 10,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25188,
+       "preview": "http://localhost:8765/view/25188",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25188&idx=0"
+      }
+     },
+     {
+      "name": "Claims Summary",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Counterparty",
+       "Counterparty Type",
+       "Source Agreement",
+       "Product",
+       "Claim Type",
+       "Claim Period",
+       "Asserted Amount USD mm",
+       "Booked Reserve USD mm"
+      ],
+      "link": {
+       "doc_id": 25188,
+       "preview": "http://localhost:8765/view/25188",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25188&idx=1"
+      }
+     },
+     {
+      "name": "Reserve Roll-Forward",
+      "rows": 9,
+      "columns": 15,
+      "headers": [
+       "Reserve Line ID",
+       "Counterparty",
+       "Source Agreement",
+       "Product",
+       "Claim Type",
+       "Opening Booked Reserve 2023-03-31 USD mm",
+       "Q2 Additions USD mm",
+       "Q2 Releases or Payments USD mm"
+      ],
+      "link": {
+       "doc_id": 25188,
+       "preview": "http://localhost:8765/view/25188",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25188&idx=2"
+      }
+     },
+     {
+      "name": "MFN True-Up Review",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Reserve Line Item",
+       "Counterparty",
+       "Source Agreement",
+       "Product",
+       "Claim Type",
+       "MFN / Rebate Category",
+       "Asserted Amount USD mm",
+       "Booked Reserve USD mm"
+      ],
+      "link": {
+       "doc_id": 25188,
+       "preview": "http://localhost:8765/view/25188",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25188&idx=3"
+      }
+     },
+     {
+      "name": "Management-Review Signoff",
+      "rows": 8,
+      "columns": 14,
+      "headers": [
+       "Review Area",
+       "Counterparty",
+       "Product",
+       "Source Agreement",
+       "Claim Type",
+       "Asserted Amount USD mm",
+       "Booked Reserve USD mm",
+       "Reserve Owner"
+      ],
+      "link": {
+       "doc_id": 25188,
+       "preview": "http://localhost:8765/view/25188",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25188&idx=4"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25190,
+    "file_name": "q2-2023-medicaid-best-price-audit-reserve-schedule-ca-ny-tx.xlsx",
+    "sheet_count": 17,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 26,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference / Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 25190,
+       "preview": "http://localhost:8765/view/25190",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25190&idx=0"
+      }
+     },
+     {
+      "name": "Workbook Control",
+      "rows": 46,
+      "columns": 6,
+      "headers": [
+       "Control Area",
+       "Control Field",
+       "Control Value",
+       "Date Value",
+       "Numeric Value USDm",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 25190,
+       "preview": "http://localhost:8765/view/25190",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25190&idx=1"
+      }
+     },
+     {
+      "name": "Matter Summary",
+      "rows": 11,
+      "columns": 18,
+      "headers": [
+       "Matter ID",
+       "State Medicaid Matter",
+       "Medicaid Audit Authority",
+       "Matter Owner",
+       "Correspondence Date",
+       "Correspondence Type",
+       "Claim Period",
+       "Covered Products"
+      ],
+      "link": {
+       "doc_id": 25190,
+       "preview": "http://localhost:8765/view/25190",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25190&idx=2"
+      }
+     },
+     {
+      "name": "Product-Matter Scope",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Matter ID",
+       "State Medicaid Matter",
+       "Medicaid Audit Authority",
+       "Product Code",
+       "Product Name",
+       "Regulatory Approval Type",
+       "Regulatory Approval Number",
+       "Product Identifier"
+      ],
+      "link": {
+       "doc_id": 25190,
+       "preview": "http://localhost:8765/view/25190",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25190&idx=3"
+      }
+     },
+     {
+      "name": "Claim Period Detail",
+      "rows": 59,
+      "columns": 9,
+      "headers": [
+       "Matter ID",
+       "State Medicaid Matter",
+       "Product Identifier",
+       "Fiscal Year",
+       "Fiscal Quarter",
+       "Period Start",
+       "Period End",
+       "Included in Claim Period"
+      ],
+      "link": {
+       "doc_id": 25190,
+       "preview": "http://localhost:8765/view/25190",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25190&idx=4"
+      }
+     },
+     {
+      "name": "State Exposure Detail",
+      "rows": 17,
+      "columns": 12,
+      "headers": [
+       "Matter ID",
+       "State Medicaid Matter",
+       "Medicaid Audit Authority",
+       "Correspondence Date",
+       "Claim Period",
+       "Covered Products",
+       "Amount Category",
+       "Amount Description"
+      ],
+      "link": {
+       "doc_id": 25190,
+       "preview": "http://localhost:8765/view/25190",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25190&idx=5"
+      }
+     },
+     {
+      "name": "Exposure Rollup",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Rollup Row Type",
+       "Matter ID",
+       "State Medicaid Matter",
+       "Claim Period",
+       "Covered Products",
+       "Correspondence Date",
+       "Claimed Rebate Underpayment USDm",
+       "Preliminary Principal USDm"
+      ],
+      "link": {
+       "doc_id": 25190,
+       "preview": "http://localhost:8765/view/25190",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25190&idx=6"
+      }
+     },
+     {
+      "name": "Reserve Classification",
+      "rows": 21,
+      "columns": 10,
+      "headers": [
+       "Classification Row Type",
+       "Reserve Classification",
+       "Reserve Category / Line Item",
+       "Parent Reserve Category",
+       "As-of Date",
+       "Amount USDm",
+       "Matter Scope",
+       "Product Scope"
+      ],
+      "link": {
+       "doc_id": 25190,
+       "preview": "http://localhost:8765/view/25190",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25190&idx=7"
+      }
+     },
+     {
+      "name": "GTN Reserve Lines",
+      "rows": 20,
+      "columns": 14,
+      "headers": [
+       "Reserve Row Type",
+       "As-of Date",
+       "Reporting Company",
+       "Gross-to-Net Reserve Category",
+       "Parent GTN Category",
+       "Matter Scope",
+       "Product Scope",
+       "Opening Reserve USDm"
+      ],
+      "link": {
+       "doc_id": 25190,
+       "preview": "http://localhost:8765/view/25190",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25190&idx=8"
+      }
+     },
+     {
+      "name": "Government Pricing Reserve Line",
+      "rows": 20,
+      "columns": 14,
+      "headers": [
+       "Reserve Row Type",
+       "As-of Date",
+       "Reporting Company",
+       "Government-Pricing Reserve Line Item",
+       "Reserve Classification",
+       "Matter Scope",
+       "Product Scope",
+       "Opening Reserve USDm"
+      ],
+      "link": {
+       "doc_id": 25190,
+       "preview": "http://localhost:8765/view/25190",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25190&idx=9"
+      }
+     },
+     {
+      "name": "Reserve Allocation",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Matter ID",
+       "State Medicaid Matter",
+       "Preliminary Repayment and Interest Exposure USDm",
+       "Exposure Share",
+       "Gross-to-Net Reserve Allocation USDm",
+       "Government-Pricing Reserve Allocation USDm",
+       "Total Booked Reserve USDm",
+       "Allocation Basis"
+      ],
+      "link": {
+       "doc_id": 25190,
+       "preview": "http://localhost:8765/view/25190",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25190&idx=10"
+      }
+     },
+     {
+      "name": "Interest Through 2023-06-30",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Matter ID",
+       "State Medicaid Matter",
+       "Correspondence Date",
+       "Claim Period",
+       "Principal Category",
+       "Preliminary Principal USDm",
+       "Interest Through Date",
+       "Preliminary Interest USDm"
+      ],
+      "link": {
+       "doc_id": 25190,
+       "preview": "http://localhost:8765/view/25190",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25190&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25188,
+   "file_name": "q2-2023-gross-to-net-reserve-roll-forward-payer-and-gpo-claims.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.5 Reserves Contingent Liabilities and Add-Back Support/q2-2023-gross-to-net-reserve-roll-forward-payer-and-gpo-claims.xlsx",
+   "preview": "http://localhost:8765/view/25188"
+  },
+  {
+   "doc_id": 25190,
+   "file_name": "q2-2023-medicaid-best-price-audit-reserve-schedule-ca-ny-tx.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.5 Reserves Contingent Liabilities and Add-Back Support/q2-2023-medicaid-best-price-audit-reserve-schedule-ca-ny-tx.xlsx",
+   "preview": "http://localhost:8765/view/25190"
+  }
+ ],
+ "search_text": "reserve pharma-pipeline-acquisition 4.0 Finance and Reporting/4.5 Reserves Contingent Liabilities and Add-Back Support 2 documents (2 xlsx) in “4.0 Finance and Reporting/4.5 Reserves Contingent Liabilities and Add-Back Support” share the phrase “reserve”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Workbook Control. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example q2-2023-gross-to-net-reserve-roll-forward-payer-and-gpo-clai stands out for oncology, carepath, claims, true. workbook control field text value statement gross june government pricing Kestrel Biotherapeutics, Inc."
+}

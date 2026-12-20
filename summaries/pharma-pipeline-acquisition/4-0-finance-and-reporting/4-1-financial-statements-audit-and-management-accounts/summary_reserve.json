@@ -1,0 +1,707 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-1-financial-statements-audit-and-management-accounts/reserve",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts",
+ "cluster_phrase": "reserve",
+ "cluster_slug": "reserve",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “reserve”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Workbook Control. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example option-tax-classification-and-equity-plan-reserve-extract.xl stands out for option, equity, vested, merger.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "currency",
+   "source",
+   "reference"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Workbook Control",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 56861,
+   "largest": 101692
+  },
+  "per_document": [
+   {
+    "doc_id": 25025,
+    "file_name": "option-tax-classification-and-equity-plan-reserve-extract.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "option",
+     "equity",
+     "vested",
+     "merger",
+     "dated",
+     "time",
+     "export",
+     "prior"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "ISO Tax Classification Extract",
+      "Tranche First-Exercisable Extra",
+      "Closing-Year ISO Summary",
+      "Representative ISO Rows"
+     ]
+    }
+   },
+   {
+    "doc_id": 25026,
+    "file_name": "q2-2023-gross-to-net-reserve-and-claims-extract.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "medicaid",
+     "rebate",
+     "herantib",
+     "uroventix",
+     "best",
+     "carepath",
+     "support",
+     "sales"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Oncology Network LLC",
+      "CarePath Oncology Alliance, Inc.",
+      "Northlight Health Plan, Inc."
+     ],
+     "sheets": [
+      "Cover",
+      "Product Counterparty Master",
+      "Contract Rate Matrix",
+      "Gross Sales Extract"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 24539,
+    "refs": 91,
+    "link": {
+     "doc_id": 24539,
+     "preview": "http://localhost:8765/view/24539"
+    }
+   },
+   {
+    "doc_id": 24903,
+    "refs": 52,
+    "link": {
+     "doc_id": 24903,
+     "preview": "http://localhost:8765/view/24903"
+    }
+   },
+   {
+    "doc_id": 24576,
+    "refs": 50,
+    "link": {
+     "doc_id": 24576,
+     "preview": "http://localhost:8765/view/24576"
+    }
+   },
+   {
+    "doc_id": 24940,
+    "refs": 8,
+    "link": {
+     "doc_id": 24940,
+     "preview": "http://localhost:8765/view/24940"
+    }
+   },
+   {
+    "doc_id": 25671,
+    "refs": 5,
+    "link": {
+     "doc_id": 25671,
+     "preview": "http://localhost:8765/view/25671"
+    }
+   },
+   {
+    "doc_id": 25655,
+    "refs": 2,
+    "link": {
+     "doc_id": 25655,
+     "preview": "http://localhost:8765/view/25655"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 25025,
+    "file_name": "option-tax-classification-and-equity-plan-reserve-extract.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 34,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Reference",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 25025,
+       "preview": "http://localhost:8765/view/25025",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25025&idx=0"
+      }
+     },
+     {
+      "name": "ISO Tax Classification Extract",
+      "rows": 38,
+      "columns": 26,
+      "headers": [
+       "Employee ID",
+       "Grant ID",
+       "Grant Batch",
+       "Plan",
+       "Award Agreement Form",
+       "Grant Date",
+       "Grant-Date FMV",
+       "Exercise Price"
+      ],
+      "link": {
+       "doc_id": 25025,
+       "preview": "http://localhost:8765/view/25025",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25025&idx=1"
+      }
+     },
+     {
+      "name": "Tranche First-Exercisable Extra",
+      "rows": 75,
+      "columns": 21,
+      "headers": [
+       "Employee ID",
+       "Grant ID",
+       "Tranche Number",
+       "Grant Date",
+       "Grant-Date FMV",
+       "Exercise Price",
+       "ISO/NSO Tax Type",
+       "Vesting Schedule"
+      ],
+      "link": {
+       "doc_id": 25025,
+       "preview": "http://localhost:8765/view/25025",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25025&idx=2"
+      }
+     },
+     {
+      "name": "Closing-Year ISO Summary",
+      "rows": 22,
+      "columns": 8,
+      "headers": [
+       "Line Item",
+       "Population / Filter",
+       "Row Count",
+       "Shares",
+       "Amount or Limit",
+       "Formula",
+       "Source Reference",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25025,
+       "preview": "http://localhost:8765/view/25025",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25025&idx=3"
+      }
+     },
+     {
+      "name": "Representative ISO Rows",
+      "rows": 7,
+      "columns": 14,
+      "headers": [
+       "Representative Row",
+       "Employee ID",
+       "Grant ID",
+       "Grant Date",
+       "Grant-Date FMV",
+       "Exercise Price",
+       "ISO/NSO Tax Type",
+       "Shares Outstanding"
+      ],
+      "link": {
+       "doc_id": 25025,
+       "preview": "http://localhost:8765/view/25025",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25025&idx=4"
+      }
+     },
+     {
+      "name": "Retention Option Pricing",
+      "rows": 16,
+      "columns": 14,
+      "headers": [
+       "Line Item",
+       "Grant Batch Label",
+       "Plan",
+       "Award Type",
+       "Grant Date Shown",
+       "Approval / Consent Date",
+       "Options",
+       "Exercise Price"
+      ],
+      "link": {
+       "doc_id": 25025,
+       "preview": "http://localhost:8765/view/25025",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25025&idx=5"
+      }
+     },
+     {
+      "name": "March 20 Consent and Exhibit A",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Reference ID",
+       "Document / Exhibit",
+       "Approval Body",
+       "Consent Date",
+       "Effective / Grant Date",
+       "Grant Batch Label",
+       "Award Type",
+       "Total Options"
+      ],
+      "link": {
+       "doc_id": 25025,
+       "preview": "http://localhost:8765/view/25025",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25025&idx=6"
+      }
+     },
+     {
+      "name": "Equity Plan Reserve Extract",
+      "rows": 21,
+      "columns": 8,
+      "headers": [
+       "Line Item",
+       "Date",
+       "Plan / Section / Approval Reference",
+       "Share Count",
+       "Formula",
+       "Calculated Result",
+       "Source Reference",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25025,
+       "preview": "http://localhost:8765/view/25025",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25025&idx=7"
+      }
+     },
+     {
+      "name": "June 22 Annual Meeting Extract",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Line Item",
+       "Meeting Date",
+       "Meeting Document",
+       "Proposal Title / Search Term",
+       "Count / Presence",
+       "Extract Text",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 25025,
+       "preview": "http://localhost:8765/view/25025",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25025&idx=8"
+      }
+     },
+     {
+      "name": "Disclosure Schedule 4.2 Extract",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Reference",
+       "Disclosure Schedule Line",
+       "Extracted Text / Field Value",
+       "Population",
+       "Exception Field",
+       "Count / Value",
+       "Source Reference",
+       "Workbook Link"
+      ],
+      "link": {
+       "doc_id": 25025,
+       "preview": "http://localhost:8765/view/25025",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25025&idx=9"
+      }
+     },
+     {
+      "name": "Audit Workpaper Index",
+      "rows": 12,
+      "columns": 8,
+      "headers": [
+       "Workpaper Area",
+       "Source Workbook / Document",
+       "Source Sheet / Section",
+       "Key Extracted Data",
+       "Linked Sheet in This Workbook",
+       "Effective / Source Date",
+       "Prepared By",
+       "Provided To"
+      ],
+      "link": {
+       "doc_id": 25025,
+       "preview": "http://localhost:8765/view/25025",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25025&idx=10"
+      }
+     },
+     {
+      "name": "Reconciliation Checks",
+      "rows": 26,
+      "columns": 8,
+      "headers": [
+       "Reconciliation Item",
+       "Source Sheet / Reference",
+       "Source Amount / Count / Text",
+       "Workbook Sheet",
+       "Workbook Amount / Count / Text",
+       "Formula / Link",
+       "Result",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25025,
+       "preview": "http://localhost:8765/view/25025",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25025&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25026,
+    "file_name": "q2-2023-gross-to-net-reserve-and-claims-extract.xlsx",
+    "sheet_count": 15,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 26,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Linked Sheet / Reference"
+      ],
+      "link": {
+       "doc_id": 25026,
+       "preview": "http://localhost:8765/view/25026",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25026&idx=0"
+      }
+     },
+     {
+      "name": "Workbook Control",
+      "rows": 46,
+      "columns": 6,
+      "headers": [
+       "Control Area",
+       "Control Field",
+       "Control Value",
+       "Date Value",
+       "Numeric Value USDm",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 25026,
+       "preview": "http://localhost:8765/view/25026",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25026&idx=1"
+      }
+     },
+     {
+      "name": "Product Counterparty Master",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+       "Product Code",
+       "Product Name",
+       "Regulatory Identifier",
+       "Counterparty",
+       "Counterparty Type",
+       "Claim / Reserve Category",
+       "Agreement / Extract Source",
+       "Used On Sheets"
+      ],
+      "link": {
+       "doc_id": 25026,
+       "preview": "http://localhost:8765/view/25026",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25026&idx=2"
+      }
+     },
+     {
+      "name": "Contract Rate Matrix",
+      "rows": 15,
+      "columns": 9,
+      "headers": [
+       "Counterparty",
+       "Product Name",
+       "Regulatory Identifier",
+       "Rate Component",
+       "Rate Base",
+       "Rate Percentage",
+       "Effective Period",
+       "Agreement / Extract Reference"
+      ],
+      "link": {
+       "doc_id": 25026,
+       "preview": "http://localhost:8765/view/25026",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25026&idx=3"
+      }
+     },
+     {
+      "name": "Gross Sales Extract",
+      "rows": 16,
+      "columns": 15,
+      "headers": [
+       "Quarter",
+       "Period Start",
+       "Period End",
+       "Counterparty",
+       "Product Name",
+       "Regulatory Identifier",
+       "Gross Sales USDm",
+       "Rate Base"
+      ],
+      "link": {
+       "doc_id": 25026,
+       "preview": "http://localhost:8765/view/25026",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25026&idx=4"
+      }
+     },
+     {
+      "name": "Rebate Calculation Extract",
+      "rows": 25,
+      "columns": 13,
+      "headers": [
+       "Calculation Row Type",
+       "Quarter",
+       "Counterparty",
+       "Product Name",
+       "Regulatory Identifier",
+       "Calculation Component",
+       "WAC / Gross Sales Basis USDm",
+       "Rate Percentage"
+      ],
+      "link": {
+       "doc_id": 25026,
+       "preview": "http://localhost:8765/view/25026",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25026&idx=5"
+      }
+     },
+     {
+      "name": "Counterparty Accruals",
+      "rows": 10,
+      "columns": 10,
+      "headers": [
+       "As-of Date",
+       "Counterparty",
+       "Product Name",
+       "Regulatory Identifier",
+       "Accrual Description",
+       "Reserve Category",
+       "Accrual Amount USDm",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 25026,
+       "preview": "http://localhost:8765/view/25026",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25026&idx=6"
+      }
+     },
+     {
+      "name": "Reserve Line Items",
+      "rows": 8,
+      "columns": 11,
+      "headers": [
+       "Reserve Line ID",
+       "As-of Date",
+       "Reserve Line Item",
+       "Counterparty",
+       "Product Name",
+       "Regulatory Identifier",
+       "Reserve Category Code",
+       "Reserve Category"
+      ],
+      "link": {
+       "doc_id": 25026,
+       "preview": "http://localhost:8765/view/25026",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25026&idx=7"
+      }
+     },
+     {
+      "name": "Reserve Rollforward",
+      "rows": 19,
+      "columns": 14,
+      "headers": [
+       "Rollforward Row Type",
+       "Fiscal Period",
+       "Period Start",
+       "Period End",
+       "Reporting Company",
+       "Reserve Category Code",
+       "Reserve Category",
+       "Opening Reserve USDm"
+      ],
+      "link": {
+       "doc_id": 25026,
+       "preview": "http://localhost:8765/view/25026",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25026&idx=8"
+      }
+     },
+     {
+      "name": "Medicaid Audit Support",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "State Audit",
+       "Audit Period",
+       "Product Scope",
+       "Claimed Rebate Underpayment USDm",
+       "Preliminary Principal Description",
+       "Preliminary Principal USDm",
+       "Preliminary Interest Description",
+       "Preliminary Interest Through June 30 2023 USDm"
+      ],
+      "link": {
+       "doc_id": 25026,
+       "preview": "http://localhost:8765/view/25026",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25026&idx=9"
+      }
+     },
+     {
+      "name": "Medicaid Reserve Bridge",
+      "rows": 12,
+      "columns": 9,
+      "headers": [
+       "Bridge Row Type",
+       "As-of Date",
+       "Reserve / Claim Description",
+       "Amount USDm",
+       "Reserve Category",
+       "Related State Audits",
+       "Product Scope",
+       "Linked Source Sheet"
+      ],
+      "link": {
+       "doc_id": 25026,
+       "preview": "http://localhost:8765/view/25026",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25026&idx=10"
+      }
+     },
+     {
+      "name": "Journal Entry Mapping",
+      "rows": 10,
+      "columns": 12,
+      "headers": [
+       "Journal Mapping ID",
+       "As-of Date",
+       "Reporting Company",
+       "Reserve Line Item / Reserve Description",
+       "Reserve Category Code",
+       "Reserve Category",
+       "Balance Sheet Account",
+       "Income Statement / Contra-Revenue Account"
+      ],
+      "link": {
+       "doc_id": 25026,
+       "preview": "http://localhost:8765/view/25026",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25026&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25025,
+   "file_name": "option-tax-classification-and-equity-plan-reserve-extract.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/option-tax-classification-and-equity-plan-reserve-extract.xlsx",
+   "preview": "http://localhost:8765/view/25025"
+  },
+  {
+   "doc_id": 25026,
+   "file_name": "q2-2023-gross-to-net-reserve-and-claims-extract.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/q2-2023-gross-to-net-reserve-and-claims-extract.xlsx",
+   "preview": "http://localhost:8765/view/25026"
+  }
+ ],
+ "search_text": "reserve pharma-pipeline-acquisition 4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts 2 documents (2 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “reserve”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Workbook Control. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example option-tax-classification-and-equity-plan-reserve-extract.xl stands out for option, equity, vested, merger. workbook control field text value date number currency source reference Kestrel Biotherapeutics, Inc."
+}

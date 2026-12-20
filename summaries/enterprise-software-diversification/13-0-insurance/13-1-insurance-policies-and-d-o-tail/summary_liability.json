@@ -1,0 +1,724 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/13-0-insurance-13-1-insurance-policies-and-d-o-tail/liability",
+ "deal": "enterprise-software-diversification",
+ "folder": "13.0 Insurance/13.1 Insurance Policies and D&O Tail",
+ "cluster_phrase": "liability",
+ "cluster_slug": "liability",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “13.0 Insurance/13.1 Insurance Policies and D&O Tail” share the phrase “liability”. 2 workbooks with 38 formulas (30 agree with the number beside them, 0 differ). They differ in their subject matter: for example directors-and-officers-liability-insurance-renewal-and-tail- stands out for tail, current, premium, quote.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "currency",
+   "named",
+   "notes",
+   "document",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Metric",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Coverage Line",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 9499,
+   "largest": 79939
+  },
+  "per_document": [
+   {
+    "doc_id": 7518,
+    "file_name": "directors-and-officers-liability-insurance-renewal-and-tail-quote-sche.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "tail",
+     "current",
+     "premium",
+     "quote",
+     "tower",
+     "merger",
+     "excess",
+     "systems"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault Systems, Inc.",
+      "Redwood Risk Advisors LLC",
+      "Aurelion Semiconductor Holdings, Inc."
+     ],
+     "sheets": [
+      "Cover & Schedule Control",
+      "Current D&O Program",
+      "Carrier Tower - Current",
+      "Tail Quote Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 7521,
+    "file_name": "international-casualty-and-employers-liability-claims-register-emea-an.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "international",
+     "claim",
+     "services",
+     "harborline",
+     "employers",
+     "emea",
+     "casualty",
+     "closed"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault International Holdings B.V.",
+      "Novavault Ireland Ltd.",
+      "Novavault India Technology Pvt. Ltd."
+     ],
+     "sheets": [
+      "Cover_Summary",
+      "Parties_and_Policies",
+      "Aggregate_Summary",
+      "Claims_Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 38,
+  "formula_status": {
+   "unsupported": 4,
+   "computed": 4,
+   "ok": 30
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 6607,
+    "refs": 8,
+    "link": {
+     "doc_id": 6607,
+     "preview": "http://localhost:8765/view/6607"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 7518,
+    "file_name": "directors-and-officers-liability-insurance-renewal-and-tail-quote-sche.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover & Schedule Control",
+      "rows": 12,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Cell / Named Range",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7518,
+       "preview": "http://localhost:8765/view/7518",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7518&idx=0"
+      }
+     },
+     {
+      "name": "Current D&O Program",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Coverage Line",
+       "Named Insured",
+       "Policy Period Start",
+       "Policy Period End",
+       "Policy Period Display",
+       "Coverage Tower Limit",
+       "Current Annual Premium",
+       "Lead D&O Insurer"
+      ],
+      "link": {
+       "doc_id": 7518,
+       "preview": "http://localhost:8765/view/7518",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7518&idx=1"
+      }
+     },
+     {
+      "name": "Carrier Tower - Current",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Program Year",
+       "Coverage Line",
+       "Carrier",
+       "Carrier Role",
+       "Named Insured",
+       "Policy Period Start",
+       "Policy Period End",
+       "Tower Limit Reference"
+      ],
+      "link": {
+       "doc_id": 7518,
+       "preview": "http://localhost:8765/view/7518",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7518&idx=2"
+      }
+     },
+     {
+      "name": "Tail Quote Summary",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Quote Date",
+       "Quote Type",
+       "Named Insured",
+       "Quoted Tail Period Years",
+       "Tail Period Display",
+       "Quoted Tail Coverage Tower",
+       "Quoted Six-Year Tail Premium",
+       "Lead Insurer / Carrier Tower"
+      ],
+      "link": {
+       "doc_id": 7518,
+       "preview": "http://localhost:8765/view/7518",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7518&idx=3"
+      }
+     },
+     {
+      "name": "Merger Agreement Section 6.8 Ta",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Agreement Section",
+       "Provision Topic",
+       "Party / Subject",
+       "Requirement Text",
+       "Period / Percentage",
+       "Source / Cross-Reference",
+       "Amount Reference"
+      ],
+      "link": {
+       "doc_id": 7518,
+       "preview": "http://localhost:8765/view/7518",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7518&idx=4"
+      }
+     },
+     {
+      "name": "Premium Cap Calculation",
+      "rows": 8,
+      "columns": 5,
+      "headers": [
+       "Calculation Line",
+       "Input / Formula",
+       "Value",
+       "Source Sheet / Cell",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7518,
+       "preview": "http://localhost:8765/view/7518",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7518&idx=5"
+      }
+     },
+     {
+      "name": "Renewal and Tail Comparison",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Current D&O Program",
+       "Six-Year Tail Quote",
+       "Formula / Link",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7518,
+       "preview": "http://localhost:8765/view/7518",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7518&idx=6"
+      }
+     },
+     {
+      "name": "Source & Link Map",
+      "rows": 4,
+      "columns": 5,
+      "headers": [
+       "Source / Reference",
+       "Effective / Quote Date",
+       "Parties / Related Names",
+       "Data Fields Used",
+       "Destination Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 7518,
+       "preview": "http://localhost:8765/view/7518",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7518&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 4
+    },
+    "formulas": [
+     {
+      "sheet": "Premium Cap Calculation",
+      "sheet_index": 5,
+      "cell": "B4",
+      "formula": "=CurrentAnnualDOPremium*300%",
+      "status": "unsupported",
+      "result": "name CurrentAnnualDOPremium",
+      "link": {
+       "doc_id": 7518,
+       "preview": "http://localhost:8765/view/7518",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7518&idx=5"
+      }
+     },
+     {
+      "sheet": "Premium Cap Calculation",
+      "sheet_index": 5,
+      "cell": "B6",
+      "formula": "=QuotedTailPremium-TailPremiumCap",
+      "status": "unsupported",
+      "result": "name QuotedTailPremium",
+      "link": {
+       "doc_id": 7518,
+       "preview": "http://localhost:8765/view/7518",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7518&idx=5"
+      }
+     },
+     {
+      "sheet": "Premium Cap Calculation",
+      "sheet_index": 5,
+      "cell": "B7",
+      "formula": "=MIN(QuotedTailPremium,TailPremiumCap)",
+      "status": "unsupported",
+      "result": "name QuotedTailPremium",
+      "link": {
+       "doc_id": 7518,
+       "preview": "http://localhost:8765/view/7518",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7518&idx=5"
+      }
+     },
+     {
+      "sheet": "Premium Cap Calculation",
+      "sheet_index": 5,
+      "cell": "B8",
+      "formula": "=QuotedTailPremium/CurrentAnnualDOPremium",
+      "status": "unsupported",
+      "result": "name QuotedTailPremium",
+      "link": {
+       "doc_id": 7518,
+       "preview": "http://localhost:8765/view/7518",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7518&idx=5"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 7521,
+    "file_name": "international-casualty-and-employers-liability-claims-register-emea-an.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover_Summary",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=0"
+      }
+     },
+     {
+      "name": "Parties_and_Policies",
+      "rows": 17,
+      "columns": 8,
+      "headers": [
+       "Record Type",
+       "Name",
+       "Role",
+       "Jurisdiction/Country",
+       "Coverage Program",
+       "Policy Number",
+       "Coverage Line",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=1"
+      }
+     },
+     {
+      "name": "Aggregate_Summary",
+      "rows": 35,
+      "columns": 8,
+      "headers": [
+       "Metric",
+       "Scope",
+       "Country/Region",
+       "Currency",
+       "Value",
+       "As Of Date",
+       "Source",
+       "Formula / Reference (formula/text)"
+      ],
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=2"
+      }
+     },
+     {
+      "name": "Claims_Register",
+      "rows": 94,
+      "columns": 18,
+      "headers": [
+       "Claim Number",
+       "Country",
+       "Region",
+       "Local Insured Entity",
+       "Policy Number",
+       "Coverage Line",
+       "Coverage Basis",
+       "Loss Location"
+      ],
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=3"
+      }
+     },
+     {
+      "name": "India",
+      "rows": 25,
+      "columns": 18,
+      "headers": [
+       "Claim Number",
+       "Country",
+       "Region",
+       "Local Insured Entity",
+       "Policy Number",
+       "Coverage Line",
+       "Coverage Basis",
+       "Loss Location"
+      ],
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=4"
+      }
+     },
+     {
+      "name": "Bulgaria",
+      "rows": 14,
+      "columns": 18,
+      "headers": [
+       "Claim Number",
+       "Country",
+       "Region",
+       "Local Insured Entity",
+       "Policy Number",
+       "Coverage Line",
+       "Coverage Basis",
+       "Loss Location"
+      ],
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=5"
+      }
+     },
+     {
+      "name": "Ireland",
+      "rows": 13,
+      "columns": 18,
+      "headers": [
+       "Claim Number",
+       "Country",
+       "Region",
+       "Local Insured Entity",
+       "Policy Number",
+       "Coverage Line",
+       "Coverage Basis",
+       "Loss Location"
+      ],
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=6"
+      }
+     },
+     {
+      "name": "United Kingdom",
+      "rows": 18,
+      "columns": 18,
+      "headers": [
+       "Claim Number",
+       "Country",
+       "Region",
+       "Local Insured Entity",
+       "Policy Number",
+       "Coverage Line",
+       "Coverage Basis",
+       "Loss Location"
+      ],
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=7"
+      }
+     },
+     {
+      "name": "Germany",
+      "rows": 11,
+      "columns": 18,
+      "headers": [
+       "Claim Number",
+       "Country",
+       "Region",
+       "Local Insured Entity",
+       "Policy Number",
+       "Coverage Line",
+       "Coverage Basis",
+       "Loss Location"
+      ],
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=8"
+      }
+     },
+     {
+      "name": "Japan",
+      "rows": 10,
+      "columns": 18,
+      "headers": [
+       "Claim Number",
+       "Country",
+       "Region",
+       "Local Insured Entity",
+       "Policy Number",
+       "Coverage Line",
+       "Coverage Basis",
+       "Loss Location"
+      ],
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=9"
+      }
+     },
+     {
+      "name": "Australia",
+      "rows": 9,
+      "columns": 18,
+      "headers": [
+       "Claim Number",
+       "Country",
+       "Region",
+       "Local Insured Entity",
+       "Policy Number",
+       "Coverage Line",
+       "Coverage Basis",
+       "Loss Location"
+      ],
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=10"
+      }
+     },
+     {
+      "name": "Singapore",
+      "rows": 11,
+      "columns": 18,
+      "headers": [
+       "Claim Number",
+       "Country",
+       "Region",
+       "Local Insured Entity",
+       "Policy Number",
+       "Coverage Line",
+       "Coverage Basis",
+       "Loss Location"
+      ],
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 4,
+     "ok": 30
+    },
+    "formulas": [
+     {
+      "sheet": "Aggregate_Summary",
+      "sheet_index": 2,
+      "cell": "H3",
+      "formula": "=COUNTIF(Claims_Register!K2:K95,\"Open\")",
+      "status": "ok",
+      "result": "19",
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=2"
+      }
+     },
+     {
+      "sheet": "Aggregate_Summary",
+      "sheet_index": 2,
+      "cell": "H6",
+      "formula": "=COUNTIF(Claims_Register!B2:B95,\"Bulgaria\")",
+      "status": "ok",
+      "result": "12",
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=2"
+      }
+     },
+     {
+      "sheet": "Aggregate_Summary",
+      "sheet_index": 2,
+      "cell": "H7",
+      "formula": "=COUNTIF(Claims_Register!B2:B95,\"Ireland\")",
+      "status": "ok",
+      "result": "11",
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=2"
+      }
+     },
+     {
+      "sheet": "Aggregate_Summary",
+      "sheet_index": 2,
+      "cell": "H8",
+      "formula": "=COUNTIF(Claims_Register!B2:B95,\"United Kingdom\")",
+      "status": "ok",
+      "result": "14",
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=2"
+      }
+     },
+     {
+      "sheet": "Aggregate_Summary",
+      "sheet_index": 2,
+      "cell": "H9",
+      "formula": "=COUNTIF(Claims_Register!B2:B95,\"Germany\")",
+      "status": "ok",
+      "result": "9",
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=2"
+      }
+     },
+     {
+      "sheet": "Aggregate_Summary",
+      "sheet_index": 2,
+      "cell": "H10",
+      "formula": "=COUNTIF(Claims_Register!B2:B95,\"Japan\")",
+      "status": "ok",
+      "result": "8",
+      "link": {
+       "doc_id": 7521,
+       "preview": "http://localhost:8765/view/7521",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7521&idx=2"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7518,
+   "file_name": "directors-and-officers-liability-insurance-renewal-and-tail-quote-sche.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/13.0 Insurance/13.1 Insurance Policies and D&O Tail/directors-and-officers-liability-insurance-renewal-and-tail-quote-sche.xlsx",
+   "preview": "http://localhost:8765/view/7518"
+  },
+  {
+   "doc_id": 7521,
+   "file_name": "international-casualty-and-employers-liability-claims-register-emea-an.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/13.0 Insurance/13.1 Insurance Policies and D&O Tail/international-casualty-and-employers-liability-claims-register-emea-an.xlsx",
+   "preview": "http://localhost:8765/view/7521"
+  }
+ ],
+ "search_text": "liability enterprise-software-diversification 13.0 Insurance/13.1 Insurance Policies and D&O Tail 2 documents (2 xlsx) in “13.0 Insurance/13.1 Insurance Policies and D&O Tail” share the phrase “liability”. 2 workbooks with 38 formulas (30 agree with the number beside them, 0 differ). They differ in their subject matter: for example directors-and-officers-liability-insurance-renewal-and-tail- stands out for tail, current, premium, quote. cover field text value date currency named notes document title"
+}

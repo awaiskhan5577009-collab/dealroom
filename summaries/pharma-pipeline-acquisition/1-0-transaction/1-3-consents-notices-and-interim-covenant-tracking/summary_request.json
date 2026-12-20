@@ -1,0 +1,215 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/1-0-transaction-1-3-consents-notices-and-interim-covenant-tracking/request",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking",
+ "cluster_phrase": "request",
+ "cluster_slug": "request",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "eml": 3
+ },
+ "summary": {
+  "text": "3 documents (3 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “request”. They run from 2023-06-13 to 2023-08-03. Companies named in many of them: Kestrel Biotherapeutics, Inc., Kestrel Biotherapeutics International GmbH, Corvantis Ridgeline Sub Inc. Wording they share: “Kestrel Biotherapeutics International GmbH” They contain 1 dollar amounts, from $228 to $228, and 0 percentages. They differ in their subject matter: for example 2023-06-13-verdana-diagnostics-cerviax-territory-support-req stands out for verdana, cerviax, territory, clinical.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "support",
+   "message",
+   "kestrel",
+   "biotherapeutics",
+   "commercial",
+   "relates",
+   "framework",
+   "proposed",
+   "written"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Kestrel Biotherapeutics International GmbH",
+    "documents": 2,
+    "link": {
+     "doc_id": 23061,
+     "preview": "http://localhost:8765/view/23061?q=%22Kestrel+Biotherapeutics+International+GmbH%22",
+     "line": 28
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 3
+   },
+   {
+    "name": "Kestrel Biotherapeutics International GmbH",
+    "documents": 2
+   },
+   {
+    "name": "Corvantis Ridgeline Sub Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2023-06-13",
+   "2023-08-03"
+  ],
+  "size_chars": {
+   "smallest": 5295,
+   "largest": 11881
+  },
+  "per_document": [
+   {
+    "doc_id": 23061,
+    "file_name": "2023-06-13-verdana-diagnostics-cerviax-territory-support-request.eml",
+    "date": "2023-06-13",
+    "distinct_terms": [
+     "verdana",
+     "cerviax",
+     "territory",
+     "clinical",
+     "planning",
+     "assay",
+     "tissue",
+     "factor"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Verdana Diagnostics GmbH"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23062,
+    "file_name": "2023-06-14-lyric-biosciences-her2-ihc-access-protocol-request.eml",
+    "date": "2023-06-14",
+    "distinct_terms": [
+     "lyric",
+     "software",
+     "access",
+     "closing",
+     "herantib",
+     "protocol",
+     "continuity",
+     "assay"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$228.00"
+     ],
+     "companies": [
+      "Lyric Biosciences, Inc.",
+      "Corvantis Pharmaceuticals, Inc.",
+      "Cascadia Oncology Corp."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23076,
+    "file_name": "2023-08-03-alpvista-immobilien-zug-pilot-lab-approval-request.eml",
+    "date": "2023-08-03",
+    "distinct_terms": [
+     "pilot",
+     "lease",
+     "alpvista",
+     "immobilien",
+     "switzerland",
+     "room",
+     "premises",
+     "site"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "2. Kestrel Switzerland - Schedule 5 Laboratory-Use Summary - Room ZG-5.14.pdf",
+      "3. Alpvista Immobilien AG - Schedule 5 Pilot Laboratory Use Approval Acknowledgment.pdf",
+      "August 3, 2023",
+      "Framework: Zug lease Schedule 5 laboratory-use framework"
+     ],
+     "numbers": [],
+     "companies": [
+      "Alpvista Immobilien AG",
+      "If Alpvista Immobilien AG"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "As background, Kestrel entered into the Agreement and Plan of Merger, dated March 12, 2023, by and among Corvantis Pharmaceuticals, Inc., Corvantis Ridgeline Sub Inc., and Kestrel Biotherapeutics, Inc. The transaction is",
+    "link": {
+     "doc_id": 23062,
+     "preview": "http://localhost:8765/view/23062?q=%22228.00%22",
+     "line": 6
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$228",
+   "$228"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 23061,
+   "file_name": "2023-06-13-verdana-diagnostics-cerviax-territory-support-request.eml",
+   "type": "eml",
+   "date": "2023-06-13",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-06-13-verdana-diagnostics-cerviax-territory-support-request.eml",
+   "preview": "http://localhost:8765/view/23061"
+  },
+  {
+   "doc_id": 23062,
+   "file_name": "2023-06-14-lyric-biosciences-her2-ihc-access-protocol-request.eml",
+   "type": "eml",
+   "date": "2023-06-14",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-06-14-lyric-biosciences-her2-ihc-access-protocol-request.eml",
+   "preview": "http://localhost:8765/view/23062"
+  },
+  {
+   "doc_id": 23076,
+   "file_name": "2023-08-03-alpvista-immobilien-zug-pilot-lab-approval-request.eml",
+   "type": "eml",
+   "date": "2023-08-03",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-08-03-alpvista-immobilien-zug-pilot-lab-approval-request.eml",
+   "preview": "http://localhost:8765/view/23076"
+  }
+ ],
+ "search_text": "request pharma-pipeline-acquisition 1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking 3 documents (3 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “request”. They run from 2023-06-13 to 2023-08-03. Companies named in many of them: Kestrel Biotherapeutics, Inc., Kestrel Biotherapeutics International GmbH, Corvantis Ridgeline Sub Inc. Wording they share: “Kestrel Biotherapeutics International GmbH” They contain 1 dollar amounts, from $228 to $228, and 0 percentages. They differ in their subject matter: for example 2023-06-13-verdana-diagnostics-cerviax-territory-support-req stands out for verdana, cerviax, territory, clinical. subject support message kestrel biotherapeutics commercial relates framework proposed written Kestrel Biotherapeutics, Inc. Kestrel Biotherapeutics International GmbH Corvantis Ridgeline Sub Inc."
+}

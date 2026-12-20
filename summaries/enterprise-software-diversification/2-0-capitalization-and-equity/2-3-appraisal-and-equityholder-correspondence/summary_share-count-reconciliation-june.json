@@ -1,0 +1,424 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/2-0-capitalization-and-equity-2-3-appraisal-and-equityholder-correspondence/share-count-reconciliation-june",
+ "deal": "enterprise-software-diversification",
+ "folder": "2.0 Capitalization and Equity/2.3 Appraisal and Equityholder Correspondence",
+ "cluster_phrase": "share count reconciliation june",
+ "cluster_slug": "share-count-reconciliation-june",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 xlsx) in “2.0 Capitalization and Equity/2.3 Appraisal and Equityholder Correspondence” share the phrase “share count reconciliation june”. Companies named in many of them: Novavault Systems, Inc. 1 workbooks with 39 formulas (14 agree with the number beside them, 1 differ). They differ in their subject matter: for example dgcl-262-appraisal-demand-register-and-share-count-reconcili stands out for register, receipt, cash, text.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "novavault",
+   "dgcl",
+   "appraisal",
+   "demand",
+   "harbor",
+   "trust",
+   "transfer",
+   "agent",
+   "correspondence"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-06-15",
+   "2023-06-15"
+  ],
+  "size_chars": {
+   "smallest": 2779,
+   "largest": 23785
+  },
+  "per_document": [
+   {
+    "doc_id": 7696,
+    "file_name": "appraisal-demand-share-count-reconciliation-june-15-2023.eml",
+    "date": "2023-06-15",
+    "distinct_terms": [
+     "registry",
+     "retained",
+     "counts"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Camden Event Driven Fund LP",
+      "Northmoor Master Fund Ltd.",
+      "Gallatin Opportunities Fund LP"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 7700,
+    "file_name": "dgcl-262-appraisal-demand-register-and-share-count-reconciliation-june.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "register",
+     "receipt",
+     "cash",
+     "text",
+     "active",
+     "consideration",
+     "proration",
+     "recorded"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Aurelion Semiconductor Holdings, Inc.",
+      "Vault Merger Sub, Inc.",
+      "Asphodel Capital Master Fund Ltd."
+     ],
+     "sheets": [
+      "Cover",
+      "Demand Register",
+      "Receipt and Status Controls",
+      "Consideration Inputs"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 1
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 39,
+  "formula_status": {
+   "computed": 9,
+   "differs": 1,
+   "ok": 14,
+   "unsupported": 15
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 6607,
+    "refs": 2,
+    "link": {
+     "doc_id": 6607,
+     "preview": "http://localhost:8765/view/6607"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 7700,
+    "file_name": "dgcl-262-appraisal-demand-register-and-share-count-reconciliation-june.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=0"
+      }
+     },
+     {
+      "name": "Demand Register",
+      "rows": 20,
+      "columns": 9,
+      "headers": [
+       "Demand ID",
+       "Holder Name",
+       "Record or Beneficial Holder Status",
+       "Demand-Letter Date",
+       "Shares Demanded",
+       "Counsel or Delivery Source if Available",
+       "Receipt Verification",
+       "Appraisal Status"
+      ],
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=1"
+      }
+     },
+     {
+      "name": "Receipt and Status Controls",
+      "rows": 20,
+      "columns": 9,
+      "headers": [
+       "Demand ID",
+       "Holder Name",
+       "Demand-Letter Date",
+       "Shares Demanded",
+       "Legal Receipt Logged",
+       "Transfer Agent Receipt Logged",
+       "Appraisal Status",
+       "Register As-of Date"
+      ],
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=2"
+      }
+     },
+     {
+      "name": "Consideration Inputs",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Input ID",
+       "Consideration Field",
+       "Value",
+       "Unit",
+       "Agreement Reference",
+       "Administration Use"
+      ],
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=3"
+      }
+     },
+     {
+      "name": "Appraisal Admin Notes",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Note ID",
+       "Topic",
+       "Administration Note",
+       "Applies To",
+       "Source / Reference",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=4"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Reconciliation Line Item",
+       "Shares",
+       "Source Sheet / Document",
+       "Formula / Derivation",
+       "Display",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=5"
+      }
+     },
+     {
+      "name": "Exposure Calculation",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Exposure Line Item",
+       "Shares",
+       "Per-Share Cash Reference",
+       "Calculated Cash Amount",
+       "Displayed Amount",
+       "Formula / Derivation",
+       "Scope Notes"
+      ],
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=6"
+      }
+     },
+     {
+      "name": "Date Range and Roll-Up",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Roll-Up Metric",
+       "Value",
+       "Unit",
+       "Formula / Source",
+       "Display"
+      ],
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=7"
+      }
+     },
+     {
+      "name": "Named Ranges and Checks",
+      "rows": 22,
+      "columns": 5,
+      "headers": [
+       "Named Range / Check",
+       "Value",
+       "Formula (formula/text)",
+       "Source Sheet",
+       "Output Display"
+      ],
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 9,
+     "differs": 1,
+     "ok": 14,
+     "unsupported": 15
+    },
+    "formulas": [
+     {
+      "sheet": "Named Ranges and Checks",
+      "sheet_index": 8,
+      "cell": "C5",
+      "formula": "=COUNT('Demand Register'!A2:A19)",
+      "status": "differs",
+      "result": "0",
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=8"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 5,
+      "cell": "D2",
+      "formula": "=SUM('Demand Register'!E2:E19)",
+      "status": "ok",
+      "result": "9074606 (9,074,606)",
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=5"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 5,
+      "cell": "D6",
+      "formula": "=SUM('Receipt and Status Controls'!D2:D19)",
+      "status": "ok",
+      "result": "9074606 (9,074,606)",
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=5"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 5,
+      "cell": "D8",
+      "formula": "=COUNTIF('Receipt and Status Controls'!E2:E19,TRUE)",
+      "status": "ok",
+      "result": "18",
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=5"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 5,
+      "cell": "D9",
+      "formula": "=COUNTIF('Receipt and Status Controls'!F2:F19,TRUE)",
+      "status": "ok",
+      "result": "18",
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=5"
+      }
+     },
+     {
+      "sheet": "Date Range and Roll-Up",
+      "sheet_index": 7,
+      "cell": "D5",
+      "formula": "=SUM('Demand Register'!E2:E19)",
+      "status": "ok",
+      "result": "9074606 (9,074,606)",
+      "link": {
+       "doc_id": 7700,
+       "preview": "http://localhost:8765/view/7700",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7700&idx=7"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7696,
+   "file_name": "appraisal-demand-share-count-reconciliation-june-15-2023.eml",
+   "type": "eml",
+   "date": "2023-06-15",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/2.0 Capitalization and Equity/2.3 Appraisal and Equityholder Correspondence/appraisal-demand-share-count-reconciliation-june-15-2023.eml",
+   "preview": "http://localhost:8765/view/7696"
+  },
+  {
+   "doc_id": 7700,
+   "file_name": "dgcl-262-appraisal-demand-register-and-share-count-reconciliation-june.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/2.0 Capitalization and Equity/2.3 Appraisal and Equityholder Correspondence/dgcl-262-appraisal-demand-register-and-share-count-reconciliation-june.xlsx",
+   "preview": "http://localhost:8765/view/7700"
+  }
+ ],
+ "search_text": "share count reconciliation june enterprise-software-diversification 2.0 Capitalization and Equity/2.3 Appraisal and Equityholder Correspondence 2 documents (1 eml, 1 xlsx) in “2.0 Capitalization and Equity/2.3 Appraisal and Equityholder Correspondence” share the phrase “share count reconciliation june”. Companies named in many of them: Novavault Systems, Inc. 1 workbooks with 39 formulas (14 agree with the number beside them, 1 differ). They differ in their subject matter: for example dgcl-262-appraisal-demand-register-and-share-count-reconcili stands out for register, receipt, cash, text. subject novavault dgcl appraisal demand harbor trust transfer agent correspondence Novavault Systems, Inc."
+}

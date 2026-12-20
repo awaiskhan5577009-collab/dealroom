@@ -1,0 +1,289 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/1-0-corporate-and-transaction-1-2-board-special-committee-and-advisor-process/board-appendix",
+ "deal": "enterprise-software-diversification",
+ "folder": "1.0 Corporate and Transaction/1.2 Board Special Committee and Advisor Process",
+ "cluster_phrase": "board appendix",
+ "cluster_slug": "board-appendix",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "pptx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 pptx) in “1.0 Corporate and Transaction/1.2 Board Special Committee and Advisor Process” share the phrase “board appendix”. Companies named in many of them: Novavault Systems, Inc., Aurelion Semiconductor Holdings, Inc. They contain 36 dollar amounts, from $142 to $69.0B, and 2 percentages. They differ in their subject matter: for example executive-and-gtm-retention-award-terms-board-appendix.pptx stands out for retention, parent, vesting, repayment.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "materials",
+   "context",
+   "executive",
+   "effective",
+   "date",
+   "prepared",
+   "transaction",
+   "aurelion",
+   "novavault",
+   "cash"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Aurelion Semiconductor Holdings, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 5238,
+   "largest": 7081
+  },
+  "per_document": [
+   {
+    "doc_id": 6445,
+    "file_name": "executive-and-gtm-retention-award-terms-board-appendix.pptx",
+    "date": null,
+    "distinct_terms": [
+     "retention",
+     "parent",
+     "vesting",
+     "repayment",
+     "deferred",
+     "rsus",
+     "restrictive",
+     "vollmer"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Appendix Identification and Board-Materials Context",
+      "Section 4 — Closing Cash Retention Amount",
+      "Section 5 — Compliance Condition for Payment and Vesting",
+      "Section 7 — Forfeiture and Repayment"
+     ],
+     "numbers": [
+      "$61.0B",
+      "$69.0B",
+      "$8.0B",
+      "$725M"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 6554,
+    "file_name": "tax-attributes-and-cash-tax-forecast-board-appendix.pptx",
+    "date": null,
+    "distinct_terms": [
+     "federal",
+     "utilization",
+     "forecast",
+     "million",
+     "credit",
+     "attribute",
+     "standalone",
+     "projected"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Source Materials and Alignment",
+      "Tax Attribute Appendix Page"
+     ],
+     "numbers": [
+      "$2.900 billion",
+      "$2.950 billion",
+      "$280 million",
+      "$240 million"
+     ],
+     "companies": [
+      "Vault Merger Sub, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 36,
+   "percent": 2
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$69.0B",
+    "context": "Headline value: $61.0B equity value and $69.0B enterprise value.",
+    "link": {
+     "doc_id": 6445,
+     "preview": "http://localhost:8765/view/6445?q=%2269.0B%22",
+     "line": 9
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$61.0B",
+    "context": "Headline value: $61.0B equity value and $69.0B enterprise value.",
+    "link": {
+     "doc_id": 6445,
+     "preview": "http://localhost:8765/view/6445?q=%2261.0B%22",
+     "line": 9
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$8.0B",
+    "context": "Enterprise value assumes approximately $8.0B of net debt.",
+    "link": {
+     "doc_id": 6445,
+     "preview": "http://localhost:8765/view/6445?q=%228.0B%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5.850 billion",
+    "context": "FY2024–FY2025 projected federal NOL utilization: $5.850 billion.",
+    "link": {
+     "doc_id": 6554,
+     "preview": "http://localhost:8765/view/6554?q=%225.850+billion%22",
+     "line": 13
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5.850 billion",
+    "context": "Total federal NOL utilization: $5.850 billion.",
+    "link": {
+     "doc_id": 6554,
+     "preview": "http://localhost:8765/view/6554?q=%225.850+billion%22",
+     "line": 51
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.950 billion",
+    "context": "FY2025 projected federal NOL utilization: $2.950 billion.",
+    "link": {
+     "doc_id": 6554,
+     "preview": "http://localhost:8765/view/6554?q=%222.950+billion%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.950 billion",
+    "context": "FY2025: $2.950 billion federal NOL utilization; $240 million federal credit utilization.",
+    "link": {
+     "doc_id": 6554,
+     "preview": "http://localhost:8765/view/6554?q=%222.950+billion%22",
+     "line": 50
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.950 billion",
+    "context": "FY2025 utilization: $2.950 billion NOLs; $240 million credits.",
+    "link": {
+     "doc_id": 6554,
+     "preview": "http://localhost:8765/view/6554?q=%222.950+billion%22",
+     "line": 69
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.900 billion",
+    "context": "FY2024 projected federal NOL utilization: $2.900 billion.",
+    "link": {
+     "doc_id": 6554,
+     "preview": "http://localhost:8765/view/6554?q=%222.900+billion%22",
+     "line": 9
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.900 billion",
+    "context": "FY2024: $2.900 billion federal NOL utilization; $280 million federal credit utilization.",
+    "link": {
+     "doc_id": 6554,
+     "preview": "http://localhost:8765/view/6554?q=%222.900+billion%22",
+     "line": 49
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.900 billion",
+    "context": "FY2024 utilization: $2.900 billion NOLs; $280 million credits.",
+    "link": {
+     "doc_id": 6554,
+     "preview": "http://localhost:8765/view/6554?q=%222.900+billion%22",
+     "line": 68
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$725M",
+    "context": "Approved signing retention pool: $725M in cash and equity.",
+    "link": {
+     "doc_id": 6445,
+     "preview": "http://localhost:8765/view/6445?q=%22725M%22",
+     "line": 11
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "50%",
+    "occurrences": 2
+   }
+  ],
+  "dollar_range": [
+   "$142",
+   "$69.0B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 6445,
+   "file_name": "executive-and-gtm-retention-award-terms-board-appendix.pptx",
+   "type": "pptx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/1.0 Corporate and Transaction/1.2 Board Special Committee and Advisor Process/executive-and-gtm-retention-award-terms-board-appendix.pptx",
+   "preview": "http://localhost:8765/view/6445"
+  },
+  {
+   "doc_id": 6554,
+   "file_name": "tax-attributes-and-cash-tax-forecast-board-appendix.pptx",
+   "type": "pptx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/1.0 Corporate and Transaction/1.2 Board Special Committee and Advisor Process/tax-attributes-and-cash-tax-forecast-board-appendix.pptx",
+   "preview": "http://localhost:8765/view/6554"
+  }
+ ],
+ "search_text": "board appendix enterprise-software-diversification 1.0 Corporate and Transaction/1.2 Board Special Committee and Advisor Process 2 documents (2 pptx) in “1.0 Corporate and Transaction/1.2 Board Special Committee and Advisor Process” share the phrase “board appendix”. Companies named in many of them: Novavault Systems, Inc., Aurelion Semiconductor Holdings, Inc. They contain 36 dollar amounts, from $142 to $69.0B, and 2 percentages. They differ in their subject matter: for example executive-and-gtm-retention-award-terms-board-appendix.pptx stands out for retention, parent, vesting, repayment. materials context executive effective date prepared transaction aurelion novavault cash Novavault Systems, Inc. Aurelion Semiconductor Holdings, Inc."
+}

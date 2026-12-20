@@ -1,0 +1,657 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/6-0-commercial-contracts-supply-chain-and-retail-operations-6-2-private-label-re/western-dairy-supplier",
+ "deal": "grocery-horizontal-merger",
+ "folder": "6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data",
+ "cluster_phrase": "western dairy supplier",
+ "cluster_slug": "western-dairy-supplier",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data” share the phrase “western dairy supplier”. They run from 2023 to 2024. Companies named in many of them: Sierra Vista Creamery, Inc., Rocky Mountain Cultured Products LLC, Cottonwood Retail Operations, LLC, Columbia Basin Dairies LLC. 2 workbooks with 11 formulas (2 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-western-dairy-supplier-volume-and-share-report.xlsx stands out for ended, input, register, legal.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "source",
+   "reference",
+   "report",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sierra Vista Creamery, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Rocky Mountain Cultured Products LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Columbia Basin Dairies LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Supplier Role",
+    "workbooks": 2
+   },
+   {
+    "name": "Purchaser",
+    "workbooks": 2
+   },
+   {
+    "name": "Product Scope",
+    "workbooks": 2
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 16367,
+   "largest": 61230
+  },
+  "per_document": [
+   {
+    "doc_id": 15537,
+    "file_name": "fy2023-western-dairy-supplier-volume-and-share-report.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "ended",
+     "input",
+     "register",
+     "legal",
+     "year",
+     "refresh",
+     "locations",
+     "percent"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Schedule Register",
+      "Parties",
+      "Product Scope & Territory"
+     ]
+    }
+   },
+   {
+    "doc_id": 15538,
+    "file_name": "fy2024-q1-western-dairy-supplier-share-tracker.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "spend",
+     "quarterly",
+     "settlement",
+     "allowance",
+     "aggregate",
+     "tracker",
+     "subtotal",
+     "credit"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover_Control",
+      "01_Supplier_Share_Summary",
+      "02_Product_Category_Mix",
+      "03_Delivery_Location_Mix"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 11,
+  "formula_status": {
+   "computed": 9,
+   "ok": 2
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 15490,
+    "refs": 20,
+    "link": {
+     "doc_id": 15490,
+     "preview": "http://localhost:8765/view/15490"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 15537,
+    "file_name": "fy2023-western-dairy-supplier-volume-and-share-report.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source or Reference"
+      ],
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=0"
+      }
+     },
+     {
+      "name": "Schedule Register",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "Report Name",
+       "Kind",
+       "Format",
+       "Effective Date",
+       "Purchaser",
+       "Reporting Period",
+       "Territory",
+       "Product Scope"
+      ],
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=1"
+      }
+     },
+     {
+      "name": "Parties",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Party Legal Name",
+       "Party Role",
+       "Report Relationship",
+       "Report Volume (million gallons)",
+       "Supplier Share (%)",
+       "Product Scope",
+       "Territory",
+       "Reporting Period"
+      ],
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=2"
+      }
+     },
+     {
+      "name": "Product Scope & Territory",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Reference Item",
+       "Value",
+       "Reference Type",
+       "Reference Detail",
+       "Workbook Usage"
+      ],
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=3"
+      }
+     },
+     {
+      "name": "Annual Volume Input",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Supplier Legal Name",
+       "Purchaser",
+       "Supplier Role",
+       "Territory",
+       "Product Scope",
+       "Reporting Period",
+       "Fiscal Year End Date",
+       "Annual Volume (million gallons)"
+      ],
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=4"
+      }
+     },
+     {
+      "name": "Supplier Volume Summary",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Rank",
+       "Supplier Legal Name",
+       "Supplier Role",
+       "Purchaser",
+       "Product Scope",
+       "Volume (million gallons)",
+       "Supplier Share (%)",
+       "Reporting Period"
+      ],
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=5"
+      }
+     },
+     {
+      "name": "Share Calculations",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Metric",
+       "Supplier Legal Name",
+       "Report Value",
+       "Formula Result (formula)",
+       "Formula Text",
+       "Unit",
+       "Display Format"
+      ],
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=6"
+      }
+     },
+     {
+      "name": "Source and Refresh Log",
+      "rows": 7,
+      "columns": 5,
+      "headers": [
+       "Source Name",
+       "Source Type",
+       "Effective / As-of Date",
+       "Applies To",
+       "Reference Details"
+      ],
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=7"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 26,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies To Sheet(s)",
+       "Definition / Allowed Values",
+       "Format / Validation"
+      ],
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 9,
+     "ok": 2
+    },
+    "formulas": [
+     {
+      "sheet": "Supplier Volume Summary",
+      "sheet_index": 5,
+      "cell": "I2",
+      "formula": "=ROUND(F2/$F$7,3)",
+      "status": "ok",
+      "result": "0.841",
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=5"
+      }
+     },
+     {
+      "sheet": "Share Calculations",
+      "sheet_index": 6,
+      "cell": "D2",
+      "formula": "=SUM('Annual Volume Input'!H2:H6)",
+      "status": "ok",
+      "result": "521.4",
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=6"
+      }
+     },
+     {
+      "sheet": "Supplier Volume Summary",
+      "sheet_index": 5,
+      "cell": "I3",
+      "formula": "=ROUND(F3/$F$7,3)",
+      "status": "computed",
+      "result": "0.06",
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=5"
+      }
+     },
+     {
+      "sheet": "Supplier Volume Summary",
+      "sheet_index": 5,
+      "cell": "I4",
+      "formula": "=ROUND(F4/$F$7,3)",
+      "status": "computed",
+      "result": "0.048",
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=5"
+      }
+     },
+     {
+      "sheet": "Supplier Volume Summary",
+      "sheet_index": 5,
+      "cell": "I5",
+      "formula": "=ROUND(F5/$F$7,3)",
+      "status": "computed",
+      "result": "0.031",
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=5"
+      }
+     },
+     {
+      "sheet": "Supplier Volume Summary",
+      "sheet_index": 5,
+      "cell": "I6",
+      "formula": "=ROUND(F6/$F$7,3)",
+      "status": "computed",
+      "result": "0.02",
+      "link": {
+       "doc_id": 15537,
+       "preview": "http://localhost:8765/view/15537",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15537&idx=5"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 15538,
+    "file_name": "fy2024-q1-western-dairy-supplier-share-tracker.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00_Cover_Control",
+      "rows": 20,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value (mixed)",
+       "Source / Calculation"
+      ],
+      "link": {
+       "doc_id": 15538,
+       "preview": "http://localhost:8765/view/15538",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15538&idx=0"
+      }
+     },
+     {
+      "name": "01_Supplier_Share_Summary",
+      "rows": 8,
+      "columns": 13,
+      "headers": [
+       "Period Label",
+       "Report Period Start",
+       "Report Period End",
+       "Purchaser",
+       "Supplier",
+       "Supplier Role",
+       "Product Scope",
+       "Volume_M_Gal"
+      ],
+      "link": {
+       "doc_id": 15538,
+       "preview": "http://localhost:8765/view/15538",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15538&idx=1"
+      }
+     },
+     {
+      "name": "02_Product_Category_Mix",
+      "rows": 20,
+      "columns": 12,
+      "headers": [
+       "Period Label",
+       "Purchaser",
+       "Supplier",
+       "Product Category",
+       "Category Description",
+       "Volume_Gal",
+       "Volume_M_Gal",
+       "Purchase_Spend_USD"
+      ],
+      "link": {
+       "doc_id": 15538,
+       "preview": "http://localhost:8765/view/15538",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15538&idx=2"
+      }
+     },
+     {
+      "name": "03_Delivery_Location_Mix",
+      "rows": 37,
+      "columns": 11,
+      "headers": [
+       "Period Label",
+       "Purchaser",
+       "Delivery Location Name",
+       "Delivery Location Address",
+       "Location Type",
+       "Supplier",
+       "Product Scope",
+       "Volume_M_Gal"
+      ],
+      "link": {
+       "doc_id": 15538,
+       "preview": "http://localhost:8765/view/15538",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15538&idx=3"
+      }
+     },
+     {
+      "name": "04_AP_PO_Invoice_Detail",
+      "rows": 16,
+      "columns": 20,
+      "headers": [
+       "Posting_Date",
+       "Invoice_Date",
+       "PO_Date",
+       "Purchase_Order_No",
+       "Invoice_No",
+       "Purchaser",
+       "Supplier",
+       "Product_Category"
+      ],
+      "link": {
+       "doc_id": 15538,
+       "preview": "http://localhost:8765/view/15538",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15538&idx=4"
+      }
+     },
+     {
+      "name": "05_Rebates_Credits_Allowances",
+      "rows": 17,
+      "columns": 12,
+      "headers": [
+       "Period Label",
+       "Purchaser",
+       "Supplier",
+       "Credit_or_Allowance_Type",
+       "Related_Product_Category",
+       "Related_PO_or_Invoice",
+       "Credit_Memo_No",
+       "Credit_Date"
+      ],
+      "link": {
+       "doc_id": 15538,
+       "preview": "http://localhost:8765/view/15538",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15538&idx=5"
+      }
+     },
+     {
+      "name": "06_Weekly_Trend",
+      "rows": 72,
+      "columns": 13,
+      "headers": [
+       "Fiscal_Week",
+       "Week_Start_Date",
+       "Week_End_Date",
+       "Period Label",
+       "Purchaser",
+       "Supplier",
+       "Volume_Gal",
+       "Volume_M_Gal"
+      ],
+      "link": {
+       "doc_id": 15538,
+       "preview": "http://localhost:8765/view/15538",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15538&idx=6"
+      }
+     },
+     {
+      "name": "07_Source_Agreement_Map",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Reference Document",
+       "Reference Section or Exhibit",
+       "Tracker Field or Use",
+       "Applied Value",
+       "Sheet(s) Used"
+      ],
+      "link": {
+       "doc_id": 15538,
+       "preview": "http://localhost:8765/view/15538",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15538&idx=7"
+      }
+     },
+     {
+      "name": "08_Calculation_Checks",
+      "rows": 29,
+      "columns": 7,
+      "headers": [
+       "Check_Name",
+       "Check_Formula_or_Logic",
+       "Expected_Result (mixed)",
+       "Tolerance",
+       "Calculated_Result (mixed)",
+       "Status_Field (formula text)",
+       "Linked_Sheet"
+      ],
+      "link": {
+       "doc_id": 15538,
+       "preview": "http://localhost:8765/view/15538",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15538&idx=8"
+      }
+     },
+     {
+      "name": "09_Data_Dictionary",
+      "rows": 42,
+      "columns": 6,
+      "headers": [
+       "Field_Name",
+       "Data_Type",
+       "Definition",
+       "Allowed_Values_or_Format",
+       "Used_On_Sheets",
+       "Validation_Rule"
+      ],
+      "link": {
+       "doc_id": 15538,
+       "preview": "http://localhost:8765/view/15538",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15538&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15537,
+   "file_name": "fy2023-western-dairy-supplier-volume-and-share-report.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data/fy2023-western-dairy-supplier-volume-and-share-report.xlsx",
+   "preview": "http://localhost:8765/view/15537"
+  },
+  {
+   "doc_id": 15538,
+   "file_name": "fy2024-q1-western-dairy-supplier-share-tracker.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data/fy2024-q1-western-dairy-supplier-share-tracker.xlsx",
+   "preview": "http://localhost:8765/view/15538"
+  }
+ ],
+ "search_text": "western dairy supplier grocery-horizontal-merger 6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data 2 documents (2 xlsx) in “6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data” share the phrase “western dairy supplier”. They run from 2023 to 2024. Companies named in many of them: Sierra Vista Creamery, Inc., Rocky Mountain Cultured Products LLC, Cottonwood Retail Operations, LLC, Columbia Basin Dairies LLC. 2 workbooks with 11 formulas (2 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-western-dairy-supplier-volume-and-share-report.xlsx stands out for ended, input, register, legal. cover field text value number date source reference report title Sierra Vista Creamery, Inc. Rocky Mountain Cultured Products LLC Cottonwood Retail Operations, LLC Columbia Basin Dairies LLC"
+}

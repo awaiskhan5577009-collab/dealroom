@@ -1,0 +1,589 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/13-0-insurance-13-1-insurance-policies-and-d-o-tail/cyber",
+ "deal": "enterprise-software-diversification",
+ "folder": "13.0 Insurance/13.1 Insurance Policies and D&O Tail",
+ "cluster_phrase": "cyber",
+ "cluster_slug": "cyber",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “13.0 Insurance/13.1 Insurance Policies and D&O Tail” share the phrase “cyber”. They run from 2021 to 2023. Companies named in many of them: Novavault Systems, Inc., Novavault Ireland Ltd., Novavault Federal Systems, Inc. 2 workbooks with 18 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example cyber-and-technology-e-o-claims-history-fy2021-fy2023-valued stands out for closed, notice, notices, tbllossrun.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "document",
+   "title",
+   "technology",
+   "effective",
+   "covered",
+   "novavault"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Novavault Ireland Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Novavault Federal Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Metric",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula / Source",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Coverage Line",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 10818,
+   "largest": 15696
+  },
+  "per_document": [
+   {
+    "doc_id": 7516,
+    "file_name": "cyber-and-technology-e-o-claims-history-fy2021-fy2023-valued-2023-06-1.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "closed",
+     "notice",
+     "notices",
+     "tbllossrun",
+     "open",
+     "privacy",
+     "claims",
+     "claim"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "GlobalShield Cyber Underwriters Ltd.",
+      "Harborline Risk Services LLC"
+     ],
+     "sheets": [
+      "Cover_and_Scope",
+      "Parties_and_Contacts",
+      "Policy_References",
+      "Loss_Run_Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 7520,
+    "file_name": "global-insurance-program-schedule-property-cyber-casualty-2023-2024.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "property",
+     "scheduled",
+     "office",
+     "leased",
+     "casualty",
+     "global",
+     "crime",
+     "locations"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Redwood Risk Advisors LLC",
+      "Novavault International Holdings B.V.",
+      "Novavault IP Licensing Ltd."
+     ],
+     "sheets": [
+      "Program Overview",
+      "Insureds & Affiliates",
+      "Policy Lines",
+      "Property Locations"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 18,
+  "formula_status": {
+   "text": 2,
+   "unsupported": 16
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 7516,
+    "file_name": "cyber-and-technology-e-o-claims-history-fy2021-fy2023-valued-2023-06-1.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover_and_Scope",
+      "rows": 19,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=0"
+      }
+     },
+     {
+      "name": "Parties_and_Contacts",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Name",
+       "Role in Schedule",
+       "Entity or Person Type",
+       "Status / Relationship",
+       "Address or Identifier",
+       "Schedule Notes"
+      ],
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=1"
+      }
+     },
+     {
+      "name": "Policy_References",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Reference Type",
+       "Policy / Program Title",
+       "Policy Number",
+       "Policy Period Start",
+       "Policy Period End",
+       "Named Insured",
+       "Coverage Line / Form Type",
+       "Coverage Basis"
+      ],
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=2"
+      }
+     },
+     {
+      "name": "Loss_Run_Detail",
+      "rows": 11,
+      "columns": 15,
+      "headers": [
+       "Incident or Claim Number",
+       "Fiscal Year",
+       "Notice Date",
+       "Coverage Line",
+       "Insured Entity",
+       "Status",
+       "Notice Description",
+       "Paid Amount"
+      ],
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=3"
+      }
+     },
+     {
+      "name": "Aggregate_Summary",
+      "rows": 9,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Formula / Source",
+       "Value",
+       "As Of Date"
+      ],
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=4"
+      }
+     },
+     {
+      "name": "FY_Coverage_Matrix",
+      "rows": 14,
+      "columns": 8,
+      "headers": [
+       "Fiscal Year",
+       "Coverage Line",
+       "Notice Count",
+       "Open Notice Count",
+       "Closed Notice Count",
+       "Paid Amount",
+       "Reserve Amount",
+       "Incurred Amount"
+      ],
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=5"
+      }
+     },
+     {
+      "name": "Open_Notices",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Incident or Claim Number",
+       "Fiscal Year",
+       "Notice Date",
+       "Coverage Line",
+       "Insured Entity",
+       "Notice Description",
+       "Paid Amount",
+       "Reserve Amount"
+      ],
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=6"
+      }
+     },
+     {
+      "name": "Closed_Notices",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Incident or Claim Number",
+       "Fiscal Year",
+       "Notice Date",
+       "Coverage Line",
+       "Insured Entity",
+       "Notice Description",
+       "Paid Amount",
+       "Reserve Amount"
+      ],
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=7"
+      }
+     },
+     {
+      "name": "Incident_Linkage",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Incident or Claim Number",
+       "Incident Report Title",
+       "Incident Report Effective Date",
+       "Detection Date",
+       "Exposure Window Start",
+       "Exposure Window End",
+       "Affected Storage Location",
+       "External GET Requests"
+      ],
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=8"
+      }
+     },
+     {
+      "name": "Schedule_Controls",
+      "rows": 12,
+      "columns": 4,
+      "headers": [
+       "Control Name",
+       "Formula",
+       "Expected / Display Value",
+       "As Of Date"
+      ],
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 2,
+     "unsupported": 16
+    },
+    "formulas": [
+     {
+      "sheet": "Aggregate_Summary",
+      "sheet_index": 4,
+      "cell": "B3",
+      "formula": "=COUNTA(tblLossRun[Incident or Claim Number])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=4"
+      }
+     },
+     {
+      "sheet": "Aggregate_Summary",
+      "sheet_index": 4,
+      "cell": "B4",
+      "formula": "=COUNTIF(tblLossRun[Status],\"Open\")",
+      "status": "unsupported",
+      "result": "table tblLossRun[Status]",
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=4"
+      }
+     },
+     {
+      "sheet": "Aggregate_Summary",
+      "sheet_index": 4,
+      "cell": "B5",
+      "formula": "=COUNTIF(tblLossRun[Status],\"Closed\")",
+      "status": "unsupported",
+      "result": "table tblLossRun[Status]",
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=4"
+      }
+     },
+     {
+      "sheet": "Aggregate_Summary",
+      "sheet_index": 4,
+      "cell": "B6",
+      "formula": "=SUM(tblLossRun[Paid Amount])",
+      "status": "unsupported",
+      "result": "table tblLossRun[Paid Amount]",
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=4"
+      }
+     },
+     {
+      "sheet": "Aggregate_Summary",
+      "sheet_index": 4,
+      "cell": "B7",
+      "formula": "=SUM(tblLossRun[Reserve Amount])",
+      "status": "unsupported",
+      "result": "table tblLossRun[Reserve Amount]",
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=4"
+      }
+     },
+     {
+      "sheet": "Aggregate_Summary",
+      "sheet_index": 4,
+      "cell": "B8",
+      "formula": "=SUM(tblLossRun[Incurred Amount])",
+      "status": "unsupported",
+      "result": "table tblLossRun[Incurred Amount]",
+      "link": {
+       "doc_id": 7516,
+       "preview": "http://localhost:8765/view/7516",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7516&idx=4"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 7520,
+    "file_name": "global-insurance-program-schedule-property-cyber-casualty-2023-2024.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Program Overview",
+      "rows": 9,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value (mixed)",
+       "Detail"
+      ],
+      "link": {
+       "doc_id": 7520,
+       "preview": "http://localhost:8765/view/7520",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7520&idx=0"
+      }
+     },
+     {
+      "name": "Insureds & Affiliates",
+      "rows": 8,
+      "columns": 10,
+      "headers": [
+       "Legal Name",
+       "Short Name",
+       "Role",
+       "Entity Type",
+       "Jurisdiction",
+       "Parent",
+       "Address Type",
+       "Address"
+      ],
+      "link": {
+       "doc_id": 7520,
+       "preview": "http://localhost:8765/view/7520",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7520&idx=1"
+      }
+     },
+     {
+      "name": "Policy Lines",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Line No.",
+       "Coverage Line",
+       "Carrier / Insurer",
+       "Limit (USD currency)",
+       "Retention or Deductible Type",
+       "Retention / Deductible (USD currency)",
+       "Annual Premium (USD currency)",
+       "Policy Year Start"
+      ],
+      "link": {
+       "doc_id": 7520,
+       "preview": "http://localhost:8765/view/7520",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7520&idx=2"
+      }
+     },
+     {
+      "name": "Property Locations",
+      "rows": 12,
+      "columns": 14,
+      "headers": [
+       "Location ID",
+       "City",
+       "Country",
+       "Site / Entity",
+       "Address",
+       "Occupancy Type",
+       "Landlord / Provider",
+       "Headcount"
+      ],
+      "link": {
+       "doc_id": 7520,
+       "preview": "http://localhost:8765/view/7520",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7520&idx=3"
+      }
+     },
+     {
+      "name": "Broker & Carrier Register",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Organization",
+       "Role",
+       "Program Line / Function",
+       "Related Sheet",
+       "Policy Year Start",
+       "Limit / Program Amount",
+       "Retention / Deductible",
+       "Annual Premium"
+      ],
+      "link": {
+       "doc_id": 7520,
+       "preview": "http://localhost:8765/view/7520",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7520&idx=4"
+      }
+     },
+     {
+      "name": "Program Totals",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Value",
+       "Formula / Source",
+       "Source Sheet",
+       "Display Format"
+      ],
+      "link": {
+       "doc_id": 7520,
+       "preview": "http://localhost:8765/view/7520",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7520&idx=5"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7516,
+   "file_name": "cyber-and-technology-e-o-claims-history-fy2021-fy2023-valued-2023-06-1.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/13.0 Insurance/13.1 Insurance Policies and D&O Tail/cyber-and-technology-e-o-claims-history-fy2021-fy2023-valued-2023-06-1.xlsx",
+   "preview": "http://localhost:8765/view/7516"
+  },
+  {
+   "doc_id": 7520,
+   "file_name": "global-insurance-program-schedule-property-cyber-casualty-2023-2024.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/13.0 Insurance/13.1 Insurance Policies and D&O Tail/global-insurance-program-schedule-property-cyber-casualty-2023-2024.xlsx",
+   "preview": "http://localhost:8765/view/7520"
+  }
+ ],
+ "search_text": "cyber enterprise-software-diversification 13.0 Insurance/13.1 Insurance Policies and D&O Tail 2 documents (2 xlsx) in “13.0 Insurance/13.1 Insurance Policies and D&O Tail” share the phrase “cyber”. They run from 2021 to 2023. Companies named in many of them: Novavault Systems, Inc., Novavault Ireland Ltd., Novavault Federal Systems, Inc. 2 workbooks with 18 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example cyber-and-technology-e-o-claims-history-fy2021-fy2023-valued stands out for closed, notice, notices, tbllossrun. field text value date document title technology effective covered novavault Novavault Systems, Inc. Novavault Ireland Ltd. Novavault Federal Systems, Inc."
+}

@@ -1,0 +1,382 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/14-0-privacy-cybersecurity-and-data-protection-14-3-privacy-incidents-and-cybers/sulawan",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records",
+ "cluster_phrase": "sulawan",
+ "cluster_slug": "sulawan",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 xlsx) in “14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records” share the phrase “sulawan”. They run from 2024 to 2024-04-16. Companies named in many of them: Kestrel Sulawan Pte. Ltd. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example pr-2024-022-sulawan-visitor-log-email-attachment.xlsx stands out for true, false, visitor, number.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "sent",
+   "petrosulawa",
+   "contact",
+   "privacy",
+   "recipient",
+   "national",
+   "berhad",
+   "external",
+   "organization"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Sulawan Pte. Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024-04-16"
+  ],
+  "size_chars": {
+   "smallest": 1418,
+   "largest": 37568
+  },
+  "per_document": [
+   {
+    "doc_id": 20392,
+    "file_name": "2024-04-16-sulawan-personnel-schedule-misdirected-invite.eml",
+    "date": "2024-04-16",
+    "distinct_terms": [
+     "personnel",
+     "invite",
+     "meeting",
+     "inactive"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 20429,
+    "file_name": "pr-2024-022-sulawan-visitor-log-email-attachment.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "true",
+     "false",
+     "visitor",
+     "number",
+     "text",
+     "xlsx",
+     "visitorlog",
+     "present"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Index",
+      "Incident Ticket",
+      "Event Timeline",
+      "Attachment Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 20429,
+    "file_name": "pr-2024-022-sulawan-visitor-log-email-attachment.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Workbook Index",
+      "rows": 19,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 20429,
+       "preview": "http://localhost:8765/view/20429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20429&idx=0"
+      }
+     },
+     {
+      "name": "Incident Ticket",
+      "rows": 2,
+      "columns": 20,
+      "headers": [
+       "Ticket ID",
+       "Opened Date",
+       "Incident Date",
+       "Incident Owner",
+       "Office Location",
+       "System / Email Context",
+       "Attachment File Name",
+       "Incident Description (long text)"
+      ],
+      "link": {
+       "doc_id": 20429,
+       "preview": "http://localhost:8765/view/20429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20429&idx=1"
+      }
+     },
+     {
+      "name": "Event Timeline",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Sequence",
+       "Ticket ID",
+       "Event Date",
+       "Event Timestamp / Date Detail",
+       "Office / System",
+       "Event Type",
+       "Record Identifier",
+       "Description (long text)"
+      ],
+      "link": {
+       "doc_id": 20429,
+       "preview": "http://localhost:8765/view/20429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20429&idx=2"
+      }
+     },
+     {
+      "name": "Attachment Register",
+      "rows": 3,
+      "columns": 15,
+      "headers": [
+       "Attachment Record ID",
+       "Ticket ID",
+       "Attachment / File Name",
+       "Attachment Type",
+       "Email Context",
+       "First Sent Date",
+       "Office Location",
+       "Recipient Organization"
+      ],
+      "link": {
+       "doc_id": 20429,
+       "preview": "http://localhost:8765/view/20429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20429&idx=3"
+      }
+     },
+     {
+      "name": "Affected Visitor Records",
+      "rows": 48,
+      "columns": 18,
+      "headers": [
+       "Visitor Record Sequence",
+       "Ticket ID",
+       "Affected Population",
+       "Office Location",
+       "Source Attachment File Name",
+       "Visitor Name Field Present",
+       "Company Field Present",
+       "Business Email Field Present"
+      ],
+      "link": {
+       "doc_id": 20429,
+       "preview": "http://localhost:8765/view/20429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20429&idx=4"
+      }
+     },
+     {
+      "name": "Data Elements",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Ticket ID",
+       "Data Element",
+       "Present in Attachment",
+       "Field Group",
+       "Description / Note (long text)"
+      ],
+      "link": {
+       "doc_id": 20429,
+       "preview": "http://localhost:8765/view/20429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20429&idx=5"
+      }
+     },
+     {
+      "name": "External Recipients",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Recipient Attestation Sequence",
+       "Ticket ID",
+       "External Recipient Organization",
+       "External Recipient / Distribution List",
+       "Attachment File Name",
+       "Recipient Identifier",
+       "Deletion Attestation Provided",
+       "Attestation Status"
+      ],
+      "link": {
+       "doc_id": 20429,
+       "preview": "http://localhost:8765/view/20429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20429&idx=6"
+      }
+     },
+     {
+      "name": "Remediation Actions",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Task ID",
+       "Ticket ID",
+       "Remediation Action (long text)",
+       "Owner Organization / Function",
+       "Start Date",
+       "Completion Date",
+       "Status",
+       "Evidence / Record"
+      ],
+      "link": {
+       "doc_id": 20429,
+       "preview": "http://localhost:8765/view/20429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20429&idx=7"
+      }
+     },
+     {
+      "name": "Notification Assessment",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Step No.",
+       "Ticket ID",
+       "Workflow Step",
+       "Completion Date",
+       "Responsible Organization / Function",
+       "Input / Record (long text)",
+       "Output / Status (long text)"
+      ],
+      "link": {
+       "doc_id": 20429,
+       "preview": "http://localhost:8765/view/20429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20429&idx=8"
+      }
+     },
+     {
+      "name": "Disclosure Classification",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "Ticket ID",
+       "Source Organization",
+       "Source Office Location",
+       "Recipient Organization",
+       "Recipient / Distribution List",
+       "Disclosure Channel",
+       "Attachment File Name",
+       "Affected Record Count"
+      ],
+      "link": {
+       "doc_id": 20429,
+       "preview": "http://localhost:8765/view/20429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20429&idx=9"
+      }
+     },
+     {
+      "name": "Closure Criteria",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Criterion ID",
+       "Ticket ID",
+       "Closure Criterion (long text)",
+       "Evidence / Source",
+       "Completion Date",
+       "Status",
+       "Linked Sheet / Rows"
+      ],
+      "link": {
+       "doc_id": 20429,
+       "preview": "http://localhost:8765/view/20429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20429&idx=10"
+      }
+     },
+     {
+      "name": "Summary Counts",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Value",
+       "Source Sheet",
+       "Formula / Calculation",
+       "Expected Value",
+       "Check Status"
+      ],
+      "link": {
+       "doc_id": 20429,
+       "preview": "http://localhost:8765/view/20429",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20429&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 20392,
+   "file_name": "2024-04-16-sulawan-personnel-schedule-misdirected-invite.eml",
+   "type": "eml",
+   "date": "2024-04-16",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records/2024-04-16-sulawan-personnel-schedule-misdirected-invite.eml",
+   "preview": "http://localhost:8765/view/20392"
+  },
+  {
+   "doc_id": 20429,
+   "file_name": "pr-2024-022-sulawan-visitor-log-email-attachment.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records/pr-2024-022-sulawan-visitor-log-email-attachment.xlsx",
+   "preview": "http://localhost:8765/view/20429"
+  }
+ ],
+ "search_text": "sulawan oil-gas-horizontal-merger 14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records 2 documents (1 eml, 1 xlsx) in “14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records” share the phrase “sulawan”. They run from 2024 to 2024-04-16. Companies named in many of them: Kestrel Sulawan Pte. Ltd. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example pr-2024-022-sulawan-visitor-log-email-attachment.xlsx stands out for true, false, visitor, number. subject sent petrosulawa contact privacy recipient national berhad external organization Kestrel Sulawan Pte. Ltd."
+}

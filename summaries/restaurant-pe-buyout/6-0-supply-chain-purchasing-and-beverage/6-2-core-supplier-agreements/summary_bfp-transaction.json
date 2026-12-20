@@ -1,0 +1,229 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/6-0-supply-chain-purchasing-and-beverage-6-2-core-supplier-agreements/bfp-transaction",
+ "deal": "restaurant-pe-buyout",
+ "folder": "6.0 Supply Chain Purchasing and Beverage/6.2 Core Supplier Agreements",
+ "cluster_phrase": "bfp transaction",
+ "cluster_slug": "bfp-transaction",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “6.0 Supply Chain Purchasing and Beverage/6.2 Core Supplier Agreements” share the phrase “bfp transaction”. Companies named in many of them: Franchise World Headquarters, LLC, Boardwalk Subs, Inc., BFP Sandwich Merger Sub, LLC, BFP Sandwich Holdings, LLC. They contain 5 dollar amounts, from $75.0M to $310.0M, and 5 percentages. They differ in their subject matter: for example alpine-springs-bfp-transaction-consent-request-email.eml stands out for definitive, launch, meadowbrook, signed.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "boardwalk",
+   "alpine",
+   "springs",
+   "review",
+   "beverage",
+   "message",
+   "subs",
+   "partnership",
+   "memorandum"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Franchise World Headquarters, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Boardwalk Subs, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "BFP Sandwich Merger Sub, LLC",
+    "documents": 2
+   },
+   {
+    "name": "BFP Sandwich Holdings, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 9952,
+   "largest": 19623
+  },
+  "per_document": [
+   {
+    "doc_id": 33381,
+    "file_name": "alpine-springs-bfp-transaction-consent-request-email.eml",
+    "date": null,
+    "distinct_terms": [
+     "definitive",
+     "launch",
+     "meadowbrook",
+     "signed",
+     "request",
+     "status",
+     "rofr",
+     "language"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Section 11.2 review / consent scope",
+      "2. Transaction structure materials",
+      "3. Definitive Beverage Agreement timing",
+      "4. Launch-plan timing"
+     ],
+     "numbers": [
+      "$75,000,000",
+      "50%",
+      "$75,000,000"
+     ],
+     "companies": [
+      "Founders Associates Inc.",
+      "Boardwalk IP Holdings, Inc.",
+      "BSC Technologies, LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 33423,
+    "file_name": "ifpc-notice-re-boardwalk-purchasing-program-and-bfp-transaction.eml",
+    "date": null,
+    "distinct_terms": [
+     "ifpc",
+     "notice",
+     "purchasing",
+     "supplier",
+     "policy",
+     "hedge",
+     "amounts",
+     "rebate"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Priya, Douglas and Jonathan —",
+      "Chief Executive Officer",
+      "1. Agreement Background and Definitions",
+      "Section 4.2, as asserted by IFPC, for the 35% administrative compensation cap;"
+     ],
+     "numbers": [
+      "35%",
+      "$310.0 million",
+      "35%",
+      "35%"
+     ],
+     "companies": [
+      "Talgrove Foods, Inc.",
+      "Cornhaven Milling LLC",
+      "Verdegrande Produce Distributors, LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 5,
+   "percent": 5,
+   "quantity": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$310.0 million",
+    "context": "Suspension or termination of the Purchasing Cooperation Agreement would put the FY2022 IFPC rebate share of approximately $310.0 million at risk.",
+    "link": {
+     "doc_id": 33423,
+     "preview": "http://localhost:8765/view/33423?q=%22310.0+million%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$310 million",
+    "context": "FY2022 corporate revenue included approximately $310 million of IFPC rebate share. Any suspension, escrow, termination or injunction affecting the Purchasing Cooperation Agreement may affect rebate remittance mechanics, ",
+    "link": {
+     "doc_id": 33423,
+     "preview": "http://localhost:8765/view/33423?q=%22310+million%22",
+     "line": 101
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$75,000,000",
+    "context": "Section 10.2 of the MOU provides that if BSI fails to execute the Definitive Beverage Agreement by December 15, 2023 for any reason other than Alpine’s uncured breach, BSI shall pay Alpine a break fee of $75,000,000. Ple",
+    "link": {
+     "doc_id": 33381,
+     "preview": "http://localhost:8765/view/33381?q=%2275000000%22",
+     "line": 29
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$75,000,000",
+    "context": "- Preservation of the $75,000,000 Section 10.2 break-fee provision unless expressly modified in a countersigned instrument.",
+    "link": {
+     "doc_id": 33381,
+     "preview": "http://localhost:8765/view/33381?q=%2275000000%22",
+     "line": 85
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "35%",
+    "occurrences": 4
+   },
+   {
+    "text": "50%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$75.0M",
+   "$310.0M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 33381,
+   "file_name": "alpine-springs-bfp-transaction-consent-request-email.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/6.0 Supply Chain Purchasing and Beverage/6.2 Core Supplier Agreements/alpine-springs-bfp-transaction-consent-request-email.eml",
+   "preview": "http://localhost:8765/view/33381"
+  },
+  {
+   "doc_id": 33423,
+   "file_name": "ifpc-notice-re-boardwalk-purchasing-program-and-bfp-transaction.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/6.0 Supply Chain Purchasing and Beverage/6.2 Core Supplier Agreements/ifpc-notice-re-boardwalk-purchasing-program-and-bfp-transaction.eml",
+   "preview": "http://localhost:8765/view/33423"
+  }
+ ],
+ "search_text": "bfp transaction restaurant-pe-buyout 6.0 Supply Chain Purchasing and Beverage/6.2 Core Supplier Agreements 2 documents (2 eml) in “6.0 Supply Chain Purchasing and Beverage/6.2 Core Supplier Agreements” share the phrase “bfp transaction”. Companies named in many of them: Franchise World Headquarters, LLC, Boardwalk Subs, Inc., BFP Sandwich Merger Sub, LLC, BFP Sandwich Holdings, LLC. They contain 5 dollar amounts, from $75.0M to $310.0M, and 5 percentages. They differ in their subject matter: for example alpine-springs-bfp-transaction-consent-request-email.eml stands out for definitive, launch, meadowbrook, signed. subject boardwalk alpine springs review beverage message subs partnership memorandum Franchise World Headquarters, LLC Boardwalk Subs, Inc. BFP Sandwich Merger Sub, LLC BFP Sandwich Holdings, LLC"
+}

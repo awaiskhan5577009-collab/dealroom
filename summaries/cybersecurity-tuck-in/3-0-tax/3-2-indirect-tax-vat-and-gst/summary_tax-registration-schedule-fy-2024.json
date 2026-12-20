@@ -1,0 +1,531 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/3-0-tax-3-2-indirect-tax-vat-and-gst/tax-registration-schedule-fy-2024",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "3.0 Tax/3.2 Indirect Tax VAT and GST",
+ "cluster_phrase": "tax registration schedule fy 2024",
+ "cluster_slug": "tax-registration-schedule-fy-2024",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Tax/3.2 Indirect Tax VAT and GST” share the phrase “tax registration schedule fy 2024”. Companies named in many of them: Sentinel Cloud Security, Inc. Sheets they share: Data Dictionary, Cover. 2 workbooks with 8 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example local-transaction-tax-registration-schedule-fy-2024.xlsx stands out for administered, city, through, customer.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "notes",
+   "document",
+   "title",
+   "local",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data Dictionary",
+    "workbooks": 2
+   },
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Tax Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Registration Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Registrant Legal Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Metric",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 14222,
+   "largest": 17822
+  },
+  "per_document": [
+   {
+    "doc_id": 3978,
+    "file_name": "local-transaction-tax-registration-schedule-fy-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "administered",
+     "city",
+     "through",
+     "customer",
+     "francisco",
+     "lease",
+     "chicago",
+     "transaction"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Gramercy Realty Partners LLC",
+      "Embarcadero Tower Associates LP",
+      "TechRange Workspace Solutions, Inc."
+     ],
+     "sheets": [
+      "Local Registration Schedule",
+      "State Account Crosswalk",
+      "Lease and Location Linkage",
+      "Customer Billing Linkage"
+     ]
+    }
+   },
+   {
+    "doc_id": 4027,
+    "file_name": "us-state-sales-and-use-tax-registration-schedule-fy-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "calendar",
+     "registrations",
+     "sheet",
+     "jersey",
+     "change",
+     "internal",
+     "equal",
+     "monitoring"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Registration Schedule",
+      "FY2024 Filing Calendar",
+      "Summary",
+      "Change Log"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 8,
+  "formula_status": {
+   "computed": 5,
+   "ok": 3
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 3978,
+    "file_name": "local-transaction-tax-registration-schedule-fy-2024.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3978,
+       "preview": "http://localhost:8765/view/3978",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3978&idx=0"
+      }
+     },
+     {
+      "name": "Local Registration Schedule",
+      "rows": 19,
+      "columns": 10,
+      "headers": [
+       "Local Jurisdiction",
+       "Tax Type",
+       "Registrant Legal Entity",
+       "State-Administered Account Reference",
+       "Local Account Number",
+       "Registration Effective Date",
+       "Registration Status",
+       "Return / Filing Frequency"
+      ],
+      "link": {
+       "doc_id": 3978,
+       "preview": "http://localhost:8765/view/3978",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3978&idx=1"
+      }
+     },
+     {
+      "name": "State Account Crosswalk",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "State or Area",
+       "Tax Account Reference",
+       "Registrant Legal Entity",
+       "Local Jurisdictions Covered",
+       "Account Use",
+       "Status",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3978,
+       "preview": "http://localhost:8765/view/3978",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3978&idx=2"
+      }
+     },
+     {
+      "name": "Lease and Location Linkage",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Location",
+       "Registrant Legal Entity",
+       "Address",
+       "Occupancy Type",
+       "Counterparty / Provider",
+       "Square Feet",
+       "Annual Base Rent or Fee USD",
+       "Lease / License Expiry"
+      ],
+      "link": {
+       "doc_id": 3978,
+       "preview": "http://localhost:8765/view/3978",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3978&idx=3"
+      }
+     },
+     {
+      "name": "Customer Billing Linkage",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Counterparty",
+       "Counterparty Type",
+       "Jurisdiction",
+       "Contract Number",
+       "ARR USD",
+       "Related Local Jurisdiction",
+       "Related Tax Schedule Row",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3978,
+       "preview": "http://localhost:8765/view/3978",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3978&idx=4"
+      }
+     },
+     {
+      "name": "Schedule Summary",
+      "rows": 9,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Formula / Source",
+       "As-of Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3978,
+       "preview": "http://localhost:8765/view/3978",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3978&idx=5"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Definition",
+       "Required / Optional",
+       "Allowed Values / Format"
+      ],
+      "link": {
+       "doc_id": 3978,
+       "preview": "http://localhost:8765/view/3978",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3978&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 5,
+     "ok": 3
+    },
+    "formulas": [
+     {
+      "sheet": "Schedule Summary",
+      "sheet_index": 5,
+      "cell": "B5",
+      "formula": "=COUNTA('Local Registration Schedule'!A:A)-1",
+      "status": "ok",
+      "result": "18",
+      "link": {
+       "doc_id": 3978,
+       "preview": "http://localhost:8765/view/3978",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3978&idx=5"
+      }
+     },
+     {
+      "sheet": "Schedule Summary",
+      "sheet_index": 5,
+      "cell": "B6",
+      "formula": "=COUNTIF('Local Registration Schedule'!D:D,\"NY-ST-871642093\")",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 3978,
+       "preview": "http://localhost:8765/view/3978",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3978&idx=5"
+      }
+     },
+     {
+      "sheet": "Schedule Summary",
+      "sheet_index": 5,
+      "cell": "B9",
+      "formula": "=COUNTIF('Local Registration Schedule'!G:G,\"not registered\")",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 3978,
+       "preview": "http://localhost:8765/view/3978",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3978&idx=5"
+      }
+     },
+     {
+      "sheet": "Schedule Summary",
+      "sheet_index": 5,
+      "cell": "B2",
+      "formula": "='Cover'!B5",
+      "status": "computed",
+      "result": "Sentinel Cloud Security, Inc.",
+      "link": {
+       "doc_id": 3978,
+       "preview": "http://localhost:8765/view/3978",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3978&idx=5"
+      }
+     },
+     {
+      "sheet": "Schedule Summary",
+      "sheet_index": 5,
+      "cell": "B3",
+      "formula": "='Cover'!B6",
+      "status": "computed",
+      "result": "87-1642093",
+      "link": {
+       "doc_id": 3978,
+       "preview": "http://localhost:8765/view/3978",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3978&idx=5"
+      }
+     },
+     {
+      "sheet": "Schedule Summary",
+      "sheet_index": 5,
+      "cell": "B4",
+      "formula": "='Cover'!B3",
+      "status": "computed",
+      "result": "2025-03-31",
+      "link": {
+       "doc_id": 3978,
+       "preview": "http://localhost:8765/view/3978",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3978&idx=5"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 4027,
+    "file_name": "us-state-sales-and-use-tax-registration-schedule-fy-2024.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 10,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 4027,
+       "preview": "http://localhost:8765/view/4027",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4027&idx=0"
+      }
+     },
+     {
+      "name": "Registration Schedule",
+      "rows": 53,
+      "columns": 13,
+      "headers": [
+       "Jurisdiction",
+       "State abbreviation",
+       "Tax type",
+       "Registrant legal entity",
+       "Registrant EIN",
+       "Tax account number",
+       "Registration effective date",
+       "Filing frequency"
+      ],
+      "link": {
+       "doc_id": 4027,
+       "preview": "http://localhost:8765/view/4027",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4027&idx=1"
+      }
+     },
+     {
+      "name": "FY2024 Filing Calendar",
+      "rows": 25,
+      "columns": 13,
+      "headers": [
+       "Tax year",
+       "Jurisdiction",
+       "Tax type",
+       "Registrant legal entity",
+       "Tax account number",
+       "Filing frequency",
+       "Filing period",
+       "Period start date"
+      ],
+      "link": {
+       "doc_id": 4027,
+       "preview": "http://localhost:8765/view/4027",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4027&idx=2"
+      }
+     },
+     {
+      "name": "Summary",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Metric",
+       "Value",
+       "Formula or source"
+      ],
+      "link": {
+       "doc_id": 4027,
+       "preview": "http://localhost:8765/view/4027",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4027&idx=3"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 27,
+      "columns": 4,
+      "headers": [
+       "Field name",
+       "Data type",
+       "Permitted values / format",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 4027,
+       "preview": "http://localhost:8765/view/4027",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4027&idx=4"
+      }
+     },
+     {
+      "name": "Change Log",
+      "rows": 4,
+      "columns": 4,
+      "headers": [
+       "Change date",
+       "Changed by",
+       "Sheet updated",
+       "Change summary"
+      ],
+      "link": {
+       "doc_id": 4027,
+       "preview": "http://localhost:8765/view/4027",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4027&idx=5"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3978,
+   "file_name": "local-transaction-tax-registration-schedule-fy-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/3.0 Tax/3.2 Indirect Tax VAT and GST/local-transaction-tax-registration-schedule-fy-2024.xlsx",
+   "preview": "http://localhost:8765/view/3978"
+  },
+  {
+   "doc_id": 4027,
+   "file_name": "us-state-sales-and-use-tax-registration-schedule-fy-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/3.0 Tax/3.2 Indirect Tax VAT and GST/us-state-sales-and-use-tax-registration-schedule-fy-2024.xlsx",
+   "preview": "http://localhost:8765/view/4027"
+  }
+ ],
+ "search_text": "tax registration schedule fy 2024 cybersecurity-tuck-in 3.0 Tax/3.2 Indirect Tax VAT and GST 2 documents (2 xlsx) in “3.0 Tax/3.2 Indirect Tax VAT and GST” share the phrase “tax registration schedule fy 2024”. Companies named in many of them: Sentinel Cloud Security, Inc. Sheets they share: Data Dictionary, Cover. 2 workbooks with 8 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example local-transaction-tax-registration-schedule-fy-2024.xlsx stands out for administered, city, through, customer. cover field text value date notes document title local effective Sentinel Cloud Security, Inc."
+}

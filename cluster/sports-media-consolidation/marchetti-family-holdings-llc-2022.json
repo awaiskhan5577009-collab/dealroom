@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "sports-media-consolidation",
+ "company": "Marchetti Family Holdings, LLC",
+ "company_names_in_group": ["Marchetti Family Holdings, LLC"],
+ "year": 2022,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 4, "rows": 22, "formulas": 0, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 0, "most_common_sheet_names": [["Workbook Header", 1], ["Position Summary", 1], ["Holder Ledger", 1], ["Control Totals", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":35125,"file_name":"iwe-transfer-agent-year-end-position-report-and-holder-ledger-december.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/2.0 Corporate Organization and Capitalization/2.2 Capitalization Stock Records and Equity Awards/iwe-transfer-agent-year-end-position-report-and-holder-ledger-december.xlsx","sheet_count":4,"formulas":0,"formulas_that_differ":0,"sheets":[{"index":0,"name":"Workbook Header","rows":9,"columns":2,"column_headers":["Report Field","Report Value"],"formulas":0,"formulas_that_differ":0},{"index":1,"name":"Position Summary","rows":4,"columns":8,"column_headers":["Position Summary Section","Line Item","Share Class","Registered Holder Count","Book-Entry Shares Outstanding","Certificated Shares Outstanding","Total Registered Shares Outstanding","Report As-Of Date"],"formulas":0,"formulas_that_differ":0},{"index":2,"name":"Holder Ledger","rows":5,"columns":7,"column_headers":["Holder Number","Registered Holder Name","Share Class","Book-Entry Share Balance","Certificated Share Balance","Total Share Balance","Report As-Of Date"],"formulas":0,"formulas_that_differ":0},{"index":3,"name":"Control Totals","rows":4,"columns":8,"column_headers":["Control Item","Share Class / Population","Ledger Book-Entry Shares","Ledger Certificated Shares","Ledger Total Shares","Position Summary Total Shares","Variance","Control Result"],"formulas":0,"formulas_that_differ":0}],"sheet_links":[]}
+ ]
+}

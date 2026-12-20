@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "aerospace-vertical-integration",
+ "company": "Atlantic Workforce Services Ltd.",
+ "company_names_in_group": ["Atlantic Workforce Services Ltd."],
+ "year": 2024,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 4, "rows": 140, "formulas": 21, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 0, "most_common_sheet_names": [["Cover and Scope", 1], ["Agency Worker Roster", 1], ["Site and Agency Summary", 1], ["Lists and Validation", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":111,"file_name":"belfast-and-prestwick-agency-workforce-roster-q2-2024.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/10.0 Employees Benefits and Labor/10.1 Workforce Census Agreements and Contingent Labor/belfast-and-prestwick-agency-workforce-roster-q2-2024.xlsx","sheet_count":4,"formulas":21,"formulas_that_differ":0,"sheets":[{"index":0,"name":"Cover and Scope","rows":12,"columns":3,"column_headers":["Field","Value","Additional Detail"],"formulas":0,"formulas_that_differ":0},{"index":1,"name":"Agency Worker Roster","rows":74,"columns":12,"column_headers":["Worker ID","Roster Quarter","As Of Date","Agency","Site","Site Address","Department","Role","Assignment Start Date","Scheduled Weekly Hours","Site Supervisor Title","Site-Induction Status"],"formulas":0,"formulas_that_differ":0},{"index":2,"name":"Site and Agency Summary","rows":22,"columns":5,"column_headers":["Summary Category","Group","Worker Count","Scheduled Weekly Hours","Formula Basis"],"formulas":21,"formulas_that_differ":0},{"index":3,"name":"Lists and Validation","rows":32,"columns":4,"column_headers":["List Name","Allowed Value","Applies To Column","Sort Order"],"formulas":0,"formulas_that_differ":0}],"sheet_links":[]}
+ ]
+}

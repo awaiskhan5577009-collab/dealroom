@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "cybersecurity-tuck-in",
+ "company": "Gemel Ltd.",
+ "company_names_in_group": ["Gemel Ltd."],
+ "year": 2023,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 4, "rows": 99, "formulas": 0, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 0, "most_common_sheet_names": [["00 Cover", 1], ["01 Rates", 1], ["02 Fund Administrators", 1], ["03 CY2023 Payroll Register", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":4125,"file_name":"sentinel-cloud-israel-ltd-pension-and-severance-remittance-register-cy-004.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/3.0 Tax/3.5 Payroll Tax and Statutory Remittances/sentinel-cloud-israel-ltd-pension-and-severance-remittance-register-cy-004.xlsx","sheet_count":4,"formulas":0,"formulas_that_differ":0,"sheets":[{"index":0,"name":"00 Cover","rows":25,"columns":2,"column_headers":["Field","Value"],"formulas":0,"formulas_that_differ":0},{"index":1,"name":"01 Rates","rows":7,"columns":6,"column_headers":["Rate Name","Effective From","Effective To","Applies To Product Type","Rate Value","Workbook Formula Use"],"formulas":0,"formulas_that_differ":0},{"index":2,"name":"02 Fund Administrators","rows":6,"columns":6,"column_headers":["Fund Administrator","Role","Products Remitted","Provider Account Number Source","Bank Confirmation Matching Key","Active in CY2023"],"formulas":0,"formulas_that_differ":0},{"index":3,"name":"03 CY2023 Payroll Register","rows":61,"columns":14,"column_headers":["Payroll Month","Reporting Employer","Israel Company Number","Employee Participant Identifier","Employee Payroll ID","Fund Administrator","Product Type","Provider Account Number","Wage Base","Employer Pension Component per Payroll Register","Severance Component per Payroll Register","Employee Deduction Component per Payroll Register","Total Payroll Register Remittance Amount","Payroll Register Source Batch"],"formulas":0,"formulas_that_differ":0}],"sheet_links":[]}
+ ]
+}

@@ -1,0 +1,502 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/7-0-commercial-contracts-and-market-access-7-4-cmo-and-supply-agreements/services",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements",
+ "cluster_phrase": "services",
+ "cluster_slug": "services",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "docx": 1,
+  "eml": 2
+ },
+ "summary": {
+  "text": "3 documents (2 eml, 1 docx) in “7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements” share the phrase “services”. Companies named in many of them: Kestrel Biotherapeutics, Inc. They contain 2 dollar amounts, from $4.8M to $4.8M, and 0 percentages. 11 tables in 1 document. They differ in their subject matter: for example cedarline-microbiology-services-llc-sterility-mycoplasma-and stands out for cedarline, testing, sample, records.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "quality",
+   "kestrel",
+   "biotherapeutics",
+   "notice",
+   "control",
+   "applicable",
+   "related",
+   "supply",
+   "update",
+   "receipt"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 3246,
+   "largest": 136398
+  },
+  "per_document": [
+   {
+    "doc_id": 25726,
+    "file_name": "cedarline-microbiology-services-llc-sterility-mycoplasma-and-endotoxin.docx",
+    "date": null,
+    "distinct_terms": [
+     "cedarline",
+     "testing",
+     "sample",
+     "records",
+     "data",
+     "investigation",
+     "method",
+     "laboratory"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Cedarline Microbiology Services LLC as Microbiology Testing Laboratory",
+      "Related Commercial Agreement",
+      "Preamble",
+      "Recitals"
+     ],
+     "numbers": [],
+     "companies": [
+      "Cedarline Microbiology Services LLC",
+      "This Cedarline Microbiology Services LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25733,
+    "file_name": "harborview-sterile-services-australia-clinical-supply-storage-consent-.eml",
+    "date": null,
+    "distinct_terms": [
+     "australia",
+     "harborview",
+     "storage",
+     "clinical",
+     "corvantis",
+     "australian",
+     "closing",
+     "contracting"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics Australia Pty Ltd.",
+      "Harborview Sterile Services Pty Ltd."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25774,
+    "file_name": "tahoma-lyophilization-services-uroventix-supply-continuity-notice-apri.eml",
+    "date": null,
+    "distinct_terms": [
+     "lyophilization",
+     "uroventix",
+     "tahoma",
+     "slots",
+     "reserved",
+     "artwork",
+     "slot",
+     "post"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Updated approved labeling artwork for Uroventix post-notice batches;",
+      "3. Any requested update to the May through July 2023 batch schedule for slots 12 through 17."
+     ],
+     "numbers": [
+      "$4.75 million",
+      "$4.75 million"
+     ],
+     "companies": [
+      "Tahoma Lyophilization Services Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 2
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$4.75 million",
+    "context": "The reserved Uroventix lyophilization slot fee is $4.75 million. This is the reserved slot fee applicable to the preserved Uroventix lyophilization slots 12 through 17. Invoicing, payment timing, and any associated comme",
+    "link": {
+     "doc_id": 25774,
+     "preview": "http://localhost:8765/view/25774?q=%224.75+million%22",
+     "line": 9
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.75 million",
+    "context": "2. Confirmation of any purchase order or internal reference for the $4.75 million reserved Uroventix lyophilization slot fee; and",
+    "link": {
+     "doc_id": 25774,
+     "preview": "http://localhost:8765/view/25774?q=%224.75+million%22",
+     "line": 14
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$4.8M",
+   "$4.8M"
+  ]
+ },
+ "tables": {
+  "count": 11,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 25726,
+    "file_name": "cedarline-microbiology-services-llc-sterility-mycoplasma-and-endotoxin.docx",
+    "table_index": 3,
+    "rows": 28,
+    "columns": 6,
+    "header": [
+     "Activity",
+     "Kestrel Responsibility",
+     "Cedarline Responsibility",
+     "Joint Responsibility",
+     "Required Documentation",
+     "Notification Timing"
+    ],
+    "first_rows": [
+     [
+      "1. Service Order issuance",
+      "Issue or approve Service Order under the Microbiol",
+      "Review and accept Service Order for laboratory fea",
+      "Clarify scope, method, sample volume and reporting",
+      "Service Order, testing request, purchase order or ",
+      "Before sample shipment or testing initiation."
+     ],
+     [
+      "2. Sample submission instructions",
+      "Own and provide Sample Submission Instructions.",
+      "Review instructions for completeness and feasibili",
+      "Resolve missing or inconsistent instructions.",
+      "Sample submission form, protocol, written instruct",
+      "Before or with shipment."
+     ]
+    ],
+    "introduced_by": "The following RACI-style quality responsibility matrix allocates primary responsibility for recurring activities under this Agreement. “Kest",
+    "summary": "28 rows x 6 columns: Activity, Kestrel Responsibility, Cedarline Responsibility, Joint Responsibility, Required Documentation, Notification Timing",
+    "link": {
+     "doc_id": 25726,
+     "preview": "http://localhost:8765/view/25726?q=%22Activity%22"
+    }
+   },
+   {
+    "doc_id": 25726,
+    "file_name": "cedarline-microbiology-services-llc-sterility-mycoplasma-and-endotoxin.docx",
+    "table_index": 7,
+    "rows": 13,
+    "columns": 7,
+    "header": [
+     "Event",
+     "Initial Cedarline Notification Timeline",
+     "Notification Method",
+     "Kestrel Recipients",
+     "Written Follow-Up",
+     "Investigation Requirement",
+     "Kestrel Decision Point"
+    ],
+    "first_rows": [
+     [
+      "1. Sterility positive or suspected positive",
+      "Targeted within 24 hours of observation.",
+      "Telephone and email.",
+      "Nadia Whitcomb; Kestrel Drug Product Quality; Kest",
+      "Within one business day.",
+      "Cedarline Contamination Investigation and laborato",
+      "Product impact assessment; Batch hold, release, re"
+     ],
+     [
+      "2. Mycoplasma positive or suspected positive",
+      "Targeted within 24 hours of observation.",
+      "Telephone and email.",
+      "Nadia Whitcomb; Kestrel Drug Product Quality; Kest",
+      "Within one business day.",
+      "Cedarline Laboratory Investigation and method/cont",
+      "Product impact assessment; regulatory evaluation; "
+     ]
+    ],
+    "introduced_by": "This Schedule D establishes notification timelines and escalation expectations for critical events. Critical Positive Result notification is",
+    "summary": "13 rows x 7 columns: Event, Initial Cedarline Notification Timeline, Notification Method, Kestrel Recipients, Written Follow-Up, Investigation Requirement",
+    "link": {
+     "doc_id": 25726,
+     "preview": "http://localhost:8765/view/25726?q=%22Event%22"
+    }
+   },
+   {
+    "doc_id": 25726,
+    "file_name": "cedarline-microbiology-services-llc-sterility-mycoplasma-and-endotoxin.docx",
+    "table_index": 10,
+    "rows": 11,
+    "columns": 6,
+    "header": [
+     "Function",
+     "Kestrel Contact",
+     "Cedarline Contact",
+     "Routine Communication Method",
+     "Emergency Communication Method",
+     "Backup Contact Role"
+    ],
+    "first_rows": [
+     [
+      "1. Contract quality owner",
+      "Nadia Whitcomb, Director, Drug Product Quality",
+      "Dr. Leon Hartwell, Laboratory Quality Director",
+      "Email; governance meetings",
+      "Telephone and email",
+      "Kestrel Head of Quality Operations; Cedarline Qual"
+     ],
+     [
+      "2. Sample submission",
+      "Kestrel Quality Operations, Sample Management",
+      "Cedarline Client Services, Sample Accessioning",
+      "Email; sample submission portal",
+      "Telephone and email",
+      "Kestrel Quality Records; Cedarline Accessioning Su"
+     ]
+    ],
+    "introduced_by": "Contacts may be updated by written notice without formal amendment. Routine communication may be conducted by email, secure portal or schedu",
+    "summary": "11 rows x 6 columns: Function, Kestrel Contact, Cedarline Contact, Routine Communication Method, Emergency Communication Method, Backup Contact Role",
+    "link": {
+     "doc_id": 25726,
+     "preview": "http://localhost:8765/view/25726?q=%22Function%22"
+    }
+   },
+   {
+    "doc_id": 25726,
+    "file_name": "cedarline-microbiology-services-llc-sterility-mycoplasma-and-endotoxin.docx",
+    "table_index": 9,
+    "rows": 28,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Investigation number",
+      "__________"
+     ],
+     [
+      "Event type",
+      "OOS / Positive result / Contamination investigatio"
+     ]
+    ],
+    "introduced_by": "This Schedule F provides the standard field structure for Laboratory Investigation reports involving Kestrel samples. Cedarline may use its ",
+    "summary": "28 rows x 2 columns: Field, Entry",
+    "link": {
+     "doc_id": 25726,
+     "preview": "http://localhost:8765/view/25726?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 25726,
+    "file_name": "cedarline-microbiology-services-llc-sterility-mycoplasma-and-endotoxin.docx",
+    "table_index": 8,
+    "rows": 25,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Sponsor and Customer",
+      "Kestrel Biotherapeutics, Inc."
+     ],
+     [
+      "Certificate of Testing number",
+      "__________"
+     ]
+    ],
+    "introduced_by": "Cedarline Microbiology Services LLC Certificate of Testing",
+    "summary": "25 rows x 2 columns: Field, Entry",
+    "link": {
+     "doc_id": 25726,
+     "preview": "http://localhost:8765/view/25726?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 25726,
+    "file_name": "cedarline-microbiology-services-llc-sterility-mycoplasma-and-endotoxin.docx",
+    "table_index": 2,
+    "rows": 5,
+    "columns": 8,
+    "header": [
+     "Test Category",
+     "Covered Kestrel Materials",
+     "Representative Method Basis",
+     "Cedarline Responsibilities",
+     "Kestrel Responsibilities",
+     "Critical Notification Triggers",
+     "Required Records",
+     "Certificate of Testing Fields"
+    ],
+    "first_rows": [
+     [
+      "Sterility Testing",
+      "Biologic and ADC drug substance, drug product, rel",
+      "USP <71>, EP 2.6.1, JP or Kestrel-approved validat",
+      "Validated Method execution; sample preparation; me",
+      "Sample instructions; approved Specifications; meth",
+      "Suspected or confirmed positive growth; invalid te",
+      "Sample receipt records; Chain-of-Custody records; ",
+      "Cedarline laboratory identification; Kestrel sampl"
+     ],
+     [
+      "Mycoplasma Testing",
+      "Biologic and ADC materials where mycoplasma testin",
+      "USP <63>, EP 2.6.7, culture, indicator-cell, NAT o",
+      "Method execution; controls; sample preparation; in",
+      "Sample instructions; approved Specifications; meth",
+      "Suspected or confirmed positive; invalid controls;",
+      "Sample receipt records; Chain-of-Custody records; ",
+      "Kestrel sample ID; accession number; product or pr"
+     ]
+    ],
+    "introduced_by": "This Schedule A describes the primary covered tests, representative method bases, principal responsibilities, critical notification triggers",
+    "summary": "5 rows x 8 columns: Test Category, Covered Kestrel Materials, Representative Method Basis, Cedarline Responsibilities, Kestrel Responsibilities, Critical Notification Triggers",
+    "link": {
+     "doc_id": 25726,
+     "preview": "http://localhost:8765/view/25726?q=%22Test+Category%22"
+    }
+   },
+   {
+    "doc_id": 25726,
+    "file_name": "cedarline-microbiology-services-llc-sterility-mycoplasma-and-endotoxin.docx",
+    "table_index": 6,
+    "rows": 4,
+    "columns": 10,
+    "header": [
+     "Sample ID",
+     "Cedarline Accession Number",
+     "Date and Time",
+     "Person Transferring Custody",
+     "Person Receiving Custody",
+     "Activity Performed",
+     "Storage Condition",
+     "Location",
+     "Comments",
+     "Signature or Electronic Approval"
+    ],
+    "first_rows": [
+     [
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__"
+     ],
+     [
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__"
+     ]
+    ],
+    "introduced_by": "Cedarline’s Chain-of-Custody log or equivalent system will capture each material transfer, sample handling event or sample disposition event",
+    "summary": "4 rows x 10 columns: Sample ID, Cedarline Accession Number, Date and Time, Person Transferring Custody, Person Receiving Custody, Activity Performed",
+    "link": {
+     "doc_id": 25726,
+     "preview": "http://localhost:8765/view/25726?q=%22Sample+ID%22"
+    }
+   },
+   {
+    "doc_id": 25726,
+    "file_name": "cedarline-microbiology-services-llc-sterility-mycoplasma-and-endotoxin.docx",
+    "table_index": 4,
+    "rows": 19,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Kestrel sample ID",
+      "__________"
+     ],
+     [
+      "Product / program",
+      "__________"
+     ]
+    ],
+    "introduced_by": "The Kestrel sample submission form or equivalent written instruction should include the following fields:",
+    "summary": "19 rows x 2 columns: Field, Entry",
+    "link": {
+     "doc_id": 25726,
+     "preview": "http://localhost:8765/view/25726?q=%22Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 25726,
+   "file_name": "cedarline-microbiology-services-llc-sterility-mycoplasma-and-endotoxin.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements/cedarline-microbiology-services-llc-sterility-mycoplasma-and-endotoxin.docx",
+   "preview": "http://localhost:8765/view/25726"
+  },
+  {
+   "doc_id": 25733,
+   "file_name": "harborview-sterile-services-australia-clinical-supply-storage-consent-.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements/harborview-sterile-services-australia-clinical-supply-storage-consent-.eml",
+   "preview": "http://localhost:8765/view/25733"
+  },
+  {
+   "doc_id": 25774,
+   "file_name": "tahoma-lyophilization-services-uroventix-supply-continuity-notice-apri.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements/tahoma-lyophilization-services-uroventix-supply-continuity-notice-apri.eml",
+   "preview": "http://localhost:8765/view/25774"
+  }
+ ],
+ "search_text": "services pharma-pipeline-acquisition 7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements 3 documents (2 eml, 1 docx) in “7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements” share the phrase “services”. Companies named in many of them: Kestrel Biotherapeutics, Inc. They contain 2 dollar amounts, from $4.8M to $4.8M, and 0 percentages. 11 tables in 1 document. They differ in their subject matter: for example cedarline-microbiology-services-llc-sterility-mycoplasma-and stands out for cedarline, testing, sample, records. quality kestrel biotherapeutics notice control applicable related supply update receipt Kestrel Biotherapeutics, Inc."
+}

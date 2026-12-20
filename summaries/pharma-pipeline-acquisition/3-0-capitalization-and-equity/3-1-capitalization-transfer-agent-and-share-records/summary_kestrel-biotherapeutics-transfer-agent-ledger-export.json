@@ -1,0 +1,719 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/3-0-capitalization-and-equity-3-1-capitalization-transfer-agent-and-share-record/kestrel-biotherapeutics-transfer-agent-ledger-export",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "3.0 Capitalization and Equity/3.1 Capitalization Transfer Agent and Share Records",
+ "cluster_phrase": "kestrel biotherapeutics transfer agent ledger export",
+ "cluster_slug": "kestrel-biotherapeutics-transfer-agent-ledger-export",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Capitalization and Equity/3.1 Capitalization Transfer Agent and Share Records” share the phrase “kestrel biotherapeutics transfer agent ledger export”. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 21 formulas (13 agree with the number beside them, 0 differ). They differ in their subject matter: for example kestrel-biotherapeutics-transfer-agent-ledger-export-common- stands out for reserve, shown, cascadia, classifications.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "source",
+   "date",
+   "document",
+   "title",
+   "common"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Ticker",
+    "workbooks": 2
+   },
+   {
+    "name": "Security description",
+    "workbooks": 2
+   },
+   {
+    "name": "Registered nominee holder",
+    "workbooks": 2
+   },
+   {
+    "name": "Reconciliation item",
+    "workbooks": 2
+   },
+   {
+    "name": "Position category",
+    "workbooks": 2
+   },
+   {
+    "name": "ISIN",
+    "workbooks": 2
+   },
+   {
+    "name": "Holder account number",
+    "workbooks": 2
+   },
+   {
+    "name": "CUSIP",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 44655,
+   "largest": 47604
+  },
+  "per_document": [
+   {
+    "doc_id": 24901,
+    "file_name": "kestrel-biotherapeutics-transfer-agent-ledger-export-common-stock-and-.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "reserve",
+     "shown",
+     "cascadia",
+     "classifications",
+     "reported",
+     "none",
+     "matched",
+     "investment"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Mariner Biomedical Holdings LLC",
+      "Juniper Ridge Partners LP",
+      "Linden Family Office LLC"
+     ],
+     "sheets": [
+      "00 Workbook Control",
+      "01 Issuer Security Master",
+      "02 Position Summary",
+      "03 Cede DTC Positions"
+     ]
+    }
+   },
+   {
+    "doc_id": 24902,
+    "file_name": "kestrel-biotherapeutics-transfer-agent-ledger-export-special-meeting-r.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "issued",
+     "unrestricted",
+     "register",
+     "individual",
+     "code",
+     "june",
+     "affiliate",
+     "april"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Argo Capital Partners LP",
+      "Northstar Biotech Ventures III LP",
+      "Cambridge Biomedical Holdings LLC"
+     ],
+     "sheets": [
+      "00_Control_Cover",
+      "01_Parties_Security_Master",
+      "02_Record_Date_Summary",
+      "03_Holder_Position_Detail"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 21,
+  "formula_status": {
+   "ok": 13,
+   "text": 3,
+   "unsupported": 5
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 24901,
+    "file_name": "kestrel-biotherapeutics-transfer-agent-ledger-export-common-stock-and-.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "00 Workbook Control",
+      "rows": 24,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Source or workbook location",
+       "Effective date or as-of date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=0"
+      }
+     },
+     {
+      "name": "01 Issuer Security Master",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "As-of date",
+       "Issuer legal name",
+       "Issuer account role",
+       "Transfer agent",
+       "Registrar",
+       "Security description",
+       "Exchange",
+       "Ticker"
+      ],
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=1"
+      }
+     },
+     {
+      "name": "02 Position Summary",
+      "rows": 14,
+      "columns": 8,
+      "headers": [
+       "Summary line",
+       "Position category",
+       "Shares",
+       "Included in reported common stock outstanding total",
+       "Primary source sheet",
+       "Formula or source reference",
+       "Export identifier",
+       "As-of date"
+      ],
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=2"
+      }
+     },
+     {
+      "name": "03 Cede DTC Positions",
+      "rows": 4,
+      "columns": 13,
+      "headers": [
+       "As-of date",
+       "Issuer account",
+       "Registered nominee holder",
+       "Book-entry system",
+       "Position type",
+       "Security description",
+       "Ticker",
+       "CUSIP"
+      ],
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=3"
+      }
+     },
+     {
+      "name": "04 Registered Holders",
+      "rows": 53,
+      "columns": 16,
+      "headers": [
+       "As-of date",
+       "Issuer account",
+       "Holder account number",
+       "Registered holder name or coded holder label",
+       "Holder classification",
+       "Address country",
+       "Book-entry or certificated status",
+       "Certificate number or DRS reference"
+      ],
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=4"
+      }
+     },
+     {
+      "name": "05 Treasury Positions",
+      "rows": 7,
+      "columns": 13,
+      "headers": [
+       "As-of date",
+       "Issuer account",
+       "Treasury account or position ID",
+       "Position classification",
+       "Security description",
+       "Ticker",
+       "CUSIP",
+       "ISIN"
+      ],
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=5"
+      }
+     },
+     {
+      "name": "06 Reserve Positions",
+      "rows": 13,
+      "columns": 14,
+      "headers": [
+       "As-of date",
+       "Issuer account",
+       "Reserve ID",
+       "Reserve classification",
+       "Ledger line",
+       "Security description",
+       "Ticker",
+       "CUSIP"
+      ],
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=6"
+      }
+     },
+     {
+      "name": "07 Escrow Classifications",
+      "rows": 7,
+      "columns": 19,
+      "headers": [
+       "As-of date",
+       "Issuer account",
+       "Escrow classification ID",
+       "Escrow account label",
+       "Ledger line",
+       "Escrow agent",
+       "Representative",
+       "Company or acquisition reference"
+      ],
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=7"
+      }
+     },
+     {
+      "name": "08 Outstanding Reconciliation",
+      "rows": 20,
+      "columns": 9,
+      "headers": [
+       "Reconciliation item",
+       "Formula description",
+       "Shares",
+       "Included in outstanding formula",
+       "Formula reference",
+       "Expected amount",
+       "Reconciliation result",
+       "As-of date"
+      ],
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=8"
+      }
+     },
+     {
+      "name": "09 Source Roll Forward Links",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Source reference",
+       "Document kind",
+       "Effective or as-of date",
+       "Relationship to this export",
+       "Referenced party or account",
+       "Field carried into this workbook",
+       "Value carried into this workbook",
+       "Workbook sheet using field"
+      ],
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=9"
+      }
+     },
+     {
+      "name": "10 Data Dictionary",
+      "rows": 36,
+      "columns": 5,
+      "headers": [
+       "Field or named range",
+       "Definition",
+       "Permitted values or format",
+       "Used on sheets",
+       "Calculation role"
+      ],
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 13,
+     "text": 3,
+     "unsupported": 5
+    },
+    "formulas": [
+     {
+      "sheet": "02 Position Summary",
+      "sheet_index": 2,
+      "cell": "F2",
+      "formula": "=SUMIFS('03 Cede DTC Positions'!J:J,'03 Cede DTC Positions'!K:K,\"Included\")",
+      "status": "ok",
+      "result": "173028440 (173,028,440)",
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=2"
+      }
+     },
+     {
+      "sheet": "02 Position Summary",
+      "sheet_index": 2,
+      "cell": "F3",
+      "formula": "=SUMIFS('04 Registered Holders'!J:J,'04 Registered Holders'!K:K,\"Included\")",
+      "status": "ok",
+      "result": "4713578 (4,713,578)",
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=2"
+      }
+     },
+     {
+      "sheet": "08 Outstanding Reconciliation",
+      "sheet_index": 8,
+      "cell": "E2",
+      "formula": "=SUMIFS('03 Cede DTC Positions'!J:J,'03 Cede DTC Positions'!K:K,\"Included\")",
+      "status": "ok",
+      "result": "173028440 (173,028,440)",
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=8"
+      }
+     },
+     {
+      "sheet": "08 Outstanding Reconciliation",
+      "sheet_index": 8,
+      "cell": "E3",
+      "formula": "=SUMIFS('04 Registered Holders'!J:J,'04 Registered Holders'!K:K,\"Included\")",
+      "status": "ok",
+      "result": "4713578 (4,713,578)",
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=8"
+      }
+     },
+     {
+      "sheet": "08 Outstanding Reconciliation",
+      "sheet_index": 8,
+      "cell": "E4",
+      "formula": "=173028440+4713578",
+      "status": "ok",
+      "result": "177742018 (177,742,018)",
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=8"
+      }
+     },
+     {
+      "sheet": "08 Outstanding Reconciliation",
+      "sheet_index": 8,
+      "cell": "E6",
+      "formula": "=177742018-177742018",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 24901,
+       "preview": "http://localhost:8765/view/24901",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24901&idx=8"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 24902,
+    "file_name": "kestrel-biotherapeutics-transfer-agent-ledger-export-special-meeting-r.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "00_Control_Cover",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Workbook Field",
+       "Workbook Value",
+       "Display Format",
+       "Linked Sheet or Cell"
+      ],
+      "link": {
+       "doc_id": 24902,
+       "preview": "http://localhost:8765/view/24902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24902&idx=0"
+      }
+     },
+     {
+      "name": "01_Parties_Security_Master",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Legal Name",
+       "Short Name",
+       "Role",
+       "Security or Identifier Type",
+       "Identifier Value",
+       "Applicable Date",
+       "Ledger Role Description"
+      ],
+      "link": {
+       "doc_id": 24902,
+       "preview": "http://localhost:8765/view/24902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24902&idx=1"
+      }
+     },
+     {
+      "name": "02_Record_Date_Summary",
+      "rows": 10,
+      "columns": 15,
+      "headers": [
+       "Record Date",
+       "Special Meeting Date",
+       "Position Category",
+       "Registered Holder or Population",
+       "Depository Indicator",
+       "Holder Account Count",
+       "Book-Entry Shares",
+       "Certificate Shares"
+      ],
+      "link": {
+       "doc_id": 24902,
+       "preview": "http://localhost:8765/view/24902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24902&idx=2"
+      }
+     },
+     {
+      "name": "03_Holder_Position_Detail",
+      "rows": 62,
+      "columns": 24,
+      "headers": [
+       "Record Date",
+       "Holder Account Number",
+       "Holder Registration Name",
+       "Holder Type",
+       "DTC Indicator",
+       "Depository or Nominee",
+       "Security Description",
+       "Ticker"
+      ],
+      "link": {
+       "doc_id": 24902,
+       "preview": "http://localhost:8765/view/24902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24902&idx=3"
+      }
+     },
+     {
+      "name": "04_DTC_Nominee_Aggregate",
+      "rows": 2,
+      "columns": 14,
+      "headers": [
+       "Record Date",
+       "Holder Account Number",
+       "Registered Nominee Holder",
+       "Depository",
+       "Security Description",
+       "Ticker",
+       "CUSIP",
+       "ISIN"
+      ],
+      "link": {
+       "doc_id": 24902,
+       "preview": "http://localhost:8765/view/24902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24902&idx=4"
+      }
+     },
+     {
+      "name": "05_Registered_Non_DTC_Rollup",
+      "rows": 8,
+      "columns": 14,
+      "headers": [
+       "Record Date",
+       "Holder Population",
+       "DTC Indicator",
+       "Position Status",
+       "Restriction Code Group",
+       "Holder Account Count",
+       "Book-Entry Shares",
+       "Certificate Shares"
+      ],
+      "link": {
+       "doc_id": 24902,
+       "preview": "http://localhost:8765/view/24902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24902&idx=5"
+      }
+     },
+     {
+      "name": "06_Certificate_Register",
+      "rows": 32,
+      "columns": 16,
+      "headers": [
+       "Record Date",
+       "Holder Account Number",
+       "Holder Registration Name",
+       "Certificate Number",
+       "Certificate Shares",
+       "Certificate Issue Date",
+       "Certificate Status",
+       "Restriction Code"
+      ],
+      "link": {
+       "doc_id": 24902,
+       "preview": "http://localhost:8765/view/24902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24902&idx=6"
+      }
+     },
+     {
+      "name": "07_Restriction_Status_Codes",
+      "rows": 17,
+      "columns": 5,
+      "headers": [
+       "Code Type",
+       "Code",
+       "Description",
+       "Applies To Sheet",
+       "Voting Entitlement Treatment"
+      ],
+      "link": {
+       "doc_id": 24902,
+       "preview": "http://localhost:8765/view/24902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24902&idx=7"
+      }
+     },
+     {
+      "name": "08_Voting_Entitlement",
+      "rows": 4,
+      "columns": 15,
+      "headers": [
+       "Record Date",
+       "Special Meeting Date",
+       "Holder Account Number",
+       "Holder Registration Name",
+       "Holder Category",
+       "DTC Indicator",
+       "Security Description",
+       "Ticker"
+      ],
+      "link": {
+       "doc_id": 24902,
+       "preview": "http://localhost:8765/view/24902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24902&idx=8"
+      }
+     },
+     {
+      "name": "09_Reconciliation",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Reconciliation Item",
+       "Record-Date Amount",
+       "Workbook Formula Amount",
+       "Difference",
+       "Record Date",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 24902,
+       "preview": "http://localhost:8765/view/24902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24902&idx=9"
+      }
+     },
+     {
+      "name": "10_Export_Field_Map",
+      "rows": 42,
+      "columns": 6,
+      "headers": [
+       "Export Field Name",
+       "Data Type",
+       "Required in Export",
+       "Primary Sheet",
+       "Source or Calculation",
+       "Field Description"
+      ],
+      "link": {
+       "doc_id": 24902,
+       "preview": "http://localhost:8765/view/24902",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24902&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 24901,
+   "file_name": "kestrel-biotherapeutics-transfer-agent-ledger-export-common-stock-and-.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/3.0 Capitalization and Equity/3.1 Capitalization Transfer Agent and Share Records/kestrel-biotherapeutics-transfer-agent-ledger-export-common-stock-and-.xlsx",
+   "preview": "http://localhost:8765/view/24901"
+  },
+  {
+   "doc_id": 24902,
+   "file_name": "kestrel-biotherapeutics-transfer-agent-ledger-export-special-meeting-r.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/3.0 Capitalization and Equity/3.1 Capitalization Transfer Agent and Share Records/kestrel-biotherapeutics-transfer-agent-ledger-export-special-meeting-r.xlsx",
+   "preview": "http://localhost:8765/view/24902"
+  }
+ ],
+ "search_text": "kestrel biotherapeutics transfer agent ledger export pharma-pipeline-acquisition 3.0 Capitalization and Equity/3.1 Capitalization Transfer Agent and Share Records 2 documents (2 xlsx) in “3.0 Capitalization and Equity/3.1 Capitalization Transfer Agent and Share Records” share the phrase “kestrel biotherapeutics transfer agent ledger export”. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 21 formulas (13 agree with the number beside them, 0 differ). They differ in their subject matter: for example kestrel-biotherapeutics-transfer-agent-ledger-export-common- stands out for reserve, shown, cascadia, classifications. workbook control field text value source date document title common Kestrel Biotherapeutics, Inc."
+}

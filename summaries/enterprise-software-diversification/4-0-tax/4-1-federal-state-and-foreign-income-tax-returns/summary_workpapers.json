@@ -1,0 +1,782 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/4-0-tax-4-1-federal-state-and-foreign-income-tax-returns/workpapers",
+ "deal": "enterprise-software-diversification",
+ "folder": "4.0 Tax/4.1 Federal State and Foreign Income Tax Returns",
+ "cluster_phrase": "workpapers",
+ "cluster_slug": "workpapers",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Tax/4.1 Federal State and Foreign Income Tax Returns” share the phrase “workpapers”. They run from 2022 to 2023. Companies named in many of them: Novavault Systems, Inc., Novavault Systems Inc. 2 workbooks with 60 formulas (5 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-gilti-foreign-tax-credit-and-subpart-f-provision-work stands out for gilti, foreign, tested, general.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "percentage",
+   "source",
+   "reference",
+   "document",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Novavault Systems Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Entity Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Difference",
+    "workbooks": 2
+   },
+   {
+    "name": "Destination Sheet",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 32834,
+   "largest": 90857
+  },
+  "per_document": [
+   {
+    "doc_id": 8008,
+    "file_name": "fy2022-gilti-foreign-tax-credit-and-subpart-f-provision-workpapers.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "gilti",
+     "foreign",
+     "tested",
+     "general",
+     "subpart",
+     "ireland",
+     "ptep",
+     "international"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault International Holdings B.V.",
+      "Novavault IP Licensing Ltd.",
+      "Novavault Ireland Ltd."
+     ],
+     "sheets": [
+      "00 Cover",
+      "01 Source Index",
+      "02 Entity Ownership",
+      "03 CFC Novavault BV"
+     ]
+    }
+   },
+   {
+    "doc_id": 8016,
+    "file_name": "fy2023-onyxguard-sub-pre-acquisition-nol-deferred-tax-asset-workpapers.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "onyxguard",
+     "acquisition",
+     "security",
+     "valuation",
+     "allowance",
+     "nols",
+     "preacq",
+     "footnote"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Onyxguard Security, LLC"
+     ],
+     "sheets": [
+      "Cover_Page",
+      "Entity_Scope",
+      "Source_Index",
+      "Attribute_Origin"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 60,
+  "formula_status": {
+   "ok": 5,
+   "text": 50,
+   "unsupported": 5
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 8025,
+    "refs": 62,
+    "link": {
+     "doc_id": 8025,
+     "preview": "http://localhost:8765/view/8025"
+    }
+   },
+   {
+    "doc_id": 8020,
+    "refs": 3,
+    "link": {
+     "doc_id": 8020,
+     "preview": "http://localhost:8765/view/8020"
+    }
+   },
+   {
+    "doc_id": 8019,
+    "refs": 3,
+    "link": {
+     "doc_id": 8019,
+     "preview": "http://localhost:8765/view/8019"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 8008,
+    "file_name": "fy2022-gilti-foreign-tax-credit-and-subpart-f-provision-workpapers.xlsx",
+    "sheet_count": 23,
+    "sheets": [
+     {
+      "name": "00 Cover",
+      "rows": 26,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source or Reference"
+      ],
+      "link": {
+       "doc_id": 8008,
+       "preview": "http://localhost:8765/view/8008",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8008&idx=0"
+      }
+     },
+     {
+      "name": "01 Source Index",
+      "rows": 26,
+      "columns": 6,
+      "headers": [
+       "Source ID",
+       "Source Document or Schedule",
+       "Source Period",
+       "Key Data Used",
+       "Destination Sheet",
+       "Reference Field"
+      ],
+      "link": {
+       "doc_id": 8008,
+       "preview": "http://localhost:8765/view/8008",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8008&idx=1"
+      }
+     },
+     {
+      "name": "02 Entity Ownership",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Entity Legal Name",
+       "Short Name",
+       "Entity Type",
+       "Jurisdiction",
+       "Parent",
+       "Ultimate U.S. Shareholder",
+       "Identifier Type",
+       "Identifier Value"
+      ],
+      "link": {
+       "doc_id": 8008,
+       "preview": "http://localhost:8765/view/8008",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8008&idx=2"
+      }
+     },
+     {
+      "name": "03 CFC Novavault BV",
+      "rows": 31,
+      "columns": 5,
+      "headers": [
+       "Summary Field",
+       "Value or Amount",
+       "Source ID",
+       "Tax Provision Use",
+       "Destination Sheet"
+      ],
+      "link": {
+       "doc_id": 8008,
+       "preview": "http://localhost:8765/view/8008",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8008&idx=3"
+      }
+     },
+     {
+      "name": "04 CFC Novavault IP",
+      "rows": 31,
+      "columns": 5,
+      "headers": [
+       "Summary Field",
+       "Value or Amount",
+       "Source ID",
+       "Tax Provision Use",
+       "Destination Sheet"
+      ],
+      "link": {
+       "doc_id": 8008,
+       "preview": "http://localhost:8765/view/8008",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8008&idx=4"
+      }
+     },
+     {
+      "name": "05 CFC Novavault Ireland",
+      "rows": 31,
+      "columns": 5,
+      "headers": [
+       "Summary Field",
+       "Value or Amount",
+       "Source ID",
+       "Tax Provision Use",
+       "Destination Sheet"
+      ],
+      "link": {
+       "doc_id": 8008,
+       "preview": "http://localhost:8765/view/8008",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8008&idx=5"
+      }
+     },
+     {
+      "name": "06 E&P Inputs",
+      "rows": 61,
+      "columns": 9,
+      "headers": [
+       "Input ID",
+       "CFC",
+       "Income Statement or E&P Category",
+       "Book Amount",
+       "U.S. Tax Adjustment",
+       "E&P Adjustment",
+       "U.S. Tax E&P Amount",
+       "FTC Basket"
+      ],
+      "link": {
+       "doc_id": 8008,
+       "preview": "http://localhost:8765/view/8008",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8008&idx=6"
+      }
+     },
+     {
+      "name": "07 Tested Income",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Line ID",
+       "CFC",
+       "Gross Tested Income",
+       "Exclusions from Tested Income",
+       "Allocable Deductions",
+       "Tested Income / (Loss)",
+       "Foreign Taxes Allocable to Tested Income",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 8008,
+       "preview": "http://localhost:8765/view/8008",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8008&idx=7"
+      }
+     },
+     {
+      "name": "08 QBAI Interest",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Line ID",
+       "CFC",
+       "Tested QBAI",
+       "Tested Interest Expense",
+       "Tested Interest Income",
+       "Specified Interest Expense",
+       "Source",
+       "Destination Sheet"
+      ],
+      "link": {
+       "doc_id": 8008,
+       "preview": "http://localhost:8765/view/8008",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8008&idx=8"
+      }
+     },
+     {
+      "name": "09 GILTI Inclusion",
+      "rows": 21,
+      "columns": 6,
+      "headers": [
+       "Line ID",
+       "Calculation Line",
+       "Amount or Rate",
+       "Formula",
+       "Source",
+       "Destination"
+      ],
+      "link": {
+       "doc_id": 8008,
+       "preview": "http://localhost:8765/view/8008",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8008&idx=9"
+      }
+     },
+     {
+      "name": "10 Sec 78 960 Credits",
+      "rows": 16,
+      "columns": 10,
+      "headers": [
+       "Line ID",
+       "CFC",
+       "FTC Basket",
+       "Foreign Income Taxes",
+       "Inclusion Type",
+       "Applicable Percentage",
+       "Section 78 Gross-Up",
+       "Section 960 Deemed-Paid Credit"
+      ],
+      "link": {
+       "doc_id": 8008,
+       "preview": "http://localhost:8765/view/8008",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8008&idx=10"
+      }
+     },
+     {
+      "name": "11 FTC Basket Map",
+      "rows": 31,
+      "columns": 10,
+      "headers": [
+       "Basket Map ID",
+       "CFC",
+       "FTC Basket",
+       "Income Group",
+       "Gross Foreign-Source Income",
+       "Deductions Allocated and Apportioned",
+       "Foreign-Source Taxable Income",
+       "Foreign Taxes Assigned"
+      ],
+      "link": {
+       "doc_id": 8008,
+       "preview": "http://localhost:8765/view/8008",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8008&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 8016,
+    "file_name": "fy2023-onyxguard-sub-pre-acquisition-nol-deferred-tax-asset-workpapers.xlsx",
+    "sheet_count": 15,
+    "sheets": [
+     {
+      "name": "Cover_Page",
+      "rows": 21,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=0"
+      }
+     },
+     {
+      "name": "Entity_Scope",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Legal Entity",
+       "Short Name",
+       "EIN",
+       "Entity Type",
+       "Jurisdiction",
+       "Provision Role",
+       "Parent Entity",
+       "Consolidated Tax Group Inclusion"
+      ],
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=1"
+      }
+     },
+     {
+      "name": "Source_Index",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Source Document",
+       "Source Tab / Section",
+       "Source Date / Period",
+       "Source Data Point",
+       "Amount / Rate / Identifier",
+       "Destination Sheet",
+       "Link / Formula Reference (formula/text)"
+      ],
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=2"
+      }
+     },
+     {
+      "name": "Attribute_Origin",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Attribute Pool",
+       "Entity",
+       "Origin Period",
+       "Acquisition Date",
+       "Pre-Acquisition Cutoff",
+       "Transaction Source Reference",
+       "Federal Return Source Reference",
+       "Carryforward Character"
+      ],
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=3"
+      }
+     },
+     {
+      "name": "Opening_Balance_TieOut",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Source Return Year",
+       "Tax Period",
+       "Source Document",
+       "Source Schedule / Workpaper",
+       "Entity",
+       "Attribute Type",
+       "Source Ending Carryforward USD",
+       "Reclass / Mapping Adjustment USD"
+      ],
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=4"
+      }
+     },
+     {
+      "name": "PreAcq_NOL_Rollforward",
+      "rows": 8,
+      "columns": 12,
+      "headers": [
+       "Period / Vintage",
+       "Entity",
+       "Attribute Type",
+       "Beginning NOL Carryforward USD",
+       "Current-Year Generation USD",
+       "Current-Year Utilization USD",
+       "Expirations / Adjustments USD",
+       "Ending NOL Carryforward USD"
+      ],
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=5"
+      }
+     },
+     {
+      "name": "Section382_Limitation",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Limitation Pool",
+       "Entity",
+       "Acquisition Date",
+       "Source Document / Workpaper",
+       "Schedule Note",
+       "Beginning Available NOL USD",
+       "Annual Limitation Used USD",
+       "Current-Year NOL Utilization USD"
+      ],
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=6"
+      }
+     },
+     {
+      "name": "Federal_Return_TieOut",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Return Year",
+       "Tax Period",
+       "Source Document",
+       "Source Section / Schedule",
+       "Entity",
+       "Attribute / Data Point",
+       "Source Amount / Status",
+       "Workbook Destination"
+      ],
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=7"
+      }
+     },
+     {
+      "name": "DTA_Calculation",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Deferred Tax Asset Line Item",
+       "Entity",
+       "Ending NOL Carryforward USD",
+       "Federal Statutory Tax Rate",
+       "Gross Deferred Tax Asset USD",
+       "Valuation Allowance USD",
+       "Net Deferred Tax Asset USD",
+       "Source Tab"
+      ],
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=8"
+      }
+     },
+     {
+      "name": "Valuation_Allowance",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "DTA Category",
+       "Entity",
+       "Jurisdiction Group",
+       "Opening Valuation Allowance USD",
+       "Additions USD",
+       "Releases USD",
+       "FX / Other USD",
+       "Ending Valuation Allowance USD"
+      ],
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=9"
+      }
+     },
+     {
+      "name": "Tax_Attributes_Link",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Attribute Type",
+       "Jurisdiction Group",
+       "Entity",
+       "Opening Balance USD",
+       "FY2023 Additions USD",
+       "FY2023 Utilization USD",
+       "Expirations / Adjustments USD",
+       "Ending Balance USD"
+      ],
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=10"
+      }
+     },
+     {
+      "name": "ASC740_Reconciliation",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Reconciliation Line Item",
+       "Source Sheet",
+       "Source Amount USD",
+       "ASC 740 Workbook",
+       "ASC 740 Tab",
+       "ASC 740 Line Item",
+       "ASC 740 Amount USD",
+       "Difference USD"
+      ],
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 5,
+     "text": 50,
+     "unsupported": 5
+    },
+    "formulas": [
+     {
+      "sheet": "Opening_Balance_TieOut",
+      "sheet_index": 4,
+      "cell": "K7",
+      "formula": "=551800000-(552800000-1000000)",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=4"
+      }
+     },
+     {
+      "sheet": "DTA_Calculation",
+      "sheet_index": 8,
+      "cell": "J4",
+      "formula": "=514200000 - 514200000",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=8"
+      }
+     },
+     {
+      "sheet": "DTA_Calculation",
+      "sheet_index": 8,
+      "cell": "J5",
+      "formula": "=21.0% - 21.0%",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=8"
+      }
+     },
+     {
+      "sheet": "DTA_Calculation",
+      "sheet_index": 8,
+      "cell": "J6",
+      "formula": "=514200000 * 21.0%",
+      "status": "ok",
+      "result": "107982000 (107,982,000)",
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=8"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 14,
+      "cell": "C8",
+      "formula": "=514200000 * 21.0%",
+      "status": "ok",
+      "result": "107982000 (107,982,000)",
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=14"
+      }
+     },
+     {
+      "sheet": "Opening_Balance_TieOut",
+      "sheet_index": 4,
+      "cell": "K2",
+      "formula": "=Opening Carryforward - (Source Ending Carryforward + Reclass / Mapping Adjustment)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 8016,
+       "preview": "http://localhost:8765/view/8016",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8016&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 8008,
+   "file_name": "fy2022-gilti-foreign-tax-credit-and-subpart-f-provision-workpapers.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/4.0 Tax/4.1 Federal State and Foreign Income Tax Returns/fy2022-gilti-foreign-tax-credit-and-subpart-f-provision-workpapers.xlsx",
+   "preview": "http://localhost:8765/view/8008"
+  },
+  {
+   "doc_id": 8016,
+   "file_name": "fy2023-onyxguard-sub-pre-acquisition-nol-deferred-tax-asset-workpapers.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/4.0 Tax/4.1 Federal State and Foreign Income Tax Returns/fy2023-onyxguard-sub-pre-acquisition-nol-deferred-tax-asset-workpapers.xlsx",
+   "preview": "http://localhost:8765/view/8016"
+  }
+ ],
+ "search_text": "workpapers enterprise-software-diversification 4.0 Tax/4.1 Federal State and Foreign Income Tax Returns 2 documents (2 xlsx) in “4.0 Tax/4.1 Federal State and Foreign Income Tax Returns” share the phrase “workpapers”. They run from 2022 to 2023. Companies named in many of them: Novavault Systems, Inc., Novavault Systems Inc. 2 workbooks with 60 formulas (5 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-gilti-foreign-tax-credit-and-subpart-f-provision-work stands out for gilti, foreign, tested, general. cover field text value date percentage source reference document title Novavault Systems, Inc. Novavault Systems Inc."
+}

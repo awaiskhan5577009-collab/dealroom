@@ -1,0 +1,653 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/9-0-tax-9-2-state-apportionment-sales-and-use-tax/maintenance-invoice",
+ "deal": "aerospace-vertical-integration",
+ "folder": "9.0 Tax/9.2 State Apportionment Sales and Use Tax",
+ "cluster_phrase": "maintenance invoice",
+ "cluster_slug": "maintenance-invoice",
+ "parent_cluster": "invoice",
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "docx": 3
+ },
+ "summary": {
+  "text": "3 documents (3 docx) in “9.0 Tax/9.2 State Apportionment Sales and Use Tax” share the phrase “maintenance invoice”. Companies named in many of them: Prairie Aerostructures Kinston LLC. Wording they share: “9.0 Tax/9.2 State Apportionment Sales and Use Tax” They contain 246 dollar amounts, from $12,000 to $1.4M, and 2 percentages. 126 tables in 3 documents; a layout with columns tax coding field, detail repeats in 2 documents. They differ in their subject matter: for example bluegrass-maintenance-services-mcalester-facility-maintenanc stands out for mcalester, plant, nacelle, labor.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "services",
+   "facility",
+   "service",
+   "support",
+   "file",
+   "control",
+   "packet",
+   "maintained",
+   "prairie",
+   "aerostructures"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "9.0 Tax/9.2 State Apportionment Sales and Use Tax",
+    "documents": 3,
+    "link": {
+     "doc_id": 2732,
+     "preview": "http://localhost:8765/view/2732?q=%229.0+Tax9.2+State+Apportionment+Sales+and+Use+Tax%22",
+     "line": 10
+    }
+   },
+   {
+    "text": "Prairie Kinston Composite Center, 2705 Piper Way, Kinston, NC 28504",
+    "documents": 2,
+    "link": {
+     "doc_id": 2736,
+     "preview": "http://localhost:8765/view/2736?q=%22Prairie+Kinston+Composite+Center+2705+Piper+Way+Kinston%22",
+     "line": 20
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Prairie Aerostructures Kinston LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "$0.00",
+    "kind": "money",
+    "documents": 2,
+    "context": "$0.00",
+    "link": {
+     "doc_id": 2732,
+     "preview": "http://localhost:8765/view/2732?q=%220.00%22",
+     "line": 40
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 29337,
+   "largest": 40120
+  },
+  "per_document": [
+   {
+    "doc_id": 2732,
+    "file_name": "bluegrass-maintenance-services-mcalester-facility-maintenance-invoice-.docx",
+    "date": null,
+    "distinct_terms": [
+     "mcalester",
+     "plant",
+     "nacelle",
+     "labor",
+     "bluegrass",
+     "operating",
+     "mcal",
+     "face"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "AP File Control Sheet",
+      "OK-SVC-NONTAX",
+      "Document Control and Index",
+      "1.  Invoice Header and Transaction Summary."
+     ],
+     "numbers": [
+      "$312,780.00",
+      "$312,780.00",
+      "$312,780.00",
+      "$312,780.00"
+     ],
+     "companies": [
+      "Prairie Aerostructures Operating LLC",
+      "Bluegrass Maintenance Services LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 2736,
+    "file_name": "carolina-cleanroom-services-kinston-cleanroom-maintenance-invoice-ccs-.docx",
+    "date": null,
+    "distinct_terms": [
+     "cleanroom",
+     "kinston",
+     "layup",
+     "certification",
+     "filter",
+     "composite",
+     "carolina",
+     "replacement"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "PO-KIN-FAC-240317",
+      "SA-KIN-CCS-240614",
+      "SES-KIN-240614-01",
+      "AP-VCH-KIN-2406-0614"
+     ],
+     "numbers": [
+      "$438,000.00",
+      "$438,000.00",
+      "$438,000.00",
+      "$438,000.00"
+     ],
+     "companies": [
+      "Carolina Cleanroom Services LLC",
+      "Supports Prairie Aerostructures Kinston LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 2785,
+    "file_name": "precision-autoclave-services-kinston-autoclave-maintenance-invoice-pas.docx",
+    "date": null,
+    "distinct_terms": [
+     "autoclave",
+     "calibration",
+     "kinston",
+     "precision",
+     "preventive",
+     "report",
+     "taxed",
+     "composite"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "NC-TAXED-SERVICE",
+      "Accounts Payable / Indirect Tax Support Packet",
+      "POM-KIN-2024-0529-PAS",
+      "WO-KIN-AUTO-2024-0524-PM"
+     ],
+     "numbers": [
+      "$1,280,000",
+      "$85,600",
+      "$1,365,600",
+      "$1,280,000"
+     ],
+     "companies": [
+      "Precision Autoclave Services LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 246,
+   "quantity": 1,
+   "percent": 2
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$1,365,600",
+    "context": "$1,365,600",
+    "link": {
+     "doc_id": 2785,
+     "preview": "http://localhost:8765/view/2785?q=%221365600%22",
+     "line": 38
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,365,600",
+    "context": "The invoice reflects a single fixed-price service event for autoclave preventive maintenance and calibration support at the Kinston facility. The vendor charged sales tax of $85,600 on service charges of $1,280,000, resu",
+    "link": {
+     "doc_id": 2785,
+     "preview": "http://localhost:8765/view/2785?q=%221365600%22",
+     "line": 153
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,365,600",
+    "context": "The purchase-order match reference for the invoice line is POM-KIN-2024-0529-PAS. The matched service amount before tax is $1,280,000, with vendor-charged sales tax of $85,600 and a total voucher amount of $1,365,600.",
+    "link": {
+     "doc_id": 2785,
+     "preview": "http://localhost:8765/view/2785?q=%221365600%22",
+     "line": 261
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,365,600",
+    "context": "Invoice PAS-24-0529 was coded as a North Carolina taxable service invoice because Precision Autoclave Services LLC charged sales tax on autoclave preventive maintenance and calibration support performed at the Kinston Co",
+    "link": {
+     "doc_id": 2785,
+     "preview": "http://localhost:8765/view/2785?q=%221365600%22",
+     "line": 320
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,365,600",
+    "context": "Invoice PAS-24-0529 was posted as a Kinston maintenance and calibration service invoice. The service charge of $1,280,000 was posted to the AP voucher, and vendor-charged sales tax of $85,600 was posted separately using ",
+    "link": {
+     "doc_id": 2785,
+     "preview": "http://localhost:8765/view/2785?q=%221365600%22",
+     "line": 550
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,365,600",
+    "context": "NC-TAXED-SERVICE, $1,280,000 service charges, $85,600 sales tax, $1,365,600 total",
+    "link": {
+     "doc_id": 2785,
+     "preview": "http://localhost:8765/view/2785?q=%221365600%22",
+     "line": 603
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,365,600",
+    "context": "The PO match confirms that invoice PAS-24-0529 was matched to the authorized PO line and release. The matched invoice amount before tax is $1,280,000, and the invoice tax amount of $85,600 was posted separately. The tota",
+    "link": {
+     "doc_id": 2785,
+     "preview": "http://localhost:8765/view/2785?q=%221365600%22",
+     "line": 761
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,365,600,",
+    "context": "Vendor-charged sales tax was recorded in AP using the North Carolina taxable service code NC-TAXED-SERVICE. The support packet ties the AP posting to the vendor invoice, purchase-order match, and work-order acceptance re",
+    "link": {
+     "doc_id": 2785,
+     "preview": "http://localhost:8765/view/2785?q=%221365600%22",
+     "line": 951
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,280,000",
+    "context": "$1,280,000",
+    "link": {
+     "doc_id": 2785,
+     "preview": "http://localhost:8765/view/2785?q=%221280000%22",
+     "line": 34
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,280,000,",
+    "context": "The invoice reflects a single fixed-price service event for autoclave preventive maintenance and calibration support at the Kinston facility. The vendor charged sales tax of $85,600 on service charges of $1,280,000, resu",
+    "link": {
+     "doc_id": 2785,
+     "preview": "http://localhost:8765/view/2785?q=%221280000%22",
+     "line": 153
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,280,000,",
+    "context": "The purchase-order match reference for the invoice line is POM-KIN-2024-0529-PAS. The matched service amount before tax is $1,280,000, with vendor-charged sales tax of $85,600 and a total voucher amount of $1,365,600.",
+    "link": {
+     "doc_id": 2785,
+     "preview": "http://localhost:8765/view/2785?q=%221280000%22",
+     "line": 261
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,280,000",
+    "context": "The effective tax percentage shown above is calculated based on vendor-charged sales tax of $85,600 divided by taxable service charges of $1,280,000. AP posted the vendor-charged amount shown on the invoice rather than a",
+    "link": {
+     "doc_id": 2785,
+     "preview": "http://localhost:8765/view/2785?q=%221280000%22",
+     "line": 292
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "100%",
+    "occurrences": 1
+   },
+   {
+    "text": "6.6875%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$12,000",
+   "$1.4M"
+  ]
+ },
+ "tables": {
+  "count": 126,
+  "documents_with_tables": 3,
+  "largest": [
+   {
+    "doc_id": 2732,
+    "file_name": "bluegrass-maintenance-services-mcalester-facility-maintenance-invoice-.docx",
+    "table_index": 17,
+    "rows": 6,
+    "columns": 7,
+    "header": [
+     "Work-Order Reference",
+     "Acceptance Reference",
+     "Service Dates",
+     "Work Description",
+     "Amount Allocated",
+     "Acceptance Date",
+     "Acceptance Status"
+    ],
+    "first_rows": [
+     [
+      "MCN-PM-24-0607-01",
+      "MCAL-WOA-2024-0603-017",
+      "2024-05-20 through 2024-06-03",
+      "Preventive facilities maintenance, HVAC checks, ex",
+      "$128,500.00",
+      "2024-06-03",
+      "Accepted complete"
+     ],
+     [
+      "MCN-PM-24-0607-02",
+      "MCAL-WOA-2024-0604-009",
+      "2024-05-28 through 2024-06-04",
+      "Preventive maintenance for compressed-air headers,",
+      "$84,250.00",
+      "2024-06-04",
+      "Accepted complete"
+     ]
+    ],
+    "introduced_by": "4.2 Work-Order Acceptance Reference Table",
+    "summary": "6 rows x 7 columns: Work-Order Reference, Acceptance Reference, Service Dates, Work Description, Amount Allocated, Acceptance Date",
+    "link": {
+     "doc_id": 2732,
+     "preview": "http://localhost:8765/view/2732?q=%22Work-Order+Reference%22"
+    }
+   },
+   {
+    "doc_id": 2736,
+    "file_name": "carolina-cleanroom-services-kinston-cleanroom-maintenance-invoice-ccs-.docx",
+    "table_index": 20,
+    "rows": 21,
+    "columns": 2,
+    "header": [
+     "AP Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Vendor",
+      "Carolina Cleanroom Services LLC"
+     ],
+     [
+      "Invoice recipient",
+      "Prairie Aerostructures Kinston LLC"
+     ]
+    ],
+    "introduced_by": "AP Coding Table",
+    "summary": "21 rows x 2 columns: AP Field, Entry",
+    "link": {
+     "doc_id": 2736,
+     "preview": "http://localhost:8765/view/2736?q=%22AP+Field%22"
+    }
+   },
+   {
+    "doc_id": 2736,
+    "file_name": "carolina-cleanroom-services-kinston-cleanroom-maintenance-invoice-ccs-.docx",
+    "table_index": 41,
+    "rows": 21,
+    "columns": 2,
+    "header": [
+     "AP Extract Field",
+     "Record Value"
+    ],
+    "first_rows": [
+     [
+      "Vendor",
+      "Carolina Cleanroom Services LLC"
+     ],
+     [
+      "Invoice recipient",
+      "Prairie Aerostructures Kinston LLC"
+     ]
+    ],
+    "introduced_by": "AP Coding Extract — Invoice CCS-24-0614",
+    "summary": "21 rows x 2 columns: AP Extract Field, Record Value",
+    "link": {
+     "doc_id": 2736,
+     "preview": "http://localhost:8765/view/2736?q=%22AP+Extract+Field%22"
+    }
+   },
+   {
+    "doc_id": 2736,
+    "file_name": "carolina-cleanroom-services-kinston-cleanroom-maintenance-invoice-ccs-.docx",
+    "table_index": 43,
+    "rows": 8,
+    "columns": 5,
+    "header": [
+     "Attachment Name",
+     "Reference Number",
+     "Date",
+     "Present in Packet",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Vendor invoice",
+      "CCS-24-0614",
+      "2024-06-14",
+      "Yes",
+      "Invoice from Carolina Cleanroom Services LLC to Pr"
+     ],
+     [
+      "Purchase order",
+      "PO-KIN-FAC-240317",
+      "2024-05-29",
+      "Yes",
+      "Kinston cleanroom certification and maintenance se"
+     ]
+    ],
+    "introduced_by": "Attachment Index",
+    "summary": "8 rows x 5 columns: Attachment Name, Reference Number, Date, Present in Packet, Notes",
+    "link": {
+     "doc_id": 2736,
+     "preview": "http://localhost:8765/view/2736?q=%22Attachment+Name%22"
+    }
+   },
+   {
+    "doc_id": 2785,
+    "file_name": "precision-autoclave-services-kinston-autoclave-maintenance-invoice-pas.docx",
+    "table_index": 6,
+    "rows": 19,
+    "columns": 2,
+    "header": [
+     "Control Field",
+     "Detail"
+    ],
+    "first_rows": [
+     [
+      "Document Title",
+      "Precision Autoclave Services — Kinston Autoclave M"
+     ],
+     [
+      "Vendor",
+      "Precision Autoclave Services LLC"
+     ]
+    ],
+    "introduced_by": "This invoice support packet summarizes the control fields for vendor invoice PAS-24-0529, issued by Precision Autoclave Services LLC to Prai",
+    "summary": "19 rows x 2 columns: Control Field, Detail",
+    "link": {
+     "doc_id": 2785,
+     "preview": "http://localhost:8765/view/2785?q=%22Control+Field%22"
+    }
+   },
+   {
+    "doc_id": 2736,
+    "file_name": "carolina-cleanroom-services-kinston-cleanroom-maintenance-invoice-ccs-.docx",
+    "table_index": 6,
+    "rows": 18,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Detail"
+    ],
+    "first_rows": [
+     [
+      "Vendor",
+      "Carolina Cleanroom Services LLC"
+     ],
+     [
+      "Vendor type",
+      "Cleanroom maintenance and certification services"
+     ]
+    ],
+    "introduced_by": "Invoice and Transaction Summary",
+    "summary": "18 rows x 2 columns: Field, Detail",
+    "link": {
+     "doc_id": 2736,
+     "preview": "http://localhost:8765/view/2736?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 2732,
+    "file_name": "bluegrass-maintenance-services-mcalester-facility-maintenance-invoice-.docx",
+    "table_index": 31,
+    "rows": 5,
+    "columns": 7,
+    "header": [
+     "Work-Order Reference",
+     "Acceptance Reference",
+     "Service Dates",
+     "Work Description",
+     "Amount Allocated",
+     "Acceptance Date",
+     "Acceptance Status"
+    ],
+    "first_rows": [
+     [
+      "MCN-PM-24-0607-01",
+      "MCAL-WOA-2024-0603-017",
+      "2024-05-20 through 2024-06-03",
+      "Preventive facilities maintenance, HVAC checks, ex",
+      "$128,500.00",
+      "2024-06-03",
+      "Accepted complete"
+     ],
+     [
+      "MCN-PM-24-0607-02",
+      "MCAL-WOA-2024-0604-009",
+      "2024-05-28 through 2024-06-04",
+      "Preventive maintenance for compressed-air headers,",
+      "$84,250.00",
+      "2024-06-04",
+      "Accepted complete"
+     ]
+    ],
+    "introduced_by": "Work-Order Acceptance Log — Invoice BMS-24-0607",
+    "summary": "5 rows x 7 columns: Work-Order Reference, Acceptance Reference, Service Dates, Work Description, Amount Allocated, Acceptance Date",
+    "link": {
+     "doc_id": 2732,
+     "preview": "http://localhost:8765/view/2732?q=%22Work-Order+Reference%22"
+    }
+   },
+   {
+    "doc_id": 2732,
+    "file_name": "bluegrass-maintenance-services-mcalester-facility-maintenance-invoice-.docx",
+    "table_index": 33,
+    "rows": 17,
+    "columns": 2,
+    "header": [
+     "Tax Support Snapshot Field",
+     "Recorded Information"
+    ],
+    "first_rows": [
+     [
+      "Invoice",
+      "BMS-24-0607"
+     ],
+     [
+      "Invoice date",
+      "2024-06-07"
+     ]
+    ],
+    "introduced_by": "Tax Code Support Snapshot — Bluegrass Maintenance Services LLC Invoice BMS-24-0607",
+    "summary": "17 rows x 2 columns: Tax Support Snapshot Field, Recorded Information",
+    "link": {
+     "doc_id": 2732,
+     "preview": "http://localhost:8765/view/2732?q=%22Tax+Support+Snapshot+Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": [
+   {
+    "header": [
+     "tax coding field",
+     "detail"
+    ],
+    "documents": 2
+   },
+   {
+    "header": [
+     "invoice total field",
+     "amount"
+    ],
+    "documents": 2
+   },
+   {
+    "header": [
+     "field",
+     "detail"
+    ],
+    "documents": 2
+   },
+   {
+    "header": [
+     "acceptance field",
+     "detail"
+    ],
+    "documents": 2
+   }
+  ]
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 2732,
+   "file_name": "bluegrass-maintenance-services-mcalester-facility-maintenance-invoice-.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/9.0 Tax/9.2 State Apportionment Sales and Use Tax/bluegrass-maintenance-services-mcalester-facility-maintenance-invoice-.docx",
+   "preview": "http://localhost:8765/view/2732"
+  },
+  {
+   "doc_id": 2736,
+   "file_name": "carolina-cleanroom-services-kinston-cleanroom-maintenance-invoice-ccs-.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/9.0 Tax/9.2 State Apportionment Sales and Use Tax/carolina-cleanroom-services-kinston-cleanroom-maintenance-invoice-ccs-.docx",
+   "preview": "http://localhost:8765/view/2736"
+  },
+  {
+   "doc_id": 2785,
+   "file_name": "precision-autoclave-services-kinston-autoclave-maintenance-invoice-pas.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/9.0 Tax/9.2 State Apportionment Sales and Use Tax/precision-autoclave-services-kinston-autoclave-maintenance-invoice-pas.docx",
+   "preview": "http://localhost:8765/view/2785"
+  }
+ ],
+ "search_text": "maintenance invoice aerospace-vertical-integration 9.0 Tax/9.2 State Apportionment Sales and Use Tax 3 documents (3 docx) in “9.0 Tax/9.2 State Apportionment Sales and Use Tax” share the phrase “maintenance invoice”. Companies named in many of them: Prairie Aerostructures Kinston LLC. Wording they share: “9.0 Tax/9.2 State Apportionment Sales and Use Tax” They contain 246 dollar amounts, from $12,000 to $1.4M, and 2 percentages. 126 tables in 3 documents; a layout with columns tax coding field, detail repeats in 2 documents. They differ in their subject matter: for example bluegrass-maintenance-services-mcalester-facility-maintenanc stands out for mcalester, plant, nacelle, labor. services facility service support file control packet maintained prairie aerostructures Prairie Aerostructures Kinston LLC"
+}

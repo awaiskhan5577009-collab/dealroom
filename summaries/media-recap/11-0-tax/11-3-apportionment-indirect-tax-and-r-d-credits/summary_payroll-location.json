@@ -1,0 +1,686 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/11-0-tax-11-3-apportionment-indirect-tax-and-r-d-credits/payroll-location",
+ "deal": "media-recap",
+ "folder": "11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits",
+ "cluster_phrase": "payroll location",
+ "cluster_slug": "payroll-location",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits” share the phrase “payroll location”. They run from 2021 to 2024. Companies named in many of them: StreamOne Media Services, LLC, Meridian Pictures, Inc., Meridian Media Group, Inc. Sheets they share: Location_Code_Dictionary. 2 workbooks with 63 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-fy2023-streamone-engineering-payroll-location-crosswa stands out for wage, makearray, lambda, crosswalk.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "text",
+   "value",
+   "effective",
+   "date",
+   "source",
+   "workbook",
+   "title",
+   "streamone"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "StreamOne Media Services, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Pictures, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Location_Code_Dictionary",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "State/Province",
+    "workbooks": 2
+   },
+   {
+    "name": "Payroll Location Code",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Employee ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Country",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 19278,
+   "largest": 64553
+  },
+  "per_document": [
+   {
+    "doc_id": 17141,
+    "file_name": "fy2021-fy2023-streamone-engineering-payroll-location-crosswalk-califor.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "wage",
+     "makearray",
+     "lambda",
+     "crosswalk",
+     "regardless",
+     "pools",
+     "reconciled",
+     "pool"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "ReadMe_Control",
+      "Source_Report_Index",
+      "FY2021_Crosswalk",
+      "FY2022_Crosswalk"
+     ]
+    }
+   },
+   {
+    "doc_id": 17168,
+    "file_name": "h1-2024-payroll-location-snapshot-state-and-local-tax-studies.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "subtotal",
+     "snapshot",
+     "primary",
+     "home",
+     "avenue",
+     "register",
+     "hris",
+     "forward"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Broadcast Network, LLC",
+      "Meridian Cable Networks Group, LLC",
+      "Palisade Networks, Inc."
+     ],
+     "sheets": [
+      "Report_Info",
+      "Entity_Coverage",
+      "Employee_Snapshot",
+      "Worksite_Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 63,
+  "formula_status": {
+   "unsupported": 63
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 17141,
+    "file_name": "fy2021-fy2023-streamone-engineering-payroll-location-crosswalk-califor.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "ReadMe_Control",
+      "rows": 15,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Effective Date / Source Date",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 17141,
+       "preview": "http://localhost:8765/view/17141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17141&idx=0"
+      }
+     },
+     {
+      "name": "Source_Report_Index",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Fiscal Year",
+       "Source Report Title",
+       "Source Report Effective Date",
+       "Source Parties",
+       "Source Subject",
+       "Source Filter Applied",
+       "Reconciliation Fields",
+       "Annual Crosswalk Tab"
+      ],
+      "link": {
+       "doc_id": 17141,
+       "preview": "http://localhost:8765/view/17141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17141&idx=1"
+      }
+     },
+     {
+      "name": "Location_Code_Dictionary",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Payroll Location Code",
+       "Mapped Payroll Location",
+       "State/Province",
+       "Country",
+       "Location Category",
+       "Payroll Location Code Definition",
+       "California R&D Study Mapping Note",
+       "Used in Annual Crosswalk Tabs?"
+      ],
+      "link": {
+       "doc_id": 17141,
+       "preview": "http://localhost:8765/view/17141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17141&idx=2"
+      }
+     },
+     {
+      "name": "FY2021_Crosswalk",
+      "rows": 2,
+      "columns": 21,
+      "headers": [
+       "Fiscal Year",
+       "Employee ID",
+       "Tax Reporting Parent",
+       "Covered Employing Entity",
+       "Payroll Location Code",
+       "Mapped Payroll Location",
+       "State/Province",
+       "Country"
+      ],
+      "link": {
+       "doc_id": 17141,
+       "preview": "http://localhost:8765/view/17141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17141&idx=3"
+      }
+     },
+     {
+      "name": "FY2022_Crosswalk",
+      "rows": 2,
+      "columns": 21,
+      "headers": [
+       "Fiscal Year",
+       "Employee ID",
+       "Tax Reporting Parent",
+       "Covered Employing Entity",
+       "Payroll Location Code",
+       "Mapped Payroll Location",
+       "State/Province",
+       "Country"
+      ],
+      "link": {
+       "doc_id": 17141,
+       "preview": "http://localhost:8765/view/17141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17141&idx=4"
+      }
+     },
+     {
+      "name": "FY2023_Crosswalk",
+      "rows": 2,
+      "columns": 21,
+      "headers": [
+       "Fiscal Year",
+       "Employee ID",
+       "Tax Reporting Parent",
+       "Covered Employing Entity",
+       "Payroll Location Code",
+       "Mapped Payroll Location",
+       "State/Province",
+       "Country"
+      ],
+      "link": {
+       "doc_id": 17141,
+       "preview": "http://localhost:8765/view/17141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17141&idx=5"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 19,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "Payroll Location Code",
+       "Mapped Payroll Location",
+       "Source Report Title",
+       "Source Report Effective Date",
+       "Source Employee-ID/Code Pair Count",
+       "Crosswalk Employee-ID/Code Pair Count",
+       "Source Pairs Not in Crosswalk"
+      ],
+      "link": {
+       "doc_id": 17141,
+       "preview": "http://localhost:8765/view/17141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17141&idx=6"
+      }
+     },
+     {
+      "name": "WagePool_Summary",
+      "rows": 19,
+      "columns": 9,
+      "headers": [
+       "Fiscal Year",
+       "Payroll Location Code",
+       "Mapped Payroll Location",
+       "StreamOne Engineering Population Rows",
+       "Platform Engineering Wage Pool Rows",
+       "California R&D Wage Pool Rows",
+       "Non-California Payroll Location Rows in CA R&D Wage Pool",
+       "California R&D Wage Pool Flag Rate"
+      ],
+      "link": {
+       "doc_id": 17141,
+       "preview": "http://localhost:8765/view/17141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17141&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 63
+    },
+    "formulas": [
+     {
+      "sheet": "FY2021_Crosswalk",
+      "sheet_index": 3,
+      "cell": "A2",
+      "formula": "=MAKEARRAY(1250,1,LAMBDA(r,c,2021))",
+      "status": "unsupported",
+      "result": "name r",
+      "link": {
+       "doc_id": 17141,
+       "preview": "http://localhost:8765/view/17141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17141&idx=3"
+      }
+     },
+     {
+      "sheet": "FY2021_Crosswalk",
+      "sheet_index": 3,
+      "cell": "B2",
+      "formula": "=\"SOM-ENG-\"&TEXT(SEQUENCE(1250),\"000000\")",
+      "status": "unsupported",
+      "result": "function TEXT",
+      "link": {
+       "doc_id": 17141,
+       "preview": "http://localhost:8765/view/17141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17141&idx=3"
+      }
+     },
+     {
+      "sheet": "FY2021_Crosswalk",
+      "sheet_index": 3,
+      "cell": "C2",
+      "formula": "=MAKEARRAY(1250,1,LAMBDA(r,c,\"Meridian Media Group, Inc.\"))",
+      "status": "unsupported",
+      "result": "name r",
+      "link": {
+       "doc_id": 17141,
+       "preview": "http://localhost:8765/view/17141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17141&idx=3"
+      }
+     },
+     {
+      "sheet": "FY2021_Crosswalk",
+      "sheet_index": 3,
+      "cell": "D2",
+      "formula": "=MAKEARRAY(1250,1,LAMBDA(r,c,\"StreamOne Media Services, LLC\"))",
+      "status": "unsupported",
+      "result": "name r",
+      "link": {
+       "doc_id": 17141,
+       "preview": "http://localhost:8765/view/17141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17141&idx=3"
+      }
+     },
+     {
+      "sheet": "FY2021_Crosswalk",
+      "sheet_index": 3,
+      "cell": "E2",
+      "formula": "=LET(i,SEQUENCE(1250),IFS(i<=520,\"CA\",i<=735,\"NY\",i<=880,\"TOR\",i<=1060,\"MUM\",TRUE,\"REM-NONCA\"))",
+      "status": "unsupported",
+      "result": "name i",
+      "link": {
+       "doc_id": 17141,
+       "preview": "http://localhost:8765/view/17141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17141&idx=3"
+      }
+     },
+     {
+      "sheet": "FY2021_Crosswalk",
+      "sheet_index": 3,
+      "cell": "F2",
+      "formula": "=XLOOKUP(E2#,Location_Code_Dictionary!$A$2:$A$6,Location_Code_Dictionary!$B$2:$B$6)",
+      "status": "unsupported",
+      "result": "cannot read '#,Location_C'",
+      "link": {
+       "doc_id": 17141,
+       "preview": "http://localhost:8765/view/17141",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17141&idx=3"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 17168,
+    "file_name": "h1-2024-payroll-location-snapshot-state-and-local-tax-studies.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Report_Info",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Data Type / Basis"
+      ],
+      "link": {
+       "doc_id": 17168,
+       "preview": "http://localhost:8765/view/17168",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17168&idx=0"
+      }
+     },
+     {
+      "name": "Entity_Coverage",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Effective Date",
+       "Entity / Payroll Arrangement",
+       "Short Name",
+       "Coverage Status",
+       "Role in Workbook",
+       "Jurisdiction",
+       "Primary Country Coverage",
+       "Included in Employee Snapshot"
+      ],
+      "link": {
+       "doc_id": 17168,
+       "preview": "http://localhost:8765/view/17168",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17168&idx=1"
+      }
+     },
+     {
+      "name": "Location_Code_Dictionary",
+      "rows": 15,
+      "columns": 17,
+      "headers": [
+       "Effective Date",
+       "Snapshot Date",
+       "Payroll Location Code",
+       "Location Code Description",
+       "Country",
+       "State / Province",
+       "City / Location Group",
+       "Covered Worksites"
+      ],
+      "link": {
+       "doc_id": 17168,
+       "preview": "http://localhost:8765/view/17168",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17168&idx=2"
+      }
+     },
+     {
+      "name": "Employee_Snapshot",
+      "rows": 41,
+      "columns": 22,
+      "headers": [
+       "Snapshot Date",
+       "Employee ID",
+       "Employing Entity",
+       "Department",
+       "Function",
+       "Payroll Location Code",
+       "Primary Worksite",
+       "Manager Worksite"
+      ],
+      "link": {
+       "doc_id": 17168,
+       "preview": "http://localhost:8765/view/17168",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17168&idx=3"
+      }
+     },
+     {
+      "name": "Worksite_Summary",
+      "rows": 18,
+      "columns": 15,
+      "headers": [
+       "Snapshot Date",
+       "Payroll Location Code",
+       "Country",
+       "State / Province",
+       "City / Location Group",
+       "Primary Worksite",
+       "Remote Flag",
+       "Employee Count"
+      ],
+      "link": {
+       "doc_id": 17168,
+       "preview": "http://localhost:8765/view/17168",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17168&idx=4"
+      }
+     },
+     {
+      "name": "Remote_US_Detail",
+      "rows": 18,
+      "columns": 16,
+      "headers": [
+       "Snapshot Date",
+       "Employee ID",
+       "Employing Entity",
+       "Department",
+       "Function",
+       "Payroll Location Code",
+       "Remote Flag",
+       "Primary Worksite"
+      ],
+      "link": {
+       "doc_id": 17168,
+       "preview": "http://localhost:8765/view/17168",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17168&idx=5"
+      }
+     },
+     {
+      "name": "Tax_Study_Flag_Rules",
+      "rows": 11,
+      "columns": 14,
+      "headers": [
+       "Rule ID",
+       "Effective Date",
+       "Payroll Location Code",
+       "Employing Entity Scope",
+       "Department Scope",
+       "Function Scope",
+       "Country Scope",
+       "Remote Flag Scope"
+      ],
+      "link": {
+       "doc_id": 17168,
+       "preview": "http://localhost:8765/view/17168",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17168&idx=6"
+      }
+     },
+     {
+      "name": "Department_Function_Summary",
+      "rows": 55,
+      "columns": 14,
+      "headers": [
+       "Snapshot Date",
+       "Employing Entity",
+       "Department",
+       "Function",
+       "Payroll Location Code",
+       "Country",
+       "State / Province",
+       "Remote Flag"
+      ],
+      "link": {
+       "doc_id": 17168,
+       "preview": "http://localhost:8765/view/17168",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17168&idx=7"
+      }
+     },
+     {
+      "name": "Payroll_Register_Recon",
+      "rows": 18,
+      "columns": 14,
+      "headers": [
+       "Snapshot Date",
+       "Payroll Register Source",
+       "Employee ID",
+       "Employing Entity / Payroll Arrangement",
+       "Pay Group Code",
+       "Payroll Basis",
+       "Payroll Register Location Group",
+       "Payroll Register Headcount Marker"
+      ],
+      "link": {
+       "doc_id": 17168,
+       "preview": "http://localhost:8765/view/17168",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17168&idx=8"
+      }
+     },
+     {
+      "name": "HRIS_Census_Recon",
+      "rows": 16,
+      "columns": 18,
+      "headers": [
+       "Snapshot Date",
+       "HRIS Census Source",
+       "Employee ID",
+       "HRIS Legal Employer",
+       "HRIS Business Unit",
+       "HRIS Country",
+       "HRIS State / Province",
+       "HRIS City / Location Group"
+      ],
+      "link": {
+       "doc_id": 17168,
+       "preview": "http://localhost:8765/view/17168",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17168&idx=9"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 19,
+      "columns": 7,
+      "headers": [
+       "Control ID",
+       "Control Total",
+       "Snapshot Date",
+       "Amount or Count",
+       "Formula Basis (formula/text)",
+       "Source Sheet",
+       "Tie-Out Sheet"
+      ],
+      "link": {
+       "doc_id": 17168,
+       "preview": "http://localhost:8765/view/17168",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17168&idx=10"
+      }
+     },
+     {
+      "name": "Export_Log",
+      "rows": 12,
+      "columns": 7,
+      "headers": [
+       "Export Step",
+       "Worksheet",
+       "Source",
+       "Period / Snapshot Date",
+       "Refresh Description",
+       "Approximate Row Count",
+       "Population Basis"
+      ],
+      "link": {
+       "doc_id": 17168,
+       "preview": "http://localhost:8765/view/17168",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17168&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 17141,
+   "file_name": "fy2021-fy2023-streamone-engineering-payroll-location-crosswalk-califor.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits/fy2021-fy2023-streamone-engineering-payroll-location-crosswalk-califor.xlsx",
+   "preview": "http://localhost:8765/view/17141"
+  },
+  {
+   "doc_id": 17168,
+   "file_name": "h1-2024-payroll-location-snapshot-state-and-local-tax-studies.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits/h1-2024-payroll-location-snapshot-state-and-local-tax-studies.xlsx",
+   "preview": "http://localhost:8765/view/17168"
+  }
+ ],
+ "search_text": "payroll location media-recap 11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits 2 documents (2 xlsx) in “11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits” share the phrase “payroll location”. They run from 2021 to 2024. Companies named in many of them: StreamOne Media Services, LLC, Meridian Pictures, Inc., Meridian Media Group, Inc. Sheets they share: Location_Code_Dictionary. 2 workbooks with 63 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-fy2023-streamone-engineering-payroll-location-crosswa stands out for wage, makearray, lambda, crosswalk. control field text value effective date source workbook title streamone StreamOne Media Services, LLC Meridian Pictures, Inc. Meridian Media Group, Inc."
+}

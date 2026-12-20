@@ -1,0 +1,640 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/4-0-financial-statements-accounting-and-forecasts-4-1-financial-statements-audit/march-2024-accounts",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances",
+ "cluster_phrase": "march 2024 accounts",
+ "cluster_slug": "march-2024-accounts",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances” share the phrase “march 2024 accounts”. Companies named in many of them: Kestrel Suriveña Exploration Ltd., Kestrel Petroleum Corporation. Sheets they share: Data_Dictionary. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example march-2024-accounts-payable-listing-aurantia-operator-cash-c stands out for torrent, payable, global, energy.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "index",
+   "field",
+   "text",
+   "value",
+   "date",
+   "reference",
+   "document",
+   "title",
+   "aurantia"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Suriveña Exploration Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data_Dictionary",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Due Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Description",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 28950,
+   "largest": 32674
+  },
+  "per_document": [
+   {
+    "doc_id": 21478,
+    "file_name": "march-2024-accounts-payable-listing-aurantia-operator-cash-calls.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "torrent",
+     "payable",
+     "global",
+     "energy",
+     "listing",
+     "operator",
+     "call",
+     "fpso"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Torrent Global Energy Corp.",
+      "PetroCaribao Nacional, S.A."
+     ],
+     "sheets": [
+      "Cover_Index",
+      "AP_Listing_2024-03-31",
+      "Cash_Calls_Mar2024",
+      "Cash_Call_Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 21479,
+    "file_name": "march-2024-accounts-receivable-aging-and-allowance-support-merenda.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "merenda",
+     "past",
+     "days",
+     "trading",
+     "receivable",
+     "allowance",
+     "dispute",
+     "receivables"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Merenda Trading AG"
+     ],
+     "sheets": [
+      "Cover & Control",
+      "Party & Role Master",
+      "Source Document Index",
+      "Aging Bucket Definitions"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 22730,
+    "refs": 11,
+    "link": {
+     "doc_id": 22730,
+     "preview": "http://localhost:8765/view/22730"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 21478,
+    "file_name": "march-2024-accounts-payable-listing-aurantia-operator-cash-calls.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover_Index",
+      "rows": 27,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 21478,
+       "preview": "http://localhost:8765/view/21478",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21478&idx=0"
+      }
+     },
+     {
+      "name": "AP_Listing_2024-03-31",
+      "rows": 21,
+      "columns": 17,
+      "headers": [
+       "Listing Date",
+       "Vendor / Operator",
+       "Payee Entity",
+       "Kestrel Entity",
+       "Document Type",
+       "Reference Number",
+       "Service Period",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 21478,
+       "preview": "http://localhost:8765/view/21478",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21478&idx=1"
+      }
+     },
+     {
+      "name": "Cash_Calls_Mar2024",
+      "rows": 4,
+      "columns": 15,
+      "headers": [
+       "Cash Call Number",
+       "Operator",
+       "Participant Billed",
+       "JOA Reference",
+       "Service Period",
+       "Notice / Billing Date",
+       "Due Date",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 21478,
+       "preview": "http://localhost:8765/view/21478",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21478&idx=2"
+      }
+     },
+     {
+      "name": "Cash_Call_Detail",
+      "rows": 10,
+      "columns": 11,
+      "headers": [
+       "Cash Call Number",
+       "Service Period",
+       "Project / Workstream",
+       "Cost Category",
+       "Budget Line / AFE Reference",
+       "Gross Forecast Expenditure",
+       "Kestrel Suriveña Participating Interest",
+       "Kestrel Suriveña Net Share"
+      ],
+      "link": {
+       "doc_id": 21478,
+       "preview": "http://localhost:8765/view/21478",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21478&idx=3"
+      }
+     },
+     {
+      "name": "Payable_Reconciliation",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Cash Call Number",
+       "Service Period",
+       "Due Date",
+       "Amount Billed to Kestrel Suriveña",
+       "Recorded Payable Amount at 2024-03-31",
+       "Amount Billed Less Recorded Payable",
+       "AP Listing Date",
+       "Operator"
+      ],
+      "link": {
+       "doc_id": 21478,
+       "preview": "http://localhost:8765/view/21478",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21478&idx=4"
+      }
+     },
+     {
+      "name": "Largest_Torrent_Payable",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "Listing Date",
+       "Vendor / Operator",
+       "Reference Number",
+       "Description",
+       "Recorded Payable Amount",
+       "Currency",
+       "Service Period",
+       "Due Date"
+      ],
+      "link": {
+       "doc_id": 21478,
+       "preview": "http://localhost:8765/view/21478",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21478&idx=5"
+      }
+     },
+     {
+      "name": "JIB_True_Up_Detail",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Listing Date",
+       "Reference Number",
+       "Operator",
+       "Participant",
+       "Service Period",
+       "Description",
+       "Cost Category",
+       "Gross Amount"
+      ],
+      "link": {
+       "doc_id": 21478,
+       "preview": "http://localhost:8765/view/21478",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21478&idx=6"
+      }
+     },
+     {
+      "name": "JOA_CostShare_Reference",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Party",
+       "Role",
+       "Participating Interest",
+       "Voting Interest",
+       "Joint Account Cost Share",
+       "Production Entitlement",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 21478,
+       "preview": "http://localhost:8765/view/21478",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21478&idx=7"
+      }
+     },
+     {
+      "name": "Support_Index",
+      "rows": 16,
+      "columns": 11,
+      "headers": [
+       "Support ID",
+       "Document / Schedule Name",
+       "Related Reference Number",
+       "Document Date",
+       "Service Period",
+       "Source Party",
+       "Receiving / Preparing Party",
+       "Amount"
+      ],
+      "link": {
+       "doc_id": 21478,
+       "preview": "http://localhost:8765/view/21478",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21478&idx=8"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 19,
+      "columns": 5,
+      "headers": [
+       "Control Total Name",
+       "Formula / Source",
+       "Amount / Result",
+       "Currency",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 21478,
+       "preview": "http://localhost:8765/view/21478",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21478&idx=9"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 31,
+      "columns": 3,
+      "headers": [
+       "Term / Field",
+       "Definition",
+       "Source / Reference"
+      ],
+      "link": {
+       "doc_id": 21478,
+       "preview": "http://localhost:8765/view/21478",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21478&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 21479,
+    "file_name": "march-2024-accounts-receivable-aging-and-allowance-support-merenda.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover & Control",
+      "rows": 31,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Unit / Format",
+       "Source Sheet / Support"
+      ],
+      "link": {
+       "doc_id": 21479,
+       "preview": "http://localhost:8765/view/21479",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21479&idx=0"
+      }
+     },
+     {
+      "name": "Party & Role Master",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Full Legal Name",
+       "Short Name",
+       "Role in Workbook",
+       "Entity Type",
+       "Jurisdiction",
+       "Identifier / Address Reference",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 21479,
+       "preview": "http://localhost:8765/view/21479",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21479&idx=1"
+      }
+     },
+     {
+      "name": "Source Document Index",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Source ID",
+       "Source Document / Register",
+       "Source Date",
+       "Source Owner / Party",
+       "Key Fields Used",
+       "Workbook Sheets Supported"
+      ],
+      "link": {
+       "doc_id": 21479,
+       "preview": "http://localhost:8765/view/21479",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21479&idx=2"
+      }
+     },
+     {
+      "name": "Aging Bucket Definitions",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Aging Bucket",
+       "Days Past Due From",
+       "Days Past Due To",
+       "Due Date Range as of 2024-03-31",
+       "Workbook Formula Logic (formula text)",
+       "Bucket Column in Detail"
+      ],
+      "link": {
+       "doc_id": 21479,
+       "preview": "http://localhost:8765/view/21479",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21479&idx=3"
+      }
+     },
+     {
+      "name": "Merenda Aging Summary",
+      "rows": 3,
+      "columns": 17,
+      "headers": [
+       "As-of Date",
+       "Customer",
+       "Receivable Entity",
+       "Currency Code (ISO code)",
+       "Current USD",
+       "1-30 Days Past Due USD",
+       "31-60 Days Past Due USD",
+       "61-90 Days Past Due USD"
+      ],
+      "link": {
+       "doc_id": 21479,
+       "preview": "http://localhost:8765/view/21479",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21479&idx=4"
+      }
+     },
+     {
+      "name": "Invoice Aging Detail",
+      "rows": 10,
+      "columns": 25,
+      "headers": [
+       "Receivable Entity",
+       "Customer",
+       "Invoice Number",
+       "Invoice Type",
+       "Source Document / Contract Reference",
+       "Invoice Date",
+       "Due Date",
+       "Payment Terms"
+      ],
+      "link": {
+       "doc_id": 21479,
+       "preview": "http://localhost:8765/view/21479",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21479&idx=5"
+      }
+     },
+     {
+      "name": "Dispute Letter Support",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Letter Date",
+       "Sender",
+       "Recipient",
+       "Customer",
+       "Receivable Entity",
+       "Dispute Category",
+       "Disputed Quality Differential and Demurrage Amount USD",
+       "Invoices / Periods Referenced"
+      ],
+      "link": {
+       "doc_id": 21479,
+       "preview": "http://localhost:8765/view/21479",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21479&idx=6"
+      }
+     },
+     {
+      "name": "Credit File Extract",
+      "rows": 3,
+      "columns": 9,
+      "headers": [
+       "Customer",
+       "Credit File Date",
+       "Internal Credit Rating",
+       "Watch Status",
+       "Counterparty Type",
+       "Receivable Entity",
+       "Related Receivable Balance USD",
+       "Source Reference ID"
+      ],
+      "link": {
+       "doc_id": 21479,
+       "preview": "http://localhost:8765/view/21479",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21479&idx=7"
+      }
+     },
+     {
+      "name": "Allowance & CECL Support",
+      "rows": 11,
+      "columns": 11,
+      "headers": [
+       "Line Item",
+       "Customer / Pool",
+       "As-of Date",
+       "Exposure Base USD",
+       "Rate / Percentage",
+       "Amount USD",
+       "Specific Allowance Recorded USD",
+       "Net Accounts Receivable After Specific Allowance USD"
+      ],
+      "link": {
+       "doc_id": 21479,
+       "preview": "http://localhost:8765/view/21479",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21479&idx=8"
+      }
+     },
+     {
+      "name": "Rollforward from 2023-12-31",
+      "rows": 9,
+      "columns": 15,
+      "headers": [
+       "Rollforward Line",
+       "Customer",
+       "Receivable Entity",
+       "Period / As-of Date",
+       "Current USD",
+       "1-30 Days Past Due USD",
+       "31-60 Days Past Due USD",
+       "61-90 Days Past Due USD"
+      ],
+      "link": {
+       "doc_id": 21479,
+       "preview": "http://localhost:8765/view/21479",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21479&idx=9"
+      }
+     },
+     {
+      "name": "GL & Subledger Tie-Out",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Reconciliation Item",
+       "Scope",
+       "Source / Formula",
+       "Workbook Amount USD",
+       "Subledger / Control Amount USD",
+       "Difference USD",
+       "Reconciliation Date",
+       "Source Reference ID"
+      ],
+      "link": {
+       "doc_id": 21479,
+       "preview": "http://localhost:8765/view/21479",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21479&idx=10"
+      }
+     },
+     {
+      "name": "Control Checks",
+      "rows": 23,
+      "columns": 7,
+      "headers": [
+       "Check ID",
+       "Control Area",
+       "Check Name",
+       "Formula / Basis",
+       "Expected Amount / Result",
+       "Calculated Amount / Result",
+       "Difference / Status"
+      ],
+      "link": {
+       "doc_id": 21479,
+       "preview": "http://localhost:8765/view/21479",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21479&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 21478,
+   "file_name": "march-2024-accounts-payable-listing-aurantia-operator-cash-calls.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances/march-2024-accounts-payable-listing-aurantia-operator-cash-calls.xlsx",
+   "preview": "http://localhost:8765/view/21478"
+  },
+  {
+   "doc_id": 21479,
+   "file_name": "march-2024-accounts-receivable-aging-and-allowance-support-merenda.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances/march-2024-accounts-receivable-aging-and-allowance-support-merenda.xlsx",
+   "preview": "http://localhost:8765/view/21479"
+  }
+ ],
+ "search_text": "march 2024 accounts oil-gas-horizontal-merger 4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances 2 documents (2 xlsx) in “4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances” share the phrase “march 2024 accounts”. Companies named in many of them: Kestrel Suriveña Exploration Ltd., Kestrel Petroleum Corporation. Sheets they share: Data_Dictionary. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example march-2024-accounts-payable-listing-aurantia-operator-cash-c stands out for torrent, payable, global, energy. cover index field text value date reference document title aurantia Kestrel Suriveña Exploration Ltd. Kestrel Petroleum Corporation"
+}

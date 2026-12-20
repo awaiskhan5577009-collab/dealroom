@@ -1,0 +1,655 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/4-0-tax-4-3-indirect-tax-and-r-d-credits/cost-center",
+ "deal": "grocery-horizontal-merger",
+ "folder": "4.0 Tax/4.3 Indirect Tax and R&D Credits",
+ "cluster_phrase": "cost center",
+ "cluster_slug": "cost-center",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “cost center”. They run from 2021 to 2023. Companies named in many of them: Cottonwood Specialty Rx, LLC, Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-r-d-credit-master-cost-center-rollforward.xlsx stands out for million, federal, domestic, wage.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "location",
+   "notes",
+   "title",
+   "rollforward",
+   "subject"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Specialty Rx, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Function",
+    "workbooks": 2
+   },
+   {
+    "name": "Fiscal Year",
+    "workbooks": 2
+   },
+   {
+    "name": "Cost Center Name",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 68771,
+   "largest": 117683
+  },
+  "per_document": [
+   {
+    "doc_id": 15103,
+    "file_name": "fy2023-r-d-credit-master-cost-center-rollforward.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "million",
+     "federal",
+     "domestic",
+     "wage",
+     "base",
+     "selected",
+     "nonwage",
+     "extract"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood IP Holdings, LLC",
+      "Cottonwood Technology Services, LLC",
+      "Front Range Analytics LLC"
+     ],
+     "sheets": [
+      "00_Cover_Index",
+      "01_Entity_Roles_Locations",
+      "02_FY2023_Cost_Pool_Summary",
+      "03_Cost_Center_Register"
+     ]
+    }
+   },
+   {
+    "doc_id": 15130,
+    "file_name": "software-cost-center-r-d-activity-summary-fy2021-fy2023.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "timekeeping",
+     "hours",
+     "exports",
+     "export",
+     "regular",
+     "salaried",
+     "hris",
+     "fulfillment"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Scope",
+      "Activity Codes",
+      "Cost Centers & Locations"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 15103,
+    "file_name": "fy2023-r-d-credit-master-cost-center-rollforward.xlsx",
+    "sheet_count": 17,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 39,
+      "columns": 3,
+      "headers": [
+       "Index / Field",
+       "Value",
+       "Workbook Location or Notes"
+      ],
+      "link": {
+       "doc_id": 15103,
+       "preview": "http://localhost:8765/view/15103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15103&idx=0"
+      }
+     },
+     {
+      "name": "01_Entity_Roles_Locations",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Full Legal Name",
+       "Short Name",
+       "Entity Role",
+       "Jurisdiction",
+       "Identifier",
+       "Workbook Role",
+       "Address / Location"
+      ],
+      "link": {
+       "doc_id": 15103,
+       "preview": "http://localhost:8765/view/15103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15103&idx=1"
+      }
+     },
+     {
+      "name": "02_FY2023_Cost_Pool_Summary",
+      "rows": 14,
+      "columns": 5,
+      "headers": [
+       "Line Item",
+       "Amount",
+       "Rollforward Treatment",
+       "Formula / Derivation",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 15103,
+       "preview": "http://localhost:8765/view/15103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15103&idx=2"
+      }
+     },
+     {
+      "name": "03_Cost_Center_Register",
+      "rows": 32,
+      "columns": 10,
+      "headers": [
+       "Cost Center Code",
+       "Cost Center Name",
+       "Owner Entity",
+       "Location / Site",
+       "Address",
+       "Function",
+       "Project / Program Coverage",
+       "Active Fiscal Year"
+      ],
+      "link": {
+       "doc_id": 15103,
+       "preview": "http://localhost:8765/view/15103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15103&idx=3"
+      }
+     },
+     {
+      "name": "04_Master_CC_Rollforward",
+      "rows": 15,
+      "columns": 15,
+      "headers": [
+       "Cost Center Code",
+       "Cost Center Name",
+       "Owner Entity",
+       "Location / Site",
+       "Opening Balance",
+       "FY2023 Wage Cost Component",
+       "FY2023 Supplies Cost Component",
+       "FY2023 Cloud and Software Tools Cost Component"
+      ],
+      "link": {
+       "doc_id": 15103,
+       "preview": "http://localhost:8765/view/15103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15103&idx=4"
+      }
+     },
+     {
+      "name": "05_Component_Source_Detail",
+      "rows": 46,
+      "columns": 11,
+      "headers": [
+       "Fiscal Year",
+       "Cost Center Code",
+       "Cost Center Name",
+       "Owner Entity",
+       "Location / Site",
+       "Component Category",
+       "Source Amount",
+       "Rollforward Amount"
+      ],
+      "link": {
+       "doc_id": 15103,
+       "preview": "http://localhost:8765/view/15103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15103&idx=5"
+      }
+     },
+     {
+      "name": "06_Project_Cost_Center_Map",
+      "rows": 31,
+      "columns": 10,
+      "headers": [
+       "Tax Year",
+       "Project ID / Workstream",
+       "Project Name / Workstream Description",
+       "Cost Center Code",
+       "Cost Center Name",
+       "Owner Entity",
+       "Project Category",
+       "2023 Claimed Federal Credit Link"
+      ],
+      "link": {
+       "doc_id": 15103,
+       "preview": "http://localhost:8765/view/15103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15103&idx=6"
+      }
+     },
+     {
+      "name": "07_Wage_Cost_Detail",
+      "rows": 32,
+      "columns": 18,
+      "headers": [
+       "Fiscal Year",
+       "Tax Year",
+       "Cost Center Code",
+       "Cost Center Name",
+       "Employing Entity",
+       "Location / Site",
+       "Employee Identifier or Labor Pool",
+       "Functional Workstream"
+      ],
+      "link": {
+       "doc_id": 15103,
+       "preview": "http://localhost:8765/view/15103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15103&idx=7"
+      }
+     },
+     {
+      "name": "08_NonWage_Cost_Detail",
+      "rows": 35,
+      "columns": 16,
+      "headers": [
+       "Fiscal Year",
+       "Tax Year",
+       "Cost Center Code",
+       "Cost Center Name",
+       "Owner Entity",
+       "Location / Site",
+       "Component Category",
+       "Cost Description"
+      ],
+      "link": {
+       "doc_id": 15103,
+       "preview": "http://localhost:8765/view/15103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15103&idx=8"
+      }
+     },
+     {
+      "name": "09_Excluded_NonQRE_Schedule",
+      "rows": 42,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "Cost Center Code",
+       "Cost Center Name",
+       "Owner Entity",
+       "Location / Site",
+       "Component Category",
+       "Exclusion Classification",
+       "Source Amount"
+      ],
+      "link": {
+       "doc_id": 15103,
+       "preview": "http://localhost:8765/view/15103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15103&idx=9"
+      }
+     },
+     {
+      "name": "10_Federal_QRE_Base_By_CC",
+      "rows": 15,
+      "columns": 10,
+      "headers": [
+       "Fiscal Year",
+       "Cost Center Code",
+       "Cost Center Name",
+       "Owner Entity",
+       "Location / Site",
+       "FY2023 Gross R&D Cost Pool",
+       "FY2023 Excluded Non-QRE Costs",
+       "FY2023 Federal Selected QRE Base"
+      ],
+      "link": {
+       "doc_id": 15103,
+       "preview": "http://localhost:8765/view/15103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15103&idx=10"
+      }
+     },
+     {
+      "name": "11_Domestic_Activity_Crosswalk",
+      "rows": 14,
+      "columns": 11,
+      "headers": [
+       "Fiscal Year",
+       "Cost Center Code",
+       "Cost Center Name",
+       "Owner Entity",
+       "Location / Site",
+       "State",
+       "Domestic Activity Classification",
+       "Domestic Activity Source"
+      ],
+      "link": {
+       "doc_id": 15103,
+       "preview": "http://localhost:8765/view/15103",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15103&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15130,
+    "file_name": "software-cost-center-r-d-activity-summary-fy2021-fy2023.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Notes"
+      ],
+      "link": {
+       "doc_id": 15130,
+       "preview": "http://localhost:8765/view/15130",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15130&idx=0"
+      }
+     },
+     {
+      "name": "Scope",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Project Code",
+       "Project Name",
+       "Scope Status",
+       "Cost-Center Owner",
+       "Primary Employee Location",
+       "Fiscal Years Included",
+       "Project Family",
+       "Source Export Alignment"
+      ],
+      "link": {
+       "doc_id": 15130,
+       "preview": "http://localhost:8765/view/15130",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15130&idx=1"
+      }
+     },
+     {
+      "name": "Activity Codes",
+      "rows": 10,
+      "columns": 8,
+      "headers": [
+       "Activity Code",
+       "Activity Name",
+       "Research Classification",
+       "Included in Research-Coded Hours",
+       "Activity Description",
+       "Typical Project Use",
+       "Effective Fiscal Years",
+       "Source System Code"
+      ],
+      "link": {
+       "doc_id": 15130,
+       "preview": "http://localhost:8765/view/15130",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15130&idx=2"
+      }
+     },
+     {
+      "name": "Cost Centers & Locations",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Cost Center ID",
+       "Cost Center Name",
+       "Legal Entity Owner",
+       "Location",
+       "Address / Facility Reference",
+       "Function",
+       "FY2021 Included",
+       "FY2022 Included"
+      ],
+      "link": {
+       "doc_id": 15130,
+       "preview": "http://localhost:8765/view/15130",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15130&idx=3"
+      }
+     },
+     {
+      "name": "FY2021 Summary",
+      "rows": 34,
+      "columns": 4,
+      "headers": [
+       "Metric / Rollup Item",
+       "Value",
+       "Unit",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 15130,
+       "preview": "http://localhost:8765/view/15130",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15130&idx=4"
+      }
+     },
+     {
+      "name": "FY2021 Detail",
+      "rows": 36,
+      "columns": 20,
+      "headers": [
+       "Fiscal Year",
+       "Work Date",
+       "Pay Period End Date",
+       "Legal Entity Owner",
+       "Cost Center ID",
+       "Cost Center Name",
+       "Employee Location",
+       "Employee ID"
+      ],
+      "link": {
+       "doc_id": 15130,
+       "preview": "http://localhost:8765/view/15130",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15130&idx=5"
+      }
+     },
+     {
+      "name": "FY2022 Summary",
+      "rows": 34,
+      "columns": 4,
+      "headers": [
+       "Metric / Rollup Item",
+       "Value",
+       "Unit",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 15130,
+       "preview": "http://localhost:8765/view/15130",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15130&idx=6"
+      }
+     },
+     {
+      "name": "FY2022 Detail",
+      "rows": 37,
+      "columns": 20,
+      "headers": [
+       "Fiscal Year",
+       "Work Date",
+       "Pay Period End Date",
+       "Legal Entity Owner",
+       "Cost Center ID",
+       "Cost Center Name",
+       "Employee Location",
+       "Employee ID"
+      ],
+      "link": {
+       "doc_id": 15130,
+       "preview": "http://localhost:8765/view/15130",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15130&idx=7"
+      }
+     },
+     {
+      "name": "FY2023 Summary",
+      "rows": 34,
+      "columns": 4,
+      "headers": [
+       "Metric / Rollup Item",
+       "Value",
+       "Unit",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 15130,
+       "preview": "http://localhost:8765/view/15130",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15130&idx=8"
+      }
+     },
+     {
+      "name": "FY2023 Detail",
+      "rows": 40,
+      "columns": 20,
+      "headers": [
+       "Fiscal Year",
+       "Work Date",
+       "Pay Period End Date",
+       "Legal Entity Owner",
+       "Cost Center ID",
+       "Cost Center Name",
+       "Employee Location",
+       "Employee ID"
+      ],
+      "link": {
+       "doc_id": 15130,
+       "preview": "http://localhost:8765/view/15130",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15130&idx=9"
+      }
+     },
+     {
+      "name": "Project Rollforward",
+      "rows": 19,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "Project Code",
+       "Project Name",
+       "Scope Status",
+       "Cost-Center Owner",
+       "Total Hours",
+       "Research Hours",
+       "Non-Research Hours"
+      ],
+      "link": {
+       "doc_id": 15130,
+       "preview": "http://localhost:8765/view/15130",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15130&idx=10"
+      }
+     },
+     {
+      "name": "Activity Summary",
+      "rows": 28,
+      "columns": 8,
+      "headers": [
+       "Fiscal Year",
+       "Activity Code",
+       "Activity Name",
+       "Research Classification",
+       "Included in Research-Coded Hours",
+       "Hours",
+       "Percentage of Fiscal-Year Hours",
+       "Primary Projects"
+      ],
+      "link": {
+       "doc_id": 15130,
+       "preview": "http://localhost:8765/view/15130",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15130&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15103,
+   "file_name": "fy2023-r-d-credit-master-cost-center-rollforward.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/fy2023-r-d-credit-master-cost-center-rollforward.xlsx",
+   "preview": "http://localhost:8765/view/15103"
+  },
+  {
+   "doc_id": 15130,
+   "file_name": "software-cost-center-r-d-activity-summary-fy2021-fy2023.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/software-cost-center-r-d-activity-summary-fy2021-fy2023.xlsx",
+   "preview": "http://localhost:8765/view/15130"
+  }
+ ],
+ "search_text": "cost center grocery-horizontal-merger 4.0 Tax/4.3 Indirect Tax and R&D Credits 2 documents (2 xlsx) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “cost center”. They run from 2021 to 2023. Companies named in many of them: Cottonwood Specialty Rx, LLC, Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-r-d-credit-master-cost-center-rollforward.xlsx stands out for million, federal, domestic, wage. cover field text value workbook location notes title rollforward subject Cottonwood Specialty Rx, LLC Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

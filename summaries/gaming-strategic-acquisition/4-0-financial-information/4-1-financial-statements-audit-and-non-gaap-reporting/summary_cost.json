@@ -1,0 +1,635 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/4-0-financial-information-4-1-financial-statements-audit-and-non-gaap-reporting/cost",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting",
+ "cluster_phrase": "cost",
+ "cluster_slug": "cost",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting” share the phrase “cost”. Companies named in many of them: Palisade Interactive, Inc. 2 workbooks with 22 formulas (1 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-emberwing-ii-launch-delay-cost-close-file.xlsx stands out for emberwing, reset, vermillion, publishing.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "effective",
+   "date",
+   "workbook",
+   "reference",
+   "title",
+   "entity"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Posting Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Cost Center",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 63280,
+   "largest": 69897
+  },
+  "per_document": [
+   {
+    "doc_id": 11909,
+    "file_name": "fy2022-emberwing-ii-launch-delay-cost-close-file.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "emberwing",
+     "reset",
+     "vermillion",
+     "publishing",
+     "launch",
+     "marketing",
+     "delay",
+     "media"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Vermillion Publishing LLC"
+     ],
+     "sheets": [
+      "00_Cover_Index",
+      "01_Product_Finance_Note",
+      "02_Addback_Summary",
+      "03_Payroll_Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 11918,
+    "file_name": "fy2022-workplace-remediation-cost-center-gl-detail.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "trust",
+     "safety",
+     "employee",
+     "moderation",
+     "live",
+     "relations",
+     "investigations",
+     "case"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover_Control",
+      "Cost_Center_GL_Map",
+      "GL_Detail_FY2022",
+      "Payroll_Benefits_By_Source"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 22,
+  "formula_status": {
+   "ok": 1,
+   "text": 1,
+   "unsupported": 20
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 11909,
+    "file_name": "fy2022-emberwing-ii-launch-delay-cost-close-file.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 25,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Effective Date",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 11909,
+       "preview": "http://localhost:8765/view/11909",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11909&idx=0"
+      }
+     },
+     {
+      "name": "01_Product_Finance_Note",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Note ID",
+       "Product / Franchise",
+       "Label",
+       "Cost Category",
+       "FY2022 Amount USD mm",
+       "Non-GAAP Add-back Classification",
+       "Product-Finance Note",
+       "Launch Period Supported"
+      ],
+      "link": {
+       "doc_id": 11909,
+       "preview": "http://localhost:8765/view/11909",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11909&idx=1"
+      }
+     },
+     {
+      "name": "02_Addback_Summary",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Summary Line",
+       "Product",
+       "Label",
+       "Category",
+       "Amount USD mm",
+       "Source Sheet",
+       "Source Rows",
+       "Included in Add-back"
+      ],
+      "link": {
+       "doc_id": 11909,
+       "preview": "http://localhost:8765/view/11909",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11909&idx=2"
+      }
+     },
+     {
+      "name": "03_Payroll_Detail",
+      "rows": 73,
+      "columns": 16,
+      "headers": [
+       "Payroll Line ID",
+       "Fiscal Month",
+       "Product",
+       "Label",
+       "Function",
+       "Cost Center",
+       "Location",
+       "Payroll Component"
+      ],
+      "link": {
+       "doc_id": 11909,
+       "preview": "http://localhost:8765/view/11909",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11909&idx=3"
+      }
+     },
+     {
+      "name": "04_Marketing_Reset_Detail",
+      "rows": 49,
+      "columns": 16,
+      "headers": [
+       "Marketing Line ID",
+       "Fiscal Month",
+       "Product",
+       "Label",
+       "Marketing Activity",
+       "Campaign Phase",
+       "Geography",
+       "Spend Type"
+      ],
+      "link": {
+       "doc_id": 11909,
+       "preview": "http://localhost:8765/view/11909",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11909&idx=4"
+      }
+     },
+     {
+      "name": "05_GL_Extract",
+      "rows": 61,
+      "columns": 15,
+      "headers": [
+       "GL Line ID",
+       "Posting Date",
+       "Fiscal Period",
+       "Entity",
+       "Product",
+       "Account Number",
+       "Account Description",
+       "Department"
+      ],
+      "link": {
+       "doc_id": 11909,
+       "preview": "http://localhost:8765/view/11909",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11909&idx=5"
+      }
+     },
+     {
+      "name": "06_Monthly_Rollforward",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Fiscal Month",
+       "Product",
+       "Label",
+       "Development Payroll USD mm",
+       "Marketing Re-cut and Media Reset USD mm",
+       "Total Add-back USD mm",
+       "Cumulative Add-back USD mm",
+       "FY2023 Launch Support Note"
+      ],
+      "link": {
+       "doc_id": 11909,
+       "preview": "http://localhost:8765/view/11909",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11909&idx=6"
+      }
+     },
+     {
+      "name": "07_Classification_Bridge",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Bridge Line",
+       "Detailed Category",
+       "Product",
+       "Label",
+       "Management Reporting Classification",
+       "Amount USD mm",
+       "Included in Adjusted EBITDA Add-back",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 11909,
+       "preview": "http://localhost:8765/view/11909",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11909&idx=7"
+      }
+     },
+     {
+      "name": "08_Support_Register",
+      "rows": 19,
+      "columns": 10,
+      "headers": [
+       "Support ID",
+       "Support Description",
+       "Source Area",
+       "Product",
+       "Label",
+       "Fiscal Period Covered",
+       "Amount Supported USD mm",
+       "Mapped Sheet"
+      ],
+      "link": {
+       "doc_id": 11909,
+       "preview": "http://localhost:8765/view/11909",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11909&idx=8"
+      }
+     },
+     {
+      "name": "09_Control_Checks",
+      "rows": 15,
+      "columns": 9,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Source A",
+       "Source A Amount USD mm",
+       "Source B",
+       "Source B Amount USD mm",
+       "Variance USD mm",
+       "Expected Variance USD mm"
+      ],
+      "link": {
+       "doc_id": 11909,
+       "preview": "http://localhost:8765/view/11909",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11909&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 11918,
+    "file_name": "fy2022-workplace-remediation-cost-center-gl-detail.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 14,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference or Formula"
+      ],
+      "link": {
+       "doc_id": 11918,
+       "preview": "http://localhost:8765/view/11918",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11918&idx=0"
+      }
+     },
+     {
+      "name": "Cost_Center_GL_Map",
+      "rows": 10,
+      "columns": 10,
+      "headers": [
+       "Cost Center Code",
+       "Cost Center Name",
+       "Owning Entity",
+       "Functional Area",
+       "Related GL Account Code",
+       "Related GL Account Name",
+       "Vendor or Payroll Source",
+       "Management Add-Back Category"
+      ],
+      "link": {
+       "doc_id": 11918,
+       "preview": "http://localhost:8765/view/11918",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11918&idx=1"
+      }
+     },
+     {
+      "name": "GL_Detail_FY2022",
+      "rows": 109,
+      "columns": 12,
+      "headers": [
+       "Entity",
+       "Business Unit or Label",
+       "Cost Center",
+       "GL Account",
+       "Vendor or Payroll Source",
+       "Period (fiscal month)",
+       "Posting Date",
+       "Journal ID"
+      ],
+      "link": {
+       "doc_id": 11918,
+       "preview": "http://localhost:8765/view/11918",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11918&idx=2"
+      }
+     },
+     {
+      "name": "Payroll_Benefits_By_Source",
+      "rows": 51,
+      "columns": 8,
+      "headers": [
+       "Period (fiscal month)",
+       "Payroll Source",
+       "Cost Center",
+       "GL Account",
+       "Payroll Amount",
+       "Benefits Amount",
+       "Total Amount",
+       "Management Add-Back Category"
+      ],
+      "link": {
+       "doc_id": 11918,
+       "preview": "http://localhost:8765/view/11918",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11918&idx=3"
+      }
+     },
+     {
+      "name": "Vendor_Accrual_Detail",
+      "rows": 61,
+      "columns": 11,
+      "headers": [
+       "Entity",
+       "Cost Center",
+       "GL Account",
+       "Vendor or Accrual Source",
+       "Period (fiscal month)",
+       "Invoice or Accrual ID",
+       "Posting Date",
+       "Source Currency"
+      ],
+      "link": {
+       "doc_id": 11918,
+       "preview": "http://localhost:8765/view/11918",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11918&idx=4"
+      }
+     },
+     {
+      "name": "FY2022_Addback_Summary",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Management Add-Back Category",
+       "Cost Centers Included",
+       "GL Accounts Included",
+       "FY2022 Amount",
+       "Detail Formula",
+       "GL Detail Tie-Out Amount",
+       "Variance"
+      ],
+      "link": {
+       "doc_id": 11918,
+       "preview": "http://localhost:8765/view/11918",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11918&idx=5"
+      }
+     },
+     {
+      "name": "FY2023_Budget",
+      "rows": 37,
+      "columns": 8,
+      "headers": [
+       "Budget Year",
+       "Budget Group",
+       "Cost Center",
+       "GL Account",
+       "Vendor or Payroll Source",
+       "Period",
+       "Budgeted Amount",
+       "Management Add-Back Category"
+      ],
+      "link": {
+       "doc_id": 11918,
+       "preview": "http://localhost:8765/view/11918",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11918&idx=6"
+      }
+     },
+     {
+      "name": "Reconciliation_Checks",
+      "rows": 12,
+      "columns": 7,
+      "headers": [
+       "Check Name",
+       "Source Sheet",
+       "Target Sheet",
+       "Formula",
+       "Expected Amount",
+       "Calculated Amount",
+       "Variance"
+      ],
+      "link": {
+       "doc_id": 11918,
+       "preview": "http://localhost:8765/view/11918",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11918&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 1,
+     "text": 1,
+     "unsupported": 20
+    },
+    "formulas": [
+     {
+      "sheet": "FY2022_Addback_Summary",
+      "sheet_index": 5,
+      "cell": "E8",
+      "formula": "=SUM(D2:D7)",
+      "status": "ok",
+      "result": "66900000 (66,900,000)",
+      "link": {
+       "doc_id": 11918,
+       "preview": "http://localhost:8765/view/11918",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11918&idx=5"
+      }
+     },
+     {
+      "sheet": "Cover_Control",
+      "sheet_index": 0,
+      "cell": "C8",
+      "formula": "=SUMIFS(GL_Detail_FY2022[Amount],GL_Detail_FY2022[Management Add-Back Category],\"Trust & Safety payroll and benefits\")",
+      "status": "unsupported",
+      "result": "table GL_Detail_FY2022[Amount]",
+      "link": {
+       "doc_id": 11918,
+       "preview": "http://localhost:8765/view/11918",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11918&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover_Control",
+      "sheet_index": 0,
+      "cell": "C9",
+      "formula": "=SUMIFS(GL_Detail_FY2022[Amount],GL_Detail_FY2022[Management Add-Back Category],\"Live moderation and investigations payroll\")",
+      "status": "unsupported",
+      "result": "table GL_Detail_FY2022[Amount]",
+      "link": {
+       "doc_id": 11918,
+       "preview": "http://localhost:8765/view/11918",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11918&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover_Control",
+      "sheet_index": 0,
+      "cell": "C10",
+      "formula": "=SUM(FY2022_Addback_Summary[FY2022 Amount])",
+      "status": "unsupported",
+      "result": "table FY2022_Addback_Summary[FY2022 Amount]",
+      "link": {
+       "doc_id": 11918,
+       "preview": "http://localhost:8765/view/11918",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11918&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover_Control",
+      "sheet_index": 0,
+      "cell": "C11",
+      "formula": "=SUMIFS(FY2023_Budget[Budgeted Amount],FY2023_Budget[Budget Group],\"Trust & Safety and live moderation\")",
+      "status": "unsupported",
+      "result": "table FY2023_Budget[Budgeted Amount]",
+      "link": {
+       "doc_id": 11918,
+       "preview": "http://localhost:8765/view/11918",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11918&idx=0"
+      }
+     },
+     {
+      "sheet": "FY2022_Addback_Summary",
+      "sheet_index": 5,
+      "cell": "E2",
+      "formula": "=SUMIFS(GL_Detail_FY2022[Amount],GL_Detail_FY2022[Management Add-Back Category],A2)",
+      "status": "unsupported",
+      "result": "table GL_Detail_FY2022[Amount]",
+      "link": {
+       "doc_id": 11918,
+       "preview": "http://localhost:8765/view/11918",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11918&idx=5"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 11909,
+   "file_name": "fy2022-emberwing-ii-launch-delay-cost-close-file.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting/fy2022-emberwing-ii-launch-delay-cost-close-file.xlsx",
+   "preview": "http://localhost:8765/view/11909"
+  },
+  {
+   "doc_id": 11918,
+   "file_name": "fy2022-workplace-remediation-cost-center-gl-detail.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting/fy2022-workplace-remediation-cost-center-gl-detail.xlsx",
+   "preview": "http://localhost:8765/view/11918"
+  }
+ ],
+ "search_text": "cost gaming-strategic-acquisition 4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting 2 documents (2 xlsx) in “4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting” share the phrase “cost”. Companies named in many of them: Palisade Interactive, Inc. 2 workbooks with 22 formulas (1 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-emberwing-ii-launch-delay-cost-close-file.xlsx stands out for emberwing, reset, vermillion, publishing. cover field text value effective date workbook reference title entity Palisade Interactive, Inc."
+}

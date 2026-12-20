@@ -1,0 +1,393 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/8-0-regulatory-quality-export-and-government-programs-8-1-faa-ntsb-as9100-and-qu/renton-rework",
+ "deal": "aerospace-vertical-integration",
+ "folder": "8.0 Regulatory Quality Export and Government Programs/8.1 FAA NTSB AS9100 and Quality Records",
+ "cluster_phrase": "renton rework",
+ "cluster_slug": "renton-rework",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 xlsx) in “8.0 Regulatory Quality Export and Government Programs/8.1 FAA NTSB AS9100 and Quality Records” share the phrase “renton rework”. Companies named in many of them: Prairie Aerostructures Operating LLC. 1 workbooks with 19 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example faa-questions-on-may-cap-materials-and-renton-rework-evidenc stands out for controls, evidence, review, response.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "prairie",
+   "wichita",
+   "aerostructures",
+   "operating",
+   "action",
+   "door",
+   "plug",
+   "certificate",
+   "containment"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Prairie Aerostructures Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 4927,
+   "largest": 46927
+  },
+  "per_document": [
+   {
+    "doc_id": 2417,
+    "file_name": "faa-questions-on-may-cap-materials-and-renton-rework-evidence-2024-05-.eml",
+    "date": "2024",
+    "distinct_terms": [
+     "controls",
+     "evidence",
+     "review",
+     "response",
+     "personnel",
+     "objective",
+     "mido",
+     "integration"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 2468,
+    "file_name": "renton-rework-and-wichita-final-verification-containment-staffing-rost.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "shift",
+     "project",
+     "independent",
+     "contractor",
+     "north",
+     "logan",
+     "avenue",
+     "street"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Trentwood Aerospace Corporation"
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Containment_Roster",
+      "Shift_Codes",
+      "Role_Location_Map"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 19,
+  "formula_status": {
+   "text": 2,
+   "unsupported": 17
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 2468,
+    "file_name": "renton-rework-and-wichita-final-verification-containment-staffing-rost.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 2468,
+       "preview": "http://localhost:8765/view/2468",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2468&idx=0"
+      }
+     },
+     {
+      "name": "Containment_Roster",
+      "rows": 129,
+      "columns": 11,
+      "headers": [
+       "Worker ID",
+       "Roster as-of date",
+       "Project scope",
+       "Work location",
+       "Location group",
+       "Role code",
+       "Classification",
+       "Benefits eligible flag"
+      ],
+      "link": {
+       "doc_id": 2468,
+       "preview": "http://localhost:8765/view/2468",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2468&idx=1"
+      }
+     },
+     {
+      "name": "Shift_Codes",
+      "rows": 3,
+      "columns": 8,
+      "headers": [
+       "Shift code",
+       "Shift name",
+       "Coverage start time (time/text)",
+       "Coverage end time (time/text)",
+       "Crosses midnight",
+       "Planned shift hours",
+       "Applies to locations",
+       "Roster as-of date"
+      ],
+      "link": {
+       "doc_id": 2468,
+       "preview": "http://localhost:8765/view/2468",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2468&idx=2"
+      }
+     },
+     {
+      "name": "Role_Location_Map",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Worker ID prefix",
+       "Location group",
+       "Work location",
+       "Role code",
+       "Related workstream ID",
+       "Related workstream name",
+       "Primary work cell or support area",
+       "Allowed classification"
+      ],
+      "link": {
+       "doc_id": 2468,
+       "preview": "http://localhost:8765/view/2468",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2468&idx=3"
+      }
+     },
+     {
+      "name": "Worker_ID_Index",
+      "rows": 3,
+      "columns": 6,
+      "headers": [
+       "Worker ID set",
+       "Required worker IDs",
+       "Expected count",
+       "Work location",
+       "Allowed role codes",
+       "Roster as-of date"
+      ],
+      "link": {
+       "doc_id": 2468,
+       "preview": "http://localhost:8765/view/2468",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2468&idx=4"
+      }
+     },
+     {
+      "name": "Roster_Summary",
+      "rows": 23,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Expected value",
+       "Formula or source",
+       "Calculated value or display",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 2468,
+       "preview": "http://localhost:8765/view/2468",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2468&idx=5"
+      }
+     },
+     {
+      "name": "Reference_Lists",
+      "rows": 17,
+      "columns": 5,
+      "headers": [
+       "List name",
+       "Allowed value",
+       "Applies to sheet/field",
+       "Sort order",
+       "Source or note"
+      ],
+      "link": {
+       "doc_id": 2468,
+       "preview": "http://localhost:8765/view/2468",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2468&idx=6"
+      }
+     },
+     {
+      "name": "Records_Control_Index",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Record element",
+       "Workbook sheet or range",
+       "Responsible organization",
+       "Customer / host organization",
+       "Regulatory organization",
+       "Covered work location(s)",
+       "Production certificate",
+       "Regulatory workstream reference"
+      ],
+      "link": {
+       "doc_id": 2468,
+       "preview": "http://localhost:8765/view/2468",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2468&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 2,
+     "unsupported": 17
+    },
+    "formulas": [
+     {
+      "sheet": "Roster_Summary",
+      "sheet_index": 5,
+      "cell": "C5",
+      "formula": "=COUNTA(Containment_Roster[Worker ID])",
+      "status": "unsupported",
+      "result": "table Containment_Roster[Worker ID]",
+      "link": {
+       "doc_id": 2468,
+       "preview": "http://localhost:8765/view/2468",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2468&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Summary",
+      "sheet_index": 5,
+      "cell": "C6",
+      "formula": "=COUNTIF(Containment_Roster[Worker ID],\"RQI-*\")",
+      "status": "unsupported",
+      "result": "table Containment_Roster[Worker ID]",
+      "link": {
+       "doc_id": 2468,
+       "preview": "http://localhost:8765/view/2468",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2468&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Summary",
+      "sheet_index": 5,
+      "cell": "C7",
+      "formula": "=COUNTIF(Containment_Roster[Worker ID],\"WQI-*\")",
+      "status": "unsupported",
+      "result": "table Containment_Roster[Worker ID]",
+      "link": {
+       "doc_id": 2468,
+       "preview": "http://localhost:8765/view/2468",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2468&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Summary",
+      "sheet_index": 5,
+      "cell": "C8",
+      "formula": "=COUNTIFS(Containment_Roster[Worker ID],\"RQI-*\",Containment_Roster[Work location],\"737 Logan Avenue North, Renton, WA 98057\")",
+      "status": "unsupported",
+      "result": "table Containment_Roster[Worker ID]",
+      "link": {
+       "doc_id": 2468,
+       "preview": "http://localhost:8765/view/2468",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2468&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Summary",
+      "sheet_index": 5,
+      "cell": "C9",
+      "formula": "=COUNTIFS(Containment_Roster[Worker ID],\"WQI-*\",Containment_Roster[Work location],\"3801 South Oliver Street, Wichita, KS 67210\")",
+      "status": "unsupported",
+      "result": "table Containment_Roster[Worker ID]",
+      "link": {
+       "doc_id": 2468,
+       "preview": "http://localhost:8765/view/2468",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2468&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Summary",
+      "sheet_index": 5,
+      "cell": "C10",
+      "formula": "=COUNTIF(Containment_Roster[Role code],\"plug rework quality inspector\")",
+      "status": "unsupported",
+      "result": "table Containment_Roster[Role code]",
+      "link": {
+       "doc_id": 2468,
+       "preview": "http://localhost:8765/view/2468",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2468&idx=5"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 2417,
+   "file_name": "faa-questions-on-may-cap-materials-and-renton-rework-evidence-2024-05-.eml",
+   "type": "eml",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/8.0 Regulatory Quality Export and Government Programs/8.1 FAA NTSB AS9100 and Quality Records/faa-questions-on-may-cap-materials-and-renton-rework-evidence-2024-05-.eml",
+   "preview": "http://localhost:8765/view/2417"
+  },
+  {
+   "doc_id": 2468,
+   "file_name": "renton-rework-and-wichita-final-verification-containment-staffing-rost.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/8.0 Regulatory Quality Export and Government Programs/8.1 FAA NTSB AS9100 and Quality Records/renton-rework-and-wichita-final-verification-containment-staffing-rost.xlsx",
+   "preview": "http://localhost:8765/view/2468"
+  }
+ ],
+ "search_text": "renton rework aerospace-vertical-integration 8.0 Regulatory Quality Export and Government Programs/8.1 FAA NTSB AS9100 and Quality Records 2 documents (1 eml, 1 xlsx) in “8.0 Regulatory Quality Export and Government Programs/8.1 FAA NTSB AS9100 and Quality Records” share the phrase “renton rework”. Companies named in many of them: Prairie Aerostructures Operating LLC. 1 workbooks with 19 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example faa-questions-on-may-cap-materials-and-renton-rework-evidenc stands out for controls, evidence, review, response. subject prairie wichita aerostructures operating action door plug certificate containment Prairie Aerostructures Operating LLC"
+}

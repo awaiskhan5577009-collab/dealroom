@@ -1,0 +1,671 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/5-0-tax-5-2-transfer-pricing-and-intercompany-tax/emea",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "5.0 Tax/5.2 Transfer Pricing and Intercompany Tax",
+ "cluster_phrase": "emea",
+ "cluster_slug": "emea",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “5.0 Tax/5.2 Transfer Pricing and Intercompany Tax” share the phrase “emea”. Companies named in many of them: Palisade Interactive, Inc., Meridian Studios LLC, Meridian Ireland Ltd. Sheets they share: 01 Parties & Roles. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-foreign-affiliate-tax-certificate-tracker-emea-servic stands out for affiliate, tracker, form, file.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "currency",
+   "source",
+   "reference",
+   "workbook"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Studios LLC",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Ireland Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "01 Parties & Roles",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Legal Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 31668,
+   "largest": 56007
+  },
+  "per_document": [
+   {
+    "doc_id": 12356,
+    "file_name": "fy2022-foreign-affiliate-tax-certificate-tracker-emea-service-provider.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "affiliate",
+     "tracker",
+     "form",
+     "file",
+     "transaction",
+     "certificate",
+     "evidence",
+     "native"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Palisade Entertainment UK Ltd.",
+      "Confetti Nordic AB",
+      "Confetti Mobile Ltd."
+     ],
+     "sheets": [
+      "00 Cover & Control",
+      "02 Affiliate Tax Cert Tracker",
+      "03 Evidence Index",
+      "04 Forms & Certificates Log"
+     ]
+    }
+   },
+   {
+    "doc_id": 12360,
+    "file_name": "fy2022-meridian-ireland-emea-live-ops-service-fee-ledger.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "invoice",
+     "allocation",
+     "lops",
+     "workpaper",
+     "subtotal",
+     "shard",
+     "fees",
+     "hosting"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Control_Index",
+      "02_Service_CostCenter_Map",
+      "03_FY2022_Summary",
+      "04_Q1_Invoice_Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 12356,
+    "file_name": "fy2022-foreign-affiliate-tax-certificate-tracker-emea-service-provider.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00 Cover & Control",
+      "rows": 29,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Currency / Unit",
+       "Source / Reference"
+      ],
+      "link": {
+       "doc_id": 12356,
+       "preview": "http://localhost:8765/view/12356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12356&idx=0"
+      }
+     },
+     {
+      "name": "01 Parties & Roles",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Affiliate ID",
+       "Legal Name",
+       "Short Name",
+       "Role in Tracker",
+       "Entity Type",
+       "Jurisdiction",
+       "Local Registration Number",
+       "Parent / Shareholder"
+      ],
+      "link": {
+       "doc_id": 12356,
+       "preview": "http://localhost:8765/view/12356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12356&idx=1"
+      }
+     },
+     {
+      "name": "02 Affiliate Tax Cert Tracker",
+      "rows": 4,
+      "columns": 22,
+      "headers": [
+       "Affiliate ID",
+       "Legal Name",
+       "Short Name",
+       "Jurisdiction",
+       "Local Registration Number",
+       "Entity Relationship / Role",
+       "Payment Type",
+       "FY2022 Transaction Line ID"
+      ],
+      "link": {
+       "doc_id": 12356,
+       "preview": "http://localhost:8765/view/12356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12356&idx=2"
+      }
+     },
+     {
+      "name": "03 Evidence Index",
+      "rows": 4,
+      "columns": 15,
+      "headers": [
+       "Evidence ID",
+       "Affiliate ID",
+       "Legal Name",
+       "Evidence Package Type",
+       "Tax-Residency Certificate Status",
+       "Tax-Residency Certificate File Location",
+       "U.S. Tax Form Status",
+       "U.S. Tax Form File Location"
+      ],
+      "link": {
+       "doc_id": 12356,
+       "preview": "http://localhost:8765/view/12356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12356&idx=3"
+      }
+     },
+     {
+      "name": "04 Forms & Certificates Log",
+      "rows": 7,
+      "columns": 13,
+      "headers": [
+       "Document Record ID",
+       "Evidence ID",
+       "Affiliate ID",
+       "Legal Name",
+       "Document Category",
+       "Document Name / Form Type",
+       "Document Status",
+       "Certificate Period / Tax Year"
+      ],
+      "link": {
+       "doc_id": 12356,
+       "preview": "http://localhost:8765/view/12356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12356&idx=4"
+      }
+     },
+     {
+      "name": "05 Vendor Master Tax Fields",
+      "rows": 4,
+      "columns": 17,
+      "headers": [
+       "Vendor Master Record ID",
+       "Affiliate ID",
+       "Legal Name",
+       "Jurisdiction",
+       "Local Registration Number",
+       "Vendor Country / Region",
+       "Payment Type",
+       "Default Currency"
+      ],
+      "link": {
+       "doc_id": 12356,
+       "preview": "http://localhost:8765/view/12356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12356&idx=5"
+      }
+     },
+     {
+      "name": "06 Transaction Volume Tie-Out",
+      "rows": 4,
+      "columns": 16,
+      "headers": [
+       "FY2022 Transaction Line ID",
+       "Affiliate ID",
+       "Legal Name",
+       "Payment Type",
+       "Provider / Receivable Entity",
+       "Recipient / Payable Entity",
+       "Native Currency",
+       "Source Transaction Volume Native"
+      ],
+      "link": {
+       "doc_id": 12356,
+       "preview": "http://localhost:8765/view/12356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12356&idx=6"
+      }
+     },
+     {
+      "name": "07 Treaty & Withholding Fields",
+      "rows": 4,
+      "columns": 14,
+      "headers": [
+       "Affiliate ID",
+       "Legal Name",
+       "Jurisdiction",
+       "Payment Type",
+       "Native Currency",
+       "FY2022 Transaction Volume Native",
+       "Tax-Residency Certificate Status",
+       "U.S. Tax Form Status"
+      ],
+      "link": {
+       "doc_id": 12356,
+       "preview": "http://localhost:8765/view/12356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12356&idx=7"
+      }
+     },
+     {
+      "name": "08 Review & Refresh Calendar",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Affiliate ID",
+       "Legal Name",
+       "Document Set",
+       "Tax-Residency Certificate Status",
+       "U.S. Tax Form Status",
+       "Reviewer",
+       "Last-Reviewed Date",
+       "Next Review Date"
+      ],
+      "link": {
+       "doc_id": 12356,
+       "preview": "http://localhost:8765/view/12356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12356&idx=8"
+      }
+     },
+     {
+      "name": "09 Reconciliation Dashboard",
+      "rows": 10,
+      "columns": 15,
+      "headers": [
+       "Control Item",
+       "Affiliate ID",
+       "Legal Name",
+       "Jurisdiction",
+       "Local Registration Number",
+       "Payment Type",
+       "Native Currency",
+       "Tracker Amount Native"
+      ],
+      "link": {
+       "doc_id": 12356,
+       "preview": "http://localhost:8765/view/12356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12356&idx=9"
+      }
+     },
+     {
+      "name": "10 Data Validation",
+      "rows": 50,
+      "columns": 5,
+      "headers": [
+       "Lookup Type",
+       "Allowed Value",
+       "Code",
+       "Applies To",
+       "Sort Order"
+      ],
+      "link": {
+       "doc_id": 12356,
+       "preview": "http://localhost:8765/view/12356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12356&idx=10"
+      }
+     },
+     {
+      "name": "11 Data Dictionary",
+      "rows": 36,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Definition",
+       "Workbook Sheets Used"
+      ],
+      "link": {
+       "doc_id": 12356,
+       "preview": "http://localhost:8765/view/12356",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12356&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 12360,
+    "file_name": "fy2022-meridian-ireland-emea-live-ops-service-fee-ledger.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "00_Control_Index",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Item",
+       "Value",
+       "Workbook Cell or Range",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 12360,
+       "preview": "http://localhost:8765/view/12360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12360&idx=0"
+      }
+     },
+     {
+      "name": "01_Parties_Roles",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Legal Name",
+       "Short Name",
+       "Jurisdiction",
+       "Parent",
+       "Identifier",
+       "Address",
+       "Workbook Role",
+       "Service Capacity"
+      ],
+      "link": {
+       "doc_id": 12360,
+       "preview": "http://localhost:8765/view/12360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12360&idx=1"
+      }
+     },
+     {
+      "name": "02_Service_CostCenter_Map",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Service Line",
+       "Provider Entity",
+       "Recipient Entity",
+       "Cost-Center Mapping",
+       "Benefited Workloads or Functions",
+       "Allocation Driver",
+       "Charge Type",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 12360,
+       "preview": "http://localhost:8765/view/12360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12360&idx=2"
+      }
+     },
+     {
+      "name": "03_FY2022_Summary",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Summary Line",
+       "Period",
+       "Recipient Entity",
+       "Cost Base EUR",
+       "Markup % Stated on Invoices",
+       "Markup Invoiced EUR",
+       "Total Live-Ops Service Charges Invoiced EUR",
+       "Source or Formula"
+      ],
+      "link": {
+       "doc_id": 12360,
+       "preview": "http://localhost:8765/view/12360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12360&idx=3"
+      }
+     },
+     {
+      "name": "04_Q1_Invoice_Register",
+      "rows": 5,
+      "columns": 17,
+      "headers": [
+       "Invoice Number",
+       "Quarter",
+       "Invoice Date",
+       "Service Period Start",
+       "Service Period End",
+       "Provider Entity",
+       "Recipient Entity",
+       "Cost-Center Mapping"
+      ],
+      "link": {
+       "doc_id": 12360,
+       "preview": "http://localhost:8765/view/12360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12360&idx=4"
+      }
+     },
+     {
+      "name": "05_Q2_Invoice_Register",
+      "rows": 5,
+      "columns": 17,
+      "headers": [
+       "Invoice Number",
+       "Quarter",
+       "Invoice Date",
+       "Service Period Start",
+       "Service Period End",
+       "Provider Entity",
+       "Recipient Entity",
+       "Cost-Center Mapping"
+      ],
+      "link": {
+       "doc_id": 12360,
+       "preview": "http://localhost:8765/view/12360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12360&idx=5"
+      }
+     },
+     {
+      "name": "06_Q3_Invoice_Register",
+      "rows": 5,
+      "columns": 17,
+      "headers": [
+       "Invoice Number",
+       "Quarter",
+       "Invoice Date",
+       "Service Period Start",
+       "Service Period End",
+       "Provider Entity",
+       "Recipient Entity",
+       "Cost-Center Mapping"
+      ],
+      "link": {
+       "doc_id": 12360,
+       "preview": "http://localhost:8765/view/12360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12360&idx=6"
+      }
+     },
+     {
+      "name": "07_Q4_Invoice_Register",
+      "rows": 5,
+      "columns": 17,
+      "headers": [
+       "Invoice Number",
+       "Quarter",
+       "Invoice Date",
+       "Service Period Start",
+       "Service Period End",
+       "Provider Entity",
+       "Recipient Entity",
+       "Cost-Center Mapping"
+      ],
+      "link": {
+       "doc_id": 12360,
+       "preview": "http://localhost:8765/view/12360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12360&idx=7"
+      }
+     },
+     {
+      "name": "08_Consolidated_Register",
+      "rows": 21,
+      "columns": 16,
+      "headers": [
+       "Invoice Number",
+       "Quarter",
+       "Invoice Date",
+       "Provider Entity",
+       "Recipient Entity",
+       "Cost-Center Mapping",
+       "Cost Base EUR",
+       "Markup % Stated on Invoice"
+      ],
+      "link": {
+       "doc_id": 12360,
+       "preview": "http://localhost:8765/view/12360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12360&idx=8"
+      }
+     },
+     {
+      "name": "09_Cost_Base_Workpaper",
+      "rows": 53,
+      "columns": 12,
+      "headers": [
+       "Period",
+       "Quarter",
+       "Provider Entity",
+       "Recipient Entity",
+       "Service Line",
+       "Cost-Center Mapping",
+       "Benefited Workloads or Functions",
+       "Allocation Driver"
+      ],
+      "link": {
+       "doc_id": 12360,
+       "preview": "http://localhost:8765/view/12360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12360&idx=9"
+      }
+     },
+     {
+      "name": "10_Markup_Workpaper",
+      "rows": 21,
+      "columns": 10,
+      "headers": [
+       "Period",
+       "Quarter",
+       "Recipient Entity",
+       "Cost Base EUR",
+       "Markup % Stated on Invoices",
+       "Markup Invoiced EUR",
+       "Total Live-Ops Service Charges Invoiced EUR",
+       "Invoice Count"
+      ],
+      "link": {
+       "doc_id": 12360,
+       "preview": "http://localhost:8765/view/12360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12360&idx=10"
+      }
+     },
+     {
+      "name": "11_Settlement_Log",
+      "rows": 16,
+      "columns": 12,
+      "headers": [
+       "Invoice Number",
+       "Quarter",
+       "Provider Entity",
+       "Recipient Entity",
+       "Total Invoice EUR",
+       "Settlement Status",
+       "Settlement Date",
+       "Settlement Method"
+      ],
+      "link": {
+       "doc_id": 12360,
+       "preview": "http://localhost:8765/view/12360",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12360&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 12356,
+   "file_name": "fy2022-foreign-affiliate-tax-certificate-tracker-emea-service-provider.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/5.0 Tax/5.2 Transfer Pricing and Intercompany Tax/fy2022-foreign-affiliate-tax-certificate-tracker-emea-service-provider.xlsx",
+   "preview": "http://localhost:8765/view/12356"
+  },
+  {
+   "doc_id": 12360,
+   "file_name": "fy2022-meridian-ireland-emea-live-ops-service-fee-ledger.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/5.0 Tax/5.2 Transfer Pricing and Intercompany Tax/fy2022-meridian-ireland-emea-live-ops-service-fee-ledger.xlsx",
+   "preview": "http://localhost:8765/view/12360"
+  }
+ ],
+ "search_text": "emea gaming-strategic-acquisition 5.0 Tax/5.2 Transfer Pricing and Intercompany Tax 2 documents (2 xlsx) in “5.0 Tax/5.2 Transfer Pricing and Intercompany Tax” share the phrase “emea”. Companies named in many of them: Palisade Interactive, Inc., Meridian Studios LLC, Meridian Ireland Ltd. Sheets they share: 01 Parties & Roles. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-foreign-affiliate-tax-certificate-tracker-emea-servic stands out for affiliate, tracker, form, file. control field text value date number currency source reference workbook Palisade Interactive, Inc. Meridian Studios LLC Meridian Ireland Ltd."
+}

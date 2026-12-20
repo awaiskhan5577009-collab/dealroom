@@ -1,0 +1,481 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/5-0-tax-5-4-credits-nols-and-research-expenditures/carryforward",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "5.0 Tax/5.4 Credits NOLs and Research Expenditures",
+ "cluster_phrase": "carryforward",
+ "cluster_slug": "carryforward",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “5.0 Tax/5.4 Credits NOLs and Research Expenditures” share the phrase “carryforward”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC, Confetti Mobile Ltd. 2 workbooks with 15 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example palisade-federal-carryforward-schedule-index-and-control-mat stands out for federal, form, ordering, limitation.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "reference",
+   "document",
+   "title",
+   "palisade",
+   "control",
+   "matrix"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Vermillion Publishing LLC",
+    "documents": 2
+   },
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Studios LLC",
+    "documents": 2
+   },
+   {
+    "name": "Confetti Mobile Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Expiration Year",
+    "workbooks": 2
+   },
+   {
+    "name": "Entity Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Attribute Holder",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 11563,
+   "largest": 37960
+  },
+  "per_document": [
+   {
+    "doc_id": 12515,
+    "file_name": "palisade-federal-carryforward-schedule-index-and-control-matrix-fy2022.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "federal",
+     "form",
+     "ordering",
+     "limitation",
+     "general",
+     "business",
+     "deduction",
+     "conf"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Index",
+      "Attribute Holder Master",
+      "Supporting Tab Index",
+      "Carryforward Control Matrix"
+     ]
+    }
+   },
+   {
+    "doc_id": 12526,
+    "file_name": "palisade-state-nol-carryforward-matrix-non-california-jurisdictions-fy.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "state",
+     "filing",
+     "wisconsin",
+     "illinois",
+     "florida",
+     "california",
+     "total",
+     "expires"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "California Combined Corporation"
+     ],
+     "sheets": [
+      "Workbook Metadata",
+      "FY2022 Filing Population",
+      "NOL Matrix",
+      "State Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 15,
+  "formula_status": {
+   "unsupported": 15
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 12515,
+    "file_name": "palisade-federal-carryforward-schedule-index-and-control-matrix-fy2022.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "Cover & Index",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 12515,
+       "preview": "http://localhost:8765/view/12515",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12515&idx=0"
+      }
+     },
+     {
+      "name": "Attribute Holder Master",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Attribute Holder",
+       "Holder Role",
+       "Entity Type",
+       "Jurisdiction",
+       "EIN",
+       "Parent Entity",
+       "Consolidated Taxpayer",
+       "Federal Consolidated Group Member"
+      ],
+      "link": {
+       "doc_id": 12515,
+       "preview": "http://localhost:8765/view/12515",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12515&idx=1"
+      }
+     },
+     {
+      "name": "Supporting Tab Index",
+      "rows": 9,
+      "columns": 11,
+      "headers": [
+       "Supporting Tab Reference",
+       "Supporting Schedule Title",
+       "Source Document ID",
+       "Attribute Holder",
+       "Attribute Category",
+       "Jurisdiction",
+       "Effective Date",
+       "Vintage Coverage"
+      ],
+      "link": {
+       "doc_id": 12515,
+       "preview": "http://localhost:8765/view/12515",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12515&idx=2"
+      }
+     },
+     {
+      "name": "Carryforward Control Matrix",
+      "rows": 77,
+      "columns": 21,
+      "headers": [
+       "Control Matrix Row ID",
+       "Attribute Holder",
+       "Attribute Category",
+       "Jurisdiction",
+       "Tax Year",
+       "Expiration Year",
+       "Utilization Source",
+       "Return Tie-Out Reference"
+      ],
+      "link": {
+       "doc_id": 12515,
+       "preview": "http://localhost:8765/view/12515",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12515&idx=3"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 15
+    },
+    "formulas": [
+     {
+      "sheet": "Cover & Index",
+      "sheet_index": 0,
+      "cell": "C12",
+      "formula": "=HYPERLINK(\"#'Attribute Holder Master'!A1\",\"Attribute Holder Master\")",
+      "status": "unsupported",
+      "result": "function HYPERLINK",
+      "link": {
+       "doc_id": 12515,
+       "preview": "http://localhost:8765/view/12515",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12515&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover & Index",
+      "sheet_index": 0,
+      "cell": "C13",
+      "formula": "=HYPERLINK(\"#'Supporting Tab Index'!A1\",\"Supporting Tab Index\")",
+      "status": "unsupported",
+      "result": "function HYPERLINK",
+      "link": {
+       "doc_id": 12515,
+       "preview": "http://localhost:8765/view/12515",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12515&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover & Index",
+      "sheet_index": 0,
+      "cell": "C14",
+      "formula": "=HYPERLINK(\"#'Carryforward Control Matrix'!A1\",\"Carryforward Control Matrix\")",
+      "status": "unsupported",
+      "result": "function HYPERLINK",
+      "link": {
+       "doc_id": 12515,
+       "preview": "http://localhost:8765/view/12515",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12515&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover & Index",
+      "sheet_index": 0,
+      "cell": "C15",
+      "formula": "=HYPERLINK(\"#'FY2022 Return Tie-Outs'!A1\",\"FY2022 Return Tie-Outs\")",
+      "status": "unsupported",
+      "result": "function HYPERLINK",
+      "link": {
+       "doc_id": 12515,
+       "preview": "http://localhost:8765/view/12515",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12515&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover & Index",
+      "sheet_index": 0,
+      "cell": "C16",
+      "formula": "=HYPERLINK(\"#'Confetti Federal NOL Detail'!A1\",\"Confetti Federal NOL Detail\")",
+      "status": "unsupported",
+      "result": "function HYPERLINK",
+      "link": {
+       "doc_id": 12515,
+       "preview": "http://localhost:8765/view/12515",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12515&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover & Index",
+      "sheet_index": 0,
+      "cell": "C17",
+      "formula": "=HYPERLINK(\"#'Confetti Federal R&D Credit Detail'!A1\",\"Confetti Federal R&D Credit Detail\")",
+      "status": "unsupported",
+      "result": "function HYPERLINK",
+      "link": {
+       "doc_id": 12515,
+       "preview": "http://localhost:8765/view/12515",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12515&idx=0"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 12526,
+    "file_name": "palisade-state-nol-carryforward-matrix-non-california-jurisdictions-fy.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Workbook Metadata",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Cross-Reference"
+      ],
+      "link": {
+       "doc_id": 12526,
+       "preview": "http://localhost:8765/view/12526",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12526&idx=0"
+      }
+     },
+     {
+      "name": "FY2022 Filing Population",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Entity Legal Name",
+       "Short Name",
+       "Role in Matrix",
+       "Entity Type",
+       "Jurisdiction",
+       "Parent",
+       "Identifier Type",
+       "Identifier Value"
+      ],
+      "link": {
+       "doc_id": 12526,
+       "preview": "http://localhost:8765/view/12526",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12526&idx=1"
+      }
+     },
+     {
+      "name": "NOL Matrix",
+      "rows": 19,
+      "columns": 11,
+      "headers": [
+       "State",
+       "Filer",
+       "Attribute Holder",
+       "Vintage Year",
+       "Expiration Year",
+       "Beginning Balance",
+       "Current-Year Utilization",
+       "Ending Balance"
+      ],
+      "link": {
+       "doc_id": 12526,
+       "preview": "http://localhost:8765/view/12526",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12526&idx=2"
+      }
+     },
+     {
+      "name": "State Summary",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "State",
+       "Filer",
+       "Attribute Holder",
+       "Expiration Years",
+       "Beginning Balance Total",
+       "Current-Year Utilization Total",
+       "Ending Balance Total",
+       "Included in NOL Total (yes/no)"
+      ],
+      "link": {
+       "doc_id": 12526,
+       "preview": "http://localhost:8765/view/12526",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12526&idx=3"
+      }
+     },
+     {
+      "name": "Expiration Calendar",
+      "rows": 15,
+      "columns": 7,
+      "headers": [
+       "State",
+       "Filer",
+       "Attribute Holder",
+       "Expiration Year",
+       "Included Balance Band",
+       "Attribute Type",
+       "Linked Matrix Row Type"
+      ],
+      "link": {
+       "doc_id": 12526,
+       "preview": "http://localhost:8765/view/12526",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12526&idx=4"
+      }
+     },
+     {
+      "name": "Rollforward Tie-Outs",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Tie-Out Item",
+       "Formula / Calculation",
+       "Workbook Amount",
+       "Control Amount",
+       "Variance",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 12526,
+       "preview": "http://localhost:8765/view/12526",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12526&idx=5"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 12515,
+   "file_name": "palisade-federal-carryforward-schedule-index-and-control-matrix-fy2022.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/5.0 Tax/5.4 Credits NOLs and Research Expenditures/palisade-federal-carryforward-schedule-index-and-control-matrix-fy2022.xlsx",
+   "preview": "http://localhost:8765/view/12515"
+  },
+  {
+   "doc_id": 12526,
+   "file_name": "palisade-state-nol-carryforward-matrix-non-california-jurisdictions-fy.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/5.0 Tax/5.4 Credits NOLs and Research Expenditures/palisade-state-nol-carryforward-matrix-non-california-jurisdictions-fy.xlsx",
+   "preview": "http://localhost:8765/view/12526"
+  }
+ ],
+ "search_text": "carryforward gaming-strategic-acquisition 5.0 Tax/5.4 Credits NOLs and Research Expenditures 2 documents (2 xlsx) in “5.0 Tax/5.4 Credits NOLs and Research Expenditures” share the phrase “carryforward”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC, Confetti Mobile Ltd. 2 workbooks with 15 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example palisade-federal-carryforward-schedule-index-and-control-mat stands out for federal, form, ordering, limitation. field text value workbook reference document title palisade control matrix Vermillion Publishing LLC Palisade Interactive, Inc. Meridian Studios LLC Confetti Mobile Ltd."
+}

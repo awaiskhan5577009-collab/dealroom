@@ -1,0 +1,517 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/10-0-litigation-investigations-and-disputes-10-2-settlement-nda-and-marsand-reco/marsand",
+ "deal": "sports-media-consolidation",
+ "folder": "10.0 Litigation Investigations and Disputes/10.2 Settlement NDA and MarSand Records",
+ "cluster_phrase": "marsand",
+ "cluster_slug": "marsand",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “10.0 Litigation Investigations and Disputes/10.2 Settlement NDA and MarSand Records” share the phrase “marsand”. Companies named in many of them: MarSand Holdings, LLC, Ironclad Wrestling Enterprises, Inc. Sheets they share: Bank_Record_Index. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example marsand-holdings-bank-statements-2020-2023-quarterly-extract stands out for true, incoming, reimb, reconciled.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "index",
+   "record",
+   "field",
+   "text",
+   "value",
+   "notes",
+   "document",
+   "title",
+   "holdings",
+   "bank"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "MarSand Holdings, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Bank_Record_Index",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Transaction Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Record Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Depository Bank",
+    "workbooks": 2
+   },
+   {
+    "name": "Currency",
+    "workbooks": 2
+   },
+   {
+    "name": "Account Holder",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2020",
+   "2020"
+  ],
+  "size_chars": {
+   "smallest": 85026,
+   "largest": 162532
+  },
+  "per_document": [
+   {
+    "doc_id": 34541,
+    "file_name": "marsand-holdings-bank-statements-2020-2023-quarterly-extracts.xlsx",
+    "date": "2020",
+    "distinct_terms": [
+     "true",
+     "incoming",
+     "reimb",
+     "reconciled",
+     "debit",
+     "related",
+     "transfer",
+     "service"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Harbor Facilities Management LLC",
+      "Nutmeg Event Licensing LLC"
+     ],
+     "sheets": [
+      "README_Index",
+      "Account_Profile",
+      "Masking_Key",
+      "Quarterly_Balance_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 34544,
+    "file_name": "marsand-payment-records-collection-index-and-account-reconciliation-vd.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "frank",
+     "alveri",
+     "tied",
+     "stmt",
+     "disb",
+     "stamford",
+     "receipt",
+     "executive"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "VDR_Control",
+      "Payment_Workbook_Inventory",
+      "Account_Last_Four_Map"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 34541,
+    "file_name": "marsand-holdings-bank-statements-2020-2023-quarterly-extracts.xlsx",
+    "sheet_count": 21,
+    "sheets": [
+     {
+      "name": "README_Index",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Record Field",
+       "Record Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 34541,
+       "preview": "http://localhost:8765/view/34541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34541&idx=0"
+      }
+     },
+     {
+      "name": "Account_Profile",
+      "rows": 2,
+      "columns": 12,
+      "headers": [
+       "Account Holder Legal Name",
+       "Depository Bank Name",
+       "Account Name",
+       "Account Number Masked",
+       "Last Four Digits Displayed",
+       "Currency",
+       "Statement Coverage Start",
+       "Statement Coverage End"
+      ],
+      "link": {
+       "doc_id": 34541,
+       "preview": "http://localhost:8765/view/34541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34541&idx=1"
+      }
+     },
+     {
+      "name": "Masking_Key",
+      "rows": 2,
+      "columns": 7,
+      "headers": [
+       "Account Holder Legal Name",
+       "Depository Bank Name",
+       "Account Name",
+       "Account Number Masked",
+       "Last Four Digits Displayed",
+       "Masking Rule",
+       "Display Locations"
+      ],
+      "link": {
+       "doc_id": 34541,
+       "preview": "http://localhost:8765/view/34541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34541&idx=2"
+      }
+     },
+     {
+      "name": "Bank_Record_Index",
+      "rows": 57,
+      "columns": 16,
+      "headers": [
+       "Index Row ID",
+       "Source Statement Month(s)",
+       "Calendar Quarter",
+       "Bank Reference ID",
+       "Record Type",
+       "Account Holder",
+       "Depository Bank",
+       "Account Number Masked"
+      ],
+      "link": {
+       "doc_id": 34541,
+       "preview": "http://localhost:8765/view/34541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34541&idx=3"
+      }
+     },
+     {
+      "name": "Quarterly_Balance_Summary",
+      "rows": 15,
+      "columns": 15,
+      "headers": [
+       "Quarter",
+       "Quarter Start Date",
+       "Quarter End Date",
+       "Opening Balance",
+       "Total Credits",
+       "Total Debits",
+       "Net Activity",
+       "Ending Balance"
+      ],
+      "link": {
+       "doc_id": 34541,
+       "preview": "http://localhost:8765/view/34541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34541&idx=4"
+      }
+     },
+     {
+      "name": "Cash_Activity_Register",
+      "rows": 254,
+      "columns": 19,
+      "headers": [
+       "Extract Row ID",
+       "Source Statement Month (yyyy-mm)",
+       "Quarter",
+       "Record Type",
+       "Bank Reference ID",
+       "Transaction Date",
+       "Posting Date",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 34541,
+       "preview": "http://localhost:8765/view/34541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34541&idx=5"
+      }
+     },
+     {
+      "name": "Payment_Reimbursement_Support",
+      "rows": 43,
+      "columns": 19,
+      "headers": [
+       "Support ID",
+       "Source Statement Month (yyyy-mm)",
+       "Quarter",
+       "Bank Reference ID",
+       "Record Type",
+       "Payor Entity",
+       "Payee / Beneficiary",
+       "Related Company"
+      ],
+      "link": {
+       "doc_id": 34541,
+       "preview": "http://localhost:8765/view/34541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34541&idx=6"
+      }
+     },
+     {
+      "name": "Q1 2020 Summary",
+      "rows": 9,
+      "columns": 18,
+      "headers": [
+       "Quarter",
+       "Line Category",
+       "Line No.",
+       "Source Statement Month(s)",
+       "Record Type",
+       "Bank Reference ID",
+       "Transaction Date / Period Start",
+       "Posting Date / Period End"
+      ],
+      "link": {
+       "doc_id": 34541,
+       "preview": "http://localhost:8765/view/34541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34541&idx=7"
+      }
+     },
+     {
+      "name": "Q2 2020 Summary",
+      "rows": 9,
+      "columns": 18,
+      "headers": [
+       "Quarter",
+       "Line Category",
+       "Line No.",
+       "Source Statement Month(s)",
+       "Record Type",
+       "Bank Reference ID",
+       "Transaction Date / Period Start",
+       "Posting Date / Period End"
+      ],
+      "link": {
+       "doc_id": 34541,
+       "preview": "http://localhost:8765/view/34541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34541&idx=8"
+      }
+     },
+     {
+      "name": "Q3 2020 Summary",
+      "rows": 9,
+      "columns": 18,
+      "headers": [
+       "Quarter",
+       "Line Category",
+       "Line No.",
+       "Source Statement Month(s)",
+       "Record Type",
+       "Bank Reference ID",
+       "Transaction Date / Period Start",
+       "Posting Date / Period End"
+      ],
+      "link": {
+       "doc_id": 34541,
+       "preview": "http://localhost:8765/view/34541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34541&idx=9"
+      }
+     },
+     {
+      "name": "Q4 2020 Summary",
+      "rows": 9,
+      "columns": 18,
+      "headers": [
+       "Quarter",
+       "Line Category",
+       "Line No.",
+       "Source Statement Month(s)",
+       "Record Type",
+       "Bank Reference ID",
+       "Transaction Date / Period Start",
+       "Posting Date / Period End"
+      ],
+      "link": {
+       "doc_id": 34541,
+       "preview": "http://localhost:8765/view/34541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34541&idx=10"
+      }
+     },
+     {
+      "name": "Q1 2021 Summary",
+      "rows": 9,
+      "columns": 18,
+      "headers": [
+       "Quarter",
+       "Line Category",
+       "Line No.",
+       "Source Statement Month(s)",
+       "Record Type",
+       "Bank Reference ID",
+       "Transaction Date / Period Start",
+       "Posting Date / Period End"
+      ],
+      "link": {
+       "doc_id": 34541,
+       "preview": "http://localhost:8765/view/34541",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34541&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 34544,
+    "file_name": "marsand-payment-records-collection-index-and-account-reconciliation-vd.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "VDR_Control",
+      "rows": 21,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 34544,
+       "preview": "http://localhost:8765/view/34544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34544&idx=0"
+      }
+     },
+     {
+      "name": "Payment_Workbook_Inventory",
+      "rows": 9,
+      "columns": 19,
+      "headers": [
+       "Inventory ID",
+       "Included Workbook Title",
+       "Workbook Effective Date",
+       "Coverage Start Date",
+       "Coverage End Date",
+       "Account Holder",
+       "Source Account / Record Set",
+       "Depository Bank"
+      ],
+      "link": {
+       "doc_id": 34544,
+       "preview": "http://localhost:8765/view/34544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34544&idx=1"
+      }
+     },
+     {
+      "name": "Account_Last_Four_Map",
+      "rows": 6,
+      "columns": 14,
+      "headers": [
+       "Account Map ID",
+       "Account Holder",
+       "Source Account / Record Set",
+       "Depository Bank",
+       "Masked Account Number Display",
+       "Account Last Four Digits",
+       "Currency",
+       "Primary Source System"
+      ],
+      "link": {
+       "doc_id": 34544,
+       "preview": "http://localhost:8765/view/34544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34544&idx=2"
+      }
+     },
+     {
+      "name": "Bank_Record_Index",
+      "rows": 128,
+      "columns": 19,
+      "headers": [
+       "Bank Record ID",
+       "Source Workbook Title",
+       "Source Sheet / Record Name",
+       "Record Type",
+       "Statement Period / Date Range",
+       "Transaction Date",
+       "Account Holder",
+       "Source Account"
+      ],
+      "link": {
+       "doc_id": 34544,
+       "preview": "http://localhost:8765/view/34544",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=34544&idx=3"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 34541,
+   "file_name": "marsand-holdings-bank-statements-2020-2023-quarterly-extracts.xlsx",
+   "type": "xlsx",
+   "date": "2020",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/10.0 Litigation Investigations and Disputes/10.2 Settlement NDA and MarSand Records/marsand-holdings-bank-statements-2020-2023-quarterly-extracts.xlsx",
+   "preview": "http://localhost:8765/view/34541"
+  },
+  {
+   "doc_id": 34544,
+   "file_name": "marsand-payment-records-collection-index-and-account-reconciliation-vd.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/10.0 Litigation Investigations and Disputes/10.2 Settlement NDA and MarSand Records/marsand-payment-records-collection-index-and-account-reconciliation-vd.xlsx",
+   "preview": "http://localhost:8765/view/34544"
+  }
+ ],
+ "search_text": "marsand sports-media-consolidation 10.0 Litigation Investigations and Disputes/10.2 Settlement NDA and MarSand Records 2 documents (2 xlsx) in “10.0 Litigation Investigations and Disputes/10.2 Settlement NDA and MarSand Records” share the phrase “marsand”. Companies named in many of them: MarSand Holdings, LLC, Ironclad Wrestling Enterprises, Inc. Sheets they share: Bank_Record_Index. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example marsand-holdings-bank-statements-2020-2023-quarterly-extract stands out for true, incoming, reimb, reconciled. index record field text value notes document title holdings bank MarSand Holdings, LLC Ironclad Wrestling Enterprises, Inc."
+}

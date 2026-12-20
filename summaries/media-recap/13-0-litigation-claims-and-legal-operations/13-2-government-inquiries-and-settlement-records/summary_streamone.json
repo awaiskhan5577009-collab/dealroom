@@ -1,0 +1,343 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/13-0-litigation-claims-and-legal-operations-13-2-government-inquiries-and-settle/streamone",
+ "deal": "media-recap",
+ "folder": "13.0 Litigation Claims and Legal Operations/13.2 Government Inquiries and Settlement Records",
+ "cluster_phrase": "streamone",
+ "cluster_slug": "streamone",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "eml": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 eml) in “13.0 Litigation Claims and Legal Operations/13.2 Government Inquiries and Settlement Records” share the phrase “streamone”. Companies named in many of them: StreamOne Media Services, LLC. They contain 4 dollar amounts, from $873,420 to $873,420, and 0 percentages. 6 tables in 1 document. They differ in their subject matter: for example initial-ofac-voluntary-self-disclosure-streamone-restricted- stands out for meridian, checkout, billing, country.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "compliance",
+   "access",
+   "media",
+   "services",
+   "covered",
+   "notice",
+   "relevant",
+   "records",
+   "through",
+   "based"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "StreamOne Media Services, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 2851,
+   "largest": 31392
+  },
+  "per_document": [
+   {
+    "doc_id": 17488,
+    "file_name": "initial-ofac-voluntary-self-disclosure-streamone-restricted-territorie.docx",
+    "date": null,
+    "distinct_terms": [
+     "meridian",
+     "checkout",
+     "billing",
+     "country",
+     "review",
+     "initial",
+     "payment",
+     "territory"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "CONFIDENTIAL TREATMENT REQUESTED",
+      "May 31, 2024",
+      "1. Submitting Entity and Covered Affiliate",
+      "2. Summary of Initial Disclosure"
+     ],
+     "numbers": [
+      "$873,420",
+      "$873,420",
+      "$873,420",
+      "$873,420"
+     ],
+     "companies": [
+      "Meridian Media Group, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 17491,
+    "file_name": "radius-developers-streamone-india-compliance-certificates-notice-july-.eml",
+    "date": null,
+    "distinct_terms": [
+     "radius",
+     "developers",
+     "certificates",
+     "premises",
+     "india",
+     "mumbai",
+     "lease",
+     "tenant"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Premises: One BKC, G-Block, Bandra Kurla Complex, Mumbai 400051"
+     ],
+     "numbers": [],
+     "companies": [
+      "StreamOne Media Services LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 4,
+   "quantity": 9
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$873,420",
+    "context": "Meridian’s current estimated gross receipts are $873,420 for 2022 through Q1 2024. The relevant date range for the initial estimate is January 1, 2022 through March 31, 2024. This estimate is preliminary and remains subj",
+    "link": {
+     "doc_id": 17488,
+     "preview": "http://localhost:8765/view/17488?q=%22873420%22",
+     "line": 24
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$873,420",
+    "context": "$873,420",
+    "link": {
+     "doc_id": 17488,
+     "preview": "http://localhost:8765/view/17488?q=%22873420%22",
+     "line": 63
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$873,420",
+   "$873,420"
+  ]
+ },
+ "tables": {
+  "count": 6,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 17488,
+    "file_name": "initial-ofac-voluntary-self-disclosure-streamone-restricted-territorie.docx",
+    "table_index": 1,
+    "rows": 8,
+    "columns": 3,
+    "header": [
+     "Data Source / Record",
+     "Owner / System",
+     "Information Being Reviewed"
+    ],
+    "first_rows": [
+     [
+      "StreamOne subscription billing data warehouse",
+      "StreamOne Media Services, LLC",
+      "Billing country, billing region, country code, gro"
+     ],
+     [
+      "Web checkout logs",
+      "StreamOne Product, Payments and Platform Operation",
+      "Checkout flow, billing_country override, payment-t"
+     ]
+    ],
+    "introduced_by": "Initial Data Sources and Records Under Review",
+    "summary": "8 rows x 3 columns: Data Source / Record, Owner / System, Information Being Reviewed",
+    "link": {
+     "doc_id": 17488,
+     "preview": "http://localhost:8765/view/17488?q=%22Data+Source++Record%22"
+    }
+   },
+   {
+    "doc_id": 17488,
+    "file_name": "initial-ofac-voluntary-self-disclosure-streamone-restricted-territorie.docx",
+    "table_index": 2,
+    "rows": 12,
+    "columns": 2,
+    "header": [
+     "Configuration Area",
+     "Exported Value / Setting"
+    ],
+    "first_rows": [
+     [
+      "Configuration version",
+      "S1-GEOFENCE-2023.11"
+     ],
+     [
+      "Effective date",
+      "2023-11-01"
+     ]
+    ],
+    "introduced_by": "Initial Configuration Facts Relevant to Disclosure",
+    "summary": "12 rows x 2 columns: Configuration Area, Exported Value / Setting",
+    "link": {
+     "doc_id": 17488,
+     "preview": "http://localhost:8765/view/17488?q=%22Configuration+Area%22"
+    }
+   },
+   {
+    "doc_id": 17488,
+    "file_name": "initial-ofac-voluntary-self-disclosure-streamone-restricted-territorie.docx",
+    "table_index": 3,
+    "rows": 11,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Initial Disclosure Value"
+    ],
+    "first_rows": [
+     [
+      "Submitting entity",
+      "Meridian Media Group, Inc."
+     ],
+     [
+      "Covered affiliate",
+      "StreamOne Media Services, LLC"
+     ]
+    ],
+    "introduced_by": "This attachment provides the preliminary summary of Meridian’s current estimated gross receipts and related initial disclosure fields. The a",
+    "summary": "11 rows x 2 columns: Field, Initial Disclosure Value",
+    "link": {
+     "doc_id": 17488,
+     "preview": "http://localhost:8765/view/17488?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 17488,
+    "file_name": "initial-ofac-voluntary-self-disclosure-streamone-restricted-territorie.docx",
+    "table_index": 4,
+    "rows": 11,
+    "columns": 2,
+    "header": [
+     "Configuration Field",
+     "Initial Reference"
+    ],
+    "first_rows": [
+     [
+      "Configuration Version",
+      "S1-GEOFENCE-2023.11"
+     ],
+     [
+      "Effective Date",
+      "2023-11-01"
+     ]
+    ],
+    "introduced_by": "Meridian has reviewed the configuration export identified as StreamOne Web Checkout and Storefront Geofence Configuration Export - S1-GEOFEN",
+    "summary": "11 rows x 2 columns: Configuration Field, Initial Reference",
+    "link": {
+     "doc_id": 17488,
+     "preview": "http://localhost:8765/view/17488?q=%22Configuration+Field%22"
+    }
+   },
+   {
+    "doc_id": 17488,
+    "file_name": "initial-ofac-voluntary-self-disclosure-streamone-restricted-territorie.docx",
+    "table_index": 5,
+    "rows": 10,
+    "columns": 2,
+    "header": [
+     "Workstream",
+     "Final Submission Content"
+    ],
+    "first_rows": [
+     [
+      "Transaction population",
+      "Validated transaction schedule for affected Stream"
+     ],
+     [
+      "Period",
+      "January 1, 2022 through March 31, 2024, with any u"
+     ]
+    ],
+    "introduced_by": "Meridian intends to submit a final narrative and transaction schedule within 180 days. The following workplan summarizes the principal categ",
+    "summary": "10 rows x 2 columns: Workstream, Final Submission Content",
+    "link": {
+     "doc_id": 17488,
+     "preview": "http://localhost:8765/view/17488?q=%22Workstream%22"
+    }
+   },
+   {
+    "doc_id": 17488,
+    "file_name": "initial-ofac-voluntary-self-disclosure-streamone-restricted-territorie.docx",
+    "table_index": 0,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Initial Value"
+    ],
+    "first_rows": [
+     [
+      "Product / service",
+      "StreamOne subscription access"
+     ],
+     [
+      "Covered entity",
+      "StreamOne Media Services, LLC"
+     ]
+    ],
+    "introduced_by": "Initial Estimated Gross Receipts Summary",
+    "summary": "9 rows x 2 columns: Item, Initial Value",
+    "link": {
+     "doc_id": 17488,
+     "preview": "http://localhost:8765/view/17488?q=%22Item%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 17488,
+   "file_name": "initial-ofac-voluntary-self-disclosure-streamone-restricted-territorie.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/13.0 Litigation Claims and Legal Operations/13.2 Government Inquiries and Settlement Records/initial-ofac-voluntary-self-disclosure-streamone-restricted-territorie.docx",
+   "preview": "http://localhost:8765/view/17488"
+  },
+  {
+   "doc_id": 17491,
+   "file_name": "radius-developers-streamone-india-compliance-certificates-notice-july-.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/13.0 Litigation Claims and Legal Operations/13.2 Government Inquiries and Settlement Records/radius-developers-streamone-india-compliance-certificates-notice-july-.eml",
+   "preview": "http://localhost:8765/view/17491"
+  }
+ ],
+ "search_text": "streamone media-recap 13.0 Litigation Claims and Legal Operations/13.2 Government Inquiries and Settlement Records 2 documents (1 docx, 1 eml) in “13.0 Litigation Claims and Legal Operations/13.2 Government Inquiries and Settlement Records” share the phrase “streamone”. Companies named in many of them: StreamOne Media Services, LLC. They contain 4 dollar amounts, from $873,420 to $873,420, and 0 percentages. 6 tables in 1 document. They differ in their subject matter: for example initial-ofac-voluntary-self-disclosure-streamone-restricted- stands out for meridian, checkout, billing, country. compliance access media services covered notice relevant records through based StreamOne Media Services, LLC"
+}

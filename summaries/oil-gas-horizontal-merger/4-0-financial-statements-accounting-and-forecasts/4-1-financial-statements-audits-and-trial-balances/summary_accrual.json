@@ -1,0 +1,635 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/4-0-financial-statements-accounting-and-forecasts-4-1-financial-statements-audit/accrual",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances",
+ "cluster_phrase": "accrual",
+ "cluster_slug": "accrual",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances” share the phrase “accrual”. Companies named in many of them: Kestrel Petroleum Corporation, Kestrel E&P Operating LLC, Halbrook Ocean Drilling Ltd. Sheets they share: 00_Cover_Index. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example halbrook-ocean-litigation-accrual-support.xlsx stands out for authority, million, claim, board.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "index",
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "reference",
+   "source",
+   "support",
+   "document"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel E&P Operating LLC",
+    "documents": 2
+   },
+   {
+    "name": "Halbrook Ocean Drilling Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "00_Cover_Index",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Tie-Out Item",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 22144,
+   "largest": 48470
+  },
+  "per_document": [
+   {
+    "doc_id": 21435,
+    "file_name": "halbrook-ocean-litigation-accrual-support.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "authority",
+     "million",
+     "claim",
+     "board",
+     "entry",
+     "risk",
+     "update",
+     "tieout"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "01_Matter_Profile",
+      "02_Source_Register",
+      "03_Chronology",
+      "04_Board_Update"
+     ]
+    }
+   },
+   {
+    "doc_id": 21483,
+    "file_name": "march-2024-legal-accrual-detail-by-matter.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "legacy",
+     "subtotal",
+     "allocation",
+     "march",
+     "zero",
+     "class",
+     "matters",
+     "asbestos"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Legacy Environmental LLC",
+      "Bramford Refining & Marketing, Inc.",
+      "Corvallis Oilfield Services, Inc."
+     ],
+     "sheets": [
+      "01 Accrual_Summary",
+      "02 GL_Account_Detail",
+      "03 Matter_Detail",
+      "04 Rollforward"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 21435,
+    "file_name": "halbrook-ocean-litigation-accrual-support.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 35,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference",
+       "Source / Support"
+      ],
+      "link": {
+       "doc_id": 21435,
+       "preview": "http://localhost:8765/view/21435",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21435&idx=0"
+      }
+     },
+     {
+      "name": "01_Matter_Profile",
+      "rows": 41,
+      "columns": 7,
+      "headers": [
+       "Fact Category",
+       "Field",
+       "Value",
+       "Amount USD mm",
+       "Date",
+       "Source ID",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 21435,
+       "preview": "http://localhost:8765/view/21435",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21435&idx=1"
+      }
+     },
+     {
+      "name": "02_Source_Register",
+      "rows": 21,
+      "columns": 9,
+      "headers": [
+       "Source ID",
+       "Source Name",
+       "Source Date",
+       "Source Owner / Origin",
+       "Matter",
+       "Key Facts Supported",
+       "Amount USD mm",
+       "Workbook Cross-Reference"
+      ],
+      "link": {
+       "doc_id": 21435,
+       "preview": "http://localhost:8765/view/21435",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21435&idx=2"
+      }
+     },
+     {
+      "name": "03_Chronology",
+      "rows": 26,
+      "columns": 7,
+      "headers": [
+       "Sequence",
+       "Date",
+       "Event",
+       "Matter",
+       "Amount USD mm",
+       "Accounting / Disclosure Use",
+       "Source ID"
+      ],
+      "link": {
+       "doc_id": 21435,
+       "preview": "http://localhost:8765/view/21435",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21435&idx=3"
+      }
+     },
+     {
+      "name": "04_Board_Update",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Update Date",
+       "Matter",
+       "Update Topic",
+       "Statement / Fact",
+       "Low %",
+       "High %",
+       "Amount USD mm",
+       "Source ID"
+      ],
+      "link": {
+       "doc_id": 21435,
+       "preview": "http://localhost:8765/view/21435",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21435&idx=4"
+      }
+     },
+     {
+      "name": "05_Exposure_Accrual",
+      "rows": 26,
+      "columns": 6,
+      "headers": [
+       "Line ID",
+       "Description",
+       "Amount USD mm",
+       "Formula / Link",
+       "Source ID",
+       "Financial Statement Use"
+      ],
+      "link": {
+       "doc_id": 21435,
+       "preview": "http://localhost:8765/view/21435",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21435&idx=5"
+      }
+     },
+     {
+      "name": "06_Loss_Range",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Scenario / Measure",
+       "Base Amount USD mm",
+       "Low %",
+       "High %",
+       "Low Amount USD mm",
+       "High Amount USD mm",
+       "Recorded Accrual USD mm",
+       "Difference to Accrual USD mm"
+      ],
+      "link": {
+       "doc_id": 21435,
+       "preview": "http://localhost:8765/view/21435",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21435&idx=6"
+      }
+     },
+     {
+      "name": "07_Settlement_Authority",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Authority Item",
+       "Approval Date",
+       "Matter",
+       "Approved Amount USD mm",
+       "Claim Amount USD mm",
+       "Recorded Accrual USD mm",
+       "Formula / Comparison",
+       "Source ID"
+      ],
+      "link": {
+       "doc_id": 21435,
+       "preview": "http://localhost:8765/view/21435",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21435&idx=7"
+      }
+     },
+     {
+      "name": "08_Journal_Entry",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "JE Line",
+       "Entry Date",
+       "Account / Caption",
+       "Debit USD mm",
+       "Credit USD mm",
+       "Matter",
+       "Description",
+       "Source ID"
+      ],
+      "link": {
+       "doc_id": 21435,
+       "preview": "http://localhost:8765/view/21435",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21435&idx=8"
+      }
+     },
+     {
+      "name": "09_Note_Tieout",
+      "rows": 27,
+      "columns": 6,
+      "headers": [
+       "Disclosure Element",
+       "Disclosure Value / Text",
+       "Amount USD mm",
+       "Source ID",
+       "Support Sheet",
+       "Tie-Out Formula / Check"
+      ],
+      "link": {
+       "doc_id": 21435,
+       "preview": "http://localhost:8765/view/21435",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21435&idx=9"
+      }
+     },
+     {
+      "name": "10_Audit_Tieout",
+      "rows": 34,
+      "columns": 8,
+      "headers": [
+       "Tie-Out Item",
+       "Supported Fact",
+       "Amount USD mm",
+       "Source ID",
+       "Prepared By",
+       "Provided To",
+       "Workbook Location",
+       "Tie-Out Result"
+      ],
+      "link": {
+       "doc_id": 21435,
+       "preview": "http://localhost:8765/view/21435",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21435&idx=10"
+      }
+     },
+     {
+      "name": "11_Reps_Checklist",
+      "rows": 26,
+      "columns": 6,
+      "headers": [
+       "Checklist Item",
+       "Representation / Support Statement",
+       "Matter",
+       "Amount USD mm",
+       "Source ID",
+       "Workbook Support"
+      ],
+      "link": {
+       "doc_id": 21435,
+       "preview": "http://localhost:8765/view/21435",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21435&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 21483,
+    "file_name": "march-2024-legal-accrual-detail-by-matter.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "00 Cover_Index",
+      "rows": 25,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 21483,
+       "preview": "http://localhost:8765/view/21483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21483&idx=0"
+      }
+     },
+     {
+      "name": "01 Accrual_Summary",
+      "rows": 15,
+      "columns": 10,
+      "headers": [
+       "Line No.",
+       "Owning Entity",
+       "Matter / Reserve Name",
+       "General Ledger Account",
+       "Account Title",
+       "Account Description",
+       "Balance at March 31, 2024 USD",
+       "Balance Category"
+      ],
+      "link": {
+       "doc_id": 21483,
+       "preview": "http://localhost:8765/view/21483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21483&idx=1"
+      }
+     },
+     {
+      "name": "02 GL_Account_Detail",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "General Ledger Account",
+       "Account Title",
+       "Owning Entity",
+       "Matter Name",
+       "Balance Sheet Caption",
+       "Account Description",
+       "Balance at March 31, 2024 USD",
+       "Trial Balance Source Period"
+      ],
+      "link": {
+       "doc_id": 21483,
+       "preview": "http://localhost:8765/view/21483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21483&idx=2"
+      }
+     },
+     {
+      "name": "03 Matter_Detail",
+      "rows": 15,
+      "columns": 13,
+      "headers": [
+       "Matter ID",
+       "Matter Name",
+       "Owning Entity",
+       "Kestrel Party Role",
+       "Counterparty / Court / Agency",
+       "Case Reference / Matter Reference",
+       "General Ledger Account",
+       "Account Title"
+      ],
+      "link": {
+       "doc_id": 21483,
+       "preview": "http://localhost:8765/view/21483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21483&idx=3"
+      }
+     },
+     {
+      "name": "04 Rollforward",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "General Ledger Account",
+       "Account Title",
+       "Matter Name",
+       "Opening Balance USD",
+       "Provision / Increase USD",
+       "Payments / Releases USD",
+       "Transfers USD",
+       "Ending Balance at March 31, 2024 USD"
+      ],
+      "link": {
+       "doc_id": 21483,
+       "preview": "http://localhost:8765/view/21483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21483&idx=4"
+      }
+     },
+     {
+      "name": "05 Litigation_Matters",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Matter Name",
+       "Owning Entity",
+       "Counterparty / Court / Agency",
+       "Case Caption / Description",
+       "Case Reference",
+       "General Ledger Account",
+       "Account Title",
+       "Account Description"
+      ],
+      "link": {
+       "doc_id": 21483,
+       "preview": "http://localhost:8765/view/21483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21483&idx=5"
+      }
+     },
+     {
+      "name": "06 Settlement_Environmental",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "Matter Name",
+       "Owning Entity",
+       "Related Counterparty / Site",
+       "Matter Description",
+       "General Ledger Account",
+       "Account Title",
+       "Account Description",
+       "Balance at March 31, 2024 USD"
+      ],
+      "link": {
+       "doc_id": 21483,
+       "preview": "http://localhost:8765/view/21483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21483&idx=6"
+      }
+     },
+     {
+      "name": "07 Opt_Out_Account_References",
+      "rows": 3,
+      "columns": 5,
+      "headers": [
+       "Reference Phrase",
+       "Matter Area",
+       "General Ledger Account Reference at March 31, 2024",
+       "Balance at March 31, 2024 USD",
+       "Fact Statement"
+      ],
+      "link": {
+       "doc_id": 21483,
+       "preview": "http://localhost:8765/view/21483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21483&idx=7"
+      }
+     },
+     {
+      "name": "08 Zero_Reserve_Categories",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Reserve Category",
+       "Owning Entity",
+       "Related Party / Agency",
+       "Matter Area",
+       "General Ledger Account",
+       "Reserve Balance at March 31, 2024 USD",
+       "Presentation in Summary"
+      ],
+      "link": {
+       "doc_id": 21483,
+       "preview": "http://localhost:8765/view/21483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21483&idx=8"
+      }
+     },
+     {
+      "name": "09 TB_Tie_Out",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Tie-Out Item",
+       "Source Sheet / Range",
+       "Amount USD",
+       "Comparison Sheet / Range",
+       "Comparison Amount USD",
+       "Difference USD"
+      ],
+      "link": {
+       "doc_id": 21483,
+       "preview": "http://localhost:8765/view/21483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21483&idx=9"
+      }
+     },
+     {
+      "name": "10 Support_Index",
+      "rows": 11,
+      "columns": 5,
+      "headers": [
+       "Support Area",
+       "Related Sheet",
+       "Related Matter / Account",
+       "Entity / Party",
+       "Reference Detail"
+      ],
+      "link": {
+       "doc_id": 21483,
+       "preview": "http://localhost:8765/view/21483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21483&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 21435,
+   "file_name": "halbrook-ocean-litigation-accrual-support.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances/halbrook-ocean-litigation-accrual-support.xlsx",
+   "preview": "http://localhost:8765/view/21435"
+  },
+  {
+   "doc_id": 21483,
+   "file_name": "march-2024-legal-accrual-detail-by-matter.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances/march-2024-legal-accrual-detail-by-matter.xlsx",
+   "preview": "http://localhost:8765/view/21483"
+  }
+ ],
+ "search_text": "accrual oil-gas-horizontal-merger 4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances 2 documents (2 xlsx) in “4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances” share the phrase “accrual”. Companies named in many of them: Kestrel Petroleum Corporation, Kestrel E&P Operating LLC, Halbrook Ocean Drilling Ltd. Sheets they share: 00_Cover_Index. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example halbrook-ocean-litigation-accrual-support.xlsx stands out for authority, million, claim, board. cover index field text value workbook reference source support document Kestrel Petroleum Corporation Kestrel E&P Operating LLC Halbrook Ocean Drilling Ltd."
+}

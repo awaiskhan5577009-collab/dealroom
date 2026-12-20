@@ -1,0 +1,560 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/9-0-r-d-clinical-and-regulatory-9-2-ind-bla-nda-and-marketing-authorization-file/correspondence",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files",
+ "cluster_phrase": "correspondence",
+ "cluster_slug": "correspondence",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "docx": 3
+ },
+ "summary": {
+  "text": "3 documents (3 docx) in “9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files” share the phrase “correspondence”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Wording they share: “Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, WA 98004, USA” They contain 1 dollar amounts, from $312.0M to $312.0M, and 0 percentages. 45 tables in 3 documents. They differ in their subject matter: for example bothell-fei-3004512890-bla-manufacturing-site-approval-corre stands out for bothell, approved, stability, manufacturing.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "site",
+   "date",
+   "kestrel",
+   "regulatory",
+   "information",
+   "food",
+   "drug",
+   "administration",
+   "address",
+   "biotherapeutics"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, WA 98004, USA",
+    "documents": 2,
+    "link": {
+     "doc_id": 26387,
+     "preview": "http://localhost:8765/view/26387?q=%22Emerald+Ridge+Tower+900+Bellevue+Way+NE+Bellevue%22",
+     "line": 15
+    }
+   },
+   {
+    "text": "9.0 R&D, Clinical and Regulatory/9.2 IND, BLA, NDA and Marketing Authorization Files",
+    "documents": 2,
+    "link": {
+     "doc_id": 26387,
+     "preview": "http://localhost:8765/view/26387?q=%229.0+RD+Clinical+and+Regulatory9.2+IND+BLA+NDA%22",
+     "line": 25
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 3
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 22922,
+   "largest": 95620
+  },
+  "per_document": [
+   {
+    "doc_id": 26387,
+    "file_name": "bothell-fei-3004512890-bla-manufacturing-site-approval-correspondence.docx",
+    "date": null,
+    "distinct_terms": [
+     "bothell",
+     "approved",
+     "stability",
+     "manufacturing",
+     "testing",
+     "approval",
+     "records",
+     "conjugation"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Applications and supplements covered",
+      "Subject",
+      "Kestrel confidential regulatory correspondence",
+      "FDA FEI"
+     ],
+     "numbers": [
+      "$312 million"
+     ],
+     "companies": [
+      "Chief Medical Officer Kestrel Biotherapeutics, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26505,
+    "file_name": "kb-9905-type-b-meeting-scheduling-correspondence.docx",
+    "date": null,
+    "distinct_terms": [
+     "development",
+     "study",
+     "dose",
+     "nonclinical",
+     "diagnostic",
+     "biomarker",
+     "discussion",
+     "comment"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "July 6, 2023",
+      "Chief Medical Officer",
+      "FDA Scheduling Determination",
+      "Scope of FDA’s Agreed Discussion Topics"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26537,
+    "file_name": "lymvedan-uroventix-rems-fda-correspondence-2023.docx",
+    "date": "2023",
+    "distinct_terms": [
+     "rems",
+     "uroventix",
+     "records",
+     "prescriber",
+     "patient",
+     "certification",
+     "january",
+     "audit"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Controlled copy designation",
+      "Internal Compilation and Routing Page",
+      "Governance acknowledgement retained with Legal route",
+      "Records-retention category"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 1,
+   "quantity": 10
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$312 million",
+    "context": "The Bothell Manufacturing Campus is an owned manufacturing campus consisting of approximately 480,000 square feet of manufacturing, laboratory, utility, warehouse, and support space. The facility has an approximate carry",
+    "link": {
+     "doc_id": 26387,
+     "preview": "http://localhost:8765/view/26387?q=%22312+million%22",
+     "line": 253
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$312.0M",
+   "$312.0M"
+  ]
+ },
+ "tables": {
+  "count": 45,
+  "documents_with_tables": 3,
+  "largest": [
+   {
+    "doc_id": 26537,
+    "file_name": "lymvedan-uroventix-rems-fda-correspondence-2023.docx",
+    "table_index": 16,
+    "rows": 28,
+    "columns": 9,
+    "header": [
+     "REMS-certified site sample identifier",
+     "Site status",
+     "Products administered",
+     "Lymvedan missing record count",
+     "Uroventix missing record count",
+     "Missing record categories",
+     "Dispensing authorization reconciliation status",
+     "Follow-up owner function",
+     "Follow-up status"
+    ],
+    "first_rows": [
+     [
+      "REMS Site 01",
+      "REMS-certified",
+      "Lymvedan; Uroventix",
+      "18",
+      "8",
+      "Patient acknowledgement; prescriber certification",
+      "Reconciliation in progress",
+      "Quality / Regulatory Affairs"
+     ],
+     [
+      "REMS Site 02",
+      "REMS-certified",
+      "Lymvedan; Uroventix",
+      "16",
+      "7",
+      "Patient acknowledgement",
+      "Reconciliation in progress",
+      "Quality"
+     ]
+    ],
+    "introduced_by": "7.6 REMS-Certified Site Sample Distribution Table",
+    "summary": "28 rows x 9 columns: REMS-certified site sample identifier, Site status, Products administered, Lymvedan missing record count, Uroventix missing record count, Missing record categories",
+    "link": {
+     "doc_id": 26537,
+     "preview": "http://localhost:8765/view/26537?q=%22REMS-certified+site+sample+identifier%22"
+    }
+   },
+   {
+    "doc_id": 26537,
+    "file_name": "lymvedan-uroventix-rems-fda-correspondence-2023.docx",
+    "table_index": 19,
+    "rows": 12,
+    "columns": 9,
+    "header": [
+     "Workstream",
+     "Revised material",
+     "Owner function",
+     "FDA approval trigger date",
+     "60-day implementation deadline field",
+     "Implementation evidence",
+     "Completion date",
+     "Verification reviewer",
+     "Records location"
+    ],
+    "first_rows": [
+     [
+      "Prescriber recertification",
+      "Uroventix Prescriber Recertification Form",
+      "Regulatory Affairs / Medical Affairs",
+      "January 19, 2023",
+      "March 20, 2023",
+      "Final approved form, recertification roster, distr",
+      "March 14, 2023",
+      "Quality reviewer assigned to REMS implementation f"
+     ],
+     [
+      "Prescriber knowledge assessment",
+      "Updated knowledge assessment and attestation",
+      "Medical Affairs / Commercial Compliance",
+      "January 19, 2023",
+      "March 20, 2023",
+      "Clean and redline assessment, training release rec",
+      "March 15, 2023",
+      "Quality reviewer assigned to training file"
+     ]
+    ],
+    "introduced_by": "8.3 Implementation Tracker Table",
+    "summary": "12 rows x 9 columns: Workstream, Revised material, Owner function, FDA approval trigger date, 60-day implementation deadline field, Implementation evidence",
+    "link": {
+     "doc_id": 26537,
+     "preview": "http://localhost:8765/view/26537?q=%22Workstream%22"
+    }
+   },
+   {
+    "doc_id": 26537,
+    "file_name": "lymvedan-uroventix-rems-fda-correspondence-2023.docx",
+    "table_index": 29,
+    "rows": 9,
+    "columns": 11,
+    "header": [
+     "FDA request item",
+     "Product",
+     "Application",
+     "Record set",
+     "Owner",
+     "Source folder",
+     "QC completed",
+     "Legal review completed",
+     "Regulatory Affairs review completed",
+     "Included in FDA response"
+    ],
+    "first_rows": [
+     [
+      "Patient acknowledgment records",
+      "Lymvedan",
+      "BLA 125538",
+      "Patient acknowledgment forms and portal status rec",
+      "Quality / Regulatory Affairs",
+      "9.4 Pharmacovigilance, REMS and Patient Registries",
+      "In progress",
+      "Pending"
+     ],
+     [
+      "Prescriber certification records",
+      "Lymvedan",
+      "BLA 125538",
+      "Certification rosters and training evidence",
+      "Commercial Compliance / Regulatory Affairs",
+      "9.4 Pharmacovigilance, REMS and Patient Registries",
+      "In progress",
+      "Pending"
+     ]
+    ],
+    "introduced_by": "The response package checklist is used by Regulatory Affairs to confirm that each requested record set has an assigned owner, source folder,",
+    "summary": "9 rows x 11 columns: FDA request item, Product, Application, Record set, Owner, Source folder",
+    "link": {
+     "doc_id": 26537,
+     "preview": "http://localhost:8765/view/26537?q=%22FDA+request+item%22"
+    }
+   },
+   {
+    "doc_id": 26387,
+    "file_name": "bothell-fei-3004512890-bla-manufacturing-site-approval-correspondence.docx",
+    "table_index": 6,
+    "rows": 18,
+    "columns": 5,
+    "header": [
+     "Operation",
+     "Approved for Lymvedan BLA 125538/S-021",
+     "Approved for Uroventix BLA 761139/S-004",
+     "Approved for Cerviax BLA 761158/S-003",
+     "Controls / records maintained"
+    ],
+    "first_rows": [
+     [
+      "Cell-bank thaw and expansion where applicable",
+      "Approved for applicable antibody drug-substance pr",
+      "Not approved except as described for intermediate ",
+      "Not approved except as described for submitted pro",
+      "Cell-bank records, thaw records, expansion records"
+     ],
+     [
+      "Production cell culture",
+      "Approved",
+      "Not included in approved alternate conjugation sco",
+      "Not included in approved alternate conjugation sco",
+      "Batch production records, bioreactor records, in-p"
+     ]
+    ],
+    "introduced_by": "The following table summarizes the approved process-scope by operation and product.",
+    "summary": "18 rows x 5 columns: Operation, Approved for Lymvedan BLA 125538/S-021, Approved for Uroventix BLA 761139/S-004, Approved for Cerviax BLA 761158/S-003, Controls / records maintained",
+    "link": {
+     "doc_id": 26387,
+     "preview": "http://localhost:8765/view/26387?q=%22Operation%22"
+    }
+   },
+   {
+    "doc_id": 26537,
+    "file_name": "lymvedan-uroventix-rems-fda-correspondence-2023.docx",
+    "table_index": 22,
+    "rows": 10,
+    "columns": 9,
+    "header": [
+     "FDA request",
+     "Product",
+     "Application",
+     "Required record type",
+     "Kestrel record source",
+     "Response exhibit",
+     "Data owner",
+     "Status",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "“records sufficient to demonstrate patient acknowl",
+      "Lymvedan",
+      "BLA 125538",
+      "Patient acknowledgment",
+      "REMS portal reports; patient acknowledgment form r",
+      "Patient acknowledgment production index",
+      "Regulatory Affairs / Quality",
+      "In assembly"
+     ],
+     [
+      "Patient acknowledgment",
+      "Lymvedan",
+      "BLA 125538",
+      "Patient acknowledgment forms and status logs",
+      "Site files; portal exports; Kestrel REMS repositor",
+      "Appendix crosswalk and production index",
+      "Quality",
+      "In QC"
+     ]
+    ],
+    "introduced_by": "10.2 Records Crosswalk Table",
+    "summary": "10 rows x 9 columns: FDA request, Product, Application, Required record type, Kestrel record source, Response exhibit",
+    "link": {
+     "doc_id": 26537,
+     "preview": "http://localhost:8765/view/26537?q=%22FDA+request%22"
+    }
+   },
+   {
+    "doc_id": 26537,
+    "file_name": "lymvedan-uroventix-rems-fda-correspondence-2023.docx",
+    "table_index": 12,
+    "rows": 9,
+    "columns": 9,
+    "header": [
+     "FDA request item no.",
+     "Product",
+     "Application",
+     "Requested records",
+     "Time period",
+     "Kestrel source system or record location",
+     "Owner function",
+     "Response exhibit / attachment",
+     "Due date"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Lymvedan",
+      "BLA 125538",
+      "Patient acknowledgment records",
+      "January 1, 2022 through June 30, 2023 and any addi",
+      "REMS portal reports; patient acknowledgment form r",
+      "Regulatory Affairs / Quality",
+      "Response production index; Exhibit E"
+     ],
+     [
+      "2",
+      "Lymvedan",
+      "BLA 125538",
+      "Prescriber certification records",
+      "January 1, 2022 through June 30, 2023 and response",
+      "Prescriber certification roster; REMS portal; trai",
+      "Regulatory Affairs / Commercial Compliance",
+      "Response production index; Exhibit E"
+     ]
+    ],
+    "introduced_by": "6.6 FDA Information Request Itemization Table",
+    "summary": "9 rows x 9 columns: FDA request item no., Product, Application, Requested records, Time period, Kestrel source system or record location",
+    "link": {
+     "doc_id": 26537,
+     "preview": "http://localhost:8765/view/26537?q=%22FDA+request+item+no.%22"
+    }
+   },
+   {
+    "doc_id": 26537,
+    "file_name": "lymvedan-uroventix-rems-fda-correspondence-2023.docx",
+    "table_index": 4,
+    "rows": 30,
+    "columns": 2,
+    "header": [
+     "Term",
+     "Definition"
+    ],
+    "first_rows": [
+     [
+      "AE",
+      "Adverse event. Any untoward medical occurrence in "
+     ],
+     [
+      "ADR",
+      "Adverse drug reaction. A noxious and unintended re"
+     ]
+    ],
+    "introduced_by": "For this packet, the following abbreviations and definitions apply. Definitions are intended to support consistent use of terminology within",
+    "summary": "30 rows x 2 columns: Term, Definition",
+    "link": {
+     "doc_id": 26537,
+     "preview": "http://localhost:8765/view/26537?q=%22Term%22"
+    }
+   },
+   {
+    "doc_id": 26387,
+    "file_name": "bothell-fei-3004512890-bla-manufacturing-site-approval-correspondence.docx",
+    "table_index": 10,
+    "rows": 7,
+    "columns": 8,
+    "header": [
+     "Commitment ID",
+     "Application / supplement",
+     "Product",
+     "Commitment description",
+     "Due timing",
+     "Submission vehicle",
+     "Responsible Kestrel function",
+     "Status as of approval correspondence date"
+    ],
+    "first_rows": [
+     [
+      "CMC-BOT-2021-001 — Stability Enrollment",
+      "BLA 125538/S-021, BLA 761139/S-004, BLA 761158/S-0",
+      "Lymvedan, Uroventix, Cerviax",
+      "Place the first three commercial-scale Bothell-man",
+      "Upon manufacture and release of each initial Bothe",
+      "Applicable BLA annual report unless earlier report",
+      "Quality Control, Stability, Regulatory Affairs, Qu",
+      "Open as of June 22, 2021"
+     ],
+     [
+      "CMC-BOT-2021-002 — Process Performance Qualificati",
+      "BLA 125538/S-021, BLA 761139/S-004, BLA 761158/S-0",
+      "Lymvedan, Uroventix, Cerviax",
+      "Complete and maintain PPQ for approved Bothell man",
+      "Before routine commercial distribution of each pro",
+      "Annual report summary, with supplement if required",
+      "Manufacturing, Process Validation, Quality Assuran",
+      "Open as of June 22, 2021"
+     ]
+    ],
+    "introduced_by": "Commitment Tracker Table",
+    "summary": "7 rows x 8 columns: Commitment ID, Application / supplement, Product, Commitment description, Due timing, Submission vehicle",
+    "link": {
+     "doc_id": 26387,
+     "preview": "http://localhost:8765/view/26387?q=%22Commitment+ID%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 26387,
+   "file_name": "bothell-fei-3004512890-bla-manufacturing-site-approval-correspondence.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files/bothell-fei-3004512890-bla-manufacturing-site-approval-correspondence.docx",
+   "preview": "http://localhost:8765/view/26387"
+  },
+  {
+   "doc_id": 26505,
+   "file_name": "kb-9905-type-b-meeting-scheduling-correspondence.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files/kb-9905-type-b-meeting-scheduling-correspondence.docx",
+   "preview": "http://localhost:8765/view/26505"
+  },
+  {
+   "doc_id": 26537,
+   "file_name": "lymvedan-uroventix-rems-fda-correspondence-2023.docx",
+   "type": "docx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files/lymvedan-uroventix-rems-fda-correspondence-2023.docx",
+   "preview": "http://localhost:8765/view/26537"
+  }
+ ],
+ "search_text": "correspondence pharma-pipeline-acquisition 9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files 3 documents (3 docx) in “9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files” share the phrase “correspondence”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Wording they share: “Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, WA 98004, USA” They contain 1 dollar amounts, from $312.0M to $312.0M, and 0 percentages. 45 tables in 3 documents. They differ in their subject matter: for example bothell-fei-3004512890-bla-manufacturing-site-approval-corre stands out for bothell, approved, stability, manufacturing. site date kestrel regulatory information food drug administration address biotherapeutics Kestrel Biotherapeutics, Inc."
+}

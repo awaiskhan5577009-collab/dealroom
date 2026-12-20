@@ -1,0 +1,731 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/3-0-financial-results-and-forecasts-3-3-expenses-ebitda-adjustments-and-software/fy2023-stock-based-compensation",
+ "deal": "enterprise-software-diversification",
+ "folder": "3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization",
+ "cluster_phrase": "fy2023 stock based compensation",
+ "cluster_slug": "fy2023-stock-based-compensation",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization” share the phrase “fy2023 stock based compensation”. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 62 formulas (50 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-stock-based-compensation-add-back-bridge.xlsx stands out for comparison, calc, label, stockholders.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "text",
+   "value",
+   "reference",
+   "workbook",
+   "back",
+   "bridge",
+   "management",
+   "gaap"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Line item",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula / Link",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Bridge line ID",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 14406,
+   "largest": 69724
+  },
+  "per_document": [
+   {
+    "doc_id": 7890,
+    "file_name": "fy2023-stock-based-compensation-add-back-bridge.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "comparison",
+     "calc",
+     "label",
+     "stockholders",
+     "bridges",
+     "same",
+     "rounded",
+     "mapped"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00 Control",
+      "01 Non-GAAP Tie-Out",
+      "02 FY2023 SBC Bridge",
+      "03 FY2024 Comparison"
+     ]
+    }
+   },
+   {
+    "doc_id": 7892,
+    "file_name": "fy2023-stock-based-compensation-roll-forward-and-fy2024-equity-compens.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "purp",
+     "grant",
+     "restricted",
+     "detail",
+     "units",
+     "cost",
+     "unrecognized",
+     "unvested"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Halcyon Technologies Corp."
+     ],
+     "sheets": [
+      "00_Cover_Control",
+      "01_Source_Documents",
+      "02_Plan_Award_Taxonomy",
+      "03_Award_Purpose_Map"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 62,
+  "formula_status": {
+   "computed": 1,
+   "ok": 50,
+   "text": 6,
+   "unsupported": 5
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 7890,
+    "file_name": "fy2023-stock-based-compensation-add-back-bridge.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "00 Control",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference / Notes"
+      ],
+      "link": {
+       "doc_id": 7890,
+       "preview": "http://localhost:8765/view/7890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7890&idx=0"
+      }
+     },
+     {
+      "name": "01 Non-GAAP Tie-Out",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Line ID",
+       "Bridge section",
+       "Line item",
+       "Amount $mm",
+       "Amount $B",
+       "Source reference",
+       "Formula / Link"
+      ],
+      "link": {
+       "doc_id": 7890,
+       "preview": "http://localhost:8765/view/7890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7890&idx=1"
+      }
+     },
+     {
+      "name": "02 FY2023 SBC Bridge",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Bridge line ID",
+       "Award purpose category",
+       "Award instrument",
+       "FY2023 expense $mm",
+       "FY2023 expense $B",
+       "Add-back classification",
+       "Expense statement location",
+       "Source mapping ID"
+      ],
+      "link": {
+       "doc_id": 7890,
+       "preview": "http://localhost:8765/view/7890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7890&idx=2"
+      }
+     },
+     {
+      "name": "03 FY2024 Comparison",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Comparison line ID",
+       "Award purpose category",
+       "Award instrument",
+       "FY2023 actual expense $mm",
+       "FY2024 budgeted expense $mm",
+       "Budget variance $mm",
+       "Budget variance %",
+       "Recurring equity-compensation category"
+      ],
+      "link": {
+       "doc_id": 7890,
+       "preview": "http://localhost:8765/view/7890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7890&idx=3"
+      }
+     },
+     {
+      "name": "04 Source Mapping",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Mapping ID",
+       "Source document",
+       "Source effective date",
+       "Source population",
+       "Source award-purpose label",
+       "Source award type",
+       "Accounting category",
+       "Bridge purpose category"
+      ],
+      "link": {
+       "doc_id": 7890,
+       "preview": "http://localhost:8765/view/7890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7890&idx=4"
+      }
+     },
+     {
+      "name": "05 Source Extract",
+      "rows": 20,
+      "columns": 10,
+      "headers": [
+       "Source extract ID",
+       "Source document",
+       "Source effective date",
+       "Ledger period",
+       "Award-purpose source label",
+       "Award instrument",
+       "Accounting category",
+       "FY2023 expense $mm"
+      ],
+      "link": {
+       "doc_id": 7890,
+       "preview": "http://localhost:8765/view/7890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7890&idx=5"
+      }
+     },
+     {
+      "name": "06 Formula Index",
+      "rows": 12,
+      "columns": 6,
+      "headers": [
+       "Calculation ID",
+       "Calculation name",
+       "Sheet reference",
+       "Formula description",
+       "Expected result $mm",
+       "Expected result $B"
+      ],
+      "link": {
+       "doc_id": 7890,
+       "preview": "http://localhost:8765/view/7890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7890&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 1,
+     "ok": 11,
+     "text": 5,
+     "unsupported": 4
+    },
+    "formulas": [
+     {
+      "sheet": "01 Non-GAAP Tie-Out",
+      "sheet_index": 1,
+      "cell": "G4",
+      "formula": "=1600.0 - 1124.0",
+      "status": "ok",
+      "result": "476",
+      "link": {
+       "doc_id": 7890,
+       "preview": "http://localhost:8765/view/7890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7890&idx=1"
+      }
+     },
+     {
+      "sheet": "01 Non-GAAP Tie-Out",
+      "sheet_index": 1,
+      "cell": "G5",
+      "formula": "=1124.0 + 476.0",
+      "status": "ok",
+      "result": "1600",
+      "link": {
+       "doc_id": 7890,
+       "preview": "http://localhost:8765/view/7890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7890&idx=1"
+      }
+     },
+     {
+      "sheet": "01 Non-GAAP Tie-Out",
+      "sheet_index": 1,
+      "cell": "G6",
+      "formula": "=2400.0 + 1600.0",
+      "status": "ok",
+      "result": "4000",
+      "link": {
+       "doc_id": 7890,
+       "preview": "http://localhost:8765/view/7890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7890&idx=1"
+      }
+     },
+     {
+      "sheet": "02 FY2023 SBC Bridge",
+      "sheet_index": 2,
+      "cell": "I2",
+      "formula": "='04 Source Mapping'!J2",
+      "status": "ok",
+      "result": "512",
+      "link": {
+       "doc_id": 7890,
+       "preview": "http://localhost:8765/view/7890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7890&idx=2"
+      }
+     },
+     {
+      "sheet": "02 FY2023 SBC Bridge",
+      "sheet_index": 2,
+      "cell": "I3",
+      "formula": "='04 Source Mapping'!J3",
+      "status": "ok",
+      "result": "214",
+      "link": {
+       "doc_id": 7890,
+       "preview": "http://localhost:8765/view/7890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7890&idx=2"
+      }
+     },
+     {
+      "sheet": "02 FY2023 SBC Bridge",
+      "sheet_index": 2,
+      "cell": "I4",
+      "formula": "='04 Source Mapping'!J4",
+      "status": "ok",
+      "result": "180",
+      "link": {
+       "doc_id": 7890,
+       "preview": "http://localhost:8765/view/7890",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7890&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 7892,
+    "file_name": "fy2023-stock-based-compensation-roll-forward-and-fy2024-equity-compens.xlsx",
+    "sheet_count": 19,
+    "sheets": [
+     {
+      "name": "00_Cover_Control",
+      "rows": 21,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Control Reference"
+      ],
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=0"
+      }
+     },
+     {
+      "name": "01_Source_Documents",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Source ID",
+       "Source Name",
+       "Effective / Period Date",
+       "Parties",
+       "Supported Area",
+       "Relevant Amount or Reference",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=1"
+      }
+     },
+     {
+      "name": "02_Plan_Award_Taxonomy",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Taxonomy ID",
+       "Plan / Program",
+       "Issuer / Plan Sponsor",
+       "Award Type",
+       "Plan Reference",
+       "Accounting Classification",
+       "Settlement Form",
+       "Expense Recognition Method"
+      ],
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=2"
+      }
+     },
+     {
+      "name": "03_Award_Purpose_Map",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Award Purpose Code",
+       "Award Purpose",
+       "Primary Award Type",
+       "Plan / Program",
+       "FY2023 Actual Population?",
+       "FY2024 Budget Population?",
+       "Expense Category",
+       "Non-GAAP Add-Back Category"
+      ],
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=3"
+      }
+     },
+     {
+      "name": "04_FY2023_SBC_Summary",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Summary Line ID",
+       "Award Purpose Code",
+       "Award Purpose / Line Item",
+       "Award Type",
+       "FY2023 Expense Recognized $M",
+       "Included in Recurring RSU Subtotal?",
+       "Included in FY2023 Stock-Based Compensation Add-Back?",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=4"
+      }
+     },
+     {
+      "name": "05_NonGAAP_OI_TieOut",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Tie-Out Line ID",
+       "Line Item",
+       "FY2023 Amount $M",
+       "Source",
+       "Formula / Link",
+       "Included Before QoE Adjustments?"
+      ],
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=5"
+      }
+     },
+     {
+      "name": "06_Bridge_Annual_Refresh",
+      "rows": 21,
+      "columns": 10,
+      "headers": [
+       "Bridge Line ID",
+       "Award Purpose Code",
+       "Award Purpose",
+       "Award Type",
+       "Roll-Forward Component",
+       "FY2023 Amount $M",
+       "Share / Unit Quantity",
+       "Weighted-Average Grant Date Fair Value"
+      ],
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=6"
+      }
+     },
+     {
+      "name": "07_Bridge_New_Hire",
+      "rows": 21,
+      "columns": 10,
+      "headers": [
+       "Bridge Line ID",
+       "Award Purpose Code",
+       "Award Purpose",
+       "Award Type",
+       "Roll-Forward Component",
+       "FY2023 Amount $M",
+       "Share / Unit Quantity",
+       "Weighted-Average Grant Date Fair Value"
+      ],
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=7"
+      }
+     },
+     {
+      "name": "08_Bridge_Promotion_Retention",
+      "rows": 21,
+      "columns": 10,
+      "headers": [
+       "Bridge Line ID",
+       "Award Purpose Code",
+       "Award Purpose",
+       "Award Type",
+       "Roll-Forward Component",
+       "FY2023 Amount $M",
+       "Share / Unit Quantity",
+       "Weighted-Average Grant Date Fair Value"
+      ],
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=8"
+      }
+     },
+     {
+      "name": "09_Bridge_Transaction_Retention",
+      "rows": 21,
+      "columns": 10,
+      "headers": [
+       "Bridge Line ID",
+       "Award Purpose Code",
+       "Award Purpose",
+       "Award Type",
+       "Roll-Forward Component",
+       "FY2023 Amount $M",
+       "Share / Unit Quantity",
+       "Weighted-Average Grant Date Fair Value"
+      ],
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=9"
+      }
+     },
+     {
+      "name": "10_Grant_Ledger_Detail",
+      "rows": 22,
+      "columns": 19,
+      "headers": [
+       "Grant Ledger ID",
+       "Participant Group / Population",
+       "Award Date",
+       "Award Type",
+       "Award Purpose Code",
+       "Award Purpose",
+       "Vesting Status",
+       "Grant Units"
+      ],
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=10"
+      }
+     },
+     {
+      "name": "11_Ledger_By_Award_Date",
+      "rows": 18,
+      "columns": 12,
+      "headers": [
+       "Award Date",
+       "Fiscal Quarter",
+       "Award Type",
+       "Award Purpose Code",
+       "Award Purpose",
+       "Grant Count",
+       "Grant Units",
+       "Grant-Date Fair Value $M"
+      ],
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 39,
+     "text": 1,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "04_FY2023_SBC_Summary",
+      "sheet_index": 4,
+      "cell": "I5",
+      "formula": "=512.0+214.0+180.0",
+      "status": "ok",
+      "result": "906",
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=4"
+      }
+     },
+     {
+      "sheet": "04_FY2023_SBC_Summary",
+      "sheet_index": 4,
+      "cell": "I8",
+      "formula": "=170.0+48.0",
+      "status": "ok",
+      "result": "218",
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=4"
+      }
+     },
+     {
+      "sheet": "04_FY2023_SBC_Summary",
+      "sheet_index": 4,
+      "cell": "I9",
+      "formula": "=906.0+170.0",
+      "status": "ok",
+      "result": "1076",
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=4"
+      }
+     },
+     {
+      "sheet": "04_FY2023_SBC_Summary",
+      "sheet_index": 4,
+      "cell": "I11",
+      "formula": "=906.0+218.0",
+      "status": "ok",
+      "result": "1124",
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=4"
+      }
+     },
+     {
+      "sheet": "05_NonGAAP_OI_TieOut",
+      "sheet_index": 5,
+      "cell": "E8",
+      "formula": "=128.0+214.0+94.0+40.0",
+      "status": "ok",
+      "result": "476",
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=5"
+      }
+     },
+     {
+      "sheet": "05_NonGAAP_OI_TieOut",
+      "sheet_index": 5,
+      "cell": "E9",
+      "formula": "=1124.0+476.0",
+      "status": "ok",
+      "result": "1600",
+      "link": {
+       "doc_id": 7892,
+       "preview": "http://localhost:8765/view/7892",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7892&idx=5"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7890,
+   "file_name": "fy2023-stock-based-compensation-add-back-bridge.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization/fy2023-stock-based-compensation-add-back-bridge.xlsx",
+   "preview": "http://localhost:8765/view/7890"
+  },
+  {
+   "doc_id": 7892,
+   "file_name": "fy2023-stock-based-compensation-roll-forward-and-fy2024-equity-compens.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization/fy2023-stock-based-compensation-roll-forward-and-fy2024-equity-compens.xlsx",
+   "preview": "http://localhost:8765/view/7892"
+  }
+ ],
+ "search_text": "fy2023 stock based compensation enterprise-software-diversification 3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization 2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization” share the phrase “fy2023 stock based compensation”. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 62 formulas (50 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-stock-based-compensation-add-back-bridge.xlsx stands out for comparison, calc, label, stockholders. control field text value reference workbook back bridge management gaap Novavault Systems, Inc."
+}

@@ -1,0 +1,526 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/4-0-financial-reporting-and-accounting-4-6-content-economics-ultimates-and-incen/availability-forecast",
+ "deal": "media-recap",
+ "folder": "4.0 Financial Reporting and Accounting/4.6 Content Economics Ultimates and Incentives",
+ "cluster_phrase": "availability forecast",
+ "cluster_slug": "availability-forecast",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Reporting and Accounting/4.6 Content Economics Ultimates and Incentives” share the phrase “availability forecast”. Companies named in many of them: StreamOne Media Services, LLC, Meridian IP Holdings, LLC. 2 workbooks with 51 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example international-local-market-availability-forecast-h2-2024.xls stands out for local, news, package, svod.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "source",
+   "notes",
+   "workbook",
+   "title",
+   "market"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "StreamOne Media Services, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Meridian IP Holdings, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Territory",
+    "workbooks": 2
+   },
+   {
+    "name": "Platform",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 20006,
+   "largest": 39625
+  },
+  "per_document": [
+   {
+    "doc_id": 18072,
+    "file_name": "international-local-market-availability-forecast-h2-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "local",
+     "news",
+     "package",
+     "svod",
+     "latam",
+     "rica",
+     "latinoam",
+     "spanish"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Media UK Ltd.",
+      "Meridian Media Australia Pty Ltd.",
+      "Meridian Broadcast Network, LLC"
+     ],
+     "sheets": [
+      "Refresh_Control",
+      "Lookup_Lists",
+      "Content_ID_Map",
+      "Consolidated_H2_Forecast"
+     ]
+    }
+   },
+   {
+    "doc_id": 18088,
+    "file_name": "palisade-plus-fy2024-premium-replay-availability-forecast.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "replay",
+     "expiring",
+     "premium",
+     "palisade",
+     "features",
+     "originals",
+     "inventory",
+     "countif"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Palisade Networks, Inc."
+     ],
+     "sheets": [
+      "00_Cover",
+      "01_Lookups",
+      "02_Rights_Inventory",
+      "03_Premium_Originals"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 51,
+  "formula_status": {
+   "computed": 45,
+   "unsupported": 6
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 18072,
+    "file_name": "international-local-market-availability-forecast-h2-2024.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "Refresh_Control",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Owner / Responsible Party",
+       "Source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 18072,
+       "preview": "http://localhost:8765/view/18072",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18072&idx=0"
+      }
+     },
+     {
+      "name": "Lookup_Lists",
+      "rows": 46,
+      "columns": 6,
+      "headers": [
+       "List Name",
+       "Code",
+       "Display Value",
+       "Description",
+       "Sort Order",
+       "Active Flag"
+      ],
+      "link": {
+       "doc_id": 18072,
+       "preview": "http://localhost:8765/view/18072",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18072&idx=1"
+      }
+     },
+     {
+      "name": "Content_ID_Map",
+      "rows": 37,
+      "columns": 9,
+      "headers": [
+       "Title / Format ID",
+       "Program Family / Package",
+       "Canonical Title",
+       "Content Category",
+       "Default Rights Source (controlled list)",
+       "Rights Source Detail",
+       "Identifier / Contract Reference",
+       "Default Window Type"
+      ],
+      "link": {
+       "doc_id": 18072,
+       "preview": "http://localhost:8765/view/18072",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18072&idx=2"
+      }
+     },
+     {
+      "name": "Consolidated_H2_Forecast",
+      "rows": 65,
+      "columns": 26,
+      "headers": [
+       "Source Market Tab",
+       "Title / Format ID",
+       "Local Title",
+       "Platform",
+       "Territory",
+       "Territory Code",
+       "Language",
+       "Availability Start Date"
+      ],
+      "link": {
+       "doc_id": 18072,
+       "preview": "http://localhost:8765/view/18072",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18072&idx=3"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 18088,
+    "file_name": "palisade-plus-fy2024-premium-replay-availability-forecast.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "00_Cover",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=0"
+      }
+     },
+     {
+      "name": "01_Lookups",
+      "rows": 31,
+      "columns": 4,
+      "headers": [
+       "Lookup Type",
+       "Lookup Value",
+       "Definition",
+       "Allowed Sheets"
+      ],
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=1"
+      }
+     },
+     {
+      "name": "02_Rights_Inventory",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Rights Inventory Ref",
+       "Rights Administrator",
+       "Program / Title Name",
+       "IP / Franchise Identifier",
+       "Inventory Category",
+       "Platform Eligibility",
+       "Territories Covered",
+       "Known Rights Source Detail"
+      ],
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=2"
+      }
+     },
+     {
+      "name": "03_Premium_Originals",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Availability ID",
+       "Program / Title Name",
+       "Platform",
+       "Territory",
+       "Window Start Date",
+       "Window End Date",
+       "Status (enum: planned/live/expiring/holdback)",
+       "Rights Source"
+      ],
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=3"
+      }
+     },
+     {
+      "name": "04_Pay-TV_Replay_Windows",
+      "rows": 2,
+      "columns": 17,
+      "headers": [
+       "Availability ID",
+       "Program / Title Name",
+       "Platform",
+       "Territory",
+       "Window Start Date",
+       "Window End Date",
+       "Status (enum: planned/live/expiring/holdback)",
+       "Rights Source"
+      ],
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=4"
+      }
+     },
+     {
+      "name": "05_Library_Features",
+      "rows": 2,
+      "columns": 16,
+      "headers": [
+       "Availability ID",
+       "Program / Title Name",
+       "Platform",
+       "Territory",
+       "Window Start Date",
+       "Window End Date",
+       "Status (enum: planned/live/expiring/holdback)",
+       "Rights Source"
+      ],
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=5"
+      }
+     },
+     {
+      "name": "06_Expiring_Windows",
+      "rows": 2,
+      "columns": 14,
+      "headers": [
+       "Source Sheet",
+       "Availability ID",
+       "Program / Title Name",
+       "Platform",
+       "Territory",
+       "Window Start Date",
+       "Window End Date",
+       "Status (enum: planned/live/expiring/holdback)"
+      ],
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=6"
+      }
+     },
+     {
+      "name": "07_Calendar_Summary",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Month",
+       "Platform",
+       "Territory",
+       "Premium Originals Live Rows (formula/number)",
+       "Pay-TV Replay Live Rows (formula/number)",
+       "Library Feature Live Rows (formula/number)",
+       "Planned Starts (formula/number)",
+       "Expiring Rows (formula/number)"
+      ],
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=7"
+      }
+     },
+     {
+      "name": "08_Reconciliation_Summary",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Availability Sheet",
+       "Total Rows (formula/number)",
+       "Rows with Platform Palisade+ (formula/number)",
+       "Rows with Meridian IP Rights Match (formula/number)",
+       "planned Count (formula/number)",
+       "live Count (formula/number)",
+       "expiring Count (formula/number)",
+       "holdback Count (formula/number)"
+      ],
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 45,
+     "unsupported": 6
+    },
+    "formulas": [
+     {
+      "sheet": "02_Rights_Inventory",
+      "sheet_index": 2,
+      "cell": "A2",
+      "formula": "=LET(n,1510,r,SEQUENCE(n),fr,{\"Iron Vanguard\";\"Skyreach\";\"Kaiju Legion\";\"Emberfall\";\"Harbor Night\";\"Cobalt Run\";\"Northline\";\"Silver Meridian\"},refs,{\"US Trademark Reg. No. 4,982,117\";\"US Trademark Reg",
+      "status": "unsupported",
+      "result": "cannot read '{\"Iron Vangu'",
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=2"
+      }
+     },
+     {
+      "sheet": "03_Premium_Originals",
+      "sheet_index": 3,
+      "cell": "A2",
+      "formula": "=LET(n,80,r,SEQUENCE(n),titles,{\"Iron Vanguard\";\"Skyreach\";\"Kaiju Legion\";\"Emberfall\";\"Harbor Night\";\"Cobalt Run\";\"Northline\";\"Silver Meridian\"},refs,{\"US Trademark Reg. No. 4,982,117\";\"US Trademark R",
+      "status": "unsupported",
+      "result": "cannot read '{\"Iron Vangu'",
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=3"
+      }
+     },
+     {
+      "sheet": "04_Pay-TV_Replay_Windows",
+      "sheet_index": 4,
+      "cell": "A2",
+      "formula": "=LET(n,240,r,SEQUENCE(n),base,{\"Iron Vanguard\";\"Skyreach\";\"Kaiju Legion\";\"Emberfall\";\"Harbor Night\";\"Cobalt Run\";\"Northline\";\"Silver Meridian\";\"Atlas Junction\";\"Pacific File\";\"Ranger Creek\";\"Orion Mar",
+      "status": "unsupported",
+      "result": "cannot read '{\"Iron Vangu'",
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=4"
+      }
+     },
+     {
+      "sheet": "05_Library_Features",
+      "sheet_index": 5,
+      "cell": "A2",
+      "formula": "=LET(n,1500,r,SEQUENCE(n),terr,{\"United States\";\"Canada\";\"United Kingdom\";\"Mexico\";\"Australia\"},pat,{\"live\";\"live\";\"planned\";\"live\";\"holdback\";\"expiring\";\"live\";\"planned\";\"live\";\"expiring\";\"holdback\";",
+      "status": "unsupported",
+      "result": "cannot read '{\"United Sta'",
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=5"
+      }
+     },
+     {
+      "sheet": "06_Expiring_Windows",
+      "sheet_index": 6,
+      "cell": "A2",
+      "formula": "=LET(n,160,r,SEQUENCE(n),terr,{\"United States\";\"Canada\";\"United Kingdom\";\"Mexico\";\"Australia\"},names,{\"Iron Vanguard\";\"Skyreach\";\"Kaiju Legion\";\"Emberfall\";\"Harbor Night\";\"Cobalt Run\";\"Northline\";\"Sil",
+      "status": "unsupported",
+      "result": "cannot read '{\"United Sta'",
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=6"
+      }
+     },
+     {
+      "sheet": "07_Calendar_Summary",
+      "sheet_index": 7,
+      "cell": "A2",
+      "formula": "=LET(r,SEQUENCE(60),terr,{\"United States\";\"Canada\";\"United Kingdom\";\"Mexico\";\"Australia\"},m,DATE(2024,1+QUOTIENT(r-1,5),1),t,INDEX(terr,MOD(r-1,5)+1),poLive,COUNTIFS('03_Premium_Originals'!C:C,\"Palisa",
+      "status": "unsupported",
+      "result": "cannot read '{\"United Sta'",
+      "link": {
+       "doc_id": 18088,
+       "preview": "http://localhost:8765/view/18088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18088&idx=7"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 18072,
+   "file_name": "international-local-market-availability-forecast-h2-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/4.0 Financial Reporting and Accounting/4.6 Content Economics Ultimates and Incentives/international-local-market-availability-forecast-h2-2024.xlsx",
+   "preview": "http://localhost:8765/view/18072"
+  },
+  {
+   "doc_id": 18088,
+   "file_name": "palisade-plus-fy2024-premium-replay-availability-forecast.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/4.0 Financial Reporting and Accounting/4.6 Content Economics Ultimates and Incentives/palisade-plus-fy2024-premium-replay-availability-forecast.xlsx",
+   "preview": "http://localhost:8765/view/18088"
+  }
+ ],
+ "search_text": "availability forecast media-recap 4.0 Financial Reporting and Accounting/4.6 Content Economics Ultimates and Incentives 2 documents (2 xlsx) in “4.0 Financial Reporting and Accounting/4.6 Content Economics Ultimates and Incentives” share the phrase “availability forecast”. Companies named in many of them: StreamOne Media Services, LLC, Meridian IP Holdings, LLC. 2 workbooks with 51 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example international-local-market-availability-forecast-h2-2024.xls stands out for local, news, package, svod. control field text value date source notes workbook title market StreamOne Media Services, LLC Meridian IP Holdings, LLC"
+}

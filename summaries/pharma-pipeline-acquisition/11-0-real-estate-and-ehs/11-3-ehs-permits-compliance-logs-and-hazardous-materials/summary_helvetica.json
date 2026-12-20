@@ -1,0 +1,656 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/11-0-real-estate-and-ehs-11-3-ehs-permits-compliance-logs-and-hazardous-material/helvetica",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "11.0 Real Estate and EHS/11.3 EHS Permits Compliance Logs and Hazardous Materials",
+ "cluster_phrase": "helvetica",
+ "cluster_slug": "helvetica",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “11.0 Real Estate and EHS/11.3 EHS Permits Compliance Logs and Hazardous Materials” share the phrase “helvetica”. Companies named in many of them: Helvetica Bioworks AG. 2 workbooks with 30 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example helvetica-bioworks-liestal-kestrel-product-conjugation-suite stands out for campaigns, inventory, suite, cabinet.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "metadata",
+   "field",
+   "text",
+   "value",
+   "date",
+   "location",
+   "reference",
+   "title",
+   "bioworks"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Helvetica Bioworks AG",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Facility Address",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 16493,
+   "largest": 118372
+  },
+  "per_document": [
+   {
+    "doc_id": 23552,
+    "file_name": "helvetica-bioworks-liestal-kestrel-product-conjugation-suite-hazardous.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "campaigns",
+     "inventory",
+     "suite",
+     "cabinet",
+     "storage",
+     "chemical",
+     "operations",
+     "linker"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics, Inc."
+     ],
+     "sheets": [
+      "Workbook Metadata",
+      "Inventory",
+      "Waste",
+      "SDS Register"
+     ]
+    }
+   },
+   {
+    "doc_id": 23553,
+    "file_name": "helvetica-liestal-adc-wastewater-discharge-data-package-uroventix-and-.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "wastewater",
+     "panel",
+     "sampling",
+     "discharge",
+     "system",
+     "pretreatment",
+     "reported",
+     "monthly"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics International GmbH"
+     ],
+     "sheets": [
+      "00_Metadata",
+      "01_Parties_Facility",
+      "02_Product_Run_Scope",
+      "03_Monthly_Discharge_Log"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 30,
+  "formula_status": {
+   "computed": 3,
+   "text": 27
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 25550,
+    "refs": 2,
+    "link": {
+     "doc_id": 25550,
+     "preview": "http://localhost:8765/view/25550"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 23552,
+    "file_name": "helvetica-bioworks-liestal-kestrel-product-conjugation-suite-hazardous.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Workbook Metadata",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Location or Reference"
+      ],
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=0"
+      }
+     },
+     {
+      "name": "Inventory",
+      "rows": 93,
+      "columns": 20,
+      "headers": [
+       "Inventory Date",
+       "Facility",
+       "Facility Address",
+       "Product Sponsor",
+       "Contract Manufacturer / Site Operator",
+       "Material Name",
+       "Internal Material Code",
+       "Hazard Class"
+      ],
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=1"
+      }
+     },
+     {
+      "name": "Waste",
+      "rows": 15,
+      "columns": 17,
+      "headers": [
+       "Inventory Date",
+       "Facility Address",
+       "Waste Area",
+       "Waste Label",
+       "Material / Waste Stream",
+       "Campaign / Product Association",
+       "Hazard Class",
+       "Number of Containers"
+      ],
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=2"
+      }
+     },
+     {
+      "name": "SDS Register",
+      "rows": 79,
+      "columns": 10,
+      "headers": [
+       "Material Name",
+       "Internal Material Code",
+       "Hazard Class",
+       "SDS Revision Date",
+       "SDS Language",
+       "Storage Room",
+       "Campaign / Product Association",
+       "SDS Review Due Date"
+      ],
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=3"
+      }
+     },
+     {
+      "name": "Locations",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Facility Name",
+       "Facility Address",
+       "Storage Room / Area",
+       "Room Type",
+       "Materials Held",
+       "Campaign / Product Association",
+       "Storage Conditions",
+       "Primary Controls"
+      ],
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=4"
+      }
+     },
+     {
+      "name": "Campaign Allocation",
+      "rows": 31,
+      "columns": 10,
+      "headers": [
+       "Inventory Date",
+       "Product Program / Campaign Group",
+       "Material Name",
+       "Internal Material Code",
+       "Allocated Quantity",
+       "Unit of Measure",
+       "Allocation Description",
+       "Storage Room"
+      ],
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=5"
+      }
+     },
+     {
+      "name": "Container Detail",
+      "rows": 93,
+      "columns": 19,
+      "headers": [
+       "Inventory Date",
+       "Container Group ID",
+       "Material Name",
+       "Internal Material Code",
+       "Campaign / Product Association",
+       "Storage Room",
+       "Container Type",
+       "Container Size"
+      ],
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=6"
+      }
+     },
+     {
+      "name": "Lookup Tables",
+      "rows": 51,
+      "columns": 4,
+      "headers": [
+       "Lookup Category",
+       "Lookup Value",
+       "Normalized Value",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=7"
+      }
+     },
+     {
+      "name": "Summary Checks",
+      "rows": 32,
+      "columns": 5,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Formula / Calculation",
+       "Expected Display",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 3,
+     "text": 27
+    },
+    "formulas": [
+     {
+      "sheet": "Summary Checks",
+      "sheet_index": 8,
+      "cell": "C2",
+      "formula": "='Workbook Metadata'!B2",
+      "status": "computed",
+      "result": "Helvetica Bioworks Liestal Kestrel Product Conjugation Suite Hazardous Materials",
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=8"
+      }
+     },
+     {
+      "sheet": "Summary Checks",
+      "sheet_index": 8,
+      "cell": "C3",
+      "formula": "='Workbook Metadata'!B7",
+      "status": "computed",
+      "result": "Helvetica Bioworks AG Liestal ADC conjugation suite",
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=8"
+      }
+     },
+     {
+      "sheet": "Summary Checks",
+      "sheet_index": 8,
+      "cell": "C5",
+      "formula": "='Workbook Metadata'!B8",
+      "status": "computed",
+      "result": "Rheinstrasse 45, 4410 Liestal, Switzerland",
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=8"
+      }
+     },
+     {
+      "sheet": "Summary Checks",
+      "sheet_index": 8,
+      "cell": "C6",
+      "formula": "=SUMIFS(Inventory[Quantity On Hand],Inventory[Internal Material Code],\"MMAE-PAYLOAD\",Inventory[Campaign / Product Association],\"Kestrel campaigns\",Inventory[Unit of Measure],\"grams\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=8"
+      }
+     },
+     {
+      "sheet": "Summary Checks",
+      "sheet_index": 8,
+      "cell": "C7",
+      "formula": "=SUMIFS(Inventory[Quantity On Hand],Inventory[Internal Material Code],\"DM1-PAYLOAD\",Inventory[Campaign / Product Association],\"Kestrel campaigns\",Inventory[Unit of Measure],\"grams\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=8"
+      }
+     },
+     {
+      "sheet": "Summary Checks",
+      "sheet_index": 8,
+      "cell": "C8",
+      "formula": "=SUMIFS(Inventory[Quantity On Hand],Inventory[Internal Material Code],\"URO-LNK-07-INT\",Inventory[Unit of Measure],\"kilograms\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 23552,
+       "preview": "http://localhost:8765/view/23552",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23552&idx=8"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 23553,
+    "file_name": "helvetica-liestal-adc-wastewater-discharge-data-package-uroventix-and-.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "00_Metadata",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 23553,
+       "preview": "http://localhost:8765/view/23553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23553&idx=0"
+      }
+     },
+     {
+      "name": "01_Parties_Facility",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Party or Facility Item",
+       "Legal Name or Identifier",
+       "Role",
+       "Jurisdiction or Location",
+       "Address",
+       "Related Agreement Section",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 23553,
+       "preview": "http://localhost:8765/view/23553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23553&idx=1"
+      }
+     },
+     {
+      "name": "02_Product_Run_Scope",
+      "rows": 3,
+      "columns": 10,
+      "headers": [
+       "Product Program",
+       "Active Product Name",
+       "Collaboration Source",
+       "Contract Number",
+       "Effective Date",
+       "Covered Manufacturing Activity",
+       "Covered Quarter",
+       "Wastewater Scope"
+      ],
+      "link": {
+       "doc_id": 23553,
+       "preview": "http://localhost:8765/view/23553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23553&idx=2"
+      }
+     },
+     {
+      "name": "03_Monthly_Discharge_Log",
+      "rows": 3,
+      "columns": 15,
+      "headers": [
+       "Log ID",
+       "Reporting Month",
+       "Calendar Quarter",
+       "Product Program",
+       "Active Product Name",
+       "Manufacturing Activity",
+       "Waste Stream",
+       "Facility Operator"
+      ],
+      "link": {
+       "doc_id": 23553,
+       "preview": "http://localhost:8765/view/23553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23553&idx=3"
+      }
+     },
+     {
+      "name": "04_Sampling_Events",
+      "rows": 3,
+      "columns": 14,
+      "headers": [
+       "Sample Event ID",
+       "Sampling Date",
+       "Reporting Month",
+       "Calendar Quarter",
+       "Product Program",
+       "Manufacturing Activity",
+       "Sample Matrix",
+       "Sampling Point"
+      ],
+      "link": {
+       "doc_id": 23553,
+       "preview": "http://localhost:8765/view/23553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23553&idx=4"
+      }
+     },
+     {
+      "name": "05_Sampling_Panel",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Panel Item ID",
+       "Reported Sampling Panel Item",
+       "Result Type",
+       "Typical Unit or Format",
+       "Sample Matrix",
+       "Applicable Product Programs",
+       "Applicable Pretreatment System ID"
+      ],
+      "link": {
+       "doc_id": 23553,
+       "preview": "http://localhost:8765/view/23553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23553&idx=5"
+      }
+     },
+     {
+      "name": "06_Analytical_Results_Log",
+      "rows": 11,
+      "columns": 14,
+      "headers": [
+       "Result Row ID",
+       "Sample Event ID",
+       "Sampling Date",
+       "Reporting Month",
+       "Product Program",
+       "Sample Matrix",
+       "Pretreatment System ID",
+       "Panel Item ID"
+      ],
+      "link": {
+       "doc_id": 23553,
+       "preview": "http://localhost:8765/view/23553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23553&idx=6"
+      }
+     },
+     {
+      "name": "07_Pretreatment_System_Log",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "System Record ID",
+       "Pretreatment System ID",
+       "Facility Operator",
+       "Facility Address",
+       "Wastewater Stream",
+       "Covered Product Programs",
+       "Covered Period",
+       "Routing Statement"
+      ],
+      "link": {
+       "doc_id": 23553,
+       "preview": "http://localhost:8765/view/23553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23553&idx=7"
+      }
+     },
+     {
+      "name": "08_Volume_Summary",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Summary Row",
+       "Product Program",
+       "April 2023 Logged Volume L",
+       "May 2023 Logged Volume L",
+       "June 2023 Logged Volume L",
+       "Q2 2023 Total Logged Volume L",
+       "Share of Q2 Logged Volume",
+       "Pretreatment System ID"
+      ],
+      "link": {
+       "doc_id": 23553,
+       "preview": "http://localhost:8765/view/23553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23553&idx=8"
+      }
+     },
+     {
+      "name": "09_Agreement_Crosswalk",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Workbook Field or Concept",
+       "Workbook Sheet",
+       "Agreement or Source Reference",
+       "Reference Detail",
+       "Workbook Value"
+      ],
+      "link": {
+       "doc_id": 23553,
+       "preview": "http://localhost:8765/view/23553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23553&idx=9"
+      }
+     },
+     {
+      "name": "10_Workbook_Calculations",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Calculation ID",
+       "Calculation Description",
+       "Formula Type",
+       "Input Sheet(s)",
+       "Output Value or Cell",
+       "Expected Output Format"
+      ],
+      "link": {
+       "doc_id": 23553,
+       "preview": "http://localhost:8765/view/23553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23553&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 23552,
+   "file_name": "helvetica-bioworks-liestal-kestrel-product-conjugation-suite-hazardous.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/11.0 Real Estate and EHS/11.3 EHS Permits Compliance Logs and Hazardous Materials/helvetica-bioworks-liestal-kestrel-product-conjugation-suite-hazardous.xlsx",
+   "preview": "http://localhost:8765/view/23552"
+  },
+  {
+   "doc_id": 23553,
+   "file_name": "helvetica-liestal-adc-wastewater-discharge-data-package-uroventix-and-.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/11.0 Real Estate and EHS/11.3 EHS Permits Compliance Logs and Hazardous Materials/helvetica-liestal-adc-wastewater-discharge-data-package-uroventix-and-.xlsx",
+   "preview": "http://localhost:8765/view/23553"
+  }
+ ],
+ "search_text": "helvetica pharma-pipeline-acquisition 11.0 Real Estate and EHS/11.3 EHS Permits Compliance Logs and Hazardous Materials 2 documents (2 xlsx) in “11.0 Real Estate and EHS/11.3 EHS Permits Compliance Logs and Hazardous Materials” share the phrase “helvetica”. Companies named in many of them: Helvetica Bioworks AG. 2 workbooks with 30 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example helvetica-bioworks-liestal-kestrel-product-conjugation-suite stands out for campaigns, inventory, suite, cabinet. workbook metadata field text value date location reference title bioworks Helvetica Bioworks AG"
+}

@@ -1,0 +1,594 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/9-0-employment-and-benefits-9-1-employee-census-and-employment-agreements/global-employee",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "9.0 Employment and Benefits/9.1 Employee Census and Employment Agreements",
+ "cluster_phrase": "global employee",
+ "cluster_slug": "global-employee",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “9.0 Employment and Benefits/9.1 Employee Census and Employment Agreements” share the phrase “global employee”. They run from 2024-12-31 to 2025. Companies named in many of them: Sentinel Cloud UK Ltd., Sentinel Cloud Singapore Pte. Ltd., Sentinel Cloud Security, Inc., Sentinel Cloud Israel Ltd. Sheets they share: Cover. 2 workbooks with 64 formulas (2 agree with the number beside them, 0 differ). They differ in their subject matter: for example global-employee-census-december-31-2024.xlsx stands out for engineering, sales, workspace, countifs.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "workbook",
+   "title",
+   "census",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud UK Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Sentinel Cloud Singapore Pte. Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Sentinel Cloud Israel Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Sentinel Cloud India Private Limited",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Work Location",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Employer Entity",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-12-31",
+   "2025"
+  ],
+  "size_chars": {
+   "smallest": 20641,
+   "largest": 22645
+  },
+  "per_document": [
+   {
+    "doc_id": 6010,
+    "file_name": "global-employee-census-december-31-2024.xlsx",
+    "date": "2024-12-31",
+    "distinct_terms": [
+     "engineering",
+     "sales",
+     "workspace",
+     "countifs",
+     "headquarters",
+     "office",
+     "success",
+     "customer"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Employee Census",
+      "Entity Summary",
+      "Location Summary",
+      "Function Reference"
+     ]
+    }
+   },
+   {
+    "doc_id": 6011,
+    "file_name": "global-employee-handbook-and-core-policy-acknowledgment-matrix-2025-an.xlsx",
+    "date": "2025",
+    "distinct_terms": [
+     "acknowledgment",
+     "policy",
+     "hris",
+     "signed",
+     "module",
+     "individual",
+     "files",
+     "retained"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Entity Scope",
+      "Policy Version Matrix",
+      "Acknowledgment Summary",
+      "Acknowledgment Register Export"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 64,
+  "formula_status": {
+   "computed": 55,
+   "unsupported": 7,
+   "ok": 2
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 6010,
+    "file_name": "global-employee-census-december-31-2024.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 12,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 6010,
+       "preview": "http://localhost:8765/view/6010",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6010&idx=0"
+      }
+     },
+     {
+      "name": "Employee Census",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Employee ID",
+       "Legal Name",
+       "Preferred Name",
+       "Employer Entity",
+       "Work Location",
+       "Work State or Country",
+       "Department",
+       "Job Function"
+      ],
+      "link": {
+       "doc_id": 6010,
+       "preview": "http://localhost:8765/view/6010",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6010&idx=1"
+      }
+     },
+     {
+      "name": "Entity Summary",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Employer Entity",
+       "Role",
+       "Jurisdiction",
+       "Parent",
+       "Identifier(s)",
+       "Active Employees",
+       "Primary Work Locations",
+       "Primary Functions"
+      ],
+      "link": {
+       "doc_id": 6010,
+       "preview": "http://localhost:8765/view/6010",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6010&idx=2"
+      }
+     },
+     {
+      "name": "Location Summary",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "Work Location",
+       "Employer Entity",
+       "Address",
+       "Work State or Country",
+       "Location Type",
+       "Active Employees",
+       "Functions"
+      ],
+      "link": {
+       "doc_id": 6010,
+       "preview": "http://localhost:8765/view/6010",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6010&idx=3"
+      }
+     },
+     {
+      "name": "Function Reference",
+      "rows": 25,
+      "columns": 5,
+      "headers": [
+       "Work Location",
+       "Employer Entity",
+       "Department",
+       "Job Function",
+       "Active Employee Count Formula (formula)"
+      ],
+      "link": {
+       "doc_id": 6010,
+       "preview": "http://localhost:8765/view/6010",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6010&idx=4"
+      }
+     },
+     {
+      "name": "Compensation Summary",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Compensation Currency",
+       "Population Description",
+       "Active Employees (formula/number)",
+       "Total Annualized Compensation (formula)",
+       "Average Annualized Compensation (formula)",
+       "Median Annualized Compensation (formula)"
+      ],
+      "link": {
+       "doc_id": 6010,
+       "preview": "http://localhost:8765/view/6010",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6010&idx=5"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 15,
+      "columns": 4,
+      "headers": [
+       "Population Total",
+       "Expected Value",
+       "Workbook Formula (formula)",
+       "Displayed Result"
+      ],
+      "link": {
+       "doc_id": 6010,
+       "preview": "http://localhost:8765/view/6010",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6010&idx=6"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Column",
+       "Data Type",
+       "Allowed Values / Definition",
+       "Source / Population Rule"
+      ],
+      "link": {
+       "doc_id": 6010,
+       "preview": "http://localhost:8765/view/6010",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6010&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 55,
+     "unsupported": 6
+    },
+    "formulas": [
+     {
+      "sheet": "Employee Census",
+      "sheet_index": 1,
+      "cell": "A2",
+      "formula": "=LET(n,1487,MAKEARRAY(n,15,LAMBDA(r,c,LET(loc,LOOKUP(r,{1,411,618,703,708,1388,1433,1463},{\"New York headquarters\",\"San Francisco office\",\"Austin workspace\",\"Remote-only U.S.\",\"Tel Aviv R&D headquarte",
+      "status": "unsupported",
+      "result": "cannot read '{1,411,618,7'",
+      "link": {
+       "doc_id": 6010,
+       "preview": "http://localhost:8765/view/6010",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6010&idx=1"
+      }
+     },
+     {
+      "sheet": "Entity Summary",
+      "sheet_index": 2,
+      "cell": "I2",
+      "formula": "=F2/1487",
+      "status": "computed",
+      "result": "0.475454",
+      "link": {
+       "doc_id": 6010,
+       "preview": "http://localhost:8765/view/6010",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6010&idx=2"
+      }
+     },
+     {
+      "sheet": "Entity Summary",
+      "sheet_index": 2,
+      "cell": "I3",
+      "formula": "=F3/1487",
+      "status": "computed",
+      "result": "0.457297",
+      "link": {
+       "doc_id": 6010,
+       "preview": "http://localhost:8765/view/6010",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6010&idx=2"
+      }
+     },
+     {
+      "sheet": "Entity Summary",
+      "sheet_index": 2,
+      "cell": "I4",
+      "formula": "=F4/1487",
+      "status": "computed",
+      "result": "0.0302623",
+      "link": {
+       "doc_id": 6010,
+       "preview": "http://localhost:8765/view/6010",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6010&idx=2"
+      }
+     },
+     {
+      "sheet": "Entity Summary",
+      "sheet_index": 2,
+      "cell": "I5",
+      "formula": "=F5/1487",
+      "status": "computed",
+      "result": "0.0201748",
+      "link": {
+       "doc_id": 6010,
+       "preview": "http://localhost:8765/view/6010",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6010&idx=2"
+      }
+     },
+     {
+      "sheet": "Entity Summary",
+      "sheet_index": 2,
+      "cell": "I6",
+      "formula": "=F6/1487",
+      "status": "computed",
+      "result": "0.0168124",
+      "link": {
+       "doc_id": 6010,
+       "preview": "http://localhost:8765/view/6010",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6010&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 6011,
+    "file_name": "global-employee-handbook-and-core-policy-acknowledgment-matrix-2025-an.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 6011,
+       "preview": "http://localhost:8765/view/6011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6011&idx=0"
+      }
+     },
+     {
+      "name": "Entity Scope",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Record Type",
+       "Employer Entity",
+       "Short Name",
+       "Country / Region",
+       "Location Detail",
+       "Active Employee Population",
+       "Covered Group",
+       "Population Formula / Basis"
+      ],
+      "link": {
+       "doc_id": 6011,
+       "preview": "http://localhost:8765/view/6011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6011&idx=1"
+      }
+     },
+     {
+      "name": "Policy Version Matrix",
+      "rows": 8,
+      "columns": 11,
+      "headers": [
+       "Policy Row ID",
+       "Policy / Handbook Name",
+       "Handbook Version",
+       "Policy Owner",
+       "Owner Function",
+       "Effective Date",
+       "Launch Date",
+       "Acknowledgment Due Date"
+      ],
+      "link": {
+       "doc_id": 6011,
+       "preview": "http://localhost:8765/view/6011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6011&idx=2"
+      }
+     },
+     {
+      "name": "Acknowledgment Summary",
+      "rows": 36,
+      "columns": 13,
+      "headers": [
+       "Employer Entity",
+       "Short Name",
+       "Policy / Handbook Name",
+       "Handbook Version",
+       "Policy Owner",
+       "Launch Date",
+       "Acknowledgment Due Date",
+       "Applicable Active Employees"
+      ],
+      "link": {
+       "doc_id": 6011,
+       "preview": "http://localhost:8765/view/6011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6011&idx=3"
+      }
+     },
+     {
+      "name": "Acknowledgment Register Export",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "HRIS Employee ID",
+       "Employer Entity",
+       "Country / Region",
+       "Work Location",
+       "Employee Status",
+       "Policy / Handbook Name",
+       "Handbook Version",
+       "Policy Owner"
+      ],
+      "link": {
+       "doc_id": 6011,
+       "preview": "http://localhost:8765/view/6011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6011&idx=4"
+      }
+     },
+     {
+      "name": "Retention and Sources",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Source / Artifact",
+       "Description",
+       "Applies To",
+       "Administrator",
+       "Retention Location",
+       "Workbook Treatment",
+       "Record Count Logic"
+      ],
+      "link": {
+       "doc_id": 6011,
+       "preview": "http://localhost:8765/view/6011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6011&idx=5"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 2,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Entity Scope",
+      "sheet_index": 1,
+      "cell": "H2",
+      "formula": "=410+85+207+5",
+      "status": "ok",
+      "result": "707",
+      "link": {
+       "doc_id": 6011,
+       "preview": "http://localhost:8765/view/6011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6011&idx=1"
+      }
+     },
+     {
+      "sheet": "Entity Scope",
+      "sheet_index": 1,
+      "cell": "H7",
+      "formula": "=707+680+45+30+25",
+      "status": "ok",
+      "result": "1487",
+      "link": {
+       "doc_id": 6011,
+       "preview": "http://localhost:8765/view/6011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6011&idx=1"
+      }
+     },
+     {
+      "sheet": "Acknowledgment Register Export",
+      "sheet_index": 4,
+      "cell": "A2",
+      "formula": "=LET(n,1487,p,7,r,SEQUENCE(n*p),emp,QUOTIENT(r-1,p)+1,pol,MOD(r-1,p)+1,ent,IFS(emp<=707,\"Sentinel Cloud Security, Inc.\",emp<=1387,\"Sentinel Cloud Israel Ltd.\",emp<=1432,\"Sentinel Cloud UK Ltd.\",emp<=1",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 6011,
+       "preview": "http://localhost:8765/view/6011",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6011&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 6010,
+   "file_name": "global-employee-census-december-31-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024-12-31",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/9.0 Employment and Benefits/9.1 Employee Census and Employment Agreements/global-employee-census-december-31-2024.xlsx",
+   "preview": "http://localhost:8765/view/6010"
+  },
+  {
+   "doc_id": 6011,
+   "file_name": "global-employee-handbook-and-core-policy-acknowledgment-matrix-2025-an.xlsx",
+   "type": "xlsx",
+   "date": "2025",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/9.0 Employment and Benefits/9.1 Employee Census and Employment Agreements/global-employee-handbook-and-core-policy-acknowledgment-matrix-2025-an.xlsx",
+   "preview": "http://localhost:8765/view/6011"
+  }
+ ],
+ "search_text": "global employee cybersecurity-tuck-in 9.0 Employment and Benefits/9.1 Employee Census and Employment Agreements 2 documents (2 xlsx) in “9.0 Employment and Benefits/9.1 Employee Census and Employment Agreements” share the phrase “global employee”. They run from 2024-12-31 to 2025. Companies named in many of them: Sentinel Cloud UK Ltd., Sentinel Cloud Singapore Pte. Ltd., Sentinel Cloud Security, Inc., Sentinel Cloud Israel Ltd. Sheets they share: Cover. 2 workbooks with 64 formulas (2 agree with the number beside them, 0 differ). They differ in their subject matter: for example global-employee-census-december-31-2024.xlsx stands out for engineering, sales, workspace, countifs. cover field text value date number workbook title census effective Sentinel Cloud UK Ltd. Sentinel Cloud Singapore Pte. Ltd. Sentinel Cloud Security, Inc. Sentinel Cloud Israel Ltd. Sentinel Cloud India Private Limited"
+}

@@ -1,0 +1,390 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/14-0-privacy-cybersecurity-and-data-protection-14-3-privacy-incidents-and-cybers/owner",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records",
+ "cluster_phrase": "owner",
+ "cluster_slug": "owner",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 xlsx) in “14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records” share the phrase “owner”. They run from 2023 to 2024-03-06. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2024-03-06-royalty-owner-phishing-report.eml stands out for domain, phishing, message, report.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "royalty",
+   "security",
+   "privacy",
+   "incident",
+   "observed",
+   "kestrel",
+   "petroleum",
+   "requested",
+   "information"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024-03-06"
+  ],
+  "size_chars": {
+   "smallest": 2091,
+   "largest": 38304
+  },
+  "per_document": [
+   {
+    "doc_id": 20388,
+    "file_name": "2024-03-06-royalty-owner-phishing-report.eml",
+    "date": "2024-03-06",
+    "distinct_terms": [
+     "domain",
+     "phishing",
+     "message",
+     "report",
+     "kestrelpetro",
+     "lookalike",
+     "team",
+     "kestrelpetroleum"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. PR-2024-021_Royalty_Owner_Phishing_Report_2024-03-06.pdf",
+      "2. PR-2024-021_Phishing_Message_Headers_Redacted_2024-03-06.txt",
+      "3. PR-2024-021_Gateway_Block_Evidence_2024-03-06.pdf",
+      "4. PR-2024-021_Takedown_Report_2024-03-06.pdf"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 20426,
+    "file_name": "pr-2023-011-owner-relations-cookie-preference-logging.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "session",
+     "analytics",
+     "portal",
+     "affected",
+     "relations",
+     "masked",
+     "text",
+     "cookie"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Petroleum Corporation",
+      "BlueMesa Analytics, Inc."
+     ],
+     "sheets": [
+      "Workbook Index",
+      "Incident Ticket",
+      "Parties and Systems",
+      "Incident Timeline"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 20426,
+    "file_name": "pr-2023-011-owner-relations-cookie-preference-logging.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Workbook Index",
+      "rows": 19,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 20426,
+       "preview": "http://localhost:8765/view/20426",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20426&idx=0"
+      }
+     },
+     {
+      "name": "Incident Ticket",
+      "rows": 2,
+      "columns": 24,
+      "headers": [
+       "Ticket ID",
+       "Opened Date",
+       "Incident Start Date",
+       "Incident End Date",
+       "Incident Period",
+       "Incident Owner",
+       "Analytics Tag Vendor",
+       "System / Application"
+      ],
+      "link": {
+       "doc_id": 20426,
+       "preview": "http://localhost:8765/view/20426",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20426&idx=1"
+      }
+     },
+     {
+      "name": "Parties and Systems",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Item Type",
+       "Name / Component",
+       "Role",
+       "Related Party",
+       "System / Component",
+       "Notes (long text)"
+      ],
+      "link": {
+       "doc_id": 20426,
+       "preview": "http://localhost:8765/view/20426",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20426&idx=2"
+      }
+     },
+     {
+      "name": "Incident Timeline",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Sequence",
+       "Ticket ID",
+       "Event Date",
+       "Date Detail",
+       "System / Party",
+       "Event Type",
+       "Description (long text)",
+       "Record Source"
+      ],
+      "link": {
+       "doc_id": 20426,
+       "preview": "http://localhost:8765/view/20426",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20426&idx=3"
+      }
+     },
+     {
+      "name": "Cookie Preference Scope",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Scope ID",
+       "Ticket ID",
+       "Portal Workflow",
+       "System / Application",
+       "Cookie Category",
+       "Preference Status",
+       "Analytics Tag Vendor",
+       "Affected Sessions"
+      ],
+      "link": {
+       "doc_id": 20426,
+       "preview": "http://localhost:8765/view/20426",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20426&idx=4"
+      }
+     },
+     {
+      "name": "Affected Sessions",
+      "rows": 40,
+      "columns": 24,
+      "headers": [
+       "Affected Session Sequence Range",
+       "Ticket ID",
+       "Session Date",
+       "Session Identifier Range (masked text)",
+       "System / Application",
+       "Cookie Category",
+       "Preference Status",
+       "BlueMesa Event Table Scope"
+      ],
+      "link": {
+       "doc_id": 20426,
+       "preview": "http://localhost:8765/view/20426",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20426&idx=5"
+      }
+     },
+     {
+      "name": "Data Elements",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Ticket ID",
+       "Data Element",
+       "Passed to BlueMesa",
+       "Field Group",
+       "Source Component",
+       "Description / Note (long text)"
+      ],
+      "link": {
+       "doc_id": 20426,
+       "preview": "http://localhost:8765/view/20426",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20426&idx=6"
+      }
+     },
+     {
+      "name": "BlueMesa Event Table",
+      "rows": 2,
+      "columns": 14,
+      "headers": [
+       "Purge Item ID",
+       "Ticket ID",
+       "Analytics Tag Vendor",
+       "Affected Event Table",
+       "Incident Period Start Date",
+       "Incident Period End Date",
+       "Affected Sessions",
+       "Affected Session Count"
+      ],
+      "link": {
+       "doc_id": 20426,
+       "preview": "http://localhost:8765/view/20426",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20426&idx=7"
+      }
+     },
+     {
+      "name": "Remediation Actions",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Task ID",
+       "Ticket ID",
+       "Remediation Action (long text)",
+       "Owner Function / Party",
+       "Start Date",
+       "Completion Date",
+       "Status",
+       "Evidence / Record"
+      ],
+      "link": {
+       "doc_id": 20426,
+       "preview": "http://localhost:8765/view/20426",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20426&idx=8"
+      }
+     },
+     {
+      "name": "Regression Testing",
+      "rows": 7,
+      "columns": 12,
+      "headers": [
+       "Test ID",
+       "Ticket ID",
+       "Test Date",
+       "Portal Area",
+       "Test Case (long text)",
+       "Cookie Category",
+       "Preference Status",
+       "Expected Result (long text)"
+      ],
+      "link": {
+       "doc_id": 20426,
+       "preview": "http://localhost:8765/view/20426",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20426&idx=9"
+      }
+     },
+     {
+      "name": "Assessment and Disposition",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Step No.",
+       "Ticket ID",
+       "Workflow Step",
+       "Completion Date",
+       "Responsible Function / Party",
+       "Input / Record (long text)",
+       "Output / Status (long text)"
+      ],
+      "link": {
+       "doc_id": 20426,
+       "preview": "http://localhost:8765/view/20426",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20426&idx=10"
+      }
+     },
+     {
+      "name": "Closure Criteria",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Criterion ID",
+       "Ticket ID",
+       "Closure Criterion (long text)",
+       "Evidence / Source",
+       "Completion Date",
+       "Status",
+       "Linked Sheet / Rows"
+      ],
+      "link": {
+       "doc_id": 20426,
+       "preview": "http://localhost:8765/view/20426",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20426&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 20388,
+   "file_name": "2024-03-06-royalty-owner-phishing-report.eml",
+   "type": "eml",
+   "date": "2024-03-06",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records/2024-03-06-royalty-owner-phishing-report.eml",
+   "preview": "http://localhost:8765/view/20388"
+  },
+  {
+   "doc_id": 20426,
+   "file_name": "pr-2023-011-owner-relations-cookie-preference-logging.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records/pr-2023-011-owner-relations-cookie-preference-logging.xlsx",
+   "preview": "http://localhost:8765/view/20426"
+  }
+ ],
+ "search_text": "owner oil-gas-horizontal-merger 14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records 2 documents (1 eml, 1 xlsx) in “14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records” share the phrase “owner”. They run from 2023 to 2024-03-06. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2024-03-06-royalty-owner-phishing-report.eml stands out for domain, phishing, message, report. subject royalty security privacy incident observed kestrel petroleum requested information"
+}

@@ -1,0 +1,437 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/11-0-human-capital-benefits-and-compensation-11-4-benefits-warn-and-hr-policies/benefits",
+ "deal": "restaurant-pe-buyout",
+ "folder": "11.0 Human Capital Benefits and Compensation/11.4 Benefits WARN and HR Policies",
+ "cluster_phrase": "benefits",
+ "cluster_slug": "benefits",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 xlsx) in “11.0 Human Capital Benefits and Compensation/11.4 Benefits WARN and HR Policies” share the phrase “benefits”. Companies named in many of them: Boardwalk Subs, Inc. 1 workbooks with 15 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example benefits-eligibility-review-for-consultant-and-reclassified- stands out for enrollment, review, eligibility, consultant.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "current",
+   "plan",
+   "boardwalk",
+   "subs",
+   "identified",
+   "employers",
+   "reference",
+   "summary",
+   "description"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Boardwalk Subs, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 5169,
+   "largest": 19985
+  },
+  "per_document": [
+   {
+    "doc_id": 31624,
+    "file_name": "benefits-eligibility-review-for-consultant-and-reclassified-worker-sce.eml",
+    "date": null,
+    "distinct_terms": [
+     "enrollment",
+     "review",
+     "eligibility",
+     "consultant",
+     "worker",
+     "reclassified",
+     "please",
+     "open"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Laurel, Nisha —",
+      "Boardwalk Subs Health and Welfare Wrap Plan SPD - 2023 Plan Year.pdf"
+     ],
+     "numbers": [],
+     "companies": [
+      "Franchise World Headquarters, LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 31653,
+    "file_name": "international-employer-benefits-cost-schedule-uk-canada-luxembourg-202.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "canada",
+     "text",
+     "assumptions",
+     "covered",
+     "local",
+     "luxembourg",
+     "franchising",
+     "budget"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Founders Associates Inc.",
+      "Boardwalk UK Franchising Ltd.",
+      "Boardwalk IP Holdings, Inc."
+     ],
+     "sheets": [
+      "Workbook Index",
+      "Covered Employers",
+      "Source References",
+      "UK Assumptions"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 15,
+  "formula_status": {
+   "computed": 13,
+   "unsupported": 2
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 31653,
+    "file_name": "international-employer-benefits-cost-schedule-uk-canada-luxembourg-202.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Workbook Index",
+      "rows": 12,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=0"
+      }
+     },
+     {
+      "name": "Covered Employers",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Legal Entity",
+       "Short Name",
+       "Schedule Role",
+       "Jurisdiction",
+       "Legal Parent",
+       "Group Parent for Schedule",
+       "Primary Work Location",
+       "Primary Work Location Address"
+      ],
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=1"
+      }
+     },
+     {
+      "name": "Source References",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Source ID",
+       "Source Type",
+       "Source Title / Support Description",
+       "Applies To",
+       "Data Fields Referenced",
+       "Source Effective Date",
+       "Workbook Sheet Mapping",
+       "Maintained By"
+      ],
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=2"
+      }
+     },
+     {
+      "name": "UK Assumptions",
+      "rows": 2,
+      "columns": 14,
+      "headers": [
+       "Assumption Line",
+       "Covered Employer",
+       "Short Name",
+       "Country / Jurisdiction",
+       "Primary Work Location",
+       "Covered Population FTE",
+       "Local Currency",
+       "Monthly Employer Benefit Cost per FTE (GBP currency)"
+      ],
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=3"
+      }
+     },
+     {
+      "name": "Canada Assumptions",
+      "rows": 2,
+      "columns": 14,
+      "headers": [
+       "Assumption Line",
+       "Covered Employer",
+       "Short Name",
+       "Country / Jurisdiction",
+       "Primary Work Location",
+       "Covered Population FTE",
+       "Local Currency",
+       "Monthly Employer Benefit Cost per FTE (CAD currency)"
+      ],
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=4"
+      }
+     },
+     {
+      "name": "Luxembourg Assumptions",
+      "rows": 2,
+      "columns": 14,
+      "headers": [
+       "Assumption Line",
+       "Covered Employer",
+       "Short Name",
+       "Country / Jurisdiction",
+       "Primary Work Location",
+       "Covered Population FTE",
+       "Local Currency",
+       "Monthly Employer Benefit Cost per FTE (EUR currency)"
+      ],
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=5"
+      }
+     },
+     {
+      "name": "Monthly Budget Detail",
+      "rows": 37,
+      "columns": 13,
+      "headers": [
+       "Plan Month",
+       "Month Start Date",
+       "Month End Date",
+       "Covered Employer",
+       "Short Name",
+       "Country / Jurisdiction",
+       "Local Currency",
+       "Covered Population FTE"
+      ],
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=6"
+      }
+     },
+     {
+      "name": "Consolidated Employer Budget",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "Country / Jurisdiction",
+       "Covered Employer",
+       "Short Name",
+       "Covered Population FTE",
+       "Local Currency",
+       "Monthly Employer Benefit Cost per FTE (local currency)",
+       "Plan Year Months",
+       "Annual Employer Benefit Budget - GBP (GBP formula)"
+      ],
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=7"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Reconciliation Item",
+       "Formula / Method",
+       "Result",
+       "Source / Sheet Reference",
+       "Plan Year Start"
+      ],
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=8"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Permitted Values / Format",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 13,
+     "unsupported": 2
+    },
+    "formulas": [
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 8,
+      "cell": "B2",
+      "formula": "=DATE(2023,1,1)",
+      "status": "unsupported",
+      "result": "function DATE",
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=8"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 8,
+      "cell": "B3",
+      "formula": "=DATE(2023,12,31)",
+      "status": "unsupported",
+      "result": "function DATE",
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=8"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 8,
+      "cell": "B4",
+      "formula": "=COUNTIF('Covered Employers'!C:C,\"Covered employer\")",
+      "status": "computed",
+      "result": "3",
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=8"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 8,
+      "cell": "B5",
+      "formula": "=XLOOKUP(\"Group parent\",'Covered Employers'!C:C,'Covered Employers'!A:A)",
+      "status": "computed",
+      "result": "Founders Associates Inc.",
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=8"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 8,
+      "cell": "B6",
+      "formula": "=XLOOKUP(\"Boardwalk UK Franchising Ltd.\",'Covered Employers'!A:A,'Covered Employers'!I:I)",
+      "status": "computed",
+      "result": "85",
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=8"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 8,
+      "cell": "B7",
+      "formula": "=XLOOKUP(\"United Kingdom employer benefit cost\",'UK Assumptions'!A:A,'UK Assumptions'!H:H)",
+      "status": "computed",
+      "result": "£840",
+      "link": {
+       "doc_id": 31653,
+       "preview": "http://localhost:8765/view/31653",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31653&idx=8"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 31624,
+   "file_name": "benefits-eligibility-review-for-consultant-and-reclassified-worker-sce.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/11.0 Human Capital Benefits and Compensation/11.4 Benefits WARN and HR Policies/benefits-eligibility-review-for-consultant-and-reclassified-worker-sce.eml",
+   "preview": "http://localhost:8765/view/31624"
+  },
+  {
+   "doc_id": 31653,
+   "file_name": "international-employer-benefits-cost-schedule-uk-canada-luxembourg-202.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/11.0 Human Capital Benefits and Compensation/11.4 Benefits WARN and HR Policies/international-employer-benefits-cost-schedule-uk-canada-luxembourg-202.xlsx",
+   "preview": "http://localhost:8765/view/31653"
+  }
+ ],
+ "search_text": "benefits restaurant-pe-buyout 11.0 Human Capital Benefits and Compensation/11.4 Benefits WARN and HR Policies 2 documents (1 eml, 1 xlsx) in “11.0 Human Capital Benefits and Compensation/11.4 Benefits WARN and HR Policies” share the phrase “benefits”. Companies named in many of them: Boardwalk Subs, Inc. 1 workbooks with 15 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example benefits-eligibility-review-for-consultant-and-reclassified- stands out for enrollment, review, eligibility, consultant. subject current plan boardwalk subs identified employers reference summary description Boardwalk Subs, Inc."
+}

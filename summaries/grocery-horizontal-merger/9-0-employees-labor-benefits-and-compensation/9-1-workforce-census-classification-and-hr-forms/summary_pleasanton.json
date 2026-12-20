@@ -1,0 +1,353 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/9-0-employees-labor-benefits-and-compensation-9-1-workforce-census-classificatio/pleasanton",
+ "deal": "grocery-horizontal-merger",
+ "folder": "9.0 Employees Labor Benefits and Compensation/9.1 Workforce Census Classification and HR Forms",
+ "cluster_phrase": "pleasanton",
+ "cluster_slug": "pleasanton",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “9.0 Employees Labor Benefits and Compensation/9.1 Workforce Census Classification and HR Forms” share the phrase “pleasanton”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-accounts-payable-1099-nec-worker-export-pleasanton-au stands out for payee, summary, year, withholding.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "text",
+   "value",
+   "location",
+   "worker",
+   "reporting",
+   "cottonwood",
+   "companies",
+   "retail",
+   "operations",
+   "census"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Cost Center",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 13132,
+   "largest": 23219
+  },
+  "per_document": [
+   {
+    "doc_id": 16237,
+    "file_name": "fy2023-accounts-payable-1099-nec-worker-export-pleasanton-aurora-and-c.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "payee",
+     "summary",
+     "year",
+     "withholding",
+     "specialty",
+     "aurora",
+     "payable",
+     "currency"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Specialty Rx, LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "AP 1099-NEC Detail",
+      "Payee-Year Summary",
+      "Census Crosswalk"
+     ]
+    }
+   },
+   {
+    "doc_id": 16252,
+    "file_name": "pleasanton-harbor-and-vine-it-workforce-extract-onsite-and-remote-popu.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "onsite",
+     "technology",
+     "information",
+     "ctwd",
+     "hris",
+     "union",
+     "time",
+     "regular"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Extract_Metadata",
+      "Employee_Census"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 16237,
+    "file_name": "fy2023-accounts-payable-1099-nec-worker-export-pleasanton-aurora-and-c.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 12,
+      "columns": 3,
+      "headers": [
+       "Item",
+       "Value",
+       "Workbook Location / Application"
+      ],
+      "link": {
+       "doc_id": 16237,
+       "preview": "http://localhost:8765/view/16237",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16237&idx=0"
+      }
+     },
+     {
+      "name": "AP 1099-NEC Detail",
+      "rows": 15,
+      "columns": 23,
+      "headers": [
+       "Export Period",
+       "Reporting Parent",
+       "Payee ID",
+       "Payor Entity",
+       "AP Vendor Number",
+       "Cost Center",
+       "Payment Date",
+       "Payment Type"
+      ],
+      "link": {
+       "doc_id": 16237,
+       "preview": "http://localhost:8765/view/16237",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16237&idx=1"
+      }
+     },
+     {
+      "name": "Payee-Year Summary",
+      "rows": 6,
+      "columns": 24,
+      "headers": [
+       "Reporting Parent",
+       "Payee ID",
+       "Payor Entity",
+       "AP Vendor Number",
+       "Cost Center",
+       "First FY2023 Payment Date",
+       "Last FY2023 Payment Date",
+       "Payment Type"
+      ],
+      "link": {
+       "doc_id": 16237,
+       "preview": "http://localhost:8765/view/16237",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16237&idx=2"
+      }
+     },
+     {
+      "name": "Census Crosswalk",
+      "rows": 6,
+      "columns": 14,
+      "headers": [
+       "Payee ID",
+       "Census Cross-Reference ID",
+       "Census Source Workbook",
+       "Census Effective Date",
+       "Supporting Census ID",
+       "Source Location",
+       "Operating Affiliate",
+       "Payor Entity"
+      ],
+      "link": {
+       "doc_id": 16237,
+       "preview": "http://localhost:8765/view/16237",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16237&idx=3"
+      }
+     },
+     {
+      "name": "Withholding Summary",
+      "rows": 4,
+      "columns": 15,
+      "headers": [
+       "Reporting Parent",
+       "Payor Entity",
+       "Payee Population",
+       "Distinct Payee Count",
+       "AP Detail Row Count",
+       "FY2023 Gross Nonemployee Compensation",
+       "Backup Withholding Total",
+       "Federal Income Tax Withholding Total"
+      ],
+      "link": {
+       "doc_id": 16237,
+       "preview": "http://localhost:8765/view/16237",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16237&idx=4"
+      }
+     },
+     {
+      "name": "Cost Center Summary",
+      "rows": 12,
+      "columns": 14,
+      "headers": [
+       "Reporting Parent",
+       "Payor Entity",
+       "Cost Center",
+       "Department / Role / Project",
+       "Payee Population",
+       "Distinct Payee Count",
+       "AP Detail Row Count",
+       "FY2023 Gross Nonemployee Compensation"
+      ],
+      "link": {
+       "doc_id": 16237,
+       "preview": "http://localhost:8765/view/16237",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16237&idx=5"
+      }
+     },
+     {
+      "name": "Field Definitions",
+      "rows": 34,
+      "columns": 7,
+      "headers": [
+       "Section / Sheet",
+       "Field Name",
+       "Data Type",
+       "Required (Yes/No)",
+       "Allowed Values / Format",
+       "Definition / Population Rule",
+       "Applies To Sheet"
+      ],
+      "link": {
+       "doc_id": 16237,
+       "preview": "http://localhost:8765/view/16237",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16237&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 16252,
+    "file_name": "pleasanton-harbor-and-vine-it-workforce-extract-onsite-and-remote-popu.xlsx",
+    "sheet_count": 2,
+    "sheets": [
+     {
+      "name": "Extract_Metadata",
+      "rows": 12,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 16252,
+       "preview": "http://localhost:8765/view/16252",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16252&idx=0"
+      }
+     },
+     {
+      "name": "Employee_Census",
+      "rows": 25,
+      "columns": 26,
+      "headers": [
+       "Employee ID",
+       "Extract Effective Date",
+       "Employment Status",
+       "Legal Employer",
+       "Cost Center",
+       "Department",
+       "Reporting Location",
+       "Supervisor Office Location"
+      ],
+      "link": {
+       "doc_id": 16252,
+       "preview": "http://localhost:8765/view/16252",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=16252&idx=1"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 16237,
+   "file_name": "fy2023-accounts-payable-1099-nec-worker-export-pleasanton-aurora-and-c.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/9.0 Employees Labor Benefits and Compensation/9.1 Workforce Census Classification and HR Forms/fy2023-accounts-payable-1099-nec-worker-export-pleasanton-aurora-and-c.xlsx",
+   "preview": "http://localhost:8765/view/16237"
+  },
+  {
+   "doc_id": 16252,
+   "file_name": "pleasanton-harbor-and-vine-it-workforce-extract-onsite-and-remote-popu.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/9.0 Employees Labor Benefits and Compensation/9.1 Workforce Census Classification and HR Forms/pleasanton-harbor-and-vine-it-workforce-extract-onsite-and-remote-popu.xlsx",
+   "preview": "http://localhost:8765/view/16252"
+  }
+ ],
+ "search_text": "pleasanton grocery-horizontal-merger 9.0 Employees Labor Benefits and Compensation/9.1 Workforce Census Classification and HR Forms 2 documents (2 xlsx) in “9.0 Employees Labor Benefits and Compensation/9.1 Workforce Census Classification and HR Forms” share the phrase “pleasanton”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-accounts-payable-1099-nec-worker-export-pleasanton-au stands out for payee, summary, year, withholding. text value location worker reporting cottonwood companies retail operations census Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

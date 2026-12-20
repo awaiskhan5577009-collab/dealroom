@@ -1,0 +1,734 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/5-0-product-technology-and-intellectual-property-5-3-open-source-software/sentinel-scanner-v4-8-2",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "5.0 Product Technology and Intellectual Property/5.3 Open Source Software",
+ "cluster_phrase": "sentinel scanner v4 8 2",
+ "cluster_slug": "sentinel-scanner-v4-8-2",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "xlsx": 1,
+  "txt": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "3 documents (1 xlsx, 1 txt, 1 docx) in “5.0 Product Technology and Intellectual Property/5.3 Open Source Software” share the phrase “sentinel scanner v4 8 2”. Companies named in many of them: Sentinel Cloud Security, Inc., Sentinel Cloud Israel Ltd. 7 tables in 1 document. 1 workbooks with 17 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example copyleft-review-decision-log-sentinel-scanner-v4-8-2.xlsx stands out for text, decision, approval, action.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "date",
+   "notes",
+   "review",
+   "identifies",
+   "open",
+   "source",
+   "security",
+   "engineering",
+   "export"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 3
+   },
+   {
+    "name": "Sentinel Cloud Israel Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 21231,
+   "largest": 79441
+  },
+  "per_document": [
+   {
+    "doc_id": 4972,
+    "file_name": "copyleft-review-decision-log-sentinel-scanner-v4-8-2.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "text",
+     "decision",
+     "approval",
+     "action",
+     "notice",
+     "workbook",
+     "reviewer",
+     "scand"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Decision Log",
+      "MPL File Actions",
+      "Release Conditions"
+     ]
+    }
+   },
+   {
+    "doc_id": 5006,
+    "file_name": "sentinel-scanner-v4-8-2-dependency-lockfile.txt",
+    "date": null,
+    "distinct_terms": [
+     "abcdef",
+     "immutable",
+     "revision",
+     "checksum",
+     "transitive",
+     "lockfile",
+     "direct",
+     "dependency"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "2. Parties and Release Ownership",
+      "3. Scope of Lockfile Coverage",
+      "4. Generation Source and Release Branch",
+      "5. Relationship to Sentinel Scanner v4.8.2 Build Manifest"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5007,
+    "file_name": "sentinel-scanner-v4-8-2-open-source-notice-and-source-offer-review.docx",
+    "date": null,
+    "distinct_terms": [
+     "notice",
+     "confirm",
+     "facing",
+     "legal",
+     "reviewed",
+     "memorandum",
+     "pgsentinelconnector",
+     "final"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Sentinel Cloud Security, Inc. Internal Legal Memorandum",
+      "Memorandum",
+      "1.  Executive Summary",
+      "2.  Questions Presented"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 7,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 5007,
+    "file_name": "sentinel-scanner-v4-8-2-open-source-notice-and-source-offer-review.docx",
+    "table_index": 3,
+    "rows": 16,
+    "columns": 7,
+    "header": [
+     "Checklist Item",
+     "Component / Artifact",
+     "Evidence Required",
+     "Responsible Function",
+     "Sign-Off Required",
+     "Completion Status",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Confirm reviewed release identity",
+      "Sentinel Scanner v4.8.2",
+      "Release manifest and SBOM extract.",
+      "Release Engineering",
+      "Engineering",
+      "To be completed before distribution.",
+      "Confirm package identifier and release label."
+     ],
+     [
+      "Confirm aggregate SBOM alignment",
+      "Aggregate Sentinel Cloud Security Software Bill of",
+      "SBOM Sections 5.2, 5.3, 5.4, 7.2, 8.3, 10.2, Appen",
+      "Product Security",
+      "Product Security",
+      "To be completed before distribution.",
+      "Confirm no post-export component changes or docume"
+     ]
+    ],
+    "introduced_by": "12.1 Release Checklist Table",
+    "summary": "16 rows x 7 columns: Checklist Item, Component / Artifact, Evidence Required, Responsible Function, Sign-Off Required, Completion Status",
+    "link": {
+     "doc_id": 5007,
+     "preview": "http://localhost:8765/view/5007?q=%22Checklist+Item%22"
+    }
+   },
+   {
+    "doc_id": 5007,
+    "file_name": "sentinel-scanner-v4-8-2-open-source-notice-and-source-offer-review.docx",
+    "table_index": 4,
+    "rows": 4,
+    "columns": 14,
+    "header": [
+     "Component Name",
+     "Version",
+     "Declared License",
+     "License Family",
+     "Package Path",
+     "Build Target",
+     "Release Module",
+     "SBOM Section References",
+     "Notice File",
+     "License File"
+    ],
+    "first_rows": [
+     [
+      "pgsentinelconnector",
+      "v2.4.1",
+      "AGPL-3.0-only",
+      "AGPL-3.0",
+      "/thirdparty/pgsentinel_connector",
+      "/scanner/sentinel-scand",
+      "Sentinel Scanner v4.8.2 / scanner runtime",
+      "SBOM Sections 5.2, 7.2, 8.3, 10.2, Appendix C"
+     ],
+     [
+      "libcloudfwprobe",
+      "v1.9.0",
+      "GPL-3.0-only",
+      "GPL-3.0",
+      "/third_party/libcloudfwprobe",
+      "/scanner/probe/sentinel-probe",
+      "Sentinel Scanner v4.8.2 / probe runtime",
+      "SBOM Sections 5.3, 7.2, 8.3, 10.2, Appendix C"
+     ]
+    ],
+    "introduced_by": "This appendix provides the fuller component review matrix for Sentinel Scanner v4.8.2. It should be used with the release checklist and fina",
+    "summary": "4 rows x 14 columns: Component Name, Version, Declared License, License Family, Package Path, Build Target",
+    "link": {
+     "doc_id": 5007,
+     "preview": "http://localhost:8765/view/5007?q=%22Component+Name%22"
+    }
+   },
+   {
+    "doc_id": 5007,
+    "file_name": "sentinel-scanner-v4-8-2-open-source-notice-and-source-offer-review.docx",
+    "table_index": 5,
+    "rows": 9,
+    "columns": 6,
+    "header": [
+     "Notice Item",
+     "Expected Content",
+     "Evidence Location",
+     "Reviewer",
+     "Status",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Component name and version for pgsentinelconnector",
+      "Notice entry identifies pgsentinelconnector v2.4.1",
+      "/scanner/NOTICE",
+      "Product Security / Legal",
+      "To be verified.",
+      "Confirm license label AGPL-3.0-only."
+     ],
+     [
+      "AGPL-3.0-only license text or license bundle refer",
+      "Full AGPL-3.0 license text is present or the notic",
+      "/scanner/licenses/ and /thirdparty/pgsentinel_conn",
+      "Product Security / Legal",
+      "To be verified.",
+      "Confirm customer-facing placement."
+     ]
+    ],
+    "introduced_by": "This appendix provides the notice package verification table for Open Source Notices - Sentinel Scanner v4.8.2. The table should be complete",
+    "summary": "9 rows x 6 columns: Notice Item, Expected Content, Evidence Location, Reviewer, Status, Notes",
+    "link": {
+     "doc_id": 5007,
+     "preview": "http://localhost:8765/view/5007?q=%22Notice+Item%22"
+    }
+   },
+   {
+    "doc_id": 5007,
+    "file_name": "sentinel-scanner-v4-8-2-open-source-notice-and-source-offer-review.docx",
+    "table_index": 2,
+    "rows": 9,
+    "columns": 5,
+    "header": [
+     "Artifact / Evidence",
+     "Related Build Target",
+     "Purpose in Review",
+     "Responsible Function",
+     "Status Field"
+    ],
+    "first_rows": [
+     [
+      "Release candidate package manifest",
+      "/scanner/sentinel-scand and /scanner/probe/sentine",
+      "Confirm included components and package contents.",
+      "Release Engineering / Security Engineering",
+      "To be completed in final release record."
+     ],
+     [
+      "SBOM extract",
+      "Both scanner and probe targets",
+      "Confirm component name, version, license, package ",
+      "Product Security",
+      "To be completed in final release record."
+     ]
+    ],
+    "introduced_by": "11.2 Artifact Evidence Reviewed",
+    "summary": "9 rows x 5 columns: Artifact / Evidence, Related Build Target, Purpose in Review, Responsible Function, Status Field",
+    "link": {
+     "doc_id": 5007,
+     "preview": "http://localhost:8765/view/5007?q=%22Artifact++Evidence%22"
+    }
+   },
+   {
+    "doc_id": 5007,
+    "file_name": "sentinel-scanner-v4-8-2-open-source-notice-and-source-offer-review.docx",
+    "table_index": 0,
+    "rows": 4,
+    "columns": 11,
+    "header": [
+     "Component",
+     "Version",
+     "Declared License",
+     "Package Path",
+     "Build Target",
+     "Release Module",
+     "SBOM Reference",
+     "Prior Legal Review",
+     "Notice File",
+     "Source-Offer / Source Availability Review Item"
+    ],
+    "first_rows": [
+     [
+      "pgsentinelconnector",
+      "v2.4.1",
+      "AGPL-3.0-only",
+      "/thirdparty/pgsentinel_connector",
+      "/scanner/sentinel-scand",
+      "Sentinel Scanner v4.8.2 / scanner runtime",
+      "Aggregate SBOM Section 5.2, Section 7.2, Section 8",
+      "AGPL-3.0 Assessment for pgsentinelconnector, effec"
+     ],
+     [
+      "libcloudfwprobe",
+      "v1.9.0",
+      "GPL-3.0-only",
+      "/third_party/libcloudfwprobe",
+      "/scanner/probe/sentinel-probe",
+      "Sentinel Scanner v4.8.2 / probe runtime",
+      "Aggregate SBOM Section 5.3, Section 7.2, Section 8",
+      "GPL-3.0 Review of libcloudfwprobe, effective Septe"
+     ]
+    ],
+    "introduced_by": "6.1 Scanner v4.8.2 Component Review Matrix",
+    "summary": "4 rows x 11 columns: Component, Version, Declared License, Package Path, Build Target, Release Module",
+    "link": {
+     "doc_id": 5007,
+     "preview": "http://localhost:8765/view/5007?q=%22Component%22"
+    }
+   },
+   {
+    "doc_id": 5007,
+    "file_name": "sentinel-scanner-v4-8-2-open-source-notice-and-source-offer-review.docx",
+    "table_index": 1,
+    "rows": 4,
+    "columns": 8,
+    "header": [
+     "Component Name",
+     "Version",
+     "Declared License",
+     "License File Path",
+     "Notice File Path",
+     "Release Module",
+     "Build Target",
+     "Notice Review Status"
+    ],
+    "first_rows": [
+     [
+      "pgsentinelconnector",
+      "v2.4.1",
+      "AGPL-3.0-only",
+      "/thirdparty/pgsentinel_connector/LICENSE",
+      "/scanner/NOTICE",
+      "Sentinel Scanner v4.8.2 / scanner runtime",
+      "/scanner/sentinel-scand",
+      "Included in release-level review; final package co"
+     ],
+     [
+      "libcloudfwprobe",
+      "v1.9.0",
+      "GPL-3.0-only",
+      "/third_party/libcloudfwprobe/LICENSE",
+      "/scanner/probe/NOTICE",
+      "Sentinel Scanner v4.8.2 / probe runtime",
+      "/scanner/probe/sentinel-probe",
+      "Included in release-level review; final package co"
+     ]
+    ],
+    "introduced_by": "8.3 Required Scanner Notice Entries",
+    "summary": "4 rows x 8 columns: Component Name, Version, Declared License, License File Path, Notice File Path, Release Module",
+    "link": {
+     "doc_id": 5007,
+     "preview": "http://localhost:8765/view/5007?q=%22Component+Name%22"
+    }
+   },
+   {
+    "doc_id": 5007,
+    "file_name": "sentinel-scanner-v4-8-2-open-source-notice-and-source-offer-review.docx",
+    "table_index": 6,
+    "rows": 10,
+    "columns": 3,
+    "header": [
+     "Checklist Item",
+     "Review Status",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Customer-facing terms identify Sentinel proprietar",
+      "To be reviewed.",
+      "Confirm distinction in terms and notice package."
+     ],
+     [
+      "Customer-facing terms do not contradict open-sourc",
+      "To be reviewed.",
+      "Confirm notices control for third-party OSS compon"
+     ]
+    ],
+    "introduced_by": "This checklist should be completed for customer-facing materials associated with Sentinel Scanner v4.8.2, including the scanner package, pro",
+    "summary": "10 rows x 3 columns: Checklist Item, Review Status, Notes",
+    "link": {
+     "doc_id": 5007,
+     "preview": "http://localhost:8765/view/5007?q=%22Checklist+Item%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 17,
+  "formula_status": {
+   "computed": 17
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 4972,
+    "file_name": "copyleft-review-decision-log-sentinel-scanner-v4-8-2.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 20,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=0"
+      }
+     },
+     {
+      "name": "Decision Log",
+      "rows": 4,
+      "columns": 20,
+      "headers": [
+       "Exception ID",
+       "Component Name",
+       "Component Version",
+       "Declared License",
+       "Component Path",
+       "Release Artifact",
+       "Build Target",
+       "Linkage or Deployment Classification"
+      ],
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=1"
+      }
+     },
+     {
+      "name": "MPL File Actions",
+      "rows": 3,
+      "columns": 13,
+      "headers": [
+       "Action ID",
+       "Component Name",
+       "Component Version",
+       "Declared License",
+       "Modified File Path",
+       "Action Required",
+       "Status at v4.8.2 Release Approval",
+       "Release Artifact"
+      ],
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=2"
+      }
+     },
+     {
+      "name": "Release Conditions",
+      "rows": 6,
+      "columns": 14,
+      "headers": [
+       "Condition ID",
+       "Exception or Action ID",
+       "Component Name",
+       "Component Version",
+       "Declared License",
+       "Release Artifact",
+       "Build Target",
+       "Release Condition"
+      ],
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=3"
+      }
+     },
+     {
+      "name": "Release Artifact Mapping",
+      "rows": 4,
+      "columns": 14,
+      "headers": [
+       "Release Artifact",
+       "Output Type",
+       "Build Target",
+       "Container Image",
+       "Image Digest",
+       "Platform",
+       "Release Channel",
+       "Primary Runtime Role"
+      ],
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=4"
+      }
+     },
+     {
+      "name": "Approval Sign-offs",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Sign-off Row Type",
+       "Exception or Action ID",
+       "Role",
+       "Person",
+       "Organization",
+       "Title / Capacity",
+       "Sign-off Status",
+       "Sign-off Date"
+      ],
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=5"
+      }
+     },
+     {
+      "name": "Source References",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Reference ID",
+       "Source Record Title",
+       "Effective Date",
+       "Parties / Publisher",
+       "Use in Workbook",
+       "Components Covered",
+       "Aligned Fields"
+      ],
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=6"
+      }
+     },
+     {
+      "name": "Summary",
+      "rows": 21,
+      "columns": 3,
+      "headers": [
+       "Metric",
+       "Value / Formula",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=7"
+      }
+     },
+     {
+      "name": "Lookups",
+      "rows": 41,
+      "columns": 3,
+      "headers": [
+       "Lookup Category",
+       "Allowed Value",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 17
+    },
+    "formulas": [
+     {
+      "sheet": "Summary",
+      "sheet_index": 7,
+      "cell": "B5",
+      "formula": "=COUNTA('Decision Log'!A2:A100)",
+      "status": "computed",
+      "result": "3",
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=7"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 7,
+      "cell": "B6",
+      "formula": "=COUNTIF('Decision Log'!I:I,\"Approved for Sentinel Scanner v4.8.2\")",
+      "status": "computed",
+      "result": "2",
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=7"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 7,
+      "cell": "B7",
+      "formula": "=COUNTIF('Decision Log'!I:I,\"Source-file availability notice required\")",
+      "status": "computed",
+      "result": "1",
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=7"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 7,
+      "cell": "B8",
+      "formula": "=COUNTIF('Decision Log'!N:N,\"Legal review complete\")",
+      "status": "computed",
+      "result": "2",
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=7"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 7,
+      "cell": "B9",
+      "formula": "=COUNTIF('Decision Log'!N:N,\"Notice action open\")",
+      "status": "computed",
+      "result": "1",
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=7"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 7,
+      "cell": "B10",
+      "formula": "=COUNTIF('Decision Log'!D:D,\"AGPL-3.0-only\")",
+      "status": "computed",
+      "result": "1",
+      "link": {
+       "doc_id": 4972,
+       "preview": "http://localhost:8765/view/4972",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4972&idx=7"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 4972,
+   "file_name": "copyleft-review-decision-log-sentinel-scanner-v4-8-2.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.3 Open Source Software/copyleft-review-decision-log-sentinel-scanner-v4-8-2.xlsx",
+   "preview": "http://localhost:8765/view/4972"
+  },
+  {
+   "doc_id": 5006,
+   "file_name": "sentinel-scanner-v4-8-2-dependency-lockfile.txt",
+   "type": "txt",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.3 Open Source Software/sentinel-scanner-v4-8-2-dependency-lockfile.txt",
+   "preview": "http://localhost:8765/view/5006"
+  },
+  {
+   "doc_id": 5007,
+   "file_name": "sentinel-scanner-v4-8-2-open-source-notice-and-source-offer-review.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.3 Open Source Software/sentinel-scanner-v4-8-2-open-source-notice-and-source-offer-review.docx",
+   "preview": "http://localhost:8765/view/5007"
+  }
+ ],
+ "search_text": "sentinel scanner v4 8 2 cybersecurity-tuck-in 5.0 Product Technology and Intellectual Property/5.3 Open Source Software 3 documents (1 xlsx, 1 txt, 1 docx) in “5.0 Product Technology and Intellectual Property/5.3 Open Source Software” share the phrase “sentinel scanner v4 8 2”. Companies named in many of them: Sentinel Cloud Security, Inc., Sentinel Cloud Israel Ltd. 7 tables in 1 document. 1 workbooks with 17 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example copyleft-review-decision-log-sentinel-scanner-v4-8-2.xlsx stands out for text, decision, approval, action. field date notes review identifies open source security engineering export Sentinel Cloud Security, Inc. Sentinel Cloud Israel Ltd."
+}

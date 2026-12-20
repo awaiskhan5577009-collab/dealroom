@@ -1,0 +1,515 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/1-0-transaction-documents-1-3-antitrust-and-regulatory-deal-filings/local-market",
+ "deal": "grocery-horizontal-merger",
+ "folder": "1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings",
+ "cluster_phrase": "local market",
+ "cluster_slug": "local-market",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "pptx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 pptx, 1 xlsx) in “1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings” share the phrase “local market”. Companies named in many of them: Meritline Grocers, Inc., Cottonwood Companies, Inc. They contain 3 dollar amounts, from $34 to $24.6B, and 1 percentages. 1 workbooks with 136 formulas (1 agree with the number beside them, 0 differ). They differ in their subject matter: for example customer-switching-and-local-market-definition-analysis.pptx stands out for competitive, areas, trip, time.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "definition",
+   "analysis",
+   "cottonwood",
+   "companies",
+   "meritline",
+   "grocers",
+   "transaction",
+   "legal",
+   "effective",
+   "date"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meritline Grocers, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 14022,
+   "largest": 115214
+  },
+  "per_document": [
+   {
+    "doc_id": 13598,
+    "file_name": "customer-switching-and-local-market-definition-analysis.pptx",
+    "date": null,
+    "distinct_terms": [
+     "competitive",
+     "areas",
+     "trip",
+     "time",
+     "loyalty",
+     "customer",
+     "centers",
+     "card"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective date: October 12, 2022",
+      "Merger consideration: $34.10 per share in cash, without interest",
+      "Cottonwood fuel-center data for 557 fuel centers",
+      "Define loyalty-card household universe for the analysis period"
+     ],
+     "numbers": [
+      "$34.10",
+      "$24.6 billion",
+      "$4.7 billion",
+      "26.4%"
+     ],
+     "companies": [
+      "Monarch Merger Sub, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 13652,
+    "file_name": "local-market-hhi-and-concentration-workbook.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "divestiture",
+     "participants",
+     "merrimack",
+     "retail",
+     "post",
+     "adjusted",
+     "jurisdiction",
+     "text"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "PSAO Alliance Cooperative, Inc.",
+      "Cottonwood Retail Operations, LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Methodology",
+      "Supermarket_Markets",
+      "Pharmacy_Markets"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 3,
+   "quantity": 6,
+   "percent": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$24.6 billion",
+    "context": "Announced enterprise value: approximately $24.6 billion, including approximately $4.7 billion of Cottonwood net debt",
+    "link": {
+     "doc_id": 13598,
+     "preview": "http://localhost:8765/view/13598?q=%2224.6+billion%22",
+     "line": 19
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.7 billion",
+    "context": "Announced enterprise value: approximately $24.6 billion, including approximately $4.7 billion of Cottonwood net debt",
+    "link": {
+     "doc_id": 13598,
+     "preview": "http://localhost:8765/view/13598?q=%224.7+billion%22",
+     "line": 19
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$34.10",
+    "context": "Merger consideration: $34.10 per share in cash, without interest",
+    "link": {
+     "doc_id": 13598,
+     "preview": "http://localhost:8765/view/13598?q=%2234.10%22",
+     "line": 18
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "26.4%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$34",
+   "$24.6B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 136,
+  "formula_status": {
+   "ok": 1,
+   "text": 125,
+   "unsupported": 10
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 13652,
+    "file_name": "local-market-hhi-and-concentration-workbook.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 26,
+      "columns": 5,
+      "headers": [
+       "Section",
+       "Item",
+       "Value",
+       "Source or Formula",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=0"
+      }
+     },
+     {
+      "name": "Methodology",
+      "rows": 29,
+      "columns": 6,
+      "headers": [
+       "Methodology Topic",
+       "Field or Metric",
+       "Definition",
+       "Formula or Rule",
+       "Applies To Sheet(s)",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=1"
+      }
+     },
+     {
+      "name": "Supermarket_Markets",
+      "rows": 31,
+      "columns": 22,
+      "headers": [
+       "Regulatory Market Code",
+       "Market Name",
+       "State or Jurisdiction",
+       "Product Market (controlled text)",
+       "Geographic Basis",
+       "Primary Cottonwood Division or Market",
+       "Cottonwood Store Count",
+       "Meritline Store Count"
+      ],
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=2"
+      }
+     },
+     {
+      "name": "Pharmacy_Markets",
+      "rows": 25,
+      "columns": 22,
+      "headers": [
+       "Pharmacy Market Code",
+       "Market Name",
+       "State or Jurisdiction",
+       "Product Market (controlled text)",
+       "Geographic Basis",
+       "Primary Cottonwood Division or Market",
+       "Cottonwood Pharmacy Count",
+       "Meritline Pharmacy Count"
+      ],
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=3"
+      }
+     },
+     {
+      "name": "Market_Share_Detail",
+      "rows": 163,
+      "columns": 14,
+      "headers": [
+       "Market Type (controlled text; Supermarket/Pharmacy)",
+       "Market Code",
+       "Market Name",
+       "Scenario (controlled text)",
+       "Participant",
+       "Participant Category (controlled text)",
+       "Share Numerator Metric (controlled text)",
+       "Share Numerator"
+      ],
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=4"
+      }
+     },
+     {
+      "name": "Store_Market_Assignments",
+      "rows": 11,
+      "columns": 24,
+      "headers": [
+       "Store Number",
+       "Company (controlled text)",
+       "Legal Operating Entity",
+       "Banner (controlled text)",
+       "Street Address",
+       "City",
+       "State",
+       "ZIP Code"
+      ],
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=5"
+      }
+     },
+     {
+      "name": "Pharmacy_Market_Assignments",
+      "rows": 9,
+      "columns": 21,
+      "headers": [
+       "Store Number",
+       "Company (controlled text)",
+       "Legal Operating Entity",
+       "Banner (controlled text)",
+       "State",
+       "Market",
+       "Pharmacy Market Code",
+       "Pharmacy Market Name"
+      ],
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=6"
+      }
+     },
+     {
+      "name": "Divestiture_Market_Flags",
+      "rows": 40,
+      "columns": 14,
+      "headers": [
+       "Market Type (controlled text; Supermarket/Pharmacy)",
+       "Market Code",
+       "Market Name",
+       "State or Jurisdiction",
+       "Merrimack Divestiture Package Affected Flag (Yes/No)",
+       "Divested Store Count",
+       "Divested Pharmacy Count",
+       "Original 413-Store Perimeter Count"
+      ],
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=7"
+      }
+     },
+     {
+      "name": "State_Market_Rollups",
+      "rows": 13,
+      "columns": 13,
+      "headers": [
+       "Market Type (controlled text; Supermarket/Pharmacy)",
+       "State or Jurisdiction",
+       "Market Count",
+       "Cottonwood Average Share (%)",
+       "Meritline Average Share (%)",
+       "Combined Average Share (%)",
+       "Average Pre-Transaction HHI",
+       "Average Post-Transaction HHI"
+      ],
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=8"
+      }
+     },
+     {
+      "name": "Control_Tie_Outs",
+      "rows": 26,
+      "columns": 5,
+      "headers": [
+       "Control Item",
+       "Expected Value",
+       "Calculated Value or Formula (formula/text)",
+       "Source Sheet",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=9"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 55,
+      "columns": 6,
+      "headers": [
+       "Field Name",
+       "Definition",
+       "Data Type",
+       "Required (Yes/No/Conditional)",
+       "Allowed Values or Format",
+       "Primary Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 1,
+     "text": 125,
+     "unsupported": 10
+    },
+    "formulas": [
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "D19",
+      "formula": "=2271+2721",
+      "status": "ok",
+      "result": "4992",
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "D25",
+      "formula": "=COUNTIF(Supermarket_Markets[Merrimack Divestiture Package Affected Flag],\"Yes\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "D26",
+      "formula": "=COUNTIF(Pharmacy_Markets[Merrimack Divestiture Package Affected Flag],\"Yes\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=0"
+      }
+     },
+     {
+      "sheet": "State_Market_Rollups",
+      "sheet_index": 8,
+      "cell": "C2",
+      "formula": "=COUNTIFS(Supermarket_Markets[State or Jurisdiction],\"WA\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=8"
+      }
+     },
+     {
+      "sheet": "State_Market_Rollups",
+      "sheet_index": 8,
+      "cell": "D2",
+      "formula": "=AVERAGEIFS(Supermarket_Markets[Cottonwood Share (%)],Supermarket_Markets[State or Jurisdiction],\"WA\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=8"
+      }
+     },
+     {
+      "sheet": "State_Market_Rollups",
+      "sheet_index": 8,
+      "cell": "E2",
+      "formula": "=AVERAGEIFS(Supermarket_Markets[Meritline Share (%)],Supermarket_Markets[State or Jurisdiction],\"WA\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 13652,
+       "preview": "http://localhost:8765/view/13652",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13652&idx=8"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 13598,
+   "file_name": "customer-switching-and-local-market-definition-analysis.pptx",
+   "type": "pptx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings/customer-switching-and-local-market-definition-analysis.pptx",
+   "preview": "http://localhost:8765/view/13598"
+  },
+  {
+   "doc_id": 13652,
+   "file_name": "local-market-hhi-and-concentration-workbook.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings/local-market-hhi-and-concentration-workbook.xlsx",
+   "preview": "http://localhost:8765/view/13652"
+  }
+ ],
+ "search_text": "local market grocery-horizontal-merger 1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings 2 documents (1 pptx, 1 xlsx) in “1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings” share the phrase “local market”. Companies named in many of them: Meritline Grocers, Inc., Cottonwood Companies, Inc. They contain 3 dollar amounts, from $34 to $24.6B, and 1 percentages. 1 workbooks with 136 formulas (1 agree with the number beside them, 0 differ). They differ in their subject matter: for example customer-switching-and-local-market-definition-analysis.pptx stands out for competitive, areas, trip, time. definition analysis cottonwood companies meritline grocers transaction legal effective date Meritline Grocers, Inc. Cottonwood Companies, Inc."
+}

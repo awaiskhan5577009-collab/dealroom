@@ -1,0 +1,680 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/6-0-commercial-contracts-supply-chain-and-retail-operations-6-2-private-label-re/sales-report",
+ "deal": "grocery-horizontal-merger",
+ "folder": "6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data",
+ "cluster_phrase": "sales report",
+ "cluster_slug": "sales-report",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data” share the phrase “sales report”. They run from 2023 to 2024. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood IP Holdings, LLC. Sheets they share: 00_Cover_Index. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example prairie-table-fy2024-ytd-category-sales-report.xlsx stands out for frozen, table, center, bakery.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "index",
+   "item",
+   "number",
+   "field",
+   "text",
+   "value",
+   "date",
+   "workbook",
+   "reference"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood IP Holdings, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "00_Cover_Index",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Workbook Reference",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Validation Rule",
+    "workbooks": 2
+   },
+   {
+    "name": "Used In Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Unit",
+    "workbooks": 2
+   },
+   {
+    "name": "Summary ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Source / Reference",
+    "workbooks": 2
+   },
+   {
+    "name": "Sort Order",
+    "workbooks": 2
+   },
+   {
+    "name": "Rollup ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Required Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Reporting Operator",
+    "workbooks": 2
+   },
+   {
+    "name": "Reconciliation ID",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 64201,
+   "largest": 94852
+  },
+  "per_document": [
+   {
+    "doc_id": 15563,
+    "file_name": "prairie-table-fy2024-ytd-category-sales-report.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "frozen",
+     "table",
+     "center",
+     "bakery",
+     "household",
+     "family",
+     "consumables",
+     "deli"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "01_Report_Summary",
+      "02_Fiscal_Calendar",
+      "03_Center_Store_Grocery",
+      "04_Fresh_Bakery"
+     ]
+    }
+   },
+   {
+    "doc_id": 15577,
+    "file_name": "verdant-organics-health-and-infant-nutrition-fy2023-sku-sales-report.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "verdant",
+     "organics",
+     "infant",
+     "vitamins",
+     "supplements",
+     "aggregation",
+     "level",
+     "ledger"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "01_Summary",
+      "02_SKU_Sales_Detail",
+      "03_SKU_Status_Master",
+      "04_Category_Subcategory_Rollup"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 15563,
+    "file_name": "prairie-table-fy2024-ytd-category-sales-report.xlsx",
+    "sheet_count": 17,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 31,
+      "columns": 5,
+      "headers": [
+       "Index Item",
+       "Field",
+       "Value",
+       "Workbook Reference",
+       "Folder Path"
+      ],
+      "link": {
+       "doc_id": 15563,
+       "preview": "http://localhost:8765/view/15563",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15563&idx=0"
+      }
+     },
+     {
+      "name": "01_Report_Summary",
+      "rows": 31,
+      "columns": 9,
+      "headers": [
+       "Summary ID",
+       "Metric / Statement",
+       "Value",
+       "Unit",
+       "Fiscal Year",
+       "Period Through Date",
+       "Brand",
+       "Reporting Operator"
+      ],
+      "link": {
+       "doc_id": 15563,
+       "preview": "http://localhost:8765/view/15563",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15563&idx=1"
+      }
+     },
+     {
+      "name": "02_Fiscal_Calendar",
+      "rows": 28,
+      "columns": 8,
+      "headers": [
+       "Fiscal Week",
+       "Week Start Date",
+       "Week Ending Date",
+       "Fiscal Period",
+       "YTD Include",
+       "Reporting Period Label",
+       "Days in Week",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 15563,
+       "preview": "http://localhost:8765/view/15563",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15563&idx=2"
+      }
+     },
+     {
+      "name": "03_Center_Store_Grocery",
+      "rows": 23,
+      "columns": 16,
+      "headers": [
+       "Line Type",
+       "Category",
+       "Product Family",
+       "SKU Category / Subcategory Reference",
+       "Active SKU Count Reference",
+       "Fiscal Year",
+       "YTD Through Date",
+       "Net Sales USD millions"
+      ],
+      "link": {
+       "doc_id": 15563,
+       "preview": "http://localhost:8765/view/15563",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15563&idx=3"
+      }
+     },
+     {
+      "name": "04_Fresh_Bakery",
+      "rows": 18,
+      "columns": 16,
+      "headers": [
+       "Line Type",
+       "Category",
+       "Product Family",
+       "SKU Category / Subcategory Reference",
+       "Active SKU Count Reference",
+       "Fiscal Year",
+       "YTD Through Date",
+       "Net Sales USD millions"
+      ],
+      "link": {
+       "doc_id": 15563,
+       "preview": "http://localhost:8765/view/15563",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15563&idx=4"
+      }
+     },
+     {
+      "name": "05_Deli",
+      "rows": 17,
+      "columns": 16,
+      "headers": [
+       "Line Type",
+       "Category",
+       "Product Family",
+       "SKU Category / Subcategory Reference",
+       "Active SKU Count Reference",
+       "Fiscal Year",
+       "YTD Through Date",
+       "Net Sales USD millions"
+      ],
+      "link": {
+       "doc_id": 15563,
+       "preview": "http://localhost:8765/view/15563",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15563&idx=5"
+      }
+     },
+     {
+      "name": "06_Frozen",
+      "rows": 19,
+      "columns": 16,
+      "headers": [
+       "Line Type",
+       "Category",
+       "Product Family",
+       "SKU Category / Subcategory Reference",
+       "Active SKU Count Reference",
+       "Fiscal Year",
+       "YTD Through Date",
+       "Net Sales USD millions"
+      ],
+      "link": {
+       "doc_id": 15563,
+       "preview": "http://localhost:8765/view/15563",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15563&idx=6"
+      }
+     },
+     {
+      "name": "07_Household_Consumables",
+      "rows": 17,
+      "columns": 16,
+      "headers": [
+       "Line Type",
+       "Category",
+       "Product Family",
+       "SKU Category / Subcategory Reference",
+       "Active SKU Count Reference",
+       "Fiscal Year",
+       "YTD Through Date",
+       "Net Sales USD millions"
+      ],
+      "link": {
+       "doc_id": 15563,
+       "preview": "http://localhost:8765/view/15563",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15563&idx=7"
+      }
+     },
+     {
+      "name": "08_Category_Product_Family_Roll",
+      "rows": 46,
+      "columns": 13,
+      "headers": [
+       "Rollup ID",
+       "Fiscal Year",
+       "Period Through Date",
+       "Brand",
+       "Reporting Operator",
+       "Category",
+       "Product Family",
+       "Net Sales USD millions"
+      ],
+      "link": {
+       "doc_id": 15563,
+       "preview": "http://localhost:8765/view/15563",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15563&idx=8"
+      }
+     },
+     {
+      "name": "09_Weekly_Sales_Detail",
+      "rows": 111,
+      "columns": 14,
+      "headers": [
+       "Fiscal Week",
+       "Week Ending Date",
+       "Category",
+       "Product Family",
+       "Gross POS Sales USD",
+       "Returns / Credits USD",
+       "Promotions / Coupons USD",
+       "Net Sales USD"
+      ],
+      "link": {
+       "doc_id": 15563,
+       "preview": "http://localhost:8765/view/15563",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15563&idx=9"
+      }
+     },
+     {
+      "name": "10_Gross_Margin_Reconciliation",
+      "rows": 12,
+      "columns": 9,
+      "headers": [
+       "Reconciliation ID",
+       "Line Item",
+       "Category",
+       "Net Sales USD millions",
+       "COGS USD millions",
+       "Gross Profit USD millions",
+       "Gross Margin",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 15563,
+       "preview": "http://localhost:8765/view/15563",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15563&idx=10"
+      }
+     },
+     {
+      "name": "11_SKU_Taxonomy_Map",
+      "rows": 21,
+      "columns": 12,
+      "headers": [
+       "Map ID",
+       "Report Category",
+       "Report Product Family",
+       "SKU Master Category",
+       "SKU Master Subcategory",
+       "Brand",
+       "Owner Entity",
+       "Merchandising Operator"
+      ],
+      "link": {
+       "doc_id": 15563,
+       "preview": "http://localhost:8765/view/15563",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15563&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15577,
+    "file_name": "verdant-organics-health-and-infant-nutrition-fy2023-sku-sales-report.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 29,
+      "columns": 5,
+      "headers": [
+       "Index Item",
+       "Field",
+       "Value",
+       "Workbook Reference",
+       "Folder Path"
+      ],
+      "link": {
+       "doc_id": 15577,
+       "preview": "http://localhost:8765/view/15577",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15577&idx=0"
+      }
+     },
+     {
+      "name": "01_Summary",
+      "rows": 22,
+      "columns": 9,
+      "headers": [
+       "Summary ID",
+       "Metric / Statement",
+       "Value",
+       "Unit",
+       "Fiscal Year",
+       "Fiscal Year End Date",
+       "Brand",
+       "Category"
+      ],
+      "link": {
+       "doc_id": 15577,
+       "preview": "http://localhost:8765/view/15577",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15577&idx=1"
+      }
+     },
+     {
+      "name": "02_SKU_Sales_Detail",
+      "rows": 34,
+      "columns": 15,
+      "headers": [
+       "SKU ID",
+       "Product Description",
+       "Brand",
+       "Category",
+       "Subcategory",
+       "Package Size",
+       "SKU Status",
+       "Reporting Operator"
+      ],
+      "link": {
+       "doc_id": 15577,
+       "preview": "http://localhost:8765/view/15577",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15577&idx=2"
+      }
+     },
+     {
+      "name": "03_SKU_Status_Master",
+      "rows": 31,
+      "columns": 11,
+      "headers": [
+       "SKU ID",
+       "Product Description",
+       "Brand",
+       "Category",
+       "Subcategory",
+       "Package Size",
+       "SKU Status",
+       "Status Effective Date"
+      ],
+      "link": {
+       "doc_id": 15577,
+       "preview": "http://localhost:8765/view/15577",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15577&idx=3"
+      }
+     },
+     {
+      "name": "04_Category_Subcategory_Rollup",
+      "rows": 18,
+      "columns": 10,
+      "headers": [
+       "Rollup ID",
+       "Brand",
+       "Category",
+       "Subcategory",
+       "Active SKU Count",
+       "FY2023 Net Sales $M",
+       "Sales Mix %",
+       "Fiscal Year"
+      ],
+      "link": {
+       "doc_id": 15577,
+       "preview": "http://localhost:8765/view/15577",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15577&idx=4"
+      }
+     },
+     {
+      "name": "05_Fiscal_Period_Sales",
+      "rows": 30,
+      "columns": 15,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Period",
+       "Period End Date",
+       "SKU ID",
+       "Product Description",
+       "Brand",
+       "Category",
+       "Subcategory"
+      ],
+      "link": {
+       "doc_id": 15577,
+       "preview": "http://localhost:8765/view/15577",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15577&idx=5"
+      }
+     },
+     {
+      "name": "06_Division_Channel_Sales",
+      "rows": 43,
+      "columns": 12,
+      "headers": [
+       "Row ID",
+       "Reporting Division or Banner",
+       "Channel",
+       "Brand",
+       "Category",
+       "Fiscal Year",
+       "FY2023 Net Sales $M",
+       "Sales Mix %"
+      ],
+      "link": {
+       "doc_id": 15577,
+       "preview": "http://localhost:8765/view/15577",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15577&idx=6"
+      }
+     },
+     {
+      "name": "07_Brand_Owner_Operator",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Brand Map ID",
+       "Brand",
+       "Covered Report",
+       "Brand Owner Entity",
+       "Owner Field Value",
+       "Reporting Operator",
+       "Operator Role",
+       "IP Reference"
+      ],
+      "link": {
+       "doc_id": 15577,
+       "preview": "http://localhost:8765/view/15577",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15577&idx=7"
+      }
+     },
+     {
+      "name": "08_Net_Sales_Reconciliation",
+      "rows": 19,
+      "columns": 10,
+      "headers": [
+       "Reconciliation ID",
+       "Reconciliation Item",
+       "Expected Value $M",
+       "Calculated Value $M",
+       "Difference $M",
+       "Fiscal Year",
+       "Fiscal Year End Date",
+       "Brand"
+      ],
+      "link": {
+       "doc_id": 15577,
+       "preview": "http://localhost:8765/view/15577",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15577&idx=8"
+      }
+     },
+     {
+      "name": "09_Data_Dictionary",
+      "rows": 36,
+      "columns": 7,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Required Field",
+       "Accepted Format / Values",
+       "Primary Sheet",
+       "Population Rule",
+       "Validation Rule"
+      ],
+      "link": {
+       "doc_id": 15577,
+       "preview": "http://localhost:8765/view/15577",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15577&idx=9"
+      }
+     },
+     {
+      "name": "10_Validation_Lists",
+      "rows": 53,
+      "columns": 5,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Used In Sheet",
+       "Source / Reference",
+       "Sort Order"
+      ],
+      "link": {
+       "doc_id": 15577,
+       "preview": "http://localhost:8765/view/15577",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15577&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15563,
+   "file_name": "prairie-table-fy2024-ytd-category-sales-report.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data/prairie-table-fy2024-ytd-category-sales-report.xlsx",
+   "preview": "http://localhost:8765/view/15563"
+  },
+  {
+   "doc_id": 15577,
+   "file_name": "verdant-organics-health-and-infant-nutrition-fy2023-sku-sales-report.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data/verdant-organics-health-and-infant-nutrition-fy2023-sku-sales-report.xlsx",
+   "preview": "http://localhost:8765/view/15577"
+  }
+ ],
+ "search_text": "sales report grocery-horizontal-merger 6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data 2 documents (2 xlsx) in “6.0 Commercial Contracts Supply Chain and Retail Operations/6.2 Private Label Retail Media and Store Operations Data” share the phrase “sales report”. They run from 2023 to 2024. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood IP Holdings, LLC. Sheets they share: 00_Cover_Index. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example prairie-table-fy2024-ytd-category-sales-report.xlsx stands out for frozen, table, center, bakery. cover index item number field text value date workbook reference Cottonwood Retail Operations, LLC Cottonwood IP Holdings, LLC"
+}

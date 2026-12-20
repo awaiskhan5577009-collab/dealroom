@@ -1,0 +1,556 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/11-0-insurance-11-1-policies-claims-and-broker-materials/liability",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "11.0 Insurance/11.1 Policies Claims and Broker Materials",
+ "cluster_phrase": "liability",
+ "cluster_slug": "liability",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "eml": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 eml) in “11.0 Insurance/11.1 Policies Claims and Broker Materials” share the phrase “liability”. Companies named in many of them: Sentinel Cloud Security, Inc. They contain 10 dollar amounts, from $1.2M to $2.6M, and 3 percentages. 1 workbooks with 62 formulas (20 agree with the number beside them, 0 differ). They differ in their subject matter: for example employment-practices-liability-and-workers-compensation-loss stands out for loss, employment, submission, practices.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "title",
+   "effective",
+   "insured",
+   "sentinel",
+   "cloud",
+   "security",
+   "broker",
+   "risk",
+   "insurer",
+   "harborview"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 7290,
+   "largest": 25280
+  },
+  "per_document": [
+   {
+    "doc_id": 3543,
+    "file_name": "employment-practices-liability-and-workers-compensation-loss-runs-2022.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "loss",
+     "employment",
+     "submission",
+     "practices",
+     "workers",
+     "date",
+     "compensation",
+     "incurred"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Aon Risk Services Northeast, Inc."
+     ],
+     "sheets": [
+      "Cover",
+      "Renewal Submission",
+      "Headcount Reconciliation",
+      "WC Loss Run 2022-Q1 2025"
+     ]
+    }
+   },
+   {
+    "doc_id": 3581,
+    "file_name": "volkov-digital-arbitration-demand-e-o-and-management-liability-notice.eml",
+    "date": null,
+    "distinct_terms": [
+     "volkov",
+     "digital",
+     "reseller",
+     "demand",
+     "notice",
+     "commissions",
+     "commission",
+     "arbitration"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Content-Type: multipart/mixed",
+      "Background",
+      "Demand details",
+      "Insurance notice and request"
+     ],
+     "numbers": [
+      "25%",
+      "$1,200,000",
+      "$1,400,000",
+      "$2,600,000"
+     ],
+     "companies": [
+      "Meridian Risk Advisors LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 3,
+   "money": 10
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$2,600,000",
+    "context": "- Total asserted amount: Volkov Digital asserts $2,600,000 in total commission-related amounts.",
+    "link": {
+     "doc_id": 3581,
+     "preview": "http://localhost:8765/view/3581?q=%222600000%22",
+     "line": 18
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,600,000",
+    "context": "Summary of Volkov Digital’s asserted amounts: $1,200,000 claimed unpaid commissions on booked FY 2024 opportunities; $1,400,000 claimed lost renewal commissions for the twelve-month tail; and $2,600,000 total asserted.",
+    "link": {
+     "doc_id": 3581,
+     "preview": "http://localhost:8765/view/3581?q=%222600000%22",
+     "line": 41
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,400,000",
+    "context": "- Renewal-tail claim: Volkov Digital claims $1,400,000 of lost renewal commissions for the twelve-month tail.",
+    "link": {
+     "doc_id": 3581,
+     "preview": "http://localhost:8765/view/3581?q=%221400000%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,400,000",
+    "context": "The demand letter also cites Section 5.6 — Renewal Commissions Following Termination, which provides: “Commissions continue for renewals of registered opportunities for twelve months following termination unless terminat",
+    "link": {
+     "doc_id": 3581,
+     "preview": "http://localhost:8765/view/3581?q=%221400000%22",
+     "line": 25
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,400,000,",
+    "context": "Demand letter from Volkov Digital Solutions FZ-LLC to Sentinel Cloud Security, Inc. Includes claimed unpaid commissions on booked FY 2024 opportunities of $1,200,000, claimed lost renewal commissions for the twelve-month",
+    "link": {
+     "doc_id": 3581,
+     "preview": "http://localhost:8765/view/3581?q=%221400000%22",
+     "line": 35
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,400,000",
+    "context": "Summary of Volkov Digital’s asserted amounts: $1,200,000 claimed unpaid commissions on booked FY 2024 opportunities; $1,400,000 claimed lost renewal commissions for the twelve-month tail; and $2,600,000 total asserted.",
+    "link": {
+     "doc_id": 3581,
+     "preview": "http://localhost:8765/view/3581?q=%221400000%22",
+     "line": 41
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,200,000",
+    "context": "- Unpaid commission claim: Volkov Digital claims $1,200,000 of unpaid commissions on booked FY 2024 opportunities.",
+    "link": {
+     "doc_id": 3581,
+     "preview": "http://localhost:8765/view/3581?q=%221200000%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,200,000",
+    "context": "The demand letter cites Section 5.4 — Commission Rate of the reseller agreement, which provides: “Reseller shall receive a commission equal to 25% of Net Receipts for registered opportunities accepted by Sentinel.” Volko",
+    "link": {
+     "doc_id": 3581,
+     "preview": "http://localhost:8765/view/3581?q=%221200000%22",
+     "line": 24
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,200,000,",
+    "context": "Demand letter from Volkov Digital Solutions FZ-LLC to Sentinel Cloud Security, Inc. Includes claimed unpaid commissions on booked FY 2024 opportunities of $1,200,000, claimed lost renewal commissions for the twelve-month",
+    "link": {
+     "doc_id": 3581,
+     "preview": "http://localhost:8765/view/3581?q=%221200000%22",
+     "line": 35
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,200,000",
+    "context": "Summary of Volkov Digital’s asserted amounts: $1,200,000 claimed unpaid commissions on booked FY 2024 opportunities; $1,400,000 claimed lost renewal commissions for the twelve-month tail; and $2,600,000 total asserted.",
+    "link": {
+     "doc_id": 3581,
+     "preview": "http://localhost:8765/view/3581?q=%221200000%22",
+     "line": 41
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "25%",
+    "occurrences": 3
+   }
+  ],
+  "dollar_range": [
+   "$1.2M",
+   "$2.6M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 62,
+  "formula_status": {
+   "computed": 32,
+   "ok": 20,
+   "unsupported": 10
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 3543,
+    "file_name": "employment-practices-liability-and-workers-compensation-loss-runs-2022.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 22,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=0"
+      }
+     },
+     {
+      "name": "Renewal Submission",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Section",
+       "Field",
+       "Value",
+       "Currency / Unit",
+       "Source / Notes"
+      ],
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=1"
+      }
+     },
+     {
+      "name": "Headcount Reconciliation",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "U.S. Work Location",
+       "Employee Census Workbook",
+       "Employee Census Sheet",
+       "Employee Census Work Location",
+       "Employee Count as of 2024-12-31",
+       "Renewal Submission Count",
+       "Variance",
+       "% of U.S. Employees"
+      ],
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=2"
+      }
+     },
+     {
+      "name": "WC Loss Run 2022-Q1 2025",
+      "rows": 15,
+      "columns": 18,
+      "headers": [
+       "Policy Year",
+       "Policy Period Start",
+       "Policy Period End",
+       "Claim Number",
+       "Claimant Initials",
+       "Jurisdiction",
+       "U.S. Work Location",
+       "Date of Loss"
+      ],
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=3"
+      }
+     },
+     {
+      "name": "EPL Loss Run 2022-Q1 2025",
+      "rows": 6,
+      "columns": 18,
+      "headers": [
+       "Policy Year",
+       "Policy Period Start",
+       "Policy Period End",
+       "Claim Number",
+       "Claimant Initials",
+       "Jurisdiction",
+       "U.S. Work Location",
+       "Date of Loss"
+      ],
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=4"
+      }
+     },
+     {
+      "name": "Loss Run Summary",
+      "rows": 12,
+      "columns": 11,
+      "headers": [
+       "Coverage Line",
+       "Policy Year",
+       "Claim Count",
+       "Paid Medical",
+       "Paid Indemnity",
+       "Paid Expense",
+       "Reserve",
+       "Total Incurred"
+      ],
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=5"
+      }
+     },
+     {
+      "name": "Status Summary",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Coverage Line",
+       "Status",
+       "Claim Count",
+       "Paid Medical",
+       "Paid Indemnity",
+       "Paid Expense",
+       "Reserve",
+       "Total Incurred"
+      ],
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=6"
+      }
+     },
+     {
+      "name": "Source References",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Source Area",
+       "Source Document / Workbook",
+       "Source Sheet / Tab",
+       "Field(s) Used",
+       "Value(s) Used",
+       "Used In Sheet"
+      ],
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=7"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 36,
+      "columns": 5,
+      "headers": [
+       "Control Item",
+       "Expected Value",
+       "Workbook Formula / Link",
+       "Displayed Result",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=8"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 42,
+      "columns": 6,
+      "headers": [
+       "Sheet",
+       "Field",
+       "Column",
+       "Data Type",
+       "Allowed Values / Definition",
+       "Source / Population Rule"
+      ],
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 32,
+     "ok": 20,
+     "unsupported": 10
+    },
+    "formulas": [
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 8,
+      "cell": "C5",
+      "formula": "=XLOOKUP(\"Requested employment practices liability aggregate limit\",'Renewal Submission'!$B:$B,'Renewal Submission'!$C:$C)",
+      "status": "ok",
+      "result": "50000000 (50,000,000)",
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=8"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 8,
+      "cell": "C6",
+      "formula": "=XLOOKUP(\"Requested employment practices retention\",'Renewal Submission'!$B:$B,'Renewal Submission'!$C:$C)",
+      "status": "ok",
+      "result": "1000000 (1,000,000)",
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=8"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 8,
+      "cell": "C7",
+      "formula": "=XLOOKUP(\"Employers liability each accident limit\",'Renewal Submission'!$B:$B,'Renewal Submission'!$C:$C)",
+      "status": "ok",
+      "result": "1000000 (1,000,000)",
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=8"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 8,
+      "cell": "C8",
+      "formula": "=SUM('Headcount Reconciliation'!$E$2:$E$5)",
+      "status": "ok",
+      "result": "707",
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=8"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 8,
+      "cell": "C9",
+      "formula": "=XLOOKUP(\"New York headquarters\",'Headcount Reconciliation'!$A:$A,'Headcount Reconciliation'!$E:$E)",
+      "status": "ok",
+      "result": "410",
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=8"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 8,
+      "cell": "C10",
+      "formula": "=XLOOKUP(\"San Francisco office\",'Headcount Reconciliation'!$A:$A,'Headcount Reconciliation'!$E:$E)",
+      "status": "ok",
+      "result": "207",
+      "link": {
+       "doc_id": 3543,
+       "preview": "http://localhost:8765/view/3543",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3543&idx=8"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3543,
+   "file_name": "employment-practices-liability-and-workers-compensation-loss-runs-2022.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/11.0 Insurance/11.1 Policies Claims and Broker Materials/employment-practices-liability-and-workers-compensation-loss-runs-2022.xlsx",
+   "preview": "http://localhost:8765/view/3543"
+  },
+  {
+   "doc_id": 3581,
+   "file_name": "volkov-digital-arbitration-demand-e-o-and-management-liability-notice.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/11.0 Insurance/11.1 Policies Claims and Broker Materials/volkov-digital-arbitration-demand-e-o-and-management-liability-notice.eml",
+   "preview": "http://localhost:8765/view/3581"
+  }
+ ],
+ "search_text": "liability cybersecurity-tuck-in 11.0 Insurance/11.1 Policies Claims and Broker Materials 2 documents (1 xlsx, 1 eml) in “11.0 Insurance/11.1 Policies Claims and Broker Materials” share the phrase “liability”. Companies named in many of them: Sentinel Cloud Security, Inc. They contain 10 dollar amounts, from $1.2M to $2.6M, and 3 percentages. 1 workbooks with 62 formulas (20 agree with the number beside them, 0 differ). They differ in their subject matter: for example employment-practices-liability-and-workers-compensation-loss stands out for loss, employment, submission, practices. title effective insured sentinel cloud security broker risk insurer harborview Sentinel Cloud Security, Inc."
+}

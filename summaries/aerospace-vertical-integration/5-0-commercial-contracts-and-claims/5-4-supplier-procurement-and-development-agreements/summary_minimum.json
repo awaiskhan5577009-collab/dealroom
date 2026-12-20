@@ -1,0 +1,324 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/5-0-commercial-contracts-and-claims-5-4-supplier-procurement-and-development-agr/minimum",
+ "deal": "aerospace-vertical-integration",
+ "folder": "5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements",
+ "cluster_phrase": "minimum",
+ "cluster_slug": "minimum",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 xlsx) in “5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements” share the phrase “minimum”. They contain 3 dollar amounts, from $6.8M to $22.0M, and 0 percentages. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example avionik-sealants-letter-sealant-minimum-purchase-reconciliat stands out for avionik, purchase, letter, sealants.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "production",
+   "prairie",
+   "supplier",
+   "annual",
+   "commitment",
+   "year",
+   "date",
+   "release"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 1733,
+   "largest": 3525
+  },
+  "per_document": [
+   {
+    "doc_id": 1801,
+    "file_name": "avionik-sealants-letter-sealant-minimum-purchase-reconciliation.eml",
+    "date": null,
+    "distinct_terms": [
+     "avionik",
+     "purchase",
+     "letter",
+     "sealants",
+     "reconciliation",
+     "wichita",
+     "tulsa",
+     "sealant"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$22,000,000,",
+      "$6,800,000",
+      "$7,400,000"
+     ],
+     "companies": [
+      "Avionik Sealants LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 1806,
+    "file_name": "cyclone-precision-machining-nacelle-bracket-minimum-volume-schedule-20.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "text",
+     "nacelle",
+     "open",
+     "number",
+     "mcalester",
+     "brackets",
+     "value",
+     "releases"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Prairie Aerostructures Operating LLC",
+      "Cyclone Precision Machining, Inc."
+     ],
+     "sheets": [
+      "Contract Metadata",
+      "Part Family",
+      "Minimum Volume Schedule",
+      "Open Releases"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 3
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$22,000,000,",
+    "context": "The attached letter identifies Avionik as the supplier of aerospace sealants for Prairie’s Wichita and Tulsa production requirements. It states that Prairie’s 2024 annual minimum purchase commitment is $22,000,000, credi",
+    "link": {
+     "doc_id": 1801,
+     "preview": "http://localhost:8765/view/1801?q=%2222000000%22",
+     "line": 7
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$7,400,000",
+    "context": "The attached letter identifies Avionik as the supplier of aerospace sealants for Prairie’s Wichita and Tulsa production requirements. It states that Prairie’s 2024 annual minimum purchase commitment is $22,000,000, credi",
+    "link": {
+     "doc_id": 1801,
+     "preview": "http://localhost:8765/view/1801?q=%227400000%22",
+     "line": 7
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6,800,000",
+    "context": "The attached letter identifies Avionik as the supplier of aerospace sealants for Prairie’s Wichita and Tulsa production requirements. It states that Prairie’s 2024 annual minimum purchase commitment is $22,000,000, credi",
+    "link": {
+     "doc_id": 1801,
+     "preview": "http://localhost:8765/view/1801?q=%226800000%22",
+     "line": 7
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$6.8M",
+   "$22.0M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 1806,
+    "file_name": "cyclone-precision-machining-nacelle-bracket-minimum-volume-schedule-20.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Contract Metadata",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 1806,
+       "preview": "http://localhost:8765/view/1806",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1806&idx=0"
+      }
+     },
+     {
+      "name": "Part Family",
+      "rows": 2,
+      "columns": 7,
+      "headers": [
+       "Part Family",
+       "Description",
+       "Buyer Entity",
+       "Supplier Entity",
+       "Demand Location",
+       "Production Site",
+       "Schedule Year"
+      ],
+      "link": {
+       "doc_id": 1806,
+       "preview": "http://localhost:8765/view/1806",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1806&idx=1"
+      }
+     },
+     {
+      "name": "Minimum Volume Schedule",
+      "rows": 2,
+      "columns": 7,
+      "headers": [
+       "Schedule Year",
+       "Part Family",
+       "Demand Location",
+       "Annual Minimum Volume",
+       "Unit of Measure",
+       "Average Unit Price",
+       "Annual Minimum Value"
+      ],
+      "link": {
+       "doc_id": 1806,
+       "preview": "http://localhost:8765/view/1806",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1806&idx=2"
+      }
+     },
+     {
+      "name": "Open Releases",
+      "rows": 3,
+      "columns": 8,
+      "headers": [
+       "Period",
+       "Quarter",
+       "Part Family",
+       "Demand Location",
+       "Open Release Quantity",
+       "Unit of Measure",
+       "Average Unit Price",
+       "Open Release Value"
+      ],
+      "link": {
+       "doc_id": 1806,
+       "preview": "http://localhost:8765/view/1806",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1806&idx=3"
+      }
+     },
+     {
+      "name": "H2 Value Summary",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "Summary Period",
+       "Part Family",
+       "Demand Location",
+       "Q3 2024 Open Releases",
+       "Q4 2024 Open Releases",
+       "H2 2024 Open Releases",
+       "Average Unit Price",
+       "H2 2024 Open Release Value"
+      ],
+      "link": {
+       "doc_id": 1806,
+       "preview": "http://localhost:8765/view/1806",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1806&idx=4"
+      }
+     },
+     {
+      "name": "Commitment Utilization",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "Schedule Year",
+       "Part Family",
+       "Demand Location",
+       "Annual Minimum Volume",
+       "H2 2024 Open Releases",
+       "Remaining Volume Against Annual Minimum",
+       "H2 Release Coverage of Annual Minimum (%)",
+       "Annual Minimum Value"
+      ],
+      "link": {
+       "doc_id": 1806,
+       "preview": "http://localhost:8765/view/1806",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1806&idx=5"
+      }
+     },
+     {
+      "name": "Data Checks",
+      "rows": 9,
+      "columns": 4,
+      "headers": [
+       "Check Name",
+       "Expected Value",
+       "Calculated Value",
+       "Result"
+      ],
+      "link": {
+       "doc_id": 1806,
+       "preview": "http://localhost:8765/view/1806",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1806&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 1801,
+   "file_name": "avionik-sealants-letter-sealant-minimum-purchase-reconciliation.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements/avionik-sealants-letter-sealant-minimum-purchase-reconciliation.eml",
+   "preview": "http://localhost:8765/view/1801"
+  },
+  {
+   "doc_id": 1806,
+   "file_name": "cyclone-precision-machining-nacelle-bracket-minimum-volume-schedule-20.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements/cyclone-precision-machining-nacelle-bracket-minimum-volume-schedule-20.xlsx",
+   "preview": "http://localhost:8765/view/1806"
+  }
+ ],
+ "search_text": "minimum aerospace-vertical-integration 5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements 2 documents (1 eml, 1 xlsx) in “5.0 Commercial Contracts and Claims/5.4 Supplier Procurement and Development Agreements” share the phrase “minimum”. They contain 3 dollar amounts, from $6.8M to $22.0M, and 0 percentages. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example avionik-sealants-letter-sealant-minimum-purchase-reconciliat stands out for avionik, purchase, letter, sealants. subject production prairie supplier annual commitment year date release"
+}

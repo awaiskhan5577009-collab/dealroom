@@ -1,0 +1,642 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/8-0-employees-benefits-and-retention-8-5-benefits-payroll-and-employment-tax/employee-census-and-payroll-extract",
+ "deal": "enterprise-software-diversification",
+ "folder": "8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax",
+ "cluster_phrase": "employee census and payroll extract",
+ "cluster_slug": "employee-census-and-payroll-extract",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax” share the phrase “employee census and payroll extract”. Companies named in many of them: Novavault Systems, Inc. Sheets they share: Employee_Census_Payroll, Control_Totals. 2 workbooks with 33 formulas (0 agree with the number beside them, 7 differ). They differ in their subject matter: for example novavault-federal-reston-employee-census-and-payroll-extract stands out for reston, federal, metro, engineering.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "field",
+   "value",
+   "title",
+   "novavault",
+   "date",
+   "employer",
+   "record",
+   "hris",
+   "data"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Employee_Census_Payroll",
+    "workbooks": 2
+   },
+   {
+    "name": "Control_Totals",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "value",
+    "workbooks": 2
+   },
+   {
+    "name": "sheet_name",
+    "workbooks": 2
+   },
+   {
+    "name": "payroll_country",
+    "workbooks": 2
+   },
+   {
+    "name": "legal_name",
+    "workbooks": 2
+   },
+   {
+    "name": "field",
+    "workbooks": 2
+   },
+   {
+    "name": "employee_id",
+    "workbooks": 2
+   },
+   {
+    "name": "data_type",
+    "workbooks": 2
+   },
+   {
+    "name": "column_header",
+    "workbooks": 2
+   },
+   {
+    "name": "active_status",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 10059,
+   "largest": 41010
+  },
+  "per_document": [
+   {
+    "doc_id": 9753,
+    "file_name": "novavault-federal-reston-employee-census-and-payroll-extract-may-31-20.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "reston",
+     "federal",
+     "metro",
+     "engineering",
+     "west",
+     "office",
+     "leased",
+     "plaza"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault Federal Systems, Inc.",
+      "Dominion Reston Holdings LLC"
+     ],
+     "sheets": [
+      "Workbook_Info",
+      "Employer_Metadata",
+      "Facility_Master",
+      "Payroll_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 9755,
+    "file_name": "novavault-india-bengaluru-employee-census-and-payroll-extract-march-31.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "india",
+     "technology",
+     "bengaluru",
+     "tech",
+     "ridge",
+     "park",
+     "cyber",
+     "bellandur"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault India Technology Pvt. Ltd.",
+      "Novavault International Holdings B.V."
+     ],
+     "sheets": [
+      "Cover_Extract_Metadata",
+      "Employment_Type_Summary",
+      "Payroll_Compensation_Summary",
+      "Entity_Location_Reference"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 33,
+  "formula_status": {
+   "unsupported": 19,
+   "computed": 6,
+   "differs": 7,
+   "error": 1
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 9753,
+    "file_name": "novavault-federal-reston-employee-census-and-payroll-extract-may-31-20.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Workbook_Info",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "field",
+       "value"
+      ],
+      "link": {
+       "doc_id": 9753,
+       "preview": "http://localhost:8765/view/9753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9753&idx=0"
+      }
+     },
+     {
+      "name": "Employer_Metadata",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "entity_role",
+       "legal_name",
+       "short_name",
+       "jurisdiction",
+       "parent_entity",
+       "identifier_type",
+       "identifier_value",
+       "hris_role"
+      ],
+      "link": {
+       "doc_id": 9753,
+       "preview": "http://localhost:8765/view/9753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9753&idx=1"
+      }
+     },
+     {
+      "name": "Facility_Master",
+      "rows": 2,
+      "columns": 19,
+      "headers": [
+       "site_code",
+       "employer_of_record",
+       "hris_data_owner",
+       "parent_hris_reporting_entity",
+       "facility_name",
+       "work_location",
+       "address_line1",
+       "city"
+      ],
+      "link": {
+       "doc_id": 9753,
+       "preview": "http://localhost:8765/view/9753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9753&idx=2"
+      }
+     },
+     {
+      "name": "Employee_Census_Payroll",
+      "rows": 46,
+      "columns": 37,
+      "headers": [
+       "as_of_date",
+       "employee_id",
+       "legal_name",
+       "employer_of_record",
+       "hris_data_owner",
+       "parent_hris_reporting_entity",
+       "work_location",
+       "site_code"
+      ],
+      "link": {
+       "doc_id": 9753,
+       "preview": "http://localhost:8765/view/9753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9753&idx=3"
+      }
+     },
+     {
+      "name": "Payroll_Summary",
+      "rows": 14,
+      "columns": 14,
+      "headers": [
+       "summary_level",
+       "employer_of_record",
+       "work_location",
+       "site_code",
+       "facility_description",
+       "active_status",
+       "payroll_country",
+       "compensation_basis"
+      ],
+      "link": {
+       "doc_id": 9753,
+       "preview": "http://localhost:8765/view/9753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9753&idx=4"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "metric_name",
+       "metric_scope",
+       "formula",
+       "expected_value",
+       "calculated_value"
+      ],
+      "link": {
+       "doc_id": 9753,
+       "preview": "http://localhost:8765/view/9753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9753&idx=5"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 47,
+      "columns": 5,
+      "headers": [
+       "sheet_name",
+       "column_header",
+       "data_type",
+       "definition",
+       "allowed_values_or_format"
+      ],
+      "link": {
+       "doc_id": 9753,
+       "preview": "http://localhost:8765/view/9753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9753&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 8
+    },
+    "formulas": [
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 5,
+      "cell": "C2",
+      "formula": "=COUNTIFS(Employee_Census_Payroll[employer_of_record],\"Novavault Federal Systems, Inc.\",Employee_Census_Payroll[work_location],\"Reston Metro West II, 1900 Reston Metro Plaza, Reston, VA\",Employee_Cens",
+      "status": "unsupported",
+      "result": "table Employee_Census_Payroll[employer_of_record]",
+      "link": {
+       "doc_id": 9753,
+       "preview": "http://localhost:8765/view/9753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9753&idx=5"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 5,
+      "cell": "C3",
+      "formula": "=COUNTIF(Employee_Census_Payroll[employer_of_record],\"Novavault Federal Systems, Inc.\")",
+      "status": "unsupported",
+      "result": "table Employee_Census_Payroll[employer_of_record]",
+      "link": {
+       "doc_id": 9753,
+       "preview": "http://localhost:8765/view/9753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9753&idx=5"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 5,
+      "cell": "C4",
+      "formula": "=COUNTIF(Employee_Census_Payroll[hris_data_owner],\"Novavault Federal Systems, Inc.\")",
+      "status": "unsupported",
+      "result": "table Employee_Census_Payroll[hris_data_owner]",
+      "link": {
+       "doc_id": 9753,
+       "preview": "http://localhost:8765/view/9753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9753&idx=5"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 5,
+      "cell": "C5",
+      "formula": "=COUNTIF(Employee_Census_Payroll[work_location],\"Reston Metro West II, 1900 Reston Metro Plaza, Reston, VA\")",
+      "status": "unsupported",
+      "result": "table Employee_Census_Payroll[work_location]",
+      "link": {
+       "doc_id": 9753,
+       "preview": "http://localhost:8765/view/9753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9753&idx=5"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 5,
+      "cell": "C6",
+      "formula": "=COUNTIF(Employee_Census_Payroll[facility_description],\"SCIF-capable leased federal systems office\")",
+      "status": "unsupported",
+      "result": "table Employee_Census_Payroll[facility_description]",
+      "link": {
+       "doc_id": 9753,
+       "preview": "http://localhost:8765/view/9753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9753&idx=5"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 5,
+      "cell": "C7",
+      "formula": "=COUNTIF(Employee_Census_Payroll[as_of_date],DATE(2023,5,31))",
+      "status": "unsupported",
+      "result": "table Employee_Census_Payroll[as_of_date]",
+      "link": {
+       "doc_id": 9753,
+       "preview": "http://localhost:8765/view/9753",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9753&idx=5"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 9755,
+    "file_name": "novavault-india-bengaluru-employee-census-and-payroll-extract-march-31.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Cover_Extract_Metadata",
+      "rows": 12,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 9755,
+       "preview": "http://localhost:8765/view/9755",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9755&idx=0"
+      }
+     },
+     {
+      "name": "Employee_Census_Payroll",
+      "rows": 2,
+      "columns": 16,
+      "headers": [
+       "employee_id",
+       "legal_name",
+       "entity",
+       "location",
+       "employment_type",
+       "active_status",
+       "hire_date",
+       "base_salary_currency"
+      ],
+      "link": {
+       "doc_id": 9755,
+       "preview": "http://localhost:8765/view/9755",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9755&idx=1"
+      }
+     },
+     {
+      "name": "Employment_Type_Summary",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "entity",
+       "location",
+       "active_status",
+       "employment_type",
+       "employee_count",
+       "percentage_of_active_site",
+       "census_date"
+      ],
+      "link": {
+       "doc_id": 9755,
+       "preview": "http://localhost:8765/view/9755",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9755&idx=2"
+      }
+     },
+     {
+      "name": "Payroll_Compensation_Summary",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "entity",
+       "location",
+       "payroll_country",
+       "base_salary_currency",
+       "employment_type",
+       "active_employee_count",
+       "total_base_salary_amount",
+       "average_base_salary_amount"
+      ],
+      "link": {
+       "doc_id": 9755,
+       "preview": "http://localhost:8765/view/9755",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9755&idx=3"
+      }
+     },
+     {
+      "name": "Entity_Location_Reference",
+      "rows": 10,
+      "columns": 4,
+      "headers": [
+       "record_type",
+       "entity",
+       "role_or_attribute",
+       "value"
+      ],
+      "link": {
+       "doc_id": 9755,
+       "preview": "http://localhost:8765/view/9755",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9755&idx=4"
+      }
+     },
+     {
+      "name": "Column_Dictionary",
+      "rows": 17,
+      "columns": 5,
+      "headers": [
+       "sheet_name",
+       "column_header",
+       "data_type",
+       "allowed_or_expected_values",
+       "description"
+      ],
+      "link": {
+       "doc_id": 9755,
+       "preview": "http://localhost:8765/view/9755",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9755&idx=5"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "control_name",
+       "control_value",
+       "formula (formula/text)",
+       "reported_value",
+       "source_sheet"
+      ],
+      "link": {
+       "doc_id": 9755,
+       "preview": "http://localhost:8765/view/9755",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9755&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 6,
+     "differs": 7,
+     "error": 1,
+     "unsupported": 11
+    },
+    "formulas": [
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 6,
+      "cell": "C2",
+      "formula": "=COUNTIFS(Employee_Census_Payroll!C:C,\"Novavault India Technology Pvt. Ltd.\",Employee_Census_Payroll!D:D,\"Cyber Ridge Tech Park, Bellandur, Bengaluru\",Employee_Census_Payroll!F:F,\"Active\")",
+      "status": "differs",
+      "result": "0",
+      "link": {
+       "doc_id": 9755,
+       "preview": "http://localhost:8765/view/9755",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9755&idx=6"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 6,
+      "cell": "C3",
+      "formula": "=COUNTIFS(Employee_Census_Payroll!C:C,\"Novavault India Technology Pvt. Ltd.\",Employee_Census_Payroll!D:D,\"Cyber Ridge Tech Park, Bellandur, Bengaluru\",Employee_Census_Payroll!F:F,\"Active\",Employee_Cen",
+      "status": "differs",
+      "result": "0",
+      "link": {
+       "doc_id": 9755,
+       "preview": "http://localhost:8765/view/9755",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9755&idx=6"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 6,
+      "cell": "C4",
+      "formula": "=COUNTIFS(Employee_Census_Payroll!C:C,\"Novavault India Technology Pvt. Ltd.\",Employee_Census_Payroll!D:D,\"Cyber Ridge Tech Park, Bellandur, Bengaluru\",Employee_Census_Payroll!F:F,\"Active\",Employee_Cen",
+      "status": "differs",
+      "result": "0",
+      "link": {
+       "doc_id": 9755,
+       "preview": "http://localhost:8765/view/9755",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9755&idx=6"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 6,
+      "cell": "C5",
+      "formula": "=COUNTIF(Employee_Census_Payroll!C:C,\"Novavault India Technology Pvt. Ltd.\")",
+      "status": "differs",
+      "result": "0",
+      "link": {
+       "doc_id": 9755,
+       "preview": "http://localhost:8765/view/9755",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9755&idx=6"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 6,
+      "cell": "C6",
+      "formula": "=COUNTIF(Employee_Census_Payroll!D:D,\"Cyber Ridge Tech Park, Bellandur, Bengaluru\")",
+      "status": "differs",
+      "result": "0",
+      "link": {
+       "doc_id": 9755,
+       "preview": "http://localhost:8765/view/9755",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9755&idx=6"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 6,
+      "cell": "C8",
+      "formula": "=COUNTIF(Employee_Census_Payroll!J:J,\"India\")",
+      "status": "differs",
+      "result": "0",
+      "link": {
+       "doc_id": 9755,
+       "preview": "http://localhost:8765/view/9755",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9755&idx=6"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 9753,
+   "file_name": "novavault-federal-reston-employee-census-and-payroll-extract-may-31-20.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax/novavault-federal-reston-employee-census-and-payroll-extract-may-31-20.xlsx",
+   "preview": "http://localhost:8765/view/9753"
+  },
+  {
+   "doc_id": 9755,
+   "file_name": "novavault-india-bengaluru-employee-census-and-payroll-extract-march-31.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax/novavault-india-bengaluru-employee-census-and-payroll-extract-march-31.xlsx",
+   "preview": "http://localhost:8765/view/9755"
+  }
+ ],
+ "search_text": "employee census and payroll extract enterprise-software-diversification 8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax 2 documents (2 xlsx) in “8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax” share the phrase “employee census and payroll extract”. Companies named in many of them: Novavault Systems, Inc. Sheets they share: Employee_Census_Payroll, Control_Totals. 2 workbooks with 33 formulas (0 agree with the number beside them, 7 differ). They differ in their subject matter: for example novavault-federal-reston-employee-census-and-payroll-extract stands out for reston, federal, metro, engineering. workbook field value title novavault date employer record hris data Novavault Systems, Inc."
+}

@@ -1,0 +1,430 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/6-0-tax-6-4-indirect-tax-sales-tax-vat-and-customs/certificate",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs",
+ "cluster_phrase": "certificate",
+ "cluster_slug": "certificate",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs” share the phrase “certificate”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Kestrel Biotherapeutics International GmbH. Wording they share: “Kestrel Biotherapeutics International GmbH” 13 tables in 2 documents. They differ in their subject matter: for example aerelius-bio-danish-vat-reverse-charge-certificate-2021.docx stands out for aerelius, collaboration, clinical, danish.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "reverse",
+   "charge",
+   "resale",
+   "file",
+   "cerviax",
+   "materials",
+   "effective",
+   "document",
+   "control",
+   "item"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Kestrel Biotherapeutics International GmbH",
+    "documents": 2,
+    "link": {
+     "doc_id": 25409,
+     "preview": "http://localhost:8765/view/25409?q=%22Kestrel+Biotherapeutics+International+GmbH%22",
+     "line": 184
+    }
+   },
+   {
+    "text": "Commercial register no.: CH-170.4.019.883-4",
+    "documents": 2,
+    "link": {
+     "doc_id": 25409,
+     "preview": "http://localhost:8765/view/25409?q=%22Commercial+register+no.+CH-170.4.019.883-4%22",
+     "line": 186
+    }
+   },
+   {
+    "text": "6.0 Tax/6.4 Indirect Tax, Sales Tax, VAT and Customs",
+    "documents": 2,
+    "link": {
+     "doc_id": 25409,
+     "preview": "http://localhost:8765/view/25409?q=%226.0+Tax6.4+Indirect+Tax+Sales+Tax+VAT+and%22",
+     "line": 15
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Biotherapeutics International GmbH",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2021"
+  ],
+  "size_chars": {
+   "smallest": 39059,
+   "largest": 49011
+  },
+  "per_document": [
+   {
+    "doc_id": 25409,
+    "file_name": "aerelius-bio-danish-vat-reverse-charge-certificate-2021.docx",
+    "date": "2021",
+    "distinct_terms": [
+     "aerelius",
+     "collaboration",
+     "clinical",
+     "danish",
+     "manufacturing",
+     "july",
+     "packing",
+     "legend"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Danish VAT Reverse-Charge and Resale Certificate File",
+      "Subject",
+      "Program reference",
+      "Table of Contents"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25461,
+    "file_name": "verdana-diagnostics-german-vat-certificate-for-cerviax-ihc-controls-20.docx",
+    "date": null,
+    "distinct_terms": [
+     "verdana",
+     "identification",
+     "reagent",
+     "declaration",
+     "laboratory",
+     "status",
+     "german",
+     "ordering"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Cover Page and Document Control",
+      "Subject matter",
+      "Supplier and certificate recipient",
+      "Diagnostic partner and purchaser"
+     ],
+     "numbers": [],
+     "companies": [
+      "Verdana Diagnostics GmbH",
+      "Finance Verdana Diagnostics GmbH"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 3
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 13,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 25409,
+    "file_name": "aerelius-bio-danish-vat-reverse-charge-certificate-2021.docx",
+    "table_index": 0,
+    "rows": 15,
+    "columns": 2,
+    "header": [
+     "Document control item",
+     "Details"
+    ],
+    "first_rows": [
+     [
+      "Document type",
+      "Danish VAT reverse-charge and resale certificate f"
+     ],
+     [
+      "Subject",
+      "Danish VAT reverse-charge and resale certificate f"
+     ]
+    ],
+    "introduced_by": "<br>",
+    "summary": "15 rows x 2 columns: Document control item, Details",
+    "link": {
+     "doc_id": 25409,
+     "preview": "http://localhost:8765/view/25409?q=%22Document+control+item%22"
+    }
+   },
+   {
+    "doc_id": 25409,
+    "file_name": "aerelius-bio-danish-vat-reverse-charge-certificate-2021.docx",
+    "table_index": 2,
+    "rows": 5,
+    "columns": 4,
+    "header": [
+     "Category",
+     "Examples",
+     "Program use",
+     "Certificate treatment"
+    ],
+    "first_rows": [
+     [
+      "Cerviax clinical supply materials",
+      "Clinical drug substance, clinical drug product, te",
+      "Development, clinical trials, CMC, regulatory subm",
+      "Covered by reverse-charge and resale certificate"
+     ],
+     [
+      "Cerviax diagnostic support materials",
+      "Tissue-factor assay materials, IHC assay controls,",
+      "Biomarkers and companion-diagnostic planning under",
+      "Covered by reverse-charge and resale certificate"
+     ]
+    ],
+    "introduced_by": "This Schedule B provides a practical reference list of covered material categories for use in invoice review, shipment documentation, VAT co",
+    "summary": "5 rows x 4 columns: Category, Examples, Program use, Certificate treatment",
+    "link": {
+     "doc_id": 25409,
+     "preview": "http://localhost:8765/view/25409?q=%22Category%22"
+    }
+   },
+   {
+    "doc_id": 25409,
+    "file_name": "aerelius-bio-danish-vat-reverse-charge-certificate-2021.docx",
+    "table_index": 3,
+    "rows": 10,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Sample language"
+    ],
+    "first_rows": [
+     [
+      "Supplier",
+      "Kestrel Biotherapeutics International GmbH"
+     ],
+     [
+      "Supplier address",
+      "Grafenauweg 22, 6300 Zug, Switzerland"
+     ]
+    ],
+    "introduced_by": "The following sample header language may be used for invoices, recharge statements, pro forma invoices, packing slips or supporting document",
+    "summary": "10 rows x 2 columns: Field, Sample language",
+    "link": {
+     "doc_id": 25409,
+     "preview": "http://localhost:8765/view/25409?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 25461,
+    "file_name": "verdana-diagnostics-german-vat-certificate-for-cerviax-ihc-controls-20.docx",
+    "table_index": 0,
+    "rows": 10,
+    "columns": 2,
+    "header": [
+     "Field",
+     "File Information"
+    ],
+    "first_rows": [
+     [
+      "Certificate file name",
+      "Verdana Diagnostics German VAT Certificate for Cer"
+     ],
+     [
+      "Certificate file type",
+      "Resale and exemption certificate file"
+     ]
+    ],
+    "introduced_by": "This certificate file records the German VAT and resale declaration delivered by Verdana Diagnostics GmbH to Kestrel Biotherapeutics Interna",
+    "summary": "10 rows x 2 columns: Field, File Information",
+    "link": {
+     "doc_id": 25461,
+     "preview": "http://localhost:8765/view/25461?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 25409,
+    "file_name": "aerelius-bio-danish-vat-reverse-charge-certificate-2021.docx",
+    "table_index": 1,
+    "rows": 3,
+    "columns": 6,
+    "header": [
+     "Role",
+     "Legal name",
+     "Address",
+     "Registration number",
+     "VAT/tax identifier",
+     "Collaboration role"
+    ],
+    "first_rows": [
+     [
+      "Supplier / certificate recipient",
+      "Kestrel Biotherapeutics International GmbH",
+      "Grafenauweg 22, 6300 Zug, Switzerland",
+      "Commercial register no.: CH-170.4.019.883-4",
+      "Swiss UID: CHE-284.611.902",
+      "Kestrel Swiss affiliate supplying or invoicing cov"
+     ],
+     [
+      "Purchaser / collaboration partner",
+      "Aerelius Bio A/S",
+      "Frydendalsvej 22, 1809 Frederiksberg C, Denmark",
+      "Danish CVR number: 34 66 21 08",
+      "Danish VAT number: DK34662108",
+      "Aerelius collaboration partner and purchaser for C"
+     ]
+    ],
+    "introduced_by": "This Schedule A identifies the parties, tax registrations and collaboration roles associated with the Aerelius Bio Danish VAT Reverse Charge",
+    "summary": "3 rows x 6 columns: Role, Legal name, Address, Registration number, VAT/tax identifier, Collaboration role",
+    "link": {
+     "doc_id": 25409,
+     "preview": "http://localhost:8765/view/25409?q=%22Role%22"
+    }
+   },
+   {
+    "doc_id": 25461,
+    "file_name": "verdana-diagnostics-german-vat-certificate-for-cerviax-ihc-controls-20.docx",
+    "table_index": 4,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Invoice Reference Field",
+     "Information to Include"
+    ],
+    "first_rows": [
+     [
+      "Supplier",
+      "Kestrel Biotherapeutics International GmbH"
+     ],
+     [
+      "Purchaser",
+      "Verdana Diagnostics GmbH"
+     ]
+    ],
+    "introduced_by": "Invoices for covered items should identify the transaction sufficiently to connect the invoice to the covered Cerviax tissue-factor IHC comp",
+    "summary": "9 rows x 2 columns: Invoice Reference Field, Information to Include",
+    "link": {
+     "doc_id": 25461,
+     "preview": "http://localhost:8765/view/25461?q=%22Invoice+Reference+Field%22"
+    }
+   },
+   {
+    "doc_id": 25461,
+    "file_name": "verdana-diagnostics-german-vat-certificate-for-cerviax-ihc-controls-20.docx",
+    "table_index": 5,
+    "rows": 3,
+    "columns": 6,
+    "header": [
+     "Covered item category",
+     "Description",
+     "Program use",
+     "Onward supply eligibility",
+     "Invoice description",
+     "Contract reference"
+    ],
+    "first_rows": [
+     [
+      "Cerviax tissue-factor IHC assay control slides",
+      "Positive and negative control slides, staining-con",
+      "Assay validation, quality-control support, laborat",
+      "May be supplied onward by Verdana to approved labo",
+      "“Cerviax TF IHC control slides” or equivalent.",
+      "KESB-VDN-CVX-CDX-2021-11"
+     ],
+     [
+      "Cerviax tissue-factor IHC reagent kits",
+      "Reagent kits, antibody/reagent components, control",
+      "Assay validation, control-material support, approv",
+      "May be supplied onward by Verdana to approved labo",
+      "“Cerviax TF IHC reagent kits” or equivalent.",
+      "KESB-VDN-CVX-CDX-2021-11"
+     ]
+    ],
+    "introduced_by": "Covered item descriptions in routine ordering documentation may vary by item code, lot number, pack size, kit configuration or abbreviated i",
+    "summary": "3 rows x 6 columns: Covered item category, Description, Program use, Onward supply eligibility, Invoice description, Contract reference",
+    "link": {
+     "doc_id": 25461,
+     "preview": "http://localhost:8765/view/25461?q=%22Covered+item+category%22"
+    }
+   },
+   {
+    "doc_id": 25461,
+    "file_name": "verdana-diagnostics-german-vat-certificate-for-cerviax-ihc-controls-20.docx",
+    "table_index": 6,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Ordering Reference Field",
+     "Entry / Use"
+    ],
+    "first_rows": [
+     [
+      "Purchase order number",
+      "Verdana purchase order number for the covered item"
+     ],
+     [
+      "Kestrel invoice number",
+      "Kestrel Switzerland invoice number issued to Verda"
+     ]
+    ],
+    "introduced_by": "The following fields may be used in routine ordering, invoice review, shipment tracking and certificate-file matching for covered transactio",
+    "summary": "9 rows x 2 columns: Ordering Reference Field, Entry / Use",
+    "link": {
+     "doc_id": 25461,
+     "preview": "http://localhost:8765/view/25461?q=%22Ordering+Reference+Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 25409,
+   "file_name": "aerelius-bio-danish-vat-reverse-charge-certificate-2021.docx",
+   "type": "docx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs/aerelius-bio-danish-vat-reverse-charge-certificate-2021.docx",
+   "preview": "http://localhost:8765/view/25409"
+  },
+  {
+   "doc_id": 25461,
+   "file_name": "verdana-diagnostics-german-vat-certificate-for-cerviax-ihc-controls-20.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs/verdana-diagnostics-german-vat-certificate-for-cerviax-ihc-controls-20.docx",
+   "preview": "http://localhost:8765/view/25461"
+  }
+ ],
+ "search_text": "certificate pharma-pipeline-acquisition 6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs 2 documents (2 docx) in “6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs” share the phrase “certificate”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Kestrel Biotherapeutics International GmbH. Wording they share: “Kestrel Biotherapeutics International GmbH” 13 tables in 2 documents. They differ in their subject matter: for example aerelius-bio-danish-vat-reverse-charge-certificate-2021.docx stands out for aerelius, collaboration, clinical, danish. reverse charge resale file cerviax materials effective document control item Kestrel Biotherapeutics, Inc. Kestrel Biotherapeutics International GmbH"
+}

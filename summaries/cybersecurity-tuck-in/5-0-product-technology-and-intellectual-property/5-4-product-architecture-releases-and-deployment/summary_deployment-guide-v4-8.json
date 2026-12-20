@@ -1,0 +1,1151 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/5-0-product-technology-and-intellectual-property-5-4-product-architecture-releas/deployment-guide-v4-8",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment",
+ "cluster_phrase": "deployment guide v4 8",
+ "cluster_slug": "deployment-guide-v4-8",
+ "parent_cluster": null,
+ "subclusters": [
+  "connector deployment guide v4 8"
+ ],
+ "member_count": 12,
+ "document_types": {
+  "docx": 12
+ },
+ "summary": {
+  "text": "12 documents (12 docx) in “5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment” share the phrase “deployment guide v4 8”. Companies named in many of them: Sentinel Cloud Security, Inc., CloudForge Infrastructure, Inc., Orion Web Services LLC, Sentinel Cloud Israel Ltd. Common headings: Subject; Record folder; Yes; 12. Troubleshooting. Wording they share: “5.0 Product, Technology and Intellectual Property/5.4 Product Architecture, Releases and Deployment” 344 tables in 12 documents; a layout with columns field, value repeats in 9 documents. They differ in their subject matter: for example api-connector-package-deployment-guide-v4-8.docx stands out for connector, token, secret, pull.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "package",
+   "version",
+   "customer",
+   "effective",
+   "date",
+   "sentinel",
+   "cloud",
+   "security",
+   "controlled",
+   "environments"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 3,
+  "headings": [
+   {
+    "heading": "Subject",
+    "documents": 8,
+    "link": {
+     "doc_id": 5010,
+     "preview": "http://localhost:8765/view/5010?q=%22Subject%22",
+     "line": 101
+    }
+   },
+   {
+    "heading": "Record folder",
+    "documents": 6,
+    "link": {
+     "doc_id": 5010,
+     "preview": "http://localhost:8765/view/5010?q=%22Record+folder%22",
+     "line": 111
+    }
+   },
+   {
+    "heading": "Yes",
+    "documents": 5,
+    "link": {
+     "doc_id": 5010,
+     "preview": "http://localhost:8765/view/5010?q=%22Yes%22",
+     "line": 159
+    }
+   },
+   {
+    "heading": "12. Troubleshooting",
+    "documents": 4,
+    "link": {
+     "doc_id": 5021,
+     "preview": "http://localhost:8765/view/5021?q=%2212.+Troubleshooting%22",
+     "line": 970
+    }
+   },
+   {
+    "heading": "HTTPS/TLS 443",
+    "documents": 4,
+    "link": {
+     "doc_id": 5010,
+     "preview": "http://localhost:8765/view/5010?q=%22HTTPSTLS+443%22",
+     "line": 283
+    }
+   },
+   {
+    "heading": "HTTPS/TLS",
+    "documents": 4,
+    "link": {
+     "doc_id": 5020,
+     "preview": "http://localhost:8765/view/5020?q=%22HTTPSTLS%22",
+     "line": 1152
+    }
+   },
+   {
+    "heading": "1.  Sign in to the Sentinel tenant console.",
+    "documents": 3,
+    "link": {
+     "doc_id": 5014,
+     "preview": "http://localhost:8765/view/5014?q=%221.++Sign+in+to+the+Sentinel+tenant+console.%22",
+     "line": 1199
+    }
+   },
+   {
+    "heading": "Format: `docx`",
+    "documents": 3,
+    "link": {
+     "doc_id": 5010,
+     "preview": "http://localhost:8765/view/5010?q=%22Format+docx%22",
+     "line": 12
+    }
+   },
+   {
+    "heading": "14. Appendix A — Command Quick Reference",
+    "documents": 3,
+    "link": {
+     "doc_id": 5021,
+     "preview": "http://localhost:8765/view/5021?q=%2214.+Appendix+A++Command+Quick+Reference%22",
+     "line": 1133
+    }
+   }
+  ],
+  "sentences": [
+   {
+    "text": "5.0 Product, Technology and Intellectual Property/5.4 Product Architecture, Releases and Deployment",
+    "documents": 12,
+    "link": {
+     "doc_id": 5010,
+     "preview": "http://localhost:8765/view/5010?q=%225.0+Product+Technology+and+Intellectual+Property5.4+Product+%22",
+     "line": 112
+    }
+   },
+   {
+    "text": "38 West 26th Street, 14th Floor New York, NY 10010, USA",
+    "documents": 6,
+    "link": {
+     "doc_id": 5010,
+     "preview": "http://localhost:8765/view/5010?q=%2238+West+26th+Street+14th+Floor+New+York%22",
+     "line": 7
+    }
+   },
+   {
+    "text": "Technical reviewer / architecture contact",
+    "documents": 5,
+    "link": {
+     "doc_id": 5010,
+     "preview": "http://localhost:8765/view/5010?q=%22Technical+reviewer++architecture+contact%22",
+     "line": 2130
+    }
+   },
+   {
+    "text": "Oded Shalev, Co-Founder & VP Engineering, Sentinel Cloud Security, Inc.",
+    "documents": 5,
+    "link": {
+     "doc_id": 5010,
+     "preview": "http://localhost:8765/view/5010?q=%22Oded+Shalev+Co-Founder++VP+Engineering+Sentinel+Cloud%22",
+     "line": 2133
+    }
+   },
+   {
+    "text": "Liora Eshel, Co-Founder & Chief Technology Officer, Sentinel Cloud Security, Inc.",
+    "documents": 5,
+    "link": {
+     "doc_id": 5010,
+     "preview": "http://localhost:8765/view/5010?q=%22Liora+Eshel+Co-Founder++Chief+Technology+Officer+Sentinel%22",
+     "line": 2131
+    }
+   },
+   {
+    "text": "“The scanner runs inside the customer's cloud account and communicates with Sentinel control-plane services over TLS.”",
+    "documents": 4,
+    "link": {
+     "doc_id": 5020,
+     "preview": "http://localhost:8765/view/5020?q=%22The+scanner+runs+inside+the+customers+cloud+account%22",
+     "line": 380
+    }
+   },
+   {
+    "text": "“Sentinel deploys the scanner container image into the customer's VPC or cloud account using the Sentinel-provided Helm chart.”",
+    "documents": 4,
+    "link": {
+     "doc_id": 5020,
+     "preview": "http://localhost:8765/view/5020?q=%22Sentinel+deploys+the+scanner+container+image+into+the%22",
+     "line": 278
+    }
+   },
+   {
+    "text": "•  `kubectl create namespace sentinel-scanner`",
+    "documents": 4,
+    "link": {
+     "doc_id": 5020,
+     "preview": "http://localhost:8765/view/5020?q=%22kubectl+create+namespace+sentinel-scanner%22",
+     "line": 1945
+    }
+   },
+   {
+    "text": "`https://ingest.sentinelcloudsecurity.com`",
+    "documents": 4,
+    "link": {
+     "doc_id": 5010,
+     "preview": "http://localhost:8765/view/5010?q=%22httpsingest.sentinelcloudsecurity.com%22",
+     "line": 636
+    }
+   },
+   {
+    "text": "`https://control.sentinelcloudsecurity.com`",
+    "documents": 4,
+    "link": {
+     "doc_id": 5010,
+     "preview": "http://localhost:8765/view/5010?q=%22httpscontrol.sentinelcloudsecurity.com%22",
+     "line": 633
+    }
+   },
+   {
+    "text": "•  `control-plane tls session established`",
+    "documents": 4,
+    "link": {
+     "doc_id": 5010,
+     "preview": "http://localhost:8765/view/5010?q=%22control-plane+tls+session+established%22",
+     "line": 793
+    }
+   },
+   {
+    "text": "•  scan inventory and cloud observations",
+    "documents": 3,
+    "link": {
+     "doc_id": 5021,
+     "preview": "http://localhost:8765/view/5021?q=%22scan+inventory+and+cloud+observations%22",
+     "line": 827
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 12
+   },
+   {
+    "name": "CloudForge Infrastructure, Inc.",
+    "documents": 7
+   },
+   {
+    "name": "Orion Web Services LLC",
+    "documents": 5
+   },
+   {
+    "name": "Sentinel Cloud Israel Ltd.",
+    "documents": 3
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 12,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 82824,
+   "largest": 139599
+  },
+  "per_document": [
+   {
+    "doc_id": 5010,
+    "file_name": "api-connector-package-deployment-guide-v4-8.docx",
+    "date": null,
+    "distinct_terms": [
+     "connector",
+     "token",
+     "secret",
+     "pull",
+     "kubernetes",
+     "file",
+     "container",
+     "linux"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "EIN: 87-1642093 Delaware File Number: 6519438",
+      "Right-click to update Table of Contents",
+      "1. Document Scope, Guide Purpose, and Deployment Overview",
+      "Package download completed"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5014,
+    "file_name": "cloudforge-connector-deployment-guide-v4-8-006.docx",
+    "date": null,
+    "distinct_terms": [
+     "cloudforge",
+     "connector",
+     "runner",
+     "scan",
+     "graph",
+     "risk",
+     "console",
+     "resource"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Document Date: January 6, 2025",
+      "Primary product area",
+      "Primary audience",
+      "Production components covered"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5015,
+    "file_name": "cloudforge-connector-deployment-guide-v4-8.docx",
+    "date": null,
+    "distinct_terms": [
+     "cloudforge",
+     "connector",
+     "inventory",
+     "read",
+     "trust",
+     "console",
+     "scoring",
+     "external"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: 2025-01-06",
+      "CloudForgeConnectorDeploymentGuidev4.8_2025-01-06.docx",
+      "1. Introduction and Connector Overview",
+      "Primary function"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5020,
+    "file_name": "customer-vpc-scanner-deployment-guide-v4-8-007.docx",
+    "date": null,
+    "distinct_terms": [
+     "scanner",
+     "callback",
+     "helm",
+     "credential",
+     "scan",
+     "upload",
+     "plane",
+     "chart"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Document Type: Product Design and Architecture Document",
+      "Israel company number: 51-6473829",
+      "Document Control and Approval",
+      "Covered runtime"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5021,
+    "file_name": "customer-vpc-scanner-deployment-guide-v4-8.docx",
+    "date": null,
+    "distinct_terms": [
+     "scanner",
+     "helm",
+     "namespace",
+     "registry",
+     "chart",
+     "image",
+     "values",
+     "scan"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Customer VPC Scanner Deployment Guide v4.8",
+      "1. Document Header, Control Metadata, and Guide Scope",
+      "SCS-CUST-DEPLOY-VPC-SCANNER-V4.8-20250128",
+      "2. Deployment Model and Architecture Overview"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5028,
+    "file_name": "govcloud-dedicated-enclave-deployment-guide-v4-8.docx",
+    "date": null,
+    "distinct_terms": [
+     "enclave",
+     "scanner",
+     "federation",
+     "evidence",
+     "worker",
+     "scan",
+     "handoff",
+     "bastion"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective February 3, 2025",
+      "Sentinel Confidential Customer Deployment Guide",
+      "1. Document Control",
+      "Effective customer deployment guide"
+     ],
+     "numbers": [],
+     "companies": [
+      "Example Federal Systems, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5041,
+    "file_name": "orion-web-services-connector-deployment-guide-v4-8.docx",
+    "date": null,
+    "distinct_terms": [
+     "orion",
+     "failover",
+     "audit",
+     "connector",
+     "telemetry",
+     "console",
+     "external",
+     "replication"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Document Identifier: SCS-DEPLOY-ORION-CONNECTOR-V4.8-20250108",
+      "Connector platform: Orion Web Services LLC",
+      "SCS-DEPLOY-ORION-CONNECTOR-V4.8-20250108",
+      "Related product areas"
+     ],
+     "numbers": [],
+     "companies": [
+      "Where Orion Web Services LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5046,
+    "file_name": "regional-data-residency-deployment-guide-v4-8.docx",
+    "date": null,
+    "distinct_terms": [
+     "united",
+     "singapore",
+     "kingdom",
+     "region",
+     "regional",
+     "scanner",
+     "endpoint",
+     "audit"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Version v4.8 Effective February 10, 2025 Customer deployment guide",
+      "Product coverage",
+      "Primary customer audience",
+      "Filing folder"
+     ],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud UK Ltd.",
+      "Sentinel Cloud Singapore Pte. Ltd.",
+      "Sentinel Cloud India Private Limited"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5048,
+    "file_name": "runtime-findings-sensor-deployment-guide-v4-8-2.docx",
+    "date": null,
+    "distinct_terms": [
+     "sensor",
+     "runtimefindings",
+     "findings",
+     "scanner",
+     "helm",
+     "alert",
+     "namespace",
+     "values"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Document Identifier: SCS-CUST-RUNTIME-FINDINGS-SENSOR-V4.8.2-20250128",
+      "SCS-CUST-RUNTIME-FINDINGS-SENSOR-V4.8.2-20250128",
+      "4.  Runtime Findings Deployment Model and Architecture",
+      "7.  Runtime Findings Prerequisites"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5077,
+    "file_name": "sentinel-scanner-helm-chart-deployment-guide-v4-8-2.docx",
+    "date": null,
+    "distinct_terms": [
+     "scanner",
+     "helm",
+     "namespace",
+     "chart",
+     "registry",
+     "values",
+     "kubernetes",
+     "rbac"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "SCS-CUST-HELM-SCANNER-V4.8.2-20250128",
+      "4.  Deployment Model and Helm Chart Overview",
+      "8.  Scanner Service Account and Kubernetes RBAC",
+      "9.  Customer Cloud Role and Identity Configuration"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5095,
+    "file_name": "siem-and-webhook-integration-deployment-guide-v4-8.docx",
+    "date": null,
+    "distinct_terms": [
+     "receiver",
+     "event",
+     "siem",
+     "webhook",
+     "delivery",
+     "destination",
+     "signing",
+     "http"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "SCS-SIEM-WEBHOOK-DEPLOYMENT-GUIDE-V4.8-20250212",
+      "Workflow Index",
+      "1. Document Scope, Version, and Integration Overview",
+      "SCS-SIEM-WEBHOOK-DEPLOYMENT-GUIDE-V4.8-20250212"
+     ],
+     "numbers": [
+      "5%",
+      "5%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5097,
+    "file_name": "terraform-module-deployment-guide-v4-8.docx",
+    "date": null,
+    "distinct_terms": [
+     "module",
+     "terraform",
+     "orion",
+     "cloudforge",
+     "connector",
+     "external",
+     "console",
+     "prerequisite"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "File Name: TerraformModuleDeploymentGuidev4.8_2025-02-18.docx",
+      "Maintained by",
+      "Related deployment guides",
+      "2.  Relationship to Connector Deployment Guides and Platform Components"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 11,
+   "percent": 2
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [
+   {
+    "text": "5%",
+    "occurrences": 2
+   }
+  ],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 344,
+  "documents_with_tables": 12,
+  "largest": [
+   {
+    "doc_id": 5048,
+    "file_name": "runtime-findings-sensor-deployment-guide-v4-8-2.docx",
+    "table_index": 13,
+    "rows": 41,
+    "columns": 4,
+    "header": [
+     "Field",
+     "Description",
+     "Source",
+     "Included in alert payload"
+    ],
+    "first_rows": [
+     [
+      "Event ID",
+      "Unique runtime finding event identifier",
+      "Sensor",
+      "Yes"
+     ],
+     [
+      "Event timestamp",
+      "Time the event was observed",
+      "Sensor",
+      "Yes"
+     ]
+    ],
+    "introduced_by": "24. Appendix D — Runtime Findings Event and Metadata Reference",
+    "summary": "41 rows x 4 columns: Field, Description, Source, Included in alert payload",
+    "link": {
+     "doc_id": 5048,
+     "preview": "http://localhost:8765/view/5048?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 5041,
+    "file_name": "orion-web-services-connector-deployment-guide-v4-8.docx",
+    "table_index": 14,
+    "rows": 28,
+    "columns": 5,
+    "header": [
+     "Validation item",
+     "Expected result",
+     "Where to validate",
+     "Status",
+     "Evidence retained"
+    ],
+    "first_rows": [
+     [
+      "Sentinel tenant administrator access confirmed",
+      "Administrator can access connector workflow.",
+      "Sentinel tenant console",
+      "__",
+      "__"
+     ],
+     [
+      "Orion account identifier collected",
+      "Correct account-level identifier recorded.",
+      "Orion console / worksheet",
+      "__",
+      "__"
+     ]
+    ],
+    "introduced_by": "Appendix F — Validation Checklist",
+    "summary": "28 rows x 5 columns: Validation item, Expected result, Where to validate, Status, Evidence retained",
+    "link": {
+     "doc_id": 5041,
+     "preview": "http://localhost:8765/view/5041?q=%22Validation+item%22"
+    }
+   },
+   {
+    "doc_id": 5028,
+    "file_name": "govcloud-dedicated-enclave-deployment-guide-v4-8.docx",
+    "table_index": 33,
+    "rows": 23,
+    "columns": 6,
+    "header": [
+     "Validation Category",
+     "Validation Item",
+     "Expected Result",
+     "Evidence Artifact",
+     "Owner",
+     "Status"
+    ],
+    "first_rows": [
+     [
+      "Connectivity checks",
+      "DNS resolution",
+      "Sentinel enclave endpoints resolve from approved c",
+      "DNS resolution test",
+      "Sentinel Cloud Operations / customer network conta",
+      "________"
+     ],
+     [
+      "Connectivity checks",
+      "TLS handshake",
+      "TLS handshake to SentinelGraph ingestion services ",
+      "TLS handshake test",
+      "Sentinel Cloud Operations",
+      "________"
+     ]
+    ],
+    "introduced_by": "This checklist provides a consolidated validation table for connectivity checks, tenant isolation checks, evidence collection tests, and pro",
+    "summary": "23 rows x 6 columns: Validation Category, Validation Item, Expected Result, Evidence Artifact, Owner, Status",
+    "link": {
+     "doc_id": 5028,
+     "preview": "http://localhost:8765/view/5028?q=%22Validation+Category%22"
+    }
+   },
+   {
+    "doc_id": 5028,
+    "file_name": "govcloud-dedicated-enclave-deployment-guide-v4-8.docx",
+    "table_index": 35,
+    "rows": 12,
+    "columns": 10,
+    "header": [
+     "Artifact ID",
+     "Artifact Name",
+     "Tenant ID",
+     "Deployment ID",
+     "Generated By",
+     "Generated Date",
+     "Validation Category",
+     "Storage Location",
+     "Customer-Specific Fields",
+     "Handoff Included"
+    ],
+    "first_rows": [
+     [
+      "GCE-EV-001",
+      "Tenant creation record",
+      "tenant-customer-gov",
+      "gce-v48-tenant-customer-gov-yyyymmdd",
+      "Sentinel Cloud Operations",
+      "________",
+      "Tenant provisioning",
+      "Customer deployment workspace"
+     ],
+     [
+      "GCE-EV-002",
+      "Route profile record",
+      "tenant-customer-gov",
+      "gce-v48-tenant-customer-gov-yyyymmdd",
+      "Sentinel Cloud Operations",
+      "________",
+      "Tenant routing",
+      "Customer deployment workspace"
+     ]
+    ],
+    "introduced_by": "This template provides a reusable index format for customer-specific evidence collection. Each artifact should be associated with the custom",
+    "summary": "12 rows x 10 columns: Artifact ID, Artifact Name, Tenant ID, Deployment ID, Generated By, Generated Date",
+    "link": {
+     "doc_id": 5028,
+     "preview": "http://localhost:8765/view/5028?q=%22Artifact+ID%22"
+    }
+   },
+   {
+    "doc_id": 5014,
+    "file_name": "cloudforge-connector-deployment-guide-v4-8-006.docx",
+    "table_index": 7,
+    "rows": 16,
+    "columns": 7,
+    "header": [
+     "Step",
+     "Actor",
+     "System",
+     "Action",
+     "Required input",
+     "Output",
+     "Validation evidence"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Customer administrator",
+      "Sentinel tenant console",
+      "Customer opens Sentinel tenant console and starts ",
+      "Tenant console access",
+      "New CloudForge connector setup session",
+      "Connector setup audit record"
+     ],
+     [
+      "2",
+      "Sentinel tenant console",
+      "Sentinel tenant console",
+      "Sentinel generates connector setup values.",
+      "Tenant ID and connector display name",
+      "External ID or tenant-specific trust token; read-o",
+      "Connector setup session record"
+     ]
+    ],
+    "introduced_by": "Table 2: Deployment sequence for connecting a customer CloudForge account to SentinelGraph",
+    "summary": "16 rows x 7 columns: Step, Actor, System, Action, Required input, Output",
+    "link": {
+     "doc_id": 5014,
+     "preview": "http://localhost:8765/view/5014?q=%22Step%22"
+    }
+   },
+   {
+    "doc_id": 5097,
+    "file_name": "terraform-module-deployment-guide-v4-8.docx",
+    "table_index": 29,
+    "rows": 37,
+    "columns": 3,
+    "header": [
+     "Line",
+     "HCL",
+     "Explanation"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "`module \"sentinelorionconnector_roles\" {`",
+      "Opens the Orion module block."
+     ],
+     [
+      "2",
+      "` source = \"registry.sentinelcloudsecurity.com/sen",
+      "References the Sentinel Orion connector role modul"
+     ]
+    ],
+    "introduced_by": "B.2 Complete Orion Module Block",
+    "summary": "37 rows x 3 columns: Line, HCL, Explanation",
+    "link": {
+     "doc_id": 5097,
+     "preview": "http://localhost:8765/view/5097?q=%22Line%22"
+    }
+   },
+   {
+    "doc_id": 5020,
+    "file_name": "customer-vpc-scanner-deployment-guide-v4-8-007.docx",
+    "table_index": 12,
+    "rows": 22,
+    "columns": 5,
+    "header": [
+     "Helm value",
+     "Required / optional",
+     "Example value",
+     "Description",
+     "Security note"
+    ],
+    "first_rows": [
+     [
+      "`sentinel.tenantId`",
+      "Required",
+      "Tenant identifier assigned by Sentinel",
+      "Used for scanner enrollment and callback.",
+      "Not a credential, but should be handled as deploym"
+     ],
+     [
+      "`sentinel.connectorId`",
+      "Required",
+      "Connector identifier assigned by Sentinel",
+      "Maps scanner to customer cloud connector configura",
+      "Must match the customer-authorized connector scope"
+     ]
+    ],
+    "introduced_by": "Table 4: Sentinel-provided Helm chart configuration values",
+    "summary": "22 rows x 5 columns: Helm value, Required / optional, Example value, Description, Security note",
+    "link": {
+     "doc_id": 5020,
+     "preview": "http://localhost:8765/view/5020?q=%22Helm+value%22"
+    }
+   },
+   {
+    "doc_id": 5046,
+    "file_name": "regional-data-residency-deployment-guide-v4-8.docx",
+    "table_index": 24,
+    "rows": 15,
+    "columns": 7,
+    "header": [
+     "Metadata item",
+     "Description",
+     "Typical source",
+     "Product use",
+     "May appear in scanner telemetry export",
+     "May appear in audit logs",
+     "Support roles may view it"
+    ],
+    "first_rows": [
+     [
+      "Administrator email",
+      "Business email address associated with customer ad",
+      "Tenant console, identity provider, support workflo",
+      "Tenant administration, audit logging, scanner regi",
+      "Yes, where associated with scanner registration",
+      "Yes",
+      "Customer Success, L2 Support"
+     ],
+     [
+      "IP address",
+      "IP address associated with access, scanner connect",
+      "Account access logs, scanner connections, API call",
+      "Security logging, troubleshooting, audit context",
+      "Yes",
+      "Yes",
+      "L2 Support, Site Reliability Engineering"
+     ]
+    ],
+    "introduced_by": "Appendix C: Customer Metadata Dictionary",
+    "summary": "15 rows x 7 columns: Metadata item, Description, Typical source, Product use, May appear in scanner telemetry export, May appear in audit logs",
+    "link": {
+     "doc_id": 5046,
+     "preview": "http://localhost:8765/view/5046?q=%22Metadata+item%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": [
+   {
+    "header": [
+     "field",
+     "value"
+    ],
+    "documents": 9
+   },
+   {
+    "header": [
+     "term",
+     "definition"
+    ],
+    "documents": 8
+   },
+   {
+    "header": [
+     "version",
+     "date",
+     "description",
+     "owner"
+    ],
+    "documents": 6
+   },
+   {
+    "header": [
+     "field",
+     "description"
+    ],
+    "documents": 4
+   },
+   {
+    "header": [
+     "role",
+     "custodian"
+    ],
+    "documents": 3
+   },
+   {
+    "header": [
+     "validation item",
+     "command or source",
+     "expected value",
+     "install blocker if not met"
+    ],
+    "documents": 2
+   }
+  ]
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": [
+   {
+    "caption": "Figure 1: CloudForge Connector Deployment Sequence",
+    "file_name": "cloudforge-connector-deployment-guide-v4-8-006.docx",
+    "link": {
+     "doc_id": 5014,
+     "preview": "http://localhost:8765/view/5014?q=%22Figure+1+CloudForge+Connector+Deploymen%22",
+     "line": 321
+    }
+   },
+   {
+    "caption": "Figure 2: Customer CloudForge Account Boundary and Sentinel Control Plane",
+    "file_name": "cloudforge-connector-deployment-guide-v4-8-006.docx",
+    "link": {
+     "doc_id": 5014,
+     "preview": "http://localhost:8765/view/5014?q=%22Figure+2+Customer+CloudForge+Account+Bo%22",
+     "line": 501
+    }
+   },
+   {
+    "caption": "Figure 3: CloudForge API Enumeration Workflow",
+    "file_name": "cloudforge-connector-deployment-guide-v4-8-006.docx",
+    "link": {
+     "doc_id": 5014,
+     "preview": "http://localhost:8765/view/5014?q=%22Figure+3+CloudForge+API+Enumeration+Wor%22",
+     "line": 584
+    }
+   },
+   {
+    "caption": "Figure 4: CloudForge Inventory Mapping to SentinelGraph",
+    "file_name": "cloudforge-connector-deployment-guide-v4-8-006.docx",
+    "link": {
+     "doc_id": 5014,
+     "preview": "http://localhost:8765/view/5014?q=%22Figure+4+CloudForge+Inventory+Mapping+t%22",
+     "line": 649
+    }
+   },
+   {
+    "caption": "Figure 5: Read-Only Cross-Account Role Trust and Permission Model",
+    "file_name": "cloudforge-connector-deployment-guide-v4-8-006.docx",
+    "link": {
+     "doc_id": 5014,
+     "preview": "http://localhost:8765/view/5014?q=%22Figure+5+Read-Only+Cross-Account+Role+T%22",
+     "line": 685
+    }
+   },
+   {
+    "caption": "Figure 6: Connector Validation and Scan-Runner Job Lifecycle",
+    "file_name": "cloudforge-connector-deployment-guide-v4-8-006.docx",
+    "link": {
+     "doc_id": 5014,
+     "preview": "http://localhost:8765/view/5014?q=%22Figure+6+Connector+Validation+and+Scan-%22",
+     "line": 1147
+    }
+   },
+   {
+    "caption": "Figure 1 — CloudForge Connector Deployment Model",
+    "file_name": "cloudforge-connector-deployment-guide-v4-8.docx",
+    "link": {
+     "doc_id": 5015,
+     "preview": "http://localhost:8765/view/5015?q=%22Figure+1++CloudForge+Connector+Deployme%22",
+     "line": 158
+    }
+   },
+   {
+    "caption": "Figure 2 — Cross-Account Role and Tenant Console Authorization Flow",
+    "file_name": "cloudforge-connector-deployment-guide-v4-8.docx",
+    "link": {
+     "doc_id": 5015,
+     "preview": "http://localhost:8765/view/5015?q=%22Figure+2++Cross-Account+Role+and+Tenant%22",
+     "line": 248
+    }
+   },
+   {
+    "caption": "Figure 3 — Role ARN Entry and Validation in Sentinel Tenant Console",
+    "file_name": "cloudforge-connector-deployment-guide-v4-8.docx",
+    "link": {
+     "doc_id": 5015,
+     "preview": "http://localhost:8765/view/5015?q=%22Figure+3++Role+ARN+Entry+and+Validation%22",
+     "line": 410
+    }
+   },
+   {
+    "caption": "Figure 4 — CloudForge Inventory and Scoring Data Flow",
+    "file_name": "cloudforge-connector-deployment-guide-v4-8.docx",
+    "link": {
+     "doc_id": 5015,
+     "preview": "http://localhost:8765/view/5015?q=%22Figure+4++CloudForge+Inventory+and+Scor%22",
+     "line": 527
+    }
+   }
+  ]
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 5010,
+   "file_name": "api-connector-package-deployment-guide-v4-8.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/api-connector-package-deployment-guide-v4-8.docx",
+   "preview": "http://localhost:8765/view/5010"
+  },
+  {
+   "doc_id": 5014,
+   "file_name": "cloudforge-connector-deployment-guide-v4-8-006.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/cloudforge-connector-deployment-guide-v4-8-006.docx",
+   "preview": "http://localhost:8765/view/5014"
+  },
+  {
+   "doc_id": 5015,
+   "file_name": "cloudforge-connector-deployment-guide-v4-8.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/cloudforge-connector-deployment-guide-v4-8.docx",
+   "preview": "http://localhost:8765/view/5015"
+  },
+  {
+   "doc_id": 5020,
+   "file_name": "customer-vpc-scanner-deployment-guide-v4-8-007.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/customer-vpc-scanner-deployment-guide-v4-8-007.docx",
+   "preview": "http://localhost:8765/view/5020"
+  },
+  {
+   "doc_id": 5021,
+   "file_name": "customer-vpc-scanner-deployment-guide-v4-8.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/customer-vpc-scanner-deployment-guide-v4-8.docx",
+   "preview": "http://localhost:8765/view/5021"
+  },
+  {
+   "doc_id": 5028,
+   "file_name": "govcloud-dedicated-enclave-deployment-guide-v4-8.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/govcloud-dedicated-enclave-deployment-guide-v4-8.docx",
+   "preview": "http://localhost:8765/view/5028"
+  },
+  {
+   "doc_id": 5041,
+   "file_name": "orion-web-services-connector-deployment-guide-v4-8.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/orion-web-services-connector-deployment-guide-v4-8.docx",
+   "preview": "http://localhost:8765/view/5041"
+  },
+  {
+   "doc_id": 5046,
+   "file_name": "regional-data-residency-deployment-guide-v4-8.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/regional-data-residency-deployment-guide-v4-8.docx",
+   "preview": "http://localhost:8765/view/5046"
+  },
+  {
+   "doc_id": 5048,
+   "file_name": "runtime-findings-sensor-deployment-guide-v4-8-2.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/runtime-findings-sensor-deployment-guide-v4-8-2.docx",
+   "preview": "http://localhost:8765/view/5048"
+  },
+  {
+   "doc_id": 5077,
+   "file_name": "sentinel-scanner-helm-chart-deployment-guide-v4-8-2.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/sentinel-scanner-helm-chart-deployment-guide-v4-8-2.docx",
+   "preview": "http://localhost:8765/view/5077"
+  },
+  {
+   "doc_id": 5095,
+   "file_name": "siem-and-webhook-integration-deployment-guide-v4-8.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/siem-and-webhook-integration-deployment-guide-v4-8.docx",
+   "preview": "http://localhost:8765/view/5095"
+  },
+  {
+   "doc_id": 5097,
+   "file_name": "terraform-module-deployment-guide-v4-8.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/terraform-module-deployment-guide-v4-8.docx",
+   "preview": "http://localhost:8765/view/5097"
+  }
+ ],
+ "search_text": "deployment guide v4 8 cybersecurity-tuck-in 5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment 12 documents (12 docx) in “5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment” share the phrase “deployment guide v4 8”. Companies named in many of them: Sentinel Cloud Security, Inc., CloudForge Infrastructure, Inc., Orion Web Services LLC, Sentinel Cloud Israel Ltd. Common headings: Subject; Record folder; Yes; 12. Troubleshooting. Wording they share: “5.0 Product, Technology and Intellectual Property/5.4 Product Architecture, Releases and Deployment” 344 tables in 12 documents; a layout with columns field, value repeats in 9 documents. They differ in their subject matter: for example api-connector-package-deployment-guide-v4-8.docx stands out for connector, token, secret, pull. package version customer effective date sentinel cloud security controlled environments Sentinel Cloud Security, Inc. CloudForge Infrastructure, Inc. Orion Web Services LLC Sentinel Cloud Israel Ltd. Subject Record folder Yes 12. Troubleshooting HTTPS/TLS 443 HTTPS/TLS 1.  Sign in to the Sentinel tenant console. Format: `docx`"
+}

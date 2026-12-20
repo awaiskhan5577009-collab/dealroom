@@ -1,0 +1,571 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/9-0-real-estate-facilities-environmental-and-permits-9-3-environmental-and-facil/company-store",
+ "deal": "restaurant-pe-buyout",
+ "folder": "9.0 Real Estate Facilities Environmental and Permits/9.3 Environmental and Facilities Conditions",
+ "cluster_phrase": "company store",
+ "cluster_slug": "company-store",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “9.0 Real Estate Facilities Environmental and Permits/9.3 Environmental and Facilities Conditions” share the phrase “company store”. Companies named in many of them: Franchise World Headquarters, LLC. Common headings: FRANCHISE WORLD HEADQUARTERS, LLC. Wording they share: “Facilities maintenance invoice and work order” They contain 44 dollar amounts, from $100 to $5,690, and 1 percentages. 31 tables in 2 documents; a layout with columns line, description, amount repeats in 2 documents. They differ in their subject matter: for example company-store-ct-rd-003-hvac-emergency-repair-invoice-octobe stands out for hvac, rooftop, emergency, shoreline.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "repair",
+   "invoice",
+   "october",
+   "work",
+   "order",
+   "refrigeration",
+   "service",
+   "equipment",
+   "milford",
+   "prepared"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [
+   {
+    "heading": "FRANCHISE WORLD HEADQUARTERS, LLC",
+    "documents": 2,
+    "link": {
+     "doc_id": 34172,
+     "preview": "http://localhost:8765/view/34172?q=%22FRANCHISE+WORLD+HEADQUARTERS+LLC%22",
+     "line": 319
+    }
+   }
+  ],
+  "sentences": [
+   {
+    "text": "Facilities maintenance invoice and work order",
+    "documents": 2,
+    "link": {
+     "doc_id": 34172,
+     "preview": "http://localhost:8765/view/34172?q=%22Facilities+maintenance+invoice+and+work+order%22",
+     "line": 347
+    }
+   },
+   {
+    "text": "9.0 Real Estate, Facilities, Environmental and Permits / 9.3 Environmental and Facilities Conditions",
+    "documents": 2,
+    "link": {
+     "doc_id": 34172,
+     "preview": "http://localhost:8765/view/34172?q=%229.0+Real+Estate+Facilities+Environmental+and+Permits%22",
+     "line": 349
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Franchise World Headquarters, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 19079,
+   "largest": 21460
+  },
+  "per_document": [
+   {
+    "doc_id": 34172,
+    "file_name": "company-store-ct-rd-003-hvac-emergency-repair-invoice-october-2023.docx",
+    "date": "2023",
+    "distinct_terms": [
+     "hvac",
+     "rooftop",
+     "emergency",
+     "shoreline",
+     "capacitor",
+     "thermostat",
+     "reset",
+     "recalibration"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Emergency HVAC Repair Invoice and Work Order",
+      "SRH-CTRD003-102023",
+      "FWH-WO-CT-RD-003-2023-10-20",
+      "FWH-FAC-102023-CTRD003"
+     ],
+     "numbers": [
+      "$3,840.00",
+      "$3,840.00",
+      "$3,840.00",
+      "$0.00"
+     ],
+     "companies": [
+      "Shoreline Refrigeration & HVAC LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 34173,
+    "file_name": "company-store-fl-rd-004-refrigeration-coil-replacement-invoice-septemb.docx",
+    "date": null,
+    "distinct_terms": [
+     "prep",
+     "table",
+     "coil",
+     "refrigerated",
+     "drain",
+     "condensate",
+     "september",
+     "suncoast"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Facilities Record Cover / Filing Header",
+      "Filing location",
+      "FL-RD-004",
+      "FWH-FLRD004-092623"
+     ],
+     "numbers": [
+      "$5,690",
+      "$5,690",
+      "$5,690,",
+      "$5,690"
+     ],
+     "companies": [
+      "Suncoast Facilities Repair LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 44,
+   "percent": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$5,690",
+    "context": "$5,690",
+    "link": {
+     "doc_id": 34173,
+     "preview": "http://localhost:8765/view/34173?q=%225690%22",
+     "line": 24
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5,690,",
+    "context": "The invoice amount due is $5,690, payable pursuant to Net 30 terms, with payment due no later than October 26, 2023. All amounts are stated in U.S. dollars.",
+    "link": {
+     "doc_id": 34173,
+     "preview": "http://localhost:8765/view/34173?q=%225690%22",
+     "line": 58
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5,690",
+    "context": "The refrigerated prep table was returned to service on September 26, 2023. No follow-up visit was scheduled at the time of invoice issuance. The total invoice amount for the completed service is $5,690.",
+    "link": {
+     "doc_id": 34173,
+     "preview": "http://localhost:8765/view/34173?q=%225690%22",
+     "line": 151
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5,690",
+    "context": "Sales tax is included where applicable or not separately charged. The total amount due is $5,690. All charges are stated in U.S. dollars.",
+    "link": {
+     "doc_id": 34173,
+     "preview": "http://localhost:8765/view/34173?q=%225690%22",
+     "line": 278
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,840.00",
+    "context": "$3,840.00",
+    "link": {
+     "doc_id": 34172,
+     "preview": "http://localhost:8765/view/34172?q=%223840.00%22",
+     "line": 25
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,840.00",
+    "context": "Invoice Amount: $3,840.00.",
+    "link": {
+     "doc_id": 34172,
+     "preview": "http://localhost:8765/view/34172?q=%223840.00%22",
+     "line": 245
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,840.00",
+    "context": "Amount Due from Franchise World Headquarters, LLC: $3,840.00.",
+    "link": {
+     "doc_id": 34172,
+     "preview": "http://localhost:8765/view/34172?q=%223840.00%22",
+     "line": 246
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,180",
+    "context": "$3,180",
+    "link": {
+     "doc_id": 34173,
+     "preview": "http://localhost:8765/view/34173?q=%223180%22",
+     "line": 260
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,480",
+    "context": "$1,480",
+    "link": {
+     "doc_id": 34173,
+     "preview": "http://localhost:8765/view/34173?q=%221480%22",
+     "line": 252
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$975.00",
+    "context": "$975.00",
+    "link": {
+     "doc_id": 34172,
+     "preview": "http://localhost:8765/view/34172?q=%22975.00%22",
+     "line": 256
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$832.50",
+    "context": "$832.50",
+    "link": {
+     "doc_id": 34173,
+     "preview": "http://localhost:8765/view/34173?q=%22832.50%22",
+     "line": 243
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$740.00",
+    "context": "$740.00",
+    "link": {
+     "doc_id": 34172,
+     "preview": "http://localhost:8765/view/34172?q=%22740.00%22",
+     "line": 262
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "1.5%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$100",
+   "$5,690"
+  ]
+ },
+ "tables": {
+  "count": 31,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 34172,
+    "file_name": "company-store-ct-rd-003-hvac-emergency-repair-invoice-october-2023.docx",
+    "table_index": 9,
+    "rows": 13,
+    "columns": 3,
+    "header": [
+     "Line",
+     "Description",
+     "Amount"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Emergency callout / priority dispatch for CT-RD-00",
+      "$600.00"
+     ],
+     [
+      "2",
+      "Diagnostic and repair labor, rooftop HVAC unit",
+      "$975.00"
+     ]
+    ],
+    "introduced_by": "The following charges relate to emergency HVAC repair service performed by Shoreline Refrigeration & HVAC LLC at company store CT-RD-003 on ",
+    "summary": "13 rows x 3 columns: Line, Description, Amount",
+    "link": {
+     "doc_id": 34172,
+     "preview": "http://localhost:8765/view/34172?q=%22Line%22"
+    }
+   },
+   {
+    "doc_id": 34172,
+    "file_name": "company-store-ct-rd-003-hvac-emergency-repair-invoice-october-2023.docx",
+    "table_index": 12,
+    "rows": 13,
+    "columns": 3,
+    "header": [
+     "Checklist Item",
+     "Completion Status",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Rooftop access secured",
+      "Completed",
+      "Access obtained for rooftop HVAC equipment serving"
+     ],
+     [
+      "Power isolated for electrical component service",
+      "Completed",
+      "Unit de-energized as needed before capacitor repla"
+     ]
+    ],
+    "introduced_by": "Service Checklist.",
+    "summary": "13 rows x 3 columns: Checklist Item, Completion Status, Notes",
+    "link": {
+     "doc_id": 34172,
+     "preview": "http://localhost:8765/view/34172?q=%22Checklist+Item%22"
+    }
+   },
+   {
+    "doc_id": 34172,
+    "file_name": "company-store-ct-rd-003-hvac-emergency-repair-invoice-october-2023.docx",
+    "table_index": 1,
+    "rows": 15,
+    "columns": 2,
+    "header": [
+     "Summary Field",
+     "Invoice Detail"
+    ],
+    "first_rows": [
+     [
+      "Customer / Store Operator",
+      "Franchise World Headquarters, LLC"
+     ],
+     [
+      "Customer Role",
+      "Store operator and customer for the CT-RD-003 serv"
+     ]
+    ],
+    "introduced_by": "This invoice covers emergency HVAC service performed by Shoreline Refrigeration & HVAC LLC for Franchise World Headquarters, LLC at the comp",
+    "summary": "15 rows x 2 columns: Summary Field, Invoice Detail",
+    "link": {
+     "doc_id": 34172,
+     "preview": "http://localhost:8765/view/34172?q=%22Summary+Field%22"
+    }
+   },
+   {
+    "doc_id": 34172,
+    "file_name": "company-store-ct-rd-003-hvac-emergency-repair-invoice-october-2023.docx",
+    "table_index": 6,
+    "rows": 10,
+    "columns": 3,
+    "header": [
+     "Event",
+     "Date and Time",
+     "Status / Notes"
+    ],
+    "first_rows": [
+     [
+      "Call Received",
+      "October 20, 2023, 8:14 a.m.",
+      "Emergency HVAC service request received from Franc"
+     ],
+     [
+      "Dispatch",
+      "October 20, 2023, 8:32 a.m.",
+      "Shoreline Refrigeration & HVAC LLC confirmed same-"
+     ]
+    ],
+    "introduced_by": "Service Call Timeline",
+    "summary": "10 rows x 3 columns: Event, Date and Time, Status / Notes",
+    "link": {
+     "doc_id": 34172,
+     "preview": "http://localhost:8765/view/34172?q=%22Event%22"
+    }
+   },
+   {
+    "doc_id": 34173,
+    "file_name": "company-store-fl-rd-004-refrigeration-coil-replacement-invoice-septemb.docx",
+    "table_index": 8,
+    "rows": 10,
+    "columns": 3,
+    "header": [
+     "Status",
+     "Work Element",
+     "Service Detail"
+    ],
+    "first_rows": [
+     [
+      "Completed",
+      "Prep table removed from service",
+      "Confirmed the prep table was removed from food ser"
+     ],
+     [
+      "Completed",
+      "Access and inspection",
+      "Removed access panels and inspected the evaporator"
+     ]
+    ],
+    "introduced_by": "7.1 Refrigerated Prep-Table Coil Replacement",
+    "summary": "10 rows x 3 columns: Status, Work Element, Service Detail",
+    "link": {
+     "doc_id": 34173,
+     "preview": "http://localhost:8765/view/34173?q=%22Status%22"
+    }
+   },
+   {
+    "doc_id": 34173,
+    "file_name": "company-store-fl-rd-004-refrigeration-coil-replacement-invoice-septemb.docx",
+    "table_index": 11,
+    "rows": 5,
+    "columns": 6,
+    "header": [
+     "Date",
+     "Service activity",
+     "Technician classification",
+     "Hours",
+     "Rate",
+     "Amount"
+    ],
+    "first_rows": [
+     [
+      "September 26, 2023",
+      "Diagnostic inspection, isolation, and access-panel",
+      "Refrigeration service labor",
+      "2.0",
+      "$185/hour",
+      "$370"
+     ],
+     [
+      "September 26, 2023",
+      "Refrigerated prep-table coil replacement and seale",
+      "Refrigeration service labor",
+      "4.5",
+      "$185/hour",
+      "$832.50"
+     ]
+    ],
+    "introduced_by": "8. Labor and Service Time Record",
+    "summary": "5 rows x 6 columns: Date, Service activity, Technician classification, Hours, Rate, Amount",
+    "link": {
+     "doc_id": 34173,
+     "preview": "http://localhost:8765/view/34173?q=%22Date%22"
+    }
+   },
+   {
+    "doc_id": 34172,
+    "file_name": "company-store-ct-rd-003-hvac-emergency-repair-invoice-october-2023.docx",
+    "table_index": 11,
+    "rows": 14,
+    "columns": 2,
+    "header": [
+     "Facilities Record Field",
+     "Detail"
+    ],
+    "first_rows": [
+     [
+      "Document Title",
+      "Company Store CT-RD-003 HVAC Emergency Repair Invo"
+     ],
+     [
+      "Document Date / Effective Date",
+      "October 20, 2023"
+     ]
+    ],
+    "introduced_by": "Facilities Records Filing Block",
+    "summary": "14 rows x 2 columns: Facilities Record Field, Detail",
+    "link": {
+     "doc_id": 34172,
+     "preview": "http://localhost:8765/view/34172?q=%22Facilities+Record+Field%22"
+    }
+   },
+   {
+    "doc_id": 34172,
+    "file_name": "company-store-ct-rd-003-hvac-emergency-repair-invoice-october-2023.docx",
+    "table_index": 8,
+    "rows": 13,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Description / Detail"
+    ],
+    "first_rows": [
+     [
+      "Equipment Serviced",
+      "Rooftop HVAC unit / RTU serving company-operated t"
+     ],
+     [
+      "Equipment Location",
+      "Rooftop, 1440 Barnum Avenue, Stratford, CT 06614"
+     ]
+    ],
+    "introduced_by": "Equipment and Materials Detail",
+    "summary": "13 rows x 2 columns: Item, Description / Detail",
+    "link": {
+     "doc_id": 34172,
+     "preview": "http://localhost:8765/view/34172?q=%22Item%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": [
+   {
+    "header": [
+     "line",
+     "description",
+     "amount"
+    ],
+    "documents": 2
+   }
+  ]
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 34172,
+   "file_name": "company-store-ct-rd-003-hvac-emergency-repair-invoice-october-2023.docx",
+   "type": "docx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/9.0 Real Estate Facilities Environmental and Permits/9.3 Environmental and Facilities Conditions/company-store-ct-rd-003-hvac-emergency-repair-invoice-october-2023.docx",
+   "preview": "http://localhost:8765/view/34172"
+  },
+  {
+   "doc_id": 34173,
+   "file_name": "company-store-fl-rd-004-refrigeration-coil-replacement-invoice-septemb.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/9.0 Real Estate Facilities Environmental and Permits/9.3 Environmental and Facilities Conditions/company-store-fl-rd-004-refrigeration-coil-replacement-invoice-septemb.docx",
+   "preview": "http://localhost:8765/view/34173"
+  }
+ ],
+ "search_text": "company store restaurant-pe-buyout 9.0 Real Estate Facilities Environmental and Permits/9.3 Environmental and Facilities Conditions 2 documents (2 docx) in “9.0 Real Estate Facilities Environmental and Permits/9.3 Environmental and Facilities Conditions” share the phrase “company store”. Companies named in many of them: Franchise World Headquarters, LLC. Common headings: FRANCHISE WORLD HEADQUARTERS, LLC. Wording they share: “Facilities maintenance invoice and work order” They contain 44 dollar amounts, from $100 to $5,690, and 1 percentages. 31 tables in 2 documents; a layout with columns line, description, amount repeats in 2 documents. They differ in their subject matter: for example company-store-ct-rd-003-hvac-emergency-repair-invoice-octobe stands out for hvac, rooftop, emergency, shoreline. repair invoice october work order refrigeration service equipment milford prepared Franchise World Headquarters, LLC FRANCHISE WORLD HEADQUARTERS, LLC"
+}

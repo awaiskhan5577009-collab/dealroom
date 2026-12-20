@@ -1,0 +1,519 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/7-0-commercial-contracts-and-market-access-7-6-promotional-materials-and-patient/fulfillment-register",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "7.0 Commercial Contracts and Market Access/7.6 Promotional Materials and Patient Support Programs",
+ "cluster_phrase": "fulfillment register",
+ "cluster_slug": "fulfillment-register",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “7.0 Commercial Contracts and Market Access/7.6 Promotional Materials and Patient Support Programs” share the phrase “fulfillment register”. Sheets they share: Workbook Header, Shipment Register, Material Master. 2 workbooks with 2 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example cerviax-biomarker-education-fulfillment-register-2023-h1.xls stands out for gmbh, education, clinical, site.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "header",
+   "field",
+   "text",
+   "value",
+   "date",
+   "title",
+   "cerviax",
+   "commercial",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Workbook Header",
+    "workbooks": 2
+   },
+   {
+    "name": "Shipment Register",
+    "workbooks": 2
+   },
+   {
+    "name": "Material Master",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Version",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Product",
+    "workbooks": 2
+   },
+   {
+    "name": "Material Code",
+    "workbooks": 2
+   },
+   {
+    "name": "List Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Description",
+    "workbooks": 2
+   },
+   {
+    "name": "Audience",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 11302,
+   "largest": 18189
+  },
+  "per_document": [
+   {
+    "doc_id": 25813,
+    "file_name": "cerviax-biomarker-education-fulfillment-register-2023-h1.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "gmbh",
+     "education",
+     "clinical",
+     "site",
+     "international",
+     "euromed",
+     "number",
+     "pathology"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics International GmbH",
+      "EuroMed Fulfillment GmbH"
+     ],
+     "sheets": [
+      "Country Summary",
+      "Material Summary",
+      "Month Channel Summary",
+      "Validation Lists"
+     ]
+    }
+   },
+   {
+    "doc_id": 25898,
+    "file_name": "oncology-portfolio-congress-literature-fulfillment-register-asco-and-e.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "medical",
+     "congress",
+     "confirmed",
+     "asco",
+     "logistics",
+     "congressdirect",
+     "booth",
+     "information"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics, Inc.",
+      "CongressDirect Medical Logistics LLC"
+     ],
+     "sheets": [
+      "Event Material Totals",
+      "Destination Summary",
+      "Receipt Log",
+      "Summary Dashboard"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 2,
+  "formula_status": {
+   "computed": 2
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 25813,
+    "file_name": "cerviax-biomarker-education-fulfillment-register-2023-h1.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Workbook Header",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25813,
+       "preview": "http://localhost:8765/view/25813",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25813&idx=0"
+      }
+     },
+     {
+      "name": "Material Master",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Material Code",
+       "Version",
+       "Description",
+       "Product",
+       "Biomarker",
+       "Audience",
+       "Primary Channel",
+       "Start Month (month)"
+      ],
+      "link": {
+       "doc_id": 25813,
+       "preview": "http://localhost:8765/view/25813",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25813&idx=1"
+      }
+     },
+     {
+      "name": "Shipment Register",
+      "rows": 19,
+      "columns": 14,
+      "headers": [
+       "Register Line No.",
+       "Regional Owner",
+       "Fulfillment Vendor",
+       "Material Code",
+       "Version",
+       "Description",
+       "Country",
+       "Audience"
+      ],
+      "link": {
+       "doc_id": 25813,
+       "preview": "http://localhost:8765/view/25813",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25813&idx=2"
+      }
+     },
+     {
+      "name": "Country Summary",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Country",
+       "CVX-HCP-TF-2301 Qty (formula/number)",
+       "CVX-SITE-2302 Qty (formula/number)",
+       "CVX-PAT-INFO-2301 Qty (formula/number)",
+       "Total H1 Quantity (formula/number)",
+       "Share of H1 Quantity (formula/percent)"
+      ],
+      "link": {
+       "doc_id": 25813,
+       "preview": "http://localhost:8765/view/25813",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25813&idx=3"
+      }
+     },
+     {
+      "name": "Material Summary",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Material Code",
+       "Version",
+       "Description",
+       "Germany Qty (formula/number)",
+       "France Qty (formula/number)",
+       "Italy Qty (formula/number)",
+       "Spain Qty (formula/number)",
+       "Netherlands Qty (formula/number)"
+      ],
+      "link": {
+       "doc_id": 25813,
+       "preview": "http://localhost:8765/view/25813",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25813&idx=4"
+      }
+     },
+     {
+      "name": "Month Channel Summary",
+      "rows": 7,
+      "columns": 5,
+      "headers": [
+       "Shipment Month (month)",
+       "Channel",
+       "Audience",
+       "Shipment Lines (formula/number)",
+       "Shipment Quantity (formula/number)"
+      ],
+      "link": {
+       "doc_id": 25813,
+       "preview": "http://localhost:8765/view/25813",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25813&idx=5"
+      }
+     },
+     {
+      "name": "Validation Lists",
+      "rows": 25,
+      "columns": 4,
+      "headers": [
+       "List Name",
+       "List Value",
+       "Sort Order",
+       "Use In Sheet/Column"
+      ],
+      "link": {
+       "doc_id": 25813,
+       "preview": "http://localhost:8765/view/25813",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25813&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 2
+    },
+    "formulas": [
+     {
+      "sheet": "Workbook Header",
+      "sheet_index": 0,
+      "cell": "B11",
+      "formula": "=SUM('Shipment Register'!J:J)",
+      "status": "computed",
+      "result": "9975",
+      "link": {
+       "doc_id": 25813,
+       "preview": "http://localhost:8765/view/25813",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25813&idx=0"
+      }
+     },
+     {
+      "sheet": "Workbook Header",
+      "sheet_index": 0,
+      "cell": "B12",
+      "formula": "=COUNTA('Shipment Register'!A:A)-1",
+      "status": "computed",
+      "result": "18",
+      "link": {
+       "doc_id": 25813,
+       "preview": "http://localhost:8765/view/25813",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25813&idx=0"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 25898,
+    "file_name": "oncology-portfolio-congress-literature-fulfillment-register-asco-and-e.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Workbook Header",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 25898,
+       "preview": "http://localhost:8765/view/25898",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25898&idx=0"
+      }
+     },
+     {
+      "name": "Shipment Register",
+      "rows": 25,
+      "columns": 15,
+      "headers": [
+       "Shipment Line ID",
+       "Event",
+       "Event Month",
+       "Shipment Destination",
+       "Material Code",
+       "Version",
+       "Product",
+       "Material Description"
+      ],
+      "link": {
+       "doc_id": 25898,
+       "preview": "http://localhost:8765/view/25898",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25898&idx=1"
+      }
+     },
+     {
+      "name": "Material Master",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Material Code",
+       "Version",
+       "Product",
+       "Audience",
+       "Material Description",
+       "Material Format",
+       "Congress Use",
+       "Record Folder"
+      ],
+      "link": {
+       "doc_id": 25898,
+       "preview": "http://localhost:8765/view/25898",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25898&idx=2"
+      }
+     },
+     {
+      "name": "Event Material Totals",
+      "rows": 9,
+      "columns": 13,
+      "headers": [
+       "Event",
+       "Material Code",
+       "Version",
+       "Product",
+       "Audience",
+       "Material Description",
+       "Total Shipment Quantity",
+       "Booth Literature Qty"
+      ],
+      "link": {
+       "doc_id": 25898,
+       "preview": "http://localhost:8765/view/25898",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25898&idx=3"
+      }
+     },
+     {
+      "name": "Destination Summary",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Event",
+       "Shipment Destination",
+       "Shipment Quantity Total",
+       "Shipment Line Count",
+       "Congress Logistics Vendor",
+       "Receipt Confirmation Status"
+      ],
+      "link": {
+       "doc_id": 25898,
+       "preview": "http://localhost:8765/view/25898",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25898&idx=4"
+      }
+     },
+     {
+      "name": "Receipt Log",
+      "rows": 25,
+      "columns": 13,
+      "headers": [
+       "Shipment Line ID",
+       "Event",
+       "Shipment Destination",
+       "Material Code",
+       "Version",
+       "Product",
+       "Shipment Quantity",
+       "Shipment Date"
+      ],
+      "link": {
+       "doc_id": 25898,
+       "preview": "http://localhost:8765/view/25898",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25898&idx=5"
+      }
+     },
+     {
+      "name": "Summary Dashboard",
+      "rows": 14,
+      "columns": 4,
+      "headers": [
+       "Summary Metric",
+       "ASCO 2023",
+       "EHA 2023",
+       "Grand Total"
+      ],
+      "link": {
+       "doc_id": 25898,
+       "preview": "http://localhost:8765/view/25898",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25898&idx=6"
+      }
+     },
+     {
+      "name": "Lookup Lists",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 25898,
+       "preview": "http://localhost:8765/view/25898",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25898&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25813,
+   "file_name": "cerviax-biomarker-education-fulfillment-register-2023-h1.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.6 Promotional Materials and Patient Support Programs/cerviax-biomarker-education-fulfillment-register-2023-h1.xlsx",
+   "preview": "http://localhost:8765/view/25813"
+  },
+  {
+   "doc_id": 25898,
+   "file_name": "oncology-portfolio-congress-literature-fulfillment-register-asco-and-e.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.6 Promotional Materials and Patient Support Programs/oncology-portfolio-congress-literature-fulfillment-register-asco-and-e.xlsx",
+   "preview": "http://localhost:8765/view/25898"
+  }
+ ],
+ "search_text": "fulfillment register pharma-pipeline-acquisition 7.0 Commercial Contracts and Market Access/7.6 Promotional Materials and Patient Support Programs 2 documents (2 xlsx) in “7.0 Commercial Contracts and Market Access/7.6 Promotional Materials and Patient Support Programs” share the phrase “fulfillment register”. Sheets they share: Workbook Header, Shipment Register, Material Master. 2 workbooks with 2 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example cerviax-biomarker-education-fulfillment-register-2023-h1.xls stands out for gmbh, education, clinical, site. workbook header field text value date title cerviax commercial effective"
+}

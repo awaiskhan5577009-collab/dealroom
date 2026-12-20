@@ -1,0 +1,753 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/9-0-employment-and-benefits-9-1-employee-census-and-employment-agreements/census-and",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "9.0 Employment and Benefits/9.1 Employee Census and Employment Agreements",
+ "cluster_phrase": "census and",
+ "cluster_slug": "census-and",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “9.0 Employment and Benefits/9.1 Employee Census and Employment Agreements” share the phrase “census and”. Companies named in many of them: Sentinel Cloud Security, Inc. Sheets they share: Data Dictionary, Control Totals. 2 workbooks with 22 formulas (13 agree with the number beside them, 0 differ). They differ in their subject matter: for example global-hris-location-census-and-onboarding-summary-january-2 stands out for global, personnel, acknowledgment, singapore.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "notes",
+   "sentinel",
+   "hris",
+   "site",
+   "location"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data Dictionary",
+    "workbooks": 2
+   },
+   {
+    "name": "Control Totals",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "state",
+    "workbooks": 2
+   },
+   {
+    "name": "source_sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "office_address",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "location_type",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "data_type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2025",
+   "2025"
+  ],
+  "size_chars": {
+   "smallest": 39395,
+   "largest": 45034
+  },
+  "per_document": [
+   {
+    "doc_id": 6012,
+    "file_name": "global-hris-location-census-and-onboarding-summary-january-2025.xlsx",
+    "date": "2025",
+    "distinct_terms": [
+     "global",
+     "personnel",
+     "acknowledgment",
+     "singapore",
+     "india",
+     "israel",
+     "roll",
+     "aviv"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud Israel Ltd.",
+      "Sentinel Cloud UK Ltd.",
+      "Sentinel Cloud Singapore Pte. Ltd."
+     ],
+     "sheets": [
+      "Report Header",
+      "Global Location Census",
+      "Onboarding Summary Roll-Up",
+      "Source Location Mapping"
+     ]
+    }
+   },
+   {
+    "doc_id": 6157,
+    "file_name": "u-s-employee-census-and-workforce-movement-snapshot-january-march-2025.xlsx",
+    "date": "2025",
+    "distinct_terms": [
+     "movement",
+     "workforce",
+     "project",
+     "focus",
+     "terminated",
+     "engineer",
+     "reduction",
+     "force"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Employee Census",
+      "Site Summary",
+      "State Population"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 22,
+  "formula_status": {
+   "computed": 6,
+   "ok": 13,
+   "unsupported": 3
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 6256,
+    "refs": 14,
+    "link": {
+     "doc_id": 6256,
+     "preview": "http://localhost:8765/view/6256"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 6012,
+    "file_name": "global-hris-location-census-and-onboarding-summary-january-2025.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Report Header",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 6012,
+       "preview": "http://localhost:8765/view/6012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6012&idx=0"
+      }
+     },
+     {
+      "name": "Global Location Census",
+      "rows": 10,
+      "columns": 14,
+      "headers": [
+       "employer_entity",
+       "country",
+       "state_or_region",
+       "city",
+       "office_address",
+       "work_location_code",
+       "active_employee_count",
+       "worker_population_scope"
+      ],
+      "link": {
+       "doc_id": 6012,
+       "preview": "http://localhost:8765/view/6012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6012&idx=1"
+      }
+     },
+     {
+      "name": "Onboarding Summary Roll-Up",
+      "rows": 8,
+      "columns": 15,
+      "headers": [
+       "source_detail_export",
+       "source_system",
+       "employer_entity",
+       "work_location_codes_covered",
+       "source_export_population",
+       "active_employee_count_in_location_census",
+       "source_detail_row_count",
+       "worker_population_scope"
+      ],
+      "link": {
+       "doc_id": 6012,
+       "preview": "http://localhost:8765/view/6012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6012&idx=2"
+      }
+     },
+     {
+      "name": "Source Location Mapping",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "source_detail_export",
+       "source_sheet_name",
+       "source_location_field",
+       "source_location_value",
+       "source_population_filter",
+       "work_location_code",
+       "mapped_office_address",
+       "mapped_active_employee_count"
+      ],
+      "link": {
+       "doc_id": 6012,
+       "preview": "http://localhost:8765/view/6012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6012&idx=3"
+      }
+     },
+     {
+      "name": "Country and Employer Summary",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "employer_entity",
+       "country",
+       "work_location_count",
+       "work_location_codes",
+       "active_employee_count",
+       "primary_functions_represented",
+       "source_detail_exports",
+       "as_of_date"
+      ],
+      "link": {
+       "doc_id": 6012,
+       "preview": "http://localhost:8765/view/6012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6012&idx=4"
+      }
+     },
+     {
+      "name": "U.S. Location Detail",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "u_s_location_group",
+       "state",
+       "city_or_remote_description",
+       "office_address_or_remote_description",
+       "work_location_code",
+       "active_employee_count",
+       "source_detail_export",
+       "source_detail_filter"
+      ],
+      "link": {
+       "doc_id": 6012,
+       "preview": "http://localhost:8765/view/6012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6012&idx=5"
+      }
+     },
+     {
+      "name": "Location Code Reference",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "work_location_code",
+       "employer_entity",
+       "country",
+       "state_or_region",
+       "city",
+       "canonical_office_address",
+       "source_work_location_value",
+       "location_type"
+      ],
+      "link": {
+       "doc_id": 6012,
+       "preview": "http://localhost:8765/view/6012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6012&idx=6"
+      }
+     },
+     {
+      "name": "Source Export Crosswalk",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "source_detail_export",
+       "source_system",
+       "primary_source_sheet",
+       "source_detail_row_count",
+       "active_employee_count_contributed",
+       "work_location_codes_contributed",
+       "population_basis",
+       "folder"
+      ],
+      "link": {
+       "doc_id": 6012,
+       "preview": "http://localhost:8765/view/6012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6012&idx=7"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 45,
+      "columns": 7,
+      "headers": [
+       "sheet",
+       "column_name",
+       "data_type",
+       "required_field",
+       "allowed_values_or_rule",
+       "description",
+       "source_or_derivation"
+      ],
+      "link": {
+       "doc_id": 6012,
+       "preview": "http://localhost:8765/view/6012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6012&idx=8"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 20,
+      "columns": 5,
+      "headers": [
+       "control_item",
+       "workbook_formula_or_logic",
+       "displayed_value",
+       "source_sheet",
+       "control_basis"
+      ],
+      "link": {
+       "doc_id": 6012,
+       "preview": "http://localhost:8765/view/6012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6012&idx=9"
+      }
+     },
+     {
+      "name": "Sources and Retention",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "source_or_artifact",
+       "description",
+       "applies_to",
+       "administrator",
+       "retention_location",
+       "workbook_treatment",
+       "record_count_logic"
+      ],
+      "link": {
+       "doc_id": 6012,
+       "preview": "http://localhost:8765/view/6012",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6012&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 6157,
+    "file_name": "u-s-employee-census-and-workforce-movement-snapshot-january-march-2025.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=0"
+      }
+     },
+     {
+      "name": "Employee Census",
+      "rows": 24,
+      "columns": 18,
+      "headers": [
+       "Employee ID",
+       "Legal Name",
+       "Employer",
+       "Work Location",
+       "work_state",
+       "Department",
+       "Job Function",
+       "Job Title"
+      ],
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=1"
+      }
+     },
+     {
+      "name": "Site Summary",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Site",
+       "Office Address",
+       "Location Type",
+       "Functions",
+       "Employees",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=2"
+      }
+     },
+     {
+      "name": "State Population",
+      "rows": 8,
+      "columns": 5,
+      "headers": [
+       "State / Work State",
+       "Population Description",
+       "Work Location Group",
+       "Employees",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=3"
+      }
+     },
+     {
+      "name": "Site Denominator",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Site Denominator Group",
+       "Location",
+       "Employees",
+       "Source Date",
+       "Source Sheet",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=4"
+      }
+     },
+     {
+      "name": "California HRIS Onboarding",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "Employee ID",
+       "Legal Name",
+       "Employer",
+       "work_state",
+       "Office Location",
+       "Work Location Address",
+       "Department",
+       "Job Title"
+      ],
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=5"
+      }
+     },
+     {
+      "name": "Remote Employee Detail",
+      "rows": 6,
+      "columns": 16,
+      "headers": [
+       "Employee ID",
+       "Legal Name",
+       "Employer",
+       "Remote State",
+       "Work Location",
+       "Work Location Category",
+       "Department",
+       "Job Title"
+      ],
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=6"
+      }
+     },
+     {
+      "name": "Restrictive Covenant Population",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Population Group",
+       "Status",
+       "Work State",
+       "Work Location",
+       "Office Address",
+       "Function Group",
+       "Count",
+       "Form Code"
+      ],
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=7"
+      }
+     },
+     {
+      "name": "HR Signature Export",
+      "rows": 15,
+      "columns": 17,
+      "headers": [
+       "Signer Identifier",
+       "Signer Legal Name",
+       "Signer Status",
+       "Work Location",
+       "State",
+       "Office",
+       "Department or Function",
+       "Form Code"
+      ],
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=8"
+      }
+     },
+     {
+      "name": "Jan31 2025 SF Census",
+      "rows": 3,
+      "columns": 14,
+      "headers": [
+       "Employee ID",
+       "Legal Name",
+       "Employer",
+       "Work Location",
+       "Office Address",
+       "work_state",
+       "Department",
+       "Job Function"
+      ],
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=9"
+      }
+     },
+     {
+      "name": "Workforce Movement",
+      "rows": 57,
+      "columns": 16,
+      "headers": [
+       "Movement Event Name",
+       "Employee ID",
+       "Legal Name",
+       "Employer",
+       "Work Location",
+       "work_state",
+       "Department",
+       "Job Title"
+      ],
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=10"
+      }
+     },
+     {
+      "name": "Payroll Benefits Summary",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Population",
+       "Formula / Derivation",
+       "Value",
+       "Currency / Unit",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 6,
+     "ok": 13,
+     "unsupported": 3
+    },
+    "formulas": [
+     {
+      "sheet": "Payroll Benefits Summary",
+      "sheet_index": 11,
+      "cell": "C2",
+      "formula": "=COUNTIFS('Workforce Movement'!$A:$A,\"Project Focus\",'Workforce Movement'!$E:$E,\"535 Mission Street, Suite 1400, San Francisco, CA\")",
+      "status": "ok",
+      "result": "56",
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=11"
+      }
+     },
+     {
+      "sheet": "Payroll Benefits Summary",
+      "sheet_index": 11,
+      "cell": "C3",
+      "formula": "=SUM('Workforce Movement'!$M$2:$M$57)",
+      "status": "ok",
+      "result": "92400 (92,400)",
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=11"
+      }
+     },
+     {
+      "sheet": "Payroll Benefits Summary",
+      "sheet_index": 11,
+      "cell": "C4",
+      "formula": "=COUNTIF('Workforce Movement'!$N$2:$N$57,\"Yes\")",
+      "status": "ok",
+      "result": "52",
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=11"
+      }
+     },
+     {
+      "sheet": "Payroll Benefits Summary",
+      "sheet_index": 11,
+      "cell": "C6",
+      "formula": "=52*1150",
+      "status": "ok",
+      "result": "59800 (59,800)",
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=11"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 12,
+      "cell": "C6",
+      "formula": "=COUNTIF('Employee Census'!$D:$D,\"Remote U.S.\")",
+      "status": "ok",
+      "result": "5",
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=12"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 12,
+      "cell": "C7",
+      "formula": "=COUNTIF('Remote Employee Detail'!$D:$D,\"CO\")",
+      "status": "ok",
+      "result": "2",
+      "link": {
+       "doc_id": 6157,
+       "preview": "http://localhost:8765/view/6157",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=6157&idx=12"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 6012,
+   "file_name": "global-hris-location-census-and-onboarding-summary-january-2025.xlsx",
+   "type": "xlsx",
+   "date": "2025",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/9.0 Employment and Benefits/9.1 Employee Census and Employment Agreements/global-hris-location-census-and-onboarding-summary-january-2025.xlsx",
+   "preview": "http://localhost:8765/view/6012"
+  },
+  {
+   "doc_id": 6157,
+   "file_name": "u-s-employee-census-and-workforce-movement-snapshot-january-march-2025.xlsx",
+   "type": "xlsx",
+   "date": "2025",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/9.0 Employment and Benefits/9.1 Employee Census and Employment Agreements/u-s-employee-census-and-workforce-movement-snapshot-january-march-2025.xlsx",
+   "preview": "http://localhost:8765/view/6157"
+  }
+ ],
+ "search_text": "census and cybersecurity-tuck-in 9.0 Employment and Benefits/9.1 Employee Census and Employment Agreements 2 documents (2 xlsx) in “9.0 Employment and Benefits/9.1 Employee Census and Employment Agreements” share the phrase “census and”. Companies named in many of them: Sentinel Cloud Security, Inc. Sheets they share: Data Dictionary, Control Totals. 2 workbooks with 22 formulas (13 agree with the number beside them, 0 differ). They differ in their subject matter: for example global-hris-location-census-and-onboarding-summary-january-2 stands out for global, personnel, acknowledgment, singapore. field text value date number notes sentinel hris site location Sentinel Cloud Security, Inc."
+}

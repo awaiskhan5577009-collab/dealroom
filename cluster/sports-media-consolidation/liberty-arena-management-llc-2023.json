@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "sports-media-consolidation",
+ "company": "Liberty Arena Management LLC",
+ "company_names_in_group": ["Liberty Arena Management LLC"],
+ "year": 2023,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 1, "rows": 25, "formulas": 0, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 0, "most_common_sheet_names": [["Control & Event Summary", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":36399,"file_name":"ironhold-weekly-broadcast-philadelphia-2023-09-19-production-schedule-.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/6.0 Material Commercial Contracts/6.4 Venues Touring and Live Event Operations/ironhold-weekly-broadcast-philadelphia-2023-09-19-production-schedule-.xlsx","sheet_count":1,"formulas":0,"formulas_that_differ":0,"sheets":[{"index":0,"name":"Control & Event Summary","rows":25,"columns":6,"column_headers":["Field","Value (mixed)","Unit / Format","Named Range","Linked Sheet / Cell","Notes"],"formulas":0,"formulas_that_differ":0}],"sheet_links":[]}
+ ]
+}

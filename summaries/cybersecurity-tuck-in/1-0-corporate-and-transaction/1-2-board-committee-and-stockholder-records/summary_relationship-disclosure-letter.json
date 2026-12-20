@@ -1,0 +1,280 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/1-0-corporate-and-transaction-1-2-board-committee-and-stockholder-records/relationship-disclosure-letter",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "1.0 Corporate and Transaction/1.2 Board Committee and Stockholder Records",
+ "cluster_phrase": "relationship disclosure letter",
+ "cluster_slug": "relationship-disclosure-letter",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “1.0 Corporate and Transaction/1.2 Board Committee and Stockholder Records” share the phrase “relationship disclosure letter”. Companies named in many of them: Sentinel Cloud Security, Inc., Helios Cloud Holdings, Inc. Common headings: March 12, 2025. Wording they share: “Board of Directors Sentinel Cloud Security, Inc. 38 West 26th Street, 14th Floor New York, NY 10010” They contain 3 dollar amounts, from $4.2M to $9.5M, and 0 percentages. 2 tables in 2 documents. They differ in their subject matter: for example bridgepoint-allen-partners-relationship-disclosure-letter.do stands out for partners, bridgepoint, allen, twenty.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "york",
+   "march",
+   "board",
+   "directors",
+   "sentinel",
+   "cloud",
+   "security",
+   "west",
+   "street",
+   "floor"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [
+   {
+    "heading": "March 12, 2025",
+    "documents": 2,
+    "link": {
+     "doc_id": 3027,
+     "preview": "http://localhost:8765/view/3027?q=%22March+12+2025%22",
+     "line": 3
+    }
+   }
+  ],
+  "sentences": [
+   {
+    "text": "Board of Directors Sentinel Cloud Security, Inc. 38 West 26th Street, 14th Floor New York, NY 10010",
+    "documents": 2,
+    "link": {
+     "doc_id": 3027,
+     "preview": "http://localhost:8765/view/3027?q=%22Board+of+Directors+Sentinel+Cloud+Security+Inc.+38%22",
+     "line": 4
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Helios Cloud Holdings, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 3989,
+   "largest": 7252
+  },
+  "per_document": [
+   {
+    "doc_id": 3027,
+    "file_name": "bridgepoint-allen-partners-relationship-disclosure-letter.docx",
+    "date": null,
+    "distinct_terms": [
+     "partners",
+     "bridgepoint",
+     "allen",
+     "twenty",
+     "four",
+     "acquisition",
+     "principal",
+     "material"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Investment banking, financing, lending, principal investment",
+      "Investment banking, financing, lending, principal investment",
+      "Investment banking, financing, lending, principal investment",
+      "BRIDGEPOINT ALLEN PARTNERS"
+     ],
+     "numbers": [],
+     "companies": [
+      "Gardenia Acquisition Sub, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 3056,
+    "file_name": "vantage-morgan-co-relationship-disclosure-letter.docx",
+    "date": null,
+    "distinct_terms": [
+     "vantage",
+     "morgan",
+     "growth",
+     "received",
+     "fees",
+     "verdana",
+     "ventures",
+     "fund"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "VANTAGE MORGAN & CO."
+     ],
+     "numbers": [
+      "$9,500,000",
+      "$7,800,000",
+      "$4,200,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 8,
+   "money": 3
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$9,500,000",
+    "context": "$9,500,000",
+    "link": {
+     "doc_id": 3056,
+     "preview": "http://localhost:8765/view/3056?q=%229500000%22",
+     "line": 18
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$7,800,000",
+    "context": "$7,800,000",
+    "link": {
+     "doc_id": 3056,
+     "preview": "http://localhost:8765/view/3056?q=%227800000%22",
+     "line": 23
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4,200,000",
+    "context": "$4,200,000",
+    "link": {
+     "doc_id": 3056,
+     "preview": "http://localhost:8765/view/3056?q=%224200000%22",
+     "line": 28
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$4.2M",
+   "$9.5M"
+  ]
+ },
+ "tables": {
+  "count": 2,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 3027,
+    "file_name": "bridgepoint-allen-partners-relationship-disclosure-letter.docx",
+    "table_index": 0,
+    "rows": 4,
+    "columns": 5,
+    "header": [
+     "Reviewed Party",
+     "Role in Proposed Transaction",
+     "Relationship Review Period",
+     "Relationship Categories Reviewed",
+     "Disclosure"
+    ],
+    "first_rows": [
+     [
+      "Sentinel Cloud Security, Inc.",
+      "Client; target company; board recipient",
+      "Prior twenty-four (24) months ending March 12, 202",
+      "Investment banking, financing, lending, principal ",
+      "No material relationships other than Bridgepoint A"
+     ],
+     [
+      "Helios Cloud Holdings, Inc.",
+      "Proposed acquirer",
+      "Prior twenty-four (24) months ending March 12, 202",
+      "Investment banking, financing, lending, principal ",
+      "No material relationships other than Bridgepoint A"
+     ]
+    ],
+    "introduced_by": "The following table summarizes the relationship review described above:",
+    "summary": "4 rows x 5 columns: Reviewed Party, Role in Proposed Transaction, Relationship Review Period, Relationship Categories Reviewed, Disclosure",
+    "link": {
+     "doc_id": 3027,
+     "preview": "http://localhost:8765/view/3027?q=%22Reviewed+Party%22"
+    }
+   },
+   {
+    "doc_id": 3056,
+    "file_name": "vantage-morgan-co-relationship-disclosure-letter.docx",
+    "table_index": 0,
+    "rows": 4,
+    "columns": 5,
+    "header": [
+     "Referenced Sentinel Stockholder",
+     "Relationship Party",
+     "Period Covered",
+     "Fees Received by Vantage Morgan in Prior 24 Months",
+     "Disclosure Note"
+    ],
+    "first_rows": [
+     [
+      "Verdana Growth Fund",
+      "Verdana Growth Fund and its affiliates",
+      "Prior 24 months ending March 12, 2025",
+      "$9,500,000",
+      "Aggregate fees received by Vantage Morgan from Ver"
+     ],
+     [
+      "Crestline Growth Equity",
+      "Crestline Growth Equity and its affiliates",
+      "Prior 24 months ending March 12, 2025",
+      "$7,800,000",
+      "Aggregate fees received by Vantage Morgan from Cre"
+     ]
+    ],
+    "introduced_by": "In preparing this disclosure, Vantage Morgan reviewed relationships and fees received during the prior 24 months ending March 12, 2025 with ",
+    "summary": "4 rows x 5 columns: Referenced Sentinel Stockholder, Relationship Party, Period Covered, Fees Received by Vantage Morgan in Prior 24 Months, Disclosure Note",
+    "link": {
+     "doc_id": 3056,
+     "preview": "http://localhost:8765/view/3056?q=%22Referenced+Sentinel+Stockholder%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 3027,
+   "file_name": "bridgepoint-allen-partners-relationship-disclosure-letter.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/1.0 Corporate and Transaction/1.2 Board Committee and Stockholder Records/bridgepoint-allen-partners-relationship-disclosure-letter.docx",
+   "preview": "http://localhost:8765/view/3027"
+  },
+  {
+   "doc_id": 3056,
+   "file_name": "vantage-morgan-co-relationship-disclosure-letter.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/1.0 Corporate and Transaction/1.2 Board Committee and Stockholder Records/vantage-morgan-co-relationship-disclosure-letter.docx",
+   "preview": "http://localhost:8765/view/3056"
+  }
+ ],
+ "search_text": "relationship disclosure letter cybersecurity-tuck-in 1.0 Corporate and Transaction/1.2 Board Committee and Stockholder Records 2 documents (2 docx) in “1.0 Corporate and Transaction/1.2 Board Committee and Stockholder Records” share the phrase “relationship disclosure letter”. Companies named in many of them: Sentinel Cloud Security, Inc., Helios Cloud Holdings, Inc. Common headings: March 12, 2025. Wording they share: “Board of Directors Sentinel Cloud Security, Inc. 38 West 26th Street, 14th Floor New York, NY 10010” They contain 3 dollar amounts, from $4.2M to $9.5M, and 0 percentages. 2 tables in 2 documents. They differ in their subject matter: for example bridgepoint-allen-partners-relationship-disclosure-letter.do stands out for partners, bridgepoint, allen, twenty. york march board directors sentinel cloud security west street floor Sentinel Cloud Security, Inc. Helios Cloud Holdings, Inc. March 12, 2025"
+}

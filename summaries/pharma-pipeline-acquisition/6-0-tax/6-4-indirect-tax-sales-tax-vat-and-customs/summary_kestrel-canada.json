@@ -1,0 +1,1048 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/6-0-tax-6-4-indirect-tax-sales-tax-vat-and-customs/kestrel-canada",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs",
+ "cluster_phrase": "kestrel canada",
+ "cluster_slug": "kestrel-canada",
+ "parent_cluster": "kestrel",
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "xlsx": 2,
+  "docx": 1
+ },
+ "summary": {
+  "text": "3 documents (2 xlsx, 1 docx) in “6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs” share the phrase “kestrel canada”. Companies named in many of them: Kestrel Biotherapeutics Canada Inc., Kestrel Biotherapeutics, Inc. 20 tables in 1 document. 2 workbooks with 24 formulas (18 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-kestrel-canada-patient-support-intercompany-gst-hst-i stands out for patient, uroventix, herantib, support.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "number",
+   "date",
+   "effective",
+   "folder",
+   "indirect",
+   "sales",
+   "customs",
+   "subject",
+   "biotherapeutics"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics Canada Inc.",
+    "documents": 3
+   },
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Reconciliation Item",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Invoice Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Currency",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 21287,
+   "largest": 89480
+  },
+  "per_document": [
+   {
+    "doc_id": 25417,
+    "file_name": "fy2022-kestrel-canada-patient-support-intercompany-gst-hst-invoice-reg.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "patient",
+     "uroventix",
+     "herantib",
+     "support",
+     "reimbursement",
+     "navigation",
+     "invoice",
+     "text"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook_Control",
+      "Parties",
+      "Agreement_Reference",
+      "Quarter_Source_Index"
+     ]
+    }
+   },
+   {
+    "doc_id": 25423,
+    "file_name": "kestrel-canada-and-australia-customs-import-extract-fy2022.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "australia",
+     "gmbh",
+     "finished",
+     "value",
+     "international",
+     "entries",
+     "import",
+     "incoterms"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics Australia Pty Ltd.",
+      "Kestrel Biotherapeutics International GmbH"
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Entity_Roles",
+      "Destination_Affiliates",
+      "All_Import_Entries"
+     ]
+    }
+   },
+   {
+    "doc_id": 25424,
+    "file_name": "kestrel-canada-gst-hst-registration-and-2022-return-file.docx",
+    "date": "2022",
+    "distinct_terms": [
+     "return",
+     "annual",
+     "supplies",
+     "line",
+     "filing",
+     "taxable",
+     "confirmation",
+     "collected"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "June 30, 2023",
+      "Appendix A — GST/HST Registration Profile",
+      "Appendix B — Copy of 2022 GST/HST Annual Return",
+      "Appendix C — CRA Confirmation Page"
+     ],
+     "numbers": [
+      "13%",
+      "15%",
+      "5%",
+      "0%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 11
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [
+   {
+    "text": "13%",
+    "occurrences": 3
+   },
+   {
+    "text": "15%",
+    "occurrences": 3
+   },
+   {
+    "text": "5%",
+    "occurrences": 3
+   },
+   {
+    "text": "0%",
+    "occurrences": 2
+   }
+  ],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 20,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 25424,
+    "file_name": "kestrel-canada-gst-hst-registration-and-2022-return-file.docx",
+    "table_index": 6,
+    "rows": 19,
+    "columns": 2,
+    "header": [
+     "CRA Return Line / Description",
+     "Amount CAD"
+    ],
+    "first_rows": [
+     [
+      "Line 101 — Sales and other revenue / taxable suppl",
+      "61,500,000"
+     ],
+     [
+      "Line 103 — GST/HST collected or collectible",
+      "5,842,500"
+     ]
+    ],
+    "introduced_by": "The annual return computation below presents the filed GST/HST annual return using CRA-style return line descriptions and amounts. All amoun",
+    "summary": "19 rows x 2 columns: CRA Return Line / Description, Amount CAD",
+    "link": {
+     "doc_id": 25424,
+     "preview": "http://localhost:8765/view/25424?q=%22CRA+Return+Line++Description%22"
+    }
+   },
+   {
+    "doc_id": 25424,
+    "file_name": "kestrel-canada-gst-hst-registration-and-2022-return-file.docx",
+    "table_index": 16,
+    "rows": 19,
+    "columns": 2,
+    "header": [
+     "CRA Return Line / Description",
+     "Amount CAD"
+    ],
+    "first_rows": [
+     [
+      "Line 101 — Sales and other revenue / taxable suppl",
+      "61,500,000"
+     ],
+     [
+      "Line 103 — GST/HST collected or collectible",
+      "5,842,500"
+     ]
+    ],
+    "introduced_by": "12.2 Return Lines",
+    "summary": "19 rows x 2 columns: CRA Return Line / Description, Amount CAD",
+    "link": {
+     "doc_id": 25424,
+     "preview": "http://localhost:8765/view/25424?q=%22CRA+Return+Line++Description%22"
+    }
+   },
+   {
+    "doc_id": 25424,
+    "file_name": "kestrel-canada-gst-hst-registration-and-2022-return-file.docx",
+    "table_index": 1,
+    "rows": 15,
+    "columns": 2,
+    "header": [
+     "Section",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "File Summary"
+     ],
+     [
+      "2",
+      "Registrant GST/HST Profile"
+     ]
+    ],
+    "introduced_by": "Table of Contents",
+    "summary": "15 rows x 2 columns: Section, Description",
+    "link": {
+     "doc_id": 25424,
+     "preview": "http://localhost:8765/view/25424?q=%22Section%22"
+    }
+   },
+   {
+    "doc_id": 25424,
+    "file_name": "kestrel-canada-gst-hst-registration-and-2022-return-file.docx",
+    "table_index": 13,
+    "rows": 9,
+    "columns": 3,
+    "header": [
+     "Tab",
+     "Document / Workpaper",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "GST/HST registration profile",
+      "Registrant name, address, GST/HST account and repo"
+     ],
+     [
+      "2",
+      "2022 GST/HST annual return",
+      "Filed annual return for calendar year ended Decemb"
+     ]
+    ],
+    "introduced_by": "The following index identifies the documents and workpapers retained in the GST/HST return file for Kestrel Biotherapeutics Canada Inc. for ",
+    "summary": "9 rows x 3 columns: Tab, Document / Workpaper, Description",
+    "link": {
+     "doc_id": 25424,
+     "preview": "http://localhost:8765/view/25424?q=%22Document++Workpaper%22"
+    }
+   },
+   {
+    "doc_id": 25424,
+    "file_name": "kestrel-canada-gst-hst-registration-and-2022-return-file.docx",
+    "table_index": 0,
+    "rows": 12,
+    "columns": 2,
+    "header": [
+     "Field",
+     "File Information"
+    ],
+    "first_rows": [
+     [
+      "Subject",
+      "Mississauga affiliate GST/HST registration profile"
+     ],
+     [
+      "Folder path",
+      "6.0 Tax/6.4 Indirect Tax, Sales Tax, VAT and Custo"
+     ]
+    ],
+    "introduced_by": "Cover Page",
+    "summary": "12 rows x 2 columns: Field, File Information",
+    "link": {
+     "doc_id": 25424,
+     "preview": "http://localhost:8765/view/25424?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 25424,
+    "file_name": "kestrel-canada-gst-hst-registration-and-2022-return-file.docx",
+    "table_index": 7,
+    "rows": 6,
+    "columns": 4,
+    "header": [
+     "Tax Treatment / Supply Category",
+     "Taxable Supplies CAD",
+     "GST/HST Rate",
+     "GST/HST CAD"
+    ],
+    "first_rows": [
+     [
+      "Ontario HST taxable supplies",
+      "25,000,000",
+      "13%",
+      "3,250,000"
+     ],
+     [
+      "HST participating province supplies",
+      "10,675,000",
+      "15%",
+      "1,601,250"
+     ]
+    ],
+    "introduced_by": "The following schedule supports the taxable supplies reported for the 2022 annual GST/HST reporting period. The total Canadian taxable suppl",
+    "summary": "6 rows x 4 columns: Tax Treatment / Supply Category, Taxable Supplies CAD, GST/HST Rate, GST/HST CAD",
+    "link": {
+     "doc_id": 25424,
+     "preview": "http://localhost:8765/view/25424?q=%22Tax+Treatment++Supply+Category%22"
+    }
+   },
+   {
+    "doc_id": 25424,
+    "file_name": "kestrel-canada-gst-hst-registration-and-2022-return-file.docx",
+    "table_index": 8,
+    "rows": 6,
+    "columns": 4,
+    "header": [
+     "Tax Treatment / Supply Category",
+     "Taxable Supplies CAD",
+     "GST/HST Rate",
+     "GST/HST Collected CAD"
+    ],
+    "first_rows": [
+     [
+      "Ontario HST taxable supplies",
+      "25,000,000",
+      "13%",
+      "3,250,000"
+     ],
+     [
+      "HST participating province supplies",
+      "10,675,000",
+      "15%",
+      "1,601,250"
+     ]
+    ],
+    "introduced_by": "The following schedule reconciles GST/HST collected or collectible by applicable rate category to the amount reported on the filed 2022 GST/",
+    "summary": "6 rows x 4 columns: Tax Treatment / Supply Category, Taxable Supplies CAD, GST/HST Rate, GST/HST Collected CAD",
+    "link": {
+     "doc_id": 25424,
+     "preview": "http://localhost:8765/view/25424?q=%22Tax+Treatment++Supply+Category%22"
+    }
+   },
+   {
+    "doc_id": 25424,
+    "file_name": "kestrel-canada-gst-hst-registration-and-2022-return-file.docx",
+    "table_index": 3,
+    "rows": 11,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "Legal name",
+      "Kestrel Biotherapeutics Canada Inc."
+     ],
+     [
+      "Jurisdiction",
+      "Ontario, Canada"
+     ]
+    ],
+    "introduced_by": "2.1 Legal Entity Identification",
+    "summary": "11 rows x 2 columns: Field, Information",
+    "link": {
+     "doc_id": 25424,
+     "preview": "http://localhost:8765/view/25424?q=%22Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 24,
+  "formula_status": {
+   "computed": 6,
+   "ok": 18
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 25417,
+    "file_name": "fy2022-kestrel-canada-patient-support-intercompany-gst-hst-invoice-reg.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 21,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 25417,
+       "preview": "http://localhost:8765/view/25417",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25417&idx=0"
+      }
+     },
+     {
+      "name": "Parties",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "Party Role",
+       "Full Legal Name",
+       "Short Name",
+       "Entity Type",
+       "Jurisdiction",
+       "Parent",
+       "Address Type",
+       "Address"
+      ],
+      "link": {
+       "doc_id": 25417,
+       "preview": "http://localhost:8765/view/25417",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25417&idx=1"
+      }
+     },
+     {
+      "name": "Agreement_Reference",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Reference Item",
+       "Agreement / Source",
+       "Referenced Content",
+       "Provider",
+       "Recipient / Payer",
+       "Products",
+       "Workbook Application",
+       "Rate / Value"
+      ],
+      "link": {
+       "doc_id": 25417,
+       "preview": "http://localhost:8765/view/25417",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25417&idx=2"
+      }
+     },
+     {
+      "name": "Quarter_Source_Index",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Period",
+       "Source Workbook",
+       "Effective Date",
+       "Invoice Population",
+       "Invoice Count",
+       "Invoice Total CAD",
+       "GST/HST Charged CAD",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 25417,
+       "preview": "http://localhost:8765/view/25417",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25417&idx=3"
+      }
+     },
+     {
+      "name": "Invoice_Register",
+      "rows": 18,
+      "columns": 16,
+      "headers": [
+       "Quarter",
+       "Service Month",
+       "Invoice Number",
+       "Invoice Date",
+       "Service Period Start",
+       "Service Period End",
+       "Invoice Issuer / Service Provider",
+       "Invoice Recipient / Service Payer"
+      ],
+      "link": {
+       "doc_id": 25417,
+       "preview": "http://localhost:8765/view/25417",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25417&idx=4"
+      }
+     },
+     {
+      "name": "Cost_Plus_Support",
+      "rows": 18,
+      "columns": 13,
+      "headers": [
+       "Quarter",
+       "Invoice Number",
+       "Invoice Date",
+       "Products Covered",
+       "Invoice Description",
+       "Currency",
+       "Cost Base before Markup CAD",
+       "Markup Rate"
+      ],
+      "link": {
+       "doc_id": 25417,
+       "preview": "http://localhost:8765/view/25417",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25417&idx=5"
+      }
+     },
+     {
+      "name": "GST_HST_Summary",
+      "rows": 18,
+      "columns": 12,
+      "headers": [
+       "Quarter",
+       "Invoice Number",
+       "Invoice Date",
+       "Invoice Issuer",
+       "Invoice Recipient",
+       "Products Covered",
+       "Invoice Description",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 25417,
+       "preview": "http://localhost:8765/view/25417",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25417&idx=6"
+      }
+     },
+     {
+      "name": "Quarterly_Summary",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "Period",
+       "Invoice Count",
+       "Invoice Population",
+       "Invoice Issuer / Service Provider",
+       "Invoice Recipient / Service Payer",
+       "Products Covered",
+       "Currency",
+       "Cost Base before Markup CAD"
+      ],
+      "link": {
+       "doc_id": 25417,
+       "preview": "http://localhost:8765/view/25417",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25417&idx=7"
+      }
+     },
+     {
+      "name": "Product_Service_Scope",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Product",
+       "Regulatory Asset Identifier",
+       "Service Geography",
+       "Service Category",
+       "Service Provider",
+       "Service Recipient / Payer",
+       "Invoice Coverage Period",
+       "Invoice Coverage"
+      ],
+      "link": {
+       "doc_id": 25417,
+       "preview": "http://localhost:8765/view/25417",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25417&idx=8"
+      }
+     },
+     {
+      "name": "Sample_Invoice_Detail",
+      "rows": 13,
+      "columns": 17,
+      "headers": [
+       "Invoice Number",
+       "Invoice Date",
+       "Issuer Legal Name",
+       "Issuer Address",
+       "Recipient Legal Name",
+       "Recipient Address",
+       "Service Provider",
+       "Service Payer"
+      ],
+      "link": {
+       "doc_id": 25417,
+       "preview": "http://localhost:8765/view/25417",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25417&idx=9"
+      }
+     },
+     {
+      "name": "Invoice_Copies_Index",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "Support Item Type",
+       "Invoice Number",
+       "Invoice Date",
+       "Document Description",
+       "Issuer",
+       "Recipient",
+       "Currency",
+       "Invoice Amount CAD"
+      ],
+      "link": {
+       "doc_id": 25417,
+       "preview": "http://localhost:8765/view/25417",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25417&idx=10"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Reconciliation Item",
+       "Primary Source Sheet",
+       "Primary Value",
+       "Comparison Sheet",
+       "Comparison Value",
+       "Difference",
+       "Formula / Method"
+      ],
+      "link": {
+       "doc_id": 25417,
+       "preview": "http://localhost:8765/view/25417",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25417&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25423,
+    "file_name": "kestrel-canada-and-australia-customs-import-extract-fy2022.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook reference"
+      ],
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=0"
+      }
+     },
+     {
+      "name": "Entity_Roles",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Entity legal name",
+       "Short name",
+       "Jurisdiction",
+       "Workbook role",
+       "Primary address",
+       "Identifier",
+       "Destination country responsibility",
+       "Default currency"
+      ],
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=1"
+      }
+     },
+     {
+      "name": "Destination_Affiliates",
+      "rows": 3,
+      "columns": 7,
+      "headers": [
+       "Destination country",
+       "Destination affiliate",
+       "Reporting entity",
+       "Destination address",
+       "Importer-of-record",
+       "Default currency",
+       "Included product categories"
+      ],
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=2"
+      }
+     },
+     {
+      "name": "All_Import_Entries",
+      "rows": 49,
+      "columns": 24,
+      "headers": [
+       "Entry number",
+       "Import date",
+       "Destination country",
+       "Destination affiliate",
+       "Reporting entity",
+       "Product category",
+       "Product description",
+       "HS code"
+      ],
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=3"
+      }
+     },
+     {
+      "name": "Canada_Entries",
+      "rows": 31,
+      "columns": 19,
+      "headers": [
+       "Entry number",
+       "Import date",
+       "Destination country",
+       "Destination affiliate",
+       "Reporting entity",
+       "Product category",
+       "Product description",
+       "HS code"
+      ],
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=4"
+      }
+     },
+     {
+      "name": "Australia_Entries",
+      "rows": 19,
+      "columns": 19,
+      "headers": [
+       "Entry number",
+       "Import date",
+       "Destination country",
+       "Destination affiliate",
+       "Reporting entity",
+       "Product category",
+       "Product description",
+       "HS code"
+      ],
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=5"
+      }
+     },
+     {
+      "name": "Product_HS_Map",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Product category",
+       "Product description scope",
+       "HS code",
+       "Destination country / countries",
+       "Default customs value currency",
+       "Default duty basis",
+       "Default Incoterms",
+       "Default importer-of-record"
+      ],
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=6"
+      }
+     },
+     {
+      "name": "Supplier_Exporter_Rules",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Consignment type",
+       "Destination country / countries",
+       "Product categories",
+       "Intercompany product supplier",
+       "Exporter / shipper",
+       "Importer-of-record for Canada entries",
+       "Importer-of-record for Australia entries",
+       "Incoterms"
+      ],
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=7"
+      }
+     },
+     {
+      "name": "Commercial_Invoice_Index",
+      "rows": 49,
+      "columns": 14,
+      "headers": [
+       "Commercial invoice reference",
+       "Invoice date",
+       "Shipment date",
+       "Import entry number",
+       "Destination country",
+       "Destination affiliate",
+       "Product category",
+       "Exporter"
+      ],
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=8"
+      }
+     },
+     {
+      "name": "Customs_Value_Summary",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Destination country",
+       "Reporting entity",
+       "Importer-of-record",
+       "Product category",
+       "Supplier / exporter basis",
+       "Currency",
+       "FY2022 customs value",
+       "Entry count formula"
+      ],
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=9"
+      }
+     },
+     {
+      "name": "Duty_Basis_Incoterms",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Destination country",
+       "Product category",
+       "Customs valuation method",
+       "Duty basis field value",
+       "Incoterms field value",
+       "Importer-of-record",
+       "Exporter",
+       "Intercompany product supplier"
+      ],
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=10"
+      }
+     },
+     {
+      "name": "Customs_Value_Reconciliation",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Reconciliation item",
+       "Destination country",
+       "Product category",
+       "Currency",
+       "Expected value",
+       "Calculated formula",
+       "Calculated value",
+       "Variance formula"
+      ],
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 6,
+     "ok": 18
+    },
+    "formulas": [
+     {
+      "sheet": "Customs_Value_Summary",
+      "sheet_index": 9,
+      "cell": "I2",
+      "formula": "=SUMIFS(All_Import_Entries!I:I,All_Import_Entries!C:C,\"Canada\",All_Import_Entries!F:F,\"Finished product\",All_Import_Entries!J:J,\"CAD\")",
+      "status": "ok",
+      "result": "38900000 (38,900,000)",
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=9"
+      }
+     },
+     {
+      "sheet": "Customs_Value_Summary",
+      "sheet_index": 9,
+      "cell": "I3",
+      "formula": "=SUMIFS(All_Import_Entries!I:I,All_Import_Entries!C:C,\"Canada\",All_Import_Entries!F:F,\"Diagnostic and reagent\",All_Import_Entries!J:J,\"CAD\")",
+      "status": "ok",
+      "result": "3800000 (3,800,000)",
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=9"
+      }
+     },
+     {
+      "sheet": "Customs_Value_Summary",
+      "sheet_index": 9,
+      "cell": "I4",
+      "formula": "=SUMIFS(All_Import_Entries!I:I,All_Import_Entries!C:C,\"Canada\",All_Import_Entries!J:J,\"CAD\")",
+      "status": "ok",
+      "result": "42700000 (42,700,000)",
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=9"
+      }
+     },
+     {
+      "sheet": "Customs_Value_Summary",
+      "sheet_index": 9,
+      "cell": "I5",
+      "formula": "=SUMIFS(All_Import_Entries!I:I,All_Import_Entries!C:C,\"Australia\",All_Import_Entries!F:F,\"Clinical-trial material\",All_Import_Entries!J:J,\"AUD\")",
+      "status": "ok",
+      "result": "12400000 (12,400,000)",
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=9"
+      }
+     },
+     {
+      "sheet": "Customs_Value_Summary",
+      "sheet_index": 9,
+      "cell": "I6",
+      "formula": "=SUMIFS(All_Import_Entries!I:I,All_Import_Entries!C:C,\"Australia\",All_Import_Entries!F:F,\"Finished goods and medical-access sample\",All_Import_Entries!J:J,\"AUD\")",
+      "status": "ok",
+      "result": "6200000 (6,200,000)",
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=9"
+      }
+     },
+     {
+      "sheet": "Customs_Value_Summary",
+      "sheet_index": 9,
+      "cell": "I7",
+      "formula": "=SUMIFS(All_Import_Entries!I:I,All_Import_Entries!C:C,\"Australia\",All_Import_Entries!J:J,\"AUD\")",
+      "status": "ok",
+      "result": "18600000 (18,600,000)",
+      "link": {
+       "doc_id": 25423,
+       "preview": "http://localhost:8765/view/25423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25423&idx=9"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25417,
+   "file_name": "fy2022-kestrel-canada-patient-support-intercompany-gst-hst-invoice-reg.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs/fy2022-kestrel-canada-patient-support-intercompany-gst-hst-invoice-reg.xlsx",
+   "preview": "http://localhost:8765/view/25417"
+  },
+  {
+   "doc_id": 25423,
+   "file_name": "kestrel-canada-and-australia-customs-import-extract-fy2022.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs/kestrel-canada-and-australia-customs-import-extract-fy2022.xlsx",
+   "preview": "http://localhost:8765/view/25423"
+  },
+  {
+   "doc_id": 25424,
+   "file_name": "kestrel-canada-gst-hst-registration-and-2022-return-file.docx",
+   "type": "docx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs/kestrel-canada-gst-hst-registration-and-2022-return-file.docx",
+   "preview": "http://localhost:8765/view/25424"
+  }
+ ],
+ "search_text": "kestrel canada pharma-pipeline-acquisition 6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs 3 documents (2 xlsx, 1 docx) in “6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs” share the phrase “kestrel canada”. Companies named in many of them: Kestrel Biotherapeutics Canada Inc., Kestrel Biotherapeutics, Inc. 20 tables in 1 document. 2 workbooks with 24 formulas (18 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-kestrel-canada-patient-support-intercompany-gst-hst-i stands out for patient, uroventix, herantib, support. field number date effective folder indirect sales customs subject biotherapeutics Kestrel Biotherapeutics Canada Inc. Kestrel Biotherapeutics, Inc."
+}

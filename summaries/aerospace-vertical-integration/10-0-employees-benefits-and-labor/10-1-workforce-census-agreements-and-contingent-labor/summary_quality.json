@@ -1,0 +1,738 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/10-0-employees-benefits-and-labor-10-1-workforce-census-agreements-and-contingen/quality",
+ "deal": "aerospace-vertical-integration",
+ "folder": "10.0 Employees Benefits and Labor/10.1 Workforce Census Agreements and Contingent Labor",
+ "cluster_phrase": "quality",
+ "cluster_slug": "quality",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 docx) in “10.0 Employees Benefits and Labor/10.1 Workforce Census Agreements and Contingent Labor” share the phrase “quality”. Companies named in many of them: Trentwood Aerospace Corporation, Prairie Aerostructures Operating LLC. They contain 16 dollar amounts, from $91,520 to $109,200, and 0 percentages. 67 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example plug-event-quality-remediation-contingent-worker-pay-status- stands out for rider, contractor, independent, text.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "date",
+   "number",
+   "title",
+   "plug",
+   "contingent",
+   "worker",
+   "status",
+   "timekeeping",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Trentwood Aerospace Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Prairie Aerostructures Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 74856,
+   "largest": 139862
+  },
+  "per_document": [
+   {
+    "doc_id": 267,
+    "file_name": "plug-event-quality-remediation-contingent-worker-pay-status-and-timeke.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "rider",
+     "contractor",
+     "independent",
+     "text",
+     "detail",
+     "weekly",
+     "extract",
+     "accrual"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00 Cover",
+      "01 Control Assumptions",
+      "02 Parties Sites",
+      "03 Worker Status Extract"
+     ]
+    }
+   },
+   {
+    "doc_id": 304,
+    "file_name": "renton-rework-quality-inspector-assignment-letters-january-february-20.docx",
+    "date": null,
+    "distinct_terms": [
+     "assignment",
+     "travel",
+     "information",
+     "applicable",
+     "authorized",
+     "requirements",
+     "authorization",
+     "letter"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Records Category: offer letter forms and key signed offers",
+      "Records Administration and Standard Form References",
+      "1.  Section 2. Confidentiality Covenant; Protection of Prairie Information.",
+      "3.  Section 4. Information Security, Systems Access, and Electronic Files."
+     ],
+     "numbers": [
+      "$96,720",
+      "$104,000",
+      "$91,520",
+      "$109,200"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 9,
+   "money": 16
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$109,200",
+    "context": "$109,200",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%22109200%22",
+     "line": 213
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$109,200",
+    "context": "$109,200 per year",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%22109200%22",
+     "line": 1532
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$104,000",
+    "context": "$104,000",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%22104000%22",
+     "line": 189
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$104,000",
+    "context": "$104,000 per year",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%22104000%22",
+     "line": 710
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$96,720",
+    "context": "$96,720",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%2296720%22",
+     "line": 177
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$96,720",
+    "context": "$96,720 per year",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%2296720%22",
+     "line": 298
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$91,520",
+    "context": "$91,520",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%2291520%22",
+     "line": 201
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$91,520",
+    "context": "$91,520 per year",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%2291520%22",
+     "line": 1121
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$91,520",
+   "$109,200"
+  ]
+ },
+ "tables": {
+  "count": 67,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 304,
+    "file_name": "renton-rework-quality-inspector-assignment-letters-january-february-20.docx",
+    "table_index": 0,
+    "rows": 39,
+    "columns": 3,
+    "header": [
+     "No.",
+     "Section",
+     "Page"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Document Control and Sample Packet Header",
+      "1"
+     ],
+     [
+      "2",
+      "Title Page / Compilation Caption",
+      "2"
+     ]
+    ],
+    "introduced_by": "Table of Contents",
+    "summary": "39 rows x 3 columns: No., Section, Page",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%22Section%22"
+    }
+   },
+   {
+    "doc_id": 304,
+    "file_name": "renton-rework-quality-inspector-assignment-letters-january-february-20.docx",
+    "table_index": 1,
+    "rows": 5,
+    "columns": 12,
+    "header": [
+     "Employee name",
+     "Worker ID",
+     "Prairie employing entity",
+     "Assignment role",
+     "Primary assignment location",
+     "Assignment start date",
+     "Fixed shift",
+     "Prairie Quality supervisor title",
+     "Annualized base compensation",
+     "PIIA signature date field"
+    ],
+    "first_rows": [
+     [
+      "Clara Benton",
+      "RQI-014",
+      "Prairie Aerostructures Operating LLC",
+      "Plug Rework Quality Inspector",
+      "737 Logan Avenue North, Renton, Washington 98057",
+      "2024-01-22",
+      "A-Shift 0600-1630",
+      "Prairie Quality Manager"
+     ],
+     [
+      "Miguel Alvarez",
+      "RQI-027",
+      "Prairie Aerostructures Operating LLC",
+      "Retention-Bolt Verification Inspector",
+      "737 Logan Avenue North, Renton, Washington 98057",
+      "2024-01-22",
+      "B-Shift 1600-0230",
+      "Prairie Quality Lead"
+     ]
+    ],
+    "introduced_by": "The following table summarizes the four representative temporary assignment-letter packages included in this packet.",
+    "summary": "5 rows x 12 columns: Employee name, Worker ID, Prairie employing entity, Assignment role, Primary assignment location, Assignment start date",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%22Employee+name%22"
+    }
+   },
+   {
+    "doc_id": 304,
+    "file_name": "renton-rework-quality-inspector-assignment-letters-january-february-20.docx",
+    "table_index": 13,
+    "rows": 19,
+    "columns": 3,
+    "header": [
+     "No.",
+     "Field",
+     "Completed Information"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Worker name",
+      "Clara Benton"
+     ],
+     [
+      "2",
+      "Worker ID",
+      "RQI-014"
+     ]
+    ],
+    "introduced_by": "This Assignment Data Sheet is part of Clara Benton’s Renton Rework Secondment Assignment Letter and records the employee-specific assignment",
+    "summary": "19 rows x 3 columns: No., Field, Completed Information",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 304,
+    "file_name": "renton-rework-quality-inspector-assignment-letters-january-february-20.docx",
+    "table_index": 29,
+    "rows": 19,
+    "columns": 3,
+    "header": [
+     "No.",
+     "Field",
+     "Completed Information"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Worker name",
+      "Miguel Alvarez"
+     ],
+     [
+      "2",
+      "Worker ID",
+      "RQI-027"
+     ]
+    ],
+    "introduced_by": "This Assignment Data Sheet is part of Miguel Alvarez’s Renton Rework Secondment Assignment Letter and records the employee-specific assignme",
+    "summary": "19 rows x 3 columns: No., Field, Completed Information",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 304,
+    "file_name": "renton-rework-quality-inspector-assignment-letters-january-february-20.docx",
+    "table_index": 45,
+    "rows": 19,
+    "columns": 3,
+    "header": [
+     "No.",
+     "Field",
+     "Completed Information"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Worker name",
+      "Joyce Kim"
+     ],
+     [
+      "2",
+      "Worker ID",
+      "RQI-043"
+     ]
+    ],
+    "introduced_by": "This Assignment Data Sheet is part of Joyce Kim’s Renton Rework Secondment Assignment Letter and records the employee-specific assignment fi",
+    "summary": "19 rows x 3 columns: No., Field, Completed Information",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 304,
+    "file_name": "renton-rework-quality-inspector-assignment-letters-january-february-20.docx",
+    "table_index": 61,
+    "rows": 19,
+    "columns": 3,
+    "header": [
+     "No.",
+     "Field",
+     "Completed Information"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Worker name",
+      "Travis Phelps"
+     ],
+     [
+      "2",
+      "Worker ID",
+      "RQI-058"
+     ]
+    ],
+    "introduced_by": "This Assignment Data Sheet is part of Travis Phelps’s Renton Rework Secondment Assignment Letter and records the employee-specific assignmen",
+    "summary": "19 rows x 3 columns: No., Field, Completed Information",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 304,
+    "file_name": "renton-rework-quality-inspector-assignment-letters-january-february-20.docx",
+    "table_index": 14,
+    "rows": 21,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Completed Information"
+    ],
+    "first_rows": [
+     [
+      "Annualized base compensation",
+      "$96,720"
+     ],
+     [
+      "Hourly rate",
+      "N/A"
+     ]
+    ],
+    "introduced_by": "This schedule is part of Clara Benton’s Renton Rework Secondment Assignment Letter. It records compensation, travel, per diem, lodging, and ",
+    "summary": "21 rows x 2 columns: Field, Completed Information",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 304,
+    "file_name": "renton-rework-quality-inspector-assignment-letters-january-february-20.docx",
+    "table_index": 30,
+    "rows": 21,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Completed Information"
+    ],
+    "first_rows": [
+     [
+      "Annualized base compensation",
+      "$104,000"
+     ],
+     [
+      "Hourly rate",
+      "N/A"
+     ]
+    ],
+    "introduced_by": "This schedule is part of Miguel Alvarez’s Renton Rework Secondment Assignment Letter. It records compensation, travel, per diem, lodging, an",
+    "summary": "21 rows x 2 columns: Field, Completed Information",
+    "link": {
+     "doc_id": 304,
+     "preview": "http://localhost:8765/view/304?q=%22Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 267,
+    "file_name": "plug-event-quality-remediation-contingent-worker-pay-status-and-timeke.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00 Cover",
+      "rows": 21,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 267,
+       "preview": "http://localhost:8765/view/267",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=267&idx=0"
+      }
+     },
+     {
+      "name": "01 Control Assumptions",
+      "rows": 17,
+      "columns": 7,
+      "headers": [
+       "Control ID",
+       "Control Category",
+       "Control Item / SOW Section",
+       "Control Value / Quoted Text",
+       "Applies To",
+       "Effective Date",
+       "Named Range"
+      ],
+      "link": {
+       "doc_id": 267,
+       "preview": "http://localhost:8765/view/267",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=267&idx=1"
+      }
+     },
+     {
+      "name": "02 Parties Sites",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Reference ID",
+       "Full Legal Name / Site Name",
+       "Short Name",
+       "Reference Type",
+       "Role in Extract",
+       "Jurisdiction / Location",
+       "Address",
+       "Related Worker Population"
+      ],
+      "link": {
+       "doc_id": 267,
+       "preview": "http://localhost:8765/view/267",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=267&idx=2"
+      }
+     },
+     {
+      "name": "03 Worker Status Extract",
+      "rows": 129,
+      "columns": 14,
+      "headers": [
+       "Worker ID",
+       "Extract Date",
+       "Worker Population",
+       "Work Location",
+       "Host / Worksite",
+       "Role Code",
+       "Classification",
+       "Benefits Eligible Flag"
+      ],
+      "link": {
+       "doc_id": 267,
+       "preview": "http://localhost:8765/view/267",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=267&idx=3"
+      }
+     },
+     {
+      "name": "04 AP Detail Weekly",
+      "rows": 9,
+      "columns": 16,
+      "headers": [
+       "AP Line ID",
+       "Extract Date",
+       "Worker ID",
+       "Worker Population",
+       "Work Location",
+       "Service Week Start Date",
+       "Service Week End Date",
+       "Week Sequence"
+      ],
+      "link": {
+       "doc_id": 267,
+       "preview": "http://localhost:8765/view/267",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=267&idx=4"
+      }
+     },
+     {
+      "name": "05 Badge Timekeeping",
+      "rows": 9,
+      "columns": 16,
+      "headers": [
+       "Timekeeping Line ID",
+       "Extract Date",
+       "Work Date",
+       "Worker ID",
+       "Worker Population",
+       "Work Location",
+       "Shift Code",
+       "Gate-In DateTime"
+      ],
+      "link": {
+       "doc_id": 267,
+       "preview": "http://localhost:8765/view/267",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=267&idx=5"
+      }
+     },
+     {
+      "name": "06 Benefits Tax Status Summary",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Summary Line ID",
+       "Extract Date",
+       "Worker Population",
+       "Role Code",
+       "Work Location",
+       "Classification",
+       "Benefits Eligible Flag",
+       "Payroll Withholding Flag"
+      ],
+      "link": {
+       "doc_id": 267,
+       "preview": "http://localhost:8765/view/267",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=267&idx=6"
+      }
+     },
+     {
+      "name": "07 Accrual Cross-Reference",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Cross-Reference ID",
+       "Source Schedule / Workbook",
+       "Source Sheet / Line Item",
+       "Accrual Category",
+       "Matter / Exposure Description",
+       "Line Item Present?",
+       "Amount Referenced USD",
+       "Statement"
+      ],
+      "link": {
+       "doc_id": 267,
+       "preview": "http://localhost:8765/view/267",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=267&idx=7"
+      }
+     },
+     {
+      "name": "08 Source Index",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Source ID",
+       "Source Document / Reference",
+       "Source Type",
+       "Source Date",
+       "Related Party / Site / Matter",
+       "Amount / Count Referenced",
+       "Workbook Use",
+       "Linked Worksheet"
+      ],
+      "link": {
+       "doc_id": 267,
+       "preview": "http://localhost:8765/view/267",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=267&idx=8"
+      }
+     },
+     {
+      "name": "09 Reconciliation Checks",
+      "rows": 36,
+      "columns": 8,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Expected Value",
+       "Calculated Value",
+       "Difference / Match Status",
+       "Check Result",
+       "Source Worksheets",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 267,
+       "preview": "http://localhost:8765/view/267",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=267&idx=9"
+      }
+     },
+     {
+      "name": "10 Data Validation",
+      "rows": 45,
+      "columns": 4,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Applies To",
+       "Source / Reference"
+      ],
+      "link": {
+       "doc_id": 267,
+       "preview": "http://localhost:8765/view/267",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=267&idx=10"
+      }
+     },
+     {
+      "name": "11 Version Log",
+      "rows": 2,
+      "columns": 12,
+      "headers": [
+       "Version ID",
+       "Version Date",
+       "Workbook Title",
+       "Effective Date",
+       "Preparer / Maintainer",
+       "Worksite Manager / Pay Approver",
+       "Renton Host Site",
+       "Worker Count"
+      ],
+      "link": {
+       "doc_id": 267,
+       "preview": "http://localhost:8765/view/267",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=267&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 267,
+   "file_name": "plug-event-quality-remediation-contingent-worker-pay-status-and-timeke.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/10.0 Employees Benefits and Labor/10.1 Workforce Census Agreements and Contingent Labor/plug-event-quality-remediation-contingent-worker-pay-status-and-timeke.xlsx",
+   "preview": "http://localhost:8765/view/267"
+  },
+  {
+   "doc_id": 304,
+   "file_name": "renton-rework-quality-inspector-assignment-letters-january-february-20.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/10.0 Employees Benefits and Labor/10.1 Workforce Census Agreements and Contingent Labor/renton-rework-quality-inspector-assignment-letters-january-february-20.docx",
+   "preview": "http://localhost:8765/view/304"
+  }
+ ],
+ "search_text": "quality aerospace-vertical-integration 10.0 Employees Benefits and Labor/10.1 Workforce Census Agreements and Contingent Labor 2 documents (1 xlsx, 1 docx) in “10.0 Employees Benefits and Labor/10.1 Workforce Census Agreements and Contingent Labor” share the phrase “quality”. Companies named in many of them: Trentwood Aerospace Corporation, Prairie Aerostructures Operating LLC. They contain 16 dollar amounts, from $91,520 to $109,200, and 0 percentages. 67 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example plug-event-quality-remediation-contingent-worker-pay-status- stands out for rider, contractor, independent, text. field date number title plug contingent worker status timekeeping effective Trentwood Aerospace Corporation Prairie Aerostructures Operating LLC"
+}

@@ -1,0 +1,1816 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/4-0-tax-4-3-indirect-tax-and-r-d-credits/sales-tax-category-extract",
+ "deal": "grocery-horizontal-merger",
+ "folder": "4.0 Tax/4.3 Indirect Tax and R&D Credits",
+ "cluster_phrase": "sales tax category extract",
+ "cluster_slug": "sales-tax-category-extract",
+ "parent_cluster": "tax category",
+ "subclusters": [],
+ "member_count": 6,
+ "document_types": {
+  "xlsx": 6
+ },
+ "summary": {
+  "text": "6 documents (6 xlsx) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “sales tax category extract”. They run from 2021 to 2023. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. Sheets they share: Data_Dictionary, Cover, Change_Log, SKU_Family_Mapping, Rate_Calculation. 6 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example california-prepared-foods-sales-tax-category-extract-fy2021- stands out for california, deli, grab, meal.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "location",
+   "title",
+   "indirect",
+   "credits",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 6
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 6
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data_Dictionary",
+    "workbooks": 6
+   },
+   {
+    "name": "Cover",
+    "workbooks": 6
+   },
+   {
+    "name": "Change_Log",
+    "workbooks": 6
+   },
+   {
+    "name": "SKU_Family_Mapping",
+    "workbooks": 2
+   },
+   {
+    "name": "Rate_Calculation",
+    "workbooks": 2
+   },
+   {
+    "name": "Consolidated_Extract",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Version",
+    "workbooks": 6
+   },
+   {
+    "name": "Value",
+    "workbooks": 6
+   },
+   {
+    "name": "Summary",
+    "workbooks": 6
+   },
+   {
+    "name": "SKU Family",
+    "workbooks": 6
+   },
+   {
+    "name": "Primary Sheet",
+    "workbooks": 6
+   },
+   {
+    "name": "Fiscal Year",
+    "workbooks": 6
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 6
+   },
+   {
+    "name": "Field",
+    "workbooks": 6
+   },
+   {
+    "name": "Extract Row ID",
+    "workbooks": 6
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 6
+   },
+   {
+    "name": "Change Type",
+    "workbooks": 6
+   },
+   {
+    "name": "Change Date",
+    "workbooks": 6
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 6,
+  "date_range": [
+   "2021",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 36162,
+   "largest": 84144
+  },
+  "per_document": [
+   {
+    "doc_id": 15060,
+    "file_name": "california-prepared-foods-sales-tax-category-extract-fy2021-fy2024.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "california",
+     "deli",
+     "grab",
+     "meal",
+     "bakery",
+     "prepared",
+     "foods",
+     "full"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Fiscal_Period_Control",
+      "SKU_Family_Crosswalk",
+      "Annual_Category_Summary",
+      "CA_Prepared_Foods"
+     ]
+    }
+   },
+   {
+    "doc_id": 15063,
+    "file_name": "colorado-prepared-foods-and-deli-sales-tax-category-extract-fy2021-fy2.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "deli",
+     "colorado",
+     "multiple",
+     "county",
+     "prepared",
+     "foods",
+     "city",
+     "special"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Fiscal_Period_Calendar",
+      "Tax_Category_Codes",
+      "CO_State_Rate_Codes",
+      "CO_City_Rate_Codes"
+     ]
+    }
+   },
+   {
+    "doc_id": 15105,
+    "file_name": "general-merchandise-sales-tax-category-extract-fy2021-fy2024.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "merchandise",
+     "general",
+     "apparel",
+     "annual",
+     "seasonal",
+     "closed",
+     "appliances",
+     "seas"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Fiscal_Calendar",
+      "Category_Code_Map",
+      "GM_Category_Extract",
+      "FY2023_GM_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 15114,
+    "file_name": "oregon-retail-sales-tax-category-extract-fy2021-fy2024.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "oregon",
+     "taxed",
+     "grocery",
+     "pharmacy",
+     "front",
+     "prepared",
+     "foods",
+     "beverage"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "OR_Rate_Setup",
+      "Fiscal_Periods",
+      "Store_Scope",
+      "SKU_Category_Map"
+     ]
+    }
+   },
+   {
+    "doc_id": 15123,
+    "file_name": "private-label-grocery-sales-tax-category-extract-fy2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "holdings",
+     "private",
+     "grocery",
+     "brand",
+     "master",
+     "mixed",
+     "frozen",
+     "household"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood IP Holdings, LLC",
+      "Set Cottonwood IP Holdings, LLC"
+     ],
+     "sheets": [
+      "Brand_Owner_Ref",
+      "SKU_Tax_Category_Map",
+      "Sales_Extract_Detail",
+      "Brand_State_SKU_Tax_Pivot"
+     ]
+    }
+   },
+   {
+    "doc_id": 15147,
+    "file_name": "washington-beverage-sales-tax-category-extract-fy2021-fy2024.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "redemption",
+     "deposit",
+     "beverages",
+     "washington",
+     "adjustments",
+     "taxable",
+     "adjustment",
+     "exempt"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Reference_Documents",
+      "Tax_Category_Lookup",
+      "Store_Jurisdiction_Lookup",
+      "Sales_Extract_All"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 6,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 15060,
+    "file_name": "california-prepared-foods-sales-tax-category-extract-fy2021-fy2024.xlsx",
+    "sheet_count": 15,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Detail",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 15060,
+       "preview": "http://localhost:8765/view/15060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15060&idx=0"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 29,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Allowed Values / Format",
+       "Description",
+       "Primary Sheet"
+      ],
+      "link": {
+       "doc_id": 15060,
+       "preview": "http://localhost:8765/view/15060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15060&idx=1"
+      }
+     },
+     {
+      "name": "Fiscal_Period_Control",
+      "rows": 47,
+      "columns": 10,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Period",
+       "Scope Type",
+       "Period Start Date",
+       "Period End Date",
+       "Period Label",
+       "Days in Period",
+       "YTD Through Date"
+      ],
+      "link": {
+       "doc_id": 15060,
+       "preview": "http://localhost:8765/view/15060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15060&idx=2"
+      }
+     },
+     {
+      "name": "SKU_Family_Crosswalk",
+      "rows": 36,
+      "columns": 14,
+      "headers": [
+       "Category Tab",
+       "SKU Family",
+       "SKU Family Description",
+       "Merchandising Department",
+       "Subdepartment",
+       "Tax Group Code",
+       "POS Tax Code",
+       "Store State"
+      ],
+      "link": {
+       "doc_id": 15060,
+       "preview": "http://localhost:8765/view/15060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15060&idx=3"
+      }
+     },
+     {
+      "name": "Consolidated_Extract",
+      "rows": 21,
+      "columns": 18,
+      "headers": [
+       "Extract Row ID",
+       "Source Data Owner",
+       "Tax Reporting Parent",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Scope Type",
+       "Period Start Date",
+       "Period End Date"
+      ],
+      "link": {
+       "doc_id": 15060,
+       "preview": "http://localhost:8765/view/15060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15060&idx=4"
+      }
+     },
+     {
+      "name": "Annual_Category_Summary",
+      "rows": 21,
+      "columns": 17,
+      "headers": [
+       "Summary Row ID",
+       "Source Data Owner",
+       "Tax Reporting Parent",
+       "Fiscal Year",
+       "Period Scope",
+       "Period Start Date",
+       "Period End Date",
+       "Store State"
+      ],
+      "link": {
+       "doc_id": 15060,
+       "preview": "http://localhost:8765/view/15060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15060&idx=5"
+      }
+     },
+     {
+      "name": "CA_Prepared_Foods",
+      "rows": 5,
+      "columns": 20,
+      "headers": [
+       "Row ID",
+       "Source Data Owner",
+       "Tax Reporting Parent",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Scope Type",
+       "Period Start Date",
+       "Period End Date"
+      ],
+      "link": {
+       "doc_id": 15060,
+       "preview": "http://localhost:8765/view/15060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15060&idx=6"
+      }
+     },
+     {
+      "name": "CA_Bakery",
+      "rows": 5,
+      "columns": 20,
+      "headers": [
+       "Row ID",
+       "Source Data Owner",
+       "Tax Reporting Parent",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Scope Type",
+       "Period Start Date",
+       "Period End Date"
+      ],
+      "link": {
+       "doc_id": 15060,
+       "preview": "http://localhost:8765/view/15060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15060&idx=7"
+      }
+     },
+     {
+      "name": "CA_Deli",
+      "rows": 5,
+      "columns": 20,
+      "headers": [
+       "Row ID",
+       "Source Data Owner",
+       "Tax Reporting Parent",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Scope Type",
+       "Period Start Date",
+       "Period End Date"
+      ],
+      "link": {
+       "doc_id": 15060,
+       "preview": "http://localhost:8765/view/15060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15060&idx=8"
+      }
+     },
+     {
+      "name": "CA_Meal_Kit",
+      "rows": 5,
+      "columns": 20,
+      "headers": [
+       "Row ID",
+       "Source Data Owner",
+       "Tax Reporting Parent",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Scope Type",
+       "Period Start Date",
+       "Period End Date"
+      ],
+      "link": {
+       "doc_id": 15060,
+       "preview": "http://localhost:8765/view/15060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15060&idx=9"
+      }
+     },
+     {
+      "name": "CA_Grab_and_Go",
+      "rows": 5,
+      "columns": 20,
+      "headers": [
+       "Row ID",
+       "Source Data Owner",
+       "Tax Reporting Parent",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Scope Type",
+       "Period Start Date",
+       "Period End Date"
+      ],
+      "link": {
+       "doc_id": 15060,
+       "preview": "http://localhost:8765/view/15060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15060&idx=10"
+      }
+     },
+     {
+      "name": "Rate_Weighting",
+      "rows": 21,
+      "columns": 16,
+      "headers": [
+       "Rate Row ID",
+       "Source Data Owner",
+       "Tax Reporting Parent",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Period Start Date",
+       "Period End Date",
+       "Store State"
+      ],
+      "link": {
+       "doc_id": 15060,
+       "preview": "http://localhost:8765/view/15060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15060&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15063,
+    "file_name": "colorado-prepared-foods-and-deli-sales-tax-category-extract-fy2021-fy2.xlsx",
+    "sheet_count": 17,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Detail",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 15063,
+       "preview": "http://localhost:8765/view/15063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15063&idx=0"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 41,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Allowed Values / Format",
+       "Description",
+       "Primary Sheet"
+      ],
+      "link": {
+       "doc_id": 15063,
+       "preview": "http://localhost:8765/view/15063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15063&idx=1"
+      }
+     },
+     {
+      "name": "Fiscal_Period_Calendar",
+      "rows": 47,
+      "columns": 8,
+      "headers": [
+       "Fiscal Year",
+       "Transaction Period",
+       "Period Start Date",
+       "Period End Date",
+       "Fiscal Month / Period Label",
+       "Included in FY2024 YTD Through July 31 2024",
+       "Data Owner",
+       "Tax Reporting Parent"
+      ],
+      "link": {
+       "doc_id": 15063,
+       "preview": "http://localhost:8765/view/15063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15063&idx=2"
+      }
+     },
+     {
+      "name": "Tax_Category_Codes",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Tax Category Code",
+       "Tax Category",
+       "Merchandising Department",
+       "Tax Group Code",
+       "POS Tax Code",
+       "Tax Group Description",
+       "Prepared Foods Indicator",
+       "Deli Indicator"
+      ],
+      "link": {
+       "doc_id": 15063,
+       "preview": "http://localhost:8765/view/15063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15063&idx=3"
+      }
+     },
+     {
+      "name": "SKU_Family_Mapping",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "SKU Family ID",
+       "SKU Family",
+       "SKU Family Description",
+       "Department",
+       "Subdepartment",
+       "Tax Category",
+       "Tax Group Code",
+       "POS Tax Code"
+      ],
+      "link": {
+       "doc_id": 15063,
+       "preview": "http://localhost:8765/view/15063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15063&idx=4"
+      }
+     },
+     {
+      "name": "CO_State_Rate_Codes",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "State Rate Code",
+       "State",
+       "State Abbreviation",
+       "Tax Authority Level",
+       "State Tax Rate (decimal)",
+       "Effective Start Date",
+       "Effective End Date",
+       "Applies to Tax Category"
+      ],
+      "link": {
+       "doc_id": 15063,
+       "preview": "http://localhost:8765/view/15063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15063&idx=5"
+      }
+     },
+     {
+      "name": "CO_City_Rate_Codes",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "City Rate Code",
+       "City Jurisdiction",
+       "State",
+       "Tax Authority Level",
+       "City Tax Rate (decimal)",
+       "Effective Start Date",
+       "Effective End Date",
+       "Applies to Tax Category"
+      ],
+      "link": {
+       "doc_id": 15063,
+       "preview": "http://localhost:8765/view/15063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15063&idx=6"
+      }
+     },
+     {
+      "name": "CO_County_Rate_Codes",
+      "rows": 11,
+      "columns": 11,
+      "headers": [
+       "County Rate Code",
+       "County Jurisdiction",
+       "State",
+       "Tax Authority Level",
+       "County Tax Rate (decimal)",
+       "Effective Start Date",
+       "Effective End Date",
+       "Applies to Tax Category"
+      ],
+      "link": {
+       "doc_id": 15063,
+       "preview": "http://localhost:8765/view/15063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15063&idx=7"
+      }
+     },
+     {
+      "name": "CO_Special_District_Rate_Codes",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Special District Rate Code",
+       "Special District Rate Group",
+       "Store Jurisdiction",
+       "State",
+       "Tax Authority Level",
+       "Special District Tax Rate (decimal)",
+       "Effective Start Date",
+       "Effective End Date"
+      ],
+      "link": {
+       "doc_id": 15063,
+       "preview": "http://localhost:8765/view/15063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15063&idx=8"
+      }
+     },
+     {
+      "name": "CO_Local_Rate_Group_Map",
+      "rows": 13,
+      "columns": 18,
+      "headers": [
+       "Local Rate Group ID",
+       "Store Jurisdiction",
+       "State",
+       "State Rate Code",
+       "City Rate Code",
+       "County Rate Code",
+       "Special District Rate Code",
+       "State Tax Rate (decimal)"
+      ],
+      "link": {
+       "doc_id": 15063,
+       "preview": "http://localhost:8765/view/15063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15063&idx=9"
+      }
+     },
+     {
+      "name": "Sales_Extract_All_Periods",
+      "rows": 21,
+      "columns": 31,
+      "headers": [
+       "Extract Row ID",
+       "Fiscal Year",
+       "Transaction Period",
+       "Period Start Date",
+       "Period End Date",
+       "State",
+       "Store Jurisdiction",
+       "Local Rate Group ID"
+      ],
+      "link": {
+       "doc_id": 15063,
+       "preview": "http://localhost:8765/view/15063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15063&idx=10"
+      }
+     },
+     {
+      "name": "FY2023_CO_Category_Summary",
+      "rows": 6,
+      "columns": 15,
+      "headers": [
+       "Fiscal Year",
+       "Period Start Date",
+       "Period End Date",
+       "State",
+       "Tax Category",
+       "Tax Group Code",
+       "POS Tax Code",
+       "SKU Family"
+      ],
+      "link": {
+       "doc_id": 15063,
+       "preview": "http://localhost:8765/view/15063",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15063&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15105,
+    "file_name": "general-merchandise-sales-tax-category-extract-fy2021-fy2024.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 15105,
+       "preview": "http://localhost:8765/view/15105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15105&idx=0"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 37,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Allowed Values / Format",
+       "Description",
+       "Primary Sheet"
+      ],
+      "link": {
+       "doc_id": 15105,
+       "preview": "http://localhost:8765/view/15105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15105&idx=1"
+      }
+     },
+     {
+      "name": "Fiscal_Calendar",
+      "rows": 53,
+      "columns": 9,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Period",
+       "Fiscal Period Number",
+       "Fiscal Period Start Date",
+       "Fiscal Period End Date",
+       "Period Label",
+       "Fiscal Quarter",
+       "Period Status"
+      ],
+      "link": {
+       "doc_id": 15105,
+       "preview": "http://localhost:8765/view/15105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15105&idx=2"
+      }
+     },
+     {
+      "name": "Category_Code_Map",
+      "rows": 31,
+      "columns": 13,
+      "headers": [
+       "Department Code",
+       "Department",
+       "SKU Family Code",
+       "SKU Family",
+       "Product Tax Category",
+       "Tax Group",
+       "Tax Group Description",
+       "Default Taxability Class"
+      ],
+      "link": {
+       "doc_id": 15105,
+       "preview": "http://localhost:8765/view/15105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15105&idx=3"
+      }
+     },
+     {
+      "name": "GM_Category_Extract",
+      "rows": 21,
+      "columns": 23,
+      "headers": [
+       "Extract Row ID",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Fiscal Period Start Date",
+       "Fiscal Period End Date",
+       "State",
+       "State Code",
+       "Department Code"
+      ],
+      "link": {
+       "doc_id": 15105,
+       "preview": "http://localhost:8765/view/15105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15105&idx=4"
+      }
+     },
+     {
+      "name": "FY2023_GM_Summary",
+      "rows": 7,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "Department Code",
+       "Department",
+       "Product Tax Category",
+       "Gross Sales",
+       "Taxable Sales",
+       "Exempt Sales",
+       "Tax Collected"
+      ],
+      "link": {
+       "doc_id": 15105,
+       "preview": "http://localhost:8765/view/15105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15105&idx=5"
+      }
+     },
+     {
+      "name": "State_Period_Summary",
+      "rows": 19,
+      "columns": 13,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Period",
+       "State",
+       "State Code",
+       "Product Tax Category",
+       "Gross Sales",
+       "Taxable Sales",
+       "Exempt Sales"
+      ],
+      "link": {
+       "doc_id": 15105,
+       "preview": "http://localhost:8765/view/15105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15105&idx=6"
+      }
+     },
+     {
+      "name": "SKU_Family_Summary",
+      "rows": 26,
+      "columns": 14,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Period",
+       "Department Code",
+       "Department",
+       "SKU Family Code",
+       "SKU Family",
+       "Product Tax Category",
+       "Tax Group"
+      ],
+      "link": {
+       "doc_id": 15105,
+       "preview": "http://localhost:8765/view/15105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15105&idx=7"
+      }
+     },
+     {
+      "name": "Rate_Calculation",
+      "rows": 33,
+      "columns": 15,
+      "headers": [
+       "Calculation Row ID",
+       "Calculation Scope",
+       "Fiscal Year",
+       "Fiscal Period",
+       "State",
+       "Department",
+       "SKU Family",
+       "Product Tax Category"
+      ],
+      "link": {
+       "doc_id": 15105,
+       "preview": "http://localhost:8765/view/15105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15105&idx=8"
+      }
+     },
+     {
+      "name": "FY_Rollforward",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Coverage",
+       "Product Tax Category",
+       "Gross Sales",
+       "Taxable Sales",
+       "Exempt Sales",
+       "Tax Collected",
+       "Weighted-Average Combined Tax Rate"
+      ],
+      "link": {
+       "doc_id": 15105,
+       "preview": "http://localhost:8765/view/15105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15105&idx=9"
+      }
+     },
+     {
+      "name": "Extract_Control",
+      "rows": 23,
+      "columns": 6,
+      "headers": [
+       "Control ID",
+       "Control Area",
+       "Control Value",
+       "Formula / Logic",
+       "Result",
+       "Variance"
+      ],
+      "link": {
+       "doc_id": 15105,
+       "preview": "http://localhost:8765/view/15105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15105&idx=10"
+      }
+     },
+     {
+      "name": "Source_Register",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Source ID",
+       "Source Name",
+       "Source Type",
+       "Owner",
+       "Primary Fields Used",
+       "Fiscal Coverage",
+       "Extract Effective Date",
+       "Worksheet Fed"
+      ],
+      "link": {
+       "doc_id": 15105,
+       "preview": "http://localhost:8765/view/15105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15105&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15114,
+    "file_name": "oregon-retail-sales-tax-category-extract-fy2021-fy2024.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Detail",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 15114,
+       "preview": "http://localhost:8765/view/15114",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15114&idx=0"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 33,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Allowed Values / Format",
+       "Description",
+       "Primary Sheet"
+      ],
+      "link": {
+       "doc_id": 15114,
+       "preview": "http://localhost:8765/view/15114",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15114&idx=1"
+      }
+     },
+     {
+      "name": "OR_Rate_Setup",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Rate Row ID",
+       "Jurisdiction",
+       "Jurisdiction Code",
+       "Tax Authority Level",
+       "POS Rate Category",
+       "Taxability Treatment",
+       "Applies To Category",
+       "Applied Tax Rate (decimal, 4 places)"
+      ],
+      "link": {
+       "doc_id": 15114,
+       "preview": "http://localhost:8765/view/15114",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15114&idx=2"
+      }
+     },
+     {
+      "name": "Fiscal_Periods",
+      "rows": 47,
+      "columns": 7,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Period",
+       "Period Type",
+       "Fiscal Period Label",
+       "Fiscal Year End Date",
+       "Extract Through Date",
+       "Included in Extract"
+      ],
+      "link": {
+       "doc_id": 15114,
+       "preview": "http://localhost:8765/view/15114",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15114&idx=3"
+      }
+     },
+     {
+      "name": "Store_Scope",
+      "rows": 22,
+      "columns": 8,
+      "headers": [
+       "Store",
+       "Store ID",
+       "Data Owner",
+       "State",
+       "Jurisdiction Code",
+       "Store Population",
+       "Included Categories",
+       "Extract Effective Date"
+      ],
+      "link": {
+       "doc_id": 15114,
+       "preview": "http://localhost:8765/view/15114",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15114&idx=4"
+      }
+     },
+     {
+      "name": "SKU_Category_Map",
+      "rows": 81,
+      "columns": 15,
+      "headers": [
+       "Mapping Row ID",
+       "Category",
+       "Sales Category Grouping",
+       "SKU Family ID",
+       "SKU Family",
+       "SKU Family Description",
+       "Merchandising Department",
+       "Department Code"
+      ],
+      "link": {
+       "doc_id": 15114,
+       "preview": "http://localhost:8765/view/15114",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15114&idx=5"
+      }
+     },
+     {
+      "name": "Consolidated_Extract",
+      "rows": 17,
+      "columns": 16,
+      "headers": [
+       "Extract Row ID",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Store",
+       "Store ID",
+       "State",
+       "Jurisdiction Code",
+       "SKU Family"
+      ],
+      "link": {
+       "doc_id": 15114,
+       "preview": "http://localhost:8765/view/15114",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15114&idx=6"
+      }
+     },
+     {
+      "name": "Category_Summary_FY",
+      "rows": 17,
+      "columns": 16,
+      "headers": [
+       "Summary Row ID",
+       "Fiscal Year",
+       "Fiscal Period",
+       "State",
+       "Jurisdiction Code",
+       "Data Owner",
+       "Tax Reporting Parent",
+       "Category"
+      ],
+      "link": {
+       "doc_id": 15114,
+       "preview": "http://localhost:8765/view/15114",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15114&idx=7"
+      }
+     },
+     {
+      "name": "Grocery_Category",
+      "rows": 29,
+      "columns": 17,
+      "headers": [
+       "Extract Row ID",
+       "Row Type",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Store",
+       "Store ID",
+       "State",
+       "Jurisdiction Code"
+      ],
+      "link": {
+       "doc_id": 15114,
+       "preview": "http://localhost:8765/view/15114",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15114&idx=8"
+      }
+     },
+     {
+      "name": "Prepared_Foods_Category",
+      "rows": 33,
+      "columns": 21,
+      "headers": [
+       "Extract Row ID",
+       "Row Type",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Store",
+       "Store ID",
+       "State",
+       "Jurisdiction Code"
+      ],
+      "link": {
+       "doc_id": 15114,
+       "preview": "http://localhost:8765/view/15114",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15114&idx=9"
+      }
+     },
+     {
+      "name": "Pharmacy_Front_End_Category",
+      "rows": 25,
+      "columns": 17,
+      "headers": [
+       "Extract Row ID",
+       "Row Type",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Store",
+       "Store ID",
+       "State",
+       "Jurisdiction Code"
+      ],
+      "link": {
+       "doc_id": 15114,
+       "preview": "http://localhost:8765/view/15114",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15114&idx=10"
+      }
+     },
+     {
+      "name": "Beverage_Category",
+      "rows": 25,
+      "columns": 17,
+      "headers": [
+       "Extract Row ID",
+       "Row Type",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Store",
+       "Store ID",
+       "State",
+       "Jurisdiction Code"
+      ],
+      "link": {
+       "doc_id": 15114,
+       "preview": "http://localhost:8765/view/15114",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15114&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15123,
+    "file_name": "private-label-grocery-sales-tax-category-extract-fy2023.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Detail",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 15123,
+       "preview": "http://localhost:8765/view/15123",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15123&idx=0"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 35,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Allowed Values / Format",
+       "Description",
+       "Primary Sheet"
+      ],
+      "link": {
+       "doc_id": 15123,
+       "preview": "http://localhost:8765/view/15123",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15123&idx=1"
+      }
+     },
+     {
+      "name": "Brand_Owner_Ref",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Brand Name",
+       "Brand Code",
+       "Brand Owner Reference",
+       "Owner Entity Role",
+       "Trademark / Brand Reference",
+       "Source SKU Master Reference",
+       "Source Effective Date",
+       "Included in FY2023 Private-Label Total"
+      ],
+      "link": {
+       "doc_id": 15123,
+       "preview": "http://localhost:8765/view/15123",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15123&idx=2"
+      }
+     },
+     {
+      "name": "SKU_Tax_Category_Map",
+      "rows": 8,
+      "columns": 14,
+      "headers": [
+       "Map Row ID",
+       "Brand Name",
+       "Brand Code",
+       "Brand Owner Reference",
+       "SKU Family Code",
+       "SKU Family",
+       "Product Tax Category Code",
+       "Tax Category Description"
+      ],
+      "link": {
+       "doc_id": 15123,
+       "preview": "http://localhost:8765/view/15123",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15123&idx=3"
+      }
+     },
+     {
+      "name": "Sales_Extract_Detail",
+      "rows": 29,
+      "columns": 29,
+      "headers": [
+       "Extract Row ID",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Period Start Date",
+       "Period End Date",
+       "Brand Name",
+       "Brand Code",
+       "Brand Owner Reference"
+      ],
+      "link": {
+       "doc_id": 15123,
+       "preview": "http://localhost:8765/view/15123",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15123&idx=4"
+      }
+     },
+     {
+      "name": "Brand_State_SKU_Tax_Pivot",
+      "rows": 9,
+      "columns": 16,
+      "headers": [
+       "Fiscal Year",
+       "Brand Name",
+       "Brand Code",
+       "Brand Owner Reference",
+       "State",
+       "State Code",
+       "SKU Family Code",
+       "SKU Family"
+      ],
+      "link": {
+       "doc_id": 15123,
+       "preview": "http://localhost:8765/view/15123",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15123&idx=5"
+      }
+     },
+     {
+      "name": "Brand_Summary",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Fiscal Year",
+       "Brand Name",
+       "Brand Code",
+       "Brand Owner Reference",
+       "Net Sales USD",
+       "Net Sales Billions USD (decimal)",
+       "Share of Cottonwood Private-Label Net Sales",
+       "Detail Row Count"
+      ],
+      "link": {
+       "doc_id": 15123,
+       "preview": "http://localhost:8765/view/15123",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15123&idx=6"
+      }
+     },
+     {
+      "name": "State_Summary",
+      "rows": 20,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "State",
+       "State Code",
+       "Net Sales USD",
+       "Taxable Sales USD",
+       "Exempt Sales USD",
+       "Average Tax Rate Applied (decimal, 4 places)",
+       "Brand Count"
+      ],
+      "link": {
+       "doc_id": 15123,
+       "preview": "http://localhost:8765/view/15123",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15123&idx=7"
+      }
+     },
+     {
+      "name": "Tax_Category_Summary",
+      "rows": 8,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "Product Tax Category Code",
+       "Tax Category Description",
+       "Prepared Foods Indicator",
+       "Net Sales USD",
+       "Taxable Sales USD",
+       "Exempt Sales USD",
+       "Average Tax Rate Applied (decimal, 4 places)"
+      ],
+      "link": {
+       "doc_id": 15123,
+       "preview": "http://localhost:8765/view/15123",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15123&idx=8"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Control ID",
+       "Control Name",
+       "Expected Amount USD",
+       "Calculated Amount USD",
+       "Difference USD",
+       "Control Status",
+       "Formula / Source",
+       "Tax Reporting Parent"
+      ],
+      "link": {
+       "doc_id": 15123,
+       "preview": "http://localhost:8765/view/15123",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15123&idx=9"
+      }
+     },
+     {
+      "name": "Source_References",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Source Reference ID",
+       "Source Title / System",
+       "Source Effective Date",
+       "Party / Owner",
+       "Fields Used",
+       "Primary Workbook Sheet",
+       "Linked Workbook Field",
+       "Folder / Location"
+      ],
+      "link": {
+       "doc_id": 15123,
+       "preview": "http://localhost:8765/view/15123",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15123&idx=10"
+      }
+     },
+     {
+      "name": "Change_Log",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Version",
+       "Change Date",
+       "Owner",
+       "Change Type",
+       "Summary",
+       "Affected Sheet",
+       "Effective Date",
+       "Source Reference ID"
+      ],
+      "link": {
+       "doc_id": 15123,
+       "preview": "http://localhost:8765/view/15123",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15123&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 15147,
+    "file_name": "washington-beverage-sales-tax-category-extract-fy2021-fy2024.xlsx",
+    "sheet_count": 16,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 15147,
+       "preview": "http://localhost:8765/view/15147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15147&idx=0"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 38,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Allowed Values / Format",
+       "Definition",
+       "Primary Sheet"
+      ],
+      "link": {
+       "doc_id": 15147,
+       "preview": "http://localhost:8765/view/15147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15147&idx=1"
+      }
+     },
+     {
+      "name": "Reference_Documents",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Reference ID",
+       "Document Title",
+       "Document Kind / Type",
+       "Effective Date",
+       "Folder",
+       "Referenced Fields / Conventions"
+      ],
+      "link": {
+       "doc_id": 15147,
+       "preview": "http://localhost:8765/view/15147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15147&idx=2"
+      }
+     },
+     {
+      "name": "Tax_Category_Lookup",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Tax Category Code",
+       "Tax Category",
+       "Category Group",
+       "POS Tax Flag",
+       "Gross Sales Treatment",
+       "Exempt Sales Treatment",
+       "Taxable Sales Treatment",
+       "Tax Collected Treatment"
+      ],
+      "link": {
+       "doc_id": 15147,
+       "preview": "http://localhost:8765/view/15147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15147&idx=3"
+      }
+     },
+     {
+      "name": "SKU_Family_Mapping",
+      "rows": 31,
+      "columns": 13,
+      "headers": [
+       "SKU Family ID",
+       "SKU Family",
+       "Product Description",
+       "Merchandising Department",
+       "Subdepartment",
+       "Tax Category Code",
+       "Tax Category",
+       "POS Tax Flag"
+      ],
+      "link": {
+       "doc_id": 15147,
+       "preview": "http://localhost:8765/view/15147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15147&idx=4"
+      }
+     },
+     {
+      "name": "Store_Jurisdiction_Lookup",
+      "rows": 9,
+      "columns": 13,
+      "headers": [
+       "Store ID",
+       "Store Name",
+       "Store State",
+       "Jurisdiction",
+       "Jurisdiction Code",
+       "Local Jurisdiction Code",
+       "Fiscal Year",
+       "State Tax Rate"
+      ],
+      "link": {
+       "doc_id": 15147,
+       "preview": "http://localhost:8765/view/15147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15147&idx=5"
+      }
+     },
+     {
+      "name": "Sales_Extract_All",
+      "rows": 33,
+      "columns": 27,
+      "headers": [
+       "Extract Row ID",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Period Start Date",
+       "Period End Date",
+       "Store ID",
+       "Store Name",
+       "Jurisdiction"
+      ],
+      "link": {
+       "doc_id": 15147,
+       "preview": "http://localhost:8765/view/15147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15147&idx=6"
+      }
+     },
+     {
+      "name": "Taxable_Beverage_Sales",
+      "rows": 9,
+      "columns": 14,
+      "headers": [
+       "Extract Row ID",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Store ID",
+       "Jurisdiction",
+       "Tax Category",
+       "SKU Family",
+       "Gross Sales"
+      ],
+      "link": {
+       "doc_id": 15147,
+       "preview": "http://localhost:8765/view/15147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15147&idx=7"
+      }
+     },
+     {
+      "name": "Exempt_Grocery_Beverage_Sales",
+      "rows": 9,
+      "columns": 14,
+      "headers": [
+       "Extract Row ID",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Store ID",
+       "Jurisdiction",
+       "Tax Category",
+       "SKU Family",
+       "Gross Sales"
+      ],
+      "link": {
+       "doc_id": 15147,
+       "preview": "http://localhost:8765/view/15147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15147&idx=8"
+      }
+     },
+     {
+      "name": "Deposit_Redemption_Adjustments",
+      "rows": 17,
+      "columns": 22,
+      "headers": [
+       "Adjustment Row ID",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Period Start Date",
+       "Period End Date",
+       "Store ID",
+       "Jurisdiction",
+       "Jurisdiction Code"
+      ],
+      "link": {
+       "doc_id": 15147,
+       "preview": "http://localhost:8765/view/15147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15147&idx=9"
+      }
+     },
+     {
+      "name": "FY2023_WA_Category_Summary",
+      "rows": 5,
+      "columns": 15,
+      "headers": [
+       "Fiscal Year",
+       "Jurisdiction",
+       "Store Scope",
+       "Tax Category",
+       "SKU Family Scope",
+       "Gross Sales",
+       "Exempt Sales",
+       "Taxable Sales"
+      ],
+      "link": {
+       "doc_id": 15147,
+       "preview": "http://localhost:8765/view/15147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15147&idx=10"
+      }
+     },
+     {
+      "name": "Fiscal_Year_Category_Summary",
+      "rows": 17,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "Jurisdiction",
+       "Tax Category",
+       "Gross Sales",
+       "Exempt Sales",
+       "Taxable Sales",
+       "Tax Collected",
+       "Weighted-Average Combined Tax Rate"
+      ],
+      "link": {
+       "doc_id": 15147,
+       "preview": "http://localhost:8765/view/15147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15147&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15060,
+   "file_name": "california-prepared-foods-sales-tax-category-extract-fy2021-fy2024.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/california-prepared-foods-sales-tax-category-extract-fy2021-fy2024.xlsx",
+   "preview": "http://localhost:8765/view/15060"
+  },
+  {
+   "doc_id": 15063,
+   "file_name": "colorado-prepared-foods-and-deli-sales-tax-category-extract-fy2021-fy2.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/colorado-prepared-foods-and-deli-sales-tax-category-extract-fy2021-fy2.xlsx",
+   "preview": "http://localhost:8765/view/15063"
+  },
+  {
+   "doc_id": 15105,
+   "file_name": "general-merchandise-sales-tax-category-extract-fy2021-fy2024.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/general-merchandise-sales-tax-category-extract-fy2021-fy2024.xlsx",
+   "preview": "http://localhost:8765/view/15105"
+  },
+  {
+   "doc_id": 15114,
+   "file_name": "oregon-retail-sales-tax-category-extract-fy2021-fy2024.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/oregon-retail-sales-tax-category-extract-fy2021-fy2024.xlsx",
+   "preview": "http://localhost:8765/view/15114"
+  },
+  {
+   "doc_id": 15123,
+   "file_name": "private-label-grocery-sales-tax-category-extract-fy2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/private-label-grocery-sales-tax-category-extract-fy2023.xlsx",
+   "preview": "http://localhost:8765/view/15123"
+  },
+  {
+   "doc_id": 15147,
+   "file_name": "washington-beverage-sales-tax-category-extract-fy2021-fy2024.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/washington-beverage-sales-tax-category-extract-fy2021-fy2024.xlsx",
+   "preview": "http://localhost:8765/view/15147"
+  }
+ ],
+ "search_text": "sales tax category extract grocery-horizontal-merger 4.0 Tax/4.3 Indirect Tax and R&D Credits 6 documents (6 xlsx) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “sales tax category extract”. They run from 2021 to 2023. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. Sheets they share: Data_Dictionary, Cover, Change_Log, SKU_Family_Mapping, Rate_Calculation. 6 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example california-prepared-foods-sales-tax-category-extract-fy2021- stands out for california, deli, grab, meal. cover field text value workbook location title indirect credits effective Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

@@ -1,0 +1,774 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/9-0-r-d-clinical-and-regulatory-9-5-regulatory-permits-and-licenses/registration",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses",
+ "cluster_phrase": "registration",
+ "cluster_slug": "registration",
+ "parent_cluster": null,
+ "subclusters": [
+  "registration renewal",
+  "registration confirmation"
+ ],
+ "member_count": 10,
+ "document_types": {
+  "eml": 4,
+  "docx": 6
+ },
+ "summary": {
+  "text": "10 documents (6 docx, 4 eml) in “9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses” share the phrase “registration”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Common headings: Subject; KESB. Wording they share: “Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, WA 98004, USA” They contain 2 dollar amounts, from $312.0M to $312.0M, and 0 percentages. 81 tables in 6 documents. They differ in their subject matter: for example ansm-exploitant-registration-renewal-reminder-regus-seine-ou stands out for ansm, french, exploitant, france.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "kestrel",
+   "biotherapeutics",
+   "regulatory",
+   "records",
+   "type",
+   "registered",
+   "information",
+   "activities",
+   "following"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 3,
+  "headings": [
+   {
+    "heading": "Subject",
+    "documents": 3,
+    "link": {
+     "doc_id": 26784,
+     "preview": "http://localhost:8765/view/26784?q=%22Subject%22",
+     "line": 10
+    }
+   },
+   {
+    "heading": "KESB",
+    "documents": 3,
+    "link": {
+     "doc_id": 26788,
+     "preview": "http://localhost:8765/view/26788?q=%22KESB%22",
+     "line": 79
+    }
+   }
+  ],
+  "sentences": [
+   {
+    "text": "Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, WA 98004, USA",
+    "documents": 4,
+    "link": {
+     "doc_id": 26784,
+     "preview": "http://localhost:8765/view/26784?q=%22Emerald+Ridge+Tower+900+Bellevue+Way+NE+Bellevue%22",
+     "line": 27
+    }
+   },
+   {
+    "text": "9.0 R&D, Clinical and Regulatory/9.5 Regulatory Permits and Licenses",
+    "documents": 4,
+    "link": {
+     "doc_id": 26784,
+     "preview": "http://localhost:8765/view/26784?q=%229.0+RD+Clinical+and+Regulatory9.5+Regulatory+Permits+and%22",
+     "line": 35
+    }
+   },
+   {
+    "text": "- Manufacture of biological drug substance",
+    "documents": 3,
+    "link": {
+     "doc_id": 26783,
+     "preview": "http://localhost:8765/view/26783?q=%22-+Manufacture+of+biological+drug+substance%22",
+     "line": 10
+    }
+   },
+   {
+    "text": "19200 North Creek Parkway, Bothell, WA 98011",
+    "documents": 3,
+    "link": {
+     "doc_id": 26784,
+     "preview": "http://localhost:8765/view/26784?q=%2219200+North+Creek+Parkway+Bothell+WA+98011%22",
+     "line": 25
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 7
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 10,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 1326,
+   "largest": 103664
+  },
+  "per_document": [
+   {
+    "doc_id": 26772,
+    "file_name": "ansm-exploitant-registration-renewal-reminder-regus-seine-ouest-french.eml",
+    "date": null,
+    "distinct_terms": [
+     "ansm",
+     "french",
+     "exploitant",
+     "france",
+     "renewal",
+     "deadline",
+     "commercial",
+     "affiliate"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Registration holder: Kestrel Biotherapeutics France SAS"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26781,
+    "file_name": "ema-article-57-gateway-registration-renewal-reminder-kestrel-switzerla.eml",
+    "date": null,
+    "distinct_terms": [
+     "gateway",
+     "renewal",
+     "user",
+     "access",
+     "content",
+     "xlsx",
+     "encoding",
+     "accounts"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Content-Transfer-Encoding: base64",
+      "Content-Transfer-Encoding: base64",
+      "Content-Transfer-Encoding: base64"
+     ],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics UK Ltd."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26783,
+    "file_name": "fda-drls-registration-confirmation-bothell-fei-3004512890-registration.eml",
+    "date": null,
+    "distinct_terms": [
+     "establishment",
+     "drls",
+     "drug",
+     "listing",
+     "confirmation",
+     "year",
+     "bothell",
+     "system"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Drug Registration and Listing System"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26784,
+    "file_name": "fda-drug-establishment-registration-confirmation-2022-bothell-fei-3004.docx",
+    "date": "2022",
+    "distinct_terms": [
+     "establishment",
+     "drug",
+     "bothell",
+     "year",
+     "confirmation",
+     "substance",
+     "manufacturing",
+     "annual"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Cover Page / Document Control Summary",
+      "Page Footer",
+      "FDA Confirmation Header",
+      "December 31, 2022"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26788,
+    "file_name": "fda-establishment-registration-confirmation-bothell-fei-3004512890-202.docx",
+    "date": null,
+    "distinct_terms": [
+     "establishment",
+     "bothell",
+     "drug",
+     "year",
+     "substance",
+     "confirmation",
+     "operator",
+     "record"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "REGOPS-FDA-EST-BOT-2022-3004512890",
+      "US Food and Drug Administration",
+      "2. Registrant and Owner/Operator Information",
+      "Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, WA 98004, USA"
+     ],
+     "numbers": [
+      "$312 million",
+      "$312 million"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26799,
+    "file_name": "kestrel-australia-tga-sponsor-registration-and-ebs-organisation-detail.docx",
+    "date": null,
+    "distinct_terms": [
+     "sponsor",
+     "australia",
+     "australian",
+     "profile",
+     "organisation",
+     "services",
+     "correspondence",
+     "review"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Active as of 2023-08-01",
+      "Title",
+      "Purpose and Scope",
+      "Scope of Record"
+     ],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics Australia Pty Ltd.",
+      "Corvantis Pharmaceuticals, Inc.",
+      "Corvantis Ridgeline Sub Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26805,
+    "file_name": "kestrel-japan-poisonous-and-deleterious-substances-registration-pds-22.docx",
+    "date": null,
+    "distinct_terms": [
+     "japan",
+     "storage",
+     "inventory",
+     "controlled",
+     "room",
+     "sample",
+     "access",
+     "tokyo"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Japan Pharmaceutical Business License File",
+      "KESB-JP-REG-PDS-22-4490",
+      "Registered premises",
+      "Controlled-copy notation"
+     ],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics K.K.",
+      "Toranomon Estate Holdings K.K.",
+      "Toriyama Global Pharmaceuticals K.K."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26824,
+    "file_name": "new-york-nonresident-manufacturer-and-wholesaler-registration-ny-nr-74.docx",
+    "date": null,
+    "distinct_terms": [
+     "york",
+     "nonresident",
+     "prescription",
+     "education",
+     "board",
+     "manufacturer",
+     "state",
+     "pharmacy"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Registration Certificate",
+      "NY-NR-743882",
+      "Registrant Identification",
+      "Registration Grant"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26829,
+    "file_name": "pennsylvania-drug-device-and-cosmetic-wholesaler-registration-pa-ddc-7.docx",
+    "date": null,
+    "distinct_terms": [
+     "pennsylvania",
+     "department",
+     "devices",
+     "cosmetics",
+     "health",
+     "device",
+     "wholesaler",
+     "wholesale"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Regulatory operations contact",
+      "PA-DDC-770219",
+      "Business activity classification",
+      "Formal Registration Grant"
+     ],
+     "numbers": [],
+     "companies": [
+      "If Kestrel Biotherapeutics, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26830,
+    "file_name": "puget-sound-clean-air-agency-registration-renewal-notice-bothell-air-s.eml",
+    "date": null,
+    "distinct_terms": [
+     "source",
+     "clean",
+     "sound",
+     "puget",
+     "agency",
+     "renewal",
+     "equipment",
+     "bothell"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Renewal scope: Bothell manufacturing emission sources",
+      "KESB-ADC-01"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 2,
+   "quantity": 6
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$312 million",
+    "context": "For internal real-estate and site identification context, the Bothell campus is an owned Kestrel manufacturing campus comprising approximately 480,000 square feet. The company’s internal records reflect an approximate ca",
+    "link": {
+     "doc_id": 26788,
+     "preview": "http://localhost:8765/view/26788?q=%22312+million%22",
+     "line": 99
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$312 million",
+    "context": "Approximately $312 million",
+    "link": {
+     "doc_id": 26788,
+     "preview": "http://localhost:8765/view/26788?q=%22312+million%22",
+     "line": 329
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$312.0M",
+   "$312.0M"
+  ]
+ },
+ "tables": {
+  "count": 81,
+  "documents_with_tables": 6,
+  "largest": [
+   {
+    "doc_id": 26805,
+    "file_name": "kestrel-japan-poisonous-and-deleterious-substances-registration-pds-22.docx",
+    "table_index": 14,
+    "rows": 8,
+    "columns": 9,
+    "header": [
+     "Date",
+     "Sender",
+     "Recipient",
+     "Subject",
+     "Registration Number",
+     "Summary",
+     "File Location / Appendix Reference",
+     "Follow-up Owner",
+     "Status"
+    ],
+    "first_rows": [
+     [
+      "February 18, 2022",
+      "Kestrel Japan Regulatory",
+      "Tokyo Metropolitan Government Bureau of Public Hea",
+      "Application package for poisonous and deleterious ",
+      "PDS-22-4490",
+      "Application package submitted for registration cov",
+      "Appendix C; Appendix J",
+      "Kestrel Japan Regulatory"
+     ],
+     [
+      "March 24, 2022",
+      "Tokyo Metropolitan Government Bureau of Public Hea",
+      "Kestrel Biotherapeutics K.K.",
+      "Registration issuance and effectiveness confirmati",
+      "PDS-22-4490",
+      "Authority correspondence confirming registration i",
+      "Appendix A; Appendix J",
+      "Kestrel Japan Regulatory"
+     ]
+    ],
+    "introduced_by": "The regulator correspondence log records official communications and key internal filing actions related to PDS-22-4490. Correspondence with",
+    "summary": "8 rows x 9 columns: Date, Sender, Recipient, Subject, Registration Number, Summary",
+    "link": {
+     "doc_id": 26805,
+     "preview": "http://localhost:8765/view/26805?q=%22Date%22"
+    }
+   },
+   {
+    "doc_id": 26805,
+    "file_name": "kestrel-japan-poisonous-and-deleterious-substances-registration-pds-22.docx",
+    "table_index": 32,
+    "rows": 14,
+    "columns": 4,
+    "header": [
+     "Inspection Area",
+     "Checklist Item",
+     "Evidence Reviewed",
+     "Result / Comments"
+    ],
+    "first_rows": [
+     [
+      "Premises",
+      "Confirm controlled QA sample room remains the regi",
+      "Premises description; access boundary; room design",
+      "Completed during inspection"
+     ],
+     [
+      "Certificate status",
+      "Confirm registration number, effective date and ex",
+      "Certificate abstract; Appendix A; Appendix B",
+      "Completed during inspection"
+     ]
+    ],
+    "introduced_by": "Internal Controlled-Substance Storage Inspection Checklist",
+    "summary": "14 rows x 4 columns: Inspection Area, Checklist Item, Evidence Reviewed, Result / Comments",
+    "link": {
+     "doc_id": 26805,
+     "preview": "http://localhost:8765/view/26805?q=%22Inspection+Area%22"
+    }
+   },
+   {
+    "doc_id": 26799,
+    "file_name": "kestrel-australia-tga-sponsor-registration-and-ebs-organisation-detail.docx",
+    "table_index": 8,
+    "rows": 12,
+    "columns": 4,
+    "header": [
+     "Review item",
+     "Source / record checked",
+     "Result",
+     "Comments"
+    ],
+    "first_rows": [
+     [
+      "Sponsor legal entity name",
+      "TGA Business Services organisation record",
+      "Kestrel Biotherapeutics Australia Pty Ltd. confirm",
+      "Sponsor legal entity confirmed for the 2023 annual"
+     ],
+     [
+      "ACN",
+      "Company record / organisation profile",
+      "619 445 803 confirmed",
+      "ACN confirmed for the Australian proprietary limit"
+     ]
+    ],
+    "introduced_by": "The checklist below records the items reviewed by Kestrel Australia Regulatory Affairs for the 2023 annual sponsor-profile review. The check",
+    "summary": "12 rows x 4 columns: Review item, Source / record checked, Result, Comments",
+    "link": {
+     "doc_id": 26799,
+     "preview": "http://localhost:8765/view/26799?q=%22Review+item%22"
+    }
+   },
+   {
+    "doc_id": 26805,
+    "file_name": "kestrel-japan-poisonous-and-deleterious-substances-registration-pds-22.docx",
+    "table_index": 13,
+    "rows": 12,
+    "columns": 4,
+    "header": [
+     "Renewal Milestone",
+     "Target Timing",
+     "Owner",
+     "Expected Output"
+    ],
+    "first_rows": [
+     [
+      "Calendar owner maintained",
+      "Ongoing",
+      "Kestrel Japan Regulatory",
+      "Active renewal calendar entry for PDS-22-4490"
+     ],
+     [
+      "Renewal planning start",
+      "Approximately twelve months before March 31, 2028",
+      "Kestrel Japan Regulatory",
+      "Renewal planning notice and internal timeline"
+     ]
+    ],
+    "introduced_by": "10.2 Renewal Calendar",
+    "summary": "12 rows x 4 columns: Renewal Milestone, Target Timing, Owner, Expected Output",
+    "link": {
+     "doc_id": 26805,
+     "preview": "http://localhost:8765/view/26805?q=%22Renewal+Milestone%22"
+    }
+   },
+   {
+    "doc_id": 26805,
+    "file_name": "kestrel-japan-poisonous-and-deleterious-substances-registration-pds-22.docx",
+    "table_index": 38,
+    "rows": 12,
+    "columns": 4,
+    "header": [
+     "Milestone",
+     "Target Timing",
+     "Responsible Role",
+     "Escalation Contact by Role"
+    ],
+    "first_rows": [
+     [
+      "Confirm renewal calendar ownership",
+      "Ongoing",
+      "Kestrel Japan Regulatory",
+      "Head of Japan Regulatory Affairs"
+     ],
+     [
+      "Initiate renewal planning",
+      "Approximately twelve months before March 31, 2028",
+      "Kestrel Japan Regulatory",
+      "Head of Japan Regulatory Affairs"
+     ]
+    ],
+    "introduced_by": "Renewal Planning Milestones",
+    "summary": "12 rows x 4 columns: Milestone, Target Timing, Responsible Role, Escalation Contact by Role",
+    "link": {
+     "doc_id": 26805,
+     "preview": "http://localhost:8765/view/26805?q=%22Milestone%22"
+    }
+   },
+   {
+    "doc_id": 26788,
+    "file_name": "fda-establishment-registration-confirmation-bothell-fei-3004512890-202.docx",
+    "table_index": 6,
+    "rows": 21,
+    "columns": 2,
+    "header": [
+     "Data Field",
+     "Extracted Registration Information"
+    ],
+    "first_rows": [
+     [
+      "Registration record type",
+      "FDA drug establishment registration confirmation"
+     ],
+     [
+      "Registration year",
+      "2022"
+     ]
+    ],
+    "introduced_by": "The following data extract summarizes the establishment registration information maintained for the Kestrel Biotherapeutics, Inc. — Bothell ",
+    "summary": "21 rows x 2 columns: Data Field, Extracted Registration Information",
+    "link": {
+     "doc_id": 26788,
+     "preview": "http://localhost:8765/view/26788?q=%22Data+Field%22"
+    }
+   },
+   {
+    "doc_id": 26788,
+    "file_name": "fda-establishment-registration-confirmation-bothell-fei-3004512890-202.docx",
+    "table_index": 8,
+    "rows": 14,
+    "columns": 3,
+    "header": [
+     "Category",
+     "Field",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "Establishment",
+      "Establishment name",
+      "Kestrel Biotherapeutics, Inc. — Bothell Drug Subst"
+     ],
+     [
+      "Establishment",
+      "Street address",
+      "19200 North Creek Parkway"
+     ]
+    ],
+    "introduced_by": "Appendix A-2. Establishment Data",
+    "summary": "14 rows x 3 columns: Category, Field, Information",
+    "link": {
+     "doc_id": 26788,
+     "preview": "http://localhost:8765/view/26788?q=%22Category%22"
+    }
+   },
+   {
+    "doc_id": 26788,
+    "file_name": "fda-establishment-registration-confirmation-bothell-fei-3004512890-202.docx",
+    "table_index": 0,
+    "rows": 18,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Record Information"
+    ],
+    "first_rows": [
+     [
+      "Document title",
+      "FDA Establishment Registration Confirmation - Both"
+     ],
+     [
+      "Document kind",
+      "FDA establishment registration confirmation"
+     ]
+    ],
+    "introduced_by": "FDA Establishment Registration Confirmation Bothell Biologic Drug-Substance Establishment Registration for FDA Registration Year 2022",
+    "summary": "18 rows x 2 columns: Field, Record Information",
+    "link": {
+     "doc_id": 26788,
+     "preview": "http://localhost:8765/view/26788?q=%22Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 26772,
+   "file_name": "ansm-exploitant-registration-renewal-reminder-regus-seine-ouest-french.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses/ansm-exploitant-registration-renewal-reminder-regus-seine-ouest-french.eml",
+   "preview": "http://localhost:8765/view/26772"
+  },
+  {
+   "doc_id": 26781,
+   "file_name": "ema-article-57-gateway-registration-renewal-reminder-kestrel-switzerla.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses/ema-article-57-gateway-registration-renewal-reminder-kestrel-switzerla.eml",
+   "preview": "http://localhost:8765/view/26781"
+  },
+  {
+   "doc_id": 26783,
+   "file_name": "fda-drls-registration-confirmation-bothell-fei-3004512890-registration.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses/fda-drls-registration-confirmation-bothell-fei-3004512890-registration.eml",
+   "preview": "http://localhost:8765/view/26783"
+  },
+  {
+   "doc_id": 26784,
+   "file_name": "fda-drug-establishment-registration-confirmation-2022-bothell-fei-3004.docx",
+   "type": "docx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses/fda-drug-establishment-registration-confirmation-2022-bothell-fei-3004.docx",
+   "preview": "http://localhost:8765/view/26784"
+  },
+  {
+   "doc_id": 26788,
+   "file_name": "fda-establishment-registration-confirmation-bothell-fei-3004512890-202.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses/fda-establishment-registration-confirmation-bothell-fei-3004512890-202.docx",
+   "preview": "http://localhost:8765/view/26788"
+  },
+  {
+   "doc_id": 26799,
+   "file_name": "kestrel-australia-tga-sponsor-registration-and-ebs-organisation-detail.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses/kestrel-australia-tga-sponsor-registration-and-ebs-organisation-detail.docx",
+   "preview": "http://localhost:8765/view/26799"
+  },
+  {
+   "doc_id": 26805,
+   "file_name": "kestrel-japan-poisonous-and-deleterious-substances-registration-pds-22.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses/kestrel-japan-poisonous-and-deleterious-substances-registration-pds-22.docx",
+   "preview": "http://localhost:8765/view/26805"
+  },
+  {
+   "doc_id": 26824,
+   "file_name": "new-york-nonresident-manufacturer-and-wholesaler-registration-ny-nr-74.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses/new-york-nonresident-manufacturer-and-wholesaler-registration-ny-nr-74.docx",
+   "preview": "http://localhost:8765/view/26824"
+  },
+  {
+   "doc_id": 26829,
+   "file_name": "pennsylvania-drug-device-and-cosmetic-wholesaler-registration-pa-ddc-7.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses/pennsylvania-drug-device-and-cosmetic-wholesaler-registration-pa-ddc-7.docx",
+   "preview": "http://localhost:8765/view/26829"
+  },
+  {
+   "doc_id": 26830,
+   "file_name": "puget-sound-clean-air-agency-registration-renewal-notice-bothell-air-s.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses/puget-sound-clean-air-agency-registration-renewal-notice-bothell-air-s.eml",
+   "preview": "http://localhost:8765/view/26830"
+  }
+ ],
+ "search_text": "registration pharma-pipeline-acquisition 9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses 10 documents (6 docx, 4 eml) in “9.0 R&D Clinical and Regulatory/9.5 Regulatory Permits and Licenses” share the phrase “registration”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Common headings: Subject; KESB. Wording they share: “Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, WA 98004, USA” They contain 2 dollar amounts, from $312.0M to $312.0M, and 0 percentages. 81 tables in 6 documents. They differ in their subject matter: for example ansm-exploitant-registration-renewal-reminder-regus-seine-ou stands out for ansm, french, exploitant, france. subject kestrel biotherapeutics regulatory records type registered information activities following Kestrel Biotherapeutics, Inc. Subject KESB"
+}

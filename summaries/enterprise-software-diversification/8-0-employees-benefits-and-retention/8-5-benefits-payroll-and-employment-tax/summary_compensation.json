@@ -1,0 +1,573 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/8-0-employees-benefits-and-retention-8-5-benefits-payroll-and-employment-tax/compensation",
+ "deal": "enterprise-software-diversification",
+ "folder": "8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax",
+ "cluster_phrase": "compensation",
+ "cluster_slug": "compensation",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax” share the phrase “compensation”. They run from 2022 to 2023-06-01. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 9 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example emea-worker-compensation-and-location-export-fy2022-2023.xls stands out for contractor, active, germany, services.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "title",
+   "worker",
+   "location",
+   "kind",
+   "hris"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "worker_type",
+    "workbooks": 2
+   },
+   {
+    "name": "data_type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2023-06-01"
+  ],
+  "size_chars": {
+   "smallest": 39955,
+   "largest": 138544
+  },
+  "per_document": [
+   {
+    "doc_id": 9739,
+    "file_name": "emea-worker-compensation-and-location-export-fy2022-2023.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "contractor",
+     "active",
+     "germany",
+     "services",
+     "ostbahn",
+     "munich",
+     "freelance",
+     "werk"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault Ireland Ltd."
+     ],
+     "sheets": [
+      "Workbook_Control",
+      "Lookup_Values",
+      "Data_Dictionary",
+      "EMEA_Worker_Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 9748,
+    "file_name": "legacy-onyxguard-var-awards-hris-compensation-extract-june-1-2023.xlsx",
+    "date": "2023-06-01",
+    "distinct_terms": [
+     "onyxguard",
+     "unit",
+     "security",
+     "plan",
+     "vested",
+     "change",
+     "rights",
+     "appreciation"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Onyxguard Security, LLC"
+     ],
+     "sheets": [
+      "00_Cover_Metadata",
+      "01_Award_Population",
+      "02_Cost_Center_Summary",
+      "03_Payment_Calculation"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 9,
+  "formula_status": {
+   "computed": 2,
+   "error": 1,
+   "ok": 6
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 9763,
+    "refs": 7,
+    "link": {
+     "doc_id": 9763,
+     "preview": "http://localhost:8765/view/9763"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 9739,
+    "file_name": "emea-worker-compensation-and-location-export-fy2022-2023.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 12,
+      "columns": 3,
+      "headers": [
+       "field",
+       "value",
+       "scope_or_note"
+      ],
+      "link": {
+       "doc_id": 9739,
+       "preview": "http://localhost:8765/view/9739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9739&idx=0"
+      }
+     },
+     {
+      "name": "Lookup_Values",
+      "rows": 33,
+      "columns": 4,
+      "headers": [
+       "lookup_category",
+       "code",
+       "display_value",
+       "source_reference"
+      ],
+      "link": {
+       "doc_id": 9739,
+       "preview": "http://localhost:8765/view/9739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9739&idx=1"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 22,
+      "columns": 5,
+      "headers": [
+       "column_name",
+       "data_type",
+       "allowed_values_or_format",
+       "population_rule",
+       "source_reference"
+      ],
+      "link": {
+       "doc_id": 9739,
+       "preview": "http://localhost:8765/view/9739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9739&idx=2"
+      }
+     },
+     {
+      "name": "EMEA_Worker_Detail",
+      "rows": 103,
+      "columns": 21,
+      "headers": [
+       "worker_id",
+       "country",
+       "location",
+       "worker_type",
+       "standard_hours",
+       "average_monthly_fee",
+       "day_rate",
+       "manager_employee_id"
+      ],
+      "link": {
+       "doc_id": 9739,
+       "preview": "http://localhost:8765/view/9739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9739&idx=3"
+      }
+     },
+     {
+      "name": "Contractor_Start_Date_Map",
+      "rows": 56,
+      "columns": 7,
+      "headers": [
+       "worker_id",
+       "country",
+       "sequence_number",
+       "start_date",
+       "location",
+       "worker_type",
+       "active_end_date (blank)"
+      ],
+      "link": {
+       "doc_id": 9739,
+       "preview": "http://localhost:8765/view/9739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9739&idx=4"
+      }
+     },
+     {
+      "name": "Contractor_Rate_Summary",
+      "rows": 3,
+      "columns": 14,
+      "headers": [
+       "country",
+       "location",
+       "worker_type",
+       "contractor_count",
+       "standard_hours",
+       "average_monthly_fee",
+       "day_rate",
+       "currency"
+      ],
+      "link": {
+       "doc_id": 9739,
+       "preview": "http://localhost:8765/view/9739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9739&idx=5"
+      }
+     },
+     {
+      "name": "Remote_Employee_Country_Summary",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "country",
+       "as_of_date",
+       "employer_of_record",
+       "parent_hris_reporting_entity",
+       "worker_type",
+       "employee_count",
+       "sales_count",
+       "sales_engineering_count"
+      ],
+      "link": {
+       "doc_id": 9739,
+       "preview": "http://localhost:8765/view/9739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9739&idx=6"
+      }
+     },
+     {
+      "name": "Remote_Employee_Job_Family_Summ",
+      "rows": 22,
+      "columns": 5,
+      "headers": [
+       "country",
+       "job_family",
+       "worker_count",
+       "as_of_date",
+       "employer_of_record"
+      ],
+      "link": {
+       "doc_id": 9739,
+       "preview": "http://localhost:8765/view/9739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9739&idx=7"
+      }
+     },
+     {
+      "name": "All_Country_Summary",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "country",
+       "population",
+       "location_scope",
+       "worker_type",
+       "as_of_or_extract_date",
+       "total_workers",
+       "sales_sales_engineering_customer_success_workers",
+       "employer_of_record"
+      ],
+      "link": {
+       "doc_id": 9739,
+       "preview": "http://localhost:8765/view/9739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9739&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 9748,
+    "file_name": "legacy-onyxguard-var-awards-hris-compensation-extract-june-1-2023.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "00_Cover_Metadata",
+      "rows": 14,
+      "columns": 3,
+      "headers": [
+       "metadata_field",
+       "metadata_value",
+       "reference"
+      ],
+      "link": {
+       "doc_id": 9748,
+       "preview": "http://localhost:8765/view/9748",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9748&idx=0"
+      }
+     },
+     {
+      "name": "01_Award_Population",
+      "rows": 402,
+      "columns": 16,
+      "headers": [
+       "holder_id",
+       "hris_comp_record_id",
+       "parent_compensation_reporting_entity",
+       "plan_company",
+       "cost_center",
+       "worker_type",
+       "work_location",
+       "award_type"
+      ],
+      "link": {
+       "doc_id": 9748,
+       "preview": "http://localhost:8765/view/9748",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9748&idx=1"
+      }
+     },
+     {
+      "name": "02_Cost_Center_Summary",
+      "rows": 3,
+      "columns": 9,
+      "headers": [
+       "cost_center",
+       "award_type",
+       "vesting_status",
+       "holder_record_count",
+       "vested_units_outstanding",
+       "payment_trigger",
+       "payment_rate_usd_per_vested_unit",
+       "gross_payment_usd (formula/currency)"
+      ],
+      "link": {
+       "doc_id": 9748,
+       "preview": "http://localhost:8765/view/9748",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9748&idx=2"
+      }
+     },
+     {
+      "name": "03_Payment_Calculation",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "plan_company",
+       "award_plan",
+       "award_type",
+       "vesting_status",
+       "vested_units_outstanding",
+       "payment_trigger",
+       "plan_payment_event",
+       "payment_rate_usd_per_vested_unit"
+      ],
+      "link": {
+       "doc_id": 9748,
+       "preview": "http://localhost:8765/view/9748",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9748&idx=3"
+      }
+     },
+     {
+      "name": "04_Payment_Trigger_Detail",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "payment_trigger",
+       "plan_payment_event",
+       "covered_award_type",
+       "covered_vesting_status",
+       "payment_timing",
+       "payment_method",
+       "rate",
+       "formula"
+      ],
+      "link": {
+       "doc_id": 9748,
+       "preview": "http://localhost:8765/view/9748",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9748&idx=4"
+      }
+     },
+     {
+      "name": "05_Data_Dictionary",
+      "rows": 17,
+      "columns": 5,
+      "headers": [
+       "field_name",
+       "data_type",
+       "description",
+       "permitted_or_expected_value",
+       "source"
+      ],
+      "link": {
+       "doc_id": 9748,
+       "preview": "http://localhost:8765/view/9748",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9748&idx=5"
+      }
+     },
+     {
+      "name": "06_Control_Totals",
+      "rows": 10,
+      "columns": 4,
+      "headers": [
+       "control_item",
+       "formula_or_value",
+       "control_total",
+       "source_sheet"
+      ],
+      "link": {
+       "doc_id": 9748,
+       "preview": "http://localhost:8765/view/9748",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9748&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 2,
+     "error": 1,
+     "ok": 6
+    },
+    "formulas": [
+     {
+      "sheet": "06_Control_Totals",
+      "sheet_index": 6,
+      "cell": "B3",
+      "formula": "=COUNTA('01_Award_Population'!A2:A401)",
+      "status": "ok",
+      "result": "400",
+      "link": {
+       "doc_id": 9748,
+       "preview": "http://localhost:8765/view/9748",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9748&idx=6"
+      }
+     },
+     {
+      "sheet": "06_Control_Totals",
+      "sheet_index": 6,
+      "cell": "B4",
+      "formula": "=SUM('01_Award_Population'!K2:K401)",
+      "status": "ok",
+      "result": "6800000 (6,800,000)",
+      "link": {
+       "doc_id": 9748,
+       "preview": "http://localhost:8765/view/9748",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9748&idx=6"
+      }
+     },
+     {
+      "sheet": "06_Control_Totals",
+      "sheet_index": 6,
+      "cell": "B5",
+      "formula": "=6800000*12.75",
+      "status": "ok",
+      "result": "86700000 (86,700,000)",
+      "link": {
+       "doc_id": 9748,
+       "preview": "http://localhost:8765/view/9748",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9748&idx=6"
+      }
+     },
+     {
+      "sheet": "06_Control_Totals",
+      "sheet_index": 6,
+      "cell": "B6",
+      "formula": "=COUNTIF('01_Award_Population'!E2:E401,\"<>Onyxguard\")",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 9748,
+       "preview": "http://localhost:8765/view/9748",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9748&idx=6"
+      }
+     },
+     {
+      "sheet": "06_Control_Totals",
+      "sheet_index": 6,
+      "cell": "B7",
+      "formula": "=COUNTIF('01_Award_Population'!H2:H401,\"<>VAR Unit\")",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 9748,
+       "preview": "http://localhost:8765/view/9748",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9748&idx=6"
+      }
+     },
+     {
+      "sheet": "06_Control_Totals",
+      "sheet_index": 6,
+      "cell": "B8",
+      "formula": "=COUNTIF('01_Award_Population'!L2:L401,\"<>pay on change of control: yes\")",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 9748,
+       "preview": "http://localhost:8765/view/9748",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=9748&idx=6"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 9739,
+   "file_name": "emea-worker-compensation-and-location-export-fy2022-2023.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax/emea-worker-compensation-and-location-export-fy2022-2023.xlsx",
+   "preview": "http://localhost:8765/view/9739"
+  },
+  {
+   "doc_id": 9748,
+   "file_name": "legacy-onyxguard-var-awards-hris-compensation-extract-june-1-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023-06-01",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax/legacy-onyxguard-var-awards-hris-compensation-extract-june-1-2023.xlsx",
+   "preview": "http://localhost:8765/view/9748"
+  }
+ ],
+ "search_text": "compensation enterprise-software-diversification 8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax 2 documents (2 xlsx) in “8.0 Employees Benefits and Retention/8.5 Benefits Payroll and Employment Tax” share the phrase “compensation”. They run from 2022 to 2023-06-01. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 9 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example emea-worker-compensation-and-location-export-fy2022-2023.xls stands out for contractor, active, germany, services. workbook control field text value title worker location kind hris Novavault Systems, Inc."
+}

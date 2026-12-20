@@ -1,0 +1,752 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/3-0-financial-statements-and-performance-3-4-working-capital-receivables-invento/cost-centers-and-vendor",
+ "deal": "aerospace-vertical-integration",
+ "folder": "3.0 Financial Statements and Performance/3.4 Working Capital Receivables Inventory and Reserves",
+ "cluster_phrase": "cost centers and vendor",
+ "cluster_slug": "cost-centers-and-vendor",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Statements and Performance/3.4 Working Capital Receivables Inventory and Reserves” share the phrase “cost centers and vendor”. Companies named in many of them: Prairie Defense & Space Systems Inc., Prairie Aerostructures Operating LLC. 2 workbooks with 11 formulas (11 agree with the number beside them, 0 differ). They differ in their subject matter: for example corporate-shared-services-retained-cost-centers-and-vendor-d stands out for holdings, regulatory, finance, matched.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "mixed",
+   "source",
+   "workbook",
+   "reference",
+   "identification",
+   "june"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Prairie Defense & Space Systems Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Prairie Aerostructures Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Spend Category",
+    "workbooks": 2
+   },
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Cost Center Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Cost Center ID",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 71223,
+   "largest": 77930
+  },
+  "per_document": [
+   {
+    "doc_id": 1471,
+    "file_name": "corporate-shared-services-retained-cost-centers-and-vendor-detail-june.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "holdings",
+     "regulatory",
+     "finance",
+     "matched",
+     "labor",
+     "relations",
+     "hris",
+     "pool"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Prairie Aerostructures Holdings, Inc.",
+      "Oracle America, Inc.",
+      "Workday, Inc."
+     ],
+     "sheets": [
+      "Cover",
+      "Summary - Retained Spend",
+      "Cost Center Master",
+      "Reconciliation to Carve-Out"
+     ]
+    }
+   },
+   {
+    "doc_id": 1506,
+    "file_name": "wichita-tulsa-mcalester-manufacturing-support-cost-centers-and-vendor-.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "opco",
+     "wing",
+     "mcalester",
+     "tulsa",
+     "titanium",
+     "nacelle",
+     "mccord",
+     "james"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "FastenCore Industries, Inc.",
+      "Katahdin Titanium Forgings, Inc.",
+      "Red River Calibration Services LLC"
+     ],
+     "sheets": [
+      "00_Cover",
+      "01_Workbook_Index",
+      "02_Retained_Segment_Map",
+      "03_Category_Map"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 11,
+  "formula_status": {
+   "ok": 11
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 1471,
+    "file_name": "corporate-shared-services-retained-cost-centers-and-vendor-detail-june.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 20,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value (mixed)",
+       "Source / Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=0"
+      }
+     },
+     {
+      "name": "Summary - Retained Spend",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Line ID",
+       "Spend Category",
+       "Retained / Transferred Flag (enum)",
+       "H1 2024 Spend USD",
+       "Source Sheet(s)",
+       "Calculation / Tie-Out"
+      ],
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=1"
+      }
+     },
+     {
+      "name": "Cost Center Master",
+      "rows": 33,
+      "columns": 16,
+      "headers": [
+       "Cost Center ID",
+       "Cost Center Name",
+       "Function (enum)",
+       "Entity Owner",
+       "Recipient Entity / Benefited Entity",
+       "Primary Location",
+       "Segment / Allocation Pool",
+       "Retained vs Transferred Flag (enum)"
+      ],
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=2"
+      }
+     },
+     {
+      "name": "Reconciliation to Carve-Out",
+      "rows": 40,
+      "columns": 10,
+      "headers": [
+       "Cost Center ID",
+       "Cost Center Name",
+       "Entity",
+       "Function (enum)",
+       "Segment Alignment",
+       "This Workbook Flag (enum)",
+       "Europe and Competitor Programs Carve-Out Workbook Flag (enum)",
+       "Flag Match (formula)"
+      ],
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=3"
+      }
+     },
+     {
+      "name": "Vendor Detail - Retained",
+      "rows": 49,
+      "columns": 15,
+      "headers": [
+       "Vendor Detail Line ID",
+       "ERP Vendor ID",
+       "Legal Vendor Name",
+       "Short Name",
+       "Vendor Type (enum)",
+       "Contracting / Paying Entity",
+       "Cost Center Function (enum)",
+       "Spend Category (enum)"
+      ],
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=4"
+      }
+     },
+     {
+      "name": "IT Retained CCs",
+      "rows": 18,
+      "columns": 14,
+      "headers": [
+       "Line ID",
+       "Cost Center ID",
+       "Cost Center Name",
+       "Service / Activity",
+       "Entity Owner",
+       "Recipient Entity",
+       "Retained vs Transferred Flag (enum)",
+       "Carve-Out Workbook Flag (enum)"
+      ],
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=5"
+      }
+     },
+     {
+      "name": "HRIS Retained CCs",
+      "rows": 11,
+      "columns": 14,
+      "headers": [
+       "Line ID",
+       "Cost Center ID",
+       "Cost Center Name",
+       "Service / Activity",
+       "Entity Owner",
+       "Recipient Entity",
+       "Retained vs Transferred Flag (enum)",
+       "Carve-Out Workbook Flag (enum)"
+      ],
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=6"
+      }
+     },
+     {
+      "name": "Finance Retained CCs",
+      "rows": 15,
+      "columns": 14,
+      "headers": [
+       "Line ID",
+       "Cost Center ID",
+       "Cost Center Name",
+       "Finance Service / Activity",
+       "Entity Owner",
+       "Recipient Entity",
+       "Retained vs Transferred Flag (enum)",
+       "Carve-Out Workbook Flag (enum)"
+      ],
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=7"
+      }
+     },
+     {
+      "name": "Legal Retained CCs",
+      "rows": 21,
+      "columns": 14,
+      "headers": [
+       "Line ID",
+       "Cost Center ID",
+       "Cost Center Name",
+       "Legal Vendor Name",
+       "Matter / Support Area",
+       "Contracting / Paying Entity",
+       "Retained vs Transferred Flag (enum)",
+       "Carve-Out Workbook Flag (enum)"
+      ],
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=8"
+      }
+     },
+     {
+      "name": "Regulatory Retained CCs",
+      "rows": 13,
+      "columns": 14,
+      "headers": [
+       "Line ID",
+       "Cost Center ID",
+       "Cost Center Name",
+       "Regulatory Vendor Name",
+       "Regulatory Support Area",
+       "Contracting / Paying Entity",
+       "Retained vs Transferred Flag (enum)",
+       "Carve-Out Workbook Flag (enum)"
+      ],
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=9"
+      }
+     },
+     {
+      "name": "Labor Relations Retained CCs",
+      "rows": 13,
+      "columns": 14,
+      "headers": [
+       "Line ID",
+       "Cost Center ID",
+       "Cost Center Name",
+       "Labor Support Area",
+       "Entity Owner",
+       "Recipient Entity",
+       "Retained vs Transferred Flag (enum)",
+       "Carve-Out Workbook Flag (enum)"
+      ],
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=10"
+      }
+     },
+     {
+      "name": "Wichita Corporate Support",
+      "rows": 9,
+      "columns": 14,
+      "headers": [
+       "Line ID",
+       "Cost Center ID",
+       "Cost Center Name",
+       "Support Activity",
+       "Entity Owner",
+       "Recipient Entity",
+       "Primary Location",
+       "Retained vs Transferred Flag (enum)"
+      ],
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 11
+    },
+    "formulas": [
+     {
+      "sheet": "Data Validation",
+      "sheet_index": 12,
+      "cell": "C2",
+      "formula": "=SUM('Summary - Retained Spend'!D2:D5)",
+      "status": "ok",
+      "result": "83000000 (83,000,000)",
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=12"
+      }
+     },
+     {
+      "sheet": "Data Validation",
+      "sheet_index": 12,
+      "cell": "C3",
+      "formula": "='Summary - Retained Spend'!D2",
+      "status": "ok",
+      "result": "33600000 (33,600,000)",
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=12"
+      }
+     },
+     {
+      "sheet": "Data Validation",
+      "sheet_index": 12,
+      "cell": "C4",
+      "formula": "='Summary - Retained Spend'!D3",
+      "status": "ok",
+      "result": "17800000 (17,800,000)",
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=12"
+      }
+     },
+     {
+      "sheet": "Data Validation",
+      "sheet_index": 12,
+      "cell": "C5",
+      "formula": "='Summary - Retained Spend'!D4",
+      "status": "ok",
+      "result": "24900000 (24,900,000)",
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=12"
+      }
+     },
+     {
+      "sheet": "Data Validation",
+      "sheet_index": 12,
+      "cell": "C6",
+      "formula": "='Summary - Retained Spend'!D5",
+      "status": "ok",
+      "result": "6700000 (6,700,000)",
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=12"
+      }
+     },
+     {
+      "sheet": "Data Validation",
+      "sheet_index": 12,
+      "cell": "C7",
+      "formula": "=COUNTIFS('Vendor Detail - Retained'!C:C,\"Ostwick, Fane & Merriam LLP\",'Vendor Detail - Retained'!I:I,\"Retained\")",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 1471,
+       "preview": "http://localhost:8765/view/1471",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1471&idx=12"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 1506,
+    "file_name": "wichita-tulsa-mcalester-manufacturing-support-cost-centers-and-vendor-.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "00_Cover",
+      "rows": 31,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 1506,
+       "preview": "http://localhost:8765/view/1506",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1506&idx=0"
+      }
+     },
+     {
+      "name": "01_Workbook_Index",
+      "rows": 15,
+      "columns": 7,
+      "headers": [
+       "Tab Number",
+       "Sheet Name",
+       "Purpose",
+       "Primary Source",
+       "Key Fields Included",
+       "Approximate Row Count",
+       "Owner Function"
+      ],
+      "link": {
+       "doc_id": 1506,
+       "preview": "http://localhost:8765/view/1506",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1506&idx=1"
+      }
+     },
+     {
+      "name": "02_Retained_Segment_Map",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Retained Reporting Entity",
+       "Entity Legal Name",
+       "Short Name",
+       "Entity Segment Code",
+       "Segment Code Description",
+       "Business Segment / Function",
+       "Site / Program Coverage",
+       "Included in Workbook"
+      ],
+      "link": {
+       "doc_id": 1506,
+       "preview": "http://localhost:8765/view/1506",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1506&idx=2"
+      }
+     },
+     {
+      "name": "03_Category_Map",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Expense Category ID",
+       "Expense Category",
+       "Mapped Spend Group",
+       "Spend Basis",
+       "Default GL Account Range",
+       "Default Allocation Driver",
+       "Retained Shared-Service Flag",
+       "Carve-Out Removal Flag"
+      ],
+      "link": {
+       "doc_id": 1506,
+       "preview": "http://localhost:8765/view/1506",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1506&idx=3"
+      }
+     },
+     {
+      "name": "04_Cost_Center_Master",
+      "rows": 31,
+      "columns": 18,
+      "headers": [
+       "Cost Center ID",
+       "Cost Center Name",
+       "Site",
+       "Entity Legal Name",
+       "Retained Reporting Entity",
+       "Entity Segment Code",
+       "Business Segment / Function",
+       "Functional Owner"
+      ],
+      "link": {
+       "doc_id": 1506,
+       "preview": "http://localhost:8765/view/1506",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1506&idx=4"
+      }
+     },
+     {
+      "name": "05_Vendor_Master",
+      "rows": 11,
+      "columns": 13,
+      "headers": [
+       "Vendor ID",
+       "Vendor Legal Name",
+       "Short Name",
+       "Vendor Type",
+       "Jurisdiction / Location",
+       "Primary Expense Category",
+       "Default Site Served",
+       "Default Cost Center ID"
+      ],
+      "link": {
+       "doc_id": 1506,
+       "preview": "http://localhost:8765/view/1506",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1506&idx=5"
+      }
+     },
+     {
+      "name": "06_Wichita_Site_Detail",
+      "rows": 13,
+      "columns": 24,
+      "headers": [
+       "Fiscal Period",
+       "Period End Date",
+       "Site",
+       "Facility / Campus",
+       "Entity Legal Name",
+       "Retained Reporting Entity",
+       "Entity Segment Code",
+       "Cost Center ID"
+      ],
+      "link": {
+       "doc_id": 1506,
+       "preview": "http://localhost:8765/view/1506",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1506&idx=6"
+      }
+     },
+     {
+      "name": "07_Tulsa_Site_Detail",
+      "rows": 7,
+      "columns": 24,
+      "headers": [
+       "Fiscal Period",
+       "Period End Date",
+       "Site",
+       "Facility / Campus",
+       "Entity Legal Name",
+       "Retained Reporting Entity",
+       "Entity Segment Code",
+       "Cost Center ID"
+      ],
+      "link": {
+       "doc_id": 1506,
+       "preview": "http://localhost:8765/view/1506",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1506&idx=7"
+      }
+     },
+     {
+      "name": "08_McAlester_Site_Detail",
+      "rows": 7,
+      "columns": 24,
+      "headers": [
+       "Fiscal Period",
+       "Period End Date",
+       "Site",
+       "Facility / Campus",
+       "Entity Legal Name",
+       "Retained Reporting Entity",
+       "Entity Segment Code",
+       "Cost Center ID"
+      ],
+      "link": {
+       "doc_id": 1506,
+       "preview": "http://localhost:8765/view/1506",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1506&idx=8"
+      }
+     },
+     {
+      "name": "09_Supplier_Vendor_Detail",
+      "rows": 19,
+      "columns": 27,
+      "headers": [
+       "Fiscal Period",
+       "Period End Date",
+       "Vendor ID",
+       "Vendor Legal Name",
+       "Short Name",
+       "Vendor Type",
+       "Site Served",
+       "Facility / Campus"
+      ],
+      "link": {
+       "doc_id": 1506,
+       "preview": "http://localhost:8765/view/1506",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1506&idx=9"
+      }
+     },
+     {
+      "name": "10_Retained_Spend_Summary",
+      "rows": 15,
+      "columns": 10,
+      "headers": [
+       "Summary Line ID",
+       "Spend Category",
+       "Spend Basis",
+       "Site / Vendor",
+       "Retained Reporting Entity",
+       "Entity Segment Code",
+       "Source Sheet",
+       "H1 Retained Spend Amount"
+      ],
+      "link": {
+       "doc_id": 1506,
+       "preview": "http://localhost:8765/view/1506",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1506&idx=10"
+      }
+     },
+     {
+      "name": "11_Jun_Close_Reconciliation",
+      "rows": 29,
+      "columns": 14,
+      "headers": [
+       "Reconciliation Line ID",
+       "Reconciliation Section",
+       "Spend Basis",
+       "Site / Vendor",
+       "Retained Reporting Entity",
+       "Entity Segment Code",
+       "Source Schedule Amount",
+       "Monthly GL Detail Amount"
+      ],
+      "link": {
+       "doc_id": 1506,
+       "preview": "http://localhost:8765/view/1506",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1506&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 1471,
+   "file_name": "corporate-shared-services-retained-cost-centers-and-vendor-detail-june.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/3.0 Financial Statements and Performance/3.4 Working Capital Receivables Inventory and Reserves/corporate-shared-services-retained-cost-centers-and-vendor-detail-june.xlsx",
+   "preview": "http://localhost:8765/view/1471"
+  },
+  {
+   "doc_id": 1506,
+   "file_name": "wichita-tulsa-mcalester-manufacturing-support-cost-centers-and-vendor-.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/3.0 Financial Statements and Performance/3.4 Working Capital Receivables Inventory and Reserves/wichita-tulsa-mcalester-manufacturing-support-cost-centers-and-vendor-.xlsx",
+   "preview": "http://localhost:8765/view/1506"
+  }
+ ],
+ "search_text": "cost centers and vendor aerospace-vertical-integration 3.0 Financial Statements and Performance/3.4 Working Capital Receivables Inventory and Reserves 2 documents (2 xlsx) in “3.0 Financial Statements and Performance/3.4 Working Capital Receivables Inventory and Reserves” share the phrase “cost centers and vendor”. Companies named in many of them: Prairie Defense & Space Systems Inc., Prairie Aerostructures Operating LLC. 2 workbooks with 11 formulas (11 agree with the number beside them, 0 differ). They differ in their subject matter: for example corporate-shared-services-retained-cost-centers-and-vendor-d stands out for holdings, regulatory, finance, matched. cover field text value mixed source workbook reference identification june Prairie Defense & Space Systems Inc. Prairie Aerostructures Operating LLC"
+}

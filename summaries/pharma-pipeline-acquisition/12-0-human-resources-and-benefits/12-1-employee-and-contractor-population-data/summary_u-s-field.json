@@ -1,0 +1,765 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/12-0-human-resources-and-benefits-12-1-employee-and-contractor-population-data/u-s-field",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data",
+ "cluster_phrase": "u s field",
+ "cluster_slug": "u-s-field",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data” share the phrase “u s field”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Cover, Control Totals. 2 workbooks with 143 formulas (20 agree with the number beside them, 0 differ). They differ in their subject matter: for example u-s-field-commercial-and-medical-affairs-census-fy2022-state stands out for offer, letter, business, manager.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "text",
+   "value",
+   "document",
+   "title",
+   "commercial",
+   "medical",
+   "affairs",
+   "census",
+   "state"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   },
+   {
+    "name": "Control Totals",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Work State",
+    "workbooks": 2
+   },
+   {
+    "name": "Work Location Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Work Country",
+    "workbooks": 2
+   },
+   {
+    "name": "Work City / Territory Hub",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "States Represented",
+    "workbooks": 2
+   },
+   {
+    "name": "Source / Formula",
+    "workbooks": 2
+   },
+   {
+    "name": "Role Family",
+    "workbooks": 2
+   },
+   {
+    "name": "Primary Department",
+    "workbooks": 2
+   },
+   {
+    "name": "Percent of California FTE",
+    "workbooks": 2
+   },
+   {
+    "name": "Job Family",
+    "workbooks": 2
+   },
+   {
+    "name": "FY2022 W-2 Wages",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 24114,
+   "largest": 53959
+  },
+  "per_document": [
+   {
+    "doc_id": 23634,
+    "file_name": "u-s-field-commercial-and-medical-affairs-census-fy2022-state-extract.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "offer",
+     "letter",
+     "business",
+     "manager",
+     "employees",
+     "used",
+     "code",
+     "support"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Field Definitions",
+      "Employee Census",
+      "State Summary",
+      "California Role Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 23636,
+    "file_name": "u-s-field-personnel-w-2-wage-by-state-schedule-fy2022.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "detail",
+     "personnel",
+     "annual",
+     "payroll",
+     "input",
+     "ftes",
+     "eight",
+     "benefit"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Data Dictionary",
+      "Employee Wage Detail",
+      "State Wage Summary",
+      "Eight-State Wage Extract"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 143,
+  "formula_status": {
+   "computed": 82,
+   "error": 15,
+   "ok": 20,
+   "unsupported": 26
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 23634,
+    "file_name": "u-s-field-commercial-and-medical-affairs-census-fy2022-state-extract.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 23634,
+       "preview": "http://localhost:8765/view/23634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23634&idx=0"
+      }
+     },
+     {
+      "name": "Field Definitions",
+      "rows": 29,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Allowed Value / Format",
+       "Definition",
+       "Used In Sheet"
+      ],
+      "link": {
+       "doc_id": 23634,
+       "preview": "http://localhost:8765/view/23634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23634&idx=1"
+      }
+     },
+     {
+      "name": "Employee Census",
+      "rows": 33,
+      "columns": 22,
+      "headers": [
+       "Anonymized Employee ID",
+       "Employer Legal Entity",
+       "Employee Type",
+       "Employment Status as of 2022-12-31",
+       "Work Country",
+       "Work State",
+       "Work City / Territory Hub",
+       "Work Location Type"
+      ],
+      "link": {
+       "doc_id": 23634,
+       "preview": "http://localhost:8765/view/23634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23634&idx=2"
+      }
+     },
+     {
+      "name": "State Summary",
+      "rows": 37,
+      "columns": 6,
+      "headers": [
+       "Work State",
+       "FTE Count",
+       "FY2022 W-2 Wages",
+       "Average W-2 Wage per FTE",
+       "Employee Row Count",
+       "Percent of U.S. Population FTE"
+      ],
+      "link": {
+       "doc_id": 23634,
+       "preview": "http://localhost:8765/view/23634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23634&idx=3"
+      }
+     },
+     {
+      "name": "California Role Summary",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Work State",
+       "Role Family",
+       "Activity Classification",
+       "FTE Count",
+       "Employee Row Count",
+       "FY2022 W-2 Wages",
+       "Percent of California FTE"
+      ],
+      "link": {
+       "doc_id": 23634,
+       "preview": "http://localhost:8765/view/23634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23634&idx=4"
+      }
+     },
+     {
+      "name": "Role Activity Summary",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Role Family",
+       "Activity Classification",
+       "Primary Department",
+       "FTE Count",
+       "Employee Row Count",
+       "FY2022 W-2 Wages",
+       "States Represented",
+       "Percent of U.S. Population FTE"
+      ],
+      "link": {
+       "doc_id": 23634,
+       "preview": "http://localhost:8765/view/23634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23634&idx=5"
+      }
+     },
+     {
+      "name": "Department Summary",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Department",
+       "Job Family",
+       "Role Family",
+       "FTE Count",
+       "Employee Row Count",
+       "FY2022 W-2 Wages",
+       "Average W-2 Wage per FTE"
+      ],
+      "link": {
+       "doc_id": 23634,
+       "preview": "http://localhost:8765/view/23634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23634&idx=6"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 18,
+      "columns": 3,
+      "headers": [
+       "Metric",
+       "Source / Formula",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 23634,
+       "preview": "http://localhost:8765/view/23634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23634&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 10,
+     "error": 4,
+     "ok": 13
+    },
+    "formulas": [
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 7,
+      "cell": "B6",
+      "formula": "='State Summary'!B37",
+      "status": "ok",
+      "result": "380",
+      "link": {
+       "doc_id": 23634,
+       "preview": "http://localhost:8765/view/23634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23634&idx=7"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 7,
+      "cell": "B7",
+      "formula": "='State Summary'!C37",
+      "status": "ok",
+      "result": "93150000 (93,150,000)",
+      "link": {
+       "doc_id": 23634,
+       "preview": "http://localhost:8765/view/23634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23634&idx=7"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 7,
+      "cell": "B8",
+      "formula": "=SUMIFS('State Summary'!B:B,'State Summary'!A:A,\"California\")",
+      "status": "ok",
+      "result": "54",
+      "link": {
+       "doc_id": 23634,
+       "preview": "http://localhost:8765/view/23634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23634&idx=7"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 7,
+      "cell": "B9",
+      "formula": "=SUMIFS('State Summary'!C:C,'State Summary'!A:A,\"California\")",
+      "status": "ok",
+      "result": "14200000 (14,200,000)",
+      "link": {
+       "doc_id": 23634,
+       "preview": "http://localhost:8765/view/23634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23634&idx=7"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 7,
+      "cell": "B10",
+      "formula": "='California Role Summary'!D6",
+      "status": "ok",
+      "result": "54",
+      "link": {
+       "doc_id": 23634,
+       "preview": "http://localhost:8765/view/23634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23634&idx=7"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 7,
+      "cell": "B11",
+      "formula": "='California Role Summary'!F6",
+      "status": "ok",
+      "result": "14200000 (14,200,000)",
+      "link": {
+       "doc_id": 23634,
+       "preview": "http://localhost:8765/view/23634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23634&idx=7"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 23636,
+    "file_name": "u-s-field-personnel-w-2-wage-by-state-schedule-fy2022.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=0"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 27,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies To Sheet(s)",
+       "Description / Allowed Values"
+      ],
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=1"
+      }
+     },
+     {
+      "name": "Employee Wage Detail",
+      "rows": 55,
+      "columns": 22,
+      "headers": [
+       "Anonymized Employee ID",
+       "Employer Legal Entity",
+       "Employee Type",
+       "Employment Status as of 2022-12-31",
+       "Work Country",
+       "Work State",
+       "Work City / Territory Hub",
+       "Work Location Type"
+      ],
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=2"
+      }
+     },
+     {
+      "name": "State Wage Summary",
+      "rows": 37,
+      "columns": 8,
+      "headers": [
+       "Work State",
+       "FTE Count",
+       "Employee Row Count",
+       "FY2022 W-2 Wages",
+       "Average W-2 Wage per FTE",
+       "Percent of U.S. Field Population FTE",
+       "Employer Legal Entity",
+       "Population Scope"
+      ],
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=3"
+      }
+     },
+     {
+      "name": "Eight-State Wage Extract",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "State",
+       "FTE Count",
+       "FY2022 W-2 Wages",
+       "Average W-2 Wage per FTE",
+       "Employee Row Count",
+       "Included Role Families",
+       "Employer Legal Entity"
+      ],
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=4"
+      }
+     },
+     {
+      "name": "Role Family Wage Summary",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Role Family",
+       "Activity Classification",
+       "Primary Department",
+       "FTE Count",
+       "Employee Row Count",
+       "FY2022 W-2 Wages",
+       "Average W-2 Wage per FTE",
+       "States Represented"
+      ],
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=5"
+      }
+     },
+     {
+      "name": "California Role Detail",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Work State",
+       "Role Family",
+       "Activity Classification",
+       "FTE Count",
+       "Employee Row Count",
+       "FY2022 W-2 Wages",
+       "Percent of California FTE",
+       "Employer Legal Entity"
+      ],
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=6"
+      }
+     },
+     {
+      "name": "Department Wage Summary",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Department",
+       "Job Family",
+       "Role Family",
+       "FTE Count",
+       "Employee Row Count",
+       "FY2022 W-2 Wages",
+       "Average W-2 Wage per FTE",
+       "States Represented"
+      ],
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=7"
+      }
+     },
+     {
+      "name": "Employer Benefit Cost Inputs",
+      "rows": 37,
+      "columns": 10,
+      "headers": [
+       "State / Cost Pool",
+       "Employee Group",
+       "FTE Count",
+       "FY2022 W-2 Wage Base",
+       "Employer Payroll Tax Amount",
+       "Employer Benefit Cost Amount",
+       "Other Employer Cost Amount",
+       "Total Employer Payroll and Benefit Cost"
+      ],
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=8"
+      }
+     },
+     {
+      "name": "Activity Crosswalk",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Role Family",
+       "Department",
+       "Job Family",
+       "Activity Classification",
+       "Included Population",
+       "W-2 Wage Inclusion",
+       "Employer Legal Entity"
+      ],
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=9"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 29,
+      "columns": 4,
+      "headers": [
+       "Control Metric",
+       "Source / Formula",
+       "Value",
+       "Unit"
+      ],
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=10"
+      }
+     },
+     {
+      "name": "Source Reconciliation",
+      "rows": 16,
+      "columns": 6,
+      "headers": [
+       "Reconciliation Item",
+       "Source Workbook / Sheet",
+       "Source Field(s)",
+       "This Workbook Sheet",
+       "This Workbook Field(s)",
+       "Reconciled Value"
+      ],
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 72,
+     "error": 11,
+     "ok": 7,
+     "unsupported": 26
+    },
+    "formulas": [
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 10,
+      "cell": "B7",
+      "formula": "=SUM('State Wage Summary'!D2:D36)",
+      "status": "ok",
+      "result": "91175000 (91,175,000)",
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=10"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 10,
+      "cell": "B24",
+      "formula": "=SUM('Eight-State Wage Extract'!B2:B9)",
+      "status": "ok",
+      "result": "203",
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=10"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 10,
+      "cell": "B25",
+      "formula": "=SUM('Eight-State Wage Extract'!C2:C9)",
+      "status": "ok",
+      "result": "51000000 (51,000,000)",
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=10"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 10,
+      "cell": "B26",
+      "formula": "=380-203",
+      "status": "ok",
+      "result": "177",
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=10"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 10,
+      "cell": "B27",
+      "formula": "=91175000-51000000",
+      "status": "ok",
+      "result": "40175000 (40,175,000)",
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=10"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 10,
+      "cell": "B28",
+      "formula": "=SUM('California Role Detail'!D2:D5)",
+      "status": "ok",
+      "result": "54",
+      "link": {
+       "doc_id": 23636,
+       "preview": "http://localhost:8765/view/23636",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23636&idx=10"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 23634,
+   "file_name": "u-s-field-commercial-and-medical-affairs-census-fy2022-state-extract.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data/u-s-field-commercial-and-medical-affairs-census-fy2022-state-extract.xlsx",
+   "preview": "http://localhost:8765/view/23634"
+  },
+  {
+   "doc_id": 23636,
+   "file_name": "u-s-field-personnel-w-2-wage-by-state-schedule-fy2022.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data/u-s-field-personnel-w-2-wage-by-state-schedule-fy2022.xlsx",
+   "preview": "http://localhost:8765/view/23636"
+  }
+ ],
+ "search_text": "u s field pharma-pipeline-acquisition 12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data 2 documents (2 xlsx) in “12.0 Human Resources and Benefits/12.1 Employee and Contractor Population Data” share the phrase “u s field”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Cover, Control Totals. 2 workbooks with 143 formulas (20 agree with the number beside them, 0 differ). They differ in their subject matter: for example u-s-field-commercial-and-medical-affairs-census-fy2022-state stands out for offer, letter, business, manager. cover text value document title commercial medical affairs census state Kestrel Biotherapeutics, Inc."
+}

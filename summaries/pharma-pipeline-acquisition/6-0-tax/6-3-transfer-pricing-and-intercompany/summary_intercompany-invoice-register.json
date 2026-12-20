@@ -1,0 +1,1234 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/6-0-tax-6-3-transfer-pricing-and-intercompany/intercompany-invoice-register",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "6.0 Tax/6.3 Transfer Pricing and Intercompany",
+ "cluster_phrase": "intercompany invoice register",
+ "cluster_slug": "intercompany-invoice-register",
+ "parent_cluster": "intercompany",
+ "subclusters": [],
+ "member_count": 5,
+ "document_types": {
+  "xlsx": 5
+ },
+ "summary": {
+  "text": "5 documents (5 xlsx) in “6.0 Tax/6.3 Transfer Pricing and Intercompany” share the phrase “intercompany invoice register”. They run from 2021 to 2023. Companies named in many of them: Kestrel Biotherapeutics, Inc., Kestrel Biotherapeutics International GmbH. Sheets they share: Invoice Register, Workbook Control, Quarterly Summary, Agreement References. 5 workbooks with 20 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-intercompany-invoice-register-us-swiss-r-d-services.x stands out for discovery, costs, platform, research.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "title",
+   "services",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 4
+   },
+   {
+    "name": "Kestrel Biotherapeutics International GmbH",
+    "documents": 4
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Invoice Register",
+    "workbooks": 5
+   },
+   {
+    "name": "Workbook Control",
+    "workbooks": 4
+   },
+   {
+    "name": "Quarterly Summary",
+    "workbooks": 3
+   },
+   {
+    "name": "Agreement References",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 5
+   },
+   {
+    "name": "Invoice Number",
+    "workbooks": 5
+   },
+   {
+    "name": "Invoice Count",
+    "workbooks": 5
+   },
+   {
+    "name": "Field",
+    "workbooks": 5
+   },
+   {
+    "name": "Short Name",
+    "workbooks": 4
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 4
+   },
+   {
+    "name": "Fiscal Year",
+    "workbooks": 4
+   },
+   {
+    "name": "Bill-From Entity",
+    "workbooks": 4
+   },
+   {
+    "name": "Address",
+    "workbooks": 4
+   },
+   {
+    "name": "Service Period Start",
+    "workbooks": 3
+   },
+   {
+    "name": "Service Period End",
+    "workbooks": 3
+   },
+   {
+    "name": "Quarter",
+    "workbooks": 3
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 5,
+  "date_range": [
+   "2021",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 8124,
+   "largest": 13993
+  },
+  "per_document": [
+   {
+    "doc_id": 25358,
+    "file_name": "fy2021-intercompany-invoice-register-us-swiss-r-d-services.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "discovery",
+     "costs",
+     "platform",
+     "research",
+     "linker",
+     "development",
+     "switzerland",
+     "cost"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Entities",
+      "Invoice Summary",
+      "Service Descriptions",
+      "Cost Plus Recalculation"
+     ]
+    }
+   },
+   {
+    "doc_id": 25363,
+    "file_name": "fy2022-intercompany-invoice-register-canada-patient-support-services.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "uroventix",
+     "herantib",
+     "canadian",
+     "canada",
+     "patient",
+     "reimbursement",
+     "navigation",
+     "paid"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics Canada Inc."
+     ],
+     "sheets": [
+      "Entity Setup",
+      "Annual Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 25364,
+    "file_name": "fy2022-intercompany-invoice-register-switzerland-japan-commercial-supp.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "recharge",
+     "japan",
+     "component",
+     "supply",
+     "chain",
+     "separate",
+     "international",
+     "gmbh"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics K.K."
+     ],
+     "sheets": [
+      "Entity Master",
+      "Service Detail",
+      "Recharge Control",
+      "Lookups"
+     ]
+    }
+   },
+   {
+    "doc_id": 25365,
+    "file_name": "fy2022-intercompany-invoice-register-uk-switzerland-market-access-serv.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "market",
+     "local",
+     "access",
+     "mhra",
+     "pathway",
+     "marketing",
+     "contact",
+     "authorization"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics UK Ltd.",
+      "Confirms Kestrel Biotherapeutics UK Ltd.",
+      "Confirms Kestrel Biotherapeutics International GmbH"
+     ],
+     "sheets": [
+      "Parties_and_Billing_Profile",
+      "Service_Catalog",
+      "Control_Totals"
+     ]
+    }
+   },
+   {
+    "doc_id": 25373,
+    "file_name": "h1-2023-intercompany-invoice-register-us-swiss-r-d-services.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "platform",
+     "costs",
+     "research",
+     "program",
+     "markup",
+     "subtotal",
+     "pass",
+     "international"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover Control",
+      "Service Scope Matrix",
+      "H1 Summary",
+      "Program Codes"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 5,
+  "formulas": 20,
+  "formula_status": {
+   "text": 3,
+   "unsupported": 17
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 25405,
+    "refs": 26,
+    "link": {
+     "doc_id": 25405,
+     "preview": "http://localhost:8765/view/25405"
+    }
+   },
+   {
+    "doc_id": 25559,
+    "refs": 7,
+    "link": {
+     "doc_id": 25559,
+     "preview": "http://localhost:8765/view/25559"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 25358,
+    "file_name": "fy2021-intercompany-invoice-register-us-swiss-r-d-services.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference / Notes"
+      ],
+      "link": {
+       "doc_id": 25358,
+       "preview": "http://localhost:8765/view/25358",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25358&idx=0"
+      }
+     },
+     {
+      "name": "Entities",
+      "rows": 3,
+      "columns": 7,
+      "headers": [
+       "Register Role",
+       "Agreement Role",
+       "Full Legal Name",
+       "Short Name",
+       "Jurisdiction",
+       "Address",
+       "Identifier"
+      ],
+      "link": {
+       "doc_id": 25358,
+       "preview": "http://localhost:8765/view/25358",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25358&idx=1"
+      }
+     },
+     {
+      "name": "Invoice Register",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Fiscal Year",
+       "Quarter",
+       "Quarter Start Date",
+       "Quarter End Date",
+       "Invoice Number",
+       "Bill-From Entity",
+       "Bill-To Entity",
+       "Performing Entity"
+      ],
+      "link": {
+       "doc_id": 25358,
+       "preview": "http://localhost:8765/view/25358",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25358&idx=2"
+      }
+     },
+     {
+      "name": "Invoice Summary",
+      "rows": 6,
+      "columns": 5,
+      "headers": [
+       "Fiscal Year",
+       "Quarter / Total Line",
+       "Invoice Count",
+       "Invoice Amount USD",
+       "Running Total USD"
+      ],
+      "link": {
+       "doc_id": 25358,
+       "preview": "http://localhost:8765/view/25358",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25358&idx=3"
+      }
+     },
+     {
+      "name": "Service Descriptions",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Service Description",
+       "Swiss-Benefit Program",
+       "Program Modality / Platform",
+       "R&D Services Agreement Reference",
+       "Primary Cost Treatment",
+       "Included in FY2021 Register"
+      ],
+      "link": {
+       "doc_id": 25358,
+       "preview": "http://localhost:8765/view/25358",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25358&idx=4"
+      }
+     },
+     {
+      "name": "Cost Plus Recalculation",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Fiscal Year",
+       "Quarter / Total Line",
+       "Invoice Number",
+       "Total Cost Base USD",
+       "Markup Rate",
+       "Markup Amount USD",
+       "Invoice Amount USD",
+       "Agreement Pricing Reference"
+      ],
+      "link": {
+       "doc_id": 25358,
+       "preview": "http://localhost:8765/view/25358",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25358&idx=5"
+      }
+     },
+     {
+      "name": "Agreement References",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Reference Type",
+       "Document / Agreement",
+       "Effective Date",
+       "Section / Schedule",
+       "Parameter / Text",
+       "Register Use"
+      ],
+      "link": {
+       "doc_id": 25358,
+       "preview": "http://localhost:8765/view/25358",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25358&idx=6"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 9,
+      "columns": 4,
+      "headers": [
+       "Reconciliation Item",
+       "Formula / Method",
+       "Expected Value",
+       "Workbook Value"
+      ],
+      "link": {
+       "doc_id": 25358,
+       "preview": "http://localhost:8765/view/25358",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25358&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25363,
+    "file_name": "fy2022-intercompany-invoice-register-canada-patient-support-services.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 25363,
+       "preview": "http://localhost:8765/view/25363",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25363&idx=0"
+      }
+     },
+     {
+      "name": "Entity Setup",
+      "rows": 3,
+      "columns": 7,
+      "headers": [
+       "Entity Role",
+       "Legal Entity Name",
+       "Short Name",
+       "Jurisdiction",
+       "Address",
+       "Tax / Registration Identifier",
+       "Relationship to Services"
+      ],
+      "link": {
+       "doc_id": 25363,
+       "preview": "http://localhost:8765/view/25363",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25363&idx=1"
+      }
+     },
+     {
+      "name": "Invoice Register",
+      "rows": 14,
+      "columns": 15,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Month",
+       "Service Period Start",
+       "Service Period End",
+       "Invoice Date",
+       "Invoice Number",
+       "Bill-From Entity",
+       "Bill-To Entity"
+      ],
+      "link": {
+       "doc_id": 25363,
+       "preview": "http://localhost:8765/view/25363",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25363&idx=2"
+      }
+     },
+     {
+      "name": "Quarterly Summary",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Quarter",
+       "Months Included",
+       "Bill-From Entity",
+       "Bill-To Entity",
+       "Canadian Service Description",
+       "Currency",
+       "Invoice Count"
+      ],
+      "link": {
+       "doc_id": 25363,
+       "preview": "http://localhost:8765/view/25363",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25363&idx=3"
+      }
+     },
+     {
+      "name": "Annual Summary",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Value",
+       "Currency",
+       "Source Sheet",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 25363,
+       "preview": "http://localhost:8765/view/25363",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25363&idx=4"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25364,
+    "file_name": "fy2022-intercompany-invoice-register-switzerland-japan-commercial-supp.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25364,
+       "preview": "http://localhost:8765/view/25364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25364&idx=0"
+      }
+     },
+     {
+      "name": "Entity Master",
+      "rows": 3,
+      "columns": 10,
+      "headers": [
+       "Entity Role in Register",
+       "Full Legal Name",
+       "Short Name",
+       "Jurisdiction",
+       "Transfer-Pricing / Service Role",
+       "Bill Direction",
+       "Address",
+       "Identifier Type"
+      ],
+      "link": {
+       "doc_id": 25364,
+       "preview": "http://localhost:8765/view/25364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25364&idx=1"
+      }
+     },
+     {
+      "name": "Invoice Register",
+      "rows": 5,
+      "columns": 16,
+      "headers": [
+       "Fiscal Year",
+       "Quarter",
+       "Period Start Date",
+       "Period End Date",
+       "Invoice Number",
+       "Bill-From Legal Entity",
+       "Bill-From Role",
+       "Bill-To Legal Entity"
+      ],
+      "link": {
+       "doc_id": 25364,
+       "preview": "http://localhost:8765/view/25364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25364&idx=2"
+      }
+     },
+     {
+      "name": "Service Detail",
+      "rows": 17,
+      "columns": 11,
+      "headers": [
+       "Fiscal Year",
+       "Quarter",
+       "Invoice Number",
+       "Bill-From Legal Entity",
+       "Bill-To Legal Entity",
+       "Service Component",
+       "Service Domain",
+       "Description Included in Invoice"
+      ],
+      "link": {
+       "doc_id": 25364,
+       "preview": "http://localhost:8765/view/25364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25364&idx=3"
+      }
+     },
+     {
+      "name": "Quarterly Summary",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "Quarter",
+       "Invoice Number",
+       "Invoice Count",
+       "Bill-From Legal Entity",
+       "Bill-To Legal Entity",
+       "Currency",
+       "Quarterly Recharge Amount JPY"
+      ],
+      "link": {
+       "doc_id": 25364,
+       "preview": "http://localhost:8765/view/25364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25364&idx=4"
+      }
+     },
+     {
+      "name": "Recharge Control",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Control Item",
+       "Expected Value",
+       "Calculated Value",
+       "Difference",
+       "Status",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 25364,
+       "preview": "http://localhost:8765/view/25364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25364&idx=5"
+      }
+     },
+     {
+      "name": "Lookups",
+      "rows": 15,
+      "columns": 4,
+      "headers": [
+       "Lookup Type",
+       "Lookup Value",
+       "Description",
+       "Active Flag"
+      ],
+      "link": {
+       "doc_id": 25364,
+       "preview": "http://localhost:8765/view/25364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25364&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 2,
+     "unsupported": 2
+    },
+    "formulas": [
+     {
+      "sheet": "Recharge Control",
+      "sheet_index": 5,
+      "cell": "F2",
+      "formula": "=SUM('Invoice Register'[Invoice Amount JPY])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25364,
+       "preview": "http://localhost:8765/view/25364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25364&idx=5"
+      }
+     },
+     {
+      "sheet": "Recharge Control",
+      "sheet_index": 5,
+      "cell": "F3",
+      "formula": "=COUNTA('Invoice Register'[Invoice Number])",
+      "status": "unsupported",
+      "result": "cannot read \"'Invoice Reg\"",
+      "link": {
+       "doc_id": 25364,
+       "preview": "http://localhost:8765/view/25364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25364&idx=5"
+      }
+     },
+     {
+      "sheet": "Recharge Control",
+      "sheet_index": 5,
+      "cell": "F4",
+      "formula": "=SUM('Quarterly Summary'[Quarterly Recharge Amount JPY]) for Q1 through Q4",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25364,
+       "preview": "http://localhost:8765/view/25364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25364&idx=5"
+      }
+     },
+     {
+      "sheet": "Recharge Control",
+      "sheet_index": 5,
+      "cell": "F5",
+      "formula": "=COUNTA('Service Detail'[Service Component])",
+      "status": "unsupported",
+      "result": "cannot read \"'Service Det\"",
+      "link": {
+       "doc_id": 25364,
+       "preview": "http://localhost:8765/view/25364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25364&idx=5"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 25365,
+    "file_name": "fy2022-intercompany-invoice-register-uk-switzerland-market-access-serv.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25365,
+       "preview": "http://localhost:8765/view/25365",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25365&idx=0"
+      }
+     },
+     {
+      "name": "Parties_and_Billing_Profile",
+      "rows": 3,
+      "columns": 10,
+      "headers": [
+       "Full Legal Name",
+       "Short Name",
+       "Billing Role",
+       "Service Role",
+       "Jurisdiction",
+       "Address",
+       "Identifier Type",
+       "Identifier Value"
+      ],
+      "link": {
+       "doc_id": 25365,
+       "preview": "http://localhost:8765/view/25365",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25365&idx=1"
+      }
+     },
+     {
+      "name": "Invoice_Register",
+      "rows": 5,
+      "columns": 15,
+      "headers": [
+       "Invoice Number",
+       "Fiscal Year",
+       "Quarter",
+       "Service Period Start",
+       "Service Period End",
+       "Quarter End Date",
+       "Bill-From Entity",
+       "Bill-From Role"
+      ],
+      "link": {
+       "doc_id": 25365,
+       "preview": "http://localhost:8765/view/25365",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25365&idx=2"
+      }
+     },
+     {
+      "name": "Service_Catalog",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Service Component",
+       "Standard Description",
+       "Service Provider",
+       "Service Recipient",
+       "Covered Fiscal Year",
+       "Covered Quarters",
+       "Invoice Register Treatment"
+      ],
+      "link": {
+       "doc_id": 25365,
+       "preview": "http://localhost:8765/view/25365",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25365&idx=3"
+      }
+     },
+     {
+      "name": "Quarterly_Summary",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Fiscal Year",
+       "Quarter",
+       "Invoice Number",
+       "Invoice Count",
+       "Amount GBP",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 25365,
+       "preview": "http://localhost:8765/view/25365",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25365&idx=4"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 7,
+      "columns": 5,
+      "headers": [
+       "Control Item",
+       "Formula (formula/text)",
+       "Result",
+       "Linked Sheet",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 25365,
+       "preview": "http://localhost:8765/view/25365",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25365&idx=5"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 1,
+     "unsupported": 5
+    },
+    "formulas": [
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 5,
+      "cell": "B2",
+      "formula": "=COUNTIF(Invoice_Register[Bill-From Entity],\"Kestrel Biotherapeutics UK Ltd.\")",
+      "status": "unsupported",
+      "result": "table Invoice_Register[Bill-From Entity]",
+      "link": {
+       "doc_id": 25365,
+       "preview": "http://localhost:8765/view/25365",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25365&idx=5"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 5,
+      "cell": "B3",
+      "formula": "=COUNTIF(Invoice_Register[Bill-To Entity],\"Kestrel Biotherapeutics International GmbH\")",
+      "status": "unsupported",
+      "result": "table Invoice_Register[Bill-To Entity]",
+      "link": {
+       "doc_id": 25365,
+       "preview": "http://localhost:8765/view/25365",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25365&idx=5"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 5,
+      "cell": "B4",
+      "formula": "=COUNTIF(Invoice_Register[Currency],\"GBP\")",
+      "status": "unsupported",
+      "result": "table Invoice_Register[Currency]",
+      "link": {
+       "doc_id": 25365,
+       "preview": "http://localhost:8765/view/25365",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25365&idx=5"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 5,
+      "cell": "B5",
+      "formula": "=SUM(Invoice_Register[Invoice Amount GBP])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25365,
+       "preview": "http://localhost:8765/view/25365",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25365&idx=5"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 5,
+      "cell": "B6",
+      "formula": "=COUNTA(Invoice_Register[Invoice Number])",
+      "status": "unsupported",
+      "result": "table Invoice_Register[Invoice Number]",
+      "link": {
+       "doc_id": 25365,
+       "preview": "http://localhost:8765/view/25365",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25365&idx=5"
+      }
+     },
+     {
+      "sheet": "Control_Totals",
+      "sheet_index": 5,
+      "cell": "B7",
+      "formula": "=COUNTA(Service_Catalog[Service Component])",
+      "status": "unsupported",
+      "result": "table Service_Catalog[Service Component]",
+      "link": {
+       "doc_id": 25365,
+       "preview": "http://localhost:8765/view/25365",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25365&idx=5"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 25373,
+    "file_name": "h1-2023-intercompany-invoice-register-us-swiss-r-d-services.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover Control",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 25373,
+       "preview": "http://localhost:8765/view/25373",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25373&idx=0"
+      }
+     },
+     {
+      "name": "Invoice Register",
+      "rows": 4,
+      "columns": 16,
+      "headers": [
+       "Invoice Number",
+       "Invoice Date",
+       "Service Period",
+       "Quarter Ended",
+       "Program Code",
+       "Bill-From Entity",
+       "Bill-To Entity",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 25373,
+       "preview": "http://localhost:8765/view/25373",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25373&idx=1"
+      }
+     },
+     {
+      "name": "Service Scope Matrix",
+      "rows": 9,
+      "columns": 11,
+      "headers": [
+       "Invoice Number",
+       "Service Period",
+       "Quarter Ended",
+       "Program Code",
+       "Swiss-Benefit Program",
+       "Service Description",
+       "Agreement Service Area",
+       "Cost Treatment"
+      ],
+      "link": {
+       "doc_id": 25373,
+       "preview": "http://localhost:8765/view/25373",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25373&idx=2"
+      }
+     },
+     {
+      "name": "H1 Summary",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Summary Line",
+       "Service Period Start",
+       "Service Period End",
+       "Invoice Count",
+       "Currency",
+       "Invoice Amount",
+       "Cost Base at 8.0% Markup",
+       "Markup Amount"
+      ],
+      "link": {
+       "doc_id": 25373,
+       "preview": "http://localhost:8765/view/25373",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25373&idx=3"
+      }
+     },
+     {
+      "name": "Program Codes",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Program Code",
+       "Swiss-Benefit Program",
+       "Modality / Platform",
+       "Initial Effective Coverage Date",
+       "Reporting Level",
+       "Third-Party or Intercompany Notes",
+       "Included in H1 2023 Register"
+      ],
+      "link": {
+       "doc_id": 25373,
+       "preview": "http://localhost:8765/view/25373",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25373&idx=4"
+      }
+     },
+     {
+      "name": "Agreement References",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Reference Type",
+       "Source Document",
+       "Effective Date / Date",
+       "Parties / Roles",
+       "Section / Schedule",
+       "Register Application"
+      ],
+      "link": {
+       "doc_id": 25373,
+       "preview": "http://localhost:8765/view/25373",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25373&idx=5"
+      }
+     },
+     {
+      "name": "AR Payment Tracking",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "Invoice Number",
+       "Invoice Date",
+       "Payment Due Date",
+       "Bill-To Entity",
+       "Currency",
+       "Invoice Amount",
+       "Amount Settled",
+       "Open Amount"
+      ],
+      "link": {
+       "doc_id": 25373,
+       "preview": "http://localhost:8765/view/25373",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25373&idx=6"
+      }
+     },
+     {
+      "name": "Data Checks",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Check Name",
+       "Expected Value",
+       "Workbook Formula / Source",
+       "Result Logic"
+      ],
+      "link": {
+       "doc_id": 25373,
+       "preview": "http://localhost:8765/view/25373",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25373&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 10
+    },
+    "formulas": [
+     {
+      "sheet": "Data Checks",
+      "sheet_index": 7,
+      "cell": "C2",
+      "formula": "=XLOOKUP(\"RDS-2023-Q1\",'Invoice Register'[Invoice Number],'Invoice Register'[Invoice Amount])",
+      "status": "unsupported",
+      "result": "cannot read \"'Invoice Reg\"",
+      "link": {
+       "doc_id": 25373,
+       "preview": "http://localhost:8765/view/25373",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25373&idx=7"
+      }
+     },
+     {
+      "sheet": "Data Checks",
+      "sheet_index": 7,
+      "cell": "C3",
+      "formula": "=XLOOKUP(\"RDS-2023-Q2\",'Invoice Register'[Invoice Number],'Invoice Register'[Invoice Amount])",
+      "status": "unsupported",
+      "result": "cannot read \"'Invoice Reg\"",
+      "link": {
+       "doc_id": 25373,
+       "preview": "http://localhost:8765/view/25373",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25373&idx=7"
+      }
+     },
+     {
+      "sheet": "Data Checks",
+      "sheet_index": 7,
+      "cell": "C4",
+      "formula": "=SUMIFS('Invoice Register'[Invoice Amount],'Invoice Register'[Payment Status],\"<>Subtotal\")",
+      "status": "unsupported",
+      "result": "cannot read \"'Invoice Reg\"",
+      "link": {
+       "doc_id": 25373,
+       "preview": "http://localhost:8765/view/25373",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25373&idx=7"
+      }
+     },
+     {
+      "sheet": "Data Checks",
+      "sheet_index": 7,
+      "cell": "C5",
+      "formula": "=XLOOKUP(\"H1 2023 Total\",'Invoice Register'[Invoice Number],'Invoice Register'[Invoice Amount])",
+      "status": "unsupported",
+      "result": "cannot read \"'Invoice Reg\"",
+      "link": {
+       "doc_id": 25373,
+       "preview": "http://localhost:8765/view/25373",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25373&idx=7"
+      }
+     },
+     {
+      "sheet": "Data Checks",
+      "sheet_index": 7,
+      "cell": "C6",
+      "formula": "=XLOOKUP(\"H1 2023 U.S.-Swiss R&D services invoice total\",'H1 Summary'[Summary Line],'H1 Summary'[Invoice Amount])",
+      "status": "unsupported",
+      "result": "cannot read \"'H1 Summary'\"",
+      "link": {
+       "doc_id": 25373,
+       "preview": "http://localhost:8765/view/25373",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25373&idx=7"
+      }
+     },
+     {
+      "sheet": "Data Checks",
+      "sheet_index": 7,
+      "cell": "C7",
+      "formula": "=COUNTIFS('Invoice Register'[Bill-From Entity],\"Kestrel Biotherapeutics, Inc.\",'Invoice Register'[Payment Status],\"<>Subtotal\")",
+      "status": "unsupported",
+      "result": "cannot read \"'Invoice Reg\"",
+      "link": {
+       "doc_id": 25373,
+       "preview": "http://localhost:8765/view/25373",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25373&idx=7"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25358,
+   "file_name": "fy2021-intercompany-invoice-register-us-swiss-r-d-services.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.3 Transfer Pricing and Intercompany/fy2021-intercompany-invoice-register-us-swiss-r-d-services.xlsx",
+   "preview": "http://localhost:8765/view/25358"
+  },
+  {
+   "doc_id": 25363,
+   "file_name": "fy2022-intercompany-invoice-register-canada-patient-support-services.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.3 Transfer Pricing and Intercompany/fy2022-intercompany-invoice-register-canada-patient-support-services.xlsx",
+   "preview": "http://localhost:8765/view/25363"
+  },
+  {
+   "doc_id": 25364,
+   "file_name": "fy2022-intercompany-invoice-register-switzerland-japan-commercial-supp.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.3 Transfer Pricing and Intercompany/fy2022-intercompany-invoice-register-switzerland-japan-commercial-supp.xlsx",
+   "preview": "http://localhost:8765/view/25364"
+  },
+  {
+   "doc_id": 25365,
+   "file_name": "fy2022-intercompany-invoice-register-uk-switzerland-market-access-serv.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.3 Transfer Pricing and Intercompany/fy2022-intercompany-invoice-register-uk-switzerland-market-access-serv.xlsx",
+   "preview": "http://localhost:8765/view/25365"
+  },
+  {
+   "doc_id": 25373,
+   "file_name": "h1-2023-intercompany-invoice-register-us-swiss-r-d-services.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.3 Transfer Pricing and Intercompany/h1-2023-intercompany-invoice-register-us-swiss-r-d-services.xlsx",
+   "preview": "http://localhost:8765/view/25373"
+  }
+ ],
+ "search_text": "intercompany invoice register pharma-pipeline-acquisition 6.0 Tax/6.3 Transfer Pricing and Intercompany 5 documents (5 xlsx) in “6.0 Tax/6.3 Transfer Pricing and Intercompany” share the phrase “intercompany invoice register”. They run from 2021 to 2023. Companies named in many of them: Kestrel Biotherapeutics, Inc., Kestrel Biotherapeutics International GmbH. Sheets they share: Invoice Register, Workbook Control, Quarterly Summary, Agreement References. 5 workbooks with 20 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2021-intercompany-invoice-register-us-swiss-r-d-services.x stands out for discovery, costs, platform, research. workbook control field text value date number title services effective Kestrel Biotherapeutics, Inc. Kestrel Biotherapeutics International GmbH"
+}

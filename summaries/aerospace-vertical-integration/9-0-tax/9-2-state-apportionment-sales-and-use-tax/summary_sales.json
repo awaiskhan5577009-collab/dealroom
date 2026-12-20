@@ -1,0 +1,722 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/9-0-tax-9-2-state-apportionment-sales-and-use-tax/sales",
+ "deal": "aerospace-vertical-integration",
+ "folder": "9.0 Tax/9.2 State Apportionment Sales and Use Tax",
+ "cluster_phrase": "sales",
+ "cluster_slug": "sales",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 xlsx) in “9.0 Tax/9.2 State Apportionment Sales and Use Tax” share the phrase “sales”. Companies named in many of them: Prairie Aerostructures Operating LLC, Prairie Aerostructures Holdings, Inc. 12 tables in 1 document. 1 workbooks with 27 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example mountainwest-aeronautics-inc-utah-sales-tax-exemption-certif stands out for mountainwest, aeronautics, utah, file.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "exemption",
+   "certificate",
+   "support",
+   "purchases",
+   "effective",
+   "customer",
+   "prairie",
+   "aerostructures",
+   "operating",
+   "holdings"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Prairie Aerostructures Operating LLC",
+    "documents": 2
+   },
+   {
+    "name": "Prairie Aerostructures Holdings, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 33030,
+   "largest": 42685
+  },
+  "per_document": [
+   {
+    "doc_id": 2761,
+    "file_name": "mountainwest-aeronautics-inc-utah-sales-tax-exemption-certificate-file.docx",
+    "date": null,
+    "distinct_terms": [
+     "mountainwest",
+     "aeronautics",
+     "utah",
+     "file",
+     "aircraft",
+     "assemblies",
+     "repair",
+     "opco"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective August 1, 2023",
+      "UT-EX-MWA-2023",
+      "Expiration field",
+      "File Use Statement"
+     ],
+     "numbers": [],
+     "companies": [
+      "MountainWest Aeronautics Inc",
+      "MountainWest Aeronautics Inc.",
+      "If MountainWest Aeronautics Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 2789,
+    "file_name": "sales-and-use-tax-reserve-cross-reference-fy2023-provision-and-h1-2024.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "meridian",
+     "xref",
+     "reserve",
+     "trentwood",
+     "great",
+     "outbound",
+     "listing",
+     "kinston"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Prairie Aerostructures Kinston LLC",
+      "Trentwood Aerospace Corporation",
+      "Great Meridian Airlines Corporation"
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Index",
+      "Reserve_Cross_Reference",
+      "Provision_Note_Text"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 12,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 2761,
+    "file_name": "mountainwest-aeronautics-inc-utah-sales-tax-exemption-certificate-file.docx",
+    "table_index": 5,
+    "rows": 18,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Configuration"
+    ],
+    "first_rows": [
+     [
+      "Tax account owner",
+      "Prairie Aerostructures Operating LLC"
+     ],
+     [
+      "Customer legal name",
+      "MountainWest Aeronautics Inc."
+     ]
+    ],
+    "introduced_by": "Customer Tax Master Row",
+    "summary": "18 rows x 2 columns: Field, Configuration",
+    "link": {
+     "doc_id": 2761,
+     "preview": "http://localhost:8765/view/2761?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 2761,
+    "file_name": "mountainwest-aeronautics-inc-utah-sales-tax-exemption-certificate-file.docx",
+    "table_index": 0,
+    "rows": 17,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Record"
+    ],
+    "first_rows": [
+     [
+      "File title",
+      "MountainWest Aeronautics Inc Utah Sales Tax Exempt"
+     ],
+     [
+      "File owner",
+      "Prairie Aerostructures Operating LLC"
+     ]
+    ],
+    "introduced_by": "Control Table.",
+    "summary": "17 rows x 2 columns: Field, Record",
+    "link": {
+     "doc_id": 2761,
+     "preview": "http://localhost:8765/view/2761?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 2761,
+    "file_name": "mountainwest-aeronautics-inc-utah-sales-tax-exemption-certificate-file.docx",
+    "table_index": 10,
+    "rows": 6,
+    "columns": 5,
+    "header": [
+     "Prairie invoice / product grouping",
+     "Covered purchase category",
+     "Certificate code",
+     "Utah certificate treatment",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Structural aircraft components",
+      "Aircraft structural parts",
+      "UT-EX-MWA-2023",
+      "Exempt certificate on file",
+      "Applies to structural aircraft components and asse"
+     ],
+     [
+      "Replacement structural assemblies",
+      "Repair assemblies",
+      "UT-EX-MWA-2023",
+      "Exempt certificate on file",
+      "Applies to replacement or repairable assemblies us"
+     ]
+    ],
+    "introduced_by": "This cross-reference provides additional support for mapping Prairie invoice and product groupings to the covered purchase categories in cer",
+    "summary": "6 rows x 5 columns: Prairie invoice / product grouping, Covered purchase category, Certificate code, Utah certificate treatment, Notes",
+    "link": {
+     "doc_id": 2761,
+     "preview": "http://localhost:8765/view/2761?q=%22Prairie+invoice++product+grouping%22"
+    }
+   },
+   {
+    "doc_id": 2761,
+    "file_name": "mountainwest-aeronautics-inc-utah-sales-tax-exemption-certificate-file.docx",
+    "table_index": 11,
+    "rows": 14,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Extract"
+    ],
+    "first_rows": [
+     [
+      "Export / record date",
+      "2023-08-01"
+     ],
+     [
+      "Tax account owner",
+      "Prairie Aerostructures Operating LLC"
+     ]
+    ],
+    "introduced_by": "This customer master data extract reflects the file-effective setup date for the MountainWest Aeronautics Inc. Utah aircraft component purch",
+    "summary": "14 rows x 2 columns: Field, Extract",
+    "link": {
+     "doc_id": 2761,
+     "preview": "http://localhost:8765/view/2761?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 2761,
+    "file_name": "mountainwest-aeronautics-inc-utah-sales-tax-exemption-certificate-file.docx",
+    "table_index": 4,
+    "rows": 4,
+    "columns": 6,
+    "header": [
+     "Category number",
+     "Covered category",
+     "Description",
+     "Prairie sales examples",
+     "Certificate treatment",
+     "Effective date"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Aircraft structural parts",
+      "Structural aircraft components and assemblies used",
+      "Fuselage panels, frames, stringers, brackets, rein",
+      "Covered under UT-EX-MWA-2023.",
+      "2023-08-01"
+     ],
+     [
+      "2",
+      "Repair assemblies",
+      "Repair, replacement, spare, overhauled, or reconfi",
+      "Repair kits, replacement structural assemblies, re",
+      "Covered under UT-EX-MWA-2023.",
+      "2023-08-01"
+     ]
+    ],
+    "introduced_by": "Schedule Table.",
+    "summary": "4 rows x 6 columns: Category number, Covered category, Description, Prairie sales examples, Certificate treatment, Effective date",
+    "link": {
+     "doc_id": 2761,
+     "preview": "http://localhost:8765/view/2761?q=%22Category+number%22"
+    }
+   },
+   {
+    "doc_id": 2761,
+    "file_name": "mountainwest-aeronautics-inc-utah-sales-tax-exemption-certificate-file.docx",
+    "table_index": 6,
+    "rows": 11,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Address Record"
+    ],
+    "first_rows": [
+     [
+      "Customer",
+      "MountainWest Aeronautics Inc."
+     ],
+     [
+      "Site use",
+      "Bill-To"
+     ]
+    ],
+    "introduced_by": "Bill-To Site.",
+    "summary": "11 rows x 2 columns: Field, Address Record",
+    "link": {
+     "doc_id": 2761,
+     "preview": "http://localhost:8765/view/2761?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 2761,
+    "file_name": "mountainwest-aeronautics-inc-utah-sales-tax-exemption-certificate-file.docx",
+    "table_index": 7,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Intake field",
+     "Record"
+    ],
+    "first_rows": [
+     [
+      "Certificate received and accepted",
+      "Effective 2023-08-01"
+     ],
+     [
+      "Customer certificate provider",
+      "MountainWest Aeronautics Inc."
+     ]
+    ],
+    "introduced_by": "The covered categories accepted into the certificate file are aircraft structural parts, repair assemblies and aerospace manufacturing input",
+    "summary": "9 rows x 2 columns: Intake field, Record",
+    "link": {
+     "doc_id": 2761,
+     "preview": "http://localhost:8765/view/2761?q=%22Intake+field%22"
+    }
+   },
+   {
+    "doc_id": 2761,
+    "file_name": "mountainwest-aeronautics-inc-utah-sales-tax-exemption-certificate-file.docx",
+    "table_index": 9,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Attachment field",
+     "Record"
+    ],
+    "first_rows": [
+     [
+      "Attachment title",
+      "Utah Sales Tax Exemption Certificate — MountainWes"
+     ],
+     [
+      "Certificate code",
+      "UT-EX-MWA-2023"
+     ]
+    ],
+    "introduced_by": "The following index identifies the executed certificate materials retained with this file. The certificate materials consist of the embedded",
+    "summary": "9 rows x 2 columns: Attachment field, Record",
+    "link": {
+     "doc_id": 2761,
+     "preview": "http://localhost:8765/view/2761?q=%22Attachment+field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 27,
+  "formula_status": {
+   "text": 24,
+   "unsupported": 3
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 2789,
+    "file_name": "sales-and-use-tax-reserve-cross-reference-fy2023-provision-and-h1-2024.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Reference",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=0"
+      }
+     },
+     {
+      "name": "Index",
+      "rows": 14,
+      "columns": 4,
+      "headers": [
+       "Sheet Name",
+       "Purpose",
+       "Primary Source",
+       "Key Output"
+      ],
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=1"
+      }
+     },
+     {
+      "name": "Reserve_Cross_Reference",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Reserve Cross-Reference ID",
+       "Source Workbook",
+       "Source Sheet",
+       "Source Line Item",
+       "As Of Date",
+       "Entity / Group",
+       "Tax Area",
+       "Sales and Use Tax Reserve USD"
+      ],
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=2"
+      }
+     },
+     {
+      "name": "Provision_Note_Text",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Note Text ID",
+       "Source Workbook",
+       "Source Sheet / Area",
+       "As Of Date",
+       "Provision Note Text",
+       "Mapped Tax Area",
+       "Mapped Schedule Location"
+      ],
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=3"
+      }
+     },
+     {
+      "name": "Customer_Cert_Tax_Master_Xref",
+      "rows": 3,
+      "columns": 15,
+      "headers": [
+       "Cross-Reference ID",
+       "Source Workbook",
+       "Source Sheet",
+       "Seller / Taxpayer Legal Name",
+       "Customer Legal Name",
+       "Customer Short Name",
+       "Customer Account Use / Billing Scope",
+       "Tax Status Field"
+      ],
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=4"
+      }
+     },
+     {
+      "name": "Outbound_Invoice_Xref",
+      "rows": 9,
+      "columns": 19,
+      "headers": [
+       "Invoice Cross-Reference ID",
+       "Source Workbook",
+       "Source Sheet",
+       "Invoice Population",
+       "Seller / Taxpayer Legal Name",
+       "Customer Legal Name",
+       "Customer Short Name",
+       "Customer Account Use / Billing Scope"
+      ],
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=5"
+      }
+     },
+     {
+      "name": "Meridian_AP_Xref",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "AP Cross-Reference ID",
+       "Source Document",
+       "Purchasing / Site Taxpayer Legal Name",
+       "Operating Taxpayer Legal Name",
+       "Vendor Legal Name",
+       "Delivery / Use Location",
+       "AP Invoice Number",
+       "Fiscal Period"
+      ],
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=6"
+      }
+     },
+     {
+      "name": "NC_Use_Tax_Accrual_Xref",
+      "rows": 3,
+      "columns": 15,
+      "headers": [
+       "Use-Tax Cross-Reference ID",
+       "Source Document",
+       "Taxpayer Legal Name",
+       "Vendor Legal Name",
+       "Jurisdiction",
+       "Use Location",
+       "Period",
+       "Period Start Date"
+      ],
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=7"
+      }
+     },
+     {
+      "name": "Exposure_Summary",
+      "rows": 11,
+      "columns": 12,
+      "headers": [
+       "Summary Category",
+       "Population / Source Area",
+       "Entity / Counterparty",
+       "Period / As Of Date",
+       "Record Count",
+       "Amount Base USD",
+       "Sales Tax Charged USD",
+       "Use-Tax Self-Assessment Entries USD"
+      ],
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=8"
+      }
+     },
+     {
+      "name": "Tie_Out",
+      "rows": 28,
+      "columns": 6,
+      "headers": [
+       "Tie-Out ID",
+       "Tie-Out Metric",
+       "Population / Counterparty",
+       "Formula / Method",
+       "Result",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=9"
+      }
+     },
+     {
+      "name": "Source_Reference",
+      "rows": 17,
+      "columns": 5,
+      "headers": [
+       "Reference Area",
+       "Source Record / Document",
+       "Source Sheet / Field",
+       "Workbook Location",
+       "Value Used"
+      ],
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=10"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 67,
+      "columns": 5,
+      "headers": [
+       "Sheet",
+       "Field",
+       "Data Type",
+       "Expected Values / Format",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 24,
+     "unsupported": 3
+    },
+    "formulas": [
+     {
+      "sheet": "Tie_Out",
+      "sheet_index": 9,
+      "cell": "D2",
+      "formula": "=SUMIFS(Reserve_Cross_Reference[Sales and Use Tax Reserve USD],Reserve_Cross_Reference[Source Line Item],\"Sales and use tax reserve\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=9"
+      }
+     },
+     {
+      "sheet": "Tie_Out",
+      "sheet_index": 9,
+      "cell": "D3",
+      "formula": "=SUMIFS(Reserve_Cross_Reference[Unrecognized Tax Benefits — Indirect Taxes USD],Reserve_Cross_Reference[Source Line Item],\"Unrecognized tax benefits — indirect taxes\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=9"
+      }
+     },
+     {
+      "sheet": "Tie_Out",
+      "sheet_index": 9,
+      "cell": "D4",
+      "formula": "=XLOOKUP(\"PROV-NOTE-SUT-2023\",Provision_Note_Text[Note Text ID],Provision_Note_Text[Provision Note Text])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=9"
+      }
+     },
+     {
+      "sheet": "Tie_Out",
+      "sheet_index": 9,
+      "cell": "D5",
+      "formula": "=XLOOKUP(\"RESERVE-LINE-REFERENCE-TEXT\",Reserve_Cross_Reference[Reserve Cross-Reference ID],Reserve_Cross_Reference[Reserve Line Item Reference Text])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=9"
+      }
+     },
+     {
+      "sheet": "Tie_Out",
+      "sheet_index": 9,
+      "cell": "D6",
+      "formula": "=XLOOKUP(\"TRENTWOOD-KSMFG-CERT\",Customer_Cert_Tax_Master_Xref[Cross-Reference ID],Customer_Cert_Tax_Master_Xref[Certificate Expiration Date])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=9"
+      }
+     },
+     {
+      "sheet": "Tie_Out",
+      "sheet_index": 9,
+      "cell": "D7",
+      "formula": "=XLOOKUP(\"GREAT-MERIDIAN-SPARE-PARTS-TAX-MASTER\",Customer_Cert_Tax_Master_Xref[Cross-Reference ID],Customer_Cert_Tax_Master_Xref[Certificate Number Field])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 2789,
+       "preview": "http://localhost:8765/view/2789",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=2789&idx=9"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 2761,
+   "file_name": "mountainwest-aeronautics-inc-utah-sales-tax-exemption-certificate-file.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/9.0 Tax/9.2 State Apportionment Sales and Use Tax/mountainwest-aeronautics-inc-utah-sales-tax-exemption-certificate-file.docx",
+   "preview": "http://localhost:8765/view/2761"
+  },
+  {
+   "doc_id": 2789,
+   "file_name": "sales-and-use-tax-reserve-cross-reference-fy2023-provision-and-h1-2024.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/9.0 Tax/9.2 State Apportionment Sales and Use Tax/sales-and-use-tax-reserve-cross-reference-fy2023-provision-and-h1-2024.xlsx",
+   "preview": "http://localhost:8765/view/2789"
+  }
+ ],
+ "search_text": "sales aerospace-vertical-integration 9.0 Tax/9.2 State Apportionment Sales and Use Tax 2 documents (1 docx, 1 xlsx) in “9.0 Tax/9.2 State Apportionment Sales and Use Tax” share the phrase “sales”. Companies named in many of them: Prairie Aerostructures Operating LLC, Prairie Aerostructures Holdings, Inc. 12 tables in 1 document. 1 workbooks with 27 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example mountainwest-aeronautics-inc-utah-sales-tax-exemption-certif stands out for mountainwest, aeronautics, utah, file. exemption certificate support purchases effective customer prairie aerostructures operating holdings Prairie Aerostructures Operating LLC Prairie Aerostructures Holdings, Inc."
+}

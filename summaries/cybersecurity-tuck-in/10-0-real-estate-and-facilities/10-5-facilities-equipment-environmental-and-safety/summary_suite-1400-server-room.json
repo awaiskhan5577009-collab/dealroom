@@ -1,0 +1,918 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/10-0-real-estate-and-facilities-10-5-facilities-equipment-environmental-and-safe/suite-1400-server-room",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety",
+ "cluster_phrase": "suite 1400 server room",
+ "cluster_slug": "suite-1400-server-room",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 docx) in “10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety” share the phrase “suite 1400 server room”. Companies named in many of them: Sentinel Cloud Security, Inc., Embarcadero Tower Associates LP. They contain 11 dollar amounts, from $156,380 to $2.3M, and 0 percentages. 23 tables in 1 document. 1 workbooks with 24 formulas (24 agree with the number beside them, 0 differ). They differ in their subject matter: for example embarcadero-tower-suite-1400-server-room-restoration-and-uti stands out for text, utility, baypeak, workbook.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "date",
+   "number",
+   "document",
+   "title",
+   "embarcadero",
+   "tower",
+   "restoration",
+   "charges"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Embarcadero Tower Associates LP",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 18568,
+   "largest": 137075
+  },
+  "per_document": [
+   {
+    "doc_id": 3481,
+    "file_name": "embarcadero-tower-suite-1400-server-room-restoration-and-utility-charg.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "text",
+     "utility",
+     "baypeak",
+     "workbook",
+     "pricing",
+     "currency",
+     "util",
+     "total"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "BayPeak Mechanical & Electrical Services LLC"
+     ],
+     "sheets": [
+      "Workbook Control",
+      "Lease and Estoppel Summary",
+      "Invoice and Estimate Register",
+      "Utility Charges Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 3496,
+    "file_name": "san-francisco-suite-1400-server-room-fire-life-safety-restoration-plan.docx",
+    "date": null,
+    "distinct_terms": [
+     "must",
+     "fire",
+     "closeout",
+     "plan",
+     "required",
+     "verified",
+     "records",
+     "load"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "San Francisco Suite 1400 Server Room Fire-Life Safety Restoration Plan",
+      "Embarcadero Tower Associates LP Landlord and Approval Authority",
+      "Document Control and Approval Page",
+      "February 24, 2025"
+     ],
+     "numbers": [
+      "$2,280,000",
+      "$190,000",
+      "$2,280,000",
+      "$190,000"
+     ],
+     "companies": [
+      "Pacific Life Safety Engineering LLC",
+      "If Embarcadero Tower Associates LP"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 11
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$2,280,000",
+    "context": "$2,280,000",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%222280000%22",
+     "line": 94
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,280,000",
+    "context": "Paragraph 4 — Rent and Charges confirms annual base rent of $2,280,000 and monthly base rent of $190,000. Those amounts are included in the premises summary for alignment with the landlord record and to maintain a comple",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%222280000%22",
+     "line": 111
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$570,000",
+    "context": "Paragraph 5 — Security Deposit / Letter of Credit states that landlord holds or is beneficiary of a $570,000 letter of credit securing tenant’s obligations under the lease. This plan does not address financial administra",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22570000%22",
+     "line": 112
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$570,000",
+    "context": "•  “Landlord reserves all rights to draw on the $570,000 letter of credit if Tenant fails to cure.”",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22570000%22",
+     "line": 118
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$364,000,",
+    "context": "•  “Landlord's current good-faith estimate to restore the affected area at expiration or earlier surrender is $364,000, exclusive of design review and permit costs.”",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22364000%22",
+     "line": 117
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$364,000,",
+    "context": "Paragraph 6 of the Embarcadero Tower Associates Landlord Estoppel Certificate - 535 Mission Street Suite 1400, dated February 24, 2025, states Landlord’s current good-faith estimate to restore the affected area at expira",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22364000%22",
+     "line": 594
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$190,000",
+    "context": "$190,000",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22190000%22",
+     "line": 96
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$190,000",
+    "context": "Paragraph 4 — Rent and Charges confirms annual base rent of $2,280,000 and monthly base rent of $190,000. Those amounts are included in the premises summary for alignment with the landlord record and to maintain a comple",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22190000%22",
+     "line": 111
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$156,380",
+    "context": "•  “Tenant is in default for unpaid after-hours HVAC and supplemental electric charges in the amount of $156,380 through January 31, 2025.”",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22156380%22",
+     "line": 115
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$156,380",
+   "$2.3M"
+  ]
+ },
+ "tables": {
+  "count": 23,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 3496,
+    "file_name": "san-francisco-suite-1400-server-room-fire-life-safety-restoration-plan.docx",
+    "table_index": 9,
+    "rows": 13,
+    "columns": 8,
+    "header": [
+     "Photo number",
+     "Date",
+     "Location",
+     "Direction of view",
+     "Item shown",
+     "Condition notes",
+     "Related drawing reference",
+     "Related action item"
+    ],
+    "first_rows": [
+     [
+      "B-001",
+      "February 24, 2025",
+      "Server Room entrance",
+      "Facing into room",
+      "Overall server-room condition",
+      "Establishes entry, access and egress condition",
+      "A-101",
+      "Maintain clear access during work"
+     ],
+     [
+      "B-002",
+      "February 24, 2025",
+      "Server Room north equipment row",
+      "Facing north",
+      "Supplemental cooling equipment",
+      "Equipment ID and labels to be verified",
+      "M-101 / E-101",
+      "Complete equipment schedule"
+     ]
+    ],
+    "introduced_by": "The photo log must be used to document existing conditions, interim work conditions and final closeout conditions. Each photograph must be s",
+    "summary": "13 rows x 8 columns: Photo number, Date, Location, Direction of view, Item shown, Condition notes",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22Photo+number%22"
+    }
+   },
+   {
+    "doc_id": 3496,
+    "file_name": "san-francisco-suite-1400-server-room-fire-life-safety-restoration-plan.docx",
+    "table_index": 3,
+    "rows": 7,
+    "columns": 14,
+    "header": [
+     "Equipment ID",
+     "Equipment description",
+     "Location",
+     "Nameplate voltage",
+     "Full-load amperage",
+     "Minimum circuit ampacity",
+     "Maximum overcurrent protection",
+     "Connected load",
+     "Estimated demand load",
+     "Panel and circuit number"
+    ],
+    "first_rows": [
+     [
+      "SCU-01",
+      "Supplemental cooling unit serving server-room rack",
+      "Server Room, north equipment row",
+      "To be field verified",
+      "To be field verified",
+      "To be field verified",
+      "To be field verified",
+      "To be calculated"
+     ],
+     [
+      "SCU-02",
+      "Supplemental cooling unit or standby cooling compo",
+      "Server Room, south equipment row",
+      "To be field verified",
+      "To be field verified",
+      "To be field verified",
+      "To be field verified",
+      "To be calculated"
+     ]
+    ],
+    "introduced_by": "The following data table must be completed for each supplemental cooling unit and for other electrical equipment included in the scope of re",
+    "summary": "7 rows x 14 columns: Equipment ID, Equipment description, Location, Nameplate voltage, Full-load amperage, Minimum circuit ampacity",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22Equipment+ID%22"
+    }
+   },
+   {
+    "doc_id": 3496,
+    "file_name": "san-francisco-suite-1400-server-room-fire-life-safety-restoration-plan.docx",
+    "table_index": 20,
+    "rows": 19,
+    "columns": 5,
+    "header": [
+     "Checklist item",
+     "Status",
+     "Responsible party",
+     "Closeout reference",
+     "Completion date"
+    ],
+    "first_rows": [
+     [
+      "Landlord written approval received",
+      "Open",
+      "Sentinel Cloud Security, Inc.",
+      "Approval correspondence",
+      "To be completed"
+     ],
+     [
+      "Final drawings filed",
+      "Open",
+      "Sentinel Cloud Security, Inc.",
+      "Drawing folder",
+      "To be completed"
+     ]
+    ],
+    "introduced_by": "The closeout checklist must be completed before the restoration plan is marked closed. Supporting records must be stored in 10.0 Real Estate",
+    "summary": "19 rows x 5 columns: Checklist item, Status, Responsible party, Closeout reference, Completion date",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22Checklist+item%22"
+    }
+   },
+   {
+    "doc_id": 3496,
+    "file_name": "san-francisco-suite-1400-server-room-fire-life-safety-restoration-plan.docx",
+    "table_index": 19,
+    "rows": 9,
+    "columns": 10,
+    "header": [
+     "Permit / determination category",
+     "Scope item",
+     "Drawing reference",
+     "Permit required / not required / to be confirmed",
+     "Permit number",
+     "Submittal date",
+     "Issue date",
+     "Inspection date",
+     "Final status",
+     "Closeout document location"
+    ],
+    "first_rows": [
+     [
+      "Electrical",
+      "Supplemental cooling equipment power, panel update",
+      "E-101 / E-102",
+      "To be confirmed",
+      "To be assigned if required",
+      "To be scheduled",
+      "To be scheduled",
+      "To be scheduled"
+     ],
+     [
+      "Mechanical",
+      "Supplemental cooling equipment retention, modifica",
+      "M-101",
+      "To be confirmed",
+      "To be assigned if required",
+      "To be scheduled",
+      "To be scheduled",
+      "To be scheduled"
+     ]
+    ],
+    "introduced_by": "The permit coordination matrix must identify permit requirements and inspection status for each scope item. No field work may begin until re",
+    "summary": "9 rows x 10 columns: Permit / determination category, Scope item, Drawing reference, Permit required / not required / to be confirmed, Permit number, Submittal date",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22Permit++determination+category%22"
+    }
+   },
+   {
+    "doc_id": 3496,
+    "file_name": "san-francisco-suite-1400-server-room-fire-life-safety-restoration-plan.docx",
+    "table_index": 18,
+    "rows": 11,
+    "columns": 8,
+    "header": [
+     "Drawing number",
+     "Drawing title",
+     "Revision",
+     "Date",
+     "Prepared by",
+     "Landlord review status",
+     "Permit status",
+     "Closeout status"
+    ],
+    "first_rows": [
+     [
+      "G-001",
+      "Cover Sheet, Premises Data and Code Notes",
+      "Rev. 0",
+      "February 24, 2025",
+      "Pacific Life Safety Engineering LLC",
+      "Pending",
+      "To be confirmed",
+      "Open"
+     ],
+     [
+      "A-101",
+      "Existing Server-Room Plan and Restoration Plan",
+      "Rev. 0",
+      "February 24, 2025",
+      "Pacific Life Safety Engineering LLC",
+      "Pending",
+      "To be confirmed",
+      "Open"
+     ]
+    ],
+    "introduced_by": "Appendix H — Restoration Drawing Index",
+    "summary": "11 rows x 8 columns: Drawing number, Drawing title, Revision, Date, Prepared by, Landlord review status",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22Drawing+number%22"
+    }
+   },
+   {
+    "doc_id": 3496,
+    "file_name": "san-francisco-suite-1400-server-room-fire-life-safety-restoration-plan.docx",
+    "table_index": 4,
+    "rows": 8,
+    "columns": 10,
+    "header": [
+     "Equipment or raised-floor component",
+     "Weight",
+     "Footprint",
+     "Point load",
+     "Distributed load",
+     "Location on floor plan",
+     "Existing slab or floor condition",
+     "Anchor / penetration status",
+     "Verification method",
+     "Required corrective action"
+    ],
+    "first_rows": [
+     [
+      "Supplemental cooling unit SCU-01",
+      "To be field verified",
+      "To be measured",
+      "To be calculated",
+      "To be calculated",
+      "A-101 / S-101",
+      "Existing slab below raised floor, condition to be ",
+      "Anchors or penetrations to be confirmed"
+     ],
+     [
+      "Supplemental cooling unit SCU-02, if present",
+      "To be field verified",
+      "To be measured",
+      "To be calculated",
+      "To be calculated",
+      "A-101 / S-101",
+      "Existing slab below raised floor, condition to be ",
+      "Anchors or penetrations to be confirmed"
+     ]
+    ],
+    "introduced_by": "The following table must be completed for each equipment item or raised-floor component included in the floor-loading review. The final work",
+    "summary": "8 rows x 10 columns: Equipment or raised-floor component, Weight, Footprint, Point load, Distributed load, Location on floor plan",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22Equipment+or+raised-floor+component%22"
+    }
+   },
+   {
+    "doc_id": 3496,
+    "file_name": "san-francisco-suite-1400-server-room-fire-life-safety-restoration-plan.docx",
+    "table_index": 7,
+    "rows": 6,
+    "columns": 11,
+    "header": [
+     "Decision number",
+     "Date",
+     "Description",
+     "Triggering condition",
+     "Drawing or section affected",
+     "Submitted to landlord",
+     "Landlord response",
+     "Permit impact",
+     "Closeout impact",
+     "Responsible party"
+    ],
+    "first_rows": [
+     [
+      "D-001",
+      "February 24, 2025",
+      "Establish Rev. 0 restoration plan for landlord des",
+      "Landlord record identifies supplemental cooling eq",
+      "Entire plan",
+      "Yes",
+      "Pending written review",
+      "Permit matrix to be completed"
+     ],
+     [
+      "D-002",
+      "February 24, 2025",
+      "Determine approved retention path or removal and r",
+      "Existing condition survey and landlord review",
+      "Sections 11, 12 and 13",
+      "To be submitted",
+      "Pending",
+      "To be confirmed"
+     ]
+    ],
+    "introduced_by": "The decision log must be maintained in the facilities file and updated whenever a material decision is made regarding retention, modificatio",
+    "summary": "6 rows x 11 columns: Decision number, Date, Description, Triggering condition, Drawing or section affected, Submitted to landlord",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22Decision+number%22"
+    }
+   },
+   {
+    "doc_id": 3496,
+    "file_name": "san-francisco-suite-1400-server-room-fire-life-safety-restoration-plan.docx",
+    "table_index": 17,
+    "rows": 6,
+    "columns": 11,
+    "header": [
+     "Penetration ID",
+     "Location",
+     "Assembly penetrated",
+     "Penetrating item",
+     "Rated assembly status",
+     "Required fire-stopping system",
+     "Installation date",
+     "Installer",
+     "Inspection date",
+     "Photograph reference"
+    ],
+    "first_rows": [
+     [
+      "P-001",
+      "Server Room wall near cooling equipment",
+      "Wall assembly to be verified",
+      "Condensate line",
+      "To be confirmed",
+      "Listed system matching wall rating and pipe / tubi",
+      "To be scheduled",
+      "Fire-stopping installer"
+     ],
+     [
+      "P-002",
+      "Server Room floor or raised-floor opening",
+      "Floor / slab condition to be verified",
+      "Cable or conduit opening",
+      "To be confirmed",
+      "Listed system if rated assembly; seal and finish r",
+      "To be scheduled",
+      "Fire-stopping installer"
+     ]
+    ],
+    "introduced_by": "The penetration log must be completed before final closeout. Each penetration must be keyed to FP-101 and to photographs in Appendix B or fi",
+    "summary": "6 rows x 11 columns: Penetration ID, Location, Assembly penetrated, Penetrating item, Rated assembly status, Required fire-stopping system",
+    "link": {
+     "doc_id": 3496,
+     "preview": "http://localhost:8765/view/3496?q=%22Penetration+ID%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 24,
+  "formula_status": {
+   "ok": 24
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 3481,
+    "file_name": "embarcadero-tower-suite-1400-server-room-restoration-and-utility-charg.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 12,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=0"
+      }
+     },
+     {
+      "name": "Lease and Estoppel Summary",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Data Point",
+       "Value",
+       "Source Reference",
+       "Source Date",
+       "Calculation Link (formula/text)"
+      ],
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=1"
+      }
+     },
+     {
+      "name": "Invoice and Estimate Register",
+      "rows": 3,
+      "columns": 10,
+      "headers": [
+       "Register ID",
+       "Issuer / Contractor",
+       "Recipient / Tenant",
+       "Document Type",
+       "Document Date",
+       "Service Period / Timing",
+       "Description",
+       "Amount"
+      ],
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=2"
+      }
+     },
+     {
+      "name": "Utility Charges Detail",
+      "rows": 10,
+      "columns": 10,
+      "headers": [
+       "Charge Line ID",
+       "Service Period Start",
+       "Service Period End",
+       "Charge Category",
+       "Building Service Description",
+       "Charge Amount",
+       "Additional Rent Classification",
+       "Payment Status"
+      ],
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=3"
+      }
+     },
+     {
+      "name": "Restoration Estimate Detail",
+      "rows": 9,
+      "columns": 11,
+      "headers": [
+       "Estimate Line ID",
+       "Contractor",
+       "Area",
+       "Scope Item",
+       "Pricing Description",
+       "Quantity",
+       "Unit",
+       "Unit Cost"
+      ],
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=4"
+      }
+     },
+     {
+      "name": "Contractor Pricing Support",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "Contractor",
+       "Role",
+       "Scope Covered",
+       "Pricing Support Type",
+       "Pricing Support Date",
+       "Amount Supported",
+       "Related Sheet",
+       "Related Estoppel Reference"
+      ],
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=5"
+      }
+     },
+     {
+      "name": "Estoppel Exception Paragraph 6",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Estoppel Paragraph",
+       "Item Type",
+       "Statement",
+       "Amount",
+       "As-Of / Through Date",
+       "Workbook Link"
+      ],
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=6"
+      }
+     },
+     {
+      "name": "Lease Provision Cross-Reference",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "Lease Document",
+       "Section",
+       "Topic",
+       "Clause Text / Summary",
+       "Mapped Workbook Area",
+       "Related Amount"
+      ],
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=7"
+      }
+     },
+     {
+      "name": "Letter of Credit and Cure Suppo",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Collateral / Support Item",
+       "Reference",
+       "Amount",
+       "Linked Amount Category",
+       "Condition / Statement",
+       "Calculation Formula (formula/text)",
+       "Calculated Value"
+      ],
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=8"
+      }
+     },
+     {
+      "name": "Reconciliation and Totals",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Reconciliation Item",
+       "Source / Inputs",
+       "Formula (formula/text)",
+       "Calculated Value",
+       "Tie-Out Reference"
+      ],
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=9"
+      }
+     },
+     {
+      "name": "Source Documents",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Source Document",
+       "Document Date",
+       "Source Party / Issuer",
+       "Reference Location",
+       "Workbook Fact Captured",
+       "Related Sheet"
+      ],
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 24
+    },
+    "formulas": [
+     {
+      "sheet": "Lease and Estoppel Summary",
+      "sheet_index": 1,
+      "cell": "E6",
+      "formula": "=28500",
+      "status": "ok",
+      "result": "28500 (28,500)",
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=1"
+      }
+     },
+     {
+      "sheet": "Lease and Estoppel Summary",
+      "sheet_index": 1,
+      "cell": "E8",
+      "formula": "=190000*12",
+      "status": "ok",
+      "result": "2280000 (2,280,000)",
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=1"
+      }
+     },
+     {
+      "sheet": "Lease and Estoppel Summary",
+      "sheet_index": 1,
+      "cell": "E9",
+      "formula": "=2280000/12",
+      "status": "ok",
+      "result": "190000 (190,000)",
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=1"
+      }
+     },
+     {
+      "sheet": "Lease and Estoppel Summary",
+      "sheet_index": 1,
+      "cell": "E10",
+      "formula": "=2280000/28500",
+      "status": "ok",
+      "result": "80",
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=1"
+      }
+     },
+     {
+      "sheet": "Lease and Estoppel Summary",
+      "sheet_index": 1,
+      "cell": "E11",
+      "formula": "=570000",
+      "status": "ok",
+      "result": "570000 (570,000)",
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=1"
+      }
+     },
+     {
+      "sheet": "Lease and Estoppel Summary",
+      "sheet_index": 1,
+      "cell": "E12",
+      "formula": "=SUM('Utility Charges Detail'!F2:F9)",
+      "status": "ok",
+      "result": "156380 (156,380)",
+      "link": {
+       "doc_id": 3481,
+       "preview": "http://localhost:8765/view/3481",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3481&idx=1"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3481,
+   "file_name": "embarcadero-tower-suite-1400-server-room-restoration-and-utility-charg.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety/embarcadero-tower-suite-1400-server-room-restoration-and-utility-charg.xlsx",
+   "preview": "http://localhost:8765/view/3481"
+  },
+  {
+   "doc_id": 3496,
+   "file_name": "san-francisco-suite-1400-server-room-fire-life-safety-restoration-plan.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety/san-francisco-suite-1400-server-room-fire-life-safety-restoration-plan.docx",
+   "preview": "http://localhost:8765/view/3496"
+  }
+ ],
+ "search_text": "suite 1400 server room cybersecurity-tuck-in 10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety 2 documents (1 xlsx, 1 docx) in “10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety” share the phrase “suite 1400 server room”. Companies named in many of them: Sentinel Cloud Security, Inc., Embarcadero Tower Associates LP. They contain 11 dollar amounts, from $156,380 to $2.3M, and 0 percentages. 23 tables in 1 document. 1 workbooks with 24 formulas (24 agree with the number beside them, 0 differ). They differ in their subject matter: for example embarcadero-tower-suite-1400-server-room-restoration-and-uti stands out for text, utility, baypeak, workbook. control field date number document title embarcadero tower restoration charges Sentinel Cloud Security, Inc. Embarcadero Tower Associates LP"
+}

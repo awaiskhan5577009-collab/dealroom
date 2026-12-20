@@ -1,0 +1,261 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/14-0-litigation-investigations-and-insurance-14-7-insurance-policies-and-claims/insurer",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "14.0 Litigation Investigations and Insurance/14.7 Insurance Policies and Claims",
+ "cluster_phrase": "insurer",
+ "cluster_slug": "insurer",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “14.0 Litigation Investigations and Insurance/14.7 Insurance Policies and Claims” share the phrase “insurer”. They run from 2023-06-01 to 2023-07-07. Companies named in many of them: Kestrel Biotherapeutics, Inc., Briarcliff Risk Advisors LLC. Wording they share: “Content-Type: text/plain; charset=\"UTF-8\"” They contain 9 dollar amounts, from $10,000 to $5.0M, and 0 percentages. They differ in their subject matter: for example 2023-06-01-d-o-insurer-response-merger-disclosure-mootness-f stands out for retention, merger, disclosure, alder.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "message",
+   "mime",
+   "version",
+   "content",
+   "type",
+   "multipart",
+   "mixed",
+   "boundary",
+   "text"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Content-Type: text/plain; charset=\"UTF-8\"",
+    "documents": 2,
+    "link": {
+     "doc_id": 24443,
+     "preview": "http://localhost:8765/view/24443?q=%22Content-Type+textplain+charsetUTF-8%22",
+     "line": 6
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Briarcliff Risk Advisors LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-06-01",
+   "2023-07-07"
+  ],
+  "size_chars": {
+   "smallest": 5317,
+   "largest": 5489
+  },
+  "per_document": [
+   {
+    "doc_id": 24443,
+    "file_name": "2023-06-01-d-o-insurer-response-merger-disclosure-mootness-fees.eml",
+    "date": "2023-06-01",
+    "distinct_terms": [
+     "retention",
+     "merger",
+     "disclosure",
+     "alder",
+     "mootness",
+     "payment",
+     "stockholder",
+     "securities"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "ALDER RIDGE INSURANCE COMPANY",
+      "Briarcliff Risk Advisors LLC"
+     ],
+     "numbers": [
+      "$5,000,000",
+      "$1,100,000,",
+      "$900,000,",
+      "$750,000"
+     ],
+     "companies": [
+      "Corvantis Pharmaceuticals, Inc.",
+      "Corvantis Ridgeline Sub Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 24449,
+    "file_name": "2023-07-07-everett-stormwater-notice-to-pollution-insurer.eml",
+    "date": "2023-07-07",
+    "distinct_terms": [
+     "everett",
+     "stormwater",
+     "noncompliance",
+     "construction",
+     "site",
+     "july",
+     "please",
+     "seaway"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$10,000"
+     ],
+     "companies": [
+      "Cascadia Environmental Underwriters LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 9
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$5,000,000",
+    "context": "As summarized in the attached letter, the D&O policy declarations show a $5,000,000 Securities Claim Retention. “Mootness-fee payments and related defense expenses erode the Securities Claim Retention and are not reimbur",
+    "link": {
+     "doc_id": 24443,
+     "preview": "http://localhost:8765/view/24443?q=%225000000%22",
+     "line": 11
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5,000,000",
+    "context": "Alder Ridge has reviewed the D&O policy declarations. The D&O policy declarations show a $5,000,000 Securities Claim Retention. Alder Ridge will track qualifying merger-disclosure defense expenses and mootness-fee amount",
+    "link": {
+     "doc_id": 24443,
+     "preview": "http://localhost:8765/view/24443?q=%225000000%22",
+     "line": 35
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,100,000,",
+    "context": "The amounts currently identified for retention tracking include one mootness-fee payment of $1,100,000, one mootness-fee payment of $900,000, and one mootness-fee payment of $750,000.",
+    "link": {
+     "doc_id": 24443,
+     "preview": "http://localhost:8765/view/24443?q=%221100000%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,100,000,",
+    "context": "1. Stein merger-disclosure matter. With respect to the Stein Disclosure Claim, Kestrel and Briarcliff have identified one mootness-fee payment of $1,100,000, linked to the agreement resolving attorneys’ fees and expenses",
+    "link": {
+     "doc_id": 24443,
+     "preview": "http://localhost:8765/view/24443?q=%221100000%22",
+     "line": 39
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$900,000,",
+    "context": "The amounts currently identified for retention tracking include one mootness-fee payment of $1,100,000, one mootness-fee payment of $900,000, and one mootness-fee payment of $750,000.",
+    "link": {
+     "doc_id": 24443,
+     "preview": "http://localhost:8765/view/24443?q=%22900000%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$900,000,",
+    "context": "2. Patel stockholder demand. With respect to the Patel Demand, Kestrel and Briarcliff have identified one mootness-fee payment of $900,000, linked to the fee letter resolving counsel’s request for fees and expenses follo",
+    "link": {
+     "doc_id": 24443,
+     "preview": "http://localhost:8765/view/24443?q=%22900000%22",
+     "line": 40
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$750,000",
+    "context": "The amounts currently identified for retention tracking include one mootness-fee payment of $1,100,000, one mootness-fee payment of $900,000, and one mootness-fee payment of $750,000.",
+    "link": {
+     "doc_id": 24443,
+     "preview": "http://localhost:8765/view/24443?q=%22750000%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$750,000,",
+    "context": "3. Whitmore merger-disclosure matter. With respect to the Whitmore Disclosure Claim, Kestrel and Briarcliff have identified one mootness-fee payment of $750,000, which should be included in the same retention tracking pr",
+    "link": {
+     "doc_id": 24443,
+     "preview": "http://localhost:8765/view/24443?q=%22750000%22",
+     "line": 41
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$10,000",
+    "context": "- The notice states that potential penalties may be assessed at up to $10,000 per day per violation.",
+    "link": {
+     "doc_id": 24449,
+     "preview": "http://localhost:8765/view/24449?q=%2210000%22",
+     "line": 15
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$10,000",
+   "$5.0M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 24443,
+   "file_name": "2023-06-01-d-o-insurer-response-merger-disclosure-mootness-fees.eml",
+   "type": "eml",
+   "date": "2023-06-01",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/14.0 Litigation Investigations and Insurance/14.7 Insurance Policies and Claims/2023-06-01-d-o-insurer-response-merger-disclosure-mootness-fees.eml",
+   "preview": "http://localhost:8765/view/24443"
+  },
+  {
+   "doc_id": 24449,
+   "file_name": "2023-07-07-everett-stormwater-notice-to-pollution-insurer.eml",
+   "type": "eml",
+   "date": "2023-07-07",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/14.0 Litigation Investigations and Insurance/14.7 Insurance Policies and Claims/2023-07-07-everett-stormwater-notice-to-pollution-insurer.eml",
+   "preview": "http://localhost:8765/view/24449"
+  }
+ ],
+ "search_text": "insurer pharma-pipeline-acquisition 14.0 Litigation Investigations and Insurance/14.7 Insurance Policies and Claims 2 documents (2 eml) in “14.0 Litigation Investigations and Insurance/14.7 Insurance Policies and Claims” share the phrase “insurer”. They run from 2023-06-01 to 2023-07-07. Companies named in many of them: Kestrel Biotherapeutics, Inc., Briarcliff Risk Advisors LLC. Wording they share: “Content-Type: text/plain; charset=\"UTF-8\"” They contain 9 dollar amounts, from $10,000 to $5.0M, and 0 percentages. They differ in their subject matter: for example 2023-06-01-d-o-insurer-response-merger-disclosure-mootness-f stands out for retention, merger, disclosure, alder. subject message mime version content type multipart mixed boundary text Kestrel Biotherapeutics, Inc. Briarcliff Risk Advisors LLC"
+}

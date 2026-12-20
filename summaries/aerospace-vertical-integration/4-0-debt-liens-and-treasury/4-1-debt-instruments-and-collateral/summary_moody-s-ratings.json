@@ -1,0 +1,305 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/4-0-debt-liens-and-treasury-4-1-debt-instruments-and-collateral/moody-s-ratings",
+ "deal": "aerospace-vertical-integration",
+ "folder": "4.0 Debt Liens and Treasury/4.1 Debt Instruments and Collateral",
+ "cluster_phrase": "moody s ratings",
+ "cluster_slug": "moody-s-ratings",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “4.0 Debt Liens and Treasury/4.1 Debt Instruments and Collateral” share the phrase “moody s ratings”. They run from 2024-07-08 to 2024-07-10. Companies named in many of them: Moody’s Investors Service, Inc. Common headings: Sabine, Julia —. They contain 11 dollar amounts, from $1 to $2.2B, and 5 percentages. They differ in their subject matter: for example moody-s-ratings-liquidity-and-covenant-follow-up-2024-07-08. stands out for case, trustee, covenant, wilmington.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "follow",
+   "liquidity",
+   "materials",
+   "message",
+   "moodys",
+   "sabine",
+   "julia",
+   "july",
+   "review"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [
+   {
+    "heading": "Sabine, Julia —",
+    "documents": 2,
+    "link": {
+     "doc_id": 1526,
+     "preview": "http://localhost:8765/view/1526?q=%22Sabine+Julia%22",
+     "line": 3
+    }
+   }
+  ],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Moody’s Investors Service, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-07-08",
+   "2024-07-10"
+  ],
+  "size_chars": {
+   "smallest": 4207,
+   "largest": 4983
+  },
+  "per_document": [
+   {
+    "doc_id": 1526,
+    "file_name": "moody-s-ratings-liquidity-and-covenant-follow-up-2024-07-08.eml",
+    "date": "2024-07-08",
+    "distinct_terms": [
+     "case",
+     "trustee",
+     "covenant",
+     "wilmington",
+     "week",
+     "timing",
+     "services",
+     "senior"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Daily cash schedule",
+      "2. Restricted-cash reconciliation",
+      "4. FY2025 liquidity case through extended outside date"
+     ],
+     "numbers": [
+      "$350.0 million",
+      "$175.0 million",
+      "$425.0 million",
+      "$1.2 billion"
+     ],
+     "companies": [
+      "Prairie Aerostructures Holdings, Inc.",
+      "Prairie Aerostructures Operating LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 1528,
+    "file_name": "moody-s-ratings-rh-ne-aigle-carve-out-financing-questions-2024-07-10.eml",
+    "date": "2024-07-10",
+    "distinct_terms": [
+     "transition",
+     "transferred",
+     "draw",
+     "retained",
+     "revenue",
+     "interest",
+     "presentation",
+     "perimeter"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Requested carve-out financial materials",
+      "Requested transition credit facility materials",
+      "Credit effects on retained Prairie"
+     ],
+     "numbers": [
+      "$1",
+      "$200M",
+      "0.00%",
+      "30.1%"
+     ],
+     "companies": [
+      "Prairie Aerostructures Kinston LLC",
+      "Prairie Aerostructures UK Ltd.",
+      "Prairie Aéronautique Maroc S.A."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 11,
+   "percent": 5
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$2.2 billion",
+    "context": "- $2.2 billion 6.750% senior unsecured notes, maturing June 15, 2028, with Wilmington Fiduciary Services, N.A. as trustee.",
+    "link": {
+     "doc_id": 1526,
+     "preview": "http://localhost:8765/view/1526?q=%222.2+billion%22",
+     "line": 22
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.2 billion",
+    "context": "- $1.2 billion 8.375% senior secured notes, maturing April 1, 2026, with Wilmington Fiduciary Services, N.A. as trustee.",
+    "link": {
+     "doc_id": 1526,
+     "preview": "http://localhost:8765/view/1526?q=%221.2+billion%22",
+     "line": 20
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$572M",
+    "context": "Please also provide the FY23 revenue presentation for the Europe & Competitor Programs segment, including the $572M FY23 revenue figure and any supporting program/site breakdown. Where available, please include revenue d",
+    "link": {
+     "doc_id": 1528,
+     "preview": "http://localhost:8765/view/1528?q=%22572M%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$572M",
+    "context": "Please also provide management’s explanation of the expected credit effects on retained Prairie once the transferred businesses leave the consolidated group. It would be helpful if the response addresses revenue and EBIT",
+    "link": {
+     "doc_id": 1528,
+     "preview": "http://localhost:8765/view/1528?q=%22572M%22",
+     "line": 20
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$425.0 million",
+    "context": "- $425.0 million revolving credit facility, maturing November 30, 2025.",
+    "link": {
+     "doc_id": 1526,
+     "preview": "http://localhost:8765/view/1526?q=%22425.0+million%22",
+     "line": 19
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$350.0 million",
+    "context": "Please provide a daily cash schedule showing Prairie’s cash position, including $350.0 million of cash on hand as of June 30, 2024. To the extent available, please identify cash by legal entity/account and tie the schedu",
+    "link": {
+     "doc_id": 1526,
+     "preview": "http://localhost:8765/view/1526?q=%22350.0+million%22",
+     "line": 6
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$300.0 million",
+    "context": "- $300.0 million second-lien term loan, maturing August 14, 2027, with Ashfield Credit Opportunities Master Fund, L.P. as administrative agent.",
+    "link": {
+     "doc_id": 1526,
+     "preview": "http://localhost:8765/view/1526?q=%22300.0+million%22",
+     "line": 21
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$200M",
+    "context": "For purposes of our review, our current understanding of the carve-out perimeter and consideration is as follows. We understand the Rhône-Aigle carve-out consideration consists of $1 in cash plus a $200M transition credi",
+    "link": {
+     "doc_id": 1528,
+     "preview": "http://localhost:8765/view/1528?q=%22200M%22",
+     "line": 8
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$200M",
+    "context": "Please also cover any change in backlog, customer mix or program mix; working capital, cash and liquidity impacts; any debt, intercompany balances or guarantees associated with the transferred entities; retained or exclu",
+    "link": {
+     "doc_id": 1528,
+     "preview": "http://localhost:8765/view/1528?q=%22200M%22",
+     "line": 21
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$175.0 million",
+    "context": "Please provide a restricted-cash reconciliation showing $175.0 million in the revolver collateral account as of June 30, 2024. We understand this to be the revolver collateral account controlled by Wilmington Fiduciary S",
+    "link": {
+     "doc_id": 1526,
+     "preview": "http://localhost:8765/view/1526?q=%22175.0+million%22",
+     "line": 8
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1",
+    "context": "For purposes of our review, our current understanding of the carve-out perimeter and consideration is as follows. We understand the Rhône-Aigle carve-out consideration consists of $1 in cash plus a $200M transition credi",
+    "link": {
+     "doc_id": 1528,
+     "preview": "http://localhost:8765/view/1528?q=%221%22",
+     "line": 8
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "30.1%",
+    "occurrences": 2
+   },
+   {
+    "text": "8.375%",
+    "occurrences": 1
+   },
+   {
+    "text": "6.750%",
+    "occurrences": 1
+   },
+   {
+    "text": "0.00%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$1",
+   "$2.2B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 1526,
+   "file_name": "moody-s-ratings-liquidity-and-covenant-follow-up-2024-07-08.eml",
+   "type": "eml",
+   "date": "2024-07-08",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/4.0 Debt Liens and Treasury/4.1 Debt Instruments and Collateral/moody-s-ratings-liquidity-and-covenant-follow-up-2024-07-08.eml",
+   "preview": "http://localhost:8765/view/1526"
+  },
+  {
+   "doc_id": 1528,
+   "file_name": "moody-s-ratings-rh-ne-aigle-carve-out-financing-questions-2024-07-10.eml",
+   "type": "eml",
+   "date": "2024-07-10",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/4.0 Debt Liens and Treasury/4.1 Debt Instruments and Collateral/moody-s-ratings-rh-ne-aigle-carve-out-financing-questions-2024-07-10.eml",
+   "preview": "http://localhost:8765/view/1528"
+  }
+ ],
+ "search_text": "moody s ratings aerospace-vertical-integration 4.0 Debt Liens and Treasury/4.1 Debt Instruments and Collateral 2 documents (2 eml) in “4.0 Debt Liens and Treasury/4.1 Debt Instruments and Collateral” share the phrase “moody s ratings”. They run from 2024-07-08 to 2024-07-10. Companies named in many of them: Moody’s Investors Service, Inc. Common headings: Sabine, Julia —. They contain 11 dollar amounts, from $1 to $2.2B, and 5 percentages. They differ in their subject matter: for example moody-s-ratings-liquidity-and-covenant-follow-up-2024-07-08. stands out for case, trustee, covenant, wilmington. subject follow liquidity materials message moodys sabine julia july review Moody’s Investors Service, Inc. Sabine, Julia —"
+}

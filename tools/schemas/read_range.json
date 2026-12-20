@@ -1,0 +1,33 @@
+{
+  "name": "read_range",
+  "description": "Read a row range from a specific .xlsx sheet with Excel cell coordinates, cached values, and optional raw formulas. Best for financial models, P&Ls, EBITDA bridges, and footnote-heavy schedules where layout and formulas matter.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "workbook": {
+        "type": "string",
+        "description": "Absolute path to the .xlsx workbook."
+      },
+      "sheet": {
+        "type": "string",
+        "description": "Exact sheet name (case-insensitive)."
+      },
+      "start_row": {
+        "type": "integer",
+        "description": "1-based starting row (default 1).",
+        "default": 1
+      },
+      "end_row": {
+        "type": "integer",
+        "description": "1-based ending row inclusive (default 50, max 200 rows per call).",
+        "default": 50
+      },
+      "show_formulas": {
+        "type": "boolean",
+        "description": "When true (default), cells with formulas return both cached value and raw formula.",
+        "default": true
+      }
+    },
+    "required": ["workbook", "sheet"]
+  }
+}

@@ -1,0 +1,471 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/9-0-real-estate-facilities-and-environmental-9-3-facilities-access-work-orders-a/tokyo-marunouchi",
+ "deal": "enterprise-software-diversification",
+ "folder": "9.0 Real Estate Facilities and Environmental/9.3 Facilities Access Work Orders and Occupancy",
+ "cluster_phrase": "tokyo marunouchi",
+ "cluster_slug": "tokyo-marunouchi",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “9.0 Real Estate Facilities and Environmental/9.3 Facilities Access Work Orders and Occupancy” share the phrase “tokyo marunouchi”. Companies named in many of them: Novavault Systems, Inc. 62 tables in 2 documents. They differ in their subject matter: for example tokyo-marunouchi-kitaguchi-tower-disaster-recovery-room-fire stands out for entry, room, fire, must.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "kitaguchi",
+   "tower",
+   "inspection",
+   "facilities",
+   "work",
+   "order",
+   "effective",
+   "date",
+   "april",
+   "reference"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "34,000 square feet",
+    "kind": "quantity",
+    "documents": 2,
+    "context": "The Premises are Marunouchi Kitaguchi Tower, 1-6-5 Marunouchi, Chiyoda-ku, Tokyo 100-0005, Japan. The Premises are Novavault’s Tokyo leased office location at M",
+    "link": {
+     "doc_id": 9975,
+     "preview": "http://localhost:8765/view/9975?q=%2234000+square+feet%22",
+     "line": 102
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 59774,
+   "largest": 66813
+  },
+  "per_document": [
+   {
+    "doc_id": 9975,
+    "file_name": "tokyo-marunouchi-kitaguchi-tower-disaster-recovery-room-fire-system-in.docx",
+    "date": null,
+    "distinct_terms": [
+     "entry",
+     "room",
+     "fire",
+     "must",
+     "detector",
+     "cylinder",
+     "alarm",
+     "system"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "TOKYO MARUNOUCHI KITAGUCHI TOWER DISASTER RECOVERY ROOM FIRE SYSTEM INSPECTION MOP",
+      "Work Order Reference: NVLT-JP-TKY-FS-2023-0417",
+      "Subject",
+      "NVLT-JP-TKY-MOP-2023-0417-FM200"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 9976,
+    "file_name": "tokyo-marunouchi-supplemental-hvac-and-meeting-suite-as-built-and-rest.docx",
+    "date": null,
+    "distinct_terms": [
+     "hvac",
+     "meeting",
+     "suite",
+     "balancing",
+     "built",
+     "supplemental",
+     "deposit",
+     "coil"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "TOKYO MARUNOUCHI SUPPLEMENTAL HVAC AND MEETING SUITE AS-BUILT AND RESTORATION CLOSEOUT PACKAGE",
+      "JP-TYO-HVAC-2022",
+      "Folder",
+      "Exhibit A"
+     ],
+     "numbers": [],
+     "companies": [
+      "As-Built Drawing Set AB"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 3
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 62,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 9975,
+    "file_name": "tokyo-marunouchi-kitaguchi-tower-disaster-recovery-room-fire-system-in.docx",
+    "table_index": 24,
+    "rows": 32,
+    "columns": 5,
+    "header": [
+     "Checklist item",
+     "Status",
+     "Initials",
+     "Time",
+     "Comments"
+    ],
+    "first_rows": [
+     [
+      "Contractor crew signed in under building procedure",
+      "Field entry",
+      "__",
+      "__",
+      ""
+     ],
+     [
+      "Novavault confirmed Contractor identity",
+      "Field entry",
+      "__",
+      "__",
+      ""
+     ]
+    ],
+    "introduced_by": "C.1 Detailed Execution Checklist",
+    "summary": "32 rows x 5 columns: Checklist item, Status, Initials, Time, Comments",
+    "link": {
+     "doc_id": 9975,
+     "preview": "http://localhost:8765/view/9975?q=%22Checklist+item%22"
+    }
+   },
+   {
+    "doc_id": 9975,
+    "file_name": "tokyo-marunouchi-kitaguchi-tower-disaster-recovery-room-fire-system-in.docx",
+    "table_index": 25,
+    "rows": 16,
+    "columns": 10,
+    "header": [
+     "Date",
+     "Time",
+     "Test event",
+     "Tenant device / zone",
+     "Landlord fire-panel signal received",
+     "Test / bypass status",
+     "Reset time",
+     "Landlord initials",
+     "Contractor initials",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Field entry",
+      "Field entry",
+      "Pre-test panel status",
+      "DR Room interface",
+      "Field entry",
+      "Field entry",
+      "Field entry",
+      "__"
+     ],
+     [
+      "Field entry",
+      "Field entry",
+      "Detector test",
+      "SD-DR-001 / DR Room",
+      "Field entry",
+      "Field entry",
+      "Field entry",
+      "__"
+     ]
+    ],
+    "introduced_by": "This log records landlord fire-panel coordination for the DR Room inspection. The Landlord representative should record each applicable alar",
+    "summary": "16 rows x 10 columns: Date, Time, Test event, Tenant device / zone, Landlord fire-panel signal received, Test / bypass status",
+    "link": {
+     "doc_id": 9975,
+     "preview": "http://localhost:8765/view/9975?q=%22Date%22"
+    }
+   },
+   {
+    "doc_id": 9975,
+    "file_name": "tokyo-marunouchi-kitaguchi-tower-disaster-recovery-room-fire-system-in.docx",
+    "table_index": 19,
+    "rows": 13,
+    "columns": 8,
+    "header": [
+     "Detector ID",
+     "Location",
+     "Type",
+     "Test method",
+     "Tenant panel response",
+     "Landlord panel response",
+     "Reset confirmed",
+     "Pass / exception"
+    ],
+    "first_rows": [
+     [
+      "SD-DR-001",
+      "DR Room ceiling grid, entrance aisle",
+      "Photoelectric smoke detector",
+      "Approved smoke detector test method",
+      "Contractor field entry",
+      "Landlord field entry",
+      "Contractor field entry",
+      "Contractor field entry"
+     ],
+     [
+      "SD-DR-002",
+      "DR Room ceiling grid, rack row A",
+      "Photoelectric smoke detector",
+      "Approved smoke detector test method",
+      "Contractor field entry",
+      "Landlord field entry",
+      "Contractor field entry",
+      "Contractor field entry"
+     ]
+    ],
+    "introduced_by": "B.2 Smoke / Fire Detectors",
+    "summary": "13 rows x 8 columns: Detector ID, Location, Type, Test method, Tenant panel response, Landlord panel response",
+    "link": {
+     "doc_id": 9975,
+     "preview": "http://localhost:8765/view/9975?q=%22Detector+ID%22"
+    }
+   },
+   {
+    "doc_id": 9976,
+    "file_name": "tokyo-marunouchi-supplemental-hvac-and-meeting-suite-as-built-and-rest.docx",
+    "table_index": 1,
+    "rows": 25,
+    "columns": 3,
+    "header": [
+     "Section",
+     "Title",
+     "Page"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Closeout Statement",
+      "_"
+     ],
+     [
+      "2",
+      "Parties, Roles, and Contact References",
+      "_"
+     ]
+    ],
+    "introduced_by": "Table of Contents",
+    "summary": "25 rows x 3 columns: Section, Title, Page",
+    "link": {
+     "doc_id": 9976,
+     "preview": "http://localhost:8765/view/9976?q=%22Section%22"
+    }
+   },
+   {
+    "doc_id": 9975,
+    "file_name": "tokyo-marunouchi-kitaguchi-tower-disaster-recovery-room-fire-system-in.docx",
+    "table_index": 23,
+    "rows": 12,
+    "columns": 6,
+    "header": [
+     "Major step",
+     "Completion status",
+     "Responsible party",
+     "Initials",
+     "Time",
+     "Notes / exceptions"
+    ],
+    "first_rows": [
+     [
+      "Mobilization complete",
+      "Field entry",
+      "Contractor",
+      "__",
+      "__",
+      "Contractor signed in and escorted"
+     ],
+     [
+      "Initial panel status recorded",
+      "Field entry",
+      "Contractor / Landlord",
+      "__",
+      "__",
+      "Tenant and landlord panel status recorded"
+     ]
+    ],
+    "introduced_by": "This checklist is a field execution aid for the MOP. It does not replace the step tables in Section 9. The Contractor must complete the appl",
+    "summary": "12 rows x 6 columns: Major step, Completion status, Responsible party, Initials, Time, Notes / exceptions",
+    "link": {
+     "doc_id": 9975,
+     "preview": "http://localhost:8765/view/9975?q=%22Major+step%22"
+    }
+   },
+   {
+    "doc_id": 9976,
+    "file_name": "tokyo-marunouchi-supplemental-hvac-and-meeting-suite-as-built-and-rest.docx",
+    "table_index": 14,
+    "rows": 12,
+    "columns": 6,
+    "header": [
+     "Deliverable",
+     "Required for Closeout",
+     "Responsible Party",
+     "Date Received / Completed",
+     "Included in Exhibit",
+     "Status"
+    ],
+    "first_rows": [
+     [
+      "Contractor completion certificate signed by Emi Sa",
+      "Yes",
+      "Kanto Building Services KK",
+      "April 22, 2022",
+      "Exhibit B",
+      "Complete"
+     ],
+     [
+      "Novavault facilities acceptance signed by Yuki Tan",
+      "Yes",
+      "Novavault Systems, Inc.",
+      "April 25, 2022",
+      "Exhibit C",
+      "Complete"
+     ]
+    ],
+    "introduced_by": "12.1 Required Deliverables",
+    "summary": "12 rows x 6 columns: Deliverable, Required for Closeout, Responsible Party, Date Received / Completed, Included in Exhibit, Status",
+    "link": {
+     "doc_id": 9976,
+     "preview": "http://localhost:8765/view/9976?q=%22Deliverable%22"
+    }
+   },
+   {
+    "doc_id": 9976,
+    "file_name": "tokyo-marunouchi-supplemental-hvac-and-meeting-suite-as-built-and-rest.docx",
+    "table_index": 27,
+    "rows": 11,
+    "columns": 6,
+    "header": [
+     "Device ID",
+     "Device Type",
+     "Location",
+     "Final Reading",
+     "Adjustment Record",
+     "As-Built Reference"
+    ],
+    "first_rows": [
+     [
+      "SD-MS-E1",
+      "Supply diffuser",
+      "Meeting Suite East, north side",
+      "520 m3/h",
+      "Adjusted to final setting",
+      "AB-JP-TYO-HVAC-M201 Rev. C"
+     ],
+     [
+      "SD-MS-E2",
+      "Supply diffuser",
+      "Meeting Suite East, south side",
+      "520 m3/h",
+      "Adjusted to final setting",
+      "AB-JP-TYO-HVAC-M201 Rev. C"
+     ]
+    ],
+    "introduced_by": "G.6 Diffuser / Return-Air Reading Table",
+    "summary": "11 rows x 6 columns: Device ID, Device Type, Location, Final Reading, Adjustment Record, As-Built Reference",
+    "link": {
+     "doc_id": 9976,
+     "preview": "http://localhost:8765/view/9976?q=%22Device+ID%22"
+    }
+   },
+   {
+    "doc_id": 9975,
+    "file_name": "tokyo-marunouchi-kitaguchi-tower-disaster-recovery-room-fire-system-in.docx",
+    "table_index": 26,
+    "rows": 12,
+    "columns": 5,
+    "header": [
+     "Closeout item",
+     "Status",
+     "Responsible party",
+     "Initials / evidence",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "FM-200 cylinder pressure check records complete",
+      "Field entry",
+      "Contractor",
+      "__",
+      ""
+     ],
+     [
+      "Detector testing records complete",
+      "Field entry",
+      "Contractor",
+      "__",
+      ""
+     ]
+    ],
+    "introduced_by": "E.1 Closeout Checklist",
+    "summary": "12 rows x 5 columns: Closeout item, Status, Responsible party, Initials / evidence, Notes",
+    "link": {
+     "doc_id": 9975,
+     "preview": "http://localhost:8765/view/9975?q=%22Closeout+item%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 9975,
+   "file_name": "tokyo-marunouchi-kitaguchi-tower-disaster-recovery-room-fire-system-in.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/9.0 Real Estate Facilities and Environmental/9.3 Facilities Access Work Orders and Occupancy/tokyo-marunouchi-kitaguchi-tower-disaster-recovery-room-fire-system-in.docx",
+   "preview": "http://localhost:8765/view/9975"
+  },
+  {
+   "doc_id": 9976,
+   "file_name": "tokyo-marunouchi-supplemental-hvac-and-meeting-suite-as-built-and-rest.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/9.0 Real Estate Facilities and Environmental/9.3 Facilities Access Work Orders and Occupancy/tokyo-marunouchi-supplemental-hvac-and-meeting-suite-as-built-and-rest.docx",
+   "preview": "http://localhost:8765/view/9976"
+  }
+ ],
+ "search_text": "tokyo marunouchi enterprise-software-diversification 9.0 Real Estate Facilities and Environmental/9.3 Facilities Access Work Orders and Occupancy 2 documents (2 docx) in “9.0 Real Estate Facilities and Environmental/9.3 Facilities Access Work Orders and Occupancy” share the phrase “tokyo marunouchi”. Companies named in many of them: Novavault Systems, Inc. 62 tables in 2 documents. They differ in their subject matter: for example tokyo-marunouchi-kitaguchi-tower-disaster-recovery-room-fire stands out for entry, room, fire, must. kitaguchi tower inspection facilities work order effective date april reference Novavault Systems, Inc."
+}

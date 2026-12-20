@@ -1,0 +1,764 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/8-0-intellectual-property-and-technology-8-4-product-specifications-and-digital/vault",
+ "deal": "sports-media-consolidation",
+ "folder": "8.0 Intellectual Property and Technology/8.4 Product Specifications and Digital Platform Records",
+ "cluster_phrase": "vault",
+ "cluster_slug": "vault",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 docx) in “8.0 Intellectual Property and Technology/8.4 Product Specifications and Digital Platform Records” share the phrase “vault”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc. 29 tables in 1 document. 1 workbooks with 18 formulas (14 agree with the number beside them, 0 differ). They differ in their subject matter: for example ironclad-international-vault-user-geography-and-transfer-des stands out for united, kingdom, international, warehouse.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "item",
+   "text",
+   "value",
+   "date",
+   "number",
+   "record",
+   "folder",
+   "title",
+   "ironclad"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 47570,
+   "largest": 126861
+  },
+  "per_document": [
+   {
+    "doc_id": 37401,
+    "file_name": "ironclad-international-vault-user-geography-and-transfer-destination-m.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "united",
+     "kingdom",
+     "international",
+     "warehouse",
+     "registered",
+     "excluding",
+     "east",
+     "days"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Ironclad International Ltd.",
+      "Ironclad International Ltd"
+     ],
+     "sheets": [
+      "Workbook_Control",
+      "Party_System_Map",
+      "Geography_Summary",
+      "Transfer_Destination_Matrix"
+     ]
+    }
+   },
+   {
+    "doc_id": 37438,
+    "file_name": "website-and-vault-targeted-advertising-pixel-configuration-specificati.docx",
+    "date": null,
+    "distinct_terms": [
+     "event",
+     "advertising",
+     "configuration",
+     "targeted",
+     "release",
+     "pixel",
+     "privacy",
+     "state"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Subject",
+      "Document Control, Version History, and Approvals",
+      "Primary systems",
+      "Primary stakeholders"
+     ],
+     "numbers": [],
+     "companies": [
+      "AdVista Marketing Technologies, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 29,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 37438,
+    "file_name": "website-and-vault-targeted-advertising-pixel-configuration-specificati.docx",
+    "table_index": 28,
+    "rows": 31,
+    "columns": 10,
+    "header": [
+     "Test ID",
+     "Property",
+     "Release ID",
+     "Pixel Group",
+     "Test Description",
+     "Expected Result",
+     "Actual Result",
+     "Status",
+     "Evidence Link",
+     "Owner"
+    ],
+    "first_rows": [
+     [
+      "QA-001",
+      "iwe.com",
+      "2023.01.01",
+      "targeted-advertising",
+      "Confirm iwe.com is in scope",
+      "iwe.com is listed as an in-scope property in the s",
+      "Confirmed in Section 3.1 and export rows",
+      "Pass"
+     ],
+     [
+      "QA-002",
+      "IroncladVault.com",
+      "2023.01.01",
+      "targeted-advertising",
+      "Confirm IroncladVault.com is in scope",
+      "IroncladVault.com is listed as an in-scope propert",
+      "Confirmed in Section 3.1 and export rows",
+      "Pass"
+     ]
+    ],
+    "introduced_by": "The QA test case matrix records required testing for property scope, privacy-policy alignment, cookie-configuration export values, consent-s",
+    "summary": "31 rows x 10 columns: Test ID, Property, Release ID, Pixel Group, Test Description, Expected Result",
+    "link": {
+     "doc_id": 37438,
+     "preview": "http://localhost:8765/view/37438?q=%22Test+ID%22"
+    }
+   },
+   {
+    "doc_id": 37438,
+    "file_name": "website-and-vault-targeted-advertising-pixel-configuration-specificati.docx",
+    "table_index": 21,
+    "rows": 11,
+    "columns": 11,
+    "header": [
+     "release_id",
+     "effective_start",
+     "effective_end",
+     "property_domain",
+     "pixel_group",
+     "vendor_name",
+     "region_scope",
+     "default_state",
+     "californiadefaultstate_note",
+     "gpc_handling"
+    ],
+    "first_rows": [
+     [
+      "2023.01.01",
+      "2023-01-01",
+      "2023-02-14",
+      "iwe.com",
+      "targeted-advertising",
+      "AdVista Marketing Technologies, Inc.",
+      "US-All",
+      "enabled"
+     ],
+     [
+      "2023.01.01",
+      "2023-01-01",
+      "2023-02-14",
+      "IroncladVault.com",
+      "targeted-advertising",
+      "AdVista Marketing Technologies, Inc.",
+      "US-All",
+      "enabled"
+     ]
+    ],
+    "introduced_by": "The following sample rows illustrate the H1 2023 cookie-configuration export values for iwe.com and IroncladVault.com. The samples use the t",
+    "summary": "11 rows x 11 columns: release_id, effective_start, effective_end, property_domain, pixel_group, vendor_name",
+    "link": {
+     "doc_id": 37438,
+     "preview": "http://localhost:8765/view/37438?q=%22release_id%22"
+    }
+   },
+   {
+    "doc_id": 37438,
+    "file_name": "website-and-vault-targeted-advertising-pixel-configuration-specificati.docx",
+    "table_index": 9,
+    "rows": 11,
+    "columns": 8,
+    "header": [
+     "Release ID",
+     "Effective Date",
+     "Property",
+     "Pixel Group",
+     "region_scope",
+     "default_state for California Users",
+     "gpc_handling",
+     "Release Note"
+    ],
+    "first_rows": [
+     [
+      "2023.01.01",
+      "January 1, 2023",
+      "iwe.com",
+      "targeted-advertising",
+      "region_scope = “US-All”",
+      "default_state = “enabled”",
+      "gpc_handling = “none”",
+      "Baseline H1 configuration"
+     ],
+     [
+      "2023.01.01",
+      "January 1, 2023",
+      "IroncladVault.com",
+      "targeted-advertising",
+      "region_scope = “US-All”",
+      "default_state = “enabled”",
+      "gpc_handling = “none”",
+      "Baseline H1 configuration"
+     ]
+    ],
+    "introduced_by": "6.4 H1 2023 Release Rows",
+    "summary": "11 rows x 8 columns: Release ID, Effective Date, Property, Pixel Group, region_scope, default_state for California Users",
+    "link": {
+     "doc_id": 37438,
+     "preview": "http://localhost:8765/view/37438?q=%22Release+ID%22"
+    }
+   },
+   {
+    "doc_id": 37438,
+    "file_name": "website-and-vault-targeted-advertising-pixel-configuration-specificati.docx",
+    "table_index": 20,
+    "rows": 16,
+    "columns": 5,
+    "header": [
+     "Field",
+     "Definition",
+     "Required",
+     "Example Value",
+     "Product Notes"
+    ],
+    "first_rows": [
+     [
+      "export_id",
+      "Unique export identifier or file-level label for t",
+      "Yes",
+      "iwevaultcookieconfigurationexportH12023",
+      "Used to identify the H1 2023 export covering Janua"
+     ],
+     [
+      "property_domain",
+      "Domain associated with the configuration row",
+      "Yes",
+      "iwe.com; IroncladVault.com",
+      "Must be one of the covered H1 2023 properties for "
+     ]
+    ],
+    "introduced_by": "The cookie-configuration export field dictionary applies to the H1 2023 export period of January 1, 2023 through June 30, 2023. Covered prop",
+    "summary": "16 rows x 5 columns: Field, Definition, Required, Example Value, Product Notes",
+    "link": {
+     "doc_id": 37438,
+     "preview": "http://localhost:8765/view/37438?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 37438,
+    "file_name": "website-and-vault-targeted-advertising-pixel-configuration-specificati.docx",
+    "table_index": 12,
+    "rows": 18,
+    "columns": 4,
+    "header": [
+     "Optional Field",
+     "Data Type",
+     "Description",
+     "Example"
+    ],
+    "first_rows": [
+     [
+      "timestamp",
+      "String / ISO 8601 datetime",
+      "Event occurrence time",
+      "2023-04-03T18:24:17Z"
+     ],
+     [
+      "page_url",
+      "String",
+      "URL where the event occurred",
+      "https://www.iwe.com/events/las-vegas-showcase"
+     ]
+    ],
+    "introduced_by": "Optional technical fields may be included to support delivery, debugging, reporting, and campaign optimization. Optional fields should be do",
+    "summary": "18 rows x 4 columns: Optional Field, Data Type, Description, Example",
+    "link": {
+     "doc_id": 37438,
+     "preview": "http://localhost:8765/view/37438?q=%22Optional+Field%22"
+    }
+   },
+   {
+    "doc_id": 37438,
+    "file_name": "website-and-vault-targeted-advertising-pixel-configuration-specificati.docx",
+    "table_index": 14,
+    "rows": 10,
+    "columns": 6,
+    "header": [
+     "Event Name",
+     "Page / Flow",
+     "Trigger",
+     "Required Fields",
+     "Conditional Fields",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "page_view",
+      "Approved iwe.com pages",
+      "Fires on approved iwe.com pages when targeted-adve",
+      "cookieid; eventname",
+      "pageurl; campaignid; consentstate; regionscope; re",
+      "Used for basic site visit and retargeting audience"
+     ],
+     [
+      "eventdetailview",
+      "Live event detail pages",
+      "Fires when a live event detail page loads or when ",
+      "eventname; cookieid when available",
+      "ticketpurchasecity; eventmarketid; campaign_id",
+      "Supports event-city segmentation and local campaig"
+     ]
+    ],
+    "introduced_by": "9.2 iwe.com Event Fire Conditions",
+    "summary": "10 rows x 6 columns: Event Name, Page / Flow, Trigger, Required Fields, Conditional Fields, Notes",
+    "link": {
+     "doc_id": 37438,
+     "preview": "http://localhost:8765/view/37438?q=%22Event+Name%22"
+    }
+   },
+   {
+    "doc_id": 37438,
+    "file_name": "website-and-vault-targeted-advertising-pixel-configuration-specificati.docx",
+    "table_index": 13,
+    "rows": 19,
+    "columns": 3,
+    "header": [
+     "Event Name",
+     "Category",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "page_view",
+      "General site activity",
+      "Fires when an approved page loads and the targeted"
+     ],
+     [
+      "content_view",
+      "General content engagement",
+      "Fires when a user views approved editorial, promot"
+     ]
+    ],
+    "introduced_by": "The H1 2023 event taxonomy uses controlled event names for website activity, ticketing activity, Vault subscription activity, merchandise ac",
+    "summary": "19 rows x 3 columns: Event Name, Category, Description",
+    "link": {
+     "doc_id": 37438,
+     "preview": "http://localhost:8765/view/37438?q=%22Event+Name%22"
+    }
+   },
+   {
+    "doc_id": 37438,
+    "file_name": "website-and-vault-targeted-advertising-pixel-configuration-specificati.docx",
+    "table_index": 15,
+    "rows": 9,
+    "columns": 6,
+    "header": [
+     "Event Name",
+     "Page / Flow",
+     "Trigger",
+     "Required Fields",
+     "Conditional Fields",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "page_view",
+      "Approved public Vault pages",
+      "Fires on approved public IroncladVault.com pages w",
+      "eventname; cookieid when available",
+      "pageurl; campaignid; consentstate; regionscope; re",
+      "Used for Vault acquisition and retargeting"
+     ],
+     [
+      "vaultsignupstart",
+      "Registration pages",
+      "Fires when user starts subscription signup",
+      "eventname; cookieid when available",
+      "emailsha256 if entered; campaignid; vaultplantype",
+      "Supports signup funnel reporting"
+     ]
+    ],
+    "introduced_by": "9.3 IroncladVault.com Event Fire Conditions",
+    "summary": "9 rows x 6 columns: Event Name, Page / Flow, Trigger, Required Fields, Conditional Fields, Notes",
+    "link": {
+     "doc_id": 37438,
+     "preview": "http://localhost:8765/view/37438?q=%22Event+Name%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 18,
+  "formula_status": {
+   "computed": 4,
+   "ok": 14
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 37401,
+    "file_name": "ironclad-international-vault-user-geography-and-transfer-destination-m.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 20,
+      "columns": 5,
+      "headers": [
+       "Control Item",
+       "Value",
+       "Date Value",
+       "Numeric Value",
+       "Record Folder"
+      ],
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=0"
+      }
+     },
+     {
+      "name": "Party_System_Map",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "Party Role",
+       "Legal Entity",
+       "Short Name",
+       "Jurisdiction",
+       "Address",
+       "System Role",
+       "System or Platform",
+       "Primary Data Population"
+      ],
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=1"
+      }
+     },
+     {
+      "name": "Geography_Summary",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Geography Scope",
+       "Country Field Criteria",
+       "Local Source Controller",
+       "Registered Vault Users",
+       "Share of UK and EEA Population",
+       "U.S. Data Recipient and Platform Operator",
+       "Primary CRM Destination",
+       "Fan360 Analytics Cloud Hosting Region"
+      ],
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=2"
+      }
+     },
+     {
+      "name": "Transfer_Destination_Matrix",
+      "rows": 3,
+      "columns": 16,
+      "headers": [
+       "Transfer Route ID",
+       "Data Population",
+       "Geography Scope",
+       "Country Field Criteria",
+       "Registered Vault User Count",
+       "Local Source Controller",
+       "Source System",
+       "U.S. Data Recipient and Platform Operator"
+      ],
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=3"
+      }
+     },
+     {
+      "name": "User_Account_Export",
+      "rows": 31,
+      "columns": 21,
+      "headers": [
+       "Export Run Date",
+       "Vault User ID",
+       "Account Status",
+       "Registration Date",
+       "Country Field",
+       "Geography Scope",
+       "Age Bucket",
+       "Age Bucket Basis"
+      ],
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=4"
+      }
+     },
+     {
+      "name": "Age_Bucket_Summary",
+      "rows": 27,
+      "columns": 11,
+      "headers": [
+       "Geography Scope",
+       "Age Bucket",
+       "Age Range Lower Bound",
+       "Age Range Upper Bound",
+       "Registered Vault Users",
+       "Share Within Geography",
+       "Parent Email Applicable",
+       "Parent Verification Included"
+      ],
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=5"
+      }
+     },
+     {
+      "name": "Parent_Verification_Summary",
+      "rows": 25,
+      "columns": 11,
+      "headers": [
+       "Geography Scope",
+       "Age Bucket Group",
+       "Parent Email Present",
+       "Parent Verification Status",
+       "Registered Vault Users",
+       "Share Within Under-18 Geography Population",
+       "Source System",
+       "Local Source Controller"
+      ],
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=6"
+      }
+     },
+     {
+      "name": "Subscription_Activity_Summary",
+      "rows": 31,
+      "columns": 12,
+      "headers": [
+       "Geography Scope",
+       "Subscription Status",
+       "Subscription Product",
+       "Activity Bucket",
+       "Registered Vault Users",
+       "Share Within Geography",
+       "Last Activity Date Basis",
+       "Source System"
+      ],
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=7"
+      }
+     },
+     {
+      "name": "Field_Dictionary",
+      "rows": 32,
+      "columns": 13,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Source System",
+       "Source Field or Derivation",
+       "Destination System",
+       "Destination Use",
+       "Included in Account Export",
+       "Included in Age-Bucket Export"
+      ],
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=8"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 16,
+      "columns": 7,
+      "headers": [
+       "Reconciliation Item",
+       "Source Sheet",
+       "Formula",
+       "Expected Value",
+       "Calculated Value",
+       "Result",
+       "As Of Date"
+      ],
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 4,
+     "ok": 14
+    },
+    "formulas": [
+     {
+      "sheet": "Geography_Summary",
+      "sheet_index": 2,
+      "cell": "J4",
+      "formula": "=SUM(D2:D3)",
+      "status": "ok",
+      "result": "312884 (312,884)",
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=2"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 9,
+      "cell": "C4",
+      "formula": "=SUM(Geography_Summary!D2:D3)",
+      "status": "ok",
+      "result": "312884 (312,884)",
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=9"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 9,
+      "cell": "C5",
+      "formula": "=SUMIF(Geography_Summary!A:A,\"United Kingdom\",Geography_Summary!D:D)",
+      "status": "ok",
+      "result": "188420 (188,420)",
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=9"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 9,
+      "cell": "C6",
+      "formula": "=SUMIF(Geography_Summary!A:A,\"EEA excluding United Kingdom\",Geography_Summary!D:D)",
+      "status": "ok",
+      "result": "124464 (124,464)",
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=9"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 9,
+      "cell": "C7",
+      "formula": "=SUM(Transfer_Destination_Matrix!E:E)",
+      "status": "ok",
+      "result": "312884 (312,884)",
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=9"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 9,
+      "cell": "C8",
+      "formula": "=COUNTIF(Transfer_Destination_Matrix!I:I,\"IWE Stamford — Fan360 / Titan Point data warehouse\")",
+      "status": "ok",
+      "result": "2",
+      "link": {
+       "doc_id": 37401,
+       "preview": "http://localhost:8765/view/37401",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=37401&idx=9"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 37401,
+   "file_name": "ironclad-international-vault-user-geography-and-transfer-destination-m.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/8.0 Intellectual Property and Technology/8.4 Product Specifications and Digital Platform Records/ironclad-international-vault-user-geography-and-transfer-destination-m.xlsx",
+   "preview": "http://localhost:8765/view/37401"
+  },
+  {
+   "doc_id": 37438,
+   "file_name": "website-and-vault-targeted-advertising-pixel-configuration-specificati.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/8.0 Intellectual Property and Technology/8.4 Product Specifications and Digital Platform Records/website-and-vault-targeted-advertising-pixel-configuration-specificati.docx",
+   "preview": "http://localhost:8765/view/37438"
+  }
+ ],
+ "search_text": "vault sports-media-consolidation 8.0 Intellectual Property and Technology/8.4 Product Specifications and Digital Platform Records 2 documents (1 xlsx, 1 docx) in “8.0 Intellectual Property and Technology/8.4 Product Specifications and Digital Platform Records” share the phrase “vault”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc. 29 tables in 1 document. 1 workbooks with 18 formulas (14 agree with the number beside them, 0 differ). They differ in their subject matter: for example ironclad-international-vault-user-geography-and-transfer-des stands out for united, kingdom, international, warehouse. control item text value date number record folder title ironclad Ironclad Wrestling Enterprises, Inc."
+}

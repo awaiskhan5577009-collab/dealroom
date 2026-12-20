@@ -1,0 +1,646 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/3-0-financial-results-and-forecasts-3-2-revenue-arr-and-customer-economics/and-gross-churn",
+ "deal": "enterprise-software-diversification",
+ "folder": "3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics",
+ "cluster_phrase": "and gross churn",
+ "cluster_slug": "and-gross-churn",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics” share the phrase “and gross churn”. Companies named in many of them: Novavault Systems, Inc. Sheets they share: Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-consolidated-arr-nrr-and-gross-churn-executive-summar stands out for starting, rollforward, index, year.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "notes",
+   "title",
+   "consolidated",
+   "executive",
+   "summary"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Product Family",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 62363,
+   "largest": 68452
+  },
+  "per_document": [
+   {
+    "doc_id": 7787,
+    "file_name": "fy2023-consolidated-arr-nrr-and-gross-churn-executive-summary.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "starting",
+     "rollforward",
+     "index",
+     "year",
+     "approximately",
+     "cust",
+     "weighted",
+     "contribution"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Metric Dictionary",
+      "Summary",
+      "Source Mapping",
+      "Revenue Mix"
+     ]
+    }
+   },
+   {
+    "doc_id": 7846,
+    "file_name": "regional-arr-and-gross-churn-dashboard-may-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "federal",
+     "apac",
+     "india",
+     "ireland",
+     "false",
+     "millions",
+     "entity",
+     "international"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault Ireland Ltd.",
+      "Novavault India Technology Pvt. Ltd.",
+      "Novavault Federal Systems, Inc."
+     ],
+     "sheets": [
+      "Methodology",
+      "Executive Summary",
+      "North America",
+      "EMEA"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 7787,
+    "file_name": "fy2023-consolidated-arr-nrr-and-gross-churn-executive-summary.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7787,
+       "preview": "http://localhost:8765/view/7787",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7787&idx=0"
+      }
+     },
+     {
+      "name": "Metric Dictionary",
+      "rows": 25,
+      "columns": 9,
+      "headers": [
+       "Metric Name",
+       "Metric Category",
+       "Definition",
+       "Numerator / Included Amounts",
+       "Denominator / Base Population",
+       "Unit",
+       "Period Convention",
+       "Primary Source Field"
+      ],
+      "link": {
+       "doc_id": 7787,
+       "preview": "http://localhost:8765/view/7787",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7787&idx=1"
+      }
+     },
+     {
+      "name": "Summary",
+      "rows": 25,
+      "columns": 9,
+      "headers": [
+       "Metric ID",
+       "Metric Category",
+       "Metric Name",
+       "FY2023 Value",
+       "Display Value",
+       "Unit",
+       "Formula / Derivation",
+       "Primary Source Sheet"
+      ],
+      "link": {
+       "doc_id": 7787,
+       "preview": "http://localhost:8765/view/7787",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7787&idx=2"
+      }
+     },
+     {
+      "name": "Source Mapping",
+      "rows": 31,
+      "columns": 8,
+      "headers": [
+       "Source ID",
+       "Source Name",
+       "Source Period / Effective Date",
+       "Source Section or Table",
+       "Source Field Name",
+       "Metric Supported",
+       "Workbook Sheet",
+       "Named Range"
+      ],
+      "link": {
+       "doc_id": 7787,
+       "preview": "http://localhost:8765/view/7787",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7787&idx=3"
+      }
+     },
+     {
+      "name": "Revenue Mix",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Revenue Record ID",
+       "Fiscal Year",
+       "Period End Date",
+       "Revenue Category",
+       "Revenue USD",
+       "Mix %",
+       "Display Value",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 7787,
+       "preview": "http://localhost:8765/view/7787",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7787&idx=4"
+      }
+     },
+     {
+      "name": "ARR Source Fields and Rollforwa",
+      "rows": 43,
+      "columns": 16,
+      "headers": [
+       "ARR Record ID",
+       "Fiscal Year",
+       "Period End Date",
+       "Customer Segment",
+       "Geography",
+       "Product Family",
+       "ARR Component",
+       "Starting ARR USD"
+      ],
+      "link": {
+       "doc_id": 7787,
+       "preview": "http://localhost:8765/view/7787",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7787&idx=5"
+      }
+     },
+     {
+      "name": "NRR Cohort Bridge",
+      "rows": 31,
+      "columns": 12,
+      "headers": [
+       "NRR Record ID",
+       "Fiscal Year",
+       "Period End Date",
+       "Cohort Definition",
+       "Unit of Measure",
+       "Starting ARR Index",
+       "Net Expansion Less Downgrade ARR Index",
+       "Gross Churn ARR Index"
+      ],
+      "link": {
+       "doc_id": 7787,
+       "preview": "http://localhost:8765/view/7787",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7787&idx=6"
+      }
+     },
+     {
+      "name": "Gross Churn Bridge",
+      "rows": 30,
+      "columns": 11,
+      "headers": [
+       "Churn Record ID",
+       "Fiscal Year",
+       "Period End Date",
+       "Cohort Definition",
+       "Unit of Measure",
+       "Starting ARR Index",
+       "Lost ARR Before Expansion Index",
+       "Gross Churn %"
+      ],
+      "link": {
+       "doc_id": 7787,
+       "preview": "http://localhost:8765/view/7787",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7787&idx=7"
+      }
+     },
+     {
+      "name": "Customer Base",
+      "rows": 37,
+      "columns": 11,
+      "headers": [
+       "Customer Base Record ID",
+       "Fiscal Year",
+       "Period End Date",
+       "Customer Metric",
+       "Customer Segment",
+       "Count",
+       "Display Count",
+       "Unit"
+      ],
+      "link": {
+       "doc_id": 7787,
+       "preview": "http://localhost:8765/view/7787",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7787&idx=8"
+      }
+     },
+     {
+      "name": "Strategic Account ELA Summary",
+      "rows": 27,
+      "columns": 11,
+      "headers": [
+       "ELA Summary Record ID",
+       "Fiscal Year",
+       "Period End Date",
+       "Customer Segment",
+       "Product Family Group",
+       "Renewal Status",
+       "ELA Count",
+       "Display Count"
+      ],
+      "link": {
+       "doc_id": 7787,
+       "preview": "http://localhost:8765/view/7787",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7787&idx=9"
+      }
+     },
+     {
+      "name": "Tie-Outs",
+      "rows": 26,
+      "columns": 8,
+      "headers": [
+       "Tie-Out ID",
+       "Metric Name",
+       "Source Sheet",
+       "Source Value",
+       "Summary Sheet Value",
+       "Difference",
+       "Tie-Out Status",
+       "Formula / Comparison"
+      ],
+      "link": {
+       "doc_id": 7787,
+       "preview": "http://localhost:8765/view/7787",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7787&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 7846,
+    "file_name": "regional-arr-and-gross-churn-dashboard-may-2023.xlsx",
+    "sheet_count": 15,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7846,
+       "preview": "http://localhost:8765/view/7846",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7846&idx=0"
+      }
+     },
+     {
+      "name": "Methodology",
+      "rows": 25,
+      "columns": 6,
+      "headers": [
+       "Section",
+       "Metric / Rule",
+       "Definition / Method",
+       "Formula / Logic",
+       "Source / Alignment",
+       "Effective Date"
+      ],
+      "link": {
+       "doc_id": 7846,
+       "preview": "http://localhost:8765/view/7846",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7846&idx=1"
+      }
+     },
+     {
+      "name": "Executive Summary",
+      "rows": 8,
+      "columns": 14,
+      "headers": [
+       "Region",
+       "Primary Billing / Reporting Entity",
+       "Opening ARR (USD millions)",
+       "New ARR (USD millions)",
+       "Expansion ARR (USD millions)",
+       "Downgrade ARR (USD millions)",
+       "Gross Churn ARR (USD millions)",
+       "FX / Other Adjustment (USD millions)"
+      ],
+      "link": {
+       "doc_id": 7846,
+       "preview": "http://localhost:8765/view/7846",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7846&idx=2"
+      }
+     },
+     {
+      "name": "North America",
+      "rows": 31,
+      "columns": 16,
+      "headers": [
+       "Metric Group",
+       "Cohort / Segment",
+       "Billing Entity",
+       "Customer Region",
+       "Product Family",
+       "Opening ARR (USD millions)",
+       "New ARR (USD millions)",
+       "Expansion ARR (USD millions)"
+      ],
+      "link": {
+       "doc_id": 7846,
+       "preview": "http://localhost:8765/view/7846",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7846&idx=3"
+      }
+     },
+     {
+      "name": "EMEA",
+      "rows": 30,
+      "columns": 17,
+      "headers": [
+       "Metric Group",
+       "Cohort / Segment",
+       "Billing Entity",
+       "Customer Region",
+       "Product Family",
+       "Opening ARR (USD millions)",
+       "New ARR (USD millions)",
+       "Expansion ARR (USD millions)"
+      ],
+      "link": {
+       "doc_id": 7846,
+       "preview": "http://localhost:8765/view/7846",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7846&idx=4"
+      }
+     },
+     {
+      "name": "APAC",
+      "rows": 29,
+      "columns": 16,
+      "headers": [
+       "Metric Group",
+       "Cohort / Segment",
+       "Billing Entity",
+       "Customer Region",
+       "Product Family",
+       "Opening ARR (USD millions)",
+       "New ARR (USD millions)",
+       "Expansion ARR (USD millions)"
+      ],
+      "link": {
+       "doc_id": 7846,
+       "preview": "http://localhost:8765/view/7846",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7846&idx=5"
+      }
+     },
+     {
+      "name": "Federal",
+      "rows": 25,
+      "columns": 17,
+      "headers": [
+       "Metric Group",
+       "Cohort / Segment",
+       "Billing Entity",
+       "Customer Region",
+       "Product Family",
+       "Authorization / Program",
+       "Opening ARR (USD millions)",
+       "New ARR (USD millions)"
+      ],
+      "link": {
+       "doc_id": 7846,
+       "preview": "http://localhost:8765/view/7846",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7846&idx=6"
+      }
+     },
+     {
+      "name": "Regional Bridge",
+      "rows": 12,
+      "columns": 12,
+      "headers": [
+       "Region",
+       "Month End",
+       "Opening ARR (USD millions)",
+       "New ARR (USD millions)",
+       "Expansion ARR (USD millions)",
+       "Downgrade ARR (USD millions)",
+       "Gross Churn ARR (USD millions)",
+       "FX / Other Adjustment (USD millions)"
+      ],
+      "link": {
+       "doc_id": 7846,
+       "preview": "http://localhost:8765/view/7846",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7846&idx=7"
+      }
+     },
+     {
+      "name": "Billing Entity Map",
+      "rows": 14,
+      "columns": 8,
+      "headers": [
+       "Key",
+       "Billing Entity",
+       "Customer Region Field",
+       "Dashboard Region",
+       "Reporting Affiliate",
+       "Currency Basis",
+       "Mapping Rule",
+       "Effective Date"
+      ],
+      "link": {
+       "doc_id": 7846,
+       "preview": "http://localhost:8765/view/7846",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7846&idx=8"
+      }
+     },
+     {
+      "name": "Product Family Detail",
+      "rows": 48,
+      "columns": 12,
+      "headers": [
+       "Product Family",
+       "Region",
+       "Billing Entity",
+       "Opening ARR (USD millions)",
+       "New ARR (USD millions)",
+       "Expansion ARR (USD millions)",
+       "Downgrade ARR (USD millions)",
+       "Gross Churn ARR (USD millions)"
+      ],
+      "link": {
+       "doc_id": 7846,
+       "preview": "http://localhost:8765/view/7846",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7846&idx=9"
+      }
+     },
+     {
+      "name": "Customer Cohorts",
+      "rows": 33,
+      "columns": 14,
+      "headers": [
+       "Cohort Month",
+       "Region",
+       "Billing Entity",
+       "Customer Region Field",
+       "Customer Count at Opening",
+       "Opening ARR (USD millions)",
+       "Expansion ARR (USD millions)",
+       "Downgrade ARR (USD millions)"
+      ],
+      "link": {
+       "doc_id": 7846,
+       "preview": "http://localhost:8765/view/7846",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7846&idx=10"
+      }
+     },
+     {
+      "name": "Strategic Accounts",
+      "rows": 30,
+      "columns": 13,
+      "headers": [
+       "Account / Partner",
+       "Account Type",
+       "Region",
+       "Billing Entity",
+       "Product Family",
+       "Opening ARR (USD millions)",
+       "Expansion ARR (USD millions)",
+       "Downgrade ARR (USD millions)"
+      ],
+      "link": {
+       "doc_id": 7846,
+       "preview": "http://localhost:8765/view/7846",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7846&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7787,
+   "file_name": "fy2023-consolidated-arr-nrr-and-gross-churn-executive-summary.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics/fy2023-consolidated-arr-nrr-and-gross-churn-executive-summary.xlsx",
+   "preview": "http://localhost:8765/view/7787"
+  },
+  {
+   "doc_id": 7846,
+   "file_name": "regional-arr-and-gross-churn-dashboard-may-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics/regional-arr-and-gross-churn-dashboard-may-2023.xlsx",
+   "preview": "http://localhost:8765/view/7846"
+  }
+ ],
+ "search_text": "and gross churn enterprise-software-diversification 3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics 2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics” share the phrase “and gross churn”. Companies named in many of them: Novavault Systems, Inc. Sheets they share: Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-consolidated-arr-nrr-and-gross-churn-executive-summar stands out for starting, rollforward, index, year. cover field text value date notes title consolidated executive summary Novavault Systems, Inc."
+}

@@ -1,0 +1,800 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/7-0-commercial-contracts-and-market-access-7-2-gpo-payer-and-rebate-contracts/carepath-oncology",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts",
+ "cluster_phrase": "carepath oncology",
+ "cluster_slug": "carepath-oncology",
+ "parent_cluster": "carepath",
+ "subclusters": [],
+ "member_count": 9,
+ "document_types": {
+  "eml": 8,
+  "docx": 1
+ },
+ "summary": {
+  "text": "9 documents (8 eml, 1 docx) in “7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts” share the phrase “carepath oncology”. Companies named in many of them: Kestrel Biotherapeutics, Inc., CarePath Oncology Alliance, Inc., Corvantis Pharmaceuticals, Inc. They contain 13 dollar amounts, from $3.1M to $191.7M, and 1 percentages. 21 tables in 1 document. They differ in their subject matter: for example carepath-oncology-alliance-account-administration-follow-up. stands out for routing, account, mailbox, formal.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "herantib",
+   "alliance",
+   "kestrel",
+   "notice",
+   "rebate",
+   "applicable",
+   "provide",
+   "biotherapeutics",
+   "uroventix"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 3,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 9
+   },
+   {
+    "name": "CarePath Oncology Alliance, Inc.",
+    "documents": 9
+   },
+   {
+    "name": "Corvantis Pharmaceuticals, Inc.",
+    "documents": 6
+   }
+  ],
+  "numbers": [
+   {
+    "text": "$24,200,000",
+    "kind": "money",
+    "documents": 2,
+    "context": "This July 11 letter supplements, and does not withdraw or modify, CarePath’s April 7, 2023 response to Kestrel’s March 20, 2023 transaction notice. In that resp",
+    "link": {
+     "doc_id": 25626,
+     "preview": "http://localhost:8765/view/25626?q=%2224200000%22",
+     "line": 32
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 9,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 2420,
+   "largest": 91157
+  },
+  "per_document": [
+   {
+    "doc_id": 25625,
+    "file_name": "carepath-oncology-alliance-account-administration-follow-up.eml",
+    "date": null,
+    "distinct_terms": [
+     "routing",
+     "account",
+     "mailbox",
+     "formal",
+     "marketaccesslegal",
+     "kestrelbiotherapeutics",
+     "legal",
+     "correspondence"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "CarePath Market Access Legal <marketaccesslegal@carepathoncology.com>",
+      "1. CarePath legal mailbox: CarePath Market Access Legal <marketaccesslegal@carepathoncology.com>"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25626,
+    "file_name": "carepath-oncology-alliance-july-transaction-review-correspondence.eml",
+    "date": null,
+    "distinct_terms": [
+     "uroventix",
+     "product",
+     "transaction",
+     "review",
+     "corvantis",
+     "consent",
+     "preferred",
+     "previously"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "In-Reply-To: <20230407110451.5412.response@carepathoncology.com>",
+      "Bellevue, WA 98004"
+     ],
+     "numbers": [
+      "100%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25627,
+    "file_name": "carepath-oncology-alliance-master-gpo-agreement.docx",
+    "date": null,
+    "distinct_terms": [
+     "product",
+     "data",
+     "laws",
+     "unless",
+     "date",
+     "member",
+     "required",
+     "means"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "CarePath Oncology Alliance Master GPO Agreement",
+      "Recitals",
+      "1. Definitions",
+      "2. Master Agreement Framework"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25628,
+    "file_name": "carepath-oncology-change-of-control-notice-response.eml",
+    "date": null,
+    "distinct_terms": [
+     "unpaid",
+     "rebates",
+     "march",
+     "uroventix",
+     "corvantis",
+     "letter",
+     "transaction",
+     "settlement"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Cc: Ines Grohmann, Chief Commercial Officer",
+      "Legal Notices"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25629,
+    "file_name": "carepath-oncology-july-2023-herantib-chargeback-credit-claim.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "claim",
+     "chargeback",
+     "july",
+     "credit",
+     "member",
+     "utilization",
+     "level",
+     "revenue"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. CarePath_Herantib_July2023_Member-Level_Utilization_Schedule.xlsx",
+      "2. CarePath_Herantib_July2023_Invoice_Reconciliation.xlsx"
+     ],
+     "numbers": [
+      "$3,100,000",
+      "$3,100,000",
+      "$3,100,000",
+      "$3,100,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25630,
+    "file_name": "carepath-oncology-q1-q2-2023-rebate-credit-claim-letter.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "credit",
+     "claim",
+     "product",
+     "asserted",
+     "roster",
+     "covered",
+     "uroventix",
+     "period"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$9,600,000",
+      "$9,600,000,",
+      "$9,600,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25631,
+    "file_name": "carepath-oncology-rebate-and-administrative-fee-reservation-letter.eml",
+    "date": null,
+    "distinct_terms": [
+     "rights",
+     "administrative",
+     "settlement",
+     "uroventix",
+     "affected",
+     "revised",
+     "control",
+     "change"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Attention: General Counsel"
+     ],
+     "numbers": [
+      "$48,000,000",
+      "$48,000,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25632,
+    "file_name": "carepath-oncology-rebate-reset-reservation-letter-corvantis-transactio.eml",
+    "date": null,
+    "distinct_terms": [
+     "reset",
+     "endobj",
+     "announcement",
+     "type",
+     "corvantis",
+     "content",
+     "product",
+     "transaction"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "--CP_OA_20230324_094218_001",
+      "--CP_OA_20230324_094218_001",
+      "Content-Transfer-Encoding: 7bit",
+      "--CP_OA_20230324_094218_001--"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 25633,
+    "file_name": "carepath-oncology-section-12-6-consent-status-letter.eml",
+    "date": null,
+    "distinct_terms": [
+     "consent",
+     "uroventix",
+     "product",
+     "status",
+     "proposed",
+     "transaction",
+     "letter",
+     "agreements"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Kestrel Commercial Legal and Market Access —",
+      "Attention: Kestrel Commercial Legal and Market Access",
+      "Section 12.6 of the Herantib Agreement provides:",
+      "Section 12.7 of the Herantib Agreement provides:"
+     ],
+     "numbers": [
+      "$191,700,000",
+      "$142,800,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 1,
+   "money": 13
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$191,700,000",
+    "context": "For CarePath’s review of the Product Agreements, rebate administration, settlement statements and channel-sales records, CarePath identifies the following FY2022 commercial figures. CarePath member net sales for FY2022 H",
+    "link": {
+     "doc_id": 25633,
+     "preview": "http://localhost:8765/view/25633?q=%22191700000%22",
+     "line": 31
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$142,800,000",
+    "context": "For CarePath’s review of the Product Agreements, rebate administration, settlement statements and channel-sales records, CarePath identifies the following FY2022 commercial figures. CarePath member net sales for FY2022 H",
+    "link": {
+     "doc_id": 25633,
+     "preview": "http://localhost:8765/view/25633?q=%22142800000%22",
+     "line": 31
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$48,000,000",
+    "context": "Based on CarePath’s current review of rebate accruals, settlement statements, administrative-fee calculations, member utilization records and product-specific economics under the affected agreements, CarePath asserts a c",
+    "link": {
+     "doc_id": 25631,
+     "preview": "http://localhost:8765/view/25631?q=%2248000000%22",
+     "line": 28
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$48,000,000",
+    "context": "CarePath requests that Kestrel provide a revised rebate and administrative-fee proposal before CarePath completes its transaction review. The revised proposal should address Herantib rebate economics, Uroventix rebate ec",
+    "link": {
+     "doc_id": 25631,
+     "preview": "http://localhost:8765/view/25631?q=%2248000000%22",
+     "line": 29
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$24,200,000",
+    "context": "This July 11 letter supplements, and does not withdraw or modify, CarePath’s April 7, 2023 response to Kestrel’s March 20, 2023 transaction notice. In that response, CarePath previously stated that Section 14.2 of the Ca",
+    "link": {
+     "doc_id": 25626,
+     "preview": "http://localhost:8765/view/25626?q=%2224200000%22",
+     "line": 32
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$24,200,000",
+    "context": "CarePath reserves all rights and remedies under the CarePath Herantib agreement, the CarePath Uroventix agreement, any related rebate, settlement, formulary administration, data, audit, or compliance provisions, and appl",
+    "link": {
+     "doc_id": 25628,
+     "preview": "http://localhost:8765/view/25628?q=%2224200000%22",
+     "line": 22
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$9,600,000",
+    "context": "CarePath asserts a Herantib and Uroventix rebate credit for Q1-Q2 2023 of $9,600,000. The claim period is January 1, 2023 through June 30, 2023. This asserted credit is based on CarePath’s review of CarePath Member Netwo",
+    "link": {
+     "doc_id": 25630,
+     "preview": "http://localhost:8765/view/25630?q=%229600000%22",
+     "line": 7
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$9,600,000,",
+    "context": "If Kestrel agrees with the asserted credit, CarePath requests that Kestrel issue a credit memorandum in the amount of $9,600,000, or provide written confirmation that the credit will be reflected in the next settlement c",
+    "link": {
+     "doc_id": 25630,
+     "preview": "http://localhost:8765/view/25630?q=%229600000%22",
+     "line": 11
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$9,600,000",
+    "context": "2. CarePath_Q1-Q2_2023_Rebate_Credit_Workpaper.xlsx — workbook containing the summary tab showing the asserted aggregate credit of $9,600,000; Q1 2023 calculation support; Q2 2023 calculation support; Herantib Covered Pr",
+    "link": {
+     "doc_id": 25630,
+     "preview": "http://localhost:8765/view/25630?q=%229600000%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,100,000",
+    "context": "| Claim amount | $3,100,000 |",
+    "link": {
+     "doc_id": 25629,
+     "preview": "http://localhost:8765/view/25629?q=%223100000%22",
+     "line": 14
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,100,000",
+    "context": "The $3,100,000 July 2023 Herantib chargeback credit claim is based on CarePath member utilization files for July 2023, CarePath chargeback files for July 2023, and member-level account eligibility and utilization informa",
+    "link": {
+     "doc_id": 25629,
+     "preview": "http://localhost:8765/view/25629?q=%223100000%22",
+     "line": 18
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,100,000",
+    "context": "Please issue a credit memorandum for $3,100,000 by August 25, 2023. If Kestrel disputes any portion of the claim, please provide written dispute notice by August 25, 2023 identifying the disputed member accounts, if any;",
+    "link": {
+     "doc_id": 25629,
+     "preview": "http://localhost:8765/view/25629?q=%223100000%22",
+     "line": 20
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "100%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$3.1M",
+   "$191.7M"
+  ]
+ },
+ "tables": {
+  "count": 21,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 25627,
+    "file_name": "carepath-oncology-alliance-master-gpo-agreement.docx",
+    "table_index": 15,
+    "rows": 3,
+    "columns": 12,
+    "header": [
+     "Rebate Period",
+     "Product",
+     "Covered Account",
+     "Units",
+     "Eligible Sales",
+     "Rebate Rate",
+     "Rebate Amount",
+     "Administrative Fee",
+     "Data Fee",
+     "Adjustments"
+    ],
+    "first_rows": [
+     [
+      "________",
+      "________",
+      "________",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__"
+     ],
+     [
+      "________",
+      "________",
+      "________",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__"
+     ]
+    ],
+    "introduced_by": "B.3 Settlement Statement Template",
+    "summary": "3 rows x 12 columns: Rebate Period, Product, Covered Account, Units, Eligible Sales, Rebate Rate",
+    "link": {
+     "doc_id": 25627,
+     "preview": "http://localhost:8765/view/25627?q=%22Rebate+Period%22"
+    }
+   },
+   {
+    "doc_id": 25627,
+    "file_name": "carepath-oncology-alliance-master-gpo-agreement.docx",
+    "table_index": 17,
+    "rows": 15,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Member legal name",
+      "Full legal name of the Member entity"
+     ],
+     [
+      "DBA",
+      "Doing-business-as name, if any"
+     ]
+    ],
+    "introduced_by": "CarePath shall provide Member roster files containing the following fields to the extent available and applicable to the relevant Product Sc",
+    "summary": "15 rows x 2 columns: Field, Description",
+    "link": {
+     "doc_id": 25627,
+     "preview": "http://localhost:8765/view/25627?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 25627,
+    "file_name": "carepath-oncology-alliance-master-gpo-agreement.docx",
+    "table_index": 4,
+    "rows": 3,
+    "columns": 9,
+    "header": [
+     "Product Name",
+     "Dosage Form",
+     "Strength",
+     "Package Size",
+     "NDC or Other Identifier",
+     "BLA/NDA Identifier",
+     "Covered Indication or Use Category",
+     "Effective Date",
+     "Termination Date"
+    ],
+    "first_rows": [
+     [
+      "________",
+      "________",
+      "________",
+      "________",
+      "________",
+      "________",
+      "________",
+      "________"
+     ],
+     [
+      "________",
+      "________",
+      "________",
+      "________",
+      "________",
+      "________",
+      "________",
+      "________"
+     ]
+    ],
+    "introduced_by": "A.2 Covered Product Table",
+    "summary": "3 rows x 9 columns: Product Name, Dosage Form, Strength, Package Size, NDC or Other Identifier, BLA/NDA Identifier",
+    "link": {
+     "doc_id": 25627,
+     "preview": "http://localhost:8765/view/25627?q=%22Product+Name%22"
+    }
+   },
+   {
+    "doc_id": 25627,
+    "file_name": "carepath-oncology-alliance-master-gpo-agreement.docx",
+    "table_index": 10,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Settlement Field",
+     "Product-Specific Term"
+    ],
+    "first_rows": [
+     [
+      "Settlement Statement provider",
+      "Kestrel, CarePath or both, as specified: ________"
+     ],
+     [
+      "Settlement Statement due date",
+      "________"
+     ]
+    ],
+    "introduced_by": "A.8 Payment Timing and Settlement",
+    "summary": "9 rows x 2 columns: Settlement Field, Product-Specific Term",
+    "link": {
+     "doc_id": 25627,
+     "preview": "http://localhost:8765/view/25627?q=%22Settlement+Field%22"
+    }
+   },
+   {
+    "doc_id": 25627,
+    "file_name": "carepath-oncology-alliance-master-gpo-agreement.docx",
+    "table_index": 18,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Product identifier",
+      "NDC, product code, product name or other agreed id"
+     ],
+     [
+      "Account identifier",
+      "CarePath member ID, NPI, TIN, HIN or other agreed "
+     ]
+    ],
+    "introduced_by": "Utilization files shall include the following fields to the extent required by a Product Schedule and available to CarePath:",
+    "summary": "9 rows x 2 columns: Field, Description",
+    "link": {
+     "doc_id": 25627,
+     "preview": "http://localhost:8765/view/25627?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 25627,
+    "file_name": "carepath-oncology-alliance-master-gpo-agreement.docx",
+    "table_index": 3,
+    "rows": 8,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Schedule Information"
+    ],
+    "first_rows": [
+     [
+      "Product Schedule Number",
+      "________"
+     ],
+     [
+      "Product Schedule Effective Date",
+      "________"
+     ]
+    ],
+    "introduced_by": "This Product Schedule is entered into pursuant to the CarePath Oncology Alliance Master GPO Agreement effective January 1, 2021 between Kest",
+    "summary": "8 rows x 2 columns: Field, Schedule Information",
+    "link": {
+     "doc_id": 25627,
+     "preview": "http://localhost:8765/view/25627?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 25627,
+    "file_name": "carepath-oncology-alliance-master-gpo-agreement.docx",
+    "table_index": 5,
+    "rows": 4,
+    "columns": 4,
+    "header": [
+     "Covered Account Category",
+     "Eligibility Description",
+     "Required Identifiers",
+     "Exclusions"
+    ],
+    "first_rows": [
+     [
+      "CarePath oncology practice Members",
+      "Active Members listed on the eligibility file and ",
+      "CarePath member ID, NPI, TIN, HIN if available",
+      "Suspended, terminated or ineligible accounts"
+     ],
+     [
+      "Hospital outpatient oncology departments",
+      "Active hospital outpatient oncology departments li",
+      "Facility name, billing address, ship-to address, N",
+      "Government-only procurement channels unless expres"
+     ]
+    ],
+    "introduced_by": "The Covered Accounts for this Product Schedule are the following Member classes, account types or specific accounts within the CarePath Memb",
+    "summary": "4 rows x 4 columns: Covered Account Category, Eligibility Description, Required Identifiers, Exclusions",
+    "link": {
+     "doc_id": 25627,
+     "preview": "http://localhost:8765/view/25627?q=%22Covered+Account+Category%22"
+    }
+   },
+   {
+    "doc_id": 25627,
+    "file_name": "carepath-oncology-alliance-master-gpo-agreement.docx",
+    "table_index": 12,
+    "rows": 8,
+    "columns": 2,
+    "header": [
+     "Termination Field",
+     "Product-Specific Term"
+    ],
+    "first_rows": [
+     [
+      "Effective date",
+      "________"
+     ],
+     [
+      "Expiration date",
+      "________"
+     ]
+    ],
+    "introduced_by": "A.11 Schedule Term and Termination",
+    "summary": "8 rows x 2 columns: Termination Field, Product-Specific Term",
+    "link": {
+     "doc_id": 25627,
+     "preview": "http://localhost:8765/view/25627?q=%22Termination+Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 25625,
+   "file_name": "carepath-oncology-alliance-account-administration-follow-up.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts/carepath-oncology-alliance-account-administration-follow-up.eml",
+   "preview": "http://localhost:8765/view/25625"
+  },
+  {
+   "doc_id": 25626,
+   "file_name": "carepath-oncology-alliance-july-transaction-review-correspondence.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts/carepath-oncology-alliance-july-transaction-review-correspondence.eml",
+   "preview": "http://localhost:8765/view/25626"
+  },
+  {
+   "doc_id": 25627,
+   "file_name": "carepath-oncology-alliance-master-gpo-agreement.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts/carepath-oncology-alliance-master-gpo-agreement.docx",
+   "preview": "http://localhost:8765/view/25627"
+  },
+  {
+   "doc_id": 25628,
+   "file_name": "carepath-oncology-change-of-control-notice-response.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts/carepath-oncology-change-of-control-notice-response.eml",
+   "preview": "http://localhost:8765/view/25628"
+  },
+  {
+   "doc_id": 25629,
+   "file_name": "carepath-oncology-july-2023-herantib-chargeback-credit-claim.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts/carepath-oncology-july-2023-herantib-chargeback-credit-claim.eml",
+   "preview": "http://localhost:8765/view/25629"
+  },
+  {
+   "doc_id": 25630,
+   "file_name": "carepath-oncology-q1-q2-2023-rebate-credit-claim-letter.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts/carepath-oncology-q1-q2-2023-rebate-credit-claim-letter.eml",
+   "preview": "http://localhost:8765/view/25630"
+  },
+  {
+   "doc_id": 25631,
+   "file_name": "carepath-oncology-rebate-and-administrative-fee-reservation-letter.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts/carepath-oncology-rebate-and-administrative-fee-reservation-letter.eml",
+   "preview": "http://localhost:8765/view/25631"
+  },
+  {
+   "doc_id": 25632,
+   "file_name": "carepath-oncology-rebate-reset-reservation-letter-corvantis-transactio.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts/carepath-oncology-rebate-reset-reservation-letter-corvantis-transactio.eml",
+   "preview": "http://localhost:8765/view/25632"
+  },
+  {
+   "doc_id": 25633,
+   "file_name": "carepath-oncology-section-12-6-consent-status-letter.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts/carepath-oncology-section-12-6-consent-status-letter.eml",
+   "preview": "http://localhost:8765/view/25633"
+  }
+ ],
+ "search_text": "carepath oncology pharma-pipeline-acquisition 7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts 9 documents (8 eml, 1 docx) in “7.0 Commercial Contracts and Market Access/7.2 GPO Payer and Rebate Contracts” share the phrase “carepath oncology”. Companies named in many of them: Kestrel Biotherapeutics, Inc., CarePath Oncology Alliance, Inc., Corvantis Pharmaceuticals, Inc. They contain 13 dollar amounts, from $3.1M to $191.7M, and 1 percentages. 21 tables in 1 document. They differ in their subject matter: for example carepath-oncology-alliance-account-administration-follow-up. stands out for routing, account, mailbox, formal. subject herantib alliance kestrel notice rebate applicable provide biotherapeutics uroventix Kestrel Biotherapeutics, Inc. CarePath Oncology Alliance, Inc. Corvantis Pharmaceuticals, Inc."
+}

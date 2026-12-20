@@ -1,0 +1,621 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/2-0-corporate-organization-and-capitalization-2-2-capitalization-stock-records-a/ironclad",
+ "deal": "sports-media-consolidation",
+ "folder": "2.0 Corporate Organization and Capitalization/2.2 Capitalization Stock Records and Equity Awards",
+ "cluster_phrase": "ironclad",
+ "cluster_slug": "ironclad",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “2.0 Corporate Organization and Capitalization/2.2 Capitalization Stock Records and Equity Awards” share the phrase “ironclad”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc. 2 workbooks with 18 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example ironclad-entretenimiento-m-xico-local-brand-ebitda-participa stands out for plan, management, affiliate, fees.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "percentage",
+   "name",
+   "location",
+   "title",
+   "entretenimiento"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Parent Company",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Applies To",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 19073,
+   "largest": 25445
+  },
+  "per_document": [
+   {
+    "doc_id": 35090,
+    "file_name": "ironclad-entretenimiento-m-xico-local-brand-ebitda-participation-regis.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "plan",
+     "management",
+     "affiliate",
+     "fees",
+     "distributions",
+     "senior",
+     "participant",
+     "local"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00 Cover",
+      "01 Plan Terms",
+      "02 Participant Register",
+      "03 EBITDA Inputs"
+     ]
+    }
+   },
+   {
+    "doc_id": 35105,
+    "file_name": "ironclad-wrestling-enterprises-subsidiary-ownership-and-equity-like-ri.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "subsidiary",
+     "ownership",
+     "rights",
+     "interests",
+     "profits",
+     "table",
+     "similar",
+     "master"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Ironclad Productions, LLC",
+      "Ironclad IP Holdings, LLC",
+      "Performance Center Kentucky, LLC"
+     ],
+     "sheets": [
+      "Cover and Basis",
+      "Subsidiary Ownership Schedule",
+      "Interest Type Summary",
+      "Equity-Like Rights Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 18,
+  "formula_status": {
+   "text": 3,
+   "unsupported": 15
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 35090,
+    "file_name": "ironclad-entretenimiento-m-xico-local-brand-ebitda-participation-regis.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "00 Cover",
+      "rows": 15,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Name or Range",
+       "Display Location"
+      ],
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=0"
+      }
+     },
+     {
+      "name": "01 Plan Terms",
+      "rows": 12,
+      "columns": 8,
+      "headers": [
+       "Term ID",
+       "Term Category",
+       "Term or Definition",
+       "Value",
+       "Applies To",
+       "Effective From",
+       "Effective Through",
+       "Linked Sheet or Named Range"
+      ],
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=1"
+      }
+     },
+     {
+      "name": "02 Participant Register",
+      "rows": 10,
+      "columns": 15,
+      "headers": [
+       "Participant ID",
+       "Participant Name",
+       "Title / Role",
+       "Plan Sponsor / Employing Entity",
+       "Parent Company",
+       "Country / Region",
+       "Register Status",
+       "Register Date"
+      ],
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=2"
+      }
+     },
+     {
+      "name": "03 EBITDA Inputs",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "Plan Year",
+       "Fiscal Period Start",
+       "Fiscal Period End",
+       "Plan Effective Date",
+       "Plan Term Ending",
+       "Within Plan Term",
+       "Annual Local Brand EBITDA",
+       "Aggregate Listed Participation %"
+      ],
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=3"
+      }
+     },
+     {
+      "name": "04 Allocation Summary",
+      "rows": 7,
+      "columns": 14,
+      "headers": [
+       "Plan Year",
+       "Annual Local Brand EBITDA",
+       "Aggregate Listed Participation %",
+       "Sofía Beltrán Amount",
+       "Mateo Cárdenas Amount",
+       "Lucía Navarro Amount",
+       "Diego Salazar Amount",
+       "Valeria Fuentes Amount"
+      ],
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=4"
+      }
+     },
+     {
+      "name": "05 Payment Ledger",
+      "rows": 46,
+      "columns": 14,
+      "headers": [
+       "Plan Year",
+       "Participant ID",
+       "Participant Name",
+       "Title / Role",
+       "Participation % of Annual Local Brand EBITDA",
+       "Annual Local Brand EBITDA",
+       "Gross Participation Amount",
+       "Payment Priority Rank"
+      ],
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=5"
+      }
+     },
+     {
+      "name": "06 Payment Waterfall",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Priority Rank",
+       "Waterfall Line",
+       "Payee / Recipient",
+       "Applies To",
+       "Calculation or Input (formula/text)",
+       "Timing / Priority Condition",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=6"
+      }
+     },
+     {
+      "name": "07 Reference Documents",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Reference ID",
+       "Document / Plan Name",
+       "Effective Date",
+       "Sponsor",
+       "Administrator / Owner",
+       "Relevant Section or Term",
+       "Use in Workbook"
+      ],
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=7"
+      }
+     },
+     {
+      "name": "08 Data Checks",
+      "rows": 12,
+      "columns": 6,
+      "headers": [
+       "Check ID",
+       "Check Name",
+       "Formula / Method (formula/text)",
+       "Expected Value",
+       "Linked Sheet(s)",
+       "Result Display"
+      ],
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 3,
+     "unsupported": 15
+    },
+    "formulas": [
+     {
+      "sheet": "02 Participant Register",
+      "sheet_index": 2,
+      "cell": "M2",
+      "formula": "=Annual_Local_Brand_EBITDA*0.0075",
+      "status": "unsupported",
+      "result": "name Annual_Local_Brand_EBITDA",
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=2"
+      }
+     },
+     {
+      "sheet": "02 Participant Register",
+      "sheet_index": 2,
+      "cell": "M3",
+      "formula": "=Annual_Local_Brand_EBITDA*0.0075",
+      "status": "unsupported",
+      "result": "name Annual_Local_Brand_EBITDA",
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=2"
+      }
+     },
+     {
+      "sheet": "02 Participant Register",
+      "sheet_index": 2,
+      "cell": "M4",
+      "formula": "=Annual_Local_Brand_EBITDA*0.0075",
+      "status": "unsupported",
+      "result": "name Annual_Local_Brand_EBITDA",
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=2"
+      }
+     },
+     {
+      "sheet": "02 Participant Register",
+      "sheet_index": 2,
+      "cell": "M5",
+      "formula": "=Annual_Local_Brand_EBITDA*0.0075",
+      "status": "unsupported",
+      "result": "name Annual_Local_Brand_EBITDA",
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=2"
+      }
+     },
+     {
+      "sheet": "02 Participant Register",
+      "sheet_index": 2,
+      "cell": "M6",
+      "formula": "=Annual_Local_Brand_EBITDA*0.0075",
+      "status": "unsupported",
+      "result": "name Annual_Local_Brand_EBITDA",
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=2"
+      }
+     },
+     {
+      "sheet": "02 Participant Register",
+      "sheet_index": 2,
+      "cell": "M7",
+      "formula": "=Annual_Local_Brand_EBITDA*0.0075",
+      "status": "unsupported",
+      "result": "name Annual_Local_Brand_EBITDA",
+      "link": {
+       "doc_id": 35090,
+       "preview": "http://localhost:8765/view/35090",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35090&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 35105,
+    "file_name": "ironclad-wrestling-enterprises-subsidiary-ownership-and-equity-like-ri.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover and Basis",
+      "rows": 14,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 35105,
+       "preview": "http://localhost:8765/view/35105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35105&idx=0"
+      }
+     },
+     {
+      "name": "Subsidiary Ownership Schedule",
+      "rows": 8,
+      "columns": 11,
+      "headers": [
+       "Entity Legal Name",
+       "Short Name",
+       "Jurisdiction",
+       "Entity Type",
+       "Parent",
+       "Ownership Percentage",
+       "Equity Class or Interest Type",
+       "Ownership Statement"
+      ],
+      "link": {
+       "doc_id": 35105,
+       "preview": "http://localhost:8765/view/35105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35105&idx=1"
+      }
+     },
+     {
+      "name": "Interest Type Summary",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Equity Class or Interest Type",
+       "Scheduled Entities",
+       "Entity Count",
+       "Parent",
+       "Ownership Percentage for Each Scheduled Entity",
+       "Equity-Like Rights Notes"
+      ],
+      "link": {
+       "doc_id": 35105,
+       "preview": "http://localhost:8765/view/35105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35105&idx=2"
+      }
+     },
+     {
+      "name": "Equity-Like Rights Register",
+      "rows": 8,
+      "columns": 10,
+      "headers": [
+       "Entity Legal Name",
+       "Parent",
+       "Interest Type Scheduled",
+       "Equity-Like Rights Category",
+       "Equity-Like Rights Status",
+       "Holders of Equity-Like Rights",
+       "Units / Shares Subject to Rights",
+       "Effective Date"
+      ],
+      "link": {
+       "doc_id": 35105,
+       "preview": "http://localhost:8765/view/35105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35105&idx=3"
+      }
+     },
+     {
+      "name": "Jurisdiction and Identifiers",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Entity Legal Name",
+       "Short Name",
+       "Jurisdiction",
+       "Entity Type",
+       "Parent",
+       "Identifier Type",
+       "Identifier Value",
+       "Address Type"
+      ],
+      "link": {
+       "doc_id": 35105,
+       "preview": "http://localhost:8765/view/35105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35105&idx=4"
+      }
+     },
+     {
+      "name": "Parent Ownership Rollup",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Parent Company",
+       "Scheduled Subsidiary Count",
+       "Subsidiaries with Parent Listed as Ironclad Wrestling Enterprises, Inc.",
+       "Subsidiaries with 100.0% Ownership",
+       "Subsidiaries with Equity-Like Rights Status None",
+       "Ownership Rollup Result",
+       "Effective Date"
+      ],
+      "link": {
+       "doc_id": 35105,
+       "preview": "http://localhost:8765/view/35105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35105&idx=5"
+      }
+     },
+     {
+      "name": "Master Cap Table Cross-Referenc",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Cross-Reference ID",
+       "Referenced Document",
+       "Referenced Effective Date",
+       "Referenced Sheet / Footnote",
+       "Referenced Field",
+       "July 15 Schedule Location",
+       "July 15 Schedule Value"
+      ],
+      "link": {
+       "doc_id": 35105,
+       "preview": "http://localhost:8765/view/35105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35105&idx=6"
+      }
+     },
+     {
+      "name": "Reconciliation Checks",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Check Item",
+       "Input A",
+       "Input B",
+       "Formula / Calculation",
+       "Calculated Result",
+       "Displayed Result",
+       "Reference Sheet",
+       "Tie-Out Status"
+      ],
+      "link": {
+       "doc_id": 35105,
+       "preview": "http://localhost:8765/view/35105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35105&idx=7"
+      }
+     },
+     {
+      "name": "Footnotes",
+      "rows": 8,
+      "columns": 3,
+      "headers": [
+       "Footnote Number",
+       "Applies To",
+       "Footnote Text"
+      ],
+      "link": {
+       "doc_id": 35105,
+       "preview": "http://localhost:8765/view/35105",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35105&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 35090,
+   "file_name": "ironclad-entretenimiento-m-xico-local-brand-ebitda-participation-regis.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/2.0 Corporate Organization and Capitalization/2.2 Capitalization Stock Records and Equity Awards/ironclad-entretenimiento-m-xico-local-brand-ebitda-participation-regis.xlsx",
+   "preview": "http://localhost:8765/view/35090"
+  },
+  {
+   "doc_id": 35105,
+   "file_name": "ironclad-wrestling-enterprises-subsidiary-ownership-and-equity-like-ri.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/2.0 Corporate Organization and Capitalization/2.2 Capitalization Stock Records and Equity Awards/ironclad-wrestling-enterprises-subsidiary-ownership-and-equity-like-ri.xlsx",
+   "preview": "http://localhost:8765/view/35105"
+  }
+ ],
+ "search_text": "ironclad sports-media-consolidation 2.0 Corporate Organization and Capitalization/2.2 Capitalization Stock Records and Equity Awards 2 documents (2 xlsx) in “2.0 Corporate Organization and Capitalization/2.2 Capitalization Stock Records and Equity Awards” share the phrase “ironclad”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc. 2 workbooks with 18 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example ironclad-entretenimiento-m-xico-local-brand-ebitda-participa stands out for plan, management, affiliate, fees. cover field text value date percentage name location title entretenimiento Ironclad Wrestling Enterprises, Inc."
+}

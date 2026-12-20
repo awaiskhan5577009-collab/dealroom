@@ -1,0 +1,198 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/1-0-transaction-1-3-consents-notices-and-interim-covenant-tracking/carepath",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking",
+ "cluster_phrase": "carepath",
+ "cluster_slug": "carepath",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “carepath”. They run from 2023-07-11 to 2023-07-17. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Ridgeline Sub Inc., Corvantis Pharmaceuticals, Inc., CarePath Oncology Alliance, Inc. They contain 3 dollar amounts, from $228 to $9.6M, and 1 percentages. They differ in their subject matter: for example carepath-herantib-and-uroventix-rebate-claim-letter-2023-07- stands out for credit, claim, arrangements, asserted.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "rebate",
+   "herantib",
+   "uroventix",
+   "message",
+   "susanna",
+   "oncology",
+   "alliance",
+   "july",
+   "letter"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Corvantis Ridgeline Sub Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Corvantis Pharmaceuticals, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "CarePath Oncology Alliance, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-07-11",
+   "2023-07-17"
+  ],
+  "size_chars": {
+   "smallest": 4856,
+   "largest": 6250
+  },
+  "per_document": [
+   {
+    "doc_id": 23084,
+    "file_name": "carepath-herantib-and-uroventix-rebate-claim-letter-2023-07-17.eml",
+    "date": "2023-07-17",
+    "distinct_terms": [
+     "credit",
+     "claim",
+     "arrangements",
+     "asserted",
+     "reconciliation",
+     "notice",
+     "announced",
+     "workbook"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. CarePath_Herantib_Uroventix_Rebate_Claim_Letter_2023-07-17.pdf",
+      "2. CarePath_Q1-Q2_2023_Herantib_Uroventix_Rebate_Credit_Support.xlsx"
+     ],
+     "numbers": [
+      "$9.6 million",
+      "$9.6 million",
+      "$228.00",
+      "100%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23085,
+    "file_name": "carepath-product-agreement-review-status-letter-2023-07-11.eml",
+    "date": "2023-07-11",
+    "distinct_terms": [
+     "proposed",
+     "review",
+     "status",
+     "eligibility",
+     "agreements",
+     "respect",
+     "remains",
+     "related"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 3,
+   "percent": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$9.6 million",
+    "context": "Based on CarePath’s current account, utilization and settlement information for eligible CarePath Member Network activity, CarePath asserts a Herantib and Uroventix rebate credit for Q1-Q2 2023 of $9.6 million. The asser",
+    "link": {
+     "doc_id": 23084,
+     "preview": "http://localhost:8765/view/23084?q=%229.6+million%22",
+     "line": 29
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$9.6 million",
+    "context": "| Q1 2023 and Q2 2023 | Herantib and Uroventix | $9.6 million |",
+    "link": {
+     "doc_id": 23084,
+     "preview": "http://localhost:8765/view/23084?q=%229.6+million%22",
+     "line": 32
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "CarePath is aware of the announced Corvantis transaction under the Agreement and Plan of Merger, dated March 12, 2023, by and among Corvantis Pharmaceuticals, Inc., Corvantis Ridgeline Sub Inc., and Kestrel Biotherapeuti",
+    "link": {
+     "doc_id": 23084,
+     "preview": "http://localhost:8765/view/23084?q=%22228.00%22",
+     "line": 35
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "100%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$228",
+   "$9.6M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 23084,
+   "file_name": "carepath-herantib-and-uroventix-rebate-claim-letter-2023-07-17.eml",
+   "type": "eml",
+   "date": "2023-07-17",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/carepath-herantib-and-uroventix-rebate-claim-letter-2023-07-17.eml",
+   "preview": "http://localhost:8765/view/23084"
+  },
+  {
+   "doc_id": 23085,
+   "file_name": "carepath-product-agreement-review-status-letter-2023-07-11.eml",
+   "type": "eml",
+   "date": "2023-07-11",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/carepath-product-agreement-review-status-letter-2023-07-11.eml",
+   "preview": "http://localhost:8765/view/23085"
+  }
+ ],
+ "search_text": "carepath pharma-pipeline-acquisition 1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking 2 documents (2 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “carepath”. They run from 2023-07-11 to 2023-07-17. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Ridgeline Sub Inc., Corvantis Pharmaceuticals, Inc., CarePath Oncology Alliance, Inc. They contain 3 dollar amounts, from $228 to $9.6M, and 1 percentages. They differ in their subject matter: for example carepath-herantib-and-uroventix-rebate-claim-letter-2023-07- stands out for credit, claim, arrangements, asserted. subject rebate herantib uroventix message susanna oncology alliance july letter Kestrel Biotherapeutics, Inc. Corvantis Ridgeline Sub Inc. Corvantis Pharmaceuticals, Inc. CarePath Oncology Alliance, Inc."
+}

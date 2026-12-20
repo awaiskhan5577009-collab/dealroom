@@ -1,0 +1,748 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/1-0-transaction-record-1-3-deal-approvals-and-advisor-materials/update",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "1.0 Transaction Record/1.3 Deal Approvals and Advisor Materials",
+ "cluster_phrase": "update",
+ "cluster_slug": "update",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “1.0 Transaction Record/1.3 Deal Approvals and Advisor Materials” share the phrase “update”. Companies named in many of them: Torrent Global Energy Corp., Kestrel Suriveña Exploration Ltd., Kestrel Petroleum Corporation, Kestrel E&P Operating LLC. Sheets they share: Cover. 2 workbooks with 34 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2024-operating-working-capital-bridge-march-31-update.xlsx stands out for payable, accounts, call, liability.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "workbook",
+   "reference",
+   "title",
+   "operating"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Torrent Global Energy Corp.",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Suriveña Exploration Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel E&P Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Difference",
+    "workbooks": 2
+   },
+   {
+    "name": "Control Area",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 69043,
+   "largest": 72572
+  },
+  "per_document": [
+   {
+    "doc_id": 19238,
+    "file_name": "fy2024-operating-working-capital-bridge-march-31-update.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "payable",
+     "accounts",
+     "call",
+     "liability",
+     "trial",
+     "collateral",
+     "normalized",
+     "recorded"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Marketing LLC",
+      "Kestrel Gulf Midstream LLC",
+      "Seabed Engineering S.A."
+     ],
+     "sheets": [
+      "Definitions_and_Sign_Convention",
+      "OWC_Bridge",
+      "OWC_Line_Detail",
+      "Exclusions_and_Footnotes"
+     ]
+    }
+   },
+   {
+    "doc_id": 19239,
+    "file_name": "fy2024-q1-flash-reforecast-and-management-projection-update.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "reforecast",
+     "ebitdax",
+     "actual",
+     "ptarmigan",
+     "flow",
+     "mboe",
+     "budget",
+     "sulawan"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Merger Sub, Inc.",
+      "Meridian Energy Group, Inc.",
+      "PetroCaribao Nacional, S.A."
+     ],
+     "sheets": [
+      "Model Map",
+      "Workbook Controls",
+      "Executive Summary",
+      "Q1 Flash Actual vs Budget"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 34,
+  "formula_status": {
+   "computed": 31,
+   "text": 1,
+   "unsupported": 2
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 19238,
+    "file_name": "fy2024-operating-working-capital-bridge-march-31-update.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 25,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 19238,
+       "preview": "http://localhost:8765/view/19238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19238&idx=0"
+      }
+     },
+     {
+      "name": "Definitions_and_Sign_Convention",
+      "rows": 23,
+      "columns": 4,
+      "headers": [
+       "Term / Convention",
+       "Definition / Treatment",
+       "Sign Convention",
+       "Used On Sheets"
+      ],
+      "link": {
+       "doc_id": 19238,
+       "preview": "http://localhost:8765/view/19238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19238&idx=1"
+      }
+     },
+     {
+      "name": "OWC_Bridge",
+      "rows": 31,
+      "columns": 13,
+      "headers": [
+       "Bridge Line ID",
+       "Line Type",
+       "Working-Capital Line",
+       "Financial Statement Mapping",
+       "Entity Scope",
+       "Normalization Classification",
+       "March 31, 2024 Amount USD",
+       "March 31, 2024 Amount USD mm"
+      ],
+      "link": {
+       "doc_id": 19238,
+       "preview": "http://localhost:8765/view/19238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19238&idx=2"
+      }
+     },
+     {
+      "name": "OWC_Line_Detail",
+      "rows": 36,
+      "columns": 11,
+      "headers": [
+       "Detail Line ID",
+       "Bridge Line ID",
+       "Working-Capital Line",
+       "Legal Entity Scope",
+       "Source Balance USD",
+       "Normalizing Adjustment USD",
+       "Normalized Amount USD",
+       "Normalized Amount USD mm"
+      ],
+      "link": {
+       "doc_id": 19238,
+       "preview": "http://localhost:8765/view/19238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19238&idx=3"
+      }
+     },
+     {
+      "name": "Exclusions_and_Footnotes",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Footnote ID",
+       "Applies To",
+       "Footnote Statement",
+       "Operating Working-Capital Treatment",
+       "Support Sheet"
+      ],
+      "link": {
+       "doc_id": 19238,
+       "preview": "http://localhost:8765/view/19238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19238&idx=4"
+      }
+     },
+     {
+      "name": "Trial_Balance_Support",
+      "rows": 21,
+      "columns": 16,
+      "headers": [
+       "Support Line ID",
+       "Source Workbook",
+       "Source Sheet",
+       "Account Number",
+       "Account Title",
+       "Legal Entity",
+       "Counterparty / Authority",
+       "Account Classification"
+      ],
+      "link": {
+       "doc_id": 19238,
+       "preview": "http://localhost:8765/view/19238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19238&idx=5"
+      }
+     },
+     {
+      "name": "Current_Liability_Rollforward",
+      "rows": 36,
+      "columns": 12,
+      "headers": [
+       "Rollforward Line ID",
+       "Liability Category",
+       "Legal Entity / Scope",
+       "Counterparty / Authority",
+       "Opening Balance at December 31, 2023 USD, debit-positive",
+       "Q1 2024 Additions USD",
+       "Q1 2024 Payments / Reclasses USD",
+       "Ending Balance at March 31, 2024 USD, debit-positive"
+      ],
+      "link": {
+       "doc_id": 19238,
+       "preview": "http://localhost:8765/view/19238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19238&idx=6"
+      }
+     },
+     {
+      "name": "Cash_Call_Support",
+      "rows": 17,
+      "columns": 15,
+      "headers": [
+       "Cash Call Reference",
+       "Cash Call Service Period",
+       "Cash-Call Due Date",
+       "Operator / Cash-Call Issuer",
+       "Payable Obligor",
+       "Concession / Joint Account",
+       "Project / Program",
+       "Workstream"
+      ],
+      "link": {
+       "doc_id": 19238,
+       "preview": "http://localhost:8765/view/19238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19238&idx=7"
+      }
+     },
+     {
+      "name": "Accounts_Payable_Support",
+      "rows": 28,
+      "columns": 13,
+      "headers": [
+       "AP Listing Date",
+       "Accounting Entity",
+       "Payee / Operator",
+       "Payable Reference",
+       "Payable Description",
+       "Payable Line Type",
+       "Recorded Payable USD",
+       "Recorded Payable USD mm"
+      ],
+      "link": {
+       "doc_id": 19238,
+       "preview": "http://localhost:8765/view/19238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19238&idx=8"
+      }
+     },
+     {
+      "name": "Payable_vs_Cash_Call_Timing",
+      "rows": 17,
+      "columns": 10,
+      "headers": [
+       "Cash Call Reference",
+       "Service Period",
+       "Cash-Call Due Date",
+       "Amount Billed to Kestrel Suriveña USD",
+       "Recorded Payable at March 31, 2024 USD",
+       "Amount Billed Less Recorded Payable USD",
+       "Operator / Cash-Call Issuer",
+       "Payable Obligor"
+      ],
+      "link": {
+       "doc_id": 19238,
+       "preview": "http://localhost:8765/view/19238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19238&idx=9"
+      }
+     },
+     {
+      "name": "Model_Output_Summary",
+      "rows": 36,
+      "columns": 6,
+      "headers": [
+       "Summary Section",
+       "Summary Line",
+       "Amount USD",
+       "Amount USD mm",
+       "Display Amount",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 19238,
+       "preview": "http://localhost:8765/view/19238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19238&idx=10"
+      }
+     },
+     {
+      "name": "Source_Index",
+      "rows": 15,
+      "columns": 6,
+      "headers": [
+       "Source Area",
+       "Source Workbook / Sheet",
+       "Relevant Date",
+       "Source Field / Amount Used",
+       "Destination Sheet",
+       "Use in Model"
+      ],
+      "link": {
+       "doc_id": 19238,
+       "preview": "http://localhost:8765/view/19238",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19238&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 19239,
+    "file_name": "fy2024-q1-flash-reforecast-and-management-projection-update.xlsx",
+    "sheet_count": 23,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=0"
+      }
+     },
+     {
+      "name": "Model Map",
+      "rows": 24,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Purpose",
+       "Key Output",
+       "Linked Summary Cell",
+       "Last Updated"
+      ],
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=1"
+      }
+     },
+     {
+      "name": "Workbook Controls",
+      "rows": 46,
+      "columns": 5,
+      "headers": [
+       "Control Area",
+       "Control Item",
+       "Value",
+       "Unit",
+       "Source / Link"
+      ],
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=2"
+      }
+     },
+     {
+      "name": "Executive Summary",
+      "rows": 39,
+      "columns": 7,
+      "headers": [
+       "Section",
+       "Metric / Note",
+       "Q1 2024 Actual",
+       "Q1 2024 Budget",
+       "FY2024E Reforecast",
+       "Unit",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=3"
+      }
+     },
+     {
+      "name": "Q1 Flash Actual vs Budget",
+      "rows": 52,
+      "columns": 8,
+      "headers": [
+       "Metric",
+       "Q1 2024 Actual",
+       "Q1 2024 Budget",
+       "Difference",
+       "Difference %",
+       "Unit",
+       "Formula / Source",
+       "Linked Output"
+      ],
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=4"
+      }
+     },
+     {
+      "name": "S-4 Comparison",
+      "rows": 26,
+      "columns": 8,
+      "headers": [
+       "Disclosure / Model Source",
+       "Metric",
+       "April 2024 S-4 Disclosed FY2024E",
+       "April 8 2024 Reforecast FY2024E",
+       "Difference",
+       "Difference %",
+       "Unit",
+       "Statement / Source"
+      ],
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=5"
+      }
+     },
+     {
+      "name": "Projection Baseline Crosswalk",
+      "rows": 36,
+      "columns": 7,
+      "headers": [
+       "Metric",
+       "Project Falcon Board Valuation Model - Final Base Case FY2024E",
+       "April 2024 S-4 Disclosed FY2024E",
+       "April 8 2024 Reforecast FY2024E",
+       "Difference vs April 2024 S-4",
+       "Unit",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=6"
+      }
+     },
+     {
+      "name": "Reforecast Drivers",
+      "rows": 41,
+      "columns": 8,
+      "headers": [
+       "Driver Category",
+       "Asset / Area",
+       "Driver Detail",
+       "Metric Affected",
+       "Bridge Direction",
+       "Bridge Amount / Input",
+       "Unit",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=7"
+      }
+     },
+     {
+      "name": "Consolidated Reforecast",
+      "rows": 48,
+      "columns": 9,
+      "headers": [
+       "Metric",
+       "FY2023A",
+       "Final Base Case FY2024E",
+       "April 2024 S-4 Disclosed FY2024E",
+       "Q1 2024 Actual",
+       "Q2-Q4 2024 Reforecast",
+       "April 8 2024 Reforecast FY2024E",
+       "Unit"
+      ],
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=8"
+      }
+     },
+     {
+      "name": "Quarterly Build",
+      "rows": 41,
+      "columns": 12,
+      "headers": [
+       "Metric",
+       "Jan 2024A",
+       "Feb 2024A",
+       "Mar 2024A",
+       "Q1 2024 Actual",
+       "Q1 2024 Budget",
+       "Q2 2024E",
+       "Q3 2024E"
+      ],
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=9"
+      }
+     },
+     {
+      "name": "EBITDAX Bridge",
+      "rows": 12,
+      "columns": 6,
+      "headers": [
+       "Bridge Step",
+       "Asset / Area",
+       "EBITDAX Amount / Impact",
+       "Running EBITDAX",
+       "Unit",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=10"
+      }
+     },
+     {
+      "name": "Production Bridge",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Bridge Step",
+       "Asset / Area",
+       "Production Amount / Impact",
+       "Running Production",
+       "Unit",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 31,
+     "text": 1,
+     "unsupported": 2
+    },
+    "formulas": [
+     {
+      "sheet": "Executive Summary",
+      "sheet_index": 3,
+      "cell": "G8",
+      "formula": "=1180.0 - 1470.0",
+      "status": "computed",
+      "result": "-290",
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=3"
+      }
+     },
+     {
+      "sheet": "Executive Summary",
+      "sheet_index": 3,
+      "cell": "G9",
+      "formula": "=-290.0 / 1470.0",
+      "status": "computed",
+      "result": "-0.197279",
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=3"
+      }
+     },
+     {
+      "sheet": "Executive Summary",
+      "sheet_index": 3,
+      "cell": "G11",
+      "formula": "=830.0 - 700.0",
+      "status": "computed",
+      "result": "130",
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=3"
+      }
+     },
+     {
+      "sheet": "Executive Summary",
+      "sheet_index": 3,
+      "cell": "G12",
+      "formula": "=EBITDAX / Revenue",
+      "status": "unsupported",
+      "result": "name EBITDAX",
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=3"
+      }
+     },
+     {
+      "sheet": "Executive Summary",
+      "sheet_index": 3,
+      "cell": "G16",
+      "formula": "=5360.0 / 12450.0",
+      "status": "computed",
+      "result": "0.430522",
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=3"
+      }
+     },
+     {
+      "sheet": "Executive Summary",
+      "sheet_index": 3,
+      "cell": "G20",
+      "formula": "=920.0 / 5360.0",
+      "status": "computed",
+      "result": "0.171642",
+      "link": {
+       "doc_id": 19239,
+       "preview": "http://localhost:8765/view/19239",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=19239&idx=3"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 19238,
+   "file_name": "fy2024-operating-working-capital-bridge-march-31-update.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/1.0 Transaction Record/1.3 Deal Approvals and Advisor Materials/fy2024-operating-working-capital-bridge-march-31-update.xlsx",
+   "preview": "http://localhost:8765/view/19238"
+  },
+  {
+   "doc_id": 19239,
+   "file_name": "fy2024-q1-flash-reforecast-and-management-projection-update.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/1.0 Transaction Record/1.3 Deal Approvals and Advisor Materials/fy2024-q1-flash-reforecast-and-management-projection-update.xlsx",
+   "preview": "http://localhost:8765/view/19239"
+  }
+ ],
+ "search_text": "update oil-gas-horizontal-merger 1.0 Transaction Record/1.3 Deal Approvals and Advisor Materials 2 documents (2 xlsx) in “1.0 Transaction Record/1.3 Deal Approvals and Advisor Materials” share the phrase “update”. Companies named in many of them: Torrent Global Energy Corp., Kestrel Suriveña Exploration Ltd., Kestrel Petroleum Corporation, Kestrel E&P Operating LLC. Sheets they share: Cover. 2 workbooks with 34 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2024-operating-working-capital-bridge-march-31-update.xlsx stands out for payable, accounts, call, liability. cover field text value date number workbook reference title operating Torrent Global Energy Corp. Kestrel Suriveña Exploration Ltd. Kestrel Petroleum Corporation Kestrel E&P Operating LLC"
+}

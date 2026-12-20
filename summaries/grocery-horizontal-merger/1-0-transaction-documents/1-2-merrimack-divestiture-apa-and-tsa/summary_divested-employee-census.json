@@ -1,0 +1,578 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/1-0-transaction-documents-1-2-merrimack-divestiture-apa-and-tsa/divested-employee-census",
+ "deal": "grocery-horizontal-merger",
+ "folder": "1.0 Transaction Documents/1.2 Merrimack Divestiture APA and TSA",
+ "cluster_phrase": "divested employee census",
+ "cluster_slug": "divested-employee-census",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “1.0 Transaction Documents/1.2 Merrimack Divestiture APA and TSA” share the phrase “divested employee census”. They run from 2024 to 2024-07-31. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 2 workbooks with 78 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example transferred-distribution-centers-divested-employee-census-20 stands out for ctwd, distribution, sequence, reconciled.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "title",
+   "transferred",
+   "file",
+   "format",
+   "xlsx"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Transfer Population Code",
+    "workbooks": 2
+   },
+   {
+    "name": "State",
+    "workbooks": 2
+   },
+   {
+    "name": "Seller Parent",
+    "workbooks": 2
+   },
+   {
+    "name": "Master Control Count",
+    "workbooks": 2
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Employing Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Anonymized Employee ID",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024-07-31"
+  ],
+  "size_chars": {
+   "smallest": 12070,
+   "largest": 17535
+  },
+  "per_document": [
+   {
+    "doc_id": 13553,
+    "file_name": "transferred-distribution-centers-divested-employee-census-2024-07-31.xlsx",
+    "date": "2024-07-31",
+    "distinct_terms": [
+     "ctwd",
+     "distribution",
+     "sequence",
+     "reconciled",
+     "role",
+     "group",
+     "roster",
+     "clerk"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover",
+      "01_DC_Roster",
+      "02_Employee_Census_DC",
+      "03_Control_Reconciliation"
+     ]
+    }
+   },
+   {
+    "doc_id": 13554,
+    "file_name": "transferred-stores-divested-employee-census-579-store-package-2024-07-.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "store",
+     "countifs",
+     "benefits",
+     "class",
+     "pharmacy",
+     "fuel",
+     "representative",
+     "eligible"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook_Info",
+      "Store_Control",
+      "Employee_Census",
+      "Lookup_Validation"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 78,
+  "formula_status": {
+   "unsupported": 66,
+   "text": 12
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 13553,
+    "file_name": "transferred-distribution-centers-divested-employee-census-2024-07-31.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "00_Cover",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Date Value",
+       "Numeric Value"
+      ],
+      "link": {
+       "doc_id": 13553,
+       "preview": "http://localhost:8765/view/13553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13553&idx=0"
+      }
+     },
+     {
+      "name": "01_DC_Roster",
+      "rows": 9,
+      "columns": 12,
+      "headers": [
+       "DC Identifier",
+       "Asset Category",
+       "State",
+       "Operating Banner or Division",
+       "Employing Entity",
+       "Mapped Business",
+       "Transfer Population Code",
+       "Included in Merrimack APA Package"
+      ],
+      "link": {
+       "doc_id": 13553,
+       "preview": "http://localhost:8765/view/13553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13553&idx=1"
+      }
+     },
+     {
+      "name": "02_Employee_Census_DC",
+      "rows": 2,
+      "columns": 21,
+      "headers": [
+       "Anonymized Employee ID",
+       "Employee Population Type",
+       "Employing Entity",
+       "Seller Parent",
+       "Mapped Business",
+       "Asset Category",
+       "Transfer Population Code",
+       "DC Identifier"
+      ],
+      "link": {
+       "doc_id": 13553,
+       "preview": "http://localhost:8765/view/13553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13553&idx=2"
+      }
+     },
+     {
+      "name": "03_Control_Reconciliation",
+      "rows": 10,
+      "columns": 13,
+      "headers": [
+       "Control Line ID",
+       "Master Population Name",
+       "Asset Category",
+       "Employing Entity",
+       "Mapped Business",
+       "Transfer Population Code",
+       "Master Control Count",
+       "Census Detail Row Count"
+      ],
+      "link": {
+       "doc_id": 13553,
+       "preview": "http://localhost:8765/view/13553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13553&idx=3"
+      }
+     },
+     {
+      "name": "04_Data_Dictionary",
+      "rows": 22,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Required",
+       "Permitted Values or Format",
+       "Definition"
+      ],
+      "link": {
+       "doc_id": 13553,
+       "preview": "http://localhost:8765/view/13553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13553&idx=4"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 21
+    },
+    "formulas": [
+     {
+      "sheet": "02_Employee_Census_DC",
+      "sheet_index": 2,
+      "cell": "A2",
+      "formula": "=LET(n,SEQUENCE(6240),\"CTWD-DC-\"&TEXT(n,\"000000\"))",
+      "status": "unsupported",
+      "result": "name n",
+      "link": {
+       "doc_id": 13553,
+       "preview": "http://localhost:8765/view/13553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13553&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Employee_Census_DC",
+      "sheet_index": 2,
+      "cell": "B2",
+      "formula": "=IF(SEQUENCE(6240)>0,\"Business Employee\",\"\")",
+      "status": "unsupported",
+      "result": "function SEQUENCE",
+      "link": {
+       "doc_id": 13553,
+       "preview": "http://localhost:8765/view/13553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13553&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Employee_Census_DC",
+      "sheet_index": 2,
+      "cell": "C2",
+      "formula": "=IF(SEQUENCE(6240)>0,\"Cottonwood Retail Operations, LLC\",\"\")",
+      "status": "unsupported",
+      "result": "function SEQUENCE",
+      "link": {
+       "doc_id": 13553,
+       "preview": "http://localhost:8765/view/13553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13553&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Employee_Census_DC",
+      "sheet_index": 2,
+      "cell": "D2",
+      "formula": "=IF(SEQUENCE(6240)>0,\"Cottonwood Companies, Inc.\",\"\")",
+      "status": "unsupported",
+      "result": "function SEQUENCE",
+      "link": {
+       "doc_id": 13553,
+       "preview": "http://localhost:8765/view/13553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13553&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Employee_Census_DC",
+      "sheet_index": 2,
+      "cell": "E2",
+      "formula": "=IF(SEQUENCE(6240)>0,\"Merrimack Divestiture Business\",\"\")",
+      "status": "unsupported",
+      "result": "function SEQUENCE",
+      "link": {
+       "doc_id": 13553,
+       "preview": "http://localhost:8765/view/13553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13553&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Employee_Census_DC",
+      "sheet_index": 2,
+      "cell": "F2",
+      "formula": "=IF(SEQUENCE(6240)>0,\"Distribution Center\",\"\")",
+      "status": "unsupported",
+      "result": "function SEQUENCE",
+      "link": {
+       "doc_id": 13553,
+       "preview": "http://localhost:8765/view/13553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13553&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 13554,
+    "file_name": "transferred-stores-divested-employee-census-579-store-package-2024-07-.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Workbook_Info",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Cell Format"
+      ],
+      "link": {
+       "doc_id": 13554,
+       "preview": "http://localhost:8765/view/13554",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13554&idx=0"
+      }
+     },
+     {
+      "name": "Store_Control",
+      "rows": 1,
+      "columns": 11,
+      "headers": [
+       "As Of Date",
+       "Store ID",
+       "Banner",
+       "State",
+       "Pharmacy Indicator (Y/N)",
+       "Fuel Center Indicator (Y/N)",
+       "Union/CBA Indicator (Y/N)",
+       "Store-Level Employee Count"
+      ],
+      "link": {
+       "doc_id": 13554,
+       "preview": "http://localhost:8765/view/13554",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13554&idx=1"
+      }
+     },
+     {
+      "name": "Employee_Census",
+      "rows": 1,
+      "columns": 20,
+      "headers": [
+       "As Of Date",
+       "Seller Parent",
+       "Employing Entity",
+       "Divestiture Business Mapping",
+       "Transfer Population Code",
+       "Worker Category",
+       "Anonymized Employee ID",
+       "Store ID"
+      ],
+      "link": {
+       "doc_id": 13554,
+       "preview": "http://localhost:8765/view/13554",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13554&idx=2"
+      }
+     },
+     {
+      "name": "Lookup_Validation",
+      "rows": 48,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Allowed Value",
+       "Description",
+       "Applies To"
+      ],
+      "link": {
+       "doc_id": 13554,
+       "preview": "http://localhost:8765/view/13554",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13554&idx=3"
+      }
+     },
+     {
+      "name": "Master_Population_Control",
+      "rows": 59,
+      "columns": 6,
+      "headers": [
+       "Control Type",
+       "Control Key",
+       "Control Store Count",
+       "Control Employee Count",
+       "Control Value",
+       "As Of Date"
+      ],
+      "link": {
+       "doc_id": 13554,
+       "preview": "http://localhost:8765/view/13554",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13554&idx=4"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 58,
+      "columns": 5,
+      "headers": [
+       "Reconciliation Item",
+       "Master Control Count",
+       "Census Formula",
+       "Census Count",
+       "Variance"
+      ],
+      "link": {
+       "doc_id": 13554,
+       "preview": "http://localhost:8765/view/13554",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13554&idx=5"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 12,
+     "unsupported": 45
+    },
+    "formulas": [
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 5,
+      "cell": "C2",
+      "formula": "=COUNTIFS(Employee_Census[Worker Category],\"Business Employee\",Employee_Census[Transfer Population Code],\"MERRIMACK_STORE_TRANSFER\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 13554,
+       "preview": "http://localhost:8765/view/13554",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13554&idx=5"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 5,
+      "cell": "C3",
+      "formula": "=SUM(Store_Control[Store-Level Employee Count])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 13554,
+       "preview": "http://localhost:8765/view/13554",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13554&idx=5"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 5,
+      "cell": "C4",
+      "formula": "=ROWS(Store_Control[Store ID])",
+      "status": "unsupported",
+      "result": "function ROWS",
+      "link": {
+       "doc_id": 13554,
+       "preview": "http://localhost:8765/view/13554",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13554&idx=5"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 5,
+      "cell": "C5",
+      "formula": "=COUNTA(UNIQUE(Employee_Census[Store ID]))",
+      "status": "unsupported",
+      "result": "function UNIQUE",
+      "link": {
+       "doc_id": 13554,
+       "preview": "http://localhost:8765/view/13554",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13554&idx=5"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 5,
+      "cell": "C6",
+      "formula": "=COUNTIFS(Employee_Census[Seller Parent],\"Cottonwood Companies, Inc.\")",
+      "status": "unsupported",
+      "result": "table Employee_Census[Seller Parent]",
+      "link": {
+       "doc_id": 13554,
+       "preview": "http://localhost:8765/view/13554",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13554&idx=5"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 5,
+      "cell": "C7",
+      "formula": "=COUNTIFS(Employee_Census[Employing Entity],\"Cottonwood Retail Operations, LLC\")",
+      "status": "unsupported",
+      "result": "table Employee_Census[Employing Entity]",
+      "link": {
+       "doc_id": 13554,
+       "preview": "http://localhost:8765/view/13554",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=13554&idx=5"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 13553,
+   "file_name": "transferred-distribution-centers-divested-employee-census-2024-07-31.xlsx",
+   "type": "xlsx",
+   "date": "2024-07-31",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/1.0 Transaction Documents/1.2 Merrimack Divestiture APA and TSA/transferred-distribution-centers-divested-employee-census-2024-07-31.xlsx",
+   "preview": "http://localhost:8765/view/13553"
+  },
+  {
+   "doc_id": 13554,
+   "file_name": "transferred-stores-divested-employee-census-579-store-package-2024-07-.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/1.0 Transaction Documents/1.2 Merrimack Divestiture APA and TSA/transferred-stores-divested-employee-census-579-store-package-2024-07-.xlsx",
+   "preview": "http://localhost:8765/view/13554"
+  }
+ ],
+ "search_text": "divested employee census grocery-horizontal-merger 1.0 Transaction Documents/1.2 Merrimack Divestiture APA and TSA 2 documents (2 xlsx) in “1.0 Transaction Documents/1.2 Merrimack Divestiture APA and TSA” share the phrase “divested employee census”. They run from 2024 to 2024-07-31. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 2 workbooks with 78 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example transferred-distribution-centers-divested-employee-census-20 stands out for ctwd, distribution, sequence, reconciled. field text value date number title transferred file format xlsx Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

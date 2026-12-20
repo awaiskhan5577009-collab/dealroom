@@ -1,0 +1,570 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/3-0-financial-results-and-forecasts-3-2-revenue-arr-and-customer-economics/channel",
+ "deal": "enterprise-software-diversification",
+ "folder": "3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics",
+ "cluster_phrase": "channel",
+ "cluster_slug": "channel",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics” share the phrase “channel”. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example marketplace-settlement-statements-fy2022-u-s-channel-annual- stands out for provider, settlement, nimbus, helios.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "source",
+   "workbook",
+   "document",
+   "title",
+   "annual",
+   "true",
+   "category"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Definition",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 18490,
+   "largest": 36894
+  },
+  "per_document": [
+   {
+    "doc_id": 7820,
+    "file_name": "marketplace-settlement-statements-fy2022-u-s-channel-annual-true-up.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "provider",
+     "settlement",
+     "nimbus",
+     "helios",
+     "atlascloud",
+     "statement",
+     "cloud",
+     "monthly"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "AtlasCloud Web Services, Inc.",
+      "Nimbus Public Cloud Corp.",
+      "Helios Cloud Platform LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Parties",
+      "Annual Summary",
+      "Tax Responsibility Matrix"
+     ]
+    }
+   },
+   {
+    "doc_id": 7823,
+    "file_name": "meridian-channel-renewal-invoice-summary-q2-2022-to-q1-2023.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "invoice",
+     "meridian",
+     "renewal",
+     "service",
+     "account",
+     "validated",
+     "user",
+     "listed"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Servers Holdings Ltd."
+     ],
+     "sheets": [
+      "00_Document_Control",
+      "01_Account_Summary",
+      "02_Renewal_Invoice_Detail",
+      "03_AR_Ledger_Extract"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 8245,
+    "refs": 33,
+    "link": {
+     "doc_id": 8245,
+     "preview": "http://localhost:8765/view/8245"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 7820,
+    "file_name": "marketplace-settlement-statements-fy2022-u-s-channel-annual-true-up.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Workbook Location"
+      ],
+      "link": {
+       "doc_id": 7820,
+       "preview": "http://localhost:8765/view/7820",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7820&idx=0"
+      }
+     },
+     {
+      "name": "Parties",
+      "rows": 5,
+      "columns": 5,
+      "headers": [
+       "Party Legal Name",
+       "Short Name",
+       "Role in True-Up",
+       "Channel Type",
+       "Jurisdiction"
+      ],
+      "link": {
+       "doc_id": 7820,
+       "preview": "http://localhost:8765/view/7820",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7820&idx=1"
+      }
+     },
+     {
+      "name": "Annual Summary",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Provider Legal Name",
+       "Provider Short Name",
+       "Publisher / Seller",
+       "Settlement Period",
+       "Geography",
+       "U.S. Gross Billings (USD currency)",
+       "Provider Fee Amount (USD currency)",
+       "Provider Fee Rate"
+      ],
+      "link": {
+       "doc_id": 7820,
+       "preview": "http://localhost:8765/view/7820",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7820&idx=2"
+      }
+     },
+     {
+      "name": "Tax Responsibility Matrix",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Provider Legal Name",
+       "Provider Short Name",
+       "Publisher / Seller",
+       "Marketplace Addendum Section",
+       "Tax Responsibility Notation (long text)",
+       "Seller of Record Notation",
+       "Provider Tax Remitted per 2022 Settlement Statements (USD currency)"
+      ],
+      "link": {
+       "doc_id": 7820,
+       "preview": "http://localhost:8765/view/7820",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7820&idx=3"
+      }
+     },
+     {
+      "name": "Provider Fee Calc",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Provider Legal Name",
+       "Provider Short Name",
+       "Settlement Period",
+       "U.S. Gross Billings (USD currency)",
+       "Provider Fee Rate",
+       "Calculated Provider Fee (USD currency)",
+       "Stated Provider Fee (USD currency)",
+       "Fee Difference (USD currency)"
+      ],
+      "link": {
+       "doc_id": 7820,
+       "preview": "http://localhost:8765/view/7820",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7820&idx=4"
+      }
+     },
+     {
+      "name": "AtlasCloud Detail",
+      "rows": 14,
+      "columns": 12,
+      "headers": [
+       "Statement Month",
+       "Provider Legal Name",
+       "Provider Short Name",
+       "Publisher / Seller",
+       "Geography",
+       "Gross Billings (USD currency)",
+       "Provider Fee Rate",
+       "Provider Fee Amount (USD currency)"
+      ],
+      "link": {
+       "doc_id": 7820,
+       "preview": "http://localhost:8765/view/7820",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7820&idx=5"
+      }
+     },
+     {
+      "name": "Nimbus Detail",
+      "rows": 14,
+      "columns": 12,
+      "headers": [
+       "Statement Month",
+       "Provider Legal Name",
+       "Provider Short Name",
+       "Publisher / Seller",
+       "Geography",
+       "Gross Billings (USD currency)",
+       "Provider Fee Rate",
+       "Provider Fee Amount (USD currency)"
+      ],
+      "link": {
+       "doc_id": 7820,
+       "preview": "http://localhost:8765/view/7820",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7820&idx=6"
+      }
+     },
+     {
+      "name": "Helios Detail",
+      "rows": 14,
+      "columns": 12,
+      "headers": [
+       "Statement Month",
+       "Provider Legal Name",
+       "Provider Short Name",
+       "Publisher / Seller",
+       "Geography",
+       "Gross Billings (USD currency)",
+       "Provider Fee Rate",
+       "Provider Fee Amount (USD currency)"
+      ],
+      "link": {
+       "doc_id": 7820,
+       "preview": "http://localhost:8765/view/7820",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7820&idx=7"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 12,
+      "columns": 5,
+      "headers": [
+       "Reconciliation Item",
+       "Formula / Source",
+       "Calculated Amount (USD currency or text)",
+       "Stated Amount (USD currency or text)",
+       "Result"
+      ],
+      "link": {
+       "doc_id": 7820,
+       "preview": "http://localhost:8765/view/7820",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7820&idx=8"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Definition",
+       "Used In Sheets"
+      ],
+      "link": {
+       "doc_id": 7820,
+       "preview": "http://localhost:8765/view/7820",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7820&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 7823,
+    "file_name": "meridian-channel-renewal-invoice-summary-q2-2022-to-q1-2023.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00_Document_Control",
+      "rows": 25,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Display Format",
+       "Primary Sheet Reference"
+      ],
+      "link": {
+       "doc_id": 7823,
+       "preview": "http://localhost:8765/view/7823",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7823&idx=0"
+      }
+     },
+     {
+      "name": "01_Account_Summary",
+      "rows": 7,
+      "columns": 16,
+      "headers": [
+       "Effective Date",
+       "Vendor",
+       "Channel Partner / Customer",
+       "Counterparty Role",
+       "Meridian Account Code",
+       "Contract Family",
+       "Channel Billing Taxonomy",
+       "Report Period Start"
+      ],
+      "link": {
+       "doc_id": 7823,
+       "preview": "http://localhost:8765/view/7823",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7823&idx=1"
+      }
+     },
+     {
+      "name": "02_Renewal_Invoice_Detail",
+      "rows": 8,
+      "columns": 15,
+      "headers": [
+       "Invoice Number",
+       "Meridian Account Code",
+       "Vendor",
+       "Channel Partner / Customer",
+       "Contract Family",
+       "Channel Billing Category",
+       "Meridian End-User ID",
+       "Invoice Date"
+      ],
+      "link": {
+       "doc_id": 7823,
+       "preview": "http://localhost:8765/view/7823",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7823&idx=2"
+      }
+     },
+     {
+      "name": "03_AR_Ledger_Extract",
+      "rows": 12,
+      "columns": 16,
+      "headers": [
+       "As Of Date",
+       "Ledger Entity",
+       "Counterparty",
+       "Meridian Account Code",
+       "Contract Family",
+       "Invoice Number",
+       "Meridian End-User ID",
+       "Invoice Date"
+      ],
+      "link": {
+       "doc_id": 7823,
+       "preview": "http://localhost:8765/view/7823",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7823&idx=3"
+      }
+     },
+     {
+      "name": "04_Service_Period_Revenue",
+      "rows": 8,
+      "columns": 12,
+      "headers": [
+       "Effective Date",
+       "Invoice Number",
+       "Meridian End-User ID",
+       "Service Period Start",
+       "Service Period End",
+       "Invoice Amount USD",
+       "Total Service Months",
+       "Recognized Service Months Through Effective Date"
+      ],
+      "link": {
+       "doc_id": 7823,
+       "preview": "http://localhost:8765/view/7823",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7823&idx=4"
+      }
+     },
+     {
+      "name": "05_End_User_Rollup",
+      "rows": 8,
+      "columns": 12,
+      "headers": [
+       "Meridian End-User ID",
+       "Meridian Account Code",
+       "Vendor",
+       "Channel Partner / Customer",
+       "Contract Family",
+       "Invoice Count",
+       "First Invoice Date",
+       "Last Invoice Date"
+      ],
+      "link": {
+       "doc_id": 7823,
+       "preview": "http://localhost:8765/view/7823",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7823&idx=5"
+      }
+     },
+     {
+      "name": "06_Quarterly_Summary",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Invoice Quarter",
+       "Invoice Date Period Start",
+       "Invoice Date Period End",
+       "Invoice Count",
+       "Invoice Amount USD",
+       "Percent of Listed Invoice Total",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 7823,
+       "preview": "http://localhost:8765/view/7823",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7823&idx=6"
+      }
+     },
+     {
+      "name": "07_Reconciliation_Checks",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Source Sheet / Field",
+       "Comparison Sheet / Field",
+       "Expected Value",
+       "Calculated Value",
+       "Variance",
+       "Match Indicator"
+      ],
+      "link": {
+       "doc_id": 7823,
+       "preview": "http://localhost:8765/view/7823",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7823&idx=7"
+      }
+     },
+     {
+      "name": "08_Data_Dictionary",
+      "rows": 102,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Column Header",
+       "Data Type",
+       "Definition",
+       "Formula / Validation"
+      ],
+      "link": {
+       "doc_id": 7823,
+       "preview": "http://localhost:8765/view/7823",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7823&idx=8"
+      }
+     },
+     {
+      "name": "09_Source_Crosswalk",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Reference Document",
+       "Reference Sheet / Field",
+       "Workbook Sheet",
+       "Workbook Field",
+       "Aligned Value / Rule",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7823,
+       "preview": "http://localhost:8765/view/7823",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7823&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7820,
+   "file_name": "marketplace-settlement-statements-fy2022-u-s-channel-annual-true-up.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics/marketplace-settlement-statements-fy2022-u-s-channel-annual-true-up.xlsx",
+   "preview": "http://localhost:8765/view/7820"
+  },
+  {
+   "doc_id": 7823,
+   "file_name": "meridian-channel-renewal-invoice-summary-q2-2022-to-q1-2023.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics/meridian-channel-renewal-invoice-summary-q2-2022-to-q1-2023.xlsx",
+   "preview": "http://localhost:8765/view/7823"
+  }
+ ],
+ "search_text": "channel enterprise-software-diversification 3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics 2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.2 Revenue ARR and Customer Economics” share the phrase “channel”. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example marketplace-settlement-statements-fy2022-u-s-channel-annual- stands out for provider, settlement, nimbus, helios. field text value source workbook document title annual true category Novavault Systems, Inc."
+}

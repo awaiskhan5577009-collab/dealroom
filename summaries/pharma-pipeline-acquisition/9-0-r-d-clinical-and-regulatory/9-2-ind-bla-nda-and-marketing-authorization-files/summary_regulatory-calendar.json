@@ -1,0 +1,504 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/9-0-r-d-clinical-and-regulatory-9-2-ind-bla-nda-and-marketing-authorization-file/regulatory-calendar",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files",
+ "cluster_phrase": "regulatory calendar",
+ "cluster_slug": "regulatory-calendar",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files” share the phrase “regulatory calendar”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Workbook Control, Data Dictionary. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example kestrel-japan-pmda-regulatory-calendar-and-license-renewal-t stands out for japan, agency, pharmaceuticals, pmda.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "document",
+   "title",
+   "kestrel",
+   "license"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Workbook Control",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Dictionary",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Allowed Values/Format",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 22722,
+   "largest": 52775
+  },
+  "per_document": [
+   {
+    "doc_id": 26508,
+    "file_name": "kestrel-japan-pmda-regulatory-calendar-and-license-renewal-tracker-aug.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "japan",
+     "agency",
+     "pharmaceuticals",
+     "pmda",
+     "medical",
+     "devices",
+     "promoted",
+     "renewal"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics K.K.",
+      "Corvantis Pharmaceuticals, Inc.",
+      "Identifies Kestrel Biotherapeutics K.K."
+     ],
+     "sheets": [
+      "Regulatory Calendar",
+      "License Register",
+      "Product Coverage",
+      "Workstream Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 26569,
+    "file_name": "us-fda-marketed-products-regulatory-calendar-july-2023-export.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "matched",
+     "vedotin",
+     "herantib",
+     "rems",
+     "pdufa",
+     "cerviax",
+     "corp",
+     "cascadia"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cascadia Oncology Corp."
+     ],
+     "sheets": [
+      "Product_Application_Map",
+      "Calendar_Register",
+      "Annual_Report_View",
+      "PDUFA_Milestones"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 26508,
+    "file_name": "kestrel-japan-pmda-regulatory-calendar-and-license-renewal-tracker-aug.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Location",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 26508,
+       "preview": "http://localhost:8765/view/26508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26508&idx=0"
+      }
+     },
+     {
+      "name": "Regulatory Calendar",
+      "rows": 31,
+      "columns": 18,
+      "headers": [
+       "Calendar Item",
+       "License/Application",
+       "License/Application Description",
+       "Licensee/Sponsor",
+       "Product Scope",
+       "Agency",
+       "Action",
+       "Issue Date"
+      ],
+      "link": {
+       "doc_id": 26508,
+       "preview": "http://localhost:8765/view/26508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26508&idx=1"
+      }
+     },
+     {
+      "name": "License Register",
+      "rows": 7,
+      "columns": 18,
+      "headers": [
+       "License/Application",
+       "License Number",
+       "License Category",
+       "Licensee",
+       "Corporate Number",
+       "Registered Office",
+       "Issuing Authority",
+       "Reviewing Regulator"
+      ],
+      "link": {
+       "doc_id": 26508,
+       "preview": "http://localhost:8765/view/26508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26508&idx=2"
+      }
+     },
+     {
+      "name": "Product Coverage",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Product/Program",
+       "License/Application",
+       "License Number",
+       "Product Type",
+       "Japan Regulatory Function",
+       "Agency",
+       "Licensee",
+       "Commercial/Regulatory Context"
+      ],
+      "link": {
+       "doc_id": 26508,
+       "preview": "http://localhost:8765/view/26508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26508&idx=3"
+      }
+     },
+     {
+      "name": "Workstream Detail",
+      "rows": 16,
+      "columns": 16,
+      "headers": [
+       "Workstream ID",
+       "Workstream Name",
+       "Calendar Item",
+       "License/Application",
+       "Product Scope",
+       "Agency",
+       "Action",
+       "Owner"
+      ],
+      "link": {
+       "doc_id": 26508,
+       "preview": "http://localhost:8765/view/26508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26508&idx=4"
+      }
+     },
+     {
+      "name": "Correspondence Notes",
+      "rows": 11,
+      "columns": 11,
+      "headers": [
+       "Date",
+       "Source/Sender",
+       "Recipient/Audience",
+       "Subject",
+       "License/Application",
+       "Calendar Item",
+       "Product Scope",
+       "Agency"
+      ],
+      "link": {
+       "doc_id": 26508,
+       "preview": "http://localhost:8765/view/26508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26508&idx=5"
+      }
+     },
+     {
+      "name": "Deadline Summary",
+      "rows": 12,
+      "columns": 9,
+      "headers": [
+       "Metric/Grouping",
+       "Status",
+       "Count",
+       "Earliest Draft Package Due Date",
+       "Earliest Filing Deadline",
+       "Latest Calendar Export Date",
+       "Included Product Scope",
+       "Owner"
+      ],
+      "link": {
+       "doc_id": 26508,
+       "preview": "http://localhost:8765/view/26508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26508&idx=6"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 19,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Allowed Values/Format",
+       "Applies To Sheet",
+       "Definition/Use"
+      ],
+      "link": {
+       "doc_id": 26508,
+       "preview": "http://localhost:8765/view/26508",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26508&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 26569,
+    "file_name": "us-fda-marketed-products-regulatory-calendar-july-2023-export.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Workbook_Control",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Named Range or Use"
+      ],
+      "link": {
+       "doc_id": 26569,
+       "preview": "http://localhost:8765/view/26569",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26569&idx=0"
+      }
+     },
+     {
+      "name": "Product_Application_Map",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Calendar Product ID",
+       "Product",
+       "Established Name",
+       "Product Category",
+       "Application Type",
+       "Application Number",
+       "Holder/Sponsor",
+       "FDA Center"
+      ],
+      "link": {
+       "doc_id": 26569,
+       "preview": "http://localhost:8765/view/26569",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26569&idx=1"
+      }
+     },
+     {
+      "name": "Calendar_Register",
+      "rows": 37,
+      "columns": 15,
+      "headers": [
+       "Calendar ID",
+       "Product",
+       "Established Name",
+       "Application Type",
+       "Application Number",
+       "Holder/Sponsor",
+       "Regulatory Action",
+       "Due Date"
+      ],
+      "link": {
+       "doc_id": 26569,
+       "preview": "http://localhost:8765/view/26569",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26569&idx=2"
+      }
+     },
+     {
+      "name": "Annual_Report_View",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Calendar ID",
+       "Product",
+       "Application Type",
+       "Application Number",
+       "Holder/Sponsor",
+       "Regulatory Action",
+       "Reporting Period",
+       "Due Date"
+      ],
+      "link": {
+       "doc_id": 26569,
+       "preview": "http://localhost:8765/view/26569",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26569&idx=3"
+      }
+     },
+     {
+      "name": "PDUFA_Milestones",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Calendar ID",
+       "Product",
+       "Established Name",
+       "Application Type",
+       "Application Number",
+       "Holder/Sponsor",
+       "Milestone",
+       "PDUFA Target Date"
+      ],
+      "link": {
+       "doc_id": 26569,
+       "preview": "http://localhost:8765/view/26569",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26569&idx=4"
+      }
+     },
+     {
+      "name": "Status_Summary",
+      "rows": 21,
+      "columns": 7,
+      "headers": [
+       "Summary Section",
+       "Category",
+       "Calendar Item Count (formula number)",
+       "Due Date Passed Count (formula number)",
+       "Upcoming Count (formula number)",
+       "Earliest Due Date (formula date)",
+       "Latest Due Date (formula date)"
+      ],
+      "link": {
+       "doc_id": 26569,
+       "preview": "http://localhost:8765/view/26569",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26569&idx=5"
+      }
+     },
+     {
+      "name": "Reference_Lists",
+      "rows": 21,
+      "columns": 4,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Workbook Use",
+       "Display Order"
+      ],
+      "link": {
+       "doc_id": 26569,
+       "preview": "http://localhost:8765/view/26569",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26569&idx=6"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 25,
+      "columns": 5,
+      "headers": [
+       "Column or Named Range",
+       "Sheet",
+       "Data Type",
+       "Allowed Values / Format",
+       "Definition"
+      ],
+      "link": {
+       "doc_id": 26569,
+       "preview": "http://localhost:8765/view/26569",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=26569&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 26508,
+   "file_name": "kestrel-japan-pmda-regulatory-calendar-and-license-renewal-tracker-aug.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files/kestrel-japan-pmda-regulatory-calendar-and-license-renewal-tracker-aug.xlsx",
+   "preview": "http://localhost:8765/view/26508"
+  },
+  {
+   "doc_id": 26569,
+   "file_name": "us-fda-marketed-products-regulatory-calendar-july-2023-export.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files/us-fda-marketed-products-regulatory-calendar-july-2023-export.xlsx",
+   "preview": "http://localhost:8765/view/26569"
+  }
+ ],
+ "search_text": "regulatory calendar pharma-pipeline-acquisition 9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files 2 documents (2 xlsx) in “9.0 R&D Clinical and Regulatory/9.2 IND BLA NDA and Marketing Authorization Files” share the phrase “regulatory calendar”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Workbook Control, Data Dictionary. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example kestrel-japan-pmda-regulatory-calendar-and-license-renewal-t stands out for japan, agency, pharmaceuticals, pmda. workbook control field text value date document title kestrel license Kestrel Biotherapeutics, Inc."
+}

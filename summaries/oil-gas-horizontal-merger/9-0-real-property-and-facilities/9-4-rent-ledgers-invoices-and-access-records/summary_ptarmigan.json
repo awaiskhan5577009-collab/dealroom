@@ -1,0 +1,419 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/9-0-real-property-and-facilities-9-4-rent-ledgers-invoices-and-access-records/ptarmigan",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records",
+ "cluster_phrase": "ptarmigan",
+ "cluster_slug": "ptarmigan",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records” share the phrase “ptarmigan”. Companies named in many of them: Kestrel E&P Operating LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2023-badge-and-access-credential-summary-ptarmigan-and-houst stands out for active, kestrelpetro, houston, worker.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "workbook",
+   "title",
+   "access"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel E&P Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 32712,
+   "largest": 37000
+  },
+  "per_document": [
+   {
+    "doc_id": 22946,
+    "file_name": "2023-badge-and-access-credential-summary-ptarmigan-and-houston-conting.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "active",
+     "kestrelpetro",
+     "houston",
+     "worker",
+     "email",
+     "credential",
+     "contingent",
+     "consultants"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover_Control",
+      "Group_Summary",
+      "Credential_Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 22947,
+    "file_name": "220-industrial-way-ptarmigan-field-office-occupancy-cost-ledger-jan-ma.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "owned",
+     "facility",
+     "base",
+     "landlord",
+     "internal",
+     "reference",
+     "ledger",
+     "accrual"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Petroleum Corporation"
+     ],
+     "sheets": [
+      "Workbook Control",
+      "Facility Profile",
+      "Charge Category Setup",
+      "Ledger Detail"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 22946,
+    "file_name": "2023-badge-and-access-credential-summary-ptarmigan-and-houston-conting.xlsx",
+    "sheet_count": 3,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 20,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Use"
+      ],
+      "link": {
+       "doc_id": 22946,
+       "preview": "http://localhost:8765/view/22946",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22946&idx=0"
+      }
+     },
+     {
+      "name": "Group_Summary",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Worker population",
+       "Site assignment",
+       "Primary worksite",
+       "Report owner / site operator",
+       "Worker type code",
+       "Workday worker type field",
+       "Affected individuals",
+       "Active kestrelpetro.com email accounts"
+      ],
+      "link": {
+       "doc_id": 22946,
+       "preview": "http://localhost:8765/view/22946",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22946&idx=1"
+      }
+     },
+     {
+      "name": "Credential_Detail",
+      "rows": 69,
+      "columns": 24,
+      "headers": [
+       "Credential Row ID",
+       "Masked Worker ID",
+       "Report Period Start",
+       "Report Period End",
+       "Report owner / site operator",
+       "Worker population",
+       "Site assignment",
+       "Worker type code"
+      ],
+      "link": {
+       "doc_id": 22946,
+       "preview": "http://localhost:8765/view/22946",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22946&idx=2"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 22947,
+    "file_name": "220-industrial-way-ptarmigan-field-office-occupancy-cost-ledger-jan-ma.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 20,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Unit / Currency",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 22947,
+       "preview": "http://localhost:8765/view/22947",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22947&idx=0"
+      }
+     },
+     {
+      "name": "Facility Profile",
+      "rows": 26,
+      "columns": 4,
+      "headers": [
+       "Attribute",
+       "Value",
+       "Unit / Currency",
+       "Source / Reference"
+      ],
+      "link": {
+       "doc_id": 22947,
+       "preview": "http://localhost:8765/view/22947",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22947&idx=1"
+      }
+     },
+     {
+      "name": "Charge Category Setup",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Category Code",
+       "Charge Category",
+       "Facility Cost-Center",
+       "Vendor or Internal Reference",
+       "Cash Disbursement Treatment",
+       "Accrual or Reversal Treatment",
+       "Balance Treatment",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 22947,
+       "preview": "http://localhost:8765/view/22947",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22947&idx=2"
+      }
+     },
+     {
+      "name": "Ledger Detail",
+      "rows": 23,
+      "columns": 14,
+      "headers": [
+       "Entry ID",
+       "Ledger Date",
+       "Accounting Period",
+       "Facility Cost-Center",
+       "Property Address",
+       "Charge Category",
+       "Vendor or Internal Reference",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 22947,
+       "preview": "http://localhost:8765/view/22947",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22947&idx=3"
+      }
+     },
+     {
+      "name": "Base Rent Schedule",
+      "rows": 7,
+      "columns": 14,
+      "headers": [
+       "Month",
+       "Period Start",
+       "Period End",
+       "Days Covered",
+       "Facility Cost-Center",
+       "Property Address",
+       "Owned / Leased Status",
+       "Landlord"
+      ],
+      "link": {
+       "doc_id": 22947,
+       "preview": "http://localhost:8765/view/22947",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22947&idx=4"
+      }
+     },
+     {
+      "name": "Tax and Assessment Detail",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Tax / Assessment Field",
+       "Value",
+       "Unit / Currency",
+       "Tax Year / Effective Date",
+       "Linked Ledger Treatment"
+      ],
+      "link": {
+       "doc_id": 22947,
+       "preview": "http://localhost:8765/view/22947",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22947&idx=5"
+      }
+     },
+     {
+      "name": "Monthly Summary",
+      "rows": 7,
+      "columns": 16,
+      "headers": [
+       "Month",
+       "Period Start",
+       "Period End",
+       "Days Covered",
+       "Facility Cost-Center",
+       "Base Rent Cash Disbursement",
+       "Base Rent Accrual or Reversal",
+       "Base Rent Ending Balance"
+      ],
+      "link": {
+       "doc_id": 22947,
+       "preview": "http://localhost:8765/view/22947",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22947&idx=6"
+      }
+     },
+     {
+      "name": "Outstanding Balances",
+      "rows": 10,
+      "columns": 8,
+      "headers": [
+       "Charge Category",
+       "Facility Cost-Center",
+       "Opening Balance Jan 1 2024",
+       "Cash Disbursements Jan 1-May 24 2024",
+       "Accrual or Reversal Entries Jan 1-May 24 2024",
+       "Outstanding Balance May 24 2024",
+       "Vendor or Internal Reference",
+       "Balance Note"
+      ],
+      "link": {
+       "doc_id": 22947,
+       "preview": "http://localhost:8765/view/22947",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22947&idx=7"
+      }
+     },
+     {
+      "name": "Invoice and Accrual Register",
+      "rows": 15,
+      "columns": 11,
+      "headers": [
+       "Register ID",
+       "Linked Entry ID(s)",
+       "Support Type",
+       "Facility Cost-Center",
+       "Charge Category",
+       "Vendor or Internal Reference",
+       "Service / Accrual Period",
+       "Cash Disbursement Supported"
+      ],
+      "link": {
+       "doc_id": 22947,
+       "preview": "http://localhost:8765/view/22947",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22947&idx=8"
+      }
+     },
+     {
+      "name": "Source References",
+      "rows": 11,
+      "columns": 5,
+      "headers": [
+       "Reference Type",
+       "Reference Name / Section",
+       "Date",
+       "Key Fact Used",
+       "Linked Sheet / Field"
+      ],
+      "link": {
+       "doc_id": 22947,
+       "preview": "http://localhost:8765/view/22947",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22947&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 22946,
+   "file_name": "2023-badge-and-access-credential-summary-ptarmigan-and-houston-conting.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records/2023-badge-and-access-credential-summary-ptarmigan-and-houston-conting.xlsx",
+   "preview": "http://localhost:8765/view/22946"
+  },
+  {
+   "doc_id": 22947,
+   "file_name": "220-industrial-way-ptarmigan-field-office-occupancy-cost-ledger-jan-ma.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records/220-industrial-way-ptarmigan-field-office-occupancy-cost-ledger-jan-ma.xlsx",
+   "preview": "http://localhost:8765/view/22947"
+  }
+ ],
+ "search_text": "ptarmigan oil-gas-horizontal-merger 9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records 2 documents (2 xlsx) in “9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records” share the phrase “ptarmigan”. Companies named in many of them: Kestrel E&P Operating LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2023-badge-and-access-credential-summary-ptarmigan-and-houst stands out for active, kestrelpetro, houston, worker. cover control field text value date number workbook title access Kestrel E&P Operating LLC"
+}

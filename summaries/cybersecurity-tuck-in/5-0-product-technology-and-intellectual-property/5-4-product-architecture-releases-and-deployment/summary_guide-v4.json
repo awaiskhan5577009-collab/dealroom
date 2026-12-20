@@ -1,0 +1,764 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/5-0-product-technology-and-intellectual-property-5-4-product-architecture-releas/guide-v4",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment",
+ "cluster_phrase": "guide v4",
+ "cluster_slug": "guide-v4",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 4,
+ "document_types": {
+  "docx": 4
+ },
+ "summary": {
+  "text": "4 documents (4 docx) in “5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment” share the phrase “guide v4”. Companies named in many of them: Sentinel Cloud Security, Inc., Orion Web Services LLC, CloudForge Infrastructure, Inc. Common headings: Subject; Record folder; HTTPS/TLS 443; 10.  Troubleshooting. Wording they share: “5.0 Product, Technology and Intellectual Property/5.4 Product Architecture, Releases and Deployment” 141 tables in 4 documents; a layout with columns term, definition repeats in 4 documents. They differ in their subject matter: for example cloud-account-read-only-role-setup-guide-v4-8.docx stands out for cloudforge, orion, audit, external.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cloud",
+   "account",
+   "read",
+   "role",
+   "document",
+   "title",
+   "version",
+   "effective",
+   "date",
+   "sentinel"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [
+   {
+    "heading": "Subject",
+    "documents": 4,
+    "link": {
+     "doc_id": 5013,
+     "preview": "http://localhost:8765/view/5013?q=%22Subject%22",
+     "line": 17
+    }
+   },
+   {
+    "heading": "Record folder",
+    "documents": 4,
+    "link": {
+     "doc_id": 5013,
+     "preview": "http://localhost:8765/view/5013?q=%22Record+folder%22",
+     "line": 51
+    }
+   },
+   {
+    "heading": "HTTPS/TLS 443",
+    "documents": 3,
+    "link": {
+     "doc_id": 5043,
+     "preview": "http://localhost:8765/view/5043?q=%22HTTPSTLS+443%22",
+     "line": 133
+    }
+   },
+   {
+    "heading": "10.  Troubleshooting",
+    "documents": 2,
+    "link": {
+     "doc_id": 5013,
+     "preview": "http://localhost:8765/view/5013?q=%2210.++Troubleshooting%22",
+     "line": 106
+    }
+   },
+   {
+    "heading": "2. Table of Contents",
+    "documents": 2,
+    "link": {
+     "doc_id": 5051,
+     "preview": "http://localhost:8765/view/5051?q=%222.+Table+of+Contents%22",
+     "line": 49
+    }
+   },
+   {
+    "heading": "3.  Purpose, Audience, and Related Deployment Records",
+    "documents": 2,
+    "link": {
+     "doc_id": 5051,
+     "preview": "http://localhost:8765/view/5051?q=%223.++Purpose+Audience+and+Related+Deployment+Records%22",
+     "line": 52
+    }
+   },
+   {
+    "heading": "1. Document Header, Control Metadata, and Scope Summary",
+    "documents": 2,
+    "link": {
+     "doc_id": 5051,
+     "preview": "http://localhost:8765/view/5051?q=%221.+Document+Header+Control+Metadata+and+Scope+Summary%22",
+     "line": 4
+    }
+   },
+   {
+    "heading": "20.  Appendix A — Command Quick Reference",
+    "documents": 2,
+    "link": {
+     "doc_id": 5051,
+     "preview": "http://localhost:8765/view/5051?q=%2220.++Appendix+A++Command+Quick+Reference%22",
+     "line": 69
+    }
+   }
+  ],
+  "sentences": [
+   {
+    "text": "5.0 Product, Technology and Intellectual Property/5.4 Product Architecture, Releases and Deployment",
+    "documents": 4,
+    "link": {
+     "doc_id": 5013,
+     "preview": "http://localhost:8765/view/5013?q=%225.0+Product+Technology+and+Intellectual+Property5.4+Product+%22",
+     "line": 24
+    }
+   },
+   {
+    "text": "`registry.sentinelcloudsecurity.com/scanner/sentinel-scand:4.8.2`",
+    "documents": 3,
+    "link": {
+     "doc_id": 5043,
+     "preview": "http://localhost:8765/view/5043?q=%22registry.sentinelcloudsecurity.comscannersentinel-scand4.8.2%22",
+     "line": 292
+    }
+   },
+   {
+    "text": "Oded Shalev, Co-Founder & VP Engineering, Sentinel Cloud Security, Inc.",
+    "documents": 3,
+    "link": {
+     "doc_id": 5043,
+     "preview": "http://localhost:8765/view/5043?q=%22Oded+Shalev+Co-Founder++VP+Engineering+Sentinel+Cloud%22",
+     "line": 1135
+    }
+   },
+   {
+    "text": "•  `kubectl logs --namespace sentinel-scanner -l app.kubernetes.io/name=sentinel-scanner --tail=200`",
+    "documents": 3,
+    "link": {
+     "doc_id": 5043,
+     "preview": "http://localhost:8765/view/5043?q=%22kubectl+logs+--namespace+sentinel-scanner+-l+app.kubernetes.%22",
+     "line": 1050
+    }
+   },
+   {
+    "text": "•  `kubectl get pods --namespace sentinel-scanner`",
+    "documents": 3,
+    "link": {
+     "doc_id": 5043,
+     "preview": "http://localhost:8765/view/5043?q=%22kubectl+get+pods+--namespace+sentinel-scanner%22",
+     "line": 1048
+    }
+   },
+   {
+    "text": "•  `kubectl describe pod --namespace sentinel-scanner -l app.kubernetes.io/name=sentinel-scanner`",
+    "documents": 3,
+    "link": {
+     "doc_id": 5043,
+     "preview": "http://localhost:8765/view/5043?q=%22kubectl+describe+pod+--namespace+sentinel-scanner+-l+app.kub%22",
+     "line": 1049
+    }
+   },
+   {
+    "text": "`https://ingest.sentinelcloudsecurity.com`",
+    "documents": 3,
+    "link": {
+     "doc_id": 5043,
+     "preview": "http://localhost:8765/view/5043?q=%22httpsingest.sentinelcloudsecurity.com%22",
+     "line": 848
+    }
+   },
+   {
+    "text": "`https://control.sentinelcloudsecurity.com`",
+    "documents": 3,
+    "link": {
+     "doc_id": 5043,
+     "preview": "http://localhost:8765/view/5043?q=%22httpscontrol.sentinelcloudsecurity.com%22",
+     "line": 846
+    }
+   },
+   {
+    "text": "•  `helm status sentinel-scanner --namespace sentinel-scanner`",
+    "documents": 3,
+    "link": {
+     "doc_id": 5043,
+     "preview": "http://localhost:8765/view/5043?q=%22helm+status+sentinel-scanner+--namespace+sentinel-scanner%22",
+     "line": 1047
+    }
+   },
+   {
+    "text": "Enrollment, configuration, orchestration, heartbeat",
+    "documents": 3,
+    "link": {
+     "doc_id": 5043,
+     "preview": "http://localhost:8765/view/5043?q=%22Enrollment+configuration+orchestration+heartbeat%22",
+     "line": 801
+    }
+   },
+   {
+    "text": "•  `control-plane tls session established`",
+    "documents": 3,
+    "link": {
+     "doc_id": 5043,
+     "preview": "http://localhost:8765/view/5043?q=%22control-plane+tls+session+established%22",
+     "line": 1055
+    }
+   },
+   {
+    "text": "38 West 26th Street, 14th Floor, New York, NY 10010, USA",
+    "documents": 3,
+    "link": {
+     "doc_id": 5043,
+     "preview": "http://localhost:8765/view/5043?q=%2238+West+26th+Street+14th+Floor+New+York%22",
+     "line": 62
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 4
+   },
+   {
+    "name": "Orion Web Services LLC",
+    "documents": 2
+   },
+   {
+    "name": "CloudForge Infrastructure, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 4,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 95480,
+   "largest": 112594
+  },
+  "per_document": [
+   {
+    "doc_id": 5013,
+    "file_name": "cloud-account-read-only-role-setup-guide-v4-8.docx",
+    "date": null,
+    "distinct_terms": [
+     "cloudforge",
+     "orion",
+     "audit",
+     "external",
+     "trust",
+     "principal",
+     "regions",
+     "passed"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Product documentation folder",
+      "Purpose statement",
+      "Document Control",
+      "SCS-DEPLOY-CLOUD-READONLY-ROLES-V4.8-20250115"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5043,
+    "file_name": "private-network-connectivity-and-allowlisting-guide-v4-8.docx",
+    "date": null,
+    "distinct_terms": [
+     "callback",
+     "private",
+     "registry",
+     "proxy",
+     "https",
+     "webhook",
+     "mirror",
+     "allowlisting"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "EIN: 87-1642093 Delaware File Number: 6519438",
+      "Right-click to update Table of Contents",
+      "1. Document Scope, Guide Purpose, and Setup Overview",
+      "SCS-PNCA-GUIDE-V4.8-20250130"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5051,
+    "file_name": "scanner-troubleshooting-and-support-data-collection-guide-v4-8.docx",
+    "date": null,
+    "distinct_terms": [
+     "redacted",
+     "helm",
+     "evidence",
+     "namespace",
+     "webhook",
+     "authorization",
+     "kubernetes",
+     "bundle"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "SCS-CUST-SCANNER-TROUBLESHOOTING-SUPPORT-V4.8-20250225",
+      "4.  Standard Deployment References and Naming Alignment",
+      "5.  Troubleshooting Data Collection Principles",
+      "6.  Support Severity Definitions and Ticket Intake Information"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5056,
+    "file_name": "sentinel-platform-upgrade-and-rollback-guide-v4-9-0.docx",
+    "date": null,
+    "distinct_terms": [
+     "upgrade",
+     "orion",
+     "cloudforge",
+     "helm",
+     "backup",
+     "namespace",
+     "rollback",
+     "connectors"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "SCS-CUST-UPGRADE-ROLLBACK-PLATFORM-V4.9.0-20250306",
+      "Covered Customer-Deployed Components",
+      "Confidentiality and Authorized Use Legend",
+      "5.  Upgrade Responsibilities and Operational Ownership"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 141,
+  "documents_with_tables": 4,
+  "largest": [
+   {
+    "doc_id": 5013,
+    "file_name": "cloud-account-read-only-role-setup-guide-v4-8.docx",
+    "table_index": 33,
+    "rows": 29,
+    "columns": 5,
+    "header": [
+     "Validation item",
+     "Expected result",
+     "Where to validate",
+     "Status",
+     "Evidence retained"
+    ],
+    "first_rows": [
+     [
+      "Sentinel tenant administrator access confirmed",
+      "User can open connector workflow",
+      "Sentinel tenant console",
+      "Not started / Passed / Failed",
+      "Yes / No"
+     ],
+     [
+      "Cloud-platform administrator access confirmed",
+      "User can create role and attach policy",
+      "Cloud platform console",
+      "Not started / Passed / Failed",
+      "Yes / No"
+     ]
+    ],
+    "introduced_by": "Appendix D — Read-Only Validation Checklist",
+    "summary": "29 rows x 5 columns: Validation item, Expected result, Where to validate, Status, Evidence retained",
+    "link": {
+     "doc_id": 5013,
+     "preview": "http://localhost:8765/view/5013?q=%22Validation+item%22"
+    }
+   },
+   {
+    "doc_id": 5051,
+    "file_name": "scanner-troubleshooting-and-support-data-collection-guide-v4-8.docx",
+    "table_index": 26,
+    "rows": 22,
+    "columns": 6,
+    "header": [
+     "File",
+     "Required for failed deployment",
+     "Required for failed first scan",
+     "Required for connector authorization failure",
+     "Required for webhook delivery failure",
+     "Redaction notes"
+    ],
+    "first_rows": [
+     [
+      "`00-readme/support-bundle-readme.txt`",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Redact customer identifiers if required"
+     ],
+     [
+      "`01-environment/collection-timestamp-utc.txt`",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Preserve timestamp"
+     ]
+    ],
+    "introduced_by": "File Manifest.",
+    "summary": "22 rows x 6 columns: File, Required for failed deployment, Required for failed first scan, Required for connector authorization failure, Required for webhook delivery failure, Redaction notes",
+    "link": {
+     "doc_id": 5051,
+     "preview": "http://localhost:8765/view/5051?q=%22File%22"
+    }
+   },
+   {
+    "doc_id": 5051,
+    "file_name": "scanner-troubleshooting-and-support-data-collection-guide-v4-8.docx",
+    "table_index": 16,
+    "rows": 9,
+    "columns": 7,
+    "header": [
+     "File reviewed",
+     "Reviewer",
+     "Secrets removed",
+     "Credentials removed",
+     "Customer data reviewed",
+     "Screenshot cropped or redacted",
+     "Approved for upload"
+    ],
+    "first_rows": [
+     [
+      "`sentinel-scanner.log`",
+      "Customer reviewer",
+      "Yes / No",
+      "Yes / No",
+      "Yes / No",
+      "Not applicable",
+      "Yes / No"
+     ],
+     [
+      "`sentinel-scanner-values-redacted.yaml`",
+      "Customer reviewer",
+      "Yes / No",
+      "Yes / No",
+      "Yes / No",
+      "Not applicable",
+      "Yes / No"
+     ]
+    ],
+    "introduced_by": "17.2 Redaction Checklist",
+    "summary": "9 rows x 7 columns: File reviewed, Reviewer, Secrets removed, Credentials removed, Customer data reviewed, Screenshot cropped or redacted",
+    "link": {
+     "doc_id": 5051,
+     "preview": "http://localhost:8765/view/5051?q=%22File+reviewed%22"
+    }
+   },
+   {
+    "doc_id": 5043,
+    "file_name": "private-network-connectivity-and-allowlisting-guide-v4-8.docx",
+    "table_index": 22,
+    "rows": 6,
+    "columns": 10,
+    "header": [
+     "Service category",
+     "Sentinel endpoint hostname",
+     "Sentinel private endpoint service name supplied during onboa",
+     "Customer VPC / network",
+     "Customer subnet",
+     "Security group / firewall rule",
+     "Private DNS zone",
+     "TLS validation status",
+     "Owner",
+     "Validation date"
+    ],
+    "first_rows": [
+     [
+      "Control plane",
+      "`control.sentinelcloudsecurity.com`",
+      "`com.sentinelcloudsecurity.us-east-1.control-plane",
+      "`vpc-0a12bc34de56f7890`",
+      "`subnet-02468ace13579bdf0`",
+      "TCP 443 allowed",
+      "`sentinelcloudsecurity.com` private zone",
+      "Pending / Complete"
+     ],
+     [
+      "Ingestion",
+      "`ingest.sentinelcloudsecurity.com`",
+      "`com.sentinelcloudsecurity.us-east-1.ingestion`",
+      "`vpc-0a12bc34de56f7890`",
+      "`subnet-02468ace13579bdf0`",
+      "TCP 443 allowed",
+      "`sentinelcloudsecurity.com` private zone",
+      "Pending / Complete"
+     ]
+    ],
+    "introduced_by": "Appendix D — Private Endpoint Implementation Worksheet",
+    "summary": "6 rows x 10 columns: Service category, Sentinel endpoint hostname, Sentinel private endpoint service name supplied during onboa, Customer VPC / network, Customer subnet, Security group / firewall rule",
+    "link": {
+     "doc_id": 5043,
+     "preview": "http://localhost:8765/view/5043?q=%22Service+category%22"
+    }
+   },
+   {
+    "doc_id": 5013,
+    "file_name": "cloud-account-read-only-role-setup-guide-v4-8.docx",
+    "table_index": 19,
+    "rows": 59,
+    "columns": 1,
+    "header": [
+     "Permission policy line"
+    ],
+    "first_rows": [
+     [
+      "`{`"
+     ],
+     [
+      "`\"Version\": \"2024-10-01\",`"
+     ]
+    ],
+    "introduced_by": "The following representative Orion read-only permission policy shows the standard category grouping.",
+    "summary": "59 rows x 1 columns: Permission policy line",
+    "link": {
+     "doc_id": 5013,
+     "preview": "http://localhost:8765/view/5013?q=%22Permission+policy+line%22"
+    }
+   },
+   {
+    "doc_id": 5013,
+    "file_name": "cloud-account-read-only-role-setup-guide-v4-8.docx",
+    "table_index": 32,
+    "rows": 59,
+    "columns": 1,
+    "header": [
+     "Permission policy line"
+    ],
+    "first_rows": [
+     [
+      "`{`"
+     ],
+     [
+      "`\"Version\": \"2024-10-01\",`"
+     ]
+    ],
+    "introduced_by": "C.3 Orion Read-Only Permission Template",
+    "summary": "59 rows x 1 columns: Permission policy line",
+    "link": {
+     "doc_id": 5013,
+     "preview": "http://localhost:8765/view/5013?q=%22Permission+policy+line%22"
+    }
+   },
+   {
+    "doc_id": 5013,
+    "file_name": "cloud-account-read-only-role-setup-guide-v4-8.docx",
+    "table_index": 22,
+    "rows": 14,
+    "columns": 4,
+    "header": [
+     "Symptom",
+     "Likely configuration item",
+     "Customer action",
+     "Validation after resolution"
+    ],
+    "first_rows": [
+     [
+      "Invalid role ARN",
+      "Role ARN is incomplete, malformed, or copied from ",
+      "Copy full role ARN from cloud role details and rem",
+      "Rerun Validate or Test Connection."
+     ],
+     [
+      "Role assumption fails",
+      "Trust policy missing Sentinel connector principal,",
+      "Confirm trust policy includes Sentinel connector p",
+      "Rerun validation."
+     ]
+    ],
+    "introduced_by": "10.2 Troubleshooting Matrix",
+    "summary": "14 rows x 4 columns: Symptom, Likely configuration item, Customer action, Validation after resolution",
+    "link": {
+     "doc_id": 5013,
+     "preview": "http://localhost:8765/view/5013?q=%22Symptom%22"
+    }
+   },
+   {
+    "doc_id": 5043,
+    "file_name": "private-network-connectivity-and-allowlisting-guide-v4-8.docx",
+    "table_index": 2,
+    "rows": 8,
+    "columns": 7,
+    "header": [
+     "Endpoint category",
+     "Host",
+     "Protocol / port",
+     "Direction",
+     "Used by",
+     "Purpose",
+     "Required"
+    ],
+    "first_rows": [
+     [
+      "Sentinel control-plane services",
+      "`control.sentinelcloudsecurity.com`",
+      "HTTPS/TLS 443",
+      "Outbound from customer VPC scanner",
+      "Sentinel Scanner v4.8.2",
+      "Scanner enrollment, configuration retrieval, scan ",
+      "Yes"
+     ],
+     [
+      "SentinelGraph ingestion services",
+      "`ingest.sentinelcloudsecurity.com`",
+      "HTTPS/TLS 443",
+      "Outbound from customer VPC scanner",
+      "Sentinel Scanner v4.8.2",
+      "Scanner telemetry export",
+      "Yes"
+     ]
+    ],
+    "introduced_by": "3.1 Master Allowlist Table",
+    "summary": "8 rows x 7 columns: Endpoint category, Host, Protocol / port, Direction, Used by, Purpose",
+    "link": {
+     "doc_id": 5043,
+     "preview": "http://localhost:8765/view/5043?q=%22Endpoint+category%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": [
+   {
+    "header": [
+     "term",
+     "definition"
+    ],
+    "documents": 4
+   },
+   {
+    "header": [
+     "field",
+     "value"
+    ],
+    "documents": 4
+   },
+   {
+    "header": [
+     "version",
+     "date",
+     "description",
+     "owner"
+    ],
+    "documents": 3
+   },
+   {
+    "header": [
+     "field",
+     "entry"
+    ],
+    "documents": 2
+   },
+   {
+    "header": [
+     "field",
+     "customer entry"
+    ],
+    "documents": 2
+   },
+   {
+    "header": [
+     "endpoint category",
+     "example host",
+     "protocol port",
+     "direction"
+    ],
+    "documents": 2
+   }
+  ]
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": [
+   {
+    "caption": "Figure 1 — Cross-Platform Read-Only Role Authorization Model",
+    "file_name": "cloud-account-read-only-role-setup-guide-v4-8.docx",
+    "link": {
+     "doc_id": 5013,
+     "preview": "http://localhost:8765/view/5013?q=%22Figure+1++Cross-Platform+Read-Only+Role%22",
+     "line": 183
+    }
+   },
+   {
+    "caption": "Figure 2 — CloudForge Role ARN and External ID Workflow",
+    "file_name": "cloud-account-read-only-role-setup-guide-v4-8.docx",
+    "link": {
+     "doc_id": 5013,
+     "preview": "http://localhost:8765/view/5013?q=%22Figure+2++CloudForge+Role+ARN+and+Exter%22",
+     "line": 544
+    }
+   },
+   {
+    "caption": "Figure 3 — Orion Account Identifier, External ID, and Role ARN Workflow",
+    "file_name": "cloud-account-read-only-role-setup-guide-v4-8.docx",
+    "link": {
+     "doc_id": 5013,
+     "preview": "http://localhost:8765/view/5013?q=%22Figure+3++Orion+Account+Identifier+Ext%22",
+     "line": 709
+    }
+   }
+  ]
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 5013,
+   "file_name": "cloud-account-read-only-role-setup-guide-v4-8.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/cloud-account-read-only-role-setup-guide-v4-8.docx",
+   "preview": "http://localhost:8765/view/5013"
+  },
+  {
+   "doc_id": 5043,
+   "file_name": "private-network-connectivity-and-allowlisting-guide-v4-8.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/private-network-connectivity-and-allowlisting-guide-v4-8.docx",
+   "preview": "http://localhost:8765/view/5043"
+  },
+  {
+   "doc_id": 5051,
+   "file_name": "scanner-troubleshooting-and-support-data-collection-guide-v4-8.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/scanner-troubleshooting-and-support-data-collection-guide-v4-8.docx",
+   "preview": "http://localhost:8765/view/5051"
+  },
+  {
+   "doc_id": 5056,
+   "file_name": "sentinel-platform-upgrade-and-rollback-guide-v4-9-0.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment/sentinel-platform-upgrade-and-rollback-guide-v4-9-0.docx",
+   "preview": "http://localhost:8765/view/5056"
+  }
+ ],
+ "search_text": "guide v4 cybersecurity-tuck-in 5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment 4 documents (4 docx) in “5.0 Product Technology and Intellectual Property/5.4 Product Architecture Releases and Deployment” share the phrase “guide v4”. Companies named in many of them: Sentinel Cloud Security, Inc., Orion Web Services LLC, CloudForge Infrastructure, Inc. Common headings: Subject; Record folder; HTTPS/TLS 443; 10.  Troubleshooting. Wording they share: “5.0 Product, Technology and Intellectual Property/5.4 Product Architecture, Releases and Deployment” 141 tables in 4 documents; a layout with columns term, definition repeats in 4 documents. They differ in their subject matter: for example cloud-account-read-only-role-setup-guide-v4-8.docx stands out for cloudforge, orion, audit, external. cloud account read role document title version effective date sentinel Sentinel Cloud Security, Inc. Orion Web Services LLC CloudForge Infrastructure, Inc. Subject Record folder HTTPS/TLS 443 10.  Troubleshooting 2. Table of Contents 3.  Purpose, Audience, and Related Deployment Records 1. Document Header, Control Metadata, and Scope Summary 20.  Appendix A — Command Quick Reference"
+}

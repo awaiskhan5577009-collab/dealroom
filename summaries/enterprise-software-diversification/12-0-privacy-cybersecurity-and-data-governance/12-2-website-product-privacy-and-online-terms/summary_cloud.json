@@ -1,0 +1,600 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/12-0-privacy-cybersecurity-and-data-governance-12-2-website-product-privacy-and/cloud",
+ "deal": "enterprise-software-diversification",
+ "folder": "12.0 Privacy Cybersecurity and Data Governance/12.2 Website Product Privacy and Online Terms",
+ "cluster_phrase": "cloud",
+ "cluster_slug": "cloud",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 docx) in “12.0 Privacy Cybersecurity and Data Governance/12.2 Website Product Privacy and Online Terms” share the phrase “cloud”. Companies named in many of them: Novavault Systems, Inc., AtlasCloud Web Services, Inc. 6 tables in 1 document. 1 workbooks with 172 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example novavault-cloud-marketplace-customer-feedback-log-apr-jun-20 stands out for feedback, marketplace, nimbus, helios.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "export",
+   "metadata",
+   "field",
+   "date",
+   "novavault",
+   "customer",
+   "used",
+   "identification",
+   "identity",
+   "support"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "AtlasCloud Web Services, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 34592,
+   "largest": 71239
+  },
+  "per_document": [
+   {
+    "doc_id": 7347,
+    "file_name": "novavault-cloud-marketplace-customer-feedback-log-apr-jun-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "feedback",
+     "marketplace",
+     "nimbus",
+     "helios",
+     "closed",
+     "received",
+     "countifs",
+     "month"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Nimbus Public Cloud Corp.",
+      "Helios Cloud Platform LLC"
+     ],
+     "sheets": [
+      "README_Export_Metadata",
+      "Feedback_Log",
+      "Partner_Values",
+      "Issue_Category_Values"
+     ]
+    }
+   },
+   {
+    "doc_id": 7351,
+    "file_name": "novavault-federal-secure-cloud-solutions.docx",
+    "date": null,
+    "distinct_terms": [
+     "federal",
+     "authorization",
+     "configuration",
+     "govcloud",
+     "request",
+     "telemetry",
+     "vnexus",
+     "controls"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: April 3, 2023 Revision: April 2023",
+      "Product or Service Version Family",
+      "Document Owner",
+      "Intended Customer Audience"
+     ],
+     "numbers": [],
+     "companies": [
+      "Novavault Federal Systems, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 6,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 7351,
+    "file_name": "novavault-federal-secure-cloud-solutions.docx",
+    "table_index": 3,
+    "rows": 9,
+    "columns": 6,
+    "header": [
+     "Data Category",
+     "Typical Retention Period or Principle",
+     "Deletion Trigger",
+     "Deletion Method",
+     "Customer Controls or Request Path",
+     "Notes / Exceptions"
+    ],
+    "first_rows": [
+     [
+      "Customer Content",
+      "Retained according to customer configuration, tena",
+      "Customer action, account closure, contract expirat",
+      "Deleted, deprovisioned, overwritten, or otherwise ",
+      "Customer-controlled deletion, export, deprovisioni",
+      "Backup lifecycle, legal holds, security investigat"
+     ],
+     [
+      "Virtual Desktop Profiles and Images",
+      "Retained according to Vantage VDI Federal tenant c",
+      "Customer-controlled removal, VDI pool decommission",
+      "Deleted, deprovisioned, or removed from active ser",
+      "VDI administration tools, tenant configuration set",
+      "Recovery copies and backups may persist until over"
+     ]
+    ],
+    "introduced_by": "Customers may control certain retention and deletion settings directly through product interfaces, tenant administration tools, support work",
+    "summary": "9 rows x 6 columns: Data Category, Typical Retention Period or Principle, Deletion Trigger, Deletion Method, Customer Controls or Request Path, Notes / Exceptions",
+    "link": {
+     "doc_id": 7351,
+     "preview": "http://localhost:8765/view/7351?q=%22Data+Category%22"
+    }
+   },
+   {
+    "doc_id": 7351,
+    "file_name": "novavault-federal-secure-cloud-solutions.docx",
+    "table_index": 5,
+    "rows": 10,
+    "columns": 5,
+    "header": [
+     "Customer Control",
+     "Description",
+     "Applies To",
+     "Default / Configuration Notes",
+     "Documentation or Request Path"
+    ],
+    "first_rows": [
+     [
+      "Identity federation and administrator access",
+      "Configure identity provider integrations, administ",
+      "Vantage VDI Federal and vNexus-on-AtlasCloud GovCl",
+      "Federation and administrator access settings depen",
+      "Product administration documentation, implementati"
+     ],
+     [
+      "Role-based access and least privilege",
+      "Assign administrative, security, auditor, support-",
+      "Vantage VDI Federal and vNexus-on-AtlasCloud GovCl",
+      "Customers should assign roles based on least privi",
+      "Administrative console, role-management documentat"
+     ]
+    ],
+    "introduced_by": "Customer controls may vary by offering, deployment model, service plan, contracted support level, enabled features, and authorization bounda",
+    "summary": "10 rows x 5 columns: Customer Control, Description, Applies To, Default / Configuration Notes, Documentation or Request Path",
+    "link": {
+     "doc_id": 7351,
+     "preview": "http://localhost:8765/view/7351?q=%22Customer+Control%22"
+    }
+   },
+   {
+    "doc_id": 7351,
+    "file_name": "novavault-federal-secure-cloud-solutions.docx",
+    "table_index": 2,
+    "rows": 8,
+    "columns": 5,
+    "header": [
+     "Data Category",
+     "Examples",
+     "Purpose of Processing",
+     "Stored by Novavault?",
+     "Customer Controls"
+    ],
+    "first_rows": [
+     [
+      "Customer Content",
+      "Agency workloads, virtual desktop user profiles, d",
+      "Provide Vantage VDI Federal and vNexus-on-AtlasClo",
+      "Depends on offering, tenant configuration, and con",
+      "Customer configuration, access roles, retention se"
+     ],
+     [
+      "Administrator Data",
+      "Administrator name, business contact details, role",
+      "Account administration, access control, auditabili",
+      "Yes, where needed for account administration, auth",
+      "Identity federation, role assignments, account dea"
+     ]
+    ],
+    "introduced_by": "Novavault processes customer data as described in the applicable agreement, order, product documentation, privacy terms, public-sector terms",
+    "summary": "8 rows x 5 columns: Data Category, Examples, Purpose of Processing, Stored by Novavault?, Customer Controls",
+    "link": {
+     "doc_id": 7351,
+     "preview": "http://localhost:8765/view/7351?q=%22Data+Category%22"
+    }
+   },
+   {
+    "doc_id": 7351,
+    "file_name": "novavault-federal-secure-cloud-solutions.docx",
+    "table_index": 4,
+    "rows": 5,
+    "columns": 5,
+    "header": [
+     "Certification / Authorization / Assurance",
+     "Product or Environment Covered",
+     "Identifier",
+     "Authorization / Package Reference",
+     "Availability to Customers"
+    ],
+    "first_rows": [
+     [
+      "FedRAMP High authorization",
+      "vNexus-on-AtlasCloud GovCloud",
+      "Package ID FR2200418; Baseline 5.1; effective pack",
+      "Authorization program: FedRAMP Joint Authorization",
+      "Available through approved Novavault Federal, Nova"
+     ],
+     [
+      "DoD IL-5 provisional authorization",
+      "Vantage VDI Federal; deployment mode: tenant-isola",
+      "P-ATO ID DISA-PA-2022-0187; effective authorizatio",
+      "Authorization holder / system owner: Novavault Fed",
+      "Available through approved Novavault Federal or cu"
+     ]
+    ],
+    "introduced_by": "The table below summarizes the customer-facing certification, authorization, and assurance references for the covered offerings. Availabilit",
+    "summary": "5 rows x 5 columns: Certification / Authorization / Assurance, Product or Environment Covered, Identifier, Authorization / Package Reference, Availability to Customers",
+    "link": {
+     "doc_id": 7351,
+     "preview": "http://localhost:8765/view/7351?q=%22Certification++Authorization++Assurance%22"
+    }
+   },
+   {
+    "doc_id": 7351,
+    "file_name": "novavault-federal-secure-cloud-solutions.docx",
+    "table_index": 1,
+    "rows": 4,
+    "columns": 5,
+    "header": [
+     "Offering",
+     "Deployment Model",
+     "Primary Customer Use Case",
+     "Operator / Provider Role",
+     "Authorization References"
+    ],
+    "first_rows": [
+     [
+      "Vantage VDI Federal",
+      "Federal hosted virtual desktop service",
+      "U.S. federal workloads and tenant-isolated virtual",
+      "Novavault Federal Systems, Inc. as federal operato",
+      "DoD IL-5 P-ATO ID DISA-PA-2022-0187"
+     ],
+     [
+      "vNexus-on-AtlasCloud GovCloud",
+      "GovCloud-hosted vNexus service",
+      "Federal enterprise virtualization and multi-cloud ",
+      "Novavault Federal Systems, Inc. as cloud service p",
+      "FedRAMP High Package ID FR2200418, Baseline 5.1"
+     ]
+    ],
+    "introduced_by": "Authorization extends to commercial-to-GovCloud connectors, telemetry analytics and premium support workflows. These supporting workflows ar",
+    "summary": "4 rows x 5 columns: Offering, Deployment Model, Primary Customer Use Case, Operator / Provider Role, Authorization References",
+    "link": {
+     "doc_id": 7351,
+     "preview": "http://localhost:8765/view/7351?q=%22Offering%22"
+    }
+   },
+   {
+    "doc_id": 7351,
+    "file_name": "novavault-federal-secure-cloud-solutions.docx",
+    "table_index": 0,
+    "rows": 7,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Details"
+    ],
+    "first_rows": [
+     [
+      "Product or Service Covered",
+      "Vantage VDI Federal and vNexus-on-AtlasCloud GovCl"
+     ],
+     [
+      "Product or Service Version Family",
+      "Federal Secure Cloud Solutions family; Vantage VDI"
+     ]
+    ],
+    "introduced_by": "Metadata Block",
+    "summary": "7 rows x 2 columns: Field, Details",
+    "link": {
+     "doc_id": 7351,
+     "preview": "http://localhost:8765/view/7351?q=%22Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 172,
+  "formula_status": {
+   "computed": 27,
+   "error": 28,
+   "text": 21,
+   "unsupported": 96
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 7347,
+    "file_name": "novavault-cloud-marketplace-customer-feedback-log-apr-jun-2023.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "README_Export_Metadata",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Metadata Field",
+       "Value",
+       "Use in Workbook"
+      ],
+      "link": {
+       "doc_id": 7347,
+       "preview": "http://localhost:8765/view/7347",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7347&idx=0"
+      }
+     },
+     {
+      "name": "Feedback_Log",
+      "rows": 146,
+      "columns": 12,
+      "headers": [
+       "Ticket ID",
+       "Received Date",
+       "Marketplace Partner",
+       "Product or Service",
+       "Issue Category",
+       "Customer Narrative (long text)",
+       "Support-Routing Owner",
+       "Response Status"
+      ],
+      "link": {
+       "doc_id": 7347,
+       "preview": "http://localhost:8765/view/7347",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7347&idx=1"
+      }
+     },
+     {
+      "name": "Partner_Values",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "Marketplace Partner",
+       "Full Legal Name",
+       "Role",
+       "Default Product or Service",
+       "Permitted Feedback Topics",
+       "Default Support-Routing Owner"
+      ],
+      "link": {
+       "doc_id": 7347,
+       "preview": "http://localhost:8765/view/7347",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7347&idx=2"
+      }
+     },
+     {
+      "name": "Issue_Category_Values",
+      "rows": 9,
+      "columns": 4,
+      "headers": [
+       "Issue Category",
+       "Definition",
+       "Primary Routing Owner",
+       "Related Product or Service Scope"
+      ],
+      "link": {
+       "doc_id": 7347,
+       "preview": "http://localhost:8765/view/7347",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7347&idx=3"
+      }
+     },
+     {
+      "name": "Routing_and_Contact_Map",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Routing Topic",
+       "Product or Partner Scope",
+       "Support-Routing Owner Value",
+       "Customer-Facing Contact or Channel",
+       "Reference Term",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 7347,
+       "preview": "http://localhost:8765/view/7347",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7347&idx=4"
+      }
+     },
+     {
+      "name": "Partner_Status_Summary",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Marketplace Partner",
+       "Product or Service",
+       "Tickets in Export Period",
+       "Closed Tickets",
+       "Open or Pending Tickets",
+       "Pending Documentation Update",
+       "Average Days Open or To Close",
+       "First Received Date"
+      ],
+      "link": {
+       "doc_id": 7347,
+       "preview": "http://localhost:8765/view/7347",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7347&idx=5"
+      }
+     },
+     {
+      "name": "Category_Month_Summary",
+      "rows": 25,
+      "columns": 8,
+      "headers": [
+       "Received Month",
+       "Issue Category",
+       "AtlasCloud Tickets",
+       "Nimbus Tickets",
+       "Helios Tickets",
+       "Total Tickets",
+       "Closed Tickets",
+       "Open or Pending Tickets"
+      ],
+      "link": {
+       "doc_id": 7347,
+       "preview": "http://localhost:8765/view/7347",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7347&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 27,
+     "error": 28,
+     "text": 21,
+     "unsupported": 96
+    },
+    "formulas": [
+     {
+      "sheet": "Partner_Status_Summary",
+      "sheet_index": 5,
+      "cell": "C2",
+      "formula": "=COUNTIFS(Feedback_Log[Marketplace Partner],A2,Feedback_Log[Export Period Check],TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7347,
+       "preview": "http://localhost:8765/view/7347",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7347&idx=5"
+      }
+     },
+     {
+      "sheet": "Partner_Status_Summary",
+      "sheet_index": 5,
+      "cell": "D2",
+      "formula": "=COUNTIFS(Feedback_Log[Marketplace Partner],A2,Feedback_Log[Response Status],\"Closed\",Feedback_Log[Export Period Check],TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7347,
+       "preview": "http://localhost:8765/view/7347",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7347&idx=5"
+      }
+     },
+     {
+      "sheet": "Partner_Status_Summary",
+      "sheet_index": 5,
+      "cell": "E2",
+      "formula": "=C2-D2",
+      "status": "error",
+      "result": "#VALUE!",
+      "link": {
+       "doc_id": 7347,
+       "preview": "http://localhost:8765/view/7347",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7347&idx=5"
+      }
+     },
+     {
+      "sheet": "Partner_Status_Summary",
+      "sheet_index": 5,
+      "cell": "F2",
+      "formula": "=COUNTIFS(Feedback_Log[Marketplace Partner],A2,Feedback_Log[Response Status],\"Pending documentation update\",Feedback_Log[Export Period Check],TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7347,
+       "preview": "http://localhost:8765/view/7347",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7347&idx=5"
+      }
+     },
+     {
+      "sheet": "Partner_Status_Summary",
+      "sheet_index": 5,
+      "cell": "G2",
+      "formula": "=AVERAGEIFS(Feedback_Log[Days Open or To Close],Feedback_Log[Marketplace Partner],A2,Feedback_Log[Export Period Check],TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7347,
+       "preview": "http://localhost:8765/view/7347",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7347&idx=5"
+      }
+     },
+     {
+      "sheet": "Partner_Status_Summary",
+      "sheet_index": 5,
+      "cell": "H2",
+      "formula": "=MINIFS(Feedback_Log[Received Date],Feedback_Log[Marketplace Partner],A2,Feedback_Log[Export Period Check],TRUE)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 7347,
+       "preview": "http://localhost:8765/view/7347",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7347&idx=5"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7347,
+   "file_name": "novavault-cloud-marketplace-customer-feedback-log-apr-jun-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/12.0 Privacy Cybersecurity and Data Governance/12.2 Website Product Privacy and Online Terms/novavault-cloud-marketplace-customer-feedback-log-apr-jun-2023.xlsx",
+   "preview": "http://localhost:8765/view/7347"
+  },
+  {
+   "doc_id": 7351,
+   "file_name": "novavault-federal-secure-cloud-solutions.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/12.0 Privacy Cybersecurity and Data Governance/12.2 Website Product Privacy and Online Terms/novavault-federal-secure-cloud-solutions.docx",
+   "preview": "http://localhost:8765/view/7351"
+  }
+ ],
+ "search_text": "cloud enterprise-software-diversification 12.0 Privacy Cybersecurity and Data Governance/12.2 Website Product Privacy and Online Terms 2 documents (1 xlsx, 1 docx) in “12.0 Privacy Cybersecurity and Data Governance/12.2 Website Product Privacy and Online Terms” share the phrase “cloud”. Companies named in many of them: Novavault Systems, Inc., AtlasCloud Web Services, Inc. 6 tables in 1 document. 1 workbooks with 172 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example novavault-cloud-marketplace-customer-feedback-log-apr-jun-20 stands out for feedback, marketplace, nimbus, helios. export metadata field date novavault customer used identification identity support Novavault Systems, Inc. AtlasCloud Web Services, Inc."
+}

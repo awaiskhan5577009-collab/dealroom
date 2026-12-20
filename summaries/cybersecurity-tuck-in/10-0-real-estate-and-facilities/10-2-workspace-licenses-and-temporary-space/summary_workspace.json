@@ -1,0 +1,646 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/10-0-real-estate-and-facilities-10-2-workspace-licenses-and-temporary-space/workspace",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "10.0 Real Estate and Facilities/10.2 Workspace Licenses and Temporary Space",
+ "cluster_phrase": "workspace",
+ "cluster_slug": "workspace",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 docx) in “10.0 Real Estate and Facilities/10.2 Workspace Licenses and Temporary Space” share the phrase “workspace”. Companies named in many of them: WeWork India Management Private Limited, Sentinel Cloud India Private Limited. 21 tables in 1 document. 1 workbooks with 6 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example bengaluru-wework-workspace-invoice-and-fee-support-may-2025. stands out for currency, number, cost, center.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "text",
+   "value",
+   "date",
+   "reference",
+   "title",
+   "bengaluru",
+   "wework",
+   "invoice",
+   "support"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "WeWork India Management Private Limited",
+    "documents": 2
+   },
+   {
+    "name": "Sentinel Cloud India Private Limited",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2025",
+   "2025"
+  ],
+  "size_chars": {
+   "smallest": 9512,
+   "largest": 113755
+  },
+  "per_document": [
+   {
+    "doc_id": 3352,
+    "file_name": "bengaluru-wework-workspace-invoice-and-fee-support-may-2025.xlsx",
+    "date": "2025",
+    "distinct_terms": [
+     "currency",
+     "number",
+     "cost",
+     "center",
+     "subtotal",
+     "line",
+     "input",
+     "scheduled"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00 Cover",
+      "01 Workspace Terms",
+      "02 Invoice Register",
+      "03 Deposit Records"
+     ]
+    }
+   },
+   {
+    "doc_id": 3365,
+    "file_name": "regus-singapore-and-wework-bengaluru-serviced-workspace-licences.docx",
+    "date": null,
+    "distinct_terms": [
+     "regus",
+     "access",
+     "singapore",
+     "centre",
+     "security",
+     "membership",
+     "serviced",
+     "change"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Parties Included in this Package",
+      "Package Description",
+      "1.  Singapore licensed workspace at 8 Marina View, #12-01 Asia Square Tower 1, Singapore 018960.",
+      "File Status Statements"
+     ],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud Singapore Pte. Ltd.",
+      "Sentinel Cloud Security, Inc.",
+      "Helios Cloud Holdings, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 10
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 21,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 3365,
+    "file_name": "regus-singapore-and-wework-bengaluru-serviced-workspace-licences.docx",
+    "table_index": 3,
+    "rows": 57,
+    "columns": 2,
+    "header": [
+     "Section",
+     "Page"
+    ],
+    "first_rows": [
+     [
+      "Cover Page",
+      "1"
+     ],
+     [
+      "Package Contents and Document Control",
+      "2"
+     ]
+    ],
+    "introduced_by": "Table of Contents",
+    "summary": "57 rows x 2 columns: Section, Page",
+    "link": {
+     "doc_id": 3365,
+     "preview": "http://localhost:8765/view/3365?q=%22Section%22"
+    }
+   },
+   {
+    "doc_id": 3365,
+    "file_name": "regus-singapore-and-wework-bengaluru-serviced-workspace-licences.docx",
+    "table_index": 20,
+    "rows": 14,
+    "columns": 3,
+    "header": [
+     "Item",
+     "Singapore Regus Workspace",
+     "Bengaluru WeWork India Workspace"
+    ],
+    "first_rows": [
+     [
+      "Provider",
+      "IWG plc (trading as Regus)",
+      "WeWork India Management Private Limited"
+     ],
+     [
+      "Licensee / Member",
+      "Sentinel Cloud Singapore Pte. Ltd.",
+      "Sentinel Cloud India Private Limited"
+     ]
+    ],
+    "introduced_by": "Schedule 1 — Combined Workspace Commercial Terms Matrix",
+    "summary": "14 rows x 3 columns: Item, Singapore Regus Workspace, Bengaluru WeWork India Workspace",
+    "link": {
+     "doc_id": 3365,
+     "preview": "http://localhost:8765/view/3365?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 3365,
+    "file_name": "regus-singapore-and-wework-bengaluru-serviced-workspace-licences.docx",
+    "table_index": 19,
+    "rows": 13,
+    "columns": 2,
+    "header": [
+     "File Item",
+     "Status"
+    ],
+    "first_rows": [
+     [
+      "Singapore licence face sheet",
+      "Included"
+     ],
+     [
+      "Singapore standard terms",
+      "Included"
+     ]
+    ],
+    "introduced_by": "C6. File Contents Register",
+    "summary": "13 rows x 2 columns: File Item, Status",
+    "link": {
+     "doc_id": 3365,
+     "preview": "http://localhost:8765/view/3365?q=%22File+Item%22"
+    }
+   },
+   {
+    "doc_id": 3365,
+    "file_name": "regus-singapore-and-wework-bengaluru-serviced-workspace-licences.docx",
+    "table_index": 18,
+    "rows": 3,
+    "columns": 7,
+    "header": [
+     "Workspace",
+     "Provider",
+     "Licensee / Member",
+     "Relevant clause",
+     "Consent language summary",
+     "Merger Agreement reference",
+     "Executed consent included in package"
+    ],
+    "first_rows": [
+     [
+      "8 Marina View, #12-01 Asia Square Tower 1, Singapo",
+      "IWG plc (trading as Regus)",
+      "Sentinel Cloud Singapore Pte. Ltd.",
+      "Clause 13.1 and Clause 13.3",
+      "Prior written Regus consent required for transfer,",
+      "Signed March 14, 2025. Sentinel Cloud Security, In",
+      "No executed Regus consent for the indirect parent "
+     ],
+     [
+      "WeWork Galaxy, #43 Residency Road, Bengaluru, Karn",
+      "WeWork India Management Private Limited",
+      "Sentinel Cloud India Private Limited",
+      "Clause 15.2 and Clause 15.4",
+      "Prior written Provider consent required for assign",
+      "Signed March 14, 2025. Sentinel Cloud Security, In",
+      "No executed WeWork India consent for the indirect "
+     ]
+    ],
+    "introduced_by": "C5. Consent Package Register",
+    "summary": "3 rows x 7 columns: Workspace, Provider, Licensee / Member, Relevant clause, Consent language summary, Merger Agreement reference",
+    "link": {
+     "doc_id": 3365,
+     "preview": "http://localhost:8765/view/3365?q=%22Workspace%22"
+    }
+   },
+   {
+    "doc_id": 3365,
+    "file_name": "regus-singapore-and-wework-bengaluru-serviced-workspace-licences.docx",
+    "table_index": 7,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Service",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Furnished office space",
+      "Workstations, desks, chairs, and standard office f"
+     ],
+     [
+      "Shared reception",
+      "Reception-area access and visitor handling accordi"
+     ]
+    ],
+    "introduced_by": "The services schedule describes the ordinary services and amenities associated with the Singapore serviced workspace licence.",
+    "summary": "9 rows x 2 columns: Service, Description",
+    "link": {
+     "doc_id": 3365,
+     "preview": "http://localhost:8765/view/3365?q=%22Service%22"
+    }
+   },
+   {
+    "doc_id": 3365,
+    "file_name": "regus-singapore-and-wework-bengaluru-serviced-workspace-licences.docx",
+    "table_index": 8,
+    "rows": 8,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Amount / Description"
+    ],
+    "first_rows": [
+     [
+      "Current term",
+      "February 1, 2025 through January 31, 2026"
+     ],
+     [
+      "Current term end date",
+      "January 31, 2026"
+     ]
+    ],
+    "introduced_by": "Attachment C — Singapore Fee Schedule",
+    "summary": "8 rows x 2 columns: Item, Amount / Description",
+    "link": {
+     "doc_id": 3365,
+     "preview": "http://localhost:8765/view/3365?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 3365,
+    "file_name": "regus-singapore-and-wework-bengaluru-serviced-workspace-licences.docx",
+    "table_index": 9,
+    "rows": 8,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Status / Notes"
+    ],
+    "first_rows": [
+     [
+      "Access cards issued",
+      "To be recorded by Regus centre team at issuance"
+     ],
+     [
+      "Keys or fobs issued",
+      "To be recorded if applicable"
+     ]
+    ],
+    "introduced_by": "This checklist is used for issuance and return of access items and provider property.",
+    "summary": "8 rows x 2 columns: Item, Status / Notes",
+    "link": {
+     "doc_id": 3365,
+     "preview": "http://localhost:8765/view/3365?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 3365,
+    "file_name": "regus-singapore-and-wework-bengaluru-serviced-workspace-licences.docx",
+    "table_index": 13,
+    "rows": 8,
+    "columns": 2,
+    "header": [
+     "Service",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Furnished workspace",
+      "Workstations, desks, chairs, and standard office f"
+     ],
+     [
+      "Shared conference rooms",
+      "Access according to booking rules, availability, e"
+     ]
+    ],
+    "introduced_by": "The services schedule describes the ordinary services and amenities associated with the Bengaluru membership licence.",
+    "summary": "8 rows x 2 columns: Service, Description",
+    "link": {
+     "doc_id": 3365,
+     "preview": "http://localhost:8765/view/3365?q=%22Service%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 6,
+  "formula_status": {
+   "computed": 1,
+   "text": 1,
+   "unsupported": 4
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 3352,
+    "file_name": "bengaluru-wework-workspace-invoice-and-fee-support-may-2025.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "00 Cover",
+      "rows": 12,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 3352,
+       "preview": "http://localhost:8765/view/3352",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3352&idx=0"
+      }
+     },
+     {
+      "name": "01 Workspace Terms",
+      "rows": 2,
+      "columns": 16,
+      "headers": [
+       "Workspace ID",
+       "Member / Workspace Licensee",
+       "Workspace Provider",
+       "Workspace Address",
+       "City",
+       "State / Region",
+       "Country",
+       "Licensed Area Sq Ft"
+      ],
+      "link": {
+       "doc_id": 3352,
+       "preview": "http://localhost:8765/view/3352",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3352&idx=1"
+      }
+     },
+     {
+      "name": "02 Invoice Register",
+      "rows": 7,
+      "columns": 13,
+      "headers": [
+       "Invoice Period (month)",
+       "Accounting Month End Date",
+       "Register Line ID",
+       "Member / Workspace Licensee",
+       "Workspace Provider",
+       "Workspace Address",
+       "Charge Description",
+       "Workspace Charge INR"
+      ],
+      "link": {
+       "doc_id": 3352,
+       "preview": "http://localhost:8765/view/3352",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3352&idx=2"
+      }
+     },
+     {
+      "name": "03 Deposit Records",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "Deposit Record ID",
+       "Workspace ID",
+       "Member / Workspace Licensee",
+       "Workspace Provider",
+       "Deposit / Fee Support Basis",
+       "Months of Fees",
+       "Current Monthly Licence Fee INR",
+       "Calculated Fee Support INR"
+      ],
+      "link": {
+       "doc_id": 3352,
+       "preview": "http://localhost:8765/view/3352",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3352&idx=3"
+      }
+     },
+     {
+      "name": "04 Fee Support",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Line Item",
+       "Source / Basis",
+       "Input Amount INR",
+       "Multiplier",
+       "Calculated Amount INR",
+       "Formula",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 3352,
+       "preview": "http://localhost:8765/view/3352",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3352&idx=4"
+      }
+     },
+     {
+      "name": "05 Cost Center Allocation",
+      "rows": 2,
+      "columns": 14,
+      "headers": [
+       "Workspace ID",
+       "Workspace Address",
+       "Member / Workspace Licensee",
+       "Workspace Provider",
+       "Operational Location",
+       "Cost Center Group",
+       "Functional Area 1",
+       "Functional Area 2"
+      ],
+      "link": {
+       "doc_id": 3352,
+       "preview": "http://localhost:8765/view/3352",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3352&idx=5"
+      }
+     },
+     {
+      "name": "06 Holdover LD Support",
+      "rows": 2,
+      "columns": 16,
+      "headers": [
+       "Support Line ID",
+       "Workspace ID",
+       "Member / Workspace Licensee",
+       "Workspace Provider",
+       "Workspace Address",
+       "Current Term End Date",
+       "Measurement Date",
+       "Holdover Start Date"
+      ],
+      "link": {
+       "doc_id": 3352,
+       "preview": "http://localhost:8765/view/3352",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3352&idx=6"
+      }
+     },
+     {
+      "name": "07 Control Totals",
+      "rows": 12,
+      "columns": 4,
+      "headers": [
+       "Control Metric",
+       "Source / Formula",
+       "Value",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 3352,
+       "preview": "http://localhost:8765/view/3352",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3352&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 1,
+     "text": 1,
+     "unsupported": 4
+    },
+    "formulas": [
+     {
+      "sheet": "04 Fee Support",
+      "sheet_index": 4,
+      "cell": "F2",
+      "formula": "='01 Workspace Terms'!K2",
+      "status": "computed",
+      "result": "₹6,200,000.00",
+      "link": {
+       "doc_id": 3352,
+       "preview": "http://localhost:8765/view/3352",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3352&idx=4"
+      }
+     },
+     {
+      "sheet": "04 Fee Support",
+      "sheet_index": 4,
+      "cell": "F3",
+      "formula": "=ROUND(CurrentAnnualLicenceFeeINR/12,2)",
+      "status": "unsupported",
+      "result": "name CurrentAnnualLicenceFeeINR",
+      "link": {
+       "doc_id": 3352,
+       "preview": "http://localhost:8765/view/3352",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3352&idx=4"
+      }
+     },
+     {
+      "sheet": "04 Fee Support",
+      "sheet_index": 4,
+      "cell": "F4",
+      "formula": "=ROUND(CurrentMonthlyLicenceFeeINR,2)*2",
+      "status": "unsupported",
+      "result": "name CurrentMonthlyLicenceFeeINR",
+      "link": {
+       "doc_id": 3352,
+       "preview": "http://localhost:8765/view/3352",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3352&idx=4"
+      }
+     },
+     {
+      "sheet": "04 Fee Support",
+      "sheet_index": 4,
+      "cell": "F5",
+      "formula": "=SUM('02 Invoice Register'!Workspace Charge INR for January 2025 through May 2025)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 3352,
+       "preview": "http://localhost:8765/view/3352",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3352&idx=4"
+      }
+     },
+     {
+      "sheet": "04 Fee Support",
+      "sheet_index": 4,
+      "cell": "F6",
+      "formula": "=CurrentAnnualLicenceFeeINR/LicensedAreaSqFt",
+      "status": "unsupported",
+      "result": "name CurrentAnnualLicenceFeeINR",
+      "link": {
+       "doc_id": 3352,
+       "preview": "http://localhost:8765/view/3352",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3352&idx=4"
+      }
+     },
+     {
+      "sheet": "04 Fee Support",
+      "sheet_index": 4,
+      "cell": "F7",
+      "formula": "=ROUND(CurrentMonthlyLicenceFeeINR/LicensedAreaSqFt,2)",
+      "status": "unsupported",
+      "result": "name CurrentMonthlyLicenceFeeINR",
+      "link": {
+       "doc_id": 3352,
+       "preview": "http://localhost:8765/view/3352",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3352&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3352,
+   "file_name": "bengaluru-wework-workspace-invoice-and-fee-support-may-2025.xlsx",
+   "type": "xlsx",
+   "date": "2025",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/10.0 Real Estate and Facilities/10.2 Workspace Licenses and Temporary Space/bengaluru-wework-workspace-invoice-and-fee-support-may-2025.xlsx",
+   "preview": "http://localhost:8765/view/3352"
+  },
+  {
+   "doc_id": 3365,
+   "file_name": "regus-singapore-and-wework-bengaluru-serviced-workspace-licences.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/10.0 Real Estate and Facilities/10.2 Workspace Licenses and Temporary Space/regus-singapore-and-wework-bengaluru-serviced-workspace-licences.docx",
+   "preview": "http://localhost:8765/view/3365"
+  }
+ ],
+ "search_text": "workspace cybersecurity-tuck-in 10.0 Real Estate and Facilities/10.2 Workspace Licenses and Temporary Space 2 documents (1 xlsx, 1 docx) in “10.0 Real Estate and Facilities/10.2 Workspace Licenses and Temporary Space” share the phrase “workspace”. Companies named in many of them: WeWork India Management Private Limited, Sentinel Cloud India Private Limited. 21 tables in 1 document. 1 workbooks with 6 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example bengaluru-wework-workspace-invoice-and-fee-support-may-2025. stands out for currency, number, cost, center. cover text value date reference title bengaluru wework invoice support WeWork India Management Private Limited Sentinel Cloud India Private Limited"
+}

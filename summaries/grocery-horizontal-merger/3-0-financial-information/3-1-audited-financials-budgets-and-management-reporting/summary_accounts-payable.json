@@ -1,0 +1,448 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/3-0-financial-information-3-1-audited-financials-budgets-and-management-reportin/accounts-payable",
+ "deal": "grocery-horizontal-merger",
+ "folder": "3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting",
+ "cluster_phrase": "accounts payable",
+ "cluster_slug": "accounts-payable",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting” share the phrase “accounts payable”. Companies named in many of them: Cottonwood Companies, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-accounts-payable-1099-nec-export-pleasanton-and-auror stands out for pleasanton, vine, harbor, retail.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "type",
+   "workbook",
+   "title",
+   "source",
+   "cottonwood",
+   "july",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Reporting Company",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 32972,
+   "largest": 86219
+  },
+  "per_document": [
+   {
+    "doc_id": 14661,
+    "file_name": "fy2023-accounts-payable-1099-nec-export-pleasanton-and-aurora-contract.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "pleasanton",
+     "vine",
+     "harbor",
+     "retail",
+     "nonemployee",
+     "compensation",
+     "contractor",
+     "services"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Retail Operations, LLC",
+      "Cottonwood Specialty Rx, LLC"
+     ],
+     "sheets": [
+      "Export Metadata",
+      "Department Role Rollup",
+      "Withholding Summary",
+      "1099 NEC Export"
+     ]
+    }
+   },
+   {
+    "doc_id": 14669,
+    "file_name": "fy2023-fy2024-legal-accounts-payable-ledger-stockholder-litigation.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "stockholder",
+     "litigation",
+     "advanced",
+     "court",
+     "delaware",
+     "ironhold",
+     "defense",
+     "chancery"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover",
+      "01_Matter_Codes",
+      "02_Invoice_Series_Control",
+      "03_AP_Ledger_Detail"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 14661,
+    "file_name": "fy2023-accounts-payable-1099-nec-export-pleasanton-and-aurora-contract.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Export Metadata",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Metadata Field",
+       "Value",
+       "Data Type",
+       "Applies To Sheet"
+      ],
+      "link": {
+       "doc_id": 14661,
+       "preview": "http://localhost:8765/view/14661",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14661&idx=0"
+      }
+     },
+     {
+      "name": "Department Role Rollup",
+      "rows": 11,
+      "columns": 17,
+      "headers": [
+       "Rollup Level",
+       "Work Location",
+       "Work Location Address",
+       "Operating Subsidiary",
+       "Department / Role Type",
+       "Department / Role",
+       "Payee Count",
+       "Paid Outside Payroll Count"
+      ],
+      "link": {
+       "doc_id": 14661,
+       "preview": "http://localhost:8765/view/14661",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14661&idx=1"
+      }
+     },
+     {
+      "name": "Withholding Summary",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Summary Scope",
+       "Payee ID Range",
+       "Work Location",
+       "Payee Count",
+       "Gross 1099-NEC Amount",
+       "Federal Income Tax Withholding Total",
+       "FICA Withholding Total",
+       "FUTA Withholding Total"
+      ],
+      "link": {
+       "doc_id": 14661,
+       "preview": "http://localhost:8765/view/14661",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14661&idx=2"
+      }
+     },
+     {
+      "name": "1099 NEC Export",
+      "rows": 145,
+      "columns": 31,
+      "headers": [
+       "Export Row Number",
+       "Payee ID",
+       "Payee ID Prefix",
+       "Paid Outside Payroll Flag (Yes/No text)",
+       "Reporting Company",
+       "Operating Subsidiary",
+       "Fiscal Year",
+       "Tax Year"
+      ],
+      "link": {
+       "doc_id": 14661,
+       "preview": "http://localhost:8765/view/14661",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14661&idx=3"
+      }
+     },
+     {
+      "name": "Payment Line Detail",
+      "rows": 8,
+      "columns": 24,
+      "headers": [
+       "Line Number",
+       "Payee ID",
+       "Paid Outside Payroll Flag (Yes/No text)",
+       "Reporting Company",
+       "Operating Subsidiary",
+       "Fiscal Year",
+       "Fiscal Period",
+       "Payment Date"
+      ],
+      "link": {
+       "doc_id": 14661,
+       "preview": "http://localhost:8765/view/14661",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14661&idx=4"
+      }
+     },
+     {
+      "name": "Source ID Crosswalk",
+      "rows": 8,
+      "columns": 13,
+      "headers": [
+       "AP Payee ID",
+       "AP Payee ID Prefix",
+       "Census Worker ID",
+       "Census Source",
+       "Reporting Company",
+       "Operating Subsidiary",
+       "Work Location",
+       "Work Location Address"
+      ],
+      "link": {
+       "doc_id": 14661,
+       "preview": "http://localhost:8765/view/14661",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14661&idx=5"
+      }
+     },
+     {
+      "name": "Field Definitions",
+      "rows": 49,
+      "columns": 7,
+      "headers": [
+       "Section",
+       "Field / Item",
+       "Data Type",
+       "Required (Y/N text)",
+       "Allowed Values / Format",
+       "Definition / Population Rule",
+       "Applies To Sheet"
+      ],
+      "link": {
+       "doc_id": 14661,
+       "preview": "http://localhost:8765/view/14661",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14661&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 14669,
+    "file_name": "fy2023-fy2024-legal-accounts-payable-ledger-stockholder-litigation.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "00_Cover",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 14669,
+       "preview": "http://localhost:8765/view/14669",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14669&idx=0"
+      }
+     },
+     {
+      "name": "01_Matter_Codes",
+      "rows": 3,
+      "columns": 12,
+      "headers": [
+       "Matter Code",
+       "Matter Name",
+       "Case No.",
+       "Court",
+       "Reporting Company",
+       "Related Defense Party",
+       "Defense Classification",
+       "Agreement / Undertaking Source"
+      ],
+      "link": {
+       "doc_id": 14669,
+       "preview": "http://localhost:8765/view/14669",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14669&idx=1"
+      }
+     },
+     {
+      "name": "02_Invoice_Series_Control",
+      "rows": 7,
+      "columns": 14,
+      "headers": [
+       "Series ID",
+       "Payee / Provider",
+       "Invoice Series Description",
+       "Period Start",
+       "Period End",
+       "Invoice Count",
+       "Legal Fees Approved",
+       "Legal Expenses Approved"
+      ],
+      "link": {
+       "doc_id": 14669,
+       "preview": "http://localhost:8765/view/14669",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14669&idx=2"
+      }
+     },
+     {
+      "name": "03_AP_Ledger_Detail",
+      "rows": 59,
+      "columns": 23,
+      "headers": [
+       "AP Ledger Line ID",
+       "Reporting Company",
+       "AP Ledger Cutoff Date",
+       "Matter Code",
+       "Matter Name",
+       "Case No.",
+       "Court",
+       "Invoice Month End"
+      ],
+      "link": {
+       "doc_id": 14669,
+       "preview": "http://localhost:8765/view/14669",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14669&idx=3"
+      }
+     },
+     {
+      "name": "04_Monthly_Summary",
+      "rows": 19,
+      "columns": 10,
+      "headers": [
+       "Period End Date",
+       "Fiscal Year Label",
+       "Legal Fees Approved",
+       "Legal Expenses Approved",
+       "Legal Expense Subtotal",
+       "Director Defense Advancement Approved",
+       "Expert Fees and Expenses Approved",
+       "Banker-Witness Fees and Expenses Approved"
+      ],
+      "link": {
+       "doc_id": 14669,
+       "preview": "http://localhost:8765/view/14669",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14669&idx=4"
+      }
+     },
+     {
+      "name": "05_Payee_Category_Summary",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Payee / Party Name",
+       "Role in Ledger",
+       "Related Defense Party",
+       "Legal Expense Subtotal",
+       "Director Defense Advancement Subtotal",
+       "Expert Fees and Expenses Subtotal",
+       "Banker-Witness Fees and Expenses Subtotal",
+       "Total Approved Fees and Expenses"
+      ],
+      "link": {
+       "doc_id": 14669,
+       "preview": "http://localhost:8765/view/14669",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14669&idx=5"
+      }
+     },
+     {
+      "name": "06_GL_TieOut",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Tie-Out Line",
+       "Formula / Source",
+       "Amount"
+      ],
+      "link": {
+       "doc_id": 14669,
+       "preview": "http://localhost:8765/view/14669",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14669&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14661,
+   "file_name": "fy2023-accounts-payable-1099-nec-export-pleasanton-and-aurora-contract.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting/fy2023-accounts-payable-1099-nec-export-pleasanton-and-aurora-contract.xlsx",
+   "preview": "http://localhost:8765/view/14661"
+  },
+  {
+   "doc_id": 14669,
+   "file_name": "fy2023-fy2024-legal-accounts-payable-ledger-stockholder-litigation.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting/fy2023-fy2024-legal-accounts-payable-ledger-stockholder-litigation.xlsx",
+   "preview": "http://localhost:8765/view/14669"
+  }
+ ],
+ "search_text": "accounts payable grocery-horizontal-merger 3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting 2 documents (2 xlsx) in “3.0 Financial Information/3.1 Audited Financials Budgets and Management Reporting” share the phrase “accounts payable”. Companies named in many of them: Cottonwood Companies, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-accounts-payable-1099-nec-export-pleasanton-and-auror stands out for pleasanton, vine, harbor, retail. field text value type workbook title source cottonwood july effective Cottonwood Companies, Inc."
+}

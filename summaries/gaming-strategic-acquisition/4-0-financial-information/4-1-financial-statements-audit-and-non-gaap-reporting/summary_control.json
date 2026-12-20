@@ -1,0 +1,698 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/4-0-financial-information-4-1-financial-statements-audit-and-non-gaap-reporting/control",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting",
+ "cluster_phrase": "control",
+ "cluster_slug": "control",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting” share the phrase “control”. Companies named in many of them: Palisade Interactive, Inc. 2 workbooks with 127 formulas (29 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-audit-pbc-index-and-workpaper-control-log.xlsx stands out for xlsx, revenue, cash, delacroix.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "field",
+   "text",
+   "value",
+   "date",
+   "usage",
+   "source",
+   "reference",
+   "title",
+   "audit"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Control Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Control Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 94489,
+   "largest": 118793
+  },
+  "per_document": [
+   {
+    "doc_id": 11903,
+    "file_name": "fy2022-audit-pbc-index-and-workpaper-control-log.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "xlsx",
+     "revenue",
+     "cash",
+     "delacroix",
+     "andrew",
+     "deferred",
+     "interim",
+     "note"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Control",
+      "PBC Request Index",
+      "Workpaper Control Log",
+      "FS SEC Cross-Refs"
+     ]
+    }
+   },
+   {
+    "doc_id": 11964,
+    "file_name": "software-capitalization-policy-control-matrix-fy2022.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "retained",
+     "sign",
+     "evidence",
+     "feasibility",
+     "classification",
+     "monthly",
+     "security",
+     "upstream"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Studios LLC",
+      "Vermillion Publishing LLC",
+      "Aurora Playworks LLC"
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Policy_Quotes",
+      "Control_Matrix",
+      "Project_Classification"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 127,
+  "formula_status": {
+   "computed": 85,
+   "error": 13,
+   "ok": 29
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 11903,
+    "file_name": "fy2022-audit-pbc-index-and-workpaper-control-log.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 21,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Workbook Usage",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=0"
+      }
+     },
+     {
+      "name": "PBC Request Index",
+      "rows": 49,
+      "columns": 14,
+      "headers": [
+       "Request Number",
+       "Request Date",
+       "Financial Statement Caption",
+       "Responsible Palisade Finance Owner",
+       "Preparer",
+       "Reviewer",
+       "Source Tab",
+       "Final Support File"
+      ],
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=1"
+      }
+     },
+     {
+      "name": "Workpaper Control Log",
+      "rows": 50,
+      "columns": 17,
+      "headers": [
+       "Workpaper ID",
+       "PBC Request Number",
+       "Workbook Tab",
+       "Workpaper Title",
+       "Final Audit-Support File Name",
+       "File Format",
+       "Archive Folder Path",
+       "Source Support"
+      ],
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=2"
+      }
+     },
+     {
+      "name": "FS SEC Cross-Refs",
+      "rows": 29,
+      "columns": 10,
+      "headers": [
+       "Map ID",
+       "PBC Request Number",
+       "Workpaper ID",
+       "Final Audit-Support File Name",
+       "Workbook Tab / Range",
+       "Audited FS Caption",
+       "Audited FS Statement or Note Reference",
+       "SEC Reporting Support Package Section"
+      ],
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=3"
+      }
+     },
+     {
+      "name": "Revenue",
+      "rows": 31,
+      "columns": 15,
+      "headers": [
+       "Revenue Row ID",
+       "Fiscal Period End Date",
+       "Interim Comparative Date",
+       "Label / Operating Group",
+       "Franchise / Revenue Source",
+       "Operating Entity",
+       "Revenue FY2022 (USD mm)",
+       "Revenue Share (formula)"
+      ],
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=4"
+      }
+     },
+     {
+      "name": "Deferred Revenue",
+      "rows": 21,
+      "columns": 19,
+      "headers": [
+       "Deferred Row ID",
+       "Balance Sheet Date",
+       "Interim Comparative Date",
+       "Revenue Stream",
+       "Franchise / Title",
+       "Operating Entity",
+       "Currency",
+       "Opening Deferred Revenue (numeric)"
+      ],
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=5"
+      }
+     },
+     {
+      "name": "Non-GAAP EBITDA",
+      "rows": 21,
+      "columns": 14,
+      "headers": [
+       "Line ID",
+       "Period End Date",
+       "Comparative Period End Date",
+       "Line Item",
+       "Source Measure Type",
+       "Amount (USD bn)",
+       "Margin / Rate (formula)",
+       "Formula / Derivation"
+      ],
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=6"
+      }
+     },
+     {
+      "name": "Software Capitalization",
+      "rows": 16,
+      "columns": 20,
+      "headers": [
+       "Project Row ID",
+       "Balance Sheet Date",
+       "Interim Comparative Date",
+       "Title / Project",
+       "Operating Entity",
+       "Development Phase",
+       "Opening NBV (numeric)",
+       "Additions (numeric)"
+      ],
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=7"
+      }
+     },
+     {
+      "name": "Reserves",
+      "rows": 13,
+      "columns": 16,
+      "headers": [
+       "Reserve ID",
+       "Balance Sheet Date",
+       "Interim Comparative Date",
+       "Reserve Category",
+       "Financial Statement Caption",
+       "Matter / Counterparty",
+       "Currency",
+       "Known Fund / Exposure / Settlement Amount (numeric/text)"
+      ],
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=8"
+      }
+     },
+     {
+      "name": "Tax Provision",
+      "rows": 13,
+      "columns": 20,
+      "headers": [
+       "Tax Row ID",
+       "Provision Period End Date",
+       "Interim Comparative Date",
+       "Entity",
+       "Jurisdiction",
+       "Tax Component",
+       "Book Income Before Tax (numeric)",
+       "Permanent / Discrete Items (numeric)"
+      ],
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=9"
+      }
+     },
+     {
+      "name": "Cash",
+      "rows": 18,
+      "columns": 16,
+      "headers": [
+       "Cash Row ID",
+       "Balance Sheet Date",
+       "Interim Comparative Date",
+       "Entity / Account Group",
+       "Jurisdiction",
+       "Currency",
+       "Cash / Investments Balance (USD mm)",
+       "Funded Debt (USD mm)"
+      ],
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=10"
+      }
+     },
+     {
+      "name": "Equity Compensation",
+      "rows": 13,
+      "columns": 17,
+      "headers": [
+       "Equity Row ID",
+       "Measurement Date",
+       "Interim Comparative Date",
+       "Class / Event",
+       "Entity",
+       "Shares / Units (mm)",
+       "Cash / RSU Pool (USD mm)",
+       "Per-Share Value (USD)"
+      ],
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 85,
+     "error": 13,
+     "ok": 29
+    },
+    "formulas": [
+     {
+      "sheet": "Revenue",
+      "sheet_index": 4,
+      "cell": "H25",
+      "formula": "=SUM($G$2:$G$22)-7500",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=4"
+      }
+     },
+     {
+      "sheet": "Deferred Revenue",
+      "sheet_index": 5,
+      "cell": "L20",
+      "formula": "=H20+I20-J20+K20",
+      "status": "ok",
+      "result": "90",
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=5"
+      }
+     },
+     {
+      "sheet": "Non-GAAP EBITDA",
+      "sheet_index": 6,
+      "cell": "H9",
+      "formula": "=F3+SUM(F4:F8)",
+      "status": "ok",
+      "result": "2.55",
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=6"
+      }
+     },
+     {
+      "sheet": "Non-GAAP EBITDA",
+      "sheet_index": 6,
+      "cell": "H15",
+      "formula": "=SUM(F10:F14)",
+      "status": "ok",
+      "result": "0.5",
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=6"
+      }
+     },
+     {
+      "sheet": "Non-GAAP EBITDA",
+      "sheet_index": 6,
+      "cell": "H16",
+      "formula": "=F9+F15",
+      "status": "ok",
+      "result": "3.05",
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=6"
+      }
+     },
+     {
+      "sheet": "Tax Provision",
+      "sheet_index": 9,
+      "cell": "I10",
+      "formula": "=G10+H10",
+      "status": "ok",
+      "result": "-45",
+      "link": {
+       "doc_id": 11903,
+       "preview": "http://localhost:8765/view/11903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11903&idx=9"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 11964,
+    "file_name": "software-capitalization-policy-control-matrix-fy2022.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 18,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Source / Linkage"
+      ],
+      "link": {
+       "doc_id": 11964,
+       "preview": "http://localhost:8765/view/11964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11964&idx=0"
+      }
+     },
+     {
+      "name": "Policy_Quotes",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Policy Area",
+       "Quoted Policy Language",
+       "Cost Type / Activity",
+       "Accounting Treatment",
+       "Required Evidence",
+       "Control Usage",
+       "Upstream Reference"
+      ],
+      "link": {
+       "doc_id": 11964,
+       "preview": "http://localhost:8765/view/11964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11964&idx=1"
+      }
+     },
+     {
+      "name": "Control_Matrix",
+      "rows": 23,
+      "columns": 15,
+      "headers": [
+       "Control ID",
+       "Control Area",
+       "Control Objective",
+       "Control Activity",
+       "Control Owner",
+       "Frequency",
+       "Project Classification Fields Covered",
+       "Policy Quote Reference"
+      ],
+      "link": {
+       "doc_id": 11964,
+       "preview": "http://localhost:8765/view/11964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11964&idx=2"
+      }
+     },
+     {
+      "name": "Project_Classification",
+      "rows": 67,
+      "columns": 21,
+      "headers": [
+       "Ledger Line ID",
+       "Legal Entity / Label",
+       "Product Line / Title",
+       "Capitalized Project Description",
+       "Primary Project Classification",
+       "Engine Project Field",
+       "Live-Ops Project Field",
+       "Mobile Project Field"
+      ],
+      "link": {
+       "doc_id": 11964,
+       "preview": "http://localhost:8765/view/11964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11964&idx=3"
+      }
+     },
+     {
+      "name": "Approval_Evidence_Matrix",
+      "rows": 66,
+      "columns": 19,
+      "headers": [
+       "Ledger Line ID",
+       "Capitalized Project Description",
+       "Product Line / Title",
+       "Legal Entity / Label",
+       "Primary Project Classification",
+       "Technological Feasibility Evidence Required",
+       "Technological Feasibility Evidence Retained",
+       "Management Authorization Evidence Required"
+      ],
+      "link": {
+       "doc_id": 11964,
+       "preview": "http://localhost:8765/view/11964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11964&idx=4"
+      }
+     },
+     {
+      "name": "Close_Review_Checklist",
+      "rows": 19,
+      "columns": 11,
+      "headers": [
+       "Checklist Item ID",
+       "Close Review Step",
+       "Related Control ID",
+       "Control Owner",
+       "Frequency",
+       "Evidence Retained",
+       "Reviewer Sign-Off",
+       "Review Date"
+      ],
+      "link": {
+       "doc_id": 11964,
+       "preview": "http://localhost:8765/view/11964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11964&idx=5"
+      }
+     },
+     {
+      "name": "Ledger_Cross_Reference",
+      "rows": 68,
+      "columns": 13,
+      "headers": [
+       "Cross-Reference ID",
+       "Current Workbook Sheet",
+       "Current Workbook Field",
+       "Upstream Workbook",
+       "Upstream Sheet",
+       "Upstream Field / Line",
+       "Ledger Line ID",
+       "Legal Entity / Label"
+      ],
+      "link": {
+       "doc_id": 11964,
+       "preview": "http://localhost:8765/view/11964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11964&idx=6"
+      }
+     },
+     {
+      "name": "Signoff_Log",
+      "rows": 23,
+      "columns": 12,
+      "headers": [
+       "Sign-Off ID",
+       "Control ID",
+       "Control Area",
+       "Control Owner",
+       "Frequency",
+       "Period Covered",
+       "Evidence Retained",
+       "Reviewer Sign-Off"
+      ],
+      "link": {
+       "doc_id": 11964,
+       "preview": "http://localhost:8765/view/11964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11964&idx=7"
+      }
+     },
+     {
+      "name": "Classification_Summary",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Project Classification",
+       "Project Count",
+       "Amount Capitalized $M",
+       "% of FY2022 Capitalized Software Additions",
+       "Technological Feasibility Evidence Required Count",
+       "Management Authorization Evidence Required Count",
+       "Evidence Retained Count",
+       "Reviewer Sign-Off Count"
+      ],
+      "link": {
+       "doc_id": 11964,
+       "preview": "http://localhost:8765/view/11964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11964&idx=8"
+      }
+     },
+     {
+      "name": "Summary_Tie_Out",
+      "rows": 21,
+      "columns": 4,
+      "headers": [
+       "Summary Line",
+       "Amount / Value",
+       "Formula / Source",
+       "Tie-Out Status"
+      ],
+      "link": {
+       "doc_id": 11964,
+       "preview": "http://localhost:8765/view/11964",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11964&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 11903,
+   "file_name": "fy2022-audit-pbc-index-and-workpaper-control-log.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting/fy2022-audit-pbc-index-and-workpaper-control-log.xlsx",
+   "preview": "http://localhost:8765/view/11903"
+  },
+  {
+   "doc_id": 11964,
+   "file_name": "software-capitalization-policy-control-matrix-fy2022.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting/software-capitalization-policy-control-matrix-fy2022.xlsx",
+   "preview": "http://localhost:8765/view/11964"
+  }
+ ],
+ "search_text": "control gaming-strategic-acquisition 4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting 2 documents (2 xlsx) in “4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting” share the phrase “control”. Companies named in many of them: Palisade Interactive, Inc. 2 workbooks with 127 formulas (29 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-audit-pbc-index-and-workpaper-control-log.xlsx stands out for xlsx, revenue, cash, delacroix. workbook field text value date usage source reference title audit Palisade Interactive, Inc."
+}

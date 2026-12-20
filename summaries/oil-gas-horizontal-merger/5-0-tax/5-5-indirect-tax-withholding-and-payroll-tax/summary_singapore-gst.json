@@ -1,0 +1,751 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/5-0-tax-5-5-indirect-tax-withholding-and-payroll-tax/singapore-gst",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "5.0 Tax/5.5 Indirect Tax Withholding and Payroll Tax",
+ "cluster_phrase": "singapore gst",
+ "cluster_slug": "singapore-gst",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 docx) in “5.0 Tax/5.5 Indirect Tax Withholding and Payroll Tax” share the phrase “singapore gst”. Companies named in many of them: Kestrel Sulawan Pte. Ltd., Kestrel Petroleum Corporation. They contain 25 dollar amounts, from $2.8M to $2.8M, and 1 percentages. 28 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example singapore-gst-accrual-workpaper-kestrel-sulawan-office-2023. stands out for ksul, input, text, expense.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "value",
+   "date",
+   "number",
+   "reference",
+   "source",
+   "title",
+   "kestrel"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Sulawan Pte. Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 42967,
+   "largest": 53842
+  },
+  "per_document": [
+   {
+    "doc_id": 22047,
+    "file_name": "singapore-gst-accrual-workpaper-kestrel-sulawan-office-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "ksul",
+     "input",
+     "text",
+     "expense",
+     "blocked",
+     "currency",
+     "accrual",
+     "subledger"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Control",
+      "Party & Location Profile",
+      "GST Rules & Tax Codes",
+      "GL Account Mapping"
+     ]
+    }
+   },
+   {
+    "doc_id": 22048,
+    "file_name": "singapore-gst-customer-declaration-straits-lng-services-2023.docx",
+    "date": "2023",
+    "distinct_terms": [
+     "declaration",
+     "customer",
+     "vendor",
+     "certificate",
+     "service",
+     "straits",
+     "authorized",
+     "january"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Straits LNG Services Pte. Ltd. Vendor / Service Provider",
+      "Subject",
+      "Template alignment",
+      "Document Control and Retention Information"
+     ],
+     "numbers": [
+      "$2,800,000",
+      "$2,800,000",
+      "$2,800,000",
+      "$2,800,000"
+     ],
+     "companies": [
+      "Straits LNG Services Pte. Ltd.",
+      "Kestrel E&P Operating LLC",
+      "Kestrel Ptarmigan Midstream LP"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 25,
+   "percent": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$2,800,000",
+    "context": "SG$2,800,000",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%222800000%22",
+     "line": 28
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,800,000",
+    "context": "The estimated value of the 2023 GST-declared services covered by this declaration is SG$2,800,000. This estimate is used by Kestrel tax and Kestrel accounts payable to support vendor records, invoice tracking, service-ca",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%222800000%22",
+     "line": 107
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,800,000",
+    "context": "8.  The estimated 2023 GST-declared service amount must be stated as SG$2,800,000.",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%222800000%22",
+     "line": 131
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,800,000",
+    "context": "The SG$2,800,000 figure is the estimated 2023 GST-declared value for services covered by this declaration. Kestrel AP and Kestrel tax use this amount for ordinary-course tracking of Straits LNG Services Pte. Ltd. invoice",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%222800000%22",
+     "line": 230
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,800,000",
+    "context": "The estimated 2023 GST-declared services covered by this declaration are SG$2,800,000. The estimate is used for vendor record support and AP tax tracking and does not limit the application of this declaration to covered ",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%222800000%22",
+     "line": 282
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,800,000",
+    "context": "Straits LNG Services Pte. Ltd. may retain this Singapore GST Customer Declaration in its vendor tax and customer files for calendar-year 2023 services provided to Kestrel Sulawan Pte. Ltd., including LNG scheduling, term",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%222800000%22",
+     "line": 288
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,800,000",
+    "context": "Kestrel Sulawan Pte. Ltd. certifies that this Rider applies to the LNG scheduling, terminal coordination and commercial support services provided by Straits LNG Services Pte. Ltd. for calendar-year 2023, with service loc",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%222800000%22",
+     "line": 349
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,800,000",
+    "context": "The estimated 2023 GST-declared service value for the covered Straits LNG Services Pte. Ltd. services is SG$2,800,000. The amount represents the annual estimate for invoices and service activity covered by this declarati",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%222800000%22",
+     "line": 392
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,800,000",
+    "context": "The SG$2,800,000 amount is the estimated 2023 GST-declared service value for Straits LNG Services Pte. Ltd. invoices covered by this declaration. It is used for ordinary-course AP and tax tracking, including vendor-maste",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%222800000%22",
+     "line": 403
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,800,000",
+    "context": "•  Estimated 2023 GST-declared service support showing SG$2,800,000.",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%222800000%22",
+     "line": 524
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,800,000",
+    "context": "Estimated 2023 GST-Declared Services: SG$2,800,000",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%222800000%22",
+     "line": 619
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "50%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$2.8M",
+   "$2.8M"
+  ]
+ },
+ "tables": {
+  "count": 28,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 22048,
+    "file_name": "singapore-gst-customer-declaration-straits-lng-services-2023.docx",
+    "table_index": 4,
+    "rows": 20,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Completed Entry"
+    ],
+    "first_rows": [
+     [
+      "Certificate title",
+      "Singapore GST Customer Declaration - Straits LNG S"
+     ],
+     [
+      "Certificate number",
+      "KSL-GST-STR-2023-001"
+     ]
+    ],
+    "introduced_by": "The following table summarizes the completed data fields for this Singapore GST customer declaration. These fields are used in the central c",
+    "summary": "20 rows x 2 columns: Field, Completed Entry",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 22048,
+    "file_name": "singapore-gst-customer-declaration-straits-lng-services-2023.docx",
+    "table_index": 1,
+    "rows": 18,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Detail"
+    ],
+    "first_rows": [
+     [
+      "Packet name",
+      "Singapore GST Customer Declaration - Straits LNG S"
+     ],
+     [
+      "Document type",
+      "Completed Singapore GST customer declaration and V"
+     ]
+    ],
+    "introduced_by": "This packet is maintained by Kestrel tax and Kestrel accounts payable in the ordinary course for vendor-facing Singapore GST documentation i",
+    "summary": "18 rows x 2 columns: Field, Detail",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 22048,
+    "file_name": "singapore-gst-customer-declaration-straits-lng-services-2023.docx",
+    "table_index": 0,
+    "rows": 17,
+    "columns": 2,
+    "header": [
+     "Cover Field",
+     "Completed Detail"
+    ],
+    "first_rows": [
+     [
+      "Certificate category",
+      "Indirect tax exemption certificates / GST customer"
+     ],
+     [
+      "File preparation",
+      "Prepared for execution and retention as a docx cer"
+     ]
+    ],
+    "introduced_by": "Effective Date: January 25, 2023 Declaration Period: Calendar Year 2023 Jurisdiction: Singapore",
+    "summary": "17 rows x 2 columns: Cover Field, Completed Detail",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%22Cover+Field%22"
+    }
+   },
+   {
+    "doc_id": 22048,
+    "file_name": "singapore-gst-customer-declaration-straits-lng-services-2023.docx",
+    "table_index": 8,
+    "rows": 14,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Completed Entry"
+    ],
+    "first_rows": [
+     [
+      "Country or taxing jurisdiction",
+      "Singapore"
+     ],
+     [
+      "Customer / Purchaser legal entity",
+      "Kestrel Sulawan Pte. Ltd."
+     ]
+    ],
+    "introduced_by": "6.2 Completed Rider Fields",
+    "summary": "14 rows x 2 columns: Field, Completed Entry",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 22048,
+    "file_name": "singapore-gst-customer-declaration-straits-lng-services-2023.docx",
+    "table_index": 13,
+    "rows": 14,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Completed Entry"
+    ],
+    "first_rows": [
+     [
+      "Customer / Purchaser legal entity",
+      "Kestrel Sulawan Pte. Ltd."
+     ],
+     [
+      "Customer UEN",
+      "201814772R"
+     ]
+    ],
+    "introduced_by": "9.3 Completed Signature Block",
+    "summary": "14 rows x 2 columns: Field, Completed Entry",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 22048,
+    "file_name": "singapore-gst-customer-declaration-straits-lng-services-2023.docx",
+    "table_index": 25,
+    "rows": 12,
+    "columns": 2,
+    "header": [
+     "Delivery Field",
+     "Completed Detail"
+    ],
+    "first_rows": [
+     [
+      "Document delivered",
+      "Singapore GST Customer Declaration - Straits LNG S"
+     ],
+     [
+      "Certificate number",
+      "KSL-GST-STR-2023-001"
+     ]
+    ],
+    "introduced_by": "Singapore GST Customer Declaration - Straits LNG Services 2023",
+    "summary": "12 rows x 2 columns: Delivery Field, Completed Detail",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%22Delivery+Field%22"
+    }
+   },
+   {
+    "doc_id": 22048,
+    "file_name": "singapore-gst-customer-declaration-straits-lng-services-2023.docx",
+    "table_index": 2,
+    "rows": 11,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Detail"
+    ],
+    "first_rows": [
+     [
+      "Legal name",
+      "Kestrel Sulawan Pte. Ltd."
+     ],
+     [
+      "Short name",
+      "Kestrel Sulawan"
+     ]
+    ],
+    "introduced_by": "Kestrel Sulawan Pte. Ltd. is the customer and purchaser identified in this Singapore GST customer declaration. The entity receives covered L",
+    "summary": "11 rows x 2 columns: Field, Detail",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 22048,
+    "file_name": "singapore-gst-customer-declaration-straits-lng-services-2023.docx",
+    "table_index": 6,
+    "rows": 11,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Completed Entry"
+    ],
+    "first_rows": [
+     [
+      "Vendor legal name",
+      "Straits LNG Services Pte. Ltd."
+     ],
+     [
+      "Vendor role",
+      "Vendor / service provider"
+     ]
+    ],
+    "introduced_by": "5.2 Customer and Vendor Information Block",
+    "summary": "11 rows x 2 columns: Field, Completed Entry",
+    "link": {
+     "doc_id": 22048,
+     "preview": "http://localhost:8765/view/22048?q=%22Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 22047,
+    "file_name": "singapore-gst-accrual-workpaper-kestrel-sulawan-office-2023.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Cover & Control",
+      "rows": 23,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference / Source"
+      ],
+      "link": {
+       "doc_id": 22047,
+       "preview": "http://localhost:8765/view/22047",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22047&idx=0"
+      }
+     },
+     {
+      "name": "Party & Location Profile",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Profile Line",
+       "Legal Name / Location",
+       "Short Name",
+       "Role",
+       "Jurisdiction",
+       "Identifier / Address",
+       "Tax Year",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 22047,
+       "preview": "http://localhost:8765/view/22047",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22047&idx=1"
+      }
+     },
+     {
+      "name": "GST Rules & Tax Codes",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "Tax Year",
+       "Tax Code",
+       "Tax Code Description",
+       "GST Rate",
+       "Applies To",
+       "GST Charged / Accrued Field",
+       "Recoverability Treatment",
+       "Return Bridge Field"
+      ],
+      "link": {
+       "doc_id": 22047,
+       "preview": "http://localhost:8765/view/22047",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22047&idx=2"
+      }
+     },
+     {
+      "name": "GL Account Mapping",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "Local GL Account Code",
+       "Account Title",
+       "Legal Entity",
+       "Account Type",
+       "Normal Balance (Debit/Credit)",
+       "Currency",
+       "Expense Category Code",
+       "Financial-Statement Mapping"
+      ],
+      "link": {
+       "doc_id": 22047,
+       "preview": "http://localhost:8765/view/22047",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22047&idx=3"
+      }
+     },
+     {
+      "name": "Singapore Supplier Population",
+      "rows": 7,
+      "columns": 14,
+      "headers": [
+       "Population ID",
+       "Expense Category Code",
+       "Expense Category",
+       "Covered Location",
+       "Purchase Type",
+       "Invoice Count",
+       "Supplier Count",
+       "Net Taxable Purchases SGD"
+      ],
+      "link": {
+       "doc_id": 22047,
+       "preview": "http://localhost:8765/view/22047",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22047&idx=4"
+      }
+     },
+     {
+      "name": "AP Invoice Sampling",
+      "rows": 47,
+      "columns": 15,
+      "headers": [
+       "Sample ID",
+       "AP Voucher ID",
+       "Invoice Date",
+       "GST Period",
+       "Population ID",
+       "Expense Category Code",
+       "Covered Location",
+       "Net Taxable Amount SGD"
+      ],
+      "link": {
+       "doc_id": 22047,
+       "preview": "http://localhost:8765/view/22047",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22047&idx=5"
+      }
+     },
+     {
+      "name": "GST Accrual Computation",
+      "rows": 7,
+      "columns": 13,
+      "headers": [
+       "Computation Line",
+       "Population ID",
+       "Expense Category Code",
+       "Net Taxable Purchases SGD",
+       "GST Rate",
+       "Input GST Accrued SGD",
+       "Blocked Input GST Expense SGD",
+       "Recoverable Input GST SGD"
+      ],
+      "link": {
+       "doc_id": 22047,
+       "preview": "http://localhost:8765/view/22047",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22047&idx=6"
+      }
+     },
+     {
+      "name": "GST Return Bridge",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "GST Period",
+       "Period Start",
+       "Period End",
+       "Taxable Purchases Reviewed SGD",
+       "Input GST Accrued SGD",
+       "Blocked Input GST Expense SGD",
+       "Recoverable Input GST SGD",
+       "Net GST Payable from Purchases SGD"
+      ],
+      "link": {
+       "doc_id": 22047,
+       "preview": "http://localhost:8765/view/22047",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22047&idx=7"
+      }
+     },
+     {
+      "name": "Exempt-Supply Review",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Review Line ID",
+       "Population ID",
+       "Expense Category Code",
+       "Expense Category",
+       "Covered Location",
+       "Input GST Accrued SGD",
+       "Blocked Input GST Expense SGD",
+       "Recoverable Input GST SGD"
+      ],
+      "link": {
+       "doc_id": 22047,
+       "preview": "http://localhost:8765/view/22047",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22047&idx=8"
+      }
+     },
+     {
+      "name": "GST Account Rollforward",
+      "rows": 8,
+      "columns": 11,
+      "headers": [
+       "Rollforward Line",
+       "Local GL Account Code",
+       "Account Title",
+       "Beginning Balance SGD",
+       "Gross GST Accrued SGD",
+       "Input GST Recoverable Debit SGD",
+       "Blocked GST Expense Debit SGD",
+       "GST Payable Credit SGD"
+      ],
+      "link": {
+       "doc_id": 22047,
+       "preview": "http://localhost:8765/view/22047",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22047&idx=9"
+      }
+     },
+     {
+      "name": "GST Input & Payable TB Tie-Out",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Tie-Out Line",
+       "Legal Entity",
+       "Local GL Account Code",
+       "Account Title",
+       "Trial Balance Source",
+       "Functional Currency",
+       "Trial Balance Amount SGD",
+       "Workpaper Amount SGD"
+      ],
+      "link": {
+       "doc_id": 22047,
+       "preview": "http://localhost:8765/view/22047",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22047&idx=10"
+      }
+     },
+     {
+      "name": "Accrual Journal Entries",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Journal Entry ID",
+       "Line Number",
+       "Accounting Date",
+       "Legal Entity",
+       "Local GL Account Code",
+       "Account Title",
+       "Debit SGD",
+       "Credit SGD"
+      ],
+      "link": {
+       "doc_id": 22047,
+       "preview": "http://localhost:8765/view/22047",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22047&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 22047,
+   "file_name": "singapore-gst-accrual-workpaper-kestrel-sulawan-office-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/5.0 Tax/5.5 Indirect Tax Withholding and Payroll Tax/singapore-gst-accrual-workpaper-kestrel-sulawan-office-2023.xlsx",
+   "preview": "http://localhost:8765/view/22047"
+  },
+  {
+   "doc_id": 22048,
+   "file_name": "singapore-gst-customer-declaration-straits-lng-services-2023.docx",
+   "type": "docx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/5.0 Tax/5.5 Indirect Tax Withholding and Payroll Tax/singapore-gst-customer-declaration-straits-lng-services-2023.docx",
+   "preview": "http://localhost:8765/view/22048"
+  }
+ ],
+ "search_text": "singapore gst oil-gas-horizontal-merger 5.0 Tax/5.5 Indirect Tax Withholding and Payroll Tax 2 documents (1 xlsx, 1 docx) in “5.0 Tax/5.5 Indirect Tax Withholding and Payroll Tax” share the phrase “singapore gst”. Companies named in many of them: Kestrel Sulawan Pte. Ltd., Kestrel Petroleum Corporation. They contain 25 dollar amounts, from $2.8M to $2.8M, and 1 percentages. 28 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example singapore-gst-accrual-workpaper-kestrel-sulawan-office-2023. stands out for ksul, input, text, expense. cover control field value date number reference source title kestrel Kestrel Sulawan Pte. Ltd. Kestrel Petroleum Corporation"
+}

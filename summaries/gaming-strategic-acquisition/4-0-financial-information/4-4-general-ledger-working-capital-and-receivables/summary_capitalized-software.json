@@ -1,0 +1,750 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/4-0-financial-information-4-4-general-ledger-working-capital-and-receivables/capitalized-software",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "4.0 Financial Information/4.4 General Ledger Working Capital and Receivables",
+ "cluster_phrase": "capitalized software",
+ "cluster_slug": "capitalized-software",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Information/4.4 General Ledger Working Capital and Receivables” share the phrase “capitalized software”. They run from 2022 to 2023. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC, Confetti Mobile Ltd. 2 workbooks with 82 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-capitalized-software-project-ledger.xlsx stands out for addition, costs, functionality, established.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "source",
+   "sheet",
+   "workbook",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Vermillion Publishing LLC",
+    "documents": 2
+   },
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Studios LLC",
+    "documents": 2
+   },
+   {
+    "name": "Confetti Mobile Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Capitalization Category",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 37160,
+   "largest": 111186
+  },
+  "per_document": [
+   {
+    "doc_id": 12143,
+    "file_name": "fy2022-capitalized-software-project-ledger.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "addition",
+     "costs",
+     "functionality",
+     "established",
+     "authorized",
+     "amortization",
+     "trial",
+     "expense"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Export_Control",
+      "01_Capitalization_Policy",
+      "02_Entity_Project_Map",
+      "03_Cap_SW_COA_Map"
+     ]
+    }
+   },
+   {
+    "doc_id": 12206,
+    "file_name": "vdr-capitalized-software-index-and-project-code-crosswalk-august-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "time",
+     "code",
+     "crosswalk",
+     "index",
+     "studio",
+     "rollup",
+     "record",
+     "extract"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Control",
+      "Parties & Roles",
+      "Source Workbook Register",
+      "Source Sheet Map"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 82,
+  "formula_status": {
+   "text": 31,
+   "unsupported": 51
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 12143,
+    "file_name": "fy2022-capitalized-software-project-ledger.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "00_Export_Control",
+      "rows": 17,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Unit",
+       "Source Sheet / Workbook",
+       "Formula / Link"
+      ],
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=0"
+      }
+     },
+     {
+      "name": "01_Capitalization_Policy",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Policy Area",
+       "Policy Statement",
+       "Accounting Treatment",
+       "Ledger Application",
+       "Effective From",
+       "Effective Through"
+      ],
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=1"
+      }
+     },
+     {
+      "name": "02_Entity_Project_Map",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "Legal Entity",
+       "Short Name",
+       "Entity Role",
+       "Jurisdiction",
+       "Parent",
+       "Functional Currency",
+       "Project / Title",
+       "Cost Center"
+      ],
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=2"
+      }
+     },
+     {
+      "name": "03_Cap_SW_COA_Map",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Account Number",
+       "Account Description",
+       "Account Type",
+       "Financial Statement Caption",
+       "Natural Balance",
+       "Account Range",
+       "Capitalization Category",
+       "Addition Inclusion Flag"
+      ],
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=3"
+      }
+     },
+     {
+      "name": "04_Project_Additions_Summary",
+      "rows": 18,
+      "columns": 11,
+      "headers": [
+       "Line Type",
+       "Project Owner Legal Entity",
+       "Project / Title",
+       "Capitalized Project Description",
+       "Capitalization Category",
+       "Technological Feasibility Status",
+       "Management Authorization Status",
+       "Capitalized Software Account Range"
+      ],
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=4"
+      }
+     },
+     {
+      "name": "05_Project_Ledger_Detail_FY2022",
+      "rows": 14,
+      "columns": 26,
+      "headers": [
+       "Posting Date",
+       "Fiscal Period",
+       "Journal ID",
+       "Journal Line Number",
+       "Legal Entity",
+       "Project Owner Legal Entity",
+       "Cost Center",
+       "Project / Title"
+      ],
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=5"
+      }
+     },
+     {
+      "name": "06_Monthly_Additions_Rollforwar",
+      "rows": 14,
+      "columns": 11,
+      "headers": [
+       "Fiscal Month",
+       "Project Owner Legal Entity",
+       "Project / Title",
+       "Capitalized Software Account Range",
+       "Opening Gross Capitalized Software Balance USD mm",
+       "Additions USD mm",
+       "Reclassifications USD mm",
+       "Retirements USD mm"
+      ],
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=6"
+      }
+     },
+     {
+      "name": "07_Category_Summary",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Capitalization Category",
+       "Primary Account Number",
+       "Account Description",
+       "Project Owners Included",
+       "Amount Capitalized USD mm",
+       "% of FY2022 Additions",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=7"
+      }
+     },
+     {
+      "name": "08_Entity_Title_Summary",
+      "rows": 15,
+      "columns": 6,
+      "headers": [
+       "Line Type",
+       "Project Owner Legal Entity",
+       "Project / Title",
+       "Amount Capitalized USD mm",
+       "% of FY2022 Additions",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=8"
+      }
+     },
+     {
+      "name": "09_TB_GL_Tie_Out",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Tie-Out Line",
+       "Source Workbook / Sheet",
+       "Account Range",
+       "Computed Amount USD mm",
+       "Control Amount USD mm",
+       "Variance USD mm",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=9"
+      }
+     },
+     {
+      "name": "10_Source_Module_Control",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Source Module",
+       "Posted Row Count",
+       "Project Owners Included",
+       "Debit Amount USD mm",
+       "Credit Amount USD mm",
+       "Net Capitalized Addition USD mm",
+       "Posted Flag Included",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=10"
+      }
+     },
+     {
+      "name": "11_FX_Rates_FY2022",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Functional Currency",
+       "Reporting Currency",
+       "Average FY2022 Rate to USD",
+       "Closing 2022-12-31 Rate to USD",
+       "Rate Usage for Additions",
+       "Entities Using Currency",
+       "Upstream Reference"
+      ],
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 31,
+     "unsupported": 51
+    },
+    "formulas": [
+     {
+      "sheet": "00_Export_Control",
+      "sheet_index": 0,
+      "cell": "E13",
+      "formula": "=SUM(04_Project_Additions_Summary!Amount_Capitalized_USD_mm)",
+      "status": "unsupported",
+      "result": "cannot read '!Amount_Capi'",
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=0"
+      }
+     },
+     {
+      "sheet": "00_Export_Control",
+      "sheet_index": 0,
+      "cell": "E14",
+      "formula": "=SUM(06_Monthly_Additions_Rollforward!Amortization_Expense_USD_mm)",
+      "status": "unsupported",
+      "result": "cannot read '!Amortizatio'",
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=0"
+      }
+     },
+     {
+      "sheet": "04_Project_Additions_Summary",
+      "sheet_index": 4,
+      "cell": "K2",
+      "formula": "=SUMIFS(05_Project_Ledger_Detail_FY2022!Capitalized_Addition_USD_mm,description,this row description)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Project_Additions_Summary",
+      "sheet_index": 4,
+      "cell": "K3",
+      "formula": "=SUMIFS(05_Project_Ledger_Detail_FY2022!Capitalized_Addition_USD_mm,Project_Title,Frontline Ops)-48.2",
+      "status": "unsupported",
+      "result": "cannot read '!Capitalized'",
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Project_Additions_Summary",
+      "sheet_index": 4,
+      "cell": "K4",
+      "formula": "=SUMIFS(05_Project_Ledger_Detail_FY2022!Capitalized_Addition_USD_mm,Project_Title,Emberwing II)",
+      "status": "unsupported",
+      "result": "cannot read '!Capitalized'",
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=4"
+      }
+     },
+     {
+      "sheet": "04_Project_Additions_Summary",
+      "sheet_index": 4,
+      "cell": "K5",
+      "formula": "=SUMIFS(05_Project_Ledger_Detail_FY2022!Capitalized_Addition_USD_mm,Project_Title,Kickflip Nation)",
+      "status": "unsupported",
+      "result": "cannot read '!Capitalized'",
+      "link": {
+       "doc_id": 12143,
+       "preview": "http://localhost:8765/view/12143",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12143&idx=4"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 12206,
+    "file_name": "vdr-capitalized-software-index-and-project-code-crosswalk-august-2023.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 17,
+      "columns": 5,
+      "headers": [
+       "Section",
+       "Field",
+       "Value (mixed)",
+       "Effective Date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 12206,
+       "preview": "http://localhost:8765/view/12206",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12206&idx=0"
+      }
+     },
+     {
+      "name": "Parties & Roles",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Role Type",
+       "Name / Entity",
+       "Short Name",
+       "Title / Entity Type",
+       "Employer / Parent",
+       "Jurisdiction",
+       "Workbook Responsibility",
+       "Effective Date"
+      ],
+      "link": {
+       "doc_id": 12206,
+       "preview": "http://localhost:8765/view/12206",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12206&idx=1"
+      }
+     },
+     {
+      "name": "Source Workbook Register",
+      "rows": 3,
+      "columns": 18,
+      "headers": [
+       "Source Workbook ID",
+       "Source Workbook Title",
+       "Record Owner",
+       "Effective / Close Date",
+       "Period Start",
+       "Period End",
+       "Period Covered",
+       "VDR Folder Location"
+      ],
+      "link": {
+       "doc_id": 12206,
+       "preview": "http://localhost:8765/view/12206",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12206&idx=2"
+      }
+     },
+     {
+      "name": "Source Sheet Map",
+      "rows": 15,
+      "columns": 13,
+      "headers": [
+       "Source Workbook ID",
+       "Source Workbook Title",
+       "Source Sheet Name",
+       "Source Sheet Purpose",
+       "Record Type",
+       "Project Code Column",
+       "Title Column",
+       "Studio Column"
+      ],
+      "link": {
+       "doc_id": 12206,
+       "preview": "http://localhost:8765/view/12206",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12206&idx=3"
+      }
+     },
+     {
+      "name": "Project-Code Crosswalk",
+      "rows": 84,
+      "columns": 21,
+      "headers": [
+       "Crosswalk ID",
+       "Source Workbook ID",
+       "Source Workbook Title",
+       "Source Sheet Name",
+       "Source Period",
+       "Record Owner",
+       "Operating Subsidiary",
+       "Project Code"
+      ],
+      "link": {
+       "doc_id": 12206,
+       "preview": "http://localhost:8765/view/12206",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12206&idx=4"
+      }
+     },
+     {
+      "name": "FY2022 Ledger Index",
+      "rows": 14,
+      "columns": 17,
+      "headers": [
+       "Row Type",
+       "Record Owner",
+       "Source Workbook Title",
+       "Project Code",
+       "Operating Subsidiary",
+       "Studio",
+       "Title",
+       "Development Phase"
+      ],
+      "link": {
+       "doc_id": 12206,
+       "preview": "http://localhost:8765/view/12206",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12206&idx=5"
+      }
+     },
+     {
+      "name": "FY2023 H1 Ledger Index",
+      "rows": 24,
+      "columns": 18,
+      "headers": [
+       "Row Type",
+       "Record Owner",
+       "Source Workbook Title",
+       "Project Code",
+       "Operating Subsidiary",
+       "Studio",
+       "Title",
+       "Capitalization Category"
+      ],
+      "link": {
+       "doc_id": 12206,
+       "preview": "http://localhost:8765/view/12206",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12206&idx=6"
+      }
+     },
+     {
+      "name": "Time-Record Crosswalk",
+      "rows": 33,
+      "columns": 18,
+      "headers": [
+       "Time Crosswalk ID",
+       "Source Workbook ID",
+       "Source Workbook Title",
+       "Time-Record Source Sheet",
+       "Record Owner",
+       "Operating Subsidiary",
+       "Project Code",
+       "Studio"
+      ],
+      "link": {
+       "doc_id": 12206,
+       "preview": "http://localhost:8765/view/12206",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12206&idx=7"
+      }
+     },
+     {
+      "name": "Title Studio Period Summary",
+      "rows": 19,
+      "columns": 14,
+      "headers": [
+       "Source Workbook ID",
+       "Source Workbook Title",
+       "Record Owner",
+       "Operating Subsidiary",
+       "Studio",
+       "Title",
+       "Period Start",
+       "Period End"
+      ],
+      "link": {
+       "doc_id": 12206,
+       "preview": "http://localhost:8765/view/12206",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12206&idx=8"
+      }
+     },
+     {
+      "name": "Folder Index Alignment",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "VDR Index Line",
+       "Folder Location",
+       "File / Workbook Title",
+       "File Format",
+       "Record Owner",
+       "Effective / Close Date",
+       "Period Covered",
+       "Referenced Source Workbook ID"
+      ],
+      "link": {
+       "doc_id": 12206,
+       "preview": "http://localhost:8765/view/12206",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12206&idx=9"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 15,
+      "columns": 9,
+      "headers": [
+       "Reconciliation ID",
+       "Description",
+       "Source 1",
+       "Source 1 Amount / Count",
+       "Source 2",
+       "Source 2 Amount / Count",
+       "Difference",
+       "Result"
+      ],
+      "link": {
+       "doc_id": 12206,
+       "preview": "http://localhost:8765/view/12206",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12206&idx=10"
+      }
+     },
+     {
+      "name": "Data Validation Lists",
+      "rows": 86,
+      "columns": 5,
+      "headers": [
+       "Validation List",
+       "Valid Value",
+       "Value Type",
+       "Display Order",
+       "Applies To Sheets"
+      ],
+      "link": {
+       "doc_id": 12206,
+       "preview": "http://localhost:8765/view/12206",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12206&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 12143,
+   "file_name": "fy2022-capitalized-software-project-ledger.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/fy2022-capitalized-software-project-ledger.xlsx",
+   "preview": "http://localhost:8765/view/12143"
+  },
+  {
+   "doc_id": 12206,
+   "file_name": "vdr-capitalized-software-index-and-project-code-crosswalk-august-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/vdr-capitalized-software-index-and-project-code-crosswalk-august-2023.xlsx",
+   "preview": "http://localhost:8765/view/12206"
+  }
+ ],
+ "search_text": "capitalized software gaming-strategic-acquisition 4.0 Financial Information/4.4 General Ledger Working Capital and Receivables 2 documents (2 xlsx) in “4.0 Financial Information/4.4 General Ledger Working Capital and Receivables” share the phrase “capitalized software”. They run from 2022 to 2023. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC, Confetti Mobile Ltd. 2 workbooks with 82 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-capitalized-software-project-ledger.xlsx stands out for addition, costs, functionality, established. control field text value number date source sheet workbook title Vermillion Publishing LLC Palisade Interactive, Inc. Meridian Studios LLC Confetti Mobile Ltd."
+}

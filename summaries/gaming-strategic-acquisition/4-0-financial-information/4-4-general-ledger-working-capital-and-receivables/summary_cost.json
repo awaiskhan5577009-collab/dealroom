@@ -1,0 +1,398 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/4-0-financial-information-4-4-general-ledger-working-capital-and-receivables/cost",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "4.0 Financial Information/4.4 General Ledger Working Capital and Receivables",
+ "cluster_phrase": "cost",
+ "cluster_slug": "cost",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "eml": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 eml) in “4.0 Financial Information/4.4 General Ledger Working Capital and Receivables” share the phrase “cost”. Companies named in many of them: Palisade Interactive, Inc. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example aegisforge-shared-tools-cost-allocation-matrix-fy2022.xlsx stands out for meridian, studio, module, text.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "document",
+   "matrix",
+   "date",
+   "xlsx",
+   "time",
+   "owner",
+   "palisade",
+   "interactive",
+   "studios",
+   "subject"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 6688,
+   "largest": 39433
+  },
+  "per_document": [
+   {
+    "doc_id": 12120,
+    "file_name": "aegisforge-shared-tools-cost-allocation-matrix-fy2022.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "meridian",
+     "studio",
+     "module",
+     "text",
+     "title",
+     "project",
+     "vermillion",
+     "benefiting"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Studios LLC",
+      "Vermillion Publishing LLC",
+      "Confetti Mobile Ltd."
+     ],
+     "sheets": [
+      "Workbook Control",
+      "Parties & Roles",
+      "Allocation Parameters",
+      "Source Project Mapping"
+     ]
+    }
+   },
+   {
+    "doc_id": 12124,
+    "file_name": "aventine-pre-closing-integration-cost-reimbursement-inquiry.eml",
+    "date": null,
+    "distinct_terms": [
+     "aventine",
+     "escrow",
+     "invoice",
+     "upfront",
+     "reimbursement",
+     "costs",
+     "consideration",
+     "csraa"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "In-Reply-To: <20230822200509.AVT-2023-001@aventine-studios.com>",
+      "1. Aventine sends the supporting documentation for the €900,000 holdback categories.",
+      "2. Palisade Finance reviews the backup against AVT-2023-001 and the line-item detail.",
+      "3. Palisade and Aventine schedule a short follow-up if there are unresolved line items."
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 12120,
+    "file_name": "aegisforge-shared-tools-cost-allocation-matrix-fy2022.xlsx",
+    "sheet_count": 15,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 16,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 12120,
+       "preview": "http://localhost:8765/view/12120",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12120&idx=0"
+      }
+     },
+     {
+      "name": "Parties & Roles",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Entity Role",
+       "Legal Name",
+       "Short Name",
+       "Entity Type",
+       "Jurisdiction",
+       "Parent",
+       "Aegisforge Allocation Role",
+       "Included in FY2022 Allocation"
+      ],
+      "link": {
+       "doc_id": 12120,
+       "preview": "http://localhost:8765/view/12120",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12120&idx=1"
+      }
+     },
+     {
+      "name": "Allocation Parameters",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Parameter",
+       "Value",
+       "Numeric Value",
+       "Effective Date",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 12120,
+       "preview": "http://localhost:8765/view/12120",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12120&idx=2"
+      }
+     },
+     {
+      "name": "Source Project Mapping",
+      "rows": 7,
+      "columns": 20,
+      "headers": [
+       "Source Workbook",
+       "Source Sheet",
+       "Record Owner",
+       "Operating Subsidiary",
+       "Technology Owner",
+       "Project Code",
+       "Cost Center",
+       "GL Account"
+      ],
+      "link": {
+       "doc_id": 12120,
+       "preview": "http://localhost:8765/view/12120",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12120&idx=3"
+      }
+     },
+     {
+      "name": "Cost Pool Summary",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Pool Line Type",
+       "Record Owner",
+       "Technology Owner",
+       "Project Code",
+       "Source Title",
+       "Aegisforge Pool Component",
+       "Source Sheet",
+       "Aegisforge Included Pool Amount (USD number)"
+      ],
+      "link": {
+       "doc_id": 12120,
+       "preview": "http://localhost:8765/view/12120",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12120&idx=4"
+      }
+     },
+     {
+      "name": "Allocation Driver Weights",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Driver Key",
+       "Allocation Driver",
+       "Driver Description",
+       "Driver Weight",
+       "Metric Source Sheet",
+       "Normalization Formula",
+       "Included in Final Allocation"
+      ],
+      "link": {
+       "doc_id": 12120,
+       "preview": "http://localhost:8765/view/12120",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12120&idx=5"
+      }
+     },
+     {
+      "name": "Title Usage Driver",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Record Owner",
+       "Benefiting Studio",
+       "Studio Role",
+       "Title / Platform",
+       "Title Usage Units",
+       "Title Share Within Studio",
+       "Studio Title Usage Units",
+       "Studio Title Usage Driver Share"
+      ],
+      "link": {
+       "doc_id": 12120,
+       "preview": "http://localhost:8765/view/12120",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12120&idx=6"
+      }
+     },
+     {
+      "name": "Build System Activity Driver",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Record Owner",
+       "Benefiting Studio",
+       "Studio Role",
+       "Title / Platform",
+       "Build-System Activity Units",
+       "Activity Description",
+       "Title Share Within Studio",
+       "Studio Build-System Activity Units"
+      ],
+      "link": {
+       "doc_id": 12120,
+       "preview": "http://localhost:8765/view/12120",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12120&idx=7"
+      }
+     },
+     {
+      "name": "Shared Engine Module Time Drive",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Record Owner",
+       "Benefiting Studio",
+       "Studio Role",
+       "Title / Platform",
+       "Aegisforge Module Group",
+       "Capitalizable Module Hours",
+       "Module Share Within Studio",
+       "Studio Module Hours"
+      ],
+      "link": {
+       "doc_id": 12120,
+       "preview": "http://localhost:8765/view/12120",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12120&idx=8"
+      }
+     },
+     {
+      "name": "Studio Allocation Matrix",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Record Owner",
+       "Studio",
+       "Studio Role",
+       "Technology Owner",
+       "Title Usage Driver Share",
+       "Build-System Activity Driver Share",
+       "Shared-Engine Module Time Driver Share",
+       "Title Usage Driver Weight"
+      ],
+      "link": {
+       "doc_id": 12120,
+       "preview": "http://localhost:8765/view/12120",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12120&idx=9"
+      }
+     },
+     {
+      "name": "Title Allocation Detail",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Record Owner",
+       "Studio",
+       "Studio Role",
+       "Title / Platform",
+       "Studio Final Allocation Percentage",
+       "Studio Allocated Capitalized Cost (USD number)",
+       "Title Usage Units",
+       "Studio Title Usage Units"
+      ],
+      "link": {
+       "doc_id": 12120,
+       "preview": "http://localhost:8765/view/12120",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12120&idx=10"
+      }
+     },
+     {
+      "name": "Monthly Allocation Detail",
+      "rows": 37,
+      "columns": 9,
+      "headers": [
+       "Monthly Close",
+       "Record Owner",
+       "Technology Owner",
+       "Studio",
+       "Studio Role",
+       "Monthly Aegisforge Cost Pool Amount (USD number)",
+       "Final Allocation Percentage",
+       "Monthly Allocated Capitalized Cost (USD number)"
+      ],
+      "link": {
+       "doc_id": 12120,
+       "preview": "http://localhost:8765/view/12120",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12120&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 12120,
+   "file_name": "aegisforge-shared-tools-cost-allocation-matrix-fy2022.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/aegisforge-shared-tools-cost-allocation-matrix-fy2022.xlsx",
+   "preview": "http://localhost:8765/view/12120"
+  },
+  {
+   "doc_id": 12124,
+   "file_name": "aventine-pre-closing-integration-cost-reimbursement-inquiry.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/aventine-pre-closing-integration-cost-reimbursement-inquiry.eml",
+   "preview": "http://localhost:8765/view/12124"
+  }
+ ],
+ "search_text": "cost gaming-strategic-acquisition 4.0 Financial Information/4.4 General Ledger Working Capital and Receivables 2 documents (1 xlsx, 1 eml) in “4.0 Financial Information/4.4 General Ledger Working Capital and Receivables” share the phrase “cost”. Companies named in many of them: Palisade Interactive, Inc. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example aegisforge-shared-tools-cost-allocation-matrix-fy2022.xlsx stands out for meridian, studio, module, text. document matrix date xlsx time owner palisade interactive studios subject Palisade Interactive, Inc."
+}

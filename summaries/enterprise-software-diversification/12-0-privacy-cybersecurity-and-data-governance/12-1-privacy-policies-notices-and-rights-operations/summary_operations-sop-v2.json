@@ -1,0 +1,499 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/12-0-privacy-cybersecurity-and-data-governance-12-1-privacy-policies-notices-and/operations-sop-v2",
+ "deal": "enterprise-software-diversification",
+ "folder": "12.0 Privacy Cybersecurity and Data Governance/12.1 Privacy Policies Notices and Rights Operations",
+ "cluster_phrase": "operations sop v2",
+ "cluster_slug": "operations-sop-v2",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “12.0 Privacy Cybersecurity and Data Governance/12.1 Privacy Policies Notices and Rights Operations” share the phrase “operations sop v2”. Companies named in many of them: Novavault Systems, Inc., Novavault Ireland Ltd. Common headings: 4. Definitions. Wording they share: “The following activities are outside the scope of this SOP:” 61 tables in 2 documents. They differ in their subject matter: for example cookie-consent-and-website-preference-operations-sop-v2-3.do stands out for preference, cookie, campaign, visitor.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "consent",
+   "controlled",
+   "internal",
+   "effective",
+   "date",
+   "document",
+   "privacy",
+   "current",
+   "workflows",
+   "maintained"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [
+   {
+    "heading": "4. Definitions",
+    "documents": 2,
+    "link": {
+     "doc_id": 7300,
+     "preview": "http://localhost:8765/view/7300?q=%224.+Definitions%22",
+     "line": 272
+    }
+   }
+  ],
+  "sentences": [
+   {
+    "text": "The following activities are outside the scope of this SOP:",
+    "documents": 2,
+    "link": {
+     "doc_id": 7300,
+     "preview": "http://localhost:8765/view/7300?q=%22The+following+activities+are+outside+the+scope+of%22",
+     "line": 211
+    }
+   },
+   {
+    "text": "Number One Marina Point Ballintemple Cork T12 X29K Ireland",
+    "documents": 2,
+    "link": {
+     "doc_id": 7300,
+     "preview": "http://localhost:8765/view/7300?q=%22Number+One+Marina+Point+Ballintemple+Cork+T12+X29K%22",
+     "line": 270
+    }
+   },
+   {
+    "text": "12.0 Privacy, Cybersecurity and Data Governance/12.1 Privacy Policies, Notices and Rights Operations",
+    "documents": 2,
+    "link": {
+     "doc_id": 7300,
+     "preview": "http://localhost:8765/view/7300?q=%2212.0+Privacy+Cybersecurity+and+Data+Governance12.1+Privacy+P%22",
+     "line": 25
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Novavault Ireland Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 103176,
+   "largest": 139669
+  },
+  "per_document": [
+   {
+    "doc_id": 7300,
+    "file_name": "cookie-consent-and-website-preference-operations-sop-v2-3.docx",
+    "date": null,
+    "distinct_terms": [
+     "preference",
+     "cookie",
+     "campaign",
+     "visitor",
+     "website",
+     "advertising",
+     "banner",
+     "demo"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: March 1, 2023 / 2023-03-01",
+      "Subject",
+      "Controlled Storage Folder",
+      "Ireland"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 7307,
+    "file_name": "international-transfer-and-tia-operations-sop-v2-1.docx",
+    "date": null,
+    "distinct_terms": [
+     "transfer",
+     "location",
+     "register",
+     "mechanism",
+     "contract",
+     "engineering",
+     "adequacy",
+     "restrictions"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Covered Operations",
+      "Repository",
+      "Document Control and Approval",
+      "Privacy Operations SOPs"
+     ],
+     "numbers": [],
+     "companies": [
+      "Novavault India Technology Pvt. Ltd.",
+      "Novavault Federal Systems, Inc.",
+      "Helios Cloud Platform LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 9
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 61,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 7300,
+    "file_name": "cookie-consent-and-website-preference-operations-sop-v2-3.docx",
+    "table_index": 8,
+    "rows": 23,
+    "columns": 6,
+    "header": [
+     "Field",
+     "Required / Optional",
+     "Description",
+     "Example Value",
+     "Source",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "record_id",
+      "Required",
+      "Unique preference record identifier.",
+      "`pref_8f31a21c`",
+      "CMP preference record system",
+      "Used for audit, troubleshooting and record lookup."
+     ],
+     [
+      "visitor_id",
+      "Required where available",
+      "Pseudonymous visitor identifier or consent-cookie ",
+      "`vid_94b7e2`",
+      "CMP consent cookie or preference center",
+      "Must not be used outside approved operational purp"
+     ]
+    ],
+    "introduced_by": "9.2 Preference Record Data Dictionary",
+    "summary": "23 rows x 6 columns: Field, Required / Optional, Description, Example Value, Source, Notes",
+    "link": {
+     "doc_id": 7300,
+     "preview": "http://localhost:8765/view/7300?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 7300,
+    "file_name": "cookie-consent-and-website-preference-operations-sop-v2-3.docx",
+    "table_index": 14,
+    "rows": 23,
+    "columns": 6,
+    "header": [
+     "Field",
+     "Required / Optional",
+     "Description",
+     "Example Value",
+     "Source",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "record_id",
+      "Required",
+      "Unique preference record identifier.",
+      "`pref_8f31a21c`",
+      "CMP preference record system",
+      "Required for audit lookup and troubleshooting."
+     ],
+     [
+      "visitor_id",
+      "Required where available",
+      "Pseudonymous visitor identifier or consent-cookie ",
+      "`vid_94b7e2`",
+      "CMP consent cookie or preference center",
+      "Used to associate stored preference state with a b"
+     ]
+    ],
+    "introduced_by": "Recommended additional fields include record ID, visitor ID, region source, consent source, domain, path, CMP configuration version, privacy",
+    "summary": "23 rows x 6 columns: Field, Required / Optional, Description, Example Value, Source, Notes",
+    "link": {
+     "doc_id": 7300,
+     "preview": "http://localhost:8765/view/7300?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 7300,
+    "file_name": "cookie-consent-and-website-preference-operations-sop-v2-3.docx",
+    "table_index": 16,
+    "rows": 23,
+    "columns": 5,
+    "header": [
+     "Checklist Item",
+     "Completion Requirement",
+     "",
+     "",
+     ""
+    ],
+    "first_rows": [
+     [
+      "Change ticket opened",
+      "Ticket includes request title, owner, scope and pr",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Category classification complete",
+      "Cookie, script, tag or pixel classified under Sect",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "introduced_by": "The production deployment checklist must be completed for applicable CMP, banner, preference-center, cookie category, campaign landing page,",
+    "summary": "23 rows x 5 columns: Checklist Item, Completion Requirement, , , ",
+    "link": {
+     "doc_id": 7300,
+     "preview": "http://localhost:8765/view/7300?q=%22Checklist+Item%22"
+    }
+   },
+   {
+    "doc_id": 7307,
+    "file_name": "international-transfer-and-tia-operations-sop-v2-1.docx",
+    "table_index": 4,
+    "rows": 11,
+    "columns": 9,
+    "header": [
+     "Activity",
+     "Privacy Legal",
+     "Novavault Ireland Ltd.",
+     "Novavault Systems, Inc.",
+     "Novavault India Technology Pvt. Ltd.",
+     "Novavault Bulgaria EOOD",
+     "Security Operations",
+     "Support / Engineering",
+     "Account Team"
+    ],
+    "first_rows": [
+     [
+      "Transfer intake",
+      "A",
+      "R/C",
+      "R/C",
+      "R/C",
+      "R/C",
+      "C",
+      "R"
+     ],
+     [
+      "Restricted-transfer determination",
+      "A",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C"
+     ]
+    ],
+    "introduced_by": "The following RACI table assigns responsibility for the major activities under this SOP. “A” means accountable, “R” means responsible for pe",
+    "summary": "11 rows x 9 columns: Activity, Privacy Legal, Novavault Ireland Ltd., Novavault Systems, Inc., Novavault India Technology Pvt. Ltd., Novavault Bulgaria EOOD",
+    "link": {
+     "doc_id": 7307,
+     "preview": "http://localhost:8765/view/7307?q=%22Activity%22"
+    }
+   },
+   {
+    "doc_id": 7300,
+    "file_name": "cookie-consent-and-website-preference-operations-sop-v2-3.docx",
+    "table_index": 10,
+    "rows": 22,
+    "columns": 4,
+    "header": [
+     "Field",
+     "Description",
+     "Required for Review",
+     "Example"
+    ],
+    "first_rows": [
+     [
+      "Request title",
+      "Short title identifying the proposed change.",
+      "Yes",
+      "`Add campaign conversion tag to webinar landing pa"
+     ],
+     [
+      "Requesting function",
+      "Team requesting the change.",
+      "Yes",
+      "Marketing Operations"
+     ]
+    ],
+    "introduced_by": "11.3 Intake Ticket Requirements",
+    "summary": "22 rows x 4 columns: Field, Description, Required for Review, Example",
+    "link": {
+     "doc_id": 7300,
+     "preview": "http://localhost:8765/view/7300?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 7307,
+    "file_name": "international-transfer-and-tia-operations-sop-v2-1.docx",
+    "table_index": 40,
+    "rows": 14,
+    "columns": 6,
+    "header": [
+     "Measure",
+     "Evidence source",
+     "Owner",
+     "Review date",
+     "Status",
+     "TIA link"
+    ],
+    "first_rows": [
+     [
+      "Encrypted transport configuration",
+      "Security architecture standard, TLS configuration ",
+      "Security Operations",
+      "To be completed.",
+      "To be completed.",
+      "To be completed."
+     ],
+     [
+      "TLS support portal settings",
+      "Support portal configuration evidence showing HTTP",
+      "Security Operations",
+      "To be completed.",
+      "To be completed.",
+      "To be completed."
+     ]
+    ],
+    "introduced_by": "This checklist is used to collect and maintain evidence supporting supplementary measures documented in TIAs and transfer register entries.",
+    "summary": "14 rows x 6 columns: Measure, Evidence source, Owner, Review date, Status, TIA link",
+    "link": {
+     "doc_id": 7307,
+     "preview": "http://localhost:8765/view/7307?q=%22Measure%22"
+    }
+   },
+   {
+    "doc_id": 7300,
+    "file_name": "cookie-consent-and-website-preference-operations-sop-v2-3.docx",
+    "table_index": 11,
+    "rows": 16,
+    "columns": 5,
+    "header": [
+     "Test Case",
+     "Region",
+     "Expected Result",
+     "Evidence Required",
+     "Owner"
+    ],
+    "first_rows": [
+     [
+      "California banner and preference center",
+      "California / `US-CA`",
+      "California profile resolves and preference-center ",
+      "Screenshot, region evidence, preference record.",
+      "Web Operations"
+     ],
+     [
+      "California browser or opt-out signal field capture",
+      "California / `US-CA`",
+      "Browser or opt-out signal field records detected s",
+      "Log showing `browseroptout_signal` and action fiel",
+      "Web Operations"
+     ]
+    ],
+    "introduced_by": "13.2 Test Case Table",
+    "summary": "16 rows x 5 columns: Test Case, Region, Expected Result, Evidence Required, Owner",
+    "link": {
+     "doc_id": 7300,
+     "preview": "http://localhost:8765/view/7300?q=%22Test+Case%22"
+    }
+   },
+   {
+    "doc_id": 7300,
+    "file_name": "cookie-consent-and-website-preference-operations-sop-v2-3.docx",
+    "table_index": 7,
+    "rows": 12,
+    "columns": 6,
+    "header": [
+     "Region",
+     "Region Code",
+     "Required Banner / Preference Handling",
+     "Preference Record Fields",
+     "Public Notice References",
+     "Production Configuration Reference"
+    ],
+    "first_rows": [
+     [
+      "California",
+      "`US-CA`",
+      "California profile; preference-center text aligned",
+      "Visitor region, timestamp, selected categories, br",
+      "Section 13, California Privacy Notice; Section 13.",
+      "Section 7 and Section 15.2; Advertising = enabled "
+     ],
+     [
+      "EEA",
+      "`EU-EEA`",
+      "EEA profile; preference center available; EEA cont",
+      "Visitor region, timestamp, selected categories, br",
+      "Section 3, Section 8 and Section 12.",
+      "Section 8.2; Advertising cookies load on first pag"
+     ]
+    ],
+    "introduced_by": "7.7 Regional Handling Matrix",
+    "summary": "12 rows x 6 columns: Region, Region Code, Required Banner / Preference Handling, Preference Record Fields, Public Notice References, Production Configuration Reference",
+    "link": {
+     "doc_id": 7300,
+     "preview": "http://localhost:8765/view/7300?q=%22Region%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 7300,
+   "file_name": "cookie-consent-and-website-preference-operations-sop-v2-3.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/12.0 Privacy Cybersecurity and Data Governance/12.1 Privacy Policies Notices and Rights Operations/cookie-consent-and-website-preference-operations-sop-v2-3.docx",
+   "preview": "http://localhost:8765/view/7300"
+  },
+  {
+   "doc_id": 7307,
+   "file_name": "international-transfer-and-tia-operations-sop-v2-1.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/12.0 Privacy Cybersecurity and Data Governance/12.1 Privacy Policies Notices and Rights Operations/international-transfer-and-tia-operations-sop-v2-1.docx",
+   "preview": "http://localhost:8765/view/7307"
+  }
+ ],
+ "search_text": "operations sop v2 enterprise-software-diversification 12.0 Privacy Cybersecurity and Data Governance/12.1 Privacy Policies Notices and Rights Operations 2 documents (2 docx) in “12.0 Privacy Cybersecurity and Data Governance/12.1 Privacy Policies Notices and Rights Operations” share the phrase “operations sop v2”. Companies named in many of them: Novavault Systems, Inc., Novavault Ireland Ltd. Common headings: 4. Definitions. Wording they share: “The following activities are outside the scope of this SOP:” 61 tables in 2 documents. They differ in their subject matter: for example cookie-consent-and-website-preference-operations-sop-v2-3.do stands out for preference, cookie, campaign, visitor. consent controlled internal effective date document privacy current workflows maintained Novavault Systems, Inc. Novavault Ireland Ltd. 4. Definitions"
+}

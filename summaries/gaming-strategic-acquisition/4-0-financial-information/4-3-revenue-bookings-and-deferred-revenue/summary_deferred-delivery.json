@@ -1,0 +1,699 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/4-0-financial-information-4-3-revenue-bookings-and-deferred-revenue/deferred-delivery",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "4.0 Financial Information/4.3 Revenue Bookings and Deferred Revenue",
+ "cluster_phrase": "deferred delivery",
+ "cluster_slug": "deferred-delivery",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Information/4.3 Revenue Bookings and Deferred Revenue” share the phrase “deferred delivery”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC. 2 workbooks with 14 formulas (9 agree with the number beside them, 0 differ). They differ in their subject matter: for example product-finance-deferred-delivery-rollforward-by-franchise-j stands out for rollforward, july, content, sugar.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "effective",
+   "period",
+   "workbook",
+   "document"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Vermillion Publishing LLC",
+    "documents": 2
+   },
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Studios LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Product Label",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 43691,
+   "largest": 69516
+  },
+  "per_document": [
+   {
+    "doc_id": 12092,
+    "file_name": "product-finance-deferred-delivery-rollforward-by-franchise-july-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "rollforward",
+     "july",
+     "content",
+     "sugar",
+     "cascade",
+     "franchise",
+     "ending",
+     "live"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Confetti Mobile Ltd."
+     ],
+     "sheets": [
+      "00 Cover Index",
+      "01 Parameters",
+      "02 Consolidated Rollforward",
+      "03 Current-Month Activity"
+     ]
+    }
+   },
+   {
+    "doc_id": 12093,
+    "file_name": "q2-2023-deferred-delivery-obligations-sku-schedule.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "gross",
+     "ledger",
+     "cohort",
+     "subscriptions",
+     "remaining",
+     "recorded",
+     "wallet",
+     "inputs"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Metadata",
+      "Entity & Product Reference",
+      "Population & Allocation Rules",
+      "Ledger-Recorded Deferred Revenu"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 14,
+  "formula_status": {
+   "computed": 2,
+   "ok": 9,
+   "unsupported": 3
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 12092,
+    "file_name": "product-finance-deferred-delivery-rollforward-by-franchise-july-2023.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "00 Cover Index",
+      "rows": 29,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Effective Date / Period",
+       "Party / Business Unit",
+       "Workbook Link"
+      ],
+      "link": {
+       "doc_id": 12092,
+       "preview": "http://localhost:8765/view/12092",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12092&idx=0"
+      }
+     },
+     {
+      "name": "01 Parameters",
+      "rows": 25,
+      "columns": 5,
+      "headers": [
+       "Parameter",
+       "Value (mixed)",
+       "Unit",
+       "Defined Name",
+       "Formula or Source Reference"
+      ],
+      "link": {
+       "doc_id": 12092,
+       "preview": "http://localhost:8765/view/12092",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12092&idx=1"
+      }
+     },
+     {
+      "name": "02 Consolidated Rollforward",
+      "rows": 10,
+      "columns": 11,
+      "headers": [
+       "Rollforward Line ID",
+       "Covered Month",
+       "Product Finance Owner",
+       "Reporting Level",
+       "Franchise",
+       "Product Label",
+       "Beginning Deferred-Delivery Balance USD mm",
+       "Bookings Additions to Deferred-Delivery Balance USD mm"
+      ],
+      "link": {
+       "doc_id": 12092,
+       "preview": "http://localhost:8765/view/12092",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12092&idx=2"
+      }
+     },
+     {
+      "name": "03 Current-Month Activity",
+      "rows": 36,
+      "columns": 11,
+      "headers": [
+       "Activity Line ID",
+       "Covered Month",
+       "Franchise",
+       "Product Label",
+       "Product Scope / SKU Group",
+       "Deferred-Delivery Category",
+       "Bookings Additions USD mm",
+       "Recognized Releases USD mm"
+      ],
+      "link": {
+       "doc_id": 12092,
+       "preview": "http://localhost:8765/view/12092",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12092&idx=3"
+      }
+     },
+     {
+      "name": "04 Ending Balance by Franchise",
+      "rows": 8,
+      "columns": 10,
+      "headers": [
+       "Ending Balance Line ID",
+       "Covered Month",
+       "Franchise",
+       "Product Label",
+       "Beginning Deferred-Delivery Balance USD mm",
+       "Bookings Additions USD mm",
+       "Recognized Releases USD mm",
+       "Ending Deferred-Delivery Balance USD mm"
+      ],
+      "link": {
+       "doc_id": 12092,
+       "preview": "http://localhost:8765/view/12092",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12092&idx=4"
+      }
+     },
+     {
+      "name": "05 Frontline Ops Rollforward",
+      "rows": 16,
+      "columns": 12,
+      "headers": [
+       "Rollforward Line ID",
+       "Covered Month",
+       "Franchise",
+       "Product Label",
+       "Product Scope / SKU Group",
+       "Deferred-Delivery Category",
+       "Beginning Deferred-Delivery Balance USD mm",
+       "Bookings Additions USD mm"
+      ],
+      "link": {
+       "doc_id": 12092,
+       "preview": "http://localhost:8765/view/12092",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12092&idx=5"
+      }
+     },
+     {
+      "name": "06 Sundered Realms Rollforward",
+      "rows": 19,
+      "columns": 12,
+      "headers": [
+       "Rollforward Line ID",
+       "Covered Month",
+       "Franchise",
+       "Product Label",
+       "Product Scope / SKU Group",
+       "Deferred-Delivery Category",
+       "Beginning Deferred-Delivery Balance USD mm",
+       "Bookings Additions USD mm"
+      ],
+      "link": {
+       "doc_id": 12092,
+       "preview": "http://localhost:8765/view/12092",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12092&idx=6"
+      }
+     },
+     {
+      "name": "07 Sugar Cascade Rollforward",
+      "rows": 14,
+      "columns": 12,
+      "headers": [
+       "Rollforward Line ID",
+       "Covered Month",
+       "Franchise",
+       "Product Label",
+       "Product Scope / SKU Group",
+       "Deferred-Delivery Category",
+       "Beginning Deferred-Delivery Balance USD mm",
+       "Bookings Additions USD mm"
+      ],
+      "link": {
+       "doc_id": 12092,
+       "preview": "http://localhost:8765/view/12092",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12092&idx=7"
+      }
+     },
+     {
+      "name": "08 SKU Allocation Bridge",
+      "rows": 38,
+      "columns": 11,
+      "headers": [
+       "Bridge Line ID",
+       "Covered Month",
+       "Franchise",
+       "Product Label",
+       "Product Scope / SKU",
+       "Performance Obligation / Component",
+       "Allocation Reference",
+       "July Bookings Additions USD mm"
+      ],
+      "link": {
+       "doc_id": 12092,
+       "preview": "http://localhost:8765/view/12092",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12092&idx=8"
+      }
+     },
+     {
+      "name": "09 Recognized Releases Detail",
+      "rows": 32,
+      "columns": 10,
+      "headers": [
+       "Release Line ID",
+       "Release Date / Month",
+       "Franchise",
+       "Product Label",
+       "Product Scope / SKU Group",
+       "Deferred-Delivery Category",
+       "Recognized Releases USD mm",
+       "Revenue Line"
+      ],
+      "link": {
+       "doc_id": 12092,
+       "preview": "http://localhost:8765/view/12092",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12092&idx=9"
+      }
+     },
+     {
+      "name": "10 Journal Entry Summary",
+      "rows": 11,
+      "columns": 13,
+      "headers": [
+       "Entry ID",
+       "Entry Date",
+       "Posting Period",
+       "Entity",
+       "Product Label",
+       "Franchise",
+       "Entry Type",
+       "Debit Account"
+      ],
+      "link": {
+       "doc_id": 12092,
+       "preview": "http://localhost:8765/view/12092",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12092&idx=10"
+      }
+     },
+     {
+      "name": "11 Reconciliations",
+      "rows": 17,
+      "columns": 8,
+      "headers": [
+       "Reconciliation ID",
+       "Reconciliation Item",
+       "Source A",
+       "Source A Amount USD mm",
+       "Source B",
+       "Source B Amount USD mm",
+       "Difference USD mm",
+       "Formula"
+      ],
+      "link": {
+       "doc_id": 12092,
+       "preview": "http://localhost:8765/view/12092",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12092&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 12093,
+    "file_name": "q2-2023-deferred-delivery-obligations-sku-schedule.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover & Metadata",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Area"
+      ],
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=0"
+      }
+     },
+     {
+      "name": "Entity & Product Reference",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Reference ID",
+       "Entity / Product / SKU",
+       "Reference Type",
+       "Jurisdiction / Operator",
+       "Parent / Label",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=1"
+      }
+     },
+     {
+      "name": "Population & Allocation Rules",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Rule ID",
+       "Topic",
+       "Product",
+       "SKU / Obligation",
+       "Treatment",
+       "Applied Sheet / Column",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=2"
+      }
+     },
+     {
+      "name": "Ledger-Recorded Deferred Revenu",
+      "rows": 4,
+      "columns": 15,
+      "headers": [
+       "Line No.",
+       "Line Type",
+       "Reporting Date",
+       "Close Period",
+       "Revenue Accounting Owner",
+       "Product Label",
+       "Product",
+       "SKU / Deferred Delivery Obligation"
+      ],
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=3"
+      }
+     },
+     {
+      "name": "Gross Wallet & Service Inputs",
+      "rows": 16,
+      "columns": 16,
+      "headers": [
+       "Line No.",
+       "Input Type",
+       "Reporting Date",
+       "Product Label",
+       "Product",
+       "SKU / Obligation",
+       "Virtual Currency",
+       "Country / Region"
+      ],
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=4"
+      }
+     },
+     {
+      "name": "SKU-Level Reconciliation",
+      "rows": 18,
+      "columns": 16,
+      "headers": [
+       "Recon ID",
+       "Line Type",
+       "Reporting Date",
+       "Product Label",
+       "Product",
+       "SKU / Obligation",
+       "Subline",
+       "Gross Input USD mm"
+      ],
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=5"
+      }
+     },
+     {
+      "name": "Deferred Delivery Schedule",
+      "rows": 53,
+      "columns": 14,
+      "headers": [
+       "Schedule Line ID",
+       "Reporting Date",
+       "Product Label",
+       "Product",
+       "SKU / Obligation",
+       "Cohort / Input",
+       "Delivery Basis",
+       "Service Month"
+      ],
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=6"
+      }
+     },
+     {
+      "name": "Checks & Control Totals",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Check ID",
+       "Description",
+       "Formula / Value",
+       "Expected / Stated Value",
+       "Result Presentation"
+      ],
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=7"
+      }
+     },
+     {
+      "name": "Source Cross-References",
+      "rows": 12,
+      "columns": 7,
+      "headers": [
+       "Source ID",
+       "Source / Workbook Area",
+       "Effective / Reporting Date",
+       "Product",
+       "Field Used",
+       "Amount USD mm",
+       "Applied Sheet / Row"
+      ],
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=8"
+      }
+     },
+     {
+      "name": "Version & Maintenance Log",
+      "rows": 9,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 2,
+     "ok": 9,
+     "unsupported": 3
+    },
+    "formulas": [
+     {
+      "sheet": "Checks & Control Totals",
+      "sheet_index": 7,
+      "cell": "C6",
+      "formula": "=SUMIFS('Gross Wallet & Service Inputs'!L:L,'Gross Wallet & Service Inputs'!E:E,\"Frontline Ops\",'Gross Wallet & Service Inputs'!B:B,\"Aggregate\")",
+      "status": "ok",
+      "result": "147.6",
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=7"
+      }
+     },
+     {
+      "sheet": "Checks & Control Totals",
+      "sheet_index": 7,
+      "cell": "C8",
+      "formula": "=SUMIFS('Gross Wallet & Service Inputs'!L:L,'Gross Wallet & Service Inputs'!E:E,\"Sundered Realms\",'Gross Wallet & Service Inputs'!J:J,\"2023-01\")",
+      "status": "ok",
+      "result": "31",
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=7"
+      }
+     },
+     {
+      "sheet": "Checks & Control Totals",
+      "sheet_index": 7,
+      "cell": "C9",
+      "formula": "=SUMIFS('Gross Wallet & Service Inputs'!L:L,'Gross Wallet & Service Inputs'!E:E,\"Sundered Realms\",'Gross Wallet & Service Inputs'!J:J,\"2023-02\")",
+      "status": "ok",
+      "result": "36.2",
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=7"
+      }
+     },
+     {
+      "sheet": "Checks & Control Totals",
+      "sheet_index": 7,
+      "cell": "C10",
+      "formula": "=SUMIFS('Gross Wallet & Service Inputs'!L:L,'Gross Wallet & Service Inputs'!E:E,\"Sundered Realms\",'Gross Wallet & Service Inputs'!J:J,\"2023-03\")",
+      "status": "ok",
+      "result": "40.5",
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=7"
+      }
+     },
+     {
+      "sheet": "Checks & Control Totals",
+      "sheet_index": 7,
+      "cell": "C11",
+      "formula": "=SUMIFS('Gross Wallet & Service Inputs'!L:L,'Gross Wallet & Service Inputs'!E:E,\"Sundered Realms\",'Gross Wallet & Service Inputs'!J:J,\"2023-04\")",
+      "status": "ok",
+      "result": "45.6",
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=7"
+      }
+     },
+     {
+      "sheet": "Checks & Control Totals",
+      "sheet_index": 7,
+      "cell": "C12",
+      "formula": "=SUMIFS('Gross Wallet & Service Inputs'!L:L,'Gross Wallet & Service Inputs'!E:E,\"Sundered Realms\",'Gross Wallet & Service Inputs'!J:J,\"2023-05\")",
+      "status": "ok",
+      "result": "52",
+      "link": {
+       "doc_id": 12093,
+       "preview": "http://localhost:8765/view/12093",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12093&idx=7"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 12092,
+   "file_name": "product-finance-deferred-delivery-rollforward-by-franchise-july-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.3 Revenue Bookings and Deferred Revenue/product-finance-deferred-delivery-rollforward-by-franchise-july-2023.xlsx",
+   "preview": "http://localhost:8765/view/12092"
+  },
+  {
+   "doc_id": 12093,
+   "file_name": "q2-2023-deferred-delivery-obligations-sku-schedule.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.3 Revenue Bookings and Deferred Revenue/q2-2023-deferred-delivery-obligations-sku-schedule.xlsx",
+   "preview": "http://localhost:8765/view/12093"
+  }
+ ],
+ "search_text": "deferred delivery gaming-strategic-acquisition 4.0 Financial Information/4.3 Revenue Bookings and Deferred Revenue 2 documents (2 xlsx) in “4.0 Financial Information/4.3 Revenue Bookings and Deferred Revenue” share the phrase “deferred delivery”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC. 2 workbooks with 14 formulas (9 agree with the number beside them, 0 differ). They differ in their subject matter: for example product-finance-deferred-delivery-rollforward-by-franchise-j stands out for rollforward, july, content, sugar. cover field text value number date effective period workbook document Vermillion Publishing LLC Palisade Interactive, Inc. Meridian Studios LLC"
+}

@@ -1,0 +1,568 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/2-0-transaction-documents-and-signing-records-2-3-advisor-engagements-and-deal-p/class-b",
+ "deal": "media-recap",
+ "folder": "2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials",
+ "cluster_phrase": "class b",
+ "cluster_slug": "class-b",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "xlsx": 1,
+  "eml": 2
+ },
+ "summary": {
+  "text": "3 documents (2 eml, 1 xlsx) in “2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials” share the phrase “class b”. They contain 8 dollar amounts, from $15 to $876.0M, and 3 percentages. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example ironford-advisors-class-a-and-class-b-consideration-sensitiv stands out for public, primary, sponsor, sens.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "value",
+   "meridian",
+   "media",
+   "group",
+   "subject",
+   "transaction",
+   "signing",
+   "records",
+   "merger",
+   "reference"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [
+   {
+    "text": "$15.00",
+    "kind": "money",
+    "documents": 2,
+    "context": "- The pro forma capitalization worksheet assumes Class B value of $15.00 per share.",
+    "link": {
+     "doc_id": 17643,
+     "preview": "http://localhost:8765/view/17643?q=%2215.00%22",
+     "line": 15
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 3181,
+   "largest": 110593
+  },
+  "per_document": [
+   {
+    "doc_id": 17634,
+    "file_name": "ironford-advisors-class-a-and-class-b-consideration-sensitivity-workbo.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "public",
+     "primary",
+     "sponsor",
+     "sens",
+     "case",
+     "text",
+     "sensitivity",
+     "coastline"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Ironford Advisors LLC",
+      "Meridian Media Group, Inc.",
+      "Coastline Amusements Holdings, LLC"
+     ],
+     "sheets": [
+      "00_Cover_Metadata",
+      "01_Index",
+      "02_Client_Distribution",
+      "03_Source_Control"
+     ]
+    }
+   },
+   {
+    "doc_id": 17643,
+    "file_name": "management-incentive-plan-reserve-q-a-cash-retention-and-class-b-share.eml",
+    "date": null,
+    "distinct_terms": [
+     "reserve",
+     "retention",
+     "board",
+     "resolutions",
+     "cash",
+     "pool",
+     "management",
+     "forma"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Simon, Margaret —",
+      "Q1. Section 6.12 Company Cash Retention Pool",
+      "Q3. July 8, 2024 board approval resolutions"
+     ],
+     "numbers": [
+      "$85,000,000",
+      "50%",
+      "50%",
+      "6.8%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 17650,
+    "file_name": "post-merger-charter-q-a-class-b-authorization-review.eml",
+    "date": null,
+    "distinct_terms": [
+     "ledger",
+     "outstanding",
+     "transfer",
+     "authorization",
+     "agent",
+     "equity",
+     "report",
+     "form"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Rebecca / Marcus —",
+      "1. Charter Authorization Worksheet_Class A-Class B_Tie-Out_v1.xlsx",
+      "2. Meridian Media Group Signing Approval Transfer Agent Report - 2024-07-08.xlsx",
+      "3. HAL-MER-2024-0708_Exhibit A_Exhibit C_Extract.pdf"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 8,
+   "percent": 3,
+   "quantity": 3
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$876,000,000",
+    "context": "- The 58,400,000-share reserve at $15.00 per share implies $876,000,000 for the management incentive reserve line, as reflected in the worksheet.",
+    "link": {
+     "doc_id": 17643,
+     "preview": "http://localhost:8765/view/17643?q=%22876000000%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$85,000,000",
+    "context": "- Merger Agreement Section 6.12 describes the Company Cash Retention Pool amount as $85,000,000.",
+    "link": {
+     "doc_id": 17643,
+     "preview": "http://localhost:8765/view/17643?q=%2285000000%22",
+     "line": 8
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$85,000,000",
+    "context": "- The July 8, 2024 board approval resolutions approve the $85,000,000 cash retention pool described in Section 6.12 of the Merger Agreement.",
+    "link": {
+     "doc_id": 17643,
+     "preview": "http://localhost:8765/view/17643?q=%2285000000%22",
+     "line": 21
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15.00",
+    "context": "- The pro forma capitalization worksheet assumes Class B value of $15.00 per share.",
+    "link": {
+     "doc_id": 17643,
+     "preview": "http://localhost:8765/view/17643?q=%2215.00%22",
+     "line": 15
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15.00",
+    "context": "- The 58,400,000-share reserve at $15.00 per share implies $876,000,000 for the management incentive reserve line, as reflected in the worksheet.",
+    "link": {
+     "doc_id": 17643,
+     "preview": "http://localhost:8765/view/17643?q=%2215.00%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15.00",
+    "context": "- Stated issuance value per Class B share: $15.00.",
+    "link": {
+     "doc_id": 17650,
+     "preview": "http://localhost:8765/view/17650?q=%2215.00%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15.00",
+    "context": "| Meridian option ledger | 1,900,000 options outstanding with exercise prices below $15.00 |",
+    "link": {
+     "doc_id": 17650,
+     "preview": "http://localhost:8765/view/17650?q=%2215.00%22",
+     "line": 23
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$15.00",
+    "context": "- 317,000,000 aggregate newly issued combined-entity Class B shares and $15.00 stated issuance value per Class B share from Exhibit C; and",
+    "link": {
+     "doc_id": 17650,
+     "preview": "http://localhost:8765/view/17650?q=%2215.00%22",
+     "line": 28
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "50%",
+    "occurrences": 2
+   },
+   {
+    "text": "6.8%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$15",
+   "$876.0M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 17567,
+    "refs": 33,
+    "link": {
+     "doc_id": 17567,
+     "preview": "http://localhost:8765/view/17567"
+    }
+   },
+   {
+    "doc_id": 19078,
+    "refs": 17,
+    "link": {
+     "doc_id": 19078,
+     "preview": "http://localhost:8765/view/19078"
+    }
+   },
+   {
+    "doc_id": 19079,
+    "refs": 15,
+    "link": {
+     "doc_id": 19079,
+     "preview": "http://localhost:8765/view/19079"
+    }
+   },
+   {
+    "doc_id": 17578,
+    "refs": 4,
+    "link": {
+     "doc_id": 17578,
+     "preview": "http://localhost:8765/view/17578"
+    }
+   },
+   {
+    "doc_id": 17589,
+    "refs": 1,
+    "link": {
+     "doc_id": 17589,
+     "preview": "http://localhost:8765/view/17589"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 17634,
+    "file_name": "ironford-advisors-class-a-and-class-b-consideration-sensitivity-workbo.xlsx",
+    "sheet_count": 19,
+    "sheets": [
+     {
+      "name": "00_Cover_Metadata",
+      "rows": 31,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Link"
+      ],
+      "link": {
+       "doc_id": 17634,
+       "preview": "http://localhost:8765/view/17634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17634&idx=0"
+      }
+     },
+     {
+      "name": "01_Index",
+      "rows": 22,
+      "columns": 6,
+      "headers": [
+       "Tab ID",
+       "Sheet Name",
+       "Workbook Section",
+       "Purpose",
+       "Primary Links",
+       "Owner"
+      ],
+      "link": {
+       "doc_id": 17634,
+       "preview": "http://localhost:8765/view/17634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17634&idx=1"
+      }
+     },
+     {
+      "name": "02_Client_Distribution",
+      "rows": 20,
+      "columns": 5,
+      "headers": [
+       "Category",
+       "Name / Entity",
+       "Role",
+       "Workbook Reference",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 17634,
+       "preview": "http://localhost:8765/view/17634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17634&idx=2"
+      }
+     },
+     {
+      "name": "03_Source_Control",
+      "rows": 25,
+      "columns": 7,
+      "headers": [
+       "Source ID",
+       "Source Document / Data Set",
+       "Effective Date",
+       "Imported Range / Data",
+       "Destination Sheet",
+       "Refresh Method",
+       "Owner"
+      ],
+      "link": {
+       "doc_id": 17634,
+       "preview": "http://localhost:8765/view/17634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17634&idx=3"
+      }
+     },
+     {
+      "name": "04_Transaction_Terms",
+      "rows": 51,
+      "columns": 5,
+      "headers": [
+       "Term / Line Item",
+       "Amount",
+       "Units",
+       "Formula / Derivation",
+       "Source / Agreement Reference"
+      ],
+      "link": {
+       "doc_id": 17634,
+       "preview": "http://localhost:8765/view/17634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17634&idx=4"
+      }
+     },
+     {
+      "name": "05_Cap_Table_Inputs",
+      "rows": 44,
+      "columns": 5,
+      "headers": [
+       "Line Item",
+       "Amount",
+       "Units",
+       "Formula / Derivation",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 17634,
+       "preview": "http://localhost:8765/view/17634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17634&idx=5"
+      }
+     },
+     {
+      "name": "06_Base_Comparison",
+      "rows": 36,
+      "columns": 6,
+      "headers": [
+       "Comparison Line",
+       "Class A / Coastline Input",
+       "Class B / Public Input",
+       "Output",
+       "Units",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 17634,
+       "preview": "http://localhost:8765/view/17634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17634&idx=6"
+      }
+     },
+     {
+      "name": "07_Related_Transaction",
+      "rows": 23,
+      "columns": 7,
+      "headers": [
+       "Reference Item",
+       "Entity / Contract",
+       "Amount / Rate",
+       "Units",
+       "Date",
+       "Workbook Use",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 17634,
+       "preview": "http://localhost:8765/view/17634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17634&idx=7"
+      }
+     },
+     {
+      "name": "08_Sensitivity_Control",
+      "rows": 46,
+      "columns": 8,
+      "headers": [
+       "Sensitivity ID",
+       "Sensitivity Area",
+       "Input Variable",
+       "Base Input",
+       "Low Case / Step",
+       "High Case / Step",
+       "Units",
+       "Destination Sheet"
+      ],
+      "link": {
+       "doc_id": 17634,
+       "preview": "http://localhost:8765/view/17634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17634&idx=8"
+      }
+     },
+     {
+      "name": "09_Coastline_Cash_Sens",
+      "rows": 52,
+      "columns": 8,
+      "headers": [
+       "Scenario / Case",
+       "Coastline Cash Proceeds",
+       "Coastline Class A Shares",
+       "Coastline Per-Share Cash",
+       "Public Class B Stated Value",
+       "Class A to Class B Stated Value Ratio",
+       "Dollar Value Difference",
+       "Units"
+      ],
+      "link": {
+       "doc_id": 17634,
+       "preview": "http://localhost:8765/view/17634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17634&idx=9"
+      }
+     },
+     {
+      "name": "10_Public_ClassB_Sens",
+      "rows": 52,
+      "columns": 8,
+      "headers": [
+       "Scenario / Case",
+       "Public Class B Stated Value",
+       "Public Class B Cash Consideration",
+       "Public Class B Stock Consideration",
+       "Public Class B Aggregate Consideration",
+       "Stock Shares at Stated Value",
+       "Class A to Class B Stated Value Ratio",
+       "Units"
+      ],
+      "link": {
+       "doc_id": 17634,
+       "preview": "http://localhost:8765/view/17634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17634&idx=10"
+      }
+     },
+     {
+      "name": "11_Public_Rollover_Sens",
+      "rows": 55,
+      "columns": 8,
+      "headers": [
+       "Scenario / Case",
+       "Pro Forma Equity Value Case",
+       "Public Rollover Fully Diluted Stake",
+       "Public Rollover Value",
+       "Public Class B Stated Value",
+       "Implied Public Rollover Shares / Reference Shares",
+       "Rollover Value per Reference Share",
+       "Units"
+      ],
+      "link": {
+       "doc_id": 17634,
+       "preview": "http://localhost:8765/view/17634",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17634&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 17634,
+   "file_name": "ironford-advisors-class-a-and-class-b-consideration-sensitivity-workbo.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials/ironford-advisors-class-a-and-class-b-consideration-sensitivity-workbo.xlsx",
+   "preview": "http://localhost:8765/view/17634"
+  },
+  {
+   "doc_id": 17643,
+   "file_name": "management-incentive-plan-reserve-q-a-cash-retention-and-class-b-share.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials/management-incentive-plan-reserve-q-a-cash-retention-and-class-b-share.eml",
+   "preview": "http://localhost:8765/view/17643"
+  },
+  {
+   "doc_id": 17650,
+   "file_name": "post-merger-charter-q-a-class-b-authorization-review.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials/post-merger-charter-q-a-class-b-authorization-review.eml",
+   "preview": "http://localhost:8765/view/17650"
+  }
+ ],
+ "search_text": "class b media-recap 2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials 3 documents (2 eml, 1 xlsx) in “2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials” share the phrase “class b”. They contain 8 dollar amounts, from $15 to $876.0M, and 3 percentages. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example ironford-advisors-class-a-and-class-b-consideration-sensitiv stands out for public, primary, sponsor, sens. value meridian media group subject transaction signing records merger reference"
+}

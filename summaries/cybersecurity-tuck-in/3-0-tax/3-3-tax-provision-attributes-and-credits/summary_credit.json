@@ -1,0 +1,747 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/3-0-tax-3-3-tax-provision-attributes-and-credits/credit",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "3.0 Tax/3.3 Tax Provision Attributes and Credits",
+ "cluster_phrase": "credit",
+ "cluster_slug": "credit",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Tax/3.3 Tax Provision Attributes and Credits” share the phrase “credit”. Companies named in many of them: Sentinel Cloud Security, Inc. 2 workbooks with 20 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy-2024-r-d-credit-project-narratives-sentinelgraph-and-plat stands out for sentinelgraph, core, risk, govcloud.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "metadata",
+   "field",
+   "text",
+   "value",
+   "type",
+   "date",
+   "document",
+   "title",
+   "security"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 64239,
+   "largest": 90608
+  },
+  "per_document": [
+   {
+    "doc_id": 4043,
+    "file_name": "fy-2024-r-d-credit-project-narratives-sentinelgraph-and-platform-secur.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "sentinelgraph",
+     "core",
+     "risk",
+     "govcloud",
+     "enclave",
+     "graph",
+     "scanner",
+     "release"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud Israel Ltd.",
+      "Sentinel Cloud India Private Limited"
+     ],
+     "sheets": [
+      "Workbook_Metadata",
+      "Parties_and_Entities",
+      "Project_Index",
+      "Narrative_Master"
+     ]
+    }
+   },
+   {
+    "doc_id": 4052,
+    "file_name": "fy2024-federal-schedule-m-3-tax-credit-reconciliation-support.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "income",
+     "attribute",
+     "expense",
+     "carryforward",
+     "rollforward",
+     "part",
+     "none",
+     "election"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Identifies Sentinel Cloud Security, Inc."
+     ],
+     "sheets": [
+      "Cover",
+      "Workbook_Index",
+      "Taxpayer_Metadata",
+      "Source_Document_Map"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 20,
+  "formula_status": {
+   "text": 1,
+   "unsupported": 19
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 4045,
+    "refs": 145,
+    "link": {
+     "doc_id": 4045,
+     "preview": "http://localhost:8765/view/4045"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 4043,
+    "file_name": "fy-2024-r-d-credit-project-narratives-sentinelgraph-and-platform-secur.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Workbook_Metadata",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value Type",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=0"
+      }
+     },
+     {
+      "name": "Parties_and_Entities",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Party / Entity",
+       "Short Name",
+       "Role in Workbook",
+       "Jurisdiction / Location",
+       "Identifier",
+       "Workbook Usage"
+      ],
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=1"
+      }
+     },
+     {
+      "name": "Project_Index",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Project Code",
+       "FY",
+       "Project Name",
+       "Project Description",
+       "Responsible Legal Entity",
+       "Responsible Location",
+       "Repository Reference",
+       "Release Reference"
+      ],
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=2"
+      }
+     },
+     {
+      "name": "Narrative_Master",
+      "rows": 53,
+      "columns": 12,
+      "headers": [
+       "Project Code",
+       "FY",
+       "Project Name",
+       "Narrative Section",
+       "Sequence",
+       "Narrative Text (long text)",
+       "Responsible Legal Entity",
+       "Responsible Location"
+      ],
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=3"
+      }
+     },
+     {
+      "name": "Narrative_SG_CORE_24",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Section",
+       "Narrative Point",
+       "Technical Activity",
+       "Experimentation Method",
+       "Engineering Result / Record",
+       "Responsible Legal Entity",
+       "Responsible Location",
+       "Repository Reference"
+      ],
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=4"
+      }
+     },
+     {
+      "name": "Narrative_SG_RISK_24",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Section",
+       "Narrative Point",
+       "Technical Activity",
+       "Experimentation Method",
+       "Engineering Result / Record",
+       "Responsible Legal Entity",
+       "Responsible Location",
+       "Repository Reference"
+      ],
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=5"
+      }
+     },
+     {
+      "name": "Narrative_GOVCLOUD_ENCLAVE_24",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Section",
+       "Narrative Point",
+       "Technical Activity",
+       "Experimentation Method",
+       "Engineering Result / Record",
+       "Responsible Legal Entity",
+       "Responsible Location",
+       "Repository Reference"
+      ],
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=6"
+      }
+     },
+     {
+      "name": "Narrative_SCAN_RUNNER_24",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Section",
+       "Narrative Point",
+       "Technical Activity",
+       "Experimentation Method",
+       "Engineering Result / Record",
+       "Responsible Legal Entity",
+       "Responsible Location",
+       "Repository Reference"
+      ],
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=7"
+      }
+     },
+     {
+      "name": "Cost_Center_Location_Map",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Related Cost-Center Code",
+       "Project Code",
+       "FY",
+       "Responsible Legal Entity",
+       "Responsible Location",
+       "Function",
+       "Allocation Basis",
+       "Repository Reference"
+      ],
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=8"
+      }
+     },
+     {
+      "name": "Repository_Release_Crosswalk",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "Project Code",
+       "Repository Reference",
+       "Repository Owner",
+       "Release Reference",
+       "Commit / Path Reference",
+       "Effective or Release Date",
+       "Source Document",
+       "Source Section / Reference"
+      ],
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=9"
+      }
+     },
+     {
+      "name": "Form6765_Qualitative_Support",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Project Code",
+       "FY",
+       "Business Component / Project",
+       "Technical Objective (long text)",
+       "Technological Uncertainty Summary (long text)",
+       "Experimentation Activities Summary (long text)",
+       "Responsible Legal Entity",
+       "Responsible Location"
+      ],
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=10"
+      }
+     },
+     {
+      "name": "Narrative_Export",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Project Code",
+       "FY",
+       "Export Label",
+       "Combined Overview (formula/text)",
+       "Combined Technological Uncertainty Narrative (formula/text)",
+       "Combined Experimentation Activities Narrative (formula/text)",
+       "Responsible Legal Entity (formula/text)",
+       "Responsible Location (formula/text)"
+      ],
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 1,
+     "unsupported": 19
+    },
+    "formulas": [
+     {
+      "sheet": "Workbook_Field_Checks",
+      "sheet_index": 12,
+      "cell": "C2",
+      "formula": "=COUNTIF(Workbook_Metadata[Value],\"*FY 2024*\")",
+      "status": "unsupported",
+      "result": "table Workbook_Metadata[Value]",
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=12"
+      }
+     },
+     {
+      "sheet": "Workbook_Field_Checks",
+      "sheet_index": 12,
+      "cell": "C3",
+      "formula": "=COUNTIF(Workbook_Metadata[Value],\"*qualitative project narratives for Sentinel's federal research credit support*\")",
+      "status": "unsupported",
+      "result": "table Workbook_Metadata[Value]",
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=12"
+      }
+     },
+     {
+      "sheet": "Workbook_Field_Checks",
+      "sheet_index": 12,
+      "cell": "C4",
+      "formula": "=COUNTIF(Workbook_Metadata[Value],\"2025-03-06\")",
+      "status": "unsupported",
+      "result": "table Workbook_Metadata[Value]",
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=12"
+      }
+     },
+     {
+      "sheet": "Workbook_Field_Checks",
+      "sheet_index": 12,
+      "cell": "C5",
+      "formula": "=COUNTA(Parties_and_Entities[Party / Entity])",
+      "status": "unsupported",
+      "result": "table Parties_and_Entities[Party / Entity]",
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=12"
+      }
+     },
+     {
+      "sheet": "Workbook_Field_Checks",
+      "sheet_index": 12,
+      "cell": "C6",
+      "formula": "=COUNTA(Project_Index[Project Code])",
+      "status": "unsupported",
+      "result": "table Project_Index[Project Code]",
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=12"
+      }
+     },
+     {
+      "sheet": "Workbook_Field_Checks",
+      "sheet_index": 12,
+      "cell": "C7",
+      "formula": "=COUNTA(Narrative_Master[Project Code])",
+      "status": "unsupported",
+      "result": "table Narrative_Master[Project Code]",
+      "link": {
+       "doc_id": 4043,
+       "preview": "http://localhost:8765/view/4043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4043&idx=12"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 4052,
+    "file_name": "fy2024-federal-schedule-m-3-tax-credit-reconciliation-support.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 21,
+      "columns": 5,
+      "headers": [
+       "Cover Field",
+       "Value",
+       "Data Type",
+       "Related Sheet",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 4052,
+       "preview": "http://localhost:8765/view/4052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4052&idx=0"
+      }
+     },
+     {
+      "name": "Workbook_Index",
+      "rows": 15,
+      "columns": 6,
+      "headers": [
+       "Index Section",
+       "Schedule Name",
+       "Sheet Name",
+       "Purpose",
+       "Primary Source",
+       "Key Output"
+      ],
+      "link": {
+       "doc_id": 4052,
+       "preview": "http://localhost:8765/view/4052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4052&idx=1"
+      }
+     },
+     {
+      "name": "Taxpayer_Metadata",
+      "rows": 21,
+      "columns": 6,
+      "headers": [
+       "Metadata Field",
+       "Metadata Value",
+       "Data Type",
+       "Effective Date",
+       "Related Party",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 4052,
+       "preview": "http://localhost:8765/view/4052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4052&idx=2"
+      }
+     },
+     {
+      "name": "Source_Document_Map",
+      "rows": 29,
+      "columns": 8,
+      "headers": [
+       "Source ID",
+       "Source Document / Schedule",
+       "Effective Date",
+       "Source Sheet or Field",
+       "Supported Workbook Field",
+       "Supported Amount or Text",
+       "Workbook Sheet",
+       "Cross-Reference"
+      ],
+      "link": {
+       "doc_id": 4052,
+       "preview": "http://localhost:8765/view/4052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4052&idx=3"
+      }
+     },
+     {
+      "name": "Form6765_Credit_Support",
+      "rows": 15,
+      "columns": 12,
+      "headers": [
+       "Form 6765 Row ID",
+       "Taxpayer",
+       "EIN",
+       "Federal Income Tax Year",
+       "Form / Schedule",
+       "Line or Item Description",
+       "Amount USD",
+       "Checkbox Cell Value (blank/text)"
+      ],
+      "link": {
+       "doc_id": 4052,
+       "preview": "http://localhost:8765/view/4052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4052&idx=4"
+      }
+     },
+     {
+      "name": "M3_Line_Mapping",
+      "rows": 32,
+      "columns": 16,
+      "headers": [
+       "Mapping ID",
+       "Taxpayer",
+       "EIN",
+       "Federal Income Tax Year",
+       "Book-Tax Difference Category",
+       "Source Sheet",
+       "Form / Schedule Line Description",
+       "Schedule M-3 Line Reference"
+      ],
+      "link": {
+       "doc_id": 4052,
+       "preview": "http://localhost:8765/view/4052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4052&idx=5"
+      }
+     },
+     {
+      "name": "RD_Expense_Support",
+      "rows": 19,
+      "columns": 13,
+      "headers": [
+       "R&D Support Row ID",
+       "Taxpayer",
+       "EIN",
+       "Federal Income Tax Year",
+       "Account Number",
+       "Expense / Adjustment Description",
+       "FY2024 Book R&D Expense USD",
+       "Research and Development Expenses Deducted Currently USD"
+      ],
+      "link": {
+       "doc_id": 4052,
+       "preview": "http://localhost:8765/view/4052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4052&idx=6"
+      }
+     },
+     {
+      "name": "Section280C_Support",
+      "rows": 12,
+      "columns": 14,
+      "headers": [
+       "Section 280C Row ID",
+       "Taxpayer",
+       "EIN",
+       "Federal Income Tax Year",
+       "Item Description",
+       "FY2024 Form 6765 Claimed Federal Research Credit USD",
+       "Reduced Credit Election Checkbox Cell Value (blank/text)",
+       "Reduced Credit Election Checkbox State"
+      ],
+      "link": {
+       "doc_id": 4052,
+       "preview": "http://localhost:8765/view/4052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4052&idx=7"
+      }
+     },
+     {
+      "name": "Book_Tax_Diff_Register",
+      "rows": 21,
+      "columns": 15,
+      "headers": [
+       "Difference ID",
+       "Taxpayer",
+       "EIN",
+       "Federal Income Tax Year",
+       "Difference Description",
+       "Related Mapping ID",
+       "Book Amount USD",
+       "Permanent Difference USD"
+      ],
+      "link": {
+       "doc_id": 4052,
+       "preview": "http://localhost:8765/view/4052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4052&idx=8"
+      }
+     },
+     {
+      "name": "Schedule_M3_Output",
+      "rows": 13,
+      "columns": 14,
+      "headers": [
+       "M-3 Output Row ID",
+       "Taxpayer",
+       "EIN",
+       "Federal Income Tax Year",
+       "Form / Schedule",
+       "Line Reference",
+       "Line Description",
+       "Book Amount USD"
+      ],
+      "link": {
+       "doc_id": 4052,
+       "preview": "http://localhost:8765/view/4052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4052&idx=9"
+      }
+     },
+     {
+      "name": "Tax_Attribute_TieOut",
+      "rows": 13,
+      "columns": 13,
+      "headers": [
+       "Attribute Row ID",
+       "Taxpayer",
+       "EIN",
+       "Jurisdiction",
+       "Attribute Type",
+       "Opening Balance at 2024-01-01 USD",
+       "Current-Year Addition Before Section 280C USD",
+       "Section 280C Adjustment USD"
+      ],
+      "link": {
+       "doc_id": 4052,
+       "preview": "http://localhost:8765/view/4052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4052&idx=10"
+      }
+     },
+     {
+      "name": "Control_Totals",
+      "rows": 33,
+      "columns": 8,
+      "headers": [
+       "Control ID",
+       "Control Area",
+       "Source Sheet",
+       "Control Description",
+       "Workbook Value",
+       "Expected Value",
+       "Difference or Match Formula",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 4052,
+       "preview": "http://localhost:8765/view/4052",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4052&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 4043,
+   "file_name": "fy-2024-r-d-credit-project-narratives-sentinelgraph-and-platform-secur.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/3.0 Tax/3.3 Tax Provision Attributes and Credits/fy-2024-r-d-credit-project-narratives-sentinelgraph-and-platform-secur.xlsx",
+   "preview": "http://localhost:8765/view/4043"
+  },
+  {
+   "doc_id": 4052,
+   "file_name": "fy2024-federal-schedule-m-3-tax-credit-reconciliation-support.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/3.0 Tax/3.3 Tax Provision Attributes and Credits/fy2024-federal-schedule-m-3-tax-credit-reconciliation-support.xlsx",
+   "preview": "http://localhost:8765/view/4052"
+  }
+ ],
+ "search_text": "credit cybersecurity-tuck-in 3.0 Tax/3.3 Tax Provision Attributes and Credits 2 documents (2 xlsx) in “3.0 Tax/3.3 Tax Provision Attributes and Credits” share the phrase “credit”. Companies named in many of them: Sentinel Cloud Security, Inc. 2 workbooks with 20 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy-2024-r-d-credit-project-narratives-sentinelgraph-and-plat stands out for sentinelgraph, core, risk, govcloud. workbook metadata field text value type date document title security Sentinel Cloud Security, Inc."
+}

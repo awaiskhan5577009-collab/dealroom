@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "cybersecurity-tuck-in",
+ "company": "TechRange Workspace Solutions, Inc.",
+ "company_names_in_group": ["TechRange Workspace Solutions, Inc."],
+ "year": 2024,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 4, "rows": 51, "formulas": 12, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 0, "most_common_sheet_names": [["Ledger Setup", 1], ["FY2024 Ledger", 1], ["Annual Summary", 1], ["Validation Lists", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":3319,"file_name":"fy2024-rent-ledger-austin-workspace-techrange-flex.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/10.0 Real Estate and Facilities/10.1 Office Leases/fy2024-rent-ledger-austin-workspace-techrange-flex.xlsx","sheet_count":4,"formulas":12,"formulas_that_differ":0,"sheets":[{"index":0,"name":"Ledger Setup","rows":16,"columns":3,"column_headers":["Field","Value","Use"],"formulas":0,"formulas_that_differ":0},{"index":1,"name":"FY2024 Ledger","rows":13,"columns":9,"column_headers":["Month","Provider","Premises","Licence Fee","Additional Workspace Charges","Currency","Payment Date","Payment Reference","Payment Status"],"formulas":12,"formulas_that_differ":0},{"index":2,"name":"Annual Summary","rows":13,"columns":4,"column_headers":["Metric","Formula or Source","Value","Currency"],"formulas":0,"formulas_that_differ":0},{"index":3,"name":"Validation Lists","rows":9,"columns":3,"column_headers":["List Name","Allowed Value","Applies To (cell range/text)"],"formulas":0,"formulas_that_differ":0}],"sheet_links":[]}
+ ]
+}

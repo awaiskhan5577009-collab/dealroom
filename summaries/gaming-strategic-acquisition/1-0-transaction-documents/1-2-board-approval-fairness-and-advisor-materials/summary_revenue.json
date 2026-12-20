@@ -1,0 +1,641 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/1-0-transaction-documents-1-2-board-approval-fairness-and-advisor-materials/revenue",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "1.0 Transaction Documents/1.2 Board Approval Fairness and Advisor Materials",
+ "cluster_phrase": "revenue",
+ "cluster_slug": "revenue",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "pptx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 pptx) in “1.0 Transaction Documents/1.2 Board Approval Fairness and Advisor Materials” share the phrase “revenue”. They run from 2022 to 2024. Companies named in many of them: Ridgeworth Capital Partners LLC, Palisade Interactive, Inc. They contain 52 dollar amounts, from $6 to $62.4B, and 11 percentages. 1 workbooks with 48 formulas (28 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-adjusted-ebitda-revenue-recognition-and-capitalized-s stands out for text, capitalized, software, back.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "model",
+   "value",
+   "reference",
+   "palisade",
+   "adjusted",
+   "ebitda",
+   "transaction",
+   "valuation",
+   "forecast",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ridgeworth Capital Partners LLC",
+    "documents": 2
+   },
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 6031,
+   "largest": 20370
+  },
+  "per_document": [
+   {
+    "doc_id": 10060,
+    "file_name": "fy2022-adjusted-ebitda-revenue-recognition-and-capitalized-software-su.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "text",
+     "capitalized",
+     "software",
+     "back",
+     "additions",
+     "support",
+     "million",
+     "credits"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Yamato Interactive Corporation"
+     ],
+     "sheets": [
+      "Model Control",
+      "Adj EBITDA Bridge",
+      "Workplace ER Addback",
+      "Cloud Transition Addback"
+     ]
+    }
+   },
+   {
+    "doc_id": 10063,
+    "file_name": "fy2024-fy2025-standalone-operating-forecast-cloud-streaming-revenue-br.pptx",
+    "date": "2024",
+    "distinct_terms": [
+     "streaming",
+     "direct",
+     "operating",
+     "geography",
+     "wholesale",
+     "northwind",
+     "change",
+     "case"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Referenced commercial counterparty: Aventine Studios SA",
+      "Total year-over-year increase: +$48.0M",
+      "Direct Wholesale Licensing Model Assumptions",
+      "FY2025 total revenue: $260.0M"
+     ],
+     "numbers": [
+      "$212.0M",
+      "$74.0M",
+      "$138.0M",
+      "$260.0M"
+     ],
+     "companies": [
+      "Northwind Technologies, Inc."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 52,
+   "percent": 11
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$62.4B",
+    "context": "Fully diluted equity value: approximately $62.4B",
+    "link": {
+     "doc_id": 10063,
+     "preview": "http://localhost:8765/view/10063?q=%2262.4B%22",
+     "line": 83
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$59.8B",
+    "context": "Enterprise value: approximately $59.8B",
+    "link": {
+     "doc_id": 10063,
+     "preview": "http://localhost:8765/view/10063?q=%2259.8B%22",
+     "line": 84
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$7.50B",
+    "context": "FY2022 revenue: $7.50B",
+    "link": {
+     "doc_id": 10063,
+     "preview": "http://localhost:8765/view/10063?q=%227.50B%22",
+     "line": 58
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3.20B",
+    "context": "FY2022 net cash: $3.20B; no material funded debt",
+    "link": {
+     "doc_id": 10063,
+     "preview": "http://localhost:8765/view/10063?q=%223.20B%22",
+     "line": 61
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3.05B",
+    "context": "FY2022 adjusted EBITDA: $3.05B; 40.7% margin",
+    "link": {
+     "doc_id": 10063,
+     "preview": "http://localhost:8765/view/10063?q=%223.05B%22",
+     "line": 60
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.55B",
+    "context": "FY2022 non-GAAP operating income: $2.55B; 34.0% margin",
+    "link": {
+     "doc_id": 10063,
+     "preview": "http://localhost:8765/view/10063?q=%222.55B%22",
+     "line": 59
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$260.0M",
+    "context": "FY2025 direct cloud-streaming revenue: $260.0M",
+    "link": {
+     "doc_id": 10063,
+     "preview": "http://localhost:8765/view/10063?q=%22260.0M%22",
+     "line": 12
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$260.0M",
+    "context": "FY2025 total revenue: $260.0M",
+    "link": {
+     "doc_id": 10063,
+     "preview": "http://localhost:8765/view/10063?q=%22260.0M%22",
+     "line": 36
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$260.0M",
+    "context": "FY2025 mix: $96.0M EEA; $164.0M ex-EEA; $260.0M total",
+    "link": {
+     "doc_id": 10063,
+     "preview": "http://localhost:8765/view/10063?q=%22260.0M%22",
+     "line": 52
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$260.0M",
+    "context": "Total: $212.0M; $260.0M; +$48.0M",
+    "link": {
+     "doc_id": 10063,
+     "preview": "http://localhost:8765/view/10063?q=%22260.0M%22",
+     "line": 112
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$212.0M",
+    "context": "FY2024 direct cloud-streaming revenue: $212.0M",
+    "link": {
+     "doc_id": 10063,
+     "preview": "http://localhost:8765/view/10063?q=%22212.0M%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$212.0M",
+    "context": "FY2024 total revenue: $212.0M",
+    "link": {
+     "doc_id": 10063,
+     "preview": "http://localhost:8765/view/10063?q=%22212.0M%22",
+     "line": 35
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "34.9%",
+    "occurrences": 1
+   },
+   {
+    "text": "65.1%",
+    "occurrences": 1
+   },
+   {
+    "text": "36.9%",
+    "occurrences": 1
+   },
+   {
+    "text": "63.1%",
+    "occurrences": 1
+   },
+   {
+    "text": "34.0%",
+    "occurrences": 1
+   },
+   {
+    "text": "40.7%",
+    "occurrences": 1
+   },
+   {
+    "text": "85%",
+    "occurrences": 1
+   },
+   {
+    "text": "4.8%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$6",
+   "$62.4B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 48,
+  "formula_status": {
+   "computed": 9,
+   "ok": 28,
+   "text": 5,
+   "unsupported": 6
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 10060,
+    "file_name": "fy2022-adjusted-ebitda-revenue-recognition-and-capitalized-software-su.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Model Control",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value (mixed)",
+       "Reference / Location",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=0"
+      }
+     },
+     {
+      "name": "Adj EBITDA Bridge",
+      "rows": 8,
+      "columns": 5,
+      "headers": [
+       "Bridge Line",
+       "FY2022 Amount $m",
+       "Formula / Link",
+       "Model Treatment",
+       "Support Sheet"
+      ],
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=1"
+      }
+     },
+     {
+      "name": "Workplace ER Addback",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Cost Center / Line Item",
+       "Period",
+       "Amount $m",
+       "Budget $m",
+       "Classification",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=2"
+      }
+     },
+     {
+      "name": "Cloud Transition Addback",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "Line Item",
+       "Counterparty / Category",
+       "Period",
+       "Amount $m",
+       "Classification",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=3"
+      }
+     },
+     {
+      "name": "Emberwing II Addback",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Line Item",
+       "Period",
+       "Amount $m",
+       "Classification",
+       "Finance Note",
+       "Formula / Notes"
+      ],
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=4"
+      }
+     },
+     {
+      "name": "Retention Accrual",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Plan / Schedule",
+       "Expense Type",
+       "Period",
+       "Amount $m",
+       "Add-back Treatment",
+       "Payment Condition",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=5"
+      }
+     },
+     {
+      "name": "Revenue Summary",
+      "rows": 7,
+      "columns": 5,
+      "headers": [
+       "Revenue Line",
+       "FY2022 Revenue $m",
+       "Percentage of FY2022 Revenue",
+       "Formula / Source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=6"
+      }
+     },
+     {
+      "name": "Ashes Rev Recognition",
+      "rows": 21,
+      "columns": 8,
+      "headers": [
+       "SKU / Obligation",
+       "Period / Release Window",
+       "Billings $m",
+       "Standalone Selling Price Allocation $m",
+       "Revenue Recognized $m",
+       "Deferred Revenue at 2022-12-31 $m",
+       "Store Description / Availability Text",
+       "Formula / Notes"
+      ],
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=7"
+      }
+     },
+     {
+      "name": "War Credits Breakage",
+      "rows": 12,
+      "columns": 6,
+      "headers": [
+       "Section",
+       "Period / Cohort",
+       "Metric",
+       "Amount $m / Rate",
+       "Policy or Terms Language",
+       "Formula / Notes"
+      ],
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=8"
+      }
+     },
+     {
+      "name": "Yamato Fee Recognition",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Item",
+       "Value (mixed)",
+       "Amount $m",
+       "Agreement Reference",
+       "Revenue Ledger Treatment",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=9"
+      }
+     },
+     {
+      "name": "Cap Software Rollforward",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Line Item / Policy",
+       "Period",
+       "Amount $m",
+       "Policy Language",
+       "Formula / Link",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=10"
+      }
+     },
+     {
+      "name": "Cap Software Detail",
+      "rows": 15,
+      "columns": 6,
+      "headers": [
+       "Title / Franchise",
+       "Capitalized Project Category",
+       "Period",
+       "Capitalized Amount $m",
+       "Formula / Notes",
+       "Rollforward Classification"
+      ],
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 9,
+     "ok": 28,
+     "text": 5,
+     "unsupported": 6
+    },
+    "formulas": [
+     {
+      "sheet": "Adj EBITDA Bridge",
+      "sheet_index": 1,
+      "cell": "C2",
+      "formula": "=3050.0-SUM(84.7,64.1,43.6,46.8)",
+      "status": "ok",
+      "result": "2810.8",
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=1"
+      }
+     },
+     {
+      "sheet": "Adj EBITDA Bridge",
+      "sheet_index": 1,
+      "cell": "C7",
+      "formula": "=SUM(84.7,64.1,43.6,46.8)",
+      "status": "ok",
+      "result": "239.2",
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=1"
+      }
+     },
+     {
+      "sheet": "Adj EBITDA Bridge",
+      "sheet_index": 1,
+      "cell": "C8",
+      "formula": "=2810.8+239.2",
+      "status": "ok",
+      "result": "3050",
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=1"
+      }
+     },
+     {
+      "sheet": "Emberwing II Addback",
+      "sheet_index": 4,
+      "cell": "F4",
+      "formula": "=28.9+14.7",
+      "status": "ok",
+      "result": "43.6",
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=4"
+      }
+     },
+     {
+      "sheet": "Ashes Rev Recognition",
+      "sheet_index": 7,
+      "cell": "H4",
+      "formula": "=108.0/12",
+      "status": "ok",
+      "result": "9",
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=7"
+      }
+     },
+     {
+      "sheet": "Ashes Rev Recognition",
+      "sheet_index": 7,
+      "cell": "H5",
+      "formula": "=108.0/12",
+      "status": "ok",
+      "result": "9",
+      "link": {
+       "doc_id": 10060,
+       "preview": "http://localhost:8765/view/10060",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=10060&idx=7"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 10060,
+   "file_name": "fy2022-adjusted-ebitda-revenue-recognition-and-capitalized-software-su.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/1.0 Transaction Documents/1.2 Board Approval Fairness and Advisor Materials/fy2022-adjusted-ebitda-revenue-recognition-and-capitalized-software-su.xlsx",
+   "preview": "http://localhost:8765/view/10060"
+  },
+  {
+   "doc_id": 10063,
+   "file_name": "fy2024-fy2025-standalone-operating-forecast-cloud-streaming-revenue-br.pptx",
+   "type": "pptx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/1.0 Transaction Documents/1.2 Board Approval Fairness and Advisor Materials/fy2024-fy2025-standalone-operating-forecast-cloud-streaming-revenue-br.pptx",
+   "preview": "http://localhost:8765/view/10063"
+  }
+ ],
+ "search_text": "revenue gaming-strategic-acquisition 1.0 Transaction Documents/1.2 Board Approval Fairness and Advisor Materials 2 documents (1 xlsx, 1 pptx) in “1.0 Transaction Documents/1.2 Board Approval Fairness and Advisor Materials” share the phrase “revenue”. They run from 2022 to 2024. Companies named in many of them: Ridgeworth Capital Partners LLC, Palisade Interactive, Inc. They contain 52 dollar amounts, from $6 to $62.4B, and 11 percentages. 1 workbooks with 48 formulas (28 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-adjusted-ebitda-revenue-recognition-and-capitalized-s stands out for text, capitalized, software, back. model value reference palisade adjusted ebitda transaction valuation forecast title Ridgeworth Capital Partners LLC Palisade Interactive, Inc."
+}

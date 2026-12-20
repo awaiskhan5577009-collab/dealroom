@@ -1,0 +1,577 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-4-inventory-cogs-accruals-and-payables/contractor",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables",
+ "cluster_phrase": "contractor",
+ "cluster_slug": "contractor",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables” share the phrase “contractor”. They run from 2023 to 2023-08-14. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example everett-facility-commissioning-contractor-po-schedule-q3-202 stands out for commitment, everett, register, approved.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "source",
+   "data",
+   "type"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Expected Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   },
+   {
+    "name": "As-of Date",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023-08-14"
+  ],
+  "size_chars": {
+   "smallest": 20424,
+   "largest": 106325
+  },
+  "per_document": [
+   {
+    "doc_id": 25117,
+    "file_name": "everett-facility-commissioning-contractor-po-schedule-q3-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "commitment",
+     "everett",
+     "register",
+     "approved",
+     "commissioning",
+     "facility",
+     "site",
+     "budget"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "North Sound Validation Services LLC",
+      "Clearwater Clean Utilities Inc.",
+      "Apex Site Services LLC"
+     ],
+     "sheets": [
+      "00_Cover_Control",
+      "01_Party_Master",
+      "02_PO_Register",
+      "03_Work_Package_Coding"
+     ]
+    }
+   },
+   {
+    "doc_id": 25162,
+    "file_name": "u-s-field-medical-contractor-ap-detail-2023-08-14.xlsx",
+    "date": "2023-08-14",
+    "distinct_terms": [
+     "medical",
+     "bridge",
+     "reimbursement",
+     "program",
+     "form",
+     "professional",
+     "science",
+     "liaison"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00 Cover",
+      "01 AP Detail",
+      "02 Worker Master",
+      "03 Retainer Schedule"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 25117,
+    "file_name": "everett-facility-commissioning-contractor-po-schedule-q3-2023.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "00_Cover_Control",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Link",
+       "Data Type"
+      ],
+      "link": {
+       "doc_id": 25117,
+       "preview": "http://localhost:8765/view/25117",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25117&idx=0"
+      }
+     },
+     {
+      "name": "01_Party_Master",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Party Legal Name",
+       "Short Label",
+       "Party Role",
+       "Schedule Side",
+       "PO Number(s)",
+       "Commissioning Scope",
+       "Schedule Use",
+       "Purchaser / Vendor Flag"
+      ],
+      "link": {
+       "doc_id": 25117,
+       "preview": "http://localhost:8765/view/25117",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25117&idx=1"
+      }
+     },
+     {
+      "name": "02_PO_Register",
+      "rows": 5,
+      "columns": 20,
+      "headers": [
+       "PO Number",
+       "Purchaser",
+       "Facility Address",
+       "Vendor",
+       "Vendor Scope",
+       "Work Package",
+       "Facility Area",
+       "PO Description"
+      ],
+      "link": {
+       "doc_id": 25117,
+       "preview": "http://localhost:8765/view/25117",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25117&idx=2"
+      }
+     },
+     {
+      "name": "03_Work_Package_Coding",
+      "rows": 4,
+      "columns": 13,
+      "headers": [
+       "Work Package",
+       "PO Number",
+       "Vendor",
+       "Facility Area",
+       "Work Package Description",
+       "PO Owner",
+       "Owner Function",
+       "Cost Center"
+      ],
+      "link": {
+       "doc_id": 25117,
+       "preview": "http://localhost:8765/view/25117",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25117&idx=3"
+      }
+     },
+     {
+      "name": "04_Vendor_Summary",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Vendor",
+       "Purchaser",
+       "PO Count",
+       "PO Number(s)",
+       "Primary Scope",
+       "Approved Amount (USDm formula)",
+       "Amount Invoiced (USDm formula)",
+       "Open Commitment (USDm formula)"
+      ],
+      "link": {
+       "doc_id": 25117,
+       "preview": "http://localhost:8765/view/25117",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25117&idx=4"
+      }
+     },
+     {
+      "name": "05_Invoice_Commitment",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "PO Number",
+       "Vendor",
+       "Purchaser",
+       "Record Type",
+       "As-of Date",
+       "Approved Amount (USDm number/formula)",
+       "Amount Invoiced to Date (USDm number/formula)",
+       "Open Commitment (USDm formula)"
+      ],
+      "link": {
+       "doc_id": 25117,
+       "preview": "http://localhost:8765/view/25117",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25117&idx=5"
+      }
+     },
+     {
+      "name": "06_Budget_Phase_Map",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "PO Number",
+       "Vendor",
+       "Work Package",
+       "Approved Amount (USDm number)",
+       "Master Budget Workbook",
+       "Master Budget Sheet / Section",
+       "Master Budget Category or Line Item",
+       "Master Budget Category Code"
+      ],
+      "link": {
+       "doc_id": 25117,
+       "preview": "http://localhost:8765/view/25117",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25117&idx=6"
+      }
+     },
+     {
+      "name": "07_Control_Checks",
+      "rows": 17,
+      "columns": 6,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Expected Value",
+       "Calculated Value",
+       "Formula / Link",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 25117,
+       "preview": "http://localhost:8765/view/25117",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25117&idx=7"
+      }
+     },
+     {
+      "name": "08_Data_Dictionary",
+      "rows": 35,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Field Name",
+       "Data Type",
+       "Allowed Values / Format",
+       "Formula Source / Use"
+      ],
+      "link": {
+       "doc_id": 25117,
+       "preview": "http://localhost:8765/view/25117",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25117&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25162,
+    "file_name": "u-s-field-medical-contractor-ap-detail-2023-08-14.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "00 Cover",
+      "rows": 21,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Linked Sheet / Reference"
+      ],
+      "link": {
+       "doc_id": 25162,
+       "preview": "http://localhost:8765/view/25162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25162&idx=0"
+      }
+     },
+     {
+      "name": "01 AP Detail",
+      "rows": 65,
+      "columns": 25,
+      "headers": [
+       "Line ID",
+       "As Of Date",
+       "Payor",
+       "Worker ID",
+       "Worker Role",
+       "Payment Period",
+       "Period Start Date",
+       "Period End Date"
+      ],
+      "link": {
+       "doc_id": 25162,
+       "preview": "http://localhost:8765/view/25162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25162&idx=1"
+      }
+     },
+     {
+      "name": "02 Worker Master",
+      "rows": 75,
+      "columns": 13,
+      "headers": [
+       "Worker ID",
+       "Worker Role",
+       "Work State",
+       "Active Status",
+       "Engaging Company",
+       "Program",
+       "Service Track",
+       "GL Account"
+      ],
+      "link": {
+       "doc_id": 25162,
+       "preview": "http://localhost:8765/view/25162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25162&idx=2"
+      }
+     },
+     {
+      "name": "03 Retainer Schedule",
+      "rows": 18,
+      "columns": 14,
+      "headers": [
+       "Payment Period",
+       "Period Start Date",
+       "Period End Date",
+       "Period Type",
+       "Worker Role",
+       "Covered Worker Count",
+       "Monthly Retainer per Worker",
+       "Days in Calendar Month"
+      ],
+      "link": {
+       "doc_id": 25162,
+       "preview": "http://localhost:8765/view/25162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25162&idx=3"
+      }
+     },
+     {
+      "name": "04 GL and Category Lookup",
+      "rows": 15,
+      "columns": 10,
+      "headers": [
+       "Lookup Type",
+       "Worker ID Range or Value",
+       "Worker Role",
+       "Line Category",
+       "Reimbursement Category Value",
+       "GL Account",
+       "GL Account Name",
+       "Monthly Retainer Amount"
+      ],
+      "link": {
+       "doc_id": 25162,
+       "preview": "http://localhost:8765/view/25162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25162&idx=4"
+      }
+     },
+     {
+      "name": "05 AP Aging and Accrual",
+      "rows": 10,
+      "columns": 19,
+      "headers": [
+       "As Of Date",
+       "Worker ID",
+       "Worker Role",
+       "Payment Period",
+       "Work State",
+       "GL Account",
+       "GL Account Name",
+       "Invoice Date"
+      ],
+      "link": {
+       "doc_id": 25162,
+       "preview": "http://localhost:8765/view/25162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25162&idx=5"
+      }
+     },
+     {
+      "name": "06 Disbursement Summary",
+      "rows": 66,
+      "columns": 11,
+      "headers": [
+       "Payment Period",
+       "Worker Role",
+       "Covered Worker Count",
+       "Reimbursement Category",
+       "GL Account",
+       "GL Account Name",
+       "Paid Gross Amount",
+       "Accrued Gross Amount"
+      ],
+      "link": {
+       "doc_id": 25162,
+       "preview": "http://localhost:8765/view/25162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25162&idx=6"
+      }
+     },
+     {
+      "name": "07 Reimbursement Summary",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Reimbursement Category",
+       "Expense Description",
+       "Included in AP Detail (Yes/No text)",
+       "Detail Line Count",
+       "Paid Gross Amount",
+       "Accrued Gross Amount",
+       "Total Gross Reimbursement Amount",
+       "GL Account"
+      ],
+      "link": {
+       "doc_id": 25162,
+       "preview": "http://localhost:8765/view/25162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25162&idx=7"
+      }
+     },
+     {
+      "name": "08 Withholding Control",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Control Group",
+       "Covered Worker IDs",
+       "AP Status",
+       "Line Count",
+       "Blank Withholding Field Count",
+       "$0.00 Withholding Field Count",
+       "Nonzero Withholding Field Count",
+       "Payroll-Tax Withholding Amount"
+      ],
+      "link": {
+       "doc_id": 25162,
+       "preview": "http://localhost:8765/view/25162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25162&idx=8"
+      }
+     },
+     {
+      "name": "09 Data Dictionary",
+      "rows": 27,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Data Type",
+       "Allowed Values or Format",
+       "Validation Source",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 25162,
+       "preview": "http://localhost:8765/view/25162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25162&idx=9"
+      }
+     },
+     {
+      "name": "10 Reconciliation",
+      "rows": 21,
+      "columns": 5,
+      "headers": [
+       "Reconciliation Item",
+       "Expected Value",
+       "Workbook Formula (formula/text)",
+       "Displayed Value",
+       "Tie-Out Sheet"
+      ],
+      "link": {
+       "doc_id": 25162,
+       "preview": "http://localhost:8765/view/25162",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25162&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25117,
+   "file_name": "everett-facility-commissioning-contractor-po-schedule-q3-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables/everett-facility-commissioning-contractor-po-schedule-q3-2023.xlsx",
+   "preview": "http://localhost:8765/view/25117"
+  },
+  {
+   "doc_id": 25162,
+   "file_name": "u-s-field-medical-contractor-ap-detail-2023-08-14.xlsx",
+   "type": "xlsx",
+   "date": "2023-08-14",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables/u-s-field-medical-contractor-ap-detail-2023-08-14.xlsx",
+   "preview": "http://localhost:8765/view/25162"
+  }
+ ],
+ "search_text": "contractor pharma-pipeline-acquisition 4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables 2 documents (2 xlsx) in “4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables” share the phrase “contractor”. They run from 2023 to 2023-08-14. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example everett-facility-commissioning-contractor-po-schedule-q3-202 stands out for commitment, everett, register, approved. cover control field text value date number source data type Kestrel Biotherapeutics, Inc."
+}

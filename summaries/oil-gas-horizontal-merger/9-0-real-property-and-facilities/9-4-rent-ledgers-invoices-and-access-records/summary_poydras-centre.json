@@ -1,0 +1,682 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/9-0-real-property-and-facilities-9-4-rent-ledgers-invoices-and-access-records/poydras-centre",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records",
+ "cluster_phrase": "poydras centre",
+ "cluster_slug": "poydras-centre",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records” share the phrase “poydras centre”. They run from 2023 to 2024. Companies named in many of them: Poydras Centre Owner LLC, Kestrel E&P Operating LLC. Sheets they share: Invoice Lines, Data Dictionary. 2 workbooks with 40 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example poydras-centre-2023-operating-expense-reconciliation-invoice stands out for reconciliation, remittance, period, detail.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "invoice",
+   "text",
+   "field",
+   "value",
+   "number",
+   "date",
+   "formula",
+   "display",
+   "header",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Poydras Centre Owner LLC",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel E&P Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Invoice Lines",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Dictionary",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value / Formula",
+    "workbooks": 2
+   },
+   {
+    "name": "Section",
+    "workbooks": 2
+   },
+   {
+    "name": "Reference Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Line No.",
+    "workbooks": 2
+   },
+   {
+    "name": "Line Item Description",
+    "workbooks": 2
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Display Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Definition / Calculation",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Currency",
+    "workbooks": 2
+   },
+   {
+    "name": "Applies To",
+    "workbooks": 2
+   },
+   {
+    "name": "Amount Display",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 8703,
+   "largest": 16462
+  },
+  "per_document": [
+   {
+    "doc_id": 22970,
+    "file_name": "poydras-centre-2023-operating-expense-reconciliation-invoice.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "reconciliation",
+     "remittance",
+     "period",
+     "detail",
+     "payment",
+     "face",
+     "equal",
+     "share"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Pay Poydras Centre Owner LLC"
+     ],
+     "sheets": [
+      "Invoice Face",
+      "Reconciliation Detail",
+      "Lease & Premises",
+      "Remittance & AP"
+     ]
+    }
+   },
+   {
+    "doc_id": 22971,
+    "file_name": "poydras-centre-2024-tax-and-insurance-escrow-invoice.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "escrow",
+     "insurance",
+     "entry",
+     "printable",
+     "cover",
+     "control",
+     "summary",
+     "sumif"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Invoice Header",
+      "Invoice Summary",
+      "Facility & Lease Reference",
+      "Printable Invoice"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 40,
+  "formula_status": {
+   "computed": 35,
+   "unsupported": 5
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 22970,
+    "file_name": "poydras-centre-2023-operating-expense-reconciliation-invoice.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Invoice Face",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Section",
+       "Field",
+       "Value",
+       "Display Value",
+       "Source / Link"
+      ],
+      "link": {
+       "doc_id": 22970,
+       "preview": "http://localhost:8765/view/22970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22970&idx=0"
+      }
+     },
+     {
+      "name": "Invoice Lines",
+      "rows": 3,
+      "columns": 14,
+      "headers": [
+       "Line No.",
+       "Invoice Number",
+       "Charge Code",
+       "Line Item Description",
+       "Billing Period Start",
+       "Billing Period End",
+       "Quantity",
+       "Unit"
+      ],
+      "link": {
+       "doc_id": 22970,
+       "preview": "http://localhost:8765/view/22970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22970&idx=1"
+      }
+     },
+     {
+      "name": "Reconciliation Detail",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Detail Line No.",
+       "Reconciliation Component",
+       "Description",
+       "2023 Actual Tenant Share",
+       "2023 Estimated Amount Billed",
+       "Net Reconciliation Charge / (Credit) (formula)",
+       "Amount Display",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 22970,
+       "preview": "http://localhost:8765/view/22970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22970&idx=2"
+      }
+     },
+     {
+      "name": "Lease & Premises",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Reference Field",
+       "Value",
+       "Display Value",
+       "Unit / Format",
+       "Source / Notes"
+      ],
+      "link": {
+       "doc_id": 22970,
+       "preview": "http://localhost:8765/view/22970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22970&idx=3"
+      }
+     },
+     {
+      "name": "Remittance & AP",
+      "rows": 19,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Display Value",
+       "Data Type",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 22970,
+       "preview": "http://localhost:8765/view/22970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22970&idx=4"
+      }
+     },
+     {
+      "name": "Billing Period",
+      "rows": 9,
+      "columns": 5,
+      "headers": [
+       "Date Item",
+       "Date / Value",
+       "Display Value",
+       "Formula / Basis",
+       "Invoice Reference"
+      ],
+      "link": {
+       "doc_id": 22970,
+       "preview": "http://localhost:8765/view/22970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22970&idx=5"
+      }
+     },
+     {
+      "name": "Totals",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Metric",
+       "Value / Formula",
+       "Display Value",
+       "Unit",
+       "Rows Included / Basis"
+      ],
+      "link": {
+       "doc_id": 22970,
+       "preview": "http://localhost:8765/view/22970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22970&idx=6"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 47,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies To",
+       "Definition / Calculation"
+      ],
+      "link": {
+       "doc_id": 22970,
+       "preview": "http://localhost:8765/view/22970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22970&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 19,
+     "unsupported": 4
+    },
+    "formulas": [
+     {
+      "sheet": "Invoice Face",
+      "sheet_index": 0,
+      "cell": "C15",
+      "formula": "=SUM('Invoice Lines'!I2:I2)",
+      "status": "computed",
+      "result": "118750 (118,750)",
+      "link": {
+       "doc_id": 22970,
+       "preview": "http://localhost:8765/view/22970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22970&idx=0"
+      }
+     },
+     {
+      "sheet": "Invoice Lines",
+      "sheet_index": 1,
+      "cell": "I3",
+      "formula": "=SUM(I2:I2)",
+      "status": "computed",
+      "result": "118750 (118,750)",
+      "link": {
+       "doc_id": 22970,
+       "preview": "http://localhost:8765/view/22970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22970&idx=1"
+      }
+     },
+     {
+      "sheet": "Reconciliation Detail",
+      "sheet_index": 2,
+      "cell": "F2",
+      "formula": "=D2-E2",
+      "status": "computed",
+      "result": "100000 (100,000)",
+      "link": {
+       "doc_id": 22970,
+       "preview": "http://localhost:8765/view/22970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22970&idx=2"
+      }
+     },
+     {
+      "sheet": "Reconciliation Detail",
+      "sheet_index": 2,
+      "cell": "F3",
+      "formula": "=D3-E3",
+      "status": "computed",
+      "result": "15000 (15,000)",
+      "link": {
+       "doc_id": 22970,
+       "preview": "http://localhost:8765/view/22970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22970&idx=2"
+      }
+     },
+     {
+      "sheet": "Reconciliation Detail",
+      "sheet_index": 2,
+      "cell": "F4",
+      "formula": "=D4-E4",
+      "status": "computed",
+      "result": "3750",
+      "link": {
+       "doc_id": 22970,
+       "preview": "http://localhost:8765/view/22970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22970&idx=2"
+      }
+     },
+     {
+      "sheet": "Reconciliation Detail",
+      "sheet_index": 2,
+      "cell": "D5",
+      "formula": "=SUM(D2:D4)",
+      "status": "computed",
+      "result": "1357750 (1,357,750)",
+      "link": {
+       "doc_id": 22970,
+       "preview": "http://localhost:8765/view/22970",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22970&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 22971,
+    "file_name": "poydras-centre-2024-tax-and-insurance-escrow-invoice.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Cover & Invoice Header",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Header Field",
+       "Header Value",
+       "Effective Date",
+       "Workbook Section"
+      ],
+      "link": {
+       "doc_id": 22971,
+       "preview": "http://localhost:8765/view/22971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22971&idx=0"
+      }
+     },
+     {
+      "name": "Invoice Lines",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Line No.",
+       "Charge Year",
+       "Charge Category",
+       "Line Item Description",
+       "Line Amount",
+       "Currency",
+       "Amount Display",
+       "Calculation / Tie-Out"
+      ],
+      "link": {
+       "doc_id": 22971,
+       "preview": "http://localhost:8765/view/22971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22971&idx=1"
+      }
+     },
+     {
+      "name": "Invoice Summary",
+      "rows": 10,
+      "columns": 4,
+      "headers": [
+       "Summary Metric",
+       "Value / Formula",
+       "Currency / Unit",
+       "Rows Included"
+      ],
+      "link": {
+       "doc_id": 22971,
+       "preview": "http://localhost:8765/view/22971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22971&idx=2"
+      }
+     },
+     {
+      "name": "Facility & Lease Reference",
+      "rows": 15,
+      "columns": 4,
+      "headers": [
+       "Reference Field",
+       "Reference Value",
+       "Reference Date",
+       "Reference Notes"
+      ],
+      "link": {
+       "doc_id": 22971,
+       "preview": "http://localhost:8765/view/22971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22971&idx=3"
+      }
+     },
+     {
+      "name": "Printable Invoice",
+      "rows": 10,
+      "columns": 6,
+      "headers": [
+       "Print Row",
+       "Section",
+       "Label",
+       "Display Value",
+       "Amount",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 22971,
+       "preview": "http://localhost:8765/view/22971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22971&idx=4"
+      }
+     },
+     {
+      "name": "AP Entry",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "AP Line No.",
+       "Invoice Date",
+       "Vendor / Landlord",
+       "Tenant Entity",
+       "Facility ID",
+       "Premises",
+       "Charge Category",
+       "Debit Amount"
+      ],
+      "link": {
+       "doc_id": 22971,
+       "preview": "http://localhost:8765/view/22971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22971&idx=5"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 10,
+      "columns": 4,
+      "headers": [
+       "Control Metric",
+       "Value / Formula",
+       "Currency / Unit",
+       "Control Range"
+      ],
+      "link": {
+       "doc_id": 22971,
+       "preview": "http://localhost:8765/view/22971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22971&idx=6"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 14,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies To",
+       "Definition / Calculation"
+      ],
+      "link": {
+       "doc_id": 22971,
+       "preview": "http://localhost:8765/view/22971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22971&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 16,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Cover & Invoice Header",
+      "sheet_index": 0,
+      "cell": "B13",
+      "formula": "=SUM('Invoice Lines'!E2:E3)",
+      "status": "computed",
+      "result": "96400 (96,400)",
+      "link": {
+       "doc_id": 22971,
+       "preview": "http://localhost:8765/view/22971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22971&idx=0"
+      }
+     },
+     {
+      "sheet": "Invoice Lines",
+      "sheet_index": 1,
+      "cell": "E4",
+      "formula": "=SUM(E2:E3)",
+      "status": "computed",
+      "result": "96400 (96,400)",
+      "link": {
+       "doc_id": 22971,
+       "preview": "http://localhost:8765/view/22971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22971&idx=1"
+      }
+     },
+     {
+      "sheet": "Invoice Summary",
+      "sheet_index": 2,
+      "cell": "B7",
+      "formula": "=SUMIF('Invoice Lines'!C2:C3,\"Property tax escrow\",'Invoice Lines'!E2:E3)",
+      "status": "computed",
+      "result": "68400 (68,400)",
+      "link": {
+       "doc_id": 22971,
+       "preview": "http://localhost:8765/view/22971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22971&idx=2"
+      }
+     },
+     {
+      "sheet": "Invoice Summary",
+      "sheet_index": 2,
+      "cell": "B8",
+      "formula": "=SUMIF('Invoice Lines'!C2:C3,\"Landlord insurance escrow\",'Invoice Lines'!E2:E3)",
+      "status": "computed",
+      "result": "28000 (28,000)",
+      "link": {
+       "doc_id": 22971,
+       "preview": "http://localhost:8765/view/22971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22971&idx=2"
+      }
+     },
+     {
+      "sheet": "Invoice Summary",
+      "sheet_index": 2,
+      "cell": "B9",
+      "formula": "=SUM('Invoice Lines'!E2:E3)",
+      "status": "computed",
+      "result": "96400 (96,400)",
+      "link": {
+       "doc_id": 22971,
+       "preview": "http://localhost:8765/view/22971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22971&idx=2"
+      }
+     },
+     {
+      "sheet": "Facility & Lease Reference",
+      "sheet_index": 3,
+      "cell": "B11",
+      "formula": "=1600000/41000",
+      "status": "computed",
+      "result": "39.0244",
+      "link": {
+       "doc_id": 22971,
+       "preview": "http://localhost:8765/view/22971",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22971&idx=3"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 22970,
+   "file_name": "poydras-centre-2023-operating-expense-reconciliation-invoice.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records/poydras-centre-2023-operating-expense-reconciliation-invoice.xlsx",
+   "preview": "http://localhost:8765/view/22970"
+  },
+  {
+   "doc_id": 22971,
+   "file_name": "poydras-centre-2024-tax-and-insurance-escrow-invoice.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records/poydras-centre-2024-tax-and-insurance-escrow-invoice.xlsx",
+   "preview": "http://localhost:8765/view/22971"
+  }
+ ],
+ "search_text": "poydras centre oil-gas-horizontal-merger 9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records 2 documents (2 xlsx) in “9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records” share the phrase “poydras centre”. They run from 2023 to 2024. Companies named in many of them: Poydras Centre Owner LLC, Kestrel E&P Operating LLC. Sheets they share: Invoice Lines, Data Dictionary. 2 workbooks with 40 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example poydras-centre-2023-operating-expense-reconciliation-invoice stands out for reconciliation, remittance, period, detail. invoice text field value number date formula display header title Poydras Centre Owner LLC Kestrel E&P Operating LLC"
+}

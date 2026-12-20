@@ -1,0 +1,667 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/12-0-operations-assets-and-store-network-12-1-store-dc-and-facility-master-data/mapping",
+ "deal": "grocery-horizontal-merger",
+ "folder": "12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data",
+ "cluster_phrase": "mapping",
+ "cluster_slug": "mapping",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data” share the phrase “mapping”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. Sheets they share: Data Dictionary. 2 workbooks with 19 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example california-integration-workforce-mapping-wave-1-planning.xls stands out for onsite, assignments, remote, site.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "title",
+   "california",
+   "effective",
+   "owner",
+   "cottonwood",
+   "companies"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data Dictionary",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Location ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Employer",
+    "workbooks": 2
+   },
+   {
+    "name": "Employee ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Definition",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Cost Center",
+    "workbooks": 2
+   },
+   {
+    "name": "Address",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2021"
+  ],
+  "size_chars": {
+   "smallest": 38323,
+   "largest": 54302
+  },
+  "per_document": [
+   {
+    "doc_id": 14195,
+    "file_name": "california-integration-workforce-mapping-wave-1-planning.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "onsite",
+     "assignments",
+     "remote",
+     "site",
+     "retained",
+     "hybrid",
+     "planned",
+     "continuing"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Amador Ridge Realty LLC",
+      "Coyote Hills Commercial LP"
+     ],
+     "sheets": [
+      "Control",
+      "Onsite Site Assignments",
+      "Remote Reporting-Location Assig",
+      "Employment Loss Schedule"
+     ]
+    }
+   },
+   {
+    "doc_id": 14231,
+    "file_name": "pleasanton-led-r-d-project-employee-location-mapping-2021-2023.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "plrd",
+     "mobile",
+     "loyalty",
+     "cloud",
+     "project",
+     "security",
+     "pricing",
+     "price"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Employee_Project_Census",
+      "Employee_Location_Map",
+      "Location_Master"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 19,
+  "formula_status": {
+   "text": 11,
+   "unsupported": 8
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 14195,
+    "file_name": "california-integration-workforce-mapping-wave-1-planning.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Control",
+      "rows": 10,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=0"
+      }
+     },
+     {
+      "name": "Onsite Site Assignments",
+      "rows": 2,
+      "columns": 17,
+      "headers": [
+       "Employee ID",
+       "Active Status",
+       "Work Arrangement",
+       "Employer",
+       "Cost Center",
+       "Job Family",
+       "Site ID",
+       "Reporting Location"
+      ],
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=1"
+      }
+     },
+     {
+      "name": "Remote Reporting-Location Assig",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Employee ID",
+       "Active Status",
+       "Work Arrangement",
+       "Employer",
+       "Cost Center",
+       "Job Family",
+       "Reporting Location",
+       "Supervisor Office Location"
+      ],
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=2"
+      }
+     },
+     {
+      "name": "Employment Loss Schedule",
+      "rows": 16,
+      "columns": 11,
+      "headers": [
+       "Schedule Row Name",
+       "Assignment Tab",
+       "Employer",
+       "Cost Center / Group",
+       "Primary Reporting Location",
+       "Work Arrangement Scope",
+       "Planned Employment Losses",
+       "Planned Termination Date"
+      ],
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=3"
+      }
+     },
+     {
+      "name": "Location Workstream Summary",
+      "rows": 41,
+      "columns": 9,
+      "headers": [
+       "Reporting Location",
+       "Assignment Type",
+       "Cost Center / Group",
+       "Planned Workstream",
+       "Active Employee Rows",
+       "Planned Employment-Loss Rows",
+       "Earliest Planned Termination Date",
+       "Latest Planned Termination Date"
+      ],
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=4"
+      }
+     },
+     {
+      "name": "Location Reference",
+      "rows": 30,
+      "columns": 12,
+      "headers": [
+       "Location ID",
+       "Entity",
+       "Location Name",
+       "Location Type",
+       "Address",
+       "Ownership / Lease",
+       "Lease Expiry",
+       "Square Feet"
+      ],
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=5"
+      }
+     },
+     {
+      "name": "Cost Center Reference",
+      "rows": 26,
+      "columns": 8,
+      "headers": [
+       "Cost Center",
+       "Cost Center Name",
+       "Entity",
+       "Primary Reporting Location",
+       "Default Workstream",
+       "Assignment Sheets",
+       "Default Work Arrangement Scope",
+       "Schedule Date"
+      ],
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=6"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 23,
+      "columns": 6,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies To",
+       "Definition",
+       "Allowed Values / Format",
+       "Example Value"
+      ],
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=7"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 18,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Sheet",
+       "Formula (formula)",
+       "Scheduled Value",
+       "Formula Result",
+       "Schedule Date"
+      ],
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 11,
+     "unsupported": 8
+    },
+    "formulas": [
+     {
+      "sheet": "Onsite Site Assignments",
+      "sheet_index": 1,
+      "cell": "A2",
+      "formula": "=LET(r,SEQUENCE(7230),pidx,r-412,fidx,r-1150,vidx,r-1530,s,r-2630,pl,r<=412,emp,IF(pl,\"CTWD-CA-PLIT-\"&TEXT(r,\"0000\"),IF(r<=1150,\"CTWD-CA-PLS-\"&TEXT(pidx,\"0000\"),IF(r<=1530,\"CTWD-CA-FUL-\"&TEXT(fidx,\"00",
+      "status": "unsupported",
+      "result": "name r",
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=1"
+      }
+     },
+     {
+      "sheet": "Remote Reporting-Location Assig",
+      "sheet_index": 2,
+      "cell": "A2",
+      "formula": "=LET(r,SEQUENCE(1120),hv,r<=286,ful,(r>936)*(r<=1036),emp,IF(hv,\"CTWD-RM-HVIT-\"&TEXT(r,\"0000\"),IF(r<=516,\"CTWD-RM-HVMER-\"&TEXT(r-286,\"0000\"),IF(r<=676,\"CTWD-RM-HVFIN-\"&TEXT(r-516,\"0000\"),IF(r<=816,\"CT",
+      "status": "unsupported",
+      "result": "name r",
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=2"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 8,
+      "cell": "C2",
+      "formula": "=ROWS(OnsiteAssignments[Employee ID])",
+      "status": "unsupported",
+      "result": "function ROWS",
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=8"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 8,
+      "cell": "C3",
+      "formula": "=ROWS(RemoteAssignments[Employee ID])",
+      "status": "unsupported",
+      "result": "function ROWS",
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=8"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 8,
+      "cell": "C4",
+      "formula": "=ROWS(OnsiteAssignments[Employee ID])+ROWS(RemoteAssignments[Employee ID])",
+      "status": "unsupported",
+      "result": "function ROWS",
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=8"
+      }
+     },
+     {
+      "sheet": "Reconciliation",
+      "sheet_index": 8,
+      "cell": "C5",
+      "formula": "=COUNTIFS(OnsiteAssignments[Planned Workstream],\"Pleasanton onsite IT rationalization\",OnsiteAssignments[Planned Employment-Loss Indicator],\"Yes\")",
+      "status": "unsupported",
+      "result": "table OnsiteAssignments[Planned Workstream]",
+      "link": {
+       "doc_id": 14195,
+       "preview": "http://localhost:8765/view/14195",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14195&idx=8"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 14231,
+    "file_name": "pleasanton-led-r-d-project-employee-location-mapping-2021-2023.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 10,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 14231,
+       "preview": "http://localhost:8765/view/14231",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14231&idx=0"
+      }
+     },
+     {
+      "name": "Employee_Project_Census",
+      "rows": 97,
+      "columns": 18,
+      "headers": [
+       "Employee ID",
+       "Year",
+       "Employer",
+       "Employee work location",
+       "Employee work location state",
+       "Employee home state",
+       "Facility type",
+       "Project code"
+      ],
+      "link": {
+       "doc_id": 14231,
+       "preview": "http://localhost:8765/view/14231",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14231&idx=1"
+      }
+     },
+     {
+      "name": "Employee_Location_Map",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Employee ID",
+       "Year",
+       "Employer",
+       "Primary employee work location",
+       "Employee work location state",
+       "Employee home state",
+       "Facility type",
+       "Project code list"
+      ],
+      "link": {
+       "doc_id": 14231,
+       "preview": "http://localhost:8765/view/14231",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14231&idx=2"
+      }
+     },
+     {
+      "name": "Location_Master",
+      "rows": 18,
+      "columns": 13,
+      "headers": [
+       "Location ID",
+       "Employee work location",
+       "Entity",
+       "Facility type",
+       "City",
+       "State",
+       "Address",
+       "Owned or leased"
+      ],
+      "link": {
+       "doc_id": 14231,
+       "preview": "http://localhost:8765/view/14231",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14231&idx=3"
+      }
+     },
+     {
+      "name": "Project_Cost_Center_Master",
+      "rows": 25,
+      "columns": 11,
+      "headers": [
+       "Year",
+       "Project code",
+       "Project name",
+       "Cost center",
+       "Cost center description",
+       "Project lead office",
+       "Cost center owner",
+       "R&D project flag"
+      ],
+      "link": {
+       "doc_id": 14231,
+       "preview": "http://localhost:8765/view/14231",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14231&idx=4"
+      }
+     },
+     {
+      "name": "Annual_State_Summary",
+      "rows": 16,
+      "columns": 6,
+      "headers": [
+       "Year",
+       "Employee work location state",
+       "Employee work location state name",
+       "R&D project flag",
+       "Pleasanton-led flag",
+       "Wage amount"
+      ],
+      "link": {
+       "doc_id": 14231,
+       "preview": "http://localhost:8765/view/14231",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14231&idx=5"
+      }
+     },
+     {
+      "name": "Cost_Center_State_Summary",
+      "rows": 97,
+      "columns": 9,
+      "headers": [
+       "Year",
+       "Employee work location state",
+       "Project code",
+       "Project name",
+       "Cost center",
+       "R&D project flag",
+       "Pleasanton-led flag",
+       "Wage amount"
+      ],
+      "link": {
+       "doc_id": 14231,
+       "preview": "http://localhost:8765/view/14231",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14231&idx=6"
+      }
+     },
+     {
+      "name": "Annual_Rollforward",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Year",
+       "California wage amount",
+       "Colorado wage amount",
+       "Washington wage amount",
+       "Idaho wage amount",
+       "Total wage amount",
+       "Year-over-year dollar change",
+       "Year-over-year percentage change"
+      ],
+      "link": {
+       "doc_id": 14231,
+       "preview": "http://localhost:8765/view/14231",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14231&idx=7"
+      }
+     },
+     {
+      "name": "Home_State_Summary",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Year",
+       "Employee work location state",
+       "Employee home state",
+       "R&D project flag",
+       "Pleasanton-led flag",
+       "Wage amount",
+       "Employee count"
+      ],
+      "link": {
+       "doc_id": 14231,
+       "preview": "http://localhost:8765/view/14231",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14231&idx=8"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 26,
+      "columns": 4,
+      "headers": [
+       "Column name",
+       "Data type",
+       "Definition",
+       "Primary sheet"
+      ],
+      "link": {
+       "doc_id": 14231,
+       "preview": "http://localhost:8765/view/14231",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14231&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14195,
+   "file_name": "california-integration-workforce-mapping-wave-1-planning.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data/california-integration-workforce-mapping-wave-1-planning.xlsx",
+   "preview": "http://localhost:8765/view/14195"
+  },
+  {
+   "doc_id": 14231,
+   "file_name": "pleasanton-led-r-d-project-employee-location-mapping-2021-2023.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data/pleasanton-led-r-d-project-employee-location-mapping-2021-2023.xlsx",
+   "preview": "http://localhost:8765/view/14231"
+  }
+ ],
+ "search_text": "mapping grocery-horizontal-merger 12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data 2 documents (2 xlsx) in “12.0 Operations Assets and Store Network/12.1 Store DC and Facility Master Data” share the phrase “mapping”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. Sheets they share: Data Dictionary. 2 workbooks with 19 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example california-integration-workforce-mapping-wave-1-planning.xls stands out for onsite, assignments, remote, site. field text value date title california effective owner cottonwood companies Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

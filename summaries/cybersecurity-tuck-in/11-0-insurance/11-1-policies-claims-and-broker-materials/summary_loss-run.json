@@ -1,0 +1,559 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/11-0-insurance-11-1-policies-claims-and-broker-materials/loss-run",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "11.0 Insurance/11.1 Policies Claims and Broker Materials",
+ "cluster_phrase": "loss run",
+ "cluster_slug": "loss-run",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “11.0 Insurance/11.1 Policies Claims and Broker Materials” share the phrase “loss run”. They run from 2020 to 2025. Companies named in many of them: Sentinel Cloud Security, Inc., Gramercy Realty Partners LLC, Driftwood Data Centers LLC, Aon Risk Services Northeast, Inc. Sheets they share: Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example open-claims-bordereau-and-loss-run-update-q1-2025.xlsx stands out for matter, supplied, cyber, privacy.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "title",
+   "open",
+   "claims",
+   "effective",
+   "date",
+   "period"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Gramercy Realty Partners LLC",
+    "documents": 2
+   },
+   {
+    "name": "Driftwood Data Centers LLC",
+    "documents": 2
+   },
+   {
+    "name": "Aon Risk Services Northeast, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Paid Indemnity",
+    "workbooks": 2
+   },
+   {
+    "name": "Paid Defense",
+    "workbooks": 2
+   },
+   {
+    "name": "Notes",
+    "workbooks": 2
+   },
+   {
+    "name": "Loss Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2020",
+   "2025"
+  ],
+  "size_chars": {
+   "smallest": 17892,
+   "largest": 18922
+  },
+  "per_document": [
+   {
+    "doc_id": 3549,
+    "file_name": "open-claims-bordereau-and-loss-run-update-q1-2025.xlsx",
+    "date": "2025",
+    "distinct_terms": [
+     "matter",
+     "supplied",
+     "cyber",
+     "privacy",
+     "reported",
+     "history",
+     "bordereau",
+     "specialty"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Beacon Specialty Underwriters Ltd.",
+      "Trident Security Technologies, Inc."
+     ],
+     "sheets": [
+      "Program Parties",
+      "Q1 2025 Bordereau",
+      "Claim Detail",
+      "Renewal Loss History Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 3553,
+    "file_name": "property-casualty-and-umbrella-loss-run-2020-2025-global-locations.xlsx",
+    "date": "2020",
+    "distinct_terms": [
+     "office",
+     "workspace",
+     "matched",
+     "commercial",
+     "requested",
+     "general",
+     "umbrella",
+     "annual"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud Israel Ltd.",
+      "Sentinel Cloud UK Ltd.",
+      "Sentinel Cloud Singapore Pte. Ltd."
+     ],
+     "sheets": [
+      "Requested Limits",
+      "Named Insured Entities",
+      "Global Location Schedule",
+      "Location Occupancy Detail"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 3549,
+    "file_name": "open-claims-bordereau-and-loss-run-update-q1-2025.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 3549,
+       "preview": "http://localhost:8765/view/3549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3549&idx=0"
+      }
+     },
+     {
+      "name": "Program Parties",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Role / Coverage Line",
+       "Party Name",
+       "Party Type",
+       "Applies To",
+       "Policy Number",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3549,
+       "preview": "http://localhost:8765/view/3549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3549&idx=1"
+      }
+     },
+     {
+      "name": "Q1 2025 Bordereau",
+      "rows": 7,
+      "columns": 21,
+      "headers": [
+       "Matter Key",
+       "Insured Entity",
+       "Policy Line",
+       "Carrier",
+       "Claim Number",
+       "Claimant",
+       "Loss Description (long text)",
+       "Loss Date"
+      ],
+      "link": {
+       "doc_id": 3549,
+       "preview": "http://localhost:8765/view/3549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3549&idx=2"
+      }
+     },
+     {
+      "name": "Claim Detail",
+      "rows": 6,
+      "columns": 14,
+      "headers": [
+       "Matter Key",
+       "Matter Name",
+       "Policy Line",
+       "Carrier",
+       "Insured Entity",
+       "Claimant / Incident",
+       "Defense Counsel",
+       "Court / Location / Reference"
+      ],
+      "link": {
+       "doc_id": 3549,
+       "preview": "http://localhost:8765/view/3549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3549&idx=3"
+      }
+     },
+     {
+      "name": "Renewal Loss History Summary",
+      "rows": 7,
+      "columns": 15,
+      "headers": [
+       "Policy Line",
+       "Carrier",
+       "Insurer Role",
+       "Open Matter Count",
+       "Recently Closed Matter Count",
+       "Paid Defense",
+       "Paid Expense",
+       "Paid Indemnity"
+      ],
+      "link": {
+       "doc_id": 3549,
+       "preview": "http://localhost:8765/view/3549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3549&idx=4"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 10,
+      "columns": 20,
+      "headers": [
+       "Matter Key",
+       "Policy Line",
+       "Carrier",
+       "Renewal Summary Category",
+       "Bordereau Paid Defense",
+       "Renewal Paid Defense",
+       "Paid Defense Variance",
+       "Bordereau Paid Expense"
+      ],
+      "link": {
+       "doc_id": 3549,
+       "preview": "http://localhost:8765/view/3549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3549&idx=5"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 26,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Definition",
+       "Permitted Values / Formula"
+      ],
+      "link": {
+       "doc_id": 3549,
+       "preview": "http://localhost:8765/view/3549",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3549&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 3553,
+    "file_name": "property-casualty-and-umbrella-loss-run-2020-2025-global-locations.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 3553,
+       "preview": "http://localhost:8765/view/3553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3553&idx=0"
+      }
+     },
+     {
+      "name": "Requested Limits",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Coverage Line",
+       "Named Insured",
+       "Broker",
+       "Incumbent Insurer",
+       "Requested Limit Currency",
+       "Requested Limit",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3553,
+       "preview": "http://localhost:8765/view/3553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3553&idx=1"
+      }
+     },
+     {
+      "name": "Named Insured Entities",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Legal Entity",
+       "Short Name",
+       "Insurance Role",
+       "Entity Type",
+       "Jurisdiction",
+       "Parent",
+       "Primary Address or Registered Office",
+       "Primary Function"
+      ],
+      "link": {
+       "doc_id": 3553,
+       "preview": "http://localhost:8765/view/3553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3553&idx=2"
+      }
+     },
+     {
+      "name": "Global Location Schedule",
+      "rows": 12,
+      "columns": 22,
+      "headers": [
+       "Location ID",
+       "Location Name",
+       "Occupying Entity",
+       "Location Type",
+       "Address",
+       "City / Region",
+       "Country",
+       "Landlord / Provider"
+      ],
+      "link": {
+       "doc_id": 3553,
+       "preview": "http://localhost:8765/view/3553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3553&idx=3"
+      }
+     },
+     {
+      "name": "Location Occupancy Detail",
+      "rows": 10,
+      "columns": 9,
+      "headers": [
+       "Location ID",
+       "Location Name",
+       "Country",
+       "Headcount",
+       "Area Sq Ft",
+       "Annual Cost USD",
+       "Sq Ft per Employee",
+       "Annual Cost per Employee USD"
+      ],
+      "link": {
+       "doc_id": 3553,
+       "preview": "http://localhost:8765/view/3553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3553&idx=4"
+      }
+     },
+     {
+      "name": "FedRAMP Colocation",
+      "rows": 3,
+      "columns": 10,
+      "headers": [
+       "Colocation Provider",
+       "Location Description",
+       "Service Description",
+       "Racks",
+       "Power kW",
+       "Capacity Description",
+       "Annual Spend Currency",
+       "Annual Spend"
+      ],
+      "link": {
+       "doc_id": 3553,
+       "preview": "http://localhost:8765/view/3553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3553&idx=5"
+      }
+     },
+     {
+      "name": "Property Loss Run 2020-2025",
+      "rows": 9,
+      "columns": 11,
+      "headers": [
+       "Claim ID",
+       "Policy Year",
+       "Loss Date",
+       "Location",
+       "Cause of Loss",
+       "Paid Amount",
+       "Reserve Amount",
+       "Recovery Amount"
+      ],
+      "link": {
+       "doc_id": 3553,
+       "preview": "http://localhost:8765/view/3553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3553&idx=6"
+      }
+     },
+     {
+      "name": "GL Loss Run 2020-2025",
+      "rows": 8,
+      "columns": 11,
+      "headers": [
+       "Claim ID",
+       "Policy Year",
+       "Loss Date",
+       "Claimant Description",
+       "Occurrence Location",
+       "Paid Defense",
+       "Paid Indemnity",
+       "Reserve"
+      ],
+      "link": {
+       "doc_id": 3553,
+       "preview": "http://localhost:8765/view/3553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3553&idx=7"
+      }
+     },
+     {
+      "name": "Umbrella Loss Summary",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "Coverage Line",
+       "Requested Limit Currency",
+       "Requested Limit",
+       "Loss Period Start",
+       "Loss Period End",
+       "Number of Umbrella Claims",
+       "Paid Amount",
+       "Reserve Amount"
+      ],
+      "link": {
+       "doc_id": 3553,
+       "preview": "http://localhost:8765/view/3553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3553&idx=8"
+      }
+     },
+     {
+      "name": "Loss Run Summary",
+      "rows": 25,
+      "columns": 12,
+      "headers": [
+       "Summary Category",
+       "Coverage Line",
+       "Policy Year or Location",
+       "Claim Count",
+       "Open Count",
+       "Closed Count",
+       "Paid Amount",
+       "Reserve Amount"
+      ],
+      "link": {
+       "doc_id": 3553,
+       "preview": "http://localhost:8765/view/3553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3553&idx=9"
+      }
+     },
+     {
+      "name": "Renewal Data Checks",
+      "rows": 20,
+      "columns": 5,
+      "headers": [
+       "Check Item",
+       "Expected Value",
+       "Workbook Value",
+       "Formula / Source",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 3553,
+       "preview": "http://localhost:8765/view/3553",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3553&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3549,
+   "file_name": "open-claims-bordereau-and-loss-run-update-q1-2025.xlsx",
+   "type": "xlsx",
+   "date": "2025",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/11.0 Insurance/11.1 Policies Claims and Broker Materials/open-claims-bordereau-and-loss-run-update-q1-2025.xlsx",
+   "preview": "http://localhost:8765/view/3549"
+  },
+  {
+   "doc_id": 3553,
+   "file_name": "property-casualty-and-umbrella-loss-run-2020-2025-global-locations.xlsx",
+   "type": "xlsx",
+   "date": "2020",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/11.0 Insurance/11.1 Policies Claims and Broker Materials/property-casualty-and-umbrella-loss-run-2020-2025-global-locations.xlsx",
+   "preview": "http://localhost:8765/view/3553"
+  }
+ ],
+ "search_text": "loss run cybersecurity-tuck-in 11.0 Insurance/11.1 Policies Claims and Broker Materials 2 documents (2 xlsx) in “11.0 Insurance/11.1 Policies Claims and Broker Materials” share the phrase “loss run”. They run from 2020 to 2025. Companies named in many of them: Sentinel Cloud Security, Inc., Gramercy Realty Partners LLC, Driftwood Data Centers LLC, Aon Risk Services Northeast, Inc. Sheets they share: Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example open-claims-bordereau-and-loss-run-update-q1-2025.xlsx stands out for matter, supplied, cyber, privacy. cover field text value title open claims effective date period Sentinel Cloud Security, Inc. Gramercy Realty Partners LLC Driftwood Data Centers LLC Aon Risk Services Northeast, Inc."
+}

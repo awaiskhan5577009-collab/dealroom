@@ -1,0 +1,429 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/5-0-debt-treasury-and-financing-5-1-existing-debt-instruments-and-covenant-compl/debt",
+ "deal": "media-recap",
+ "folder": "5.0 Debt Treasury and Financing/5.1 Existing Debt Instruments and Covenant Compliance",
+ "cluster_phrase": "debt",
+ "cluster_slug": "debt",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 xlsx) in “5.0 Debt Treasury and Financing/5.1 Existing Debt Instruments and Covenant Compliance” share the phrase “debt”. Companies named in many of them: Meridian Media Group, Inc. They contain 8 dollar amounts, from $1.5B to $8.7B, and 0 percentages. 1 workbooks with 6 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example bridge-facility-lenders-existing-debt-payoff-and-funds-flow- stands out for bridge, closing, payoff, funds.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "facility",
+   "existing",
+   "meridian",
+   "treasury",
+   "amount",
+   "drawn",
+   "current",
+   "basis",
+   "notes"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-06-30",
+   "2024-06-30"
+  ],
+  "size_chars": {
+   "smallest": 5375,
+   "largest": 5830
+  },
+  "per_document": [
+   {
+    "doc_id": 18113,
+    "file_name": "bridge-facility-lenders-existing-debt-payoff-and-funds-flow-diligence-.eml",
+    "date": null,
+    "distinct_terms": [
+     "bridge",
+     "closing",
+     "payoff",
+     "funds",
+     "flow",
+     "trustee",
+     "final",
+     "diligence"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Elena, Sarah —"
+     ],
+     "numbers": [
+      "$2,000,000,000",
+      "$2,000,000,000",
+      "$3,500,000,000",
+      "$1,800,000,000"
+     ],
+     "companies": [
+      "Ridgeline Partners LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 18147,
+    "file_name": "other-debt-balance-schedule-june-30-2024.xlsx",
+    "date": "2024-06-30",
+    "distinct_terms": [
+     "text",
+     "gross",
+     "reporting",
+     "june",
+     "date",
+     "source",
+     "register",
+     "detail"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Pictures, Inc.",
+      "StreamOne Media Services, LLC",
+      "Meridian Broadcast Network, LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Other Debt Detail",
+      "Finance Lease Import",
+      "Gross Debt Tie-Out"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 8
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$8,700,000,000",
+    "context": "| Senior unsecured notes | Outstanding amount: $8,700,000,000 across five tranches with maturities from 2026–2034. Governed by the Senior Unsecured Debt Securities Indenture dated September 15, 2020, between Meridian Med",
+    "link": {
+     "doc_id": 18113,
+     "preview": "http://localhost:8765/view/18113?q=%228700000000%22",
+     "line": 14
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,500,000,000",
+    "context": "| Secured revolving credit facility | Commitment: $3,500,000,000. Meridian is using an anticipated revolver drawn balance of $1,800,000,000 for closing funds-flow planning. Payoff estimate is $1,800,000,000, plus accrued",
+    "link": {
+     "doc_id": 18113,
+     "preview": "http://localhost:8765/view/18113?q=%223500000000%22",
+     "line": 13
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,000,000,000",
+    "context": "For context, we are referring to the bridge facility commitment letter Contract No. RBF-MER-2024-BRDG-01, which provides for a committed bridge facility amount of $2,000,000,000. The responses below are for closing funds",
+    "link": {
+     "doc_id": 18113,
+     "preview": "http://localhost:8765/view/18113?q=%222000000000%22",
+     "line": 7
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,000,000,000",
+    "context": "The $2,000,000,000 bridge facility is committed under Contract No. RBF-MER-2024-BRDG-01. The bridge facility is not drawn before closing. Any actual draw / funding mechanics will be handled only through the agreed closin",
+    "link": {
+     "doc_id": 18113,
+     "preview": "http://localhost:8765/view/18113?q=%222000000000%22",
+     "line": 8
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,000,000,000",
+    "context": "| Finance leases and other obligations | Amount: $2,000,000,000. These are included in Meridian’s existing-debt overview for lender diligence. | Lease-specific payoff or release mechanics would require separate confirmat",
+    "link": {
+     "doc_id": 18113,
+     "preview": "http://localhost:8765/view/18113?q=%222000000000%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,800,000,000",
+    "context": "| Secured revolving credit facility | Commitment: $3,500,000,000. Meridian is using an anticipated revolver drawn balance of $1,800,000,000 for closing funds-flow planning. Payoff estimate is $1,800,000,000, plus accrued",
+    "link": {
+     "doc_id": 18113,
+     "preview": "http://localhost:8765/view/18113?q=%221800000000%22",
+     "line": 13
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,800,000,000,",
+    "context": "| Secured revolving credit facility | Commitment: $3,500,000,000. Meridian is using an anticipated revolver drawn balance of $1,800,000,000 for closing funds-flow planning. Payoff estimate is $1,800,000,000, plus accrued",
+    "link": {
+     "doc_id": 18113,
+     "preview": "http://localhost:8765/view/18113?q=%221800000000%22",
+     "line": 13
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,500,000,000",
+    "context": "| Subordinated notes | Outstanding amount: $1,500,000,000. Treasury is carrying this amount in the existing-debt schedule. | We will supplement trustee / notice details in the contact matrix if a payoff or redemption ste",
+    "link": {
+     "doc_id": 18113,
+     "preview": "http://localhost:8765/view/18113?q=%221500000000%22",
+     "line": 15
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$1.5B",
+   "$8.7B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 6,
+  "formula_status": {
+   "ok": 6
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 18147,
+    "file_name": "other-debt-balance-schedule-june-30-2024.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 18147,
+       "preview": "http://localhost:8765/view/18147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18147&idx=0"
+      }
+     },
+     {
+      "name": "Other Debt Detail",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Line No.",
+       "Debt line item",
+       "Obligor / reporting entity",
+       "Referenced counterparty",
+       "As-of date",
+       "Balance included in gross debt USD",
+       "Gross debt category",
+       "Source basis"
+      ],
+      "link": {
+       "doc_id": 18147,
+       "preview": "http://localhost:8765/view/18147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18147&idx=1"
+      }
+     },
+     {
+      "name": "Finance Lease Import",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Import line",
+       "Source register",
+       "As-of date",
+       "Reporting entity",
+       "Lease classification",
+       "Imported amount USD",
+       "Gross debt category"
+      ],
+      "link": {
+       "doc_id": 18147,
+       "preview": "http://localhost:8765/view/18147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18147&idx=2"
+      }
+     },
+     {
+      "name": "Gross Debt Tie-Out",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "Gross debt line",
+       "Referenced party / instrument",
+       "As-of date",
+       "Amount USD",
+       "Amount $mm",
+       "Source sheet / source basis",
+       "Formula reference"
+      ],
+      "link": {
+       "doc_id": 18147,
+       "preview": "http://localhost:8765/view/18147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18147&idx=3"
+      }
+     },
+     {
+      "name": "Parties and Sources",
+      "rows": 10,
+      "columns": 4,
+      "headers": [
+       "Name",
+       "Short name",
+       "Role in workbook",
+       "Workbook use"
+      ],
+      "link": {
+       "doc_id": 18147,
+       "preview": "http://localhost:8765/view/18147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18147&idx=4"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 6
+    },
+    "formulas": [
+     {
+      "sheet": "Gross Debt Tie-Out",
+      "sheet_index": 3,
+      "cell": "G5",
+      "formula": "=SUM(D2:D4)",
+      "status": "ok",
+      "result": "12000000000 (12,000,000,000)",
+      "link": {
+       "doc_id": 18147,
+       "preview": "http://localhost:8765/view/18147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18147&idx=3"
+      }
+     },
+     {
+      "sheet": "Gross Debt Tie-Out",
+      "sheet_index": 3,
+      "cell": "G6",
+      "formula": "='Finance Lease Import'!F4",
+      "status": "ok",
+      "result": "1620000000 (1,620,000,000)",
+      "link": {
+       "doc_id": 18147,
+       "preview": "http://localhost:8765/view/18147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18147&idx=3"
+      }
+     },
+     {
+      "sheet": "Gross Debt Tie-Out",
+      "sheet_index": 3,
+      "cell": "G7",
+      "formula": "='Other Debt Detail'!F7",
+      "status": "ok",
+      "result": "380000000 (380,000,000)",
+      "link": {
+       "doc_id": 18147,
+       "preview": "http://localhost:8765/view/18147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18147&idx=3"
+      }
+     },
+     {
+      "sheet": "Gross Debt Tie-Out",
+      "sheet_index": 3,
+      "cell": "G8",
+      "formula": "=SUM(D6:D7)",
+      "status": "ok",
+      "result": "2000000000 (2,000,000,000)",
+      "link": {
+       "doc_id": 18147,
+       "preview": "http://localhost:8765/view/18147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18147&idx=3"
+      }
+     },
+     {
+      "sheet": "Gross Debt Tie-Out",
+      "sheet_index": 3,
+      "cell": "G9",
+      "formula": "=SUM(D2:D4,D8)",
+      "status": "ok",
+      "result": "14000000000 (14,000,000,000)",
+      "link": {
+       "doc_id": 18147,
+       "preview": "http://localhost:8765/view/18147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18147&idx=3"
+      }
+     },
+     {
+      "sheet": "Gross Debt Tie-Out",
+      "sheet_index": 3,
+      "cell": "G10",
+      "formula": "=D9-14000000000",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 18147,
+       "preview": "http://localhost:8765/view/18147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18147&idx=3"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 18113,
+   "file_name": "bridge-facility-lenders-existing-debt-payoff-and-funds-flow-diligence-.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/5.0 Debt Treasury and Financing/5.1 Existing Debt Instruments and Covenant Compliance/bridge-facility-lenders-existing-debt-payoff-and-funds-flow-diligence-.eml",
+   "preview": "http://localhost:8765/view/18113"
+  },
+  {
+   "doc_id": 18147,
+   "file_name": "other-debt-balance-schedule-june-30-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024-06-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/5.0 Debt Treasury and Financing/5.1 Existing Debt Instruments and Covenant Compliance/other-debt-balance-schedule-june-30-2024.xlsx",
+   "preview": "http://localhost:8765/view/18147"
+  }
+ ],
+ "search_text": "debt media-recap 5.0 Debt Treasury and Financing/5.1 Existing Debt Instruments and Covenant Compliance 2 documents (1 eml, 1 xlsx) in “5.0 Debt Treasury and Financing/5.1 Existing Debt Instruments and Covenant Compliance” share the phrase “debt”. Companies named in many of them: Meridian Media Group, Inc. They contain 8 dollar amounts, from $1.5B to $8.7B, and 0 percentages. 1 workbooks with 6 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example bridge-facility-lenders-existing-debt-payoff-and-funds-flow- stands out for bridge, closing, payoff, funds. subject facility existing meridian treasury amount drawn current basis notes Meridian Media Group, Inc."
+}

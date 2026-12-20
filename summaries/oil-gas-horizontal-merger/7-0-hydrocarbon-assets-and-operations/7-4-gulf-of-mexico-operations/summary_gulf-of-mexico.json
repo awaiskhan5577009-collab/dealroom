@@ -1,0 +1,764 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/7-0-hydrocarbon-assets-and-operations-7-4-gulf-of-mexico-operations/gulf-of-mexico",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "7.0 Hydrocarbon Assets and Operations/7.4 Gulf of Mexico Operations",
+ "cluster_phrase": "gulf of mexico",
+ "cluster_slug": "gulf-of-mexico",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “7.0 Hydrocarbon Assets and Operations/7.4 Gulf of Mexico Operations” share the phrase “gulf of mexico”. Companies named in many of them: Kestrel Petroleum Corporation, Kestrel E&P Operating LLC. 2 workbooks with 50 formulas (18 agree with the number beside them, 0 differ). They differ in their subject matter: for example gulf-of-mexico-asc-410-decommissioning-estimate-platform-sum stands out for reconciliation, tied, summary, currency.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "applies",
+   "source",
+   "document"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel E&P Operating LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Platform ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Operator",
+    "workbooks": 2
+   },
+   {
+    "name": "Discount Rate",
+    "workbooks": 2
+   },
+   {
+    "name": "Description",
+    "workbooks": 2
+   },
+   {
+    "name": "Applies To",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 13726,
+   "largest": 65688
+  },
+  "per_document": [
+   {
+    "doc_id": 22482,
+    "file_name": "gulf-of-mexico-asc-410-decommissioning-estimate-platform-summary-decem.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "reconciliation",
+     "tied",
+     "summary",
+     "currency",
+     "amount",
+     "record",
+     "identifier",
+     "financial"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Workbook_Control",
+      "01_Assumptions",
+      "02_Platform_Summary",
+      "03_PV_Calc_By_Platform"
+     ]
+    }
+   },
+   {
+    "doc_id": 22483,
+    "file_name": "gulf-of-mexico-decommissioning-and-p-a-master-register-operated-assets.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "canyon",
+     "scheduled",
+     "target",
+     "milestone",
+     "mississippi",
+     "permit",
+     "removal",
+     "green"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Control",
+      "Revision Control",
+      "Platform Register",
+      "Well Master Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 50,
+  "formula_status": {
+   "computed": 3,
+   "ok": 18,
+   "unsupported": 13,
+   "text": 16
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 22482,
+    "file_name": "gulf-of-mexico-asc-410-decommissioning-estimate-platform-summary-decem.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "00_Workbook_Control",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Field",
+       "Value",
+       "Unit",
+       "Applies To",
+       "Source / Tie"
+      ],
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=0"
+      }
+     },
+     {
+      "name": "01_Assumptions",
+      "rows": 12,
+      "columns": 7,
+      "headers": [
+       "Assumption ID",
+       "Assumption Type",
+       "Value",
+       "Unit",
+       "Applies To",
+       "Named Range",
+       "Calculation Use"
+      ],
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=1"
+      }
+     },
+     {
+      "name": "02_Platform_Summary",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Platform ID",
+       "Asset Area",
+       "Operating Entity",
+       "ASC 410 Estimate Date",
+       "Discount Rate",
+       "Present-Value P&A Estimate",
+       "May 2024 Master Register Platform ID",
+       "Master Register Effective Date"
+      ],
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=2"
+      }
+     },
+     {
+      "name": "03_PV_Calc_By_Platform",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Platform ID",
+       "Estimate Date",
+       "Discount Rate",
+       "PV Input Set",
+       "PV Formula (formula/text)",
+       "Present-Value P&A Estimate",
+       "Platform Summary Link (formula/text)"
+      ],
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=3"
+      }
+     },
+     {
+      "name": "04_ARO_Reconciliation",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Reconciliation Line",
+       "Amount",
+       "Date",
+       "Formula / Link (formula/text)",
+       "Source / Tie",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=4"
+      }
+     },
+     {
+      "name": "05_FS_ARO_Tieout",
+      "rows": 6,
+      "columns": 8,
+      "headers": [
+       "Source Document",
+       "Source Section",
+       "Reporting Date",
+       "ARO Area",
+       "Recorded ARO Carrying Amount",
+       "Current Portion",
+       "Long-Term Portion",
+       "Workbook Link (formula/text)"
+      ],
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=5"
+      }
+     },
+     {
+      "name": "06_Master_Register_Tie",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Platform ID in This Workbook",
+       "Platform ID in May 2024 Master Register",
+       "May 2024 Master Register Title",
+       "Master Register Effective Date",
+       "Register Subject",
+       "Register Parties",
+       "Operator",
+       "Platform PV P&A Estimate"
+      ],
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=6"
+      }
+     },
+     {
+      "name": "07_Well_Population_Index",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Master Register Well Row",
+       "Platform ID",
+       "Well Identifier",
+       "Operator",
+       "May 2024 Register Effective Date",
+       "Included in Platform-Level Estimate",
+       "Platform PV P&A Estimate",
+       "Well Record Tie"
+      ],
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=7"
+      }
+     },
+     {
+      "name": "08_Calculation_Control",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Calculation",
+       "Formula (formula/text)",
+       "Result",
+       "Uses Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 3,
+     "ok": 18,
+     "unsupported": 6
+    },
+    "formulas": [
+     {
+      "sheet": "03_PV_Calc_By_Platform",
+      "sheet_index": 3,
+      "cell": "G2",
+      "formula": "='02_Platform_Summary'!F2",
+      "status": "ok",
+      "result": "492000000 (492,000,000)",
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=3"
+      }
+     },
+     {
+      "sheet": "03_PV_Calc_By_Platform",
+      "sheet_index": 3,
+      "cell": "G3",
+      "formula": "='02_Platform_Summary'!F3",
+      "status": "ok",
+      "result": "431000000 (431,000,000)",
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=3"
+      }
+     },
+     {
+      "sheet": "03_PV_Calc_By_Platform",
+      "sheet_index": 3,
+      "cell": "G4",
+      "formula": "='02_Platform_Summary'!F4",
+      "status": "ok",
+      "result": "408000000 (408,000,000)",
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=3"
+      }
+     },
+     {
+      "sheet": "03_PV_Calc_By_Platform",
+      "sheet_index": 3,
+      "cell": "G5",
+      "formula": "='02_Platform_Summary'!F5",
+      "status": "ok",
+      "result": "403000000 (403,000,000)",
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=3"
+      }
+     },
+     {
+      "sheet": "03_PV_Calc_By_Platform",
+      "sheet_index": 3,
+      "cell": "E6",
+      "formula": "=SUM(F2:F5)",
+      "status": "ok",
+      "result": "1734000000 (1,734,000,000)",
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=3"
+      }
+     },
+     {
+      "sheet": "03_PV_Calc_By_Platform",
+      "sheet_index": 3,
+      "cell": "G6",
+      "formula": "='02_Platform_Summary'!F6",
+      "status": "ok",
+      "result": "1734000000 (1,734,000,000)",
+      "link": {
+       "doc_id": 22482,
+       "preview": "http://localhost:8765/view/22482",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22482&idx=3"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 22483,
+    "file_name": "gulf-of-mexico-decommissioning-and-p-a-master-register-operated-assets.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Date Value",
+       "Number Value (numeric)",
+       "Source / Link"
+      ],
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=0"
+      }
+     },
+     {
+      "name": "Revision Control",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Revision ID",
+       "Revision Date",
+       "Effective Date",
+       "Version Label",
+       "Maintained By",
+       "Refresh Event",
+       "Workbook Location",
+       "Workbook Format"
+      ],
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=1"
+      }
+     },
+     {
+      "name": "Platform Register",
+      "rows": 6,
+      "columns": 20,
+      "headers": [
+       "Platform ID",
+       "Platform Name",
+       "Lease Area",
+       "Operator",
+       "Offshore Regulatory Authority",
+       "Operated Platform",
+       "Platform Status",
+       "Associated Well Count"
+      ],
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=2"
+      }
+     },
+     {
+      "name": "Well Master Register",
+      "rows": 13,
+      "columns": 18,
+      "headers": [
+       "Platform ID",
+       "Platform Name",
+       "Well ID",
+       "Well Inventory Line No.",
+       "Operator",
+       "Offshore Regulatory Authority",
+       "Operated Well",
+       "Well Status"
+      ],
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=3"
+      }
+     },
+     {
+      "name": "Milestone Dictionary",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Milestone Sequence",
+       "Milestone Name",
+       "Register Column Name",
+       "Milestone Level",
+       "Description",
+       "Primary Linked Sheet",
+       "Offshore Regulatory Authority"
+      ],
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=4"
+      }
+     },
+     {
+      "name": "Milestone Schedule Detail",
+      "rows": 129,
+      "columns": 15,
+      "headers": [
+       "Schedule Line ID",
+       "Platform ID",
+       "Platform Name",
+       "Asset Level",
+       "Well ID",
+       "Milestone Sequence",
+       "Milestone Name",
+       "Milestone Column Link"
+      ],
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=5"
+      }
+     },
+     {
+      "name": "Platform Milestone Roll-Up",
+      "rows": 6,
+      "columns": 14,
+      "headers": [
+       "Platform ID",
+       "Platform Name",
+       "Operator",
+       "Offshore Regulatory Authority",
+       "Associated Well Count",
+       "Well Diagnostics Window",
+       "P&A Engineering Package Window",
+       "BSEE Permit Submission Window"
+      ],
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=6"
+      }
+     },
+     {
+      "name": "BSEE Permit Tracking",
+      "rows": 21,
+      "columns": 12,
+      "headers": [
+       "Permit Tracking Line ID",
+       "Platform ID",
+       "Platform Name",
+       "Well ID",
+       "Permit Package Type",
+       "Linked Milestone",
+       "Operator",
+       "Offshore Regulatory Authority"
+      ],
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=7"
+      }
+     },
+     {
+      "name": "Rig and Execution Assignment",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Assignment Line ID",
+       "Platform ID",
+       "Platform Name",
+       "Well ID",
+       "Linked Milestone",
+       "Operator",
+       "Rig Assignment Target Date",
+       "Physical Plugging Target Date"
+      ],
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=8"
+      }
+     },
+     {
+      "name": "ASC 410 Roll-Up Interface",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Platform ID",
+       "Platform Name",
+       "Operator",
+       "Reporting Parent",
+       "Offshore Regulatory Authority",
+       "Associated Well Count",
+       "P&A Estimate Date",
+       "Discount Rate"
+      ],
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=9"
+      }
+     },
+     {
+      "name": "Data Validation Lists",
+      "rows": 32,
+      "columns": 5,
+      "headers": [
+       "List Name",
+       "Valid Value",
+       "Applies To",
+       "Data Type",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=10"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 19,
+      "columns": 6,
+      "headers": [
+       "Control Total Name",
+       "Control Formula (formula/text)",
+       "Recorded Control Value",
+       "Calculated Value",
+       "Match Flag",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 16,
+     "unsupported": 7
+    },
+    "formulas": [
+     {
+      "sheet": "Platform Register",
+      "sheet_index": 2,
+      "cell": "I2",
+      "formula": "=COUNTIF('Well Master Register'[Platform ID],\"MC-412\")",
+      "status": "unsupported",
+      "result": "cannot read \"'Well Master\"",
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=2"
+      }
+     },
+     {
+      "sheet": "Platform Register",
+      "sheet_index": 2,
+      "cell": "I3",
+      "formula": "=COUNTIF('Well Master Register'[Platform ID],\"MC-561\")",
+      "status": "unsupported",
+      "result": "cannot read \"'Well Master\"",
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=2"
+      }
+     },
+     {
+      "sheet": "Platform Register",
+      "sheet_index": 2,
+      "cell": "I4",
+      "formula": "=COUNTIF('Well Master Register'[Platform ID],\"GC-088\")",
+      "status": "unsupported",
+      "result": "cannot read \"'Well Master\"",
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=2"
+      }
+     },
+     {
+      "sheet": "Platform Register",
+      "sheet_index": 2,
+      "cell": "I5",
+      "formula": "=COUNTIF('Well Master Register'[Platform ID],\"GC-219\")",
+      "status": "unsupported",
+      "result": "cannot read \"'Well Master\"",
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=2"
+      }
+     },
+     {
+      "sheet": "Platform Register",
+      "sheet_index": 2,
+      "cell": "I6",
+      "formula": "=SUM('Platform Register'[Associated Well Count])",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=2"
+      }
+     },
+     {
+      "sheet": "Control Totals",
+      "sheet_index": 11,
+      "cell": "B2",
+      "formula": "=Workbook Control operator field",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 22483,
+       "preview": "http://localhost:8765/view/22483",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22483&idx=11"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 22482,
+   "file_name": "gulf-of-mexico-asc-410-decommissioning-estimate-platform-summary-decem.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/7.0 Hydrocarbon Assets and Operations/7.4 Gulf of Mexico Operations/gulf-of-mexico-asc-410-decommissioning-estimate-platform-summary-decem.xlsx",
+   "preview": "http://localhost:8765/view/22482"
+  },
+  {
+   "doc_id": 22483,
+   "file_name": "gulf-of-mexico-decommissioning-and-p-a-master-register-operated-assets.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/7.0 Hydrocarbon Assets and Operations/7.4 Gulf of Mexico Operations/gulf-of-mexico-decommissioning-and-p-a-master-register-operated-assets.xlsx",
+   "preview": "http://localhost:8765/view/22483"
+  }
+ ],
+ "search_text": "gulf of mexico oil-gas-horizontal-merger 7.0 Hydrocarbon Assets and Operations/7.4 Gulf of Mexico Operations 2 documents (2 xlsx) in “7.0 Hydrocarbon Assets and Operations/7.4 Gulf of Mexico Operations” share the phrase “gulf of mexico”. Companies named in many of them: Kestrel Petroleum Corporation, Kestrel E&P Operating LLC. 2 workbooks with 50 formulas (18 agree with the number beside them, 0 differ). They differ in their subject matter: for example gulf-of-mexico-asc-410-decommissioning-estimate-platform-sum stands out for reconciliation, tied, summary, currency. workbook control field text value date number applies source document Kestrel Petroleum Corporation Kestrel E&P Operating LLC"
+}

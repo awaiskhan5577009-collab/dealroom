@@ -1,0 +1,626 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/7-0-intellectual-property-and-technology-7-3-open-source-and-build-compliance/third-party",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "7.0 Intellectual Property and Technology/7.3 Open Source and Build Compliance",
+ "cluster_phrase": "third party",
+ "cluster_slug": "third-party",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 xlsx) in “7.0 Intellectual Property and Technology/7.3 Open Source and Build Compliance” share the phrase “third party”. Companies named in many of them: Palisade Interactive, Inc., Meridian Studios LLC. 17 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example aegisforge-engine-tools-third-party-notices-5-0-release-cand stands out for aegisforge, appendix, engine, aegtools.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "tools",
+   "notices",
+   "release",
+   "notice",
+   "source",
+   "effective",
+   "date",
+   "engineering",
+   "covered",
+   "package"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Studios LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 38251,
+   "largest": 80920
+  },
+  "per_document": [
+   {
+    "doc_id": 12805,
+    "file_name": "aegisforge-engine-tools-third-party-notices-5-0-release-candidate.docx",
+    "date": null,
+    "distinct_terms": [
+     "aegisforge",
+     "appendix",
+     "engine",
+     "aegtools",
+     "contributors",
+     "record",
+     "candidate",
+     "freeze"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Subject",
+      "OSS compliance contact",
+      "Release-candidate notice freeze record for internal build tooling",
+      "Table of Contents"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 12856,
+    "file_name": "third-party-notice-obligations-register-engineering-legal-triage-2023-.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "tickets",
+     "beta",
+     "mobile",
+     "netherforge",
+     "shard",
+     "desktop",
+     "account",
+     "next"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Confetti Mobile Ltd.",
+      "Confetti Nordic AB",
+      "Meridian Ireland Ltd."
+     ],
+     "sheets": [
+      "Workbook Control",
+      "Source Registers",
+      "Obligations Register",
+      "Status Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 17,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 12805,
+    "file_name": "aegisforge-engine-tools-third-party-notices-5-0-release-candidate.docx",
+    "table_index": 12,
+    "rows": 17,
+    "columns": 15,
+    "header": [
+     "Component ID",
+     "Component name",
+     "Version",
+     "License name",
+     "License category",
+     "Copyright notice",
+     "Engine-tool path",
+     "Notice file path",
+     "License-text file path",
+     "Source snapshot path"
+    ],
+    "first_rows": [
+     [
+      "AEG-TP-001",
+      "libterrainnav",
+      "1.2.0",
+      "MIT",
+      "Permissive",
+      "Copyright (c) 2018-2021 libterrainnav contributors",
+      "`/TerrainSynthesis/ThirdParty/libterrainnav`; `/Th",
+      "`THIRD-PARTY-NOTICES-AEGISFORGE-TOOLS-5.0-RC.txt`"
+     ],
+     [
+      "AEG-TP-002",
+      "atlaspack",
+      "1.9.4",
+      "Apache License 2.0",
+      "Permissive",
+      "Copyright 2019-2023 atlaspack contributors",
+      "`/BuildGraph/ThirdParty/atlaspack`",
+      "`THIRD-PARTY-NOTICES-AEGISFORGE-TOOLS-5.0-RC.txt`"
+     ]
+    ],
+    "introduced_by": "This appendix repeats and expands the Section 6 component inventory for export and archive purposes. Each component listed in the notice-fre",
+    "summary": "17 rows x 15 columns: Component ID, Component name, Version, License name, License category, Copyright notice",
+    "link": {
+     "doc_id": 12805,
+     "preview": "http://localhost:8765/view/12805?q=%22Component+ID%22"
+    }
+   },
+   {
+    "doc_id": 12805,
+    "file_name": "aegisforge-engine-tools-third-party-notices-5-0-release-candidate.docx",
+    "table_index": 4,
+    "rows": 17,
+    "columns": 11,
+    "header": [
+     "Component ID",
+     "Component name",
+     "Version",
+     "License name",
+     "License category",
+     "Copyright notice",
+     "Engine-tool path",
+     "Tooling use",
+     "Notice / license text reference",
+     "Source-offer record"
+    ],
+    "first_rows": [
+     [
+      "AEG-TP-001",
+      "libterrainnav",
+      "1.2.0",
+      "MIT",
+      "Permissive",
+      "Copyright (c) 2018-2021 libterrainnav contributors",
+      "`/TerrainSynthesis/ThirdParty/libterrainnav`; `/Th",
+      "Terrain synthesis and navigation-map build utiliti"
+     ],
+     [
+      "AEG-TP-002",
+      "atlaspack",
+      "1.9.4",
+      "Apache License 2.0",
+      "Permissive",
+      "Copyright 2019-2023 atlaspack contributors",
+      "`/BuildGraph/ThirdParty/atlaspack`",
+      "Build-graph package resolution"
+     ]
+    ],
+    "introduced_by": "The following table is the notice-freeze component inventory for the Aegisforge Engine Tools 5.0 release candidate dated August 2, 2023. It ",
+    "summary": "17 rows x 11 columns: Component ID, Component name, Version, License name, License category, Copyright notice",
+    "link": {
+     "doc_id": 12805,
+     "preview": "http://localhost:8765/view/12805?q=%22Component+ID%22"
+    }
+   },
+   {
+    "doc_id": 12805,
+    "file_name": "aegisforge-engine-tools-third-party-notices-5-0-release-candidate.docx",
+    "table_index": 13,
+    "rows": 18,
+    "columns": 10,
+    "header": [
+     "Source-offer package ID / record ID",
+     "Covered package or component name",
+     "Version",
+     "License name",
+     "Status",
+     "Source snapshot path",
+     "Record owner",
+     "Package steward",
+     "Freeze date",
+     "OSS compliance contact"
+    ],
+    "first_rows": [
+     [
+      "SOR-AEGTOOLS-PKG-2023-08-02",
+      "Aegisforge Engine Tools 5.0 release candidate date",
+      "5.0 RC",
+      "Package-level record",
+      "No separate written source-offer enclosure appende",
+      "Open-source compliance archive associated with 202",
+      "Palisade Interactive, Inc. Engineering Legal",
+      "Meridian Studios LLC"
+     ],
+     [
+      "SOR-AEGTOOLS-001",
+      "libterrainnav",
+      "1.2.0",
+      "MIT",
+      "Notice-only; source snapshot retained",
+      "`/ThirdPartySources/libterrainnav/1.2.0`",
+      "Palisade Interactive, Inc. Engineering Legal",
+      "Meridian Studios LLC"
+     ]
+    ],
+    "introduced_by": "This appendix contains the complete source-offer register for the Aegisforge Engine Tools 5.0 release candidate dated August 2, 2023. The co",
+    "summary": "18 rows x 10 columns: Source-offer package ID / record ID, Covered package or component name, Version, License name, Status, Source snapshot path",
+    "link": {
+     "doc_id": 12805,
+     "preview": "http://localhost:8765/view/12805?q=%22Source-offer+package+ID++record+ID%22"
+    }
+   },
+   {
+    "doc_id": 12805,
+    "file_name": "aegisforge-engine-tools-third-party-notices-5-0-release-candidate.docx",
+    "table_index": 5,
+    "rows": 17,
+    "columns": 10,
+    "header": [
+     "Source-offer record ID",
+     "Component ID",
+     "Component name",
+     "Version",
+     "License name",
+     "Source-offer status",
+     "Retained source snapshot path",
+     "Notice file reference",
+     "Record owner",
+     "Freeze date"
+    ],
+    "first_rows": [
+     [
+      "SOR-AEGTOOLS-001",
+      "AEG-TP-001",
+      "libterrainnav",
+      "1.2.0",
+      "MIT",
+      "Notice-only; source snapshot retained",
+      "`/ThirdPartySources/libterrainnav/1.2.0`",
+      "`THIRD-PARTY-NOTICES-AEGISFORGE-TOOLS-5.0-RC.txt`"
+     ],
+     [
+      "SOR-AEGTOOLS-002",
+      "AEG-TP-002",
+      "atlaspack",
+      "1.9.4",
+      "Apache License 2.0",
+      "Notice-only; source snapshot retained",
+      "`/ThirdPartySources/atlaspack/1.9.4`",
+      "`THIRD-PARTY-NOTICES-AEGISFORGE-TOOLS-5.0-RC.txt`"
+     ]
+    ],
+    "introduced_by": "8.2 Source-Offer Register Table",
+    "summary": "17 rows x 10 columns: Source-offer record ID, Component ID, Component name, Version, License name, Source-offer status",
+    "link": {
+     "doc_id": 12805,
+     "preview": "http://localhost:8765/view/12805?q=%22Source-offer+record+ID%22"
+    }
+   },
+   {
+    "doc_id": 12805,
+    "file_name": "aegisforge-engine-tools-third-party-notices-5-0-release-candidate.docx",
+    "table_index": 14,
+    "rows": 10,
+    "columns": 6,
+    "header": [
+     "Package artifact",
+     "Notice file",
+     "Placement path",
+     "Included",
+     "Record owner",
+     "Freeze date"
+    ],
+    "first_rows": [
+     [
+      "BuildGraph tools",
+      "`THIRD-PARTY-NOTICES-AEGISFORGE-TOOLS-5.0-RC.txt`",
+      "`/BuildGraph/Notices`",
+      "Yes",
+      "Meridian Studios LLC Release Engineering",
+      "2023-08-02"
+     ],
+     [
+      "AssetCooker tools",
+      "`THIRD-PARTY-NOTICES-AEGISFORGE-TOOLS-5.0-RC.txt`",
+      "`/AssetCooker/Notices`",
+      "Yes",
+      "Meridian Studios LLC Release Engineering",
+      "2023-08-02"
+     ]
+    ],
+    "introduced_by": "This appendix records notice-file placement for internal build tools and identifies packages not covered by this notice package. The same pl",
+    "summary": "10 rows x 6 columns: Package artifact, Notice file, Placement path, Included, Record owner, Freeze date",
+    "link": {
+     "doc_id": 12805,
+     "preview": "http://localhost:8765/view/12805?q=%22Package+artifact%22"
+    }
+   },
+   {
+    "doc_id": 12805,
+    "file_name": "aegisforge-engine-tools-third-party-notices-5-0-release-candidate.docx",
+    "table_index": 9,
+    "rows": 12,
+    "columns": 4,
+    "header": [
+     "Reconciliation check",
+     "Expected result",
+     "Freeze result",
+     "Record owner"
+    ],
+    "first_rows": [
+     [
+      "Component count in Section 6 equals 16",
+      "16 components listed",
+      "Confirmed",
+      "Meridian Studios LLC Release Engineering"
+     ],
+     [
+      "Each component has a version",
+      "Version present for each component",
+      "Confirmed",
+      "Meridian Studios LLC Release Engineering"
+     ]
+    ],
+    "introduced_by": "10.3 Required Reconciliation Checks",
+    "summary": "12 rows x 4 columns: Reconciliation check, Expected result, Freeze result, Record owner",
+    "link": {
+     "doc_id": 12805,
+     "preview": "http://localhost:8765/view/12805?q=%22Reconciliation+check%22"
+    }
+   },
+   {
+    "doc_id": 12805,
+    "file_name": "aegisforge-engine-tools-third-party-notices-5-0-release-candidate.docx",
+    "table_index": 1,
+    "rows": 21,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Value"
+    ],
+    "first_rows": [
+     [
+      "Document ID",
+      "AEG-OSS-NOTICES-TOOLS-5.0-RC-2023-08-02"
+     ],
+     [
+      "Title",
+      "Aegisforge Engine Tools Third-Party Notices 5.0 Re"
+     ]
+    ],
+    "introduced_by": "Document-Control Table",
+    "summary": "21 rows x 2 columns: Field, Value",
+    "link": {
+     "doc_id": 12805,
+     "preview": "http://localhost:8765/view/12805?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 12805,
+    "file_name": "aegisforge-engine-tools-third-party-notices-5-0-release-candidate.docx",
+    "table_index": 10,
+    "rows": 7,
+    "columns": 5,
+    "header": [
+     "Record name",
+     "Owner",
+     "Location",
+     "Freeze date",
+     "Format"
+    ],
+    "first_rows": [
+     [
+      "Docx notice record",
+      "Palisade Interactive, Inc. Engineering Legal",
+      "VDR folder",
+      "2023-08-02",
+      "docx"
+     ],
+     [
+      "Plain-text notice bundle",
+      "Meridian Studios LLC Release Engineering",
+      "`/ThirdPartyNotices`",
+      "2023-08-02",
+      "txt"
+     ]
+    ],
+    "introduced_by": "The record folder for the compliance archive is `7.0 Intellectual Property and Technology/7.3 Open Source and Build Compliance`. Retention a",
+    "summary": "7 rows x 5 columns: Record name, Owner, Location, Freeze date, Format",
+    "link": {
+     "doc_id": 12805,
+     "preview": "http://localhost:8765/view/12805?q=%22Record+name%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 12856,
+    "file_name": "third-party-notice-obligations-register-engineering-legal-triage-2023-.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 13,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Data Type",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 12856,
+       "preview": "http://localhost:8765/view/12856",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12856&idx=0"
+      }
+     },
+     {
+      "name": "Source Registers",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Source Register ID",
+       "Source Register Title",
+       "Effective Date",
+       "Parties (long text)",
+       "Subject (long text)",
+       "Product Coverage",
+       "Alignment Keys (long text)",
+       "Obligation Rows in Register"
+      ],
+      "link": {
+       "doc_id": 12856,
+       "preview": "http://localhost:8765/view/12856",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12856&idx=1"
+      }
+     },
+     {
+      "name": "Obligations Register",
+      "rows": 53,
+      "columns": 19,
+      "headers": [
+       "Obligation ID",
+       "Source Register",
+       "Source Register Effective Date",
+       "Product",
+       "Component",
+       "License",
+       "Distribution or Service Surface",
+       "Required Notice Text (long text)"
+      ],
+      "link": {
+       "doc_id": 12856,
+       "preview": "http://localhost:8765/view/12856",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12856&idx=2"
+      }
+     },
+     {
+      "name": "Status Summary",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Product",
+       "Primary Release Owner",
+       "Open Obligations",
+       "In Progress Obligations",
+       "Cleared for Next Release Update Obligations",
+       "Total Obligations",
+       "Next Release Update Status (enum/formula)",
+       "Earliest Due Date"
+      ],
+      "link": {
+       "doc_id": 12856,
+       "preview": "http://localhost:8765/view/12856",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12856&idx=3"
+      }
+     },
+     {
+      "name": "Notice Text Library",
+      "rows": 16,
+      "columns": 8,
+      "headers": [
+       "Component",
+       "License",
+       "Notice Category",
+       "Notice Text Template (long text)",
+       "Default Source-Link Requirement (enum: Required/Not required)",
+       "Default Relinking-Material Requirement (enum: Required/Not required)",
+       "Applies To Product",
+       "Default Accountable Release Owner"
+      ],
+      "link": {
+       "doc_id": 12856,
+       "preview": "http://localhost:8765/view/12856",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12856&idx=4"
+      }
+     },
+     {
+      "name": "Release Owners",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Product",
+       "Product Surface",
+       "Release Update / Branch",
+       "Default Accountable Release Owner",
+       "Default Due Date",
+       "Joint Owner Checkpoint Date",
+       "Engineering Stakeholder Entity"
+      ],
+      "link": {
+       "doc_id": 12856,
+       "preview": "http://localhost:8765/view/12856",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12856&idx=5"
+      }
+     },
+     {
+      "name": "Validation Lists",
+      "rows": 32,
+      "columns": 3,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 12856,
+       "preview": "http://localhost:8765/view/12856",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12856&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 12805,
+   "file_name": "aegisforge-engine-tools-third-party-notices-5-0-release-candidate.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/7.0 Intellectual Property and Technology/7.3 Open Source and Build Compliance/aegisforge-engine-tools-third-party-notices-5-0-release-candidate.docx",
+   "preview": "http://localhost:8765/view/12805"
+  },
+  {
+   "doc_id": 12856,
+   "file_name": "third-party-notice-obligations-register-engineering-legal-triage-2023-.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/7.0 Intellectual Property and Technology/7.3 Open Source and Build Compliance/third-party-notice-obligations-register-engineering-legal-triage-2023-.xlsx",
+   "preview": "http://localhost:8765/view/12856"
+  }
+ ],
+ "search_text": "third party gaming-strategic-acquisition 7.0 Intellectual Property and Technology/7.3 Open Source and Build Compliance 2 documents (1 docx, 1 xlsx) in “7.0 Intellectual Property and Technology/7.3 Open Source and Build Compliance” share the phrase “third party”. Companies named in many of them: Palisade Interactive, Inc., Meridian Studios LLC. 17 tables in 1 document. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example aegisforge-engine-tools-third-party-notices-5-0-release-cand stands out for aegisforge, appendix, engine, aegtools. tools notices release notice source effective date engineering covered package Palisade Interactive, Inc. Meridian Studios LLC"
+}

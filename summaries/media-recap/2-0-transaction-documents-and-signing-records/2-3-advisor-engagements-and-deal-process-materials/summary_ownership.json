@@ -1,0 +1,308 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/2-0-transaction-documents-and-signing-records-2-3-advisor-engagements-and-deal-p/ownership",
+ "deal": "media-recap",
+ "folder": "2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials",
+ "cluster_phrase": "ownership",
+ "cluster_slug": "ownership",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials” share the phrase “ownership”. They contain 25 dollar amounts, from $7 to $2.8B, and 16 percentages. They differ in their subject matter: for example fcc-ownership-table-q-a-foreign-ownership-calculation.eml stands out for table, ruwad, petition, forma.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "foreign",
+   "message",
+   "robert",
+   "sponsor",
+   "inputs",
+   "deal",
+   "july",
+   "meridian",
+   "transaction"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 4984,
+   "largest": 6678
+  },
+  "per_document": [
+   {
+    "doc_id": 17629,
+    "file_name": "fcc-ownership-table-q-a-foreign-ownership-calculation.eml",
+    "date": null,
+    "distinct_terms": [
+     "table",
+     "ruwad",
+     "petition",
+     "forma",
+     "filed",
+     "content",
+     "references",
+     "transfer"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Content-Transfer-Encoding: 7bit",
+      "Q1. What was filed, and when?",
+      "Q2. What does the FCC petition say about aggregate foreign ownership?",
+      "To: David Kim <david.kim@woklaw.com>"
+     ],
+     "numbers": [
+      "24.9%",
+      "25.0%",
+      "21.4%",
+      "$450,000,000"
+     ],
+     "companies": [
+      "Meridian Broadcast Network, LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 17668,
+    "file_name": "tax-attribute-q-a-ownership-change-and-credit-carryforward-inputs.eml",
+    "date": null,
+    "distinct_terms": [
+     "carryforward",
+     "federal",
+     "credit",
+     "utilization",
+     "forecast",
+     "class",
+     "input",
+     "cash"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$6.58",
+      "4.25%",
+      "$2,400,000,000",
+      "$2,750,000,000"
+     ],
+     "companies": [
+      "Meridian Media Group, Inc.",
+      "Coastline Amusements Holdings, LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 16,
+   "money": 25
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$2,750,000,000",
+    "context": "| Leg B public Class B consideration — cash component | $2,750,000,000 cash |",
+    "link": {
+     "doc_id": 17668,
+     "preview": "http://localhost:8765/view/17668?q=%222750000000%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,400,000,000",
+    "context": "| Leg A consideration | $2,400,000,000 cash paid to Coastline Amusements Holdings, LLC for its Coastline Buyout / Class A share consideration |",
+    "link": {
+     "doc_id": 17668,
+     "preview": "http://localhost:8765/view/17668?q=%222400000000%22",
+     "line": 15
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,750,000,000",
+    "context": "| Leg B public Class B consideration — stock component | $1,750,000,000 stock consideration |",
+    "link": {
+     "doc_id": 17668,
+     "preview": "http://localhost:8765/view/17668?q=%221750000000%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1,500,000,000",
+    "context": "| Leg C sponsor primary equity injection | $1,500,000,000 |",
+    "link": {
+     "doc_id": 17668,
+     "preview": "http://localhost:8765/view/17668?q=%221500000000%22",
+     "line": 18
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$514,200,000",
+    "context": "| 2020 federal NOL carryforward | $514,200,000 | indefinite carryforward |",
+    "link": {
+     "doc_id": 17668,
+     "preview": "http://localhost:8765/view/17668?q=%22514200000%22",
+     "line": 34
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$450,000,000",
+    "context": "Al-Ruwad’s commitment amount is $450,000,000.",
+    "link": {
+     "doc_id": 17629,
+     "preview": "http://localhost:8765/view/17629?q=%22450000000%22",
+     "line": 32
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$380,000,000",
+    "context": "| FY2027 | $380,000,000 |",
+    "link": {
+     "doc_id": 17668,
+     "preview": "http://localhost:8765/view/17668?q=%22380000000%22",
+     "line": 42
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$365,000,000",
+    "context": "| FY2028 | $365,000,000 |",
+    "link": {
+     "doc_id": 17668,
+     "preview": "http://localhost:8765/view/17668?q=%22365000000%22",
+     "line": 43
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$340,000,000",
+    "context": "| FY2026 | $340,000,000 |",
+    "link": {
+     "doc_id": 17668,
+     "preview": "http://localhost:8765/view/17668?q=%22340000000%22",
+     "line": 41
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$312,500,000",
+    "context": "| 2018 federal NOL carryforward | $312,500,000 | indefinite carryforward |",
+    "link": {
+     "doc_id": 17668,
+     "preview": "http://localhost:8765/view/17668?q=%22312500000%22",
+     "line": 33
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$278,000,000",
+    "context": "| 2017 federal NOL carryforward | $278,000,000 | expires in 2037 |",
+    "link": {
+     "doc_id": 17668,
+     "preview": "http://localhost:8765/view/17668?q=%22278000000%22",
+     "line": 32
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$212,000,000",
+    "context": "| FY2029 | $212,000,000 |",
+    "link": {
+     "doc_id": 17668,
+     "preview": "http://localhost:8765/view/17668?q=%22212000000%22",
+     "line": 44
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "6.8%",
+    "occurrences": 3
+   },
+   {
+    "text": "24.9%",
+    "occurrences": 2
+   },
+   {
+    "text": "21.4%",
+    "occurrences": 2
+   },
+   {
+    "text": "18.3%",
+    "occurrences": 2
+   },
+   {
+    "text": "6.3%",
+    "occurrences": 2
+   },
+   {
+    "text": "5.2%",
+    "occurrences": 2
+   },
+   {
+    "text": "4.25%",
+    "occurrences": 2
+   },
+   {
+    "text": "25.0%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$7",
+   "$2.8B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 17629,
+   "file_name": "fcc-ownership-table-q-a-foreign-ownership-calculation.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials/fcc-ownership-table-q-a-foreign-ownership-calculation.eml",
+   "preview": "http://localhost:8765/view/17629"
+  },
+  {
+   "doc_id": 17668,
+   "file_name": "tax-attribute-q-a-ownership-change-and-credit-carryforward-inputs.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials/tax-attribute-q-a-ownership-change-and-credit-carryforward-inputs.eml",
+   "preview": "http://localhost:8765/view/17668"
+  }
+ ],
+ "search_text": "ownership media-recap 2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials 2 documents (2 eml) in “2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials” share the phrase “ownership”. They contain 25 dollar amounts, from $7 to $2.8B, and 16 percentages. They differ in their subject matter: for example fcc-ownership-table-q-a-foreign-ownership-calculation.eml stands out for table, ruwad, petition, forma. subject foreign message robert sponsor inputs deal july meridian transaction"
+}

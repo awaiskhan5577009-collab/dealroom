@@ -1,0 +1,562 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/6-0-debt-treasury-hedging-and-insurance-6-3-cash-disbursements-and-treasury-oper/cash-balance",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "6.0 Debt Treasury Hedging and Insurance/6.3 Cash Disbursements and Treasury Operations",
+ "cluster_phrase": "cash balance",
+ "cluster_slug": "cash-balance",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “6.0 Debt Treasury Hedging and Insurance/6.3 Cash Disbursements and Treasury Operations” share the phrase “cash balance”. They run from 2024-03-31 to 2024-04-30. Companies named in many of them: Kestrel Suriveña Exploration Ltd., Kestrel Sulawan Pte. Ltd., Kestrel Petroleum Corporation, Kestrel Aurantia Holdings B.V. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example consolidated-cash-balance-summary-march-31-2024.xlsx stands out for dollars, collateral, consolidated, hedge.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "linked",
+   "sheet",
+   "source",
+   "document"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Suriveña Exploration Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Sulawan Pte. Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Aurantia Holdings B.V.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Schedule Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Legal Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula / Calculation",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Bank Relationship",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-03-31",
+   "2024-04-30"
+  ],
+  "size_chars": {
+   "smallest": 15466,
+   "largest": 26211
+  },
+  "per_document": [
+   {
+    "doc_id": 22189,
+    "file_name": "consolidated-cash-balance-summary-march-31-2024.xlsx",
+    "date": "2024-03-31",
+    "distinct_terms": [
+     "dollars",
+     "collateral",
+     "consolidated",
+     "hedge",
+     "deposit",
+     "lease",
+     "customs",
+     "security"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel E&P Operating LLC",
+      "Kestrel Ptarmigan Midstream LP",
+      "Kestrel Legacy Environmental LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Entity Master",
+      "Consolidated Summary",
+      "Unrestricted Cash by Entity"
+     ]
+    }
+   },
+   {
+    "doc_id": 22196,
+    "file_name": "international-subsidiary-cash-balance-schedule-april-30-2024.xlsx",
+    "date": "2024-04-30",
+    "distinct_terms": [
+     "local",
+     "policy",
+     "equivalent",
+     "april",
+     "reference",
+     "rates",
+     "funding",
+     "exchange"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "01 Cover and Document Control",
+      "02 Cash Balance Detail",
+      "03 Month-End FX Rates",
+      "04 Restricted Cash and Local Po"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 22189,
+    "file_name": "consolidated-cash-balance-summary-march-31-2024.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 23,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Linked Sheet / Source"
+      ],
+      "link": {
+       "doc_id": 22189,
+       "preview": "http://localhost:8765/view/22189",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22189&idx=0"
+      }
+     },
+     {
+      "name": "Entity Master",
+      "rows": 10,
+      "columns": 10,
+      "headers": [
+       "Full Legal Name",
+       "Short Name",
+       "Entity Role",
+       "Jurisdiction",
+       "Parent Entity",
+       "Functional Currency",
+       "Reporting Currency",
+       "Primary Bank Relationship"
+      ],
+      "link": {
+       "doc_id": 22189,
+       "preview": "http://localhost:8765/view/22189",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22189&idx=1"
+      }
+     },
+     {
+      "name": "Consolidated Summary",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Schedule Date",
+       "Summary Line",
+       "Consolidation Level",
+       "Legal Entity / Scope",
+       "Bank Relationship",
+       "Currency",
+       "Cash Status",
+       "Amount USD"
+      ],
+      "link": {
+       "doc_id": 22189,
+       "preview": "http://localhost:8765/view/22189",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22189&idx=2"
+      }
+     },
+     {
+      "name": "Unrestricted Cash by Entity",
+      "rows": 11,
+      "columns": 11,
+      "headers": [
+       "Schedule Date",
+       "Legal Entity",
+       "Entity Short Name",
+       "Consolidation Level",
+       "Bank Relationship",
+       "Currency",
+       "Cash Status",
+       "Cash Classification"
+      ],
+      "link": {
+       "doc_id": 22189,
+       "preview": "http://localhost:8765/view/22189",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22189&idx=3"
+      }
+     },
+     {
+      "name": "Restricted Cash Detail",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Schedule Date",
+       "Restricted Cash ID",
+       "Legal Entity / Scope",
+       "Entity Short Name / Scope",
+       "Bank Relationship",
+       "Currency",
+       "Cash Status",
+       "Restricted Cash Category"
+      ],
+      "link": {
+       "doc_id": 22189,
+       "preview": "http://localhost:8765/view/22189",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22189&idx=4"
+      }
+     },
+     {
+      "name": "JPBanc Collateral Support",
+      "rows": 5,
+      "columns": 15,
+      "headers": [
+       "Period End Date",
+       "Period Label",
+       "Legal Entity",
+       "Bank Relationship",
+       "Collateral Account",
+       "Currency",
+       "Cash Status",
+       "Beginning Restricted Cash Balance USD"
+      ],
+      "link": {
+       "doc_id": 22189,
+       "preview": "http://localhost:8765/view/22189",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22189&idx=5"
+      }
+     },
+     {
+      "name": "Bank Relationship Summary",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Schedule Date",
+       "Bank Relationship",
+       "Role",
+       "Legal Entity / Scope",
+       "Currency",
+       "Cash Status",
+       "Unrestricted Operating Cash USD",
+       "Restricted Cash USD"
+      ],
+      "link": {
+       "doc_id": 22189,
+       "preview": "http://localhost:8765/view/22189",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22189&idx=6"
+      }
+     },
+     {
+      "name": "Cash Position Reconciliation",
+      "rows": 16,
+      "columns": 8,
+      "headers": [
+       "Reconciliation Line",
+       "Schedule Date",
+       "Currency",
+       "Source Amount USD",
+       "Summary Amount USD",
+       "Difference USD",
+       "Source Sheet",
+       "Formula / Calculation"
+      ],
+      "link": {
+       "doc_id": 22189,
+       "preview": "http://localhost:8765/view/22189",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22189&idx=7"
+      }
+     },
+     {
+      "name": "Source Index",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Balance Line",
+       "Schedule Date",
+       "Legal Entity / Scope",
+       "Bank Relationship",
+       "Currency",
+       "Cash Status",
+       "Amount USD",
+       "Source Document / Ledger"
+      ],
+      "link": {
+       "doc_id": 22189,
+       "preview": "http://localhost:8765/view/22189",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22189&idx=8"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 21,
+      "columns": 4,
+      "headers": [
+       "Column / Field Name",
+       "Definition",
+       "Data Type",
+       "Applies To Sheet"
+      ],
+      "link": {
+       "doc_id": 22189,
+       "preview": "http://localhost:8765/view/22189",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22189&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 22196,
+    "file_name": "international-subsidiary-cash-balance-schedule-april-30-2024.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "01 Cover and Document Control",
+      "rows": 23,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Display Format",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 22196,
+       "preview": "http://localhost:8765/view/22196",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22196&idx=0"
+      }
+     },
+     {
+      "name": "02 Cash Balance Detail",
+      "rows": 4,
+      "columns": 14,
+      "headers": [
+       "Line ID",
+       "Schedule Date",
+       "Legal Entity",
+       "Country",
+       "Currency (ISO code)",
+       "Local-Currency Balance",
+       "USD-Equivalent Balance (USD number)",
+       "Bank Relationship"
+      ],
+      "link": {
+       "doc_id": 22196,
+       "preview": "http://localhost:8765/view/22196",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22196&idx=1"
+      }
+     },
+     {
+      "name": "03 Month-End FX Rates",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Rate ID",
+       "Rate Date",
+       "From Currency (ISO code)",
+       "To Currency (ISO code)",
+       "Month-End FX Rate to USD",
+       "Rate Direction",
+       "Display Precision",
+       "Translation Statement"
+      ],
+      "link": {
+       "doc_id": 22196,
+       "preview": "http://localhost:8765/view/22196",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22196&idx=2"
+      }
+     },
+     {
+      "name": "04 Restricted Cash and Local Po",
+      "rows": 4,
+      "columns": 14,
+      "headers": [
+       "Policy Line ID",
+       "Schedule Date",
+       "Legal Entity",
+       "Country",
+       "Currency (ISO code)",
+       "Local-Currency Cash Balance",
+       "Minimum Local Operating Cash Policy (local-currency number)",
+       "Local-Currency Cash Above Policy"
+      ],
+      "link": {
+       "doc_id": 22196,
+       "preview": "http://localhost:8765/view/22196",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22196&idx=3"
+      }
+     },
+     {
+      "name": "05 Bank Relationships and Entit",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Reference ID",
+       "Legal Entity / Bank",
+       "Short Name",
+       "Role in Schedule",
+       "Country / Jurisdiction",
+       "Parent / Ownership Reference",
+       "Entity Identifier",
+       "Bank Relationship"
+      ],
+      "link": {
+       "doc_id": 22196,
+       "preview": "http://localhost:8765/view/22196",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22196&idx=4"
+      }
+     },
+     {
+      "name": "06 Liquidity Summary",
+      "rows": 8,
+      "columns": 11,
+      "headers": [
+       "Summary ID",
+       "Schedule Date",
+       "Grouping",
+       "Currency (ISO code/text)",
+       "Entity Count",
+       "Local-Currency Balance Total",
+       "USD-Equivalent Balance Total (USD number)",
+       "Minimum Local Operating Cash Policy Total (local-currency number)"
+      ],
+      "link": {
+       "doc_id": 22196,
+       "preview": "http://localhost:8765/view/22196",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22196&idx=5"
+      }
+     },
+     {
+      "name": "07 Source and Alignment Referen",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Reference ID",
+       "Reference Type",
+       "Referenced Document / Record",
+       "Effective Date / Cutoff",
+       "Related Legal Entity",
+       "Relevant Field",
+       "Value",
+       "Currency (ISO code/text)"
+      ],
+      "link": {
+       "doc_id": 22196,
+       "preview": "http://localhost:8765/view/22196",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22196&idx=6"
+      }
+     },
+     {
+      "name": "08 Control Totals",
+      "rows": 19,
+      "columns": 6,
+      "headers": [
+       "Control ID",
+       "Control Category",
+       "Control Item",
+       "Formula / Calculation",
+       "Reported Result",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 22196,
+       "preview": "http://localhost:8765/view/22196",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22196&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 22189,
+   "file_name": "consolidated-cash-balance-summary-march-31-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024-03-31",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/6.0 Debt Treasury Hedging and Insurance/6.3 Cash Disbursements and Treasury Operations/consolidated-cash-balance-summary-march-31-2024.xlsx",
+   "preview": "http://localhost:8765/view/22189"
+  },
+  {
+   "doc_id": 22196,
+   "file_name": "international-subsidiary-cash-balance-schedule-april-30-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024-04-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/6.0 Debt Treasury Hedging and Insurance/6.3 Cash Disbursements and Treasury Operations/international-subsidiary-cash-balance-schedule-april-30-2024.xlsx",
+   "preview": "http://localhost:8765/view/22196"
+  }
+ ],
+ "search_text": "cash balance oil-gas-horizontal-merger 6.0 Debt Treasury Hedging and Insurance/6.3 Cash Disbursements and Treasury Operations 2 documents (2 xlsx) in “6.0 Debt Treasury Hedging and Insurance/6.3 Cash Disbursements and Treasury Operations” share the phrase “cash balance”. They run from 2024-03-31 to 2024-04-30. Companies named in many of them: Kestrel Suriveña Exploration Ltd., Kestrel Sulawan Pte. Ltd., Kestrel Petroleum Corporation, Kestrel Aurantia Holdings B.V. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example consolidated-cash-balance-summary-march-31-2024.xlsx stands out for dollars, collateral, consolidated, hedge. cover field text value date number linked sheet source document Kestrel Suriveña Exploration Ltd. Kestrel Sulawan Pte. Ltd. Kestrel Petroleum Corporation Kestrel Aurantia Holdings B.V."
+}

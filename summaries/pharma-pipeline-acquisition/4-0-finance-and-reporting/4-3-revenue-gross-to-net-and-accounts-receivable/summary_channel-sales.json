@@ -1,0 +1,1896 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-3-revenue-gross-to-net-and-accounts-receivable/channel-sales",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable",
+ "cluster_phrase": "channel sales",
+ "cluster_slug": "channel-sales",
+ "parent_cluster": "sales",
+ "subclusters": [],
+ "member_count": 9,
+ "document_types": {
+  "xlsx": 9
+ },
+ "summary": {
+  "text": "9 documents (9 xlsx) in “4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable” share the phrase “channel sales”. They run from 2022 to 2023. Companies named in many of them: Kestrel Biotherapeutics, Inc., Meridian Oncology Network LLC, CarePath Oncology Alliance, Inc. Sheets they share: Data Dictionary, Cover, Reconciliation. 9 workbooks with 11 formulas (4 agree with the number beside them, 0 differ). They differ in their subject matter: for example carepath-oncology-alliance-channel-sales-by-product-fy2022-a stands out for carepath, alliance, dollars, herantib.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "report",
+   "field",
+   "text",
+   "value",
+   "date",
+   "workbook",
+   "title",
+   "oncology",
+   "product",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 3,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 9
+   },
+   {
+    "name": "Meridian Oncology Network LLC",
+    "documents": 4
+   },
+   {
+    "name": "CarePath Oncology Alliance, Inc.",
+    "documents": 4
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data Dictionary",
+    "workbooks": 7
+   },
+   {
+    "name": "Cover",
+    "workbooks": 4
+   },
+   {
+    "name": "Reconciliation",
+    "workbooks": 3
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 9
+   },
+   {
+    "name": "Field",
+    "workbooks": 8
+   },
+   {
+    "name": "Definition",
+    "workbooks": 6
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 6
+   },
+   {
+    "name": "Product",
+    "workbooks": 5
+   },
+   {
+    "name": "Covered Product",
+    "workbooks": 5
+   },
+   {
+    "name": "Source System Extract Date",
+    "workbooks": 4
+   },
+   {
+    "name": "Reporting Period",
+    "workbooks": 4
+   },
+   {
+    "name": "Product Identifier",
+    "workbooks": 4
+   },
+   {
+    "name": "Fiscal Year",
+    "workbooks": 4
+   },
+   {
+    "name": "Field Name",
+    "workbooks": 4
+   },
+   {
+    "name": "Term",
+    "workbooks": 3
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 9,
+  "date_range": [
+   "2022",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 4315,
+   "largest": 15654
+  },
+  "per_document": [
+   {
+    "doc_id": 25065,
+    "file_name": "carepath-oncology-alliance-channel-sales-by-product-fy2022-and-h1-2023.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "carepath",
+     "alliance",
+     "dollars",
+     "herantib",
+     "master",
+     "contract",
+     "settlement",
+     "uroventix"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "CarePath Schedule Index",
+      "Product Period Summary",
+      "Formula Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 25067,
+    "file_name": "fy2022-carepath-oncology-alliance-channel-sales-report.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "carepath",
+     "member",
+     "herantib",
+     "uroventix",
+     "through",
+     "monthly",
+     "true",
+     "december"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Report_Control",
+      "Agreement_Coverage",
+      "FY2022_Product_Summary",
+      "Monthly_Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 25070,
+    "file_name": "fy2022-gpo-channel-sales-carepath-oncology.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "carepath",
+     "matched",
+     "alliance",
+     "uroventix",
+     "herantib",
+     "total",
+     "member",
+     "annual"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Product Detail",
+      "Quarterly Rollforward",
+      "Tie-Out",
+      "Definitions"
+     ]
+    }
+   },
+   {
+    "doc_id": 25071,
+    "file_name": "fy2022-gpo-channel-sales-meridian-oncology.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "meridian",
+     "administrative",
+     "detail",
+     "paid",
+     "uroventix",
+     "herantib",
+     "fees",
+     "millions"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Quarter Calendar",
+      "Product and Channel Mapping",
+      "Product Sales Detail",
+      "Administrative Fees"
+     ]
+    }
+   },
+   {
+    "doc_id": 25073,
+    "file_name": "fy2022-meridian-oncology-network-channel-sales-report.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "uroventix",
+     "herantib",
+     "vedotin",
+     "nortifumab",
+     "tucanertinib",
+     "administrative",
+     "meridian",
+     "fees"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Controls",
+      "Product Schedule Reference",
+      "Annual Summary",
+      "Monthly Product Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 25079,
+    "file_name": "fy2022-summit-oncology-purchasing-network-channel-sales-report.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "summit",
+     "extract",
+     "purchasing",
+     "marketed",
+     "source",
+     "annual",
+     "linked",
+     "member"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Summit Oncology Purchasing Network, LLC"
+     ],
+     "sheets": [
+      "Cover_Parameters",
+      "Annual_Channel_Sales",
+      "Source_Extract_Detail",
+      "Product_Mapping"
+     ]
+    }
+   },
+   {
+    "doc_id": 25088,
+    "file_name": "h1-2023-carepath-herantib-channel-sales-report.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "carepath",
+     "herantib",
+     "alliance",
+     "quarterly",
+     "extract",
+     "number",
+     "millions",
+     "quarter"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Quarterly_Channel_Sales",
+      "H1_Summary",
+      "Period_Rollup",
+      "Source_Extract_Control"
+     ]
+    }
+   },
+   {
+    "doc_id": 25091,
+    "file_name": "h1-2023-meridian-oncology-uroventix-channel-sales-report.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "meridian",
+     "uroventix",
+     "market",
+     "access",
+     "rebate",
+     "master",
+     "reported",
+     "june"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Quarterly Sales Summary",
+      "Agreement Reference",
+      "Controls"
+     ]
+    }
+   },
+   {
+    "doc_id": 25097,
+    "file_name": "meridian-oncology-network-channel-sales-by-product-fy2022-and-h1-2023.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "meridian",
+     "contract",
+     "uroventix",
+     "paid",
+     "member",
+     "admin",
+     "fees",
+     "herantib"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Summary",
+      "Contract Schedule Map",
+      "FY2022 Admin Fees Paid"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 9,
+  "formulas": 11,
+  "formula_status": {
+   "ok": 4,
+   "unsupported": 7
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 25627,
+    "refs": 25,
+    "link": {
+     "doc_id": 25627,
+     "preview": "http://localhost:8765/view/25627"
+    }
+   },
+   {
+    "doc_id": 25655,
+    "refs": 13,
+    "link": {
+     "doc_id": 25655,
+     "preview": "http://localhost:8765/view/25655"
+    }
+   },
+   {
+    "doc_id": 24577,
+    "refs": 8,
+    "link": {
+     "doc_id": 24577,
+     "preview": "http://localhost:8765/view/24577"
+    }
+   },
+   {
+    "doc_id": 25377,
+    "refs": 1,
+    "link": {
+     "doc_id": 25377,
+     "preview": "http://localhost:8765/view/25377"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 25065,
+    "file_name": "carepath-oncology-alliance-channel-sales-by-product-fy2022-and-h1-2023.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Report Cover",
+      "rows": 14,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 25065,
+       "preview": "http://localhost:8765/view/25065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25065&idx=0"
+      }
+     },
+     {
+      "name": "CarePath Schedule Index",
+      "rows": 3,
+      "columns": 12,
+      "headers": [
+       "Schedule Key",
+       "CarePath Contract Schedule",
+       "Covered Product",
+       "Product Identifier",
+       "Product Identifier Type",
+       "Reporting Entity",
+       "Counterparty",
+       "Master Agreement Reference"
+      ],
+      "link": {
+       "doc_id": 25065,
+       "preview": "http://localhost:8765/view/25065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25065&idx=1"
+      }
+     },
+     {
+      "name": "FY2022 Member Net Sales",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Line Type",
+       "Fiscal Year",
+       "Period",
+       "Reporting Entity",
+       "Counterparty",
+       "CarePath Contract Schedule",
+       "Covered Product",
+       "Sales Scope"
+      ],
+      "link": {
+       "doc_id": 25065,
+       "preview": "http://localhost:8765/view/25065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25065&idx=2"
+      }
+     },
+     {
+      "name": "H1 2023 Channel Sales",
+      "rows": 7,
+      "columns": 14,
+      "headers": [
+       "Line Type",
+       "Fiscal Year",
+       "Quarter / Period",
+       "Period Start Date",
+       "Period End Date",
+       "Reporting Entity",
+       "Counterparty",
+       "CarePath Contract Schedule"
+      ],
+      "link": {
+       "doc_id": 25065,
+       "preview": "http://localhost:8765/view/25065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25065&idx=3"
+      }
+     },
+     {
+      "name": "Product Period Summary",
+      "rows": 4,
+      "columns": 13,
+      "headers": [
+       "CarePath Contract Schedule",
+       "Covered Product",
+       "Reporting Entity",
+       "Counterparty",
+       "FY2022 Member Net Sales USD",
+       "FY2022 Member Net Sales USD mm",
+       "Q1 2023 Gross Sales USD",
+       "Q1 2023 Gross Sales USD mm"
+      ],
+      "link": {
+       "doc_id": 25065,
+       "preview": "http://localhost:8765/view/25065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25065&idx=4"
+      }
+     },
+     {
+      "name": "Formula Summary",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Formula Line",
+       "Workbook Measure",
+       "Sheet",
+       "Formula (formula text)",
+       "Result USD",
+       "Result USD mm",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 25065,
+       "preview": "http://localhost:8765/view/25065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25065&idx=5"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 9,
+      "columns": 3,
+      "headers": [
+       "Term",
+       "Workbook Usage",
+       "Agreement Location"
+      ],
+      "link": {
+       "doc_id": 25065,
+       "preview": "http://localhost:8765/view/25065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25065&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 4
+    },
+    "formulas": [
+     {
+      "sheet": "Formula Summary",
+      "sheet_index": 5,
+      "cell": "D2",
+      "formula": "=SUM('FY2022 Member Net Sales'!I2:I3)",
+      "status": "ok",
+      "result": "334500000 (334,500,000)",
+      "link": {
+       "doc_id": 25065,
+       "preview": "http://localhost:8765/view/25065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25065&idx=5"
+      }
+     },
+     {
+      "sheet": "Formula Summary",
+      "sheet_index": 5,
+      "cell": "D3",
+      "formula": "='H1 2023 Channel Sales'!K2",
+      "status": "ok",
+      "result": "70000000 (70,000,000)",
+      "link": {
+       "doc_id": 25065,
+       "preview": "http://localhost:8765/view/25065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25065&idx=5"
+      }
+     },
+     {
+      "sheet": "Formula Summary",
+      "sheet_index": 5,
+      "cell": "D4",
+      "formula": "='H1 2023 Channel Sales'!K3",
+      "status": "ok",
+      "result": "78000000 (78,000,000)",
+      "link": {
+       "doc_id": 25065,
+       "preview": "http://localhost:8765/view/25065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25065&idx=5"
+      }
+     },
+     {
+      "sheet": "Formula Summary",
+      "sheet_index": 5,
+      "cell": "D5",
+      "formula": "=SUM('H1 2023 Channel Sales'!K2:K3)",
+      "status": "ok",
+      "result": "148000000 (148,000,000)",
+      "link": {
+       "doc_id": 25065,
+       "preview": "http://localhost:8765/view/25065",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25065&idx=5"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 25067,
+    "file_name": "fy2022-carepath-oncology-alliance-channel-sales-report.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Report_Control",
+      "rows": 15,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 25067,
+       "preview": "http://localhost:8765/view/25067",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25067&idx=0"
+      }
+     },
+     {
+      "name": "Agreement_Coverage",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "Product Agreement",
+       "Master Agreement Reference",
+       "Master Agreement Effective Date",
+       "Manufacturer",
+       "GPO",
+       "Covered Product",
+       "Product Application Identifier",
+       "Defined Network / Account Population"
+      ],
+      "link": {
+       "doc_id": 25067,
+       "preview": "http://localhost:8765/view/25067",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25067&idx=1"
+      }
+     },
+     {
+      "name": "FY2022_Product_Summary",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Product",
+       "Reporting Period",
+       "Member Net Sales USD",
+       "Member Net Sales $MM",
+       "Channel",
+       "Source System Extract Date",
+       "Product Agreement",
+       "% of Total Net Sales"
+      ],
+      "link": {
+       "doc_id": 25067,
+       "preview": "http://localhost:8765/view/25067",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25067&idx=2"
+      }
+     },
+     {
+      "name": "Monthly_Detail",
+      "rows": 25,
+      "columns": 10,
+      "headers": [
+       "Product",
+       "Product Agreement",
+       "Reporting Period",
+       "Month Start",
+       "Month End",
+       "Month",
+       "Member Net Sales USD",
+       "Member Net Sales $MM"
+      ],
+      "link": {
+       "doc_id": 25067,
+       "preview": "http://localhost:8765/view/25067",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25067&idx=3"
+      }
+     },
+     {
+      "name": "Quarterly_Summary",
+      "rows": 12,
+      "columns": 9,
+      "headers": [
+       "Product",
+       "Product Agreement",
+       "Quarter",
+       "Reporting Period Start",
+       "Reporting Period End",
+       "Member Net Sales USD",
+       "Member Net Sales $MM",
+       "Channel"
+      ],
+      "link": {
+       "doc_id": 25067,
+       "preview": "http://localhost:8765/view/25067",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25067&idx=4"
+      }
+     },
+     {
+      "name": "Source_Extract_Log",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Extract Item",
+       "Reporting Period Start",
+       "Reporting Period End",
+       "Source System Extract Date",
+       "Rows Loaded",
+       "Sales Amount Loaded USD",
+       "Workbook Sheet Consumed",
+       "Control Total Description"
+      ],
+      "link": {
+       "doc_id": 25067,
+       "preview": "http://localhost:8765/view/25067",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25067&idx=5"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 10,
+      "columns": 6,
+      "headers": [
+       "Reconciliation Item",
+       "Formula / Basis",
+       "Expected Value",
+       "Calculated Value",
+       "Difference",
+       "Formula Output"
+      ],
+      "link": {
+       "doc_id": 25067,
+       "preview": "http://localhost:8765/view/25067",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25067&idx=6"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 8,
+      "columns": 5,
+      "headers": [
+       "Column Header",
+       "Data Type",
+       "Applies To Sheet(s)",
+       "Definition / Population Rule",
+       "Example Value"
+      ],
+      "link": {
+       "doc_id": 25067,
+       "preview": "http://localhost:8765/view/25067",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25067&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25070,
+    "file_name": "fy2022-gpo-channel-sales-carepath-oncology.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 25070,
+       "preview": "http://localhost:8765/view/25070",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25070&idx=0"
+      }
+     },
+     {
+      "name": "FY2022 Summary",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Reporting Period",
+       "GPO Channel Counterparty",
+       "Covered Product",
+       "Member Net Sales USD mm",
+       "Member Net Sales USD",
+       "Source Sheet",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25070,
+       "preview": "http://localhost:8765/view/25070",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25070&idx=1"
+      }
+     },
+     {
+      "name": "Product Detail",
+      "rows": 3,
+      "columns": 8,
+      "headers": [
+       "Fiscal Year",
+       "Channel Type",
+       "GPO Channel Counterparty",
+       "Covered Product",
+       "Product Regulatory Identifier",
+       "Member Net Sales USD mm",
+       "Member Net Sales USD",
+       "Included in Covered Product Total"
+      ],
+      "link": {
+       "doc_id": 25070,
+       "preview": "http://localhost:8765/view/25070",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25070&idx=2"
+      }
+     },
+     {
+      "name": "Quarterly Rollforward",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Quarter",
+       "GPO Channel Counterparty",
+       "Covered Product",
+       "Member Net Sales USD mm",
+       "Annual Product Total USD mm",
+       "Tie-Out Status"
+      ],
+      "link": {
+       "doc_id": 25070,
+       "preview": "http://localhost:8765/view/25070",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25070&idx=3"
+      }
+     },
+     {
+      "name": "Tie-Out",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "Control Item",
+       "Product Scope",
+       "Expected Amount USD mm",
+       "Calculated Amount USD mm",
+       "Variance USD mm",
+       "Control Result"
+      ],
+      "link": {
+       "doc_id": 25070,
+       "preview": "http://localhost:8765/view/25070",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25070&idx=4"
+      }
+     },
+     {
+      "name": "Definitions",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "Term",
+       "Definition"
+      ],
+      "link": {
+       "doc_id": 25070,
+       "preview": "http://localhost:8765/view/25070",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25070&idx=5"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25071,
+    "file_name": "fy2022-gpo-channel-sales-meridian-oncology.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 10,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 25071,
+       "preview": "http://localhost:8765/view/25071",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25071&idx=0"
+      }
+     },
+     {
+      "name": "FY2022 Summary",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Fiscal Year",
+       "Metric",
+       "GPO Channel Counterparty",
+       "Covered Product(s)",
+       "Amount USD millions",
+       "Workbook Section"
+      ],
+      "link": {
+       "doc_id": 25071,
+       "preview": "http://localhost:8765/view/25071",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25071&idx=1"
+      }
+     },
+     {
+      "name": "Quarter Calendar",
+      "rows": 6,
+      "columns": 5,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Quarter",
+       "Period Start Date",
+       "Period End Date",
+       "Quarter Sequence"
+      ],
+      "link": {
+       "doc_id": 25071,
+       "preview": "http://localhost:8765/view/25071",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25071&idx=2"
+      }
+     },
+     {
+      "name": "Product and Channel Mapping",
+      "rows": 3,
+      "columns": 7,
+      "headers": [
+       "Covered Product",
+       "Product Identifier",
+       "FDA Application Type",
+       "GPO Channel Counterparty",
+       "Channel",
+       "FY2022 Member Net Sales USD millions",
+       "Included in Report"
+      ],
+      "link": {
+       "doc_id": 25071,
+       "preview": "http://localhost:8765/view/25071",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25071&idx=3"
+      }
+     },
+     {
+      "name": "Product Sales Detail",
+      "rows": 12,
+      "columns": 12,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Quarter",
+       "Period Start Date",
+       "Period End Date",
+       "Reporting Company",
+       "GPO Channel Counterparty",
+       "Covered Product",
+       "Product Identifier"
+      ],
+      "link": {
+       "doc_id": 25071,
+       "preview": "http://localhost:8765/view/25071",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25071&idx=4"
+      }
+     },
+     {
+      "name": "Administrative Fees",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Quarter",
+       "Reporting Company",
+       "GPO Channel Counterparty",
+       "Covered Product(s)",
+       "Administrative Fee Category",
+       "Member Net Sales Base USD millions",
+       "Administrative Fees Paid USD millions"
+      ],
+      "link": {
+       "doc_id": 25071,
+       "preview": "http://localhost:8765/view/25071",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25071&idx=5"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 5,
+      "columns": 5,
+      "headers": [
+       "Reconciliation Line",
+       "Detail Sheet",
+       "Detail Amount USD millions",
+       "Summary Amount USD millions",
+       "Variance USD millions (formula)"
+      ],
+      "link": {
+       "doc_id": 25071,
+       "preview": "http://localhost:8765/view/25071",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25071&idx=6"
+      }
+     },
+     {
+      "name": "Parties",
+      "rows": 3,
+      "columns": 6,
+      "headers": [
+       "Party Role",
+       "Legal Name",
+       "Short Name",
+       "Entity Type",
+       "Jurisdiction",
+       "Address"
+      ],
+      "link": {
+       "doc_id": 25071,
+       "preview": "http://localhost:8765/view/25071",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25071&idx=7"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 6,
+      "columns": 3,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Definition"
+      ],
+      "link": {
+       "doc_id": 25071,
+       "preview": "http://localhost:8765/view/25071",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25071&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25073,
+    "file_name": "fy2022-meridian-oncology-network-channel-sales-report.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover & Controls",
+      "rows": 22,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 25073,
+       "preview": "http://localhost:8765/view/25073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25073&idx=0"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 7,
+      "columns": 4,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Definition",
+       "Used On Sheets"
+      ],
+      "link": {
+       "doc_id": 25073,
+       "preview": "http://localhost:8765/view/25073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25073&idx=1"
+      }
+     },
+     {
+      "name": "Product Schedule Reference",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "Product",
+       "Product Schedule",
+       "Master Agreement",
+       "Schedule Effective Date",
+       "Product Identifier",
+       "FDA Application Number",
+       "Covered Schedule Statement",
+       "Covered Channels"
+      ],
+      "link": {
+       "doc_id": 25073,
+       "preview": "http://localhost:8765/view/25073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25073&idx=2"
+      }
+     },
+     {
+      "name": "Annual Summary",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Product",
+       "Product Schedule",
+       "Reporting Period",
+       "Member Net Sales",
+       "Administrative Fees Paid",
+       "Source System Extract Date",
+       "Annual Net Sales % of Total",
+       "Administrative Fees Paid % of Total"
+      ],
+      "link": {
+       "doc_id": 25073,
+       "preview": "http://localhost:8765/view/25073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25073&idx=3"
+      }
+     },
+     {
+      "name": "Monthly Product Detail",
+      "rows": 25,
+      "columns": 8,
+      "headers": [
+       "Product",
+       "Product Schedule",
+       "Reporting Period",
+       "Period Start",
+       "Period End",
+       "Member Net Sales",
+       "Administrative Fees Paid",
+       "Source System Extract Date"
+      ],
+      "link": {
+       "doc_id": 25073,
+       "preview": "http://localhost:8765/view/25073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25073&idx=4"
+      }
+     },
+     {
+      "name": "Quarterly Rollup",
+      "rows": 10,
+      "columns": 8,
+      "headers": [
+       "Product",
+       "Product Schedule",
+       "Reporting Period",
+       "Quarter Start",
+       "Quarter End",
+       "Member Net Sales",
+       "Administrative Fees Paid",
+       "Source System Extract Date"
+      ],
+      "link": {
+       "doc_id": 25073,
+       "preview": "http://localhost:8765/view/25073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25073&idx=5"
+      }
+     },
+     {
+      "name": "Channel Mix Summary",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Product",
+       "Product Schedule",
+       "Reporting Period",
+       "Covered Channel",
+       "Member Net Sales",
+       "Administrative Fees Paid",
+       "Source System Extract Date",
+       "Channel % of Product Net Sales"
+      ],
+      "link": {
+       "doc_id": 25073,
+       "preview": "http://localhost:8765/view/25073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25073&idx=6"
+      }
+     },
+     {
+      "name": "Administrative Fee Detail",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Product",
+       "Product Schedule",
+       "Reporting Period",
+       "Payment Basis",
+       "Member Net Sales",
+       "Administrative Fees Paid",
+       "Administrative Fees Paid / Member Net Sales",
+       "Source System Extract Date"
+      ],
+      "link": {
+       "doc_id": 25073,
+       "preview": "http://localhost:8765/view/25073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25073&idx=7"
+      }
+     },
+     {
+      "name": "Source Extract Log",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Extract Name",
+       "Data Scope",
+       "Source System",
+       "Source System Extract Date",
+       "Reporting Period",
+       "Products",
+       "Record Count",
+       "Amount Fields"
+      ],
+      "link": {
+       "doc_id": 25073,
+       "preview": "http://localhost:8765/view/25073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25073&idx=8"
+      }
+     },
+     {
+      "name": "Reconciliation Checks",
+      "rows": 10,
+      "columns": 7,
+      "headers": [
+       "Check Name",
+       "Check Formula (formula/text)",
+       "Expected Value",
+       "Calculated Value",
+       "Difference",
+       "Tie-Out Status",
+       "Source System Extract Date"
+      ],
+      "link": {
+       "doc_id": 25073,
+       "preview": "http://localhost:8765/view/25073",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25073&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25079,
+    "file_name": "fy2022-summit-oncology-purchasing-network-channel-sales-report.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Cover_Parameters",
+      "rows": 14,
+      "columns": 4,
+      "headers": [
+       "Parameter",
+       "Value",
+       "Format or Unit",
+       "Worksheet Use"
+      ],
+      "link": {
+       "doc_id": 25079,
+       "preview": "http://localhost:8765/view/25079",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25079&idx=0"
+      }
+     },
+     {
+      "name": "Annual_Channel_Sales",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Product",
+       "Reporting Period",
+       "Reporting Period Start",
+       "Reporting Period End",
+       "Member Net Sales (USD millions, number)",
+       "GPO Channel",
+       "Source System Extract Date",
+       "Share of Total Member Net Sales"
+      ],
+      "link": {
+       "doc_id": 25079,
+       "preview": "http://localhost:8765/view/25079",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25079&idx=1"
+      }
+     },
+     {
+      "name": "Source_Extract_Detail",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Source System",
+       "GPO Channel",
+       "Product",
+       "Reporting Period Start",
+       "Reporting Period End",
+       "Reporting Period",
+       "Member Net Sales (USD millions, number)",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 25079,
+       "preview": "http://localhost:8765/view/25079",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25079&idx=2"
+      }
+     },
+     {
+      "name": "Product_Mapping",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Product",
+       "Product Name With Molecule",
+       "Regulatory Identifier",
+       "Product Category",
+       "Included in FY2022 Summit Report",
+       "Annual_Channel_Sales Row"
+      ],
+      "link": {
+       "doc_id": 25079,
+       "preview": "http://localhost:8765/view/25079",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25079&idx=3"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Reconciliation Item",
+       "Expected Amount (USD millions, number)",
+       "Calculated Amount (USD millions, number)",
+       "Variance (USD millions, number)",
+       "Formula Reference",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 25079,
+       "preview": "http://localhost:8765/view/25079",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25079&idx=4"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 10,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies to Sheet(s)",
+       "Definition",
+       "Source or Calculation"
+      ],
+      "link": {
+       "doc_id": 25079,
+       "preview": "http://localhost:8765/view/25079",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25079&idx=5"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25088,
+    "file_name": "h1-2023-carepath-herantib-channel-sales-report.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Link or Formula"
+      ],
+      "link": {
+       "doc_id": 25088,
+       "preview": "http://localhost:8765/view/25088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25088&idx=0"
+      }
+     },
+     {
+      "name": "Quarterly_Channel_Sales",
+      "rows": 3,
+      "columns": 10,
+      "headers": [
+       "Product",
+       "Quarter",
+       "Quarter Start Date",
+       "Quarter End Date",
+       "Gross Sales",
+       "Gross Sales USD Millions",
+       "GPO Channel",
+       "Reporting Company"
+      ],
+      "link": {
+       "doc_id": 25088,
+       "preview": "http://localhost:8765/view/25088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25088&idx=1"
+      }
+     },
+     {
+      "name": "H1_Summary",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "Metric",
+       "Product",
+       "GPO Channel",
+       "Q1 2023 USD Millions",
+       "Q2 2023 USD Millions",
+       "H1 2023 USD Millions",
+       "Q2 vs Q1 USD Millions",
+       "Q2 vs Q1 Percentage"
+      ],
+      "link": {
+       "doc_id": 25088,
+       "preview": "http://localhost:8765/view/25088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25088&idx=2"
+      }
+     },
+     {
+      "name": "Period_Rollup",
+      "rows": 4,
+      "columns": 9,
+      "headers": [
+       "Product",
+       "Period",
+       "Period Start Date",
+       "Period End Date",
+       "GPO Channel",
+       "Gross Sales",
+       "Gross Sales USD Millions",
+       "Agreement Coverage"
+      ],
+      "link": {
+       "doc_id": 25088,
+       "preview": "http://localhost:8765/view/25088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25088&idx=3"
+      }
+     },
+     {
+      "name": "Source_Extract_Control",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Extract Record",
+       "Product",
+       "GPO Channel",
+       "Reporting Period Start",
+       "Reporting Period End",
+       "Source System Extract Date",
+       "Rows Loaded",
+       "Gross Sales Loaded"
+      ],
+      "link": {
+       "doc_id": 25088,
+       "preview": "http://localhost:8765/view/25088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25088&idx=4"
+      }
+     },
+     {
+      "name": "Definitions_References",
+      "rows": 9,
+      "columns": 3,
+      "headers": [
+       "Term",
+       "Workbook Usage",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 25088,
+       "preview": "http://localhost:8765/view/25088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25088&idx=5"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 4
+    },
+    "formulas": [
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "C7",
+      "formula": "=TEXT(DATE(2023,1,1),\"mmmm d, yyyy\")&\" through \"&TEXT(DATE(2023,6,30),\"mmmm d, yyyy\")",
+      "status": "unsupported",
+      "result": "function TEXT",
+      "link": {
+       "doc_id": 25088,
+       "preview": "http://localhost:8765/view/25088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25088&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "C14",
+      "formula": "=SUMIFS(Quarterly_Channel_Sales[Gross Sales],Quarterly_Channel_Sales[Product],\"Herantib\",Quarterly_Channel_Sales[Quarter],\"Q1 2023\",Quarterly_Channel_Sales[GPO Channel],\"CarePath Oncology Alliance, In",
+      "status": "unsupported",
+      "result": "table Quarterly_Channel_Sales[Gross Sales]",
+      "link": {
+       "doc_id": 25088,
+       "preview": "http://localhost:8765/view/25088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25088&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "C15",
+      "formula": "=SUMIFS(Quarterly_Channel_Sales[Gross Sales],Quarterly_Channel_Sales[Product],\"Herantib\",Quarterly_Channel_Sales[Quarter],\"Q2 2023\",Quarterly_Channel_Sales[GPO Channel],\"CarePath Oncology Alliance, In",
+      "status": "unsupported",
+      "result": "table Quarterly_Channel_Sales[Gross Sales]",
+      "link": {
+       "doc_id": 25088,
+       "preview": "http://localhost:8765/view/25088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25088&idx=0"
+      }
+     },
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "C16",
+      "formula": "=SUMIFS(Quarterly_Channel_Sales[Gross Sales],Quarterly_Channel_Sales[Product],\"Herantib\",Quarterly_Channel_Sales[GPO Channel],\"CarePath Oncology Alliance, Inc.\")/1000000",
+      "status": "unsupported",
+      "result": "table Quarterly_Channel_Sales[Gross Sales]",
+      "link": {
+       "doc_id": 25088,
+       "preview": "http://localhost:8765/view/25088",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25088&idx=0"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 25091,
+    "file_name": "h1-2023-meridian-oncology-uroventix-channel-sales-report.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Report Cover",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 25091,
+       "preview": "http://localhost:8765/view/25091",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25091&idx=0"
+      }
+     },
+     {
+      "name": "Quarterly Sales Summary",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Product",
+       "Quarter",
+       "Period Start",
+       "Period End",
+       "Gross Sales USD",
+       "GPO Channel",
+       "Agreement",
+       "Product Schedule"
+      ],
+      "link": {
+       "doc_id": 25091,
+       "preview": "http://localhost:8765/view/25091",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25091&idx=1"
+      }
+     },
+     {
+      "name": "Agreement Reference",
+      "rows": 10,
+      "columns": 4,
+      "headers": [
+       "Reference Category",
+       "Reference Item",
+       "Value",
+       "Agreement Location"
+      ],
+      "link": {
+       "doc_id": 25091,
+       "preview": "http://localhost:8765/view/25091",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25091&idx=2"
+      }
+     },
+     {
+      "name": "Controls",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "Control Item",
+       "Product",
+       "GPO Channel",
+       "Quarter or Period",
+       "Input Amount USD",
+       "Formula or Check",
+       "Calculated Amount USD",
+       "Variance USD"
+      ],
+      "link": {
+       "doc_id": 25091,
+       "preview": "http://localhost:8765/view/25091",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25091&idx=3"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 10,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Required",
+       "Definition",
+       "Example Value"
+      ],
+      "link": {
+       "doc_id": 25091,
+       "preview": "http://localhost:8765/view/25091",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25091&idx=4"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25097,
+    "file_name": "meridian-oncology-network-channel-sales-by-product-fy2022-and-h1-2023.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 25097,
+       "preview": "http://localhost:8765/view/25097",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25097&idx=0"
+      }
+     },
+     {
+      "name": "Summary",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "Metric",
+       "Period",
+       "Counterparty",
+       "Product / Products",
+       "Meridian Contract Schedule",
+       "Amount USD",
+       "Amount USD millions",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 25097,
+       "preview": "http://localhost:8765/view/25097",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25097&idx=1"
+      }
+     },
+     {
+      "name": "Contract Schedule Map",
+      "rows": 3,
+      "columns": 13,
+      "headers": [
+       "Counterparty",
+       "Master Agreement",
+       "Master Agreement Effective Date",
+       "Product Schedule",
+       "Covered Product",
+       "Generic Name",
+       "Product Identifier Type",
+       "Product Identifier"
+      ],
+      "link": {
+       "doc_id": 25097,
+       "preview": "http://localhost:8765/view/25097",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25097&idx=2"
+      }
+     },
+     {
+      "name": "FY2022 Member Net Sales",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Fiscal Year",
+       "Period Start",
+       "Period End",
+       "Counterparty",
+       "Meridian Contract Schedule",
+       "Covered Product",
+       "Product Identifier",
+       "Measure"
+      ],
+      "link": {
+       "doc_id": 25097,
+       "preview": "http://localhost:8765/view/25097",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25097&idx=3"
+      }
+     },
+     {
+      "name": "H1 2023 Channel Sales",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Fiscal Half",
+       "Fiscal Quarter",
+       "Period Start",
+       "Period End",
+       "Counterparty",
+       "Meridian Contract Schedule",
+       "Covered Product",
+       "Product Identifier"
+      ],
+      "link": {
+       "doc_id": 25097,
+       "preview": "http://localhost:8765/view/25097",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25097&idx=4"
+      }
+     },
+     {
+      "name": "FY2022 Admin Fees Paid",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Fiscal Year",
+       "Period Start",
+       "Period End",
+       "Counterparty",
+       "Contract Scope",
+       "Product Schedules Included",
+       "Fee Measure",
+       "Amount USD"
+      ],
+      "link": {
+       "doc_id": 25097,
+       "preview": "http://localhost:8765/view/25097",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25097&idx=5"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Field / Measure",
+       "Data Type",
+       "Definition",
+       "Applies To Sheet",
+       "Calculation / Source"
+      ],
+      "link": {
+       "doc_id": 25097,
+       "preview": "http://localhost:8765/view/25097",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25097&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "unsupported": 3
+    },
+    "formulas": [
+     {
+      "sheet": "Summary",
+      "sheet_index": 1,
+      "cell": "H4",
+      "formula": "=SUMIFS('FY2022 Member Net Sales'!Amount USD,'FY2022 Member Net Sales'!Row Type,\"Detail\")",
+      "status": "unsupported",
+      "result": "cannot read \"'FY2022 Memb\"",
+      "link": {
+       "doc_id": 25097,
+       "preview": "http://localhost:8765/view/25097",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25097&idx=1"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 1,
+      "cell": "H5",
+      "formula": "=SUM('FY2022 Admin Fees Paid'!Amount USD)",
+      "status": "unsupported",
+      "result": "cannot read \"'FY2022 Admi\"",
+      "link": {
+       "doc_id": 25097,
+       "preview": "http://localhost:8765/view/25097",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25097&idx=1"
+      }
+     },
+     {
+      "sheet": "Summary",
+      "sheet_index": 1,
+      "cell": "H8",
+      "formula": "=SUMIFS('H1 2023 Channel Sales'!Amount USD,'H1 2023 Channel Sales'!Covered Product,\"Uroventix\",'H1 2023 Channel Sales'!Measure,\"Gross sales\")",
+      "status": "unsupported",
+      "result": "cannot read \"'H1 2023 Cha\"",
+      "link": {
+       "doc_id": 25097,
+       "preview": "http://localhost:8765/view/25097",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25097&idx=1"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25065,
+   "file_name": "carepath-oncology-alliance-channel-sales-by-product-fy2022-and-h1-2023.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable/carepath-oncology-alliance-channel-sales-by-product-fy2022-and-h1-2023.xlsx",
+   "preview": "http://localhost:8765/view/25065"
+  },
+  {
+   "doc_id": 25067,
+   "file_name": "fy2022-carepath-oncology-alliance-channel-sales-report.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable/fy2022-carepath-oncology-alliance-channel-sales-report.xlsx",
+   "preview": "http://localhost:8765/view/25067"
+  },
+  {
+   "doc_id": 25070,
+   "file_name": "fy2022-gpo-channel-sales-carepath-oncology.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable/fy2022-gpo-channel-sales-carepath-oncology.xlsx",
+   "preview": "http://localhost:8765/view/25070"
+  },
+  {
+   "doc_id": 25071,
+   "file_name": "fy2022-gpo-channel-sales-meridian-oncology.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable/fy2022-gpo-channel-sales-meridian-oncology.xlsx",
+   "preview": "http://localhost:8765/view/25071"
+  },
+  {
+   "doc_id": 25073,
+   "file_name": "fy2022-meridian-oncology-network-channel-sales-report.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable/fy2022-meridian-oncology-network-channel-sales-report.xlsx",
+   "preview": "http://localhost:8765/view/25073"
+  },
+  {
+   "doc_id": 25079,
+   "file_name": "fy2022-summit-oncology-purchasing-network-channel-sales-report.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable/fy2022-summit-oncology-purchasing-network-channel-sales-report.xlsx",
+   "preview": "http://localhost:8765/view/25079"
+  },
+  {
+   "doc_id": 25088,
+   "file_name": "h1-2023-carepath-herantib-channel-sales-report.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable/h1-2023-carepath-herantib-channel-sales-report.xlsx",
+   "preview": "http://localhost:8765/view/25088"
+  },
+  {
+   "doc_id": 25091,
+   "file_name": "h1-2023-meridian-oncology-uroventix-channel-sales-report.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable/h1-2023-meridian-oncology-uroventix-channel-sales-report.xlsx",
+   "preview": "http://localhost:8765/view/25091"
+  },
+  {
+   "doc_id": 25097,
+   "file_name": "meridian-oncology-network-channel-sales-by-product-fy2022-and-h1-2023.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable/meridian-oncology-network-channel-sales-by-product-fy2022-and-h1-2023.xlsx",
+   "preview": "http://localhost:8765/view/25097"
+  }
+ ],
+ "search_text": "channel sales pharma-pipeline-acquisition 4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable 9 documents (9 xlsx) in “4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable” share the phrase “channel sales”. They run from 2022 to 2023. Companies named in many of them: Kestrel Biotherapeutics, Inc., Meridian Oncology Network LLC, CarePath Oncology Alliance, Inc. Sheets they share: Data Dictionary, Cover, Reconciliation. 9 workbooks with 11 formulas (4 agree with the number beside them, 0 differ). They differ in their subject matter: for example carepath-oncology-alliance-channel-sales-by-product-fy2022-a stands out for carepath, alliance, dollars, herantib. report field text value date workbook title oncology product effective Kestrel Biotherapeutics, Inc. Meridian Oncology Network LLC CarePath Oncology Alliance, Inc."
+}

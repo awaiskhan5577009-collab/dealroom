@@ -1,0 +1,213 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/11-0-real-estate-and-ehs-11-1-leases-workspace-licenses-and-real-property-footpr/cuatrecasas",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint",
+ "cluster_phrase": "cuatrecasas",
+ "cluster_slug": "cuatrecasas",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint” share the phrase “cuatrecasas”. Companies named in many of them: Kestrel Biotherapeutics International GmbH. Wording they share: “| Premises | Paseo de la Castellana 110, Madrid |” They differ in their subject matter: for example cuatrecasas-executive-suites-madrid-august-2023-holdover-occ stands out for account, moreno, ortega, javier.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "madrid",
+   "workspace",
+   "august",
+   "occupancy",
+   "invoice",
+   "paseo",
+   "castellana",
+   "message",
+   "cuatrecasasexecutivesuites"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "| Premises | Paseo de la Castellana 110, Madrid |",
+    "documents": 2,
+    "link": {
+     "doc_id": 23395,
+     "preview": "http://localhost:8765/view/23395?q=%22Premises++Paseo+de+la+Castellana+110%22",
+     "line": 22
+    }
+   },
+   {
+    "text": "| Monthly license fee before expiration | EUR 19,000 |",
+    "documents": 2,
+    "link": {
+     "doc_id": 23395,
+     "preview": "http://localhost:8765/view/23395?q=%22Monthly+license+fee+before+expiration++EUR%22",
+     "line": 12
+    }
+   },
+   {
+    "text": "| Invoice period | August 1, 2023 through August 31, 2023 |",
+    "documents": 2,
+    "link": {
+     "doc_id": 23395,
+     "preview": "http://localhost:8765/view/23395?q=%22Invoice+period++August+1+2023+through%22",
+     "line": 21
+    }
+   },
+   {
+    "text": "| Invoice description | “Holdover occupancy - 35 seats - Paseo de la Castellana 110.” |",
+    "documents": 2,
+    "link": {
+     "doc_id": 23395,
+     "preview": "http://localhost:8765/view/23395?q=%22Invoice+description++Holdover+occupancy+-+35%22",
+     "line": 26
+    }
+   },
+   {
+    "text": "Clause 2.5: “During holdover, Licensee shall pay two hundred percent (200%) of the monthly License Fee, prorated daily.”",
+    "documents": 2,
+    "link": {
+     "doc_id": 23395,
+     "preview": "http://localhost:8765/view/23395?q=%22Clause+2.5+During+holdover+Licensee+shall+pay+two%22",
+     "line": 16
+    }
+   },
+   {
+    "text": "Clause 2.4: “Any occupancy after the Expiration Date without a signed renewal shall be holdover occupancy.”",
+    "documents": 2,
+    "link": {
+     "doc_id": 23395,
+     "preview": "http://localhost:8765/view/23395?q=%22Clause+2.4+Any+occupancy+after+the+Expiration+Date%22",
+     "line": 15
+    }
+   },
+   {
+    "text": "Clause 12.4: “Provider may terminate holdover occupancy on five (5) business days' notice.”",
+    "documents": 2,
+    "link": {
+     "doc_id": 23395,
+     "preview": "http://localhost:8765/view/23395?q=%22Clause+12.4+Provider+may+terminate+holdover+occupancy+on%22",
+     "line": 17
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics International GmbH",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "200%",
+    "kind": "percent",
+    "documents": 2,
+    "context": "Clause 2.5: “During holdover, Licensee shall pay two hundred percent (200%) of the monthly License Fee, prorated daily.”",
+    "link": {
+     "doc_id": 23395,
+     "preview": "http://localhost:8765/view/23395?q=%22200%22",
+     "line": 16
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 2761,
+   "largest": 4253
+  },
+  "per_document": [
+   {
+    "doc_id": 23395,
+    "file_name": "cuatrecasas-august-occupancy-invoice-paseo-de-la-castellana-110-2023-0.eml",
+    "date": "2023",
+    "distinct_terms": [],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23396,
+    "file_name": "cuatrecasas-executive-suites-madrid-august-2023-holdover-occupancy-inv.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "account",
+     "moreno",
+     "ortega",
+     "javier",
+     "extension",
+     "basis"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Message-ID: <20230801124418.2517.lucia.moreno@kestrelbio.com>",
+      "Amount: EUR 38,000",
+      "Holdover Basis",
+      "Invoice amount due: EUR 38,000"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 7
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [
+   {
+    "text": "200%",
+    "occurrences": 7
+   }
+  ],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 23395,
+   "file_name": "cuatrecasas-august-occupancy-invoice-paseo-de-la-castellana-110-2023-0.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint/cuatrecasas-august-occupancy-invoice-paseo-de-la-castellana-110-2023-0.eml",
+   "preview": "http://localhost:8765/view/23395"
+  },
+  {
+   "doc_id": 23396,
+   "file_name": "cuatrecasas-executive-suites-madrid-august-2023-holdover-occupancy-inv.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint/cuatrecasas-executive-suites-madrid-august-2023-holdover-occupancy-inv.eml",
+   "preview": "http://localhost:8765/view/23396"
+  }
+ ],
+ "search_text": "cuatrecasas pharma-pipeline-acquisition 11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint 2 documents (2 eml) in “11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint” share the phrase “cuatrecasas”. Companies named in many of them: Kestrel Biotherapeutics International GmbH. Wording they share: “| Premises | Paseo de la Castellana 110, Madrid |” They differ in their subject matter: for example cuatrecasas-executive-suites-madrid-august-2023-holdover-occ stands out for account, moreno, ortega, javier. subject madrid workspace august occupancy invoice paseo castellana message cuatrecasasexecutivesuites Kestrel Biotherapeutics International GmbH"
+}

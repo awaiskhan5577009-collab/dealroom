@@ -1,0 +1,274 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/12-0-real-estate-facilities-and-environmental-12-2-landlord-correspondence-estop/workhaven-canada",
+ "deal": "media-recap",
+ "folder": "12.0 Real Estate Facilities and Environmental/12.2 Landlord Correspondence Estoppels and Consents",
+ "cluster_phrase": "workhaven canada",
+ "cluster_slug": "workhaven-canada",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 xlsx) in “12.0 Real Estate Facilities and Environmental/12.2 Landlord Correspondence Estoppels and Consents” share the phrase “workhaven canada”. Companies named in many of them: WorkHaven Canada Inc., StreamOne Media Services, LLC. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example workhaven-canada-august-2024-holdover-license-fee-invoice-em stands out for month, signed, renewal, written.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "august",
+   "holdover",
+   "license",
+   "streamone",
+   "toronto",
+   "engineering",
+   "workspace",
+   "invoice",
+   "media",
+   "services"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "WorkHaven Canada Inc.",
+    "documents": 2
+   },
+   {
+    "name": "StreamOne Media Services, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 2804,
+   "largest": 3769
+  },
+  "per_document": [
+   {
+    "doc_id": 17319,
+    "file_name": "workhaven-canada-august-2024-holdover-license-fee-invoice-email-250-fr.eml",
+    "date": "2024",
+    "distinct_terms": [
+     "month",
+     "signed",
+     "renewal",
+     "written",
+     "thirty",
+     "terminate",
+     "remains",
+     "relocate"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "150%",
+      "150%",
+      "150%",
+      "150%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 17320,
+    "file_name": "workhaven-canada-toronto-engineering-workspace-invoice-august-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "text",
+     "currency",
+     "number",
+     "value",
+     "total",
+     "multiplier",
+     "line",
+     "licensor"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Invoice Summary",
+      "Invoice Lines",
+      "Fee Calculation",
+      "License Details"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 4
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [
+   {
+    "text": "150%",
+    "occurrences": 4
+   }
+  ],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 17288,
+    "refs": 5,
+    "link": {
+     "doc_id": 17288,
+     "preview": "http://localhost:8765/view/17288"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 17320,
+    "file_name": "workhaven-canada-toronto-engineering-workspace-invoice-august-2024.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Invoice Summary",
+      "rows": 14,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Currency",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 17320,
+       "preview": "http://localhost:8765/view/17320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17320&idx=0"
+      }
+     },
+     {
+      "name": "Invoice Lines",
+      "rows": 3,
+      "columns": 10,
+      "headers": [
+       "Line No.",
+       "Invoice Period Start",
+       "Invoice Period End",
+       "Description",
+       "Workspace Location",
+       "Licensed Capacity",
+       "Unit Type",
+       "Base Monthly License Fee"
+      ],
+      "link": {
+       "doc_id": 17320,
+       "preview": "http://localhost:8765/view/17320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17320&idx=1"
+      }
+     },
+     {
+      "name": "Fee Calculation",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Calculation Step",
+       "Input Label",
+       "Input Value",
+       "Currency",
+       "Formula / Logic",
+       "Calculated Result"
+      ],
+      "link": {
+       "doc_id": 17320,
+       "preview": "http://localhost:8765/view/17320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17320&idx=2"
+      }
+     },
+     {
+      "name": "License Details",
+      "rows": 9,
+      "columns": 4,
+      "headers": [
+       "Term / Detail",
+       "Value",
+       "Currency",
+       "Agreement Reference"
+      ],
+      "link": {
+       "doc_id": 17320,
+       "preview": "http://localhost:8765/view/17320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17320&idx=3"
+      }
+     },
+     {
+      "name": "AP Register",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "AP Item",
+       "Vendor / Licensor",
+       "Licensee / Business Unit",
+       "Workspace Location",
+       "Invoice Period",
+       "Invoice Description",
+       "Amount",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 17320,
+       "preview": "http://localhost:8765/view/17320",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17320&idx=4"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 17319,
+   "file_name": "workhaven-canada-august-2024-holdover-license-fee-invoice-email-250-fr.eml",
+   "type": "eml",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/12.0 Real Estate Facilities and Environmental/12.2 Landlord Correspondence Estoppels and Consents/workhaven-canada-august-2024-holdover-license-fee-invoice-email-250-fr.eml",
+   "preview": "http://localhost:8765/view/17319"
+  },
+  {
+   "doc_id": 17320,
+   "file_name": "workhaven-canada-toronto-engineering-workspace-invoice-august-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/12.0 Real Estate Facilities and Environmental/12.2 Landlord Correspondence Estoppels and Consents/workhaven-canada-toronto-engineering-workspace-invoice-august-2024.xlsx",
+   "preview": "http://localhost:8765/view/17320"
+  }
+ ],
+ "search_text": "workhaven canada media-recap 12.0 Real Estate Facilities and Environmental/12.2 Landlord Correspondence Estoppels and Consents 2 documents (1 eml, 1 xlsx) in “12.0 Real Estate Facilities and Environmental/12.2 Landlord Correspondence Estoppels and Consents” share the phrase “workhaven canada”. Companies named in many of them: WorkHaven Canada Inc., StreamOne Media Services, LLC. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example workhaven-canada-august-2024-holdover-license-fee-invoice-em stands out for month, signed, renewal, written. august holdover license streamone toronto engineering workspace invoice media services WorkHaven Canada Inc. StreamOne Media Services, LLC"
+}

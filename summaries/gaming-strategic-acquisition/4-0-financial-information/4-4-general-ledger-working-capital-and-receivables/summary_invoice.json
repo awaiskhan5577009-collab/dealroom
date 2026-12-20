@@ -1,0 +1,647 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/4-0-financial-information-4-4-general-ledger-working-capital-and-receivables/invoice",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "4.0 Financial Information/4.4 General Ledger Working Capital and Receivables",
+ "cluster_phrase": "invoice",
+ "cluster_slug": "invoice",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 12,
+ "document_types": {
+  "eml": 12
+ },
+ "summary": {
+  "text": "12 documents (12 eml) in “4.0 Financial Information/4.4 General Ledger Working Capital and Receivables” share the phrase “invoice”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc. Wording they share: “> To: Colin Beaumont <colin.beaumont@vermillionpublishing.com>” They contain 75 dollar amounts, from $260,000 to $31.2M, and 0 percentages. They differ in their subject matter: for example boostrail-invoice-brl-2023-006-launch-support-credit-request stands out for boostrail, localization, onboarding, support.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "message",
+   "team",
+   "regarding",
+   "open",
+   "amount",
+   "please",
+   "regards",
+   "palisadeinteractive",
+   "reply"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 3,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "> To: Colin Beaumont <colin.beaumont@vermillionpublishing.com>",
+    "documents": 4,
+    "link": {
+     "doc_id": 12154,
+     "preview": "http://localhost:8765/view/12154?q=%22To+Colin+Beaumont+colin.beaumontvermillionpublishing.com%22",
+     "line": 17
+    }
+   },
+   {
+    "text": "To: Andrew Delacroix <andrew.delacroix@palisadeinteractive.com>",
+    "documents": 3,
+    "link": {
+     "doc_id": 12163,
+     "preview": "http://localhost:8765/view/12163?q=%22To+Andrew+Delacroix+andrew.delacroixpalisadeinteractive.com%22",
+     "line": 41
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Vermillion Publishing LLC",
+    "documents": 5
+   },
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 3
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 12,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 3598,
+   "largest": 10111
+  },
+  "per_document": [
+   {
+    "doc_id": 12125,
+    "file_name": "boostrail-invoice-brl-2023-006-launch-support-credit-request.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "boostrail",
+     "localization",
+     "onboarding",
+     "support",
+     "launch",
+     "credit",
+     "vermillion",
+     "delays"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "In-Reply-To: <20230731173804.BRL-2023-006@boostrail.fr>"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 12149,
+    "file_name": "gamehub-latam-invoice-ghl-2023-019-fx-true-up-correspondence.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "latam",
+     "gamehub",
+     "true",
+     "vermillion",
+     "settlement",
+     "gamehublatam",
+     "conversion",
+     "real"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$5.6M",
+      "$740,000",
+      "$740,000",
+      "$5.6M"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 12154,
+    "file_name": "kirin-invoice-kir-2023-018-remittance-variance-inquiry.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "kirin",
+     "variance",
+     "platform",
+     "settlement",
+     "july",
+     "frontline",
+     "remittance",
+     "kirininteractive"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$31.2M",
+      "$2.3M",
+      "$2.3M",
+      "$2.3M"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 12160,
+    "file_name": "minato-mobile-kk-invoice-mmk-2023-033-japan-store-settlement-inquiry.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "japan",
+     "minato",
+     "mobile",
+     "store",
+     "consumption",
+     "settlement",
+     "palisade",
+     "refund"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "2. Remit the undisputed net amount by the next payment cycle."
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 12162,
+    "file_name": "nordic-adworks-invoice-nad-2023-027-campaign-makegood-dispute.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "nordic",
+     "elin",
+     "adworks",
+     "confetti",
+     "campaign",
+     "makegood",
+     "gustafsson",
+     "sugar"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "In-Reply-To: <20230721110844.NAD-2023-027@nordicadworks.se>"
+     ],
+     "numbers": [
+      "$1.84M",
+      "$260,000",
+      "$260,000",
+      "$1.84M"
+     ],
+     "companies": [
+      "Nordic AdWorks AB",
+      "Confetti Nordic AB"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 12163,
+    "file_name": "orchard-cloud-entertainment-invoice-oce-2023-007-trial-revenue-share-f.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "orchard",
+     "trial",
+     "user",
+     "cloud",
+     "palisade",
+     "content",
+     "entertainment",
+     "revenue"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Content-Transfer-Encoding: base64",
+      "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+     ],
+     "numbers": [
+      "$2.15M",
+      "$310,000",
+      "$2.15M",
+      "$310,000"
+     ],
+     "companies": [
+      "Orchard Cloud Entertainment Ltd."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 12164,
+    "file_name": "pacifica-esports-media-invoice-pem-2023-009-media-rights-collection-th.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "meridian",
+     "pacifica",
+     "esports",
+     "media",
+     "accounts",
+     "meridianstudios",
+     "vanguard",
+     "deferral"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$3.25 million",
+      "$750,000",
+      "$2.5 million",
+      "$750,000"
+     ],
+     "companies": [
+      "Pacifica Esports Media LLC",
+      "Meridian Studios LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 12186,
+    "file_name": "photon-grid-invoice-phg-2023-031-sla-credit-discussion.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "photon",
+     "grid",
+     "credit",
+     "vermillion",
+     "certification",
+     "photongridplay",
+     "latency",
+     "colin"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "In-Reply-To: <20230816.112109.PHG-2023-031-credit@photongridplay.com>",
+      "1. Photon Grid releases the undisputed $8.3M balance of PHG-2023-031.",
+      "2. Vermillion completes its initial review of the July certification-lab latency materials."
+     ],
+     "numbers": [
+      "$9.4M",
+      "$1.1M",
+      "$1.1M",
+      "$9.4M"
+     ],
+     "companies": [
+      "Photon Grid Play, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 12187,
+    "file_name": "playport-media-invoice-ppm-2023-044-settlement-reconciliation.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "playport",
+     "returns",
+     "reserve",
+     "sales",
+     "european",
+     "catalog",
+     "settlement",
+     "palisade"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "PlayPort Media GmbH"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 12195,
+    "file_name": "streamforge-korea-invoice-sfk-2023-011-cloud-revenue-share-inquiry.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "streamforge",
+     "korea",
+     "bundle",
+     "revenue",
+     "adjustment",
+     "refund",
+     "share",
+     "palisade"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 12203,
+    "file_name": "ubitex-invoice-ubt-2023-021-withholding-documentation-thread.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "ubitex",
+     "apac",
+     "withholding",
+     "documentation",
+     "reserve",
+     "cloud",
+     "ubitexcloud",
+     "treaty"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "3. Ubitex to confirm the intended payment timing for the undisputed portion, if any."
+     ],
+     "numbers": [
+      "$6.8M",
+      "$680,000",
+      "$680,000",
+      "$6.8M"
+     ],
+     "companies": [
+      "Ubitex Cloud Ltd",
+      "Ubitex Cloud Ltd."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 12208,
+    "file_name": "yamato-invoice-yam-2023-052-q2-platform-settlement-follow-up.eml",
+    "date": "2023",
+    "distinct_terms": [
+     "yamato",
+     "placement",
+     "platform",
+     "settlement",
+     "credit",
+     "vermillion",
+     "promotional",
+     "frontline"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Vermillion Publishing LLC"
+     ],
+     "numbers": [
+      "$22.4M",
+      "$1.85M",
+      "$1.85M",
+      "$1.85M"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 75
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$31.2M",
+    "context": "Thank you for your August 3 note regarding invoice KIR-2023-018. We understand this thread concerns the July Frontline Ops platform-settlement invoice. We understand the open invoice amount for KIR-2023-018 is $31.2M.",
+    "link": {
+     "doc_id": 12154,
+     "preview": "http://localhost:8765/view/12154?q=%2231.2M%22",
+     "line": 6
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$31.2M",
+    "context": "In the meantime, please confirm the timing for remittance of the undisputed portion while the $2.3M variance review continues. If Kirin is holding only the $2.3M variance item for review, please confirm the expected remi",
+    "link": {
+     "doc_id": 12154,
+     "preview": "http://localhost:8765/view/12154?q=%2231.2M%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$31.2M",
+    "context": "> Kirin has received and reviewed invoice KIR-2023-018 for the July Frontline Ops platform settlement. The open invoice amount is $31.2M.",
+    "link": {
+     "doc_id": 12154,
+     "preview": "http://localhost:8765/view/12154?q=%2231.2M%22",
+     "line": 25
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$28.9M",
+    "context": "In the meantime, please confirm the timing for remittance of the undisputed portion while the $2.3M variance review continues. If Kirin is holding only the $2.3M variance item for review, please confirm the expected remi",
+    "link": {
+     "doc_id": 12154,
+     "preview": "http://localhost:8765/view/12154?q=%2228.9M%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$22.4M",
+    "context": "Our records show invoice YAM-2023-052 remains open in the amount of $22.4M. We understand from Yamato’s message that Yamato is seeking a $1.85M promotional-placement credit before releasing payment.",
+    "link": {
+     "doc_id": 12208,
+     "preview": "http://localhost:8765/view/12208?q=%2222.4M%22",
+     "line": 7
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$22.4M",
+    "context": "Yamato has invoice YAM-2023-052 under review for Q2 2023 Frontline Ops platform-settlement amounts. The open amount shown is $22.4M.",
+    "link": {
+     "doc_id": 12208,
+     "preview": "http://localhost:8765/view/12208?q=%2222.4M%22",
+     "line": 30
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$9.4M",
+    "context": "We understand invoice PHG-2023-031 remains open in the amount of $9.4M. We also understand Photon Grid has requested an SLA credit of $1.1M, identified by Photon Grid as arising from July certification-lab latency issues",
+    "link": {
+     "doc_id": 12186,
+     "preview": "http://localhost:8765/view/12186?q=%229.4M%22",
+     "line": 8
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$9.4M",
+    "context": "Please release the undisputed balance while the SLA-credit calculation is reviewed. Based on the open invoice amount of $9.4M and Photon Grid’s requested SLA credit of $1.1M, the undisputed balance to be released now is ",
+    "link": {
+     "doc_id": 12186,
+     "preview": "http://localhost:8765/view/12186?q=%229.4M%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$9.4M",
+    "context": "> Photon Grid has reviewed invoice PHG-2023-031. Our records show that the invoice remains open in the amount of $9.4M.",
+    "link": {
+     "doc_id": 12186,
+     "preview": "http://localhost:8765/view/12186?q=%229.4M%22",
+     "line": 33
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$8.3M",
+    "context": "Please release the undisputed balance while the SLA-credit calculation is reviewed. Based on the open invoice amount of $9.4M and Photon Grid’s requested SLA credit of $1.1M, the undisputed balance to be released now is ",
+    "link": {
+     "doc_id": 12186,
+     "preview": "http://localhost:8765/view/12186?q=%228.3M%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$8.3M",
+    "context": "On that basis, please release the undisputed $8.3M balance of invoice PHG-2023-031 now, with the requested $1.1M SLA credit remaining subject to review and reconciliation. Please confirm payment release by close of busin",
+    "link": {
+     "doc_id": 12186,
+     "preview": "http://localhost:8765/view/12186?q=%228.3M%22",
+     "line": 11
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$8.3M",
+    "context": "1. Photon Grid releases the undisputed $8.3M balance of PHG-2023-031.",
+    "link": {
+     "doc_id": 12186,
+     "preview": "http://localhost:8765/view/12186?q=%228.3M%22",
+     "line": 13
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$260,000",
+   "$31.2M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 12125,
+   "file_name": "boostrail-invoice-brl-2023-006-launch-support-credit-request.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/boostrail-invoice-brl-2023-006-launch-support-credit-request.eml",
+   "preview": "http://localhost:8765/view/12125"
+  },
+  {
+   "doc_id": 12149,
+   "file_name": "gamehub-latam-invoice-ghl-2023-019-fx-true-up-correspondence.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/gamehub-latam-invoice-ghl-2023-019-fx-true-up-correspondence.eml",
+   "preview": "http://localhost:8765/view/12149"
+  },
+  {
+   "doc_id": 12154,
+   "file_name": "kirin-invoice-kir-2023-018-remittance-variance-inquiry.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/kirin-invoice-kir-2023-018-remittance-variance-inquiry.eml",
+   "preview": "http://localhost:8765/view/12154"
+  },
+  {
+   "doc_id": 12160,
+   "file_name": "minato-mobile-kk-invoice-mmk-2023-033-japan-store-settlement-inquiry.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/minato-mobile-kk-invoice-mmk-2023-033-japan-store-settlement-inquiry.eml",
+   "preview": "http://localhost:8765/view/12160"
+  },
+  {
+   "doc_id": 12162,
+   "file_name": "nordic-adworks-invoice-nad-2023-027-campaign-makegood-dispute.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/nordic-adworks-invoice-nad-2023-027-campaign-makegood-dispute.eml",
+   "preview": "http://localhost:8765/view/12162"
+  },
+  {
+   "doc_id": 12163,
+   "file_name": "orchard-cloud-entertainment-invoice-oce-2023-007-trial-revenue-share-f.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/orchard-cloud-entertainment-invoice-oce-2023-007-trial-revenue-share-f.eml",
+   "preview": "http://localhost:8765/view/12163"
+  },
+  {
+   "doc_id": 12164,
+   "file_name": "pacifica-esports-media-invoice-pem-2023-009-media-rights-collection-th.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/pacifica-esports-media-invoice-pem-2023-009-media-rights-collection-th.eml",
+   "preview": "http://localhost:8765/view/12164"
+  },
+  {
+   "doc_id": 12186,
+   "file_name": "photon-grid-invoice-phg-2023-031-sla-credit-discussion.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/photon-grid-invoice-phg-2023-031-sla-credit-discussion.eml",
+   "preview": "http://localhost:8765/view/12186"
+  },
+  {
+   "doc_id": 12187,
+   "file_name": "playport-media-invoice-ppm-2023-044-settlement-reconciliation.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/playport-media-invoice-ppm-2023-044-settlement-reconciliation.eml",
+   "preview": "http://localhost:8765/view/12187"
+  },
+  {
+   "doc_id": 12195,
+   "file_name": "streamforge-korea-invoice-sfk-2023-011-cloud-revenue-share-inquiry.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/streamforge-korea-invoice-sfk-2023-011-cloud-revenue-share-inquiry.eml",
+   "preview": "http://localhost:8765/view/12195"
+  },
+  {
+   "doc_id": 12203,
+   "file_name": "ubitex-invoice-ubt-2023-021-withholding-documentation-thread.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/ubitex-invoice-ubt-2023-021-withholding-documentation-thread.eml",
+   "preview": "http://localhost:8765/view/12203"
+  },
+  {
+   "doc_id": 12208,
+   "file_name": "yamato-invoice-yam-2023-052-q2-platform-settlement-follow-up.eml",
+   "type": "eml",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.4 General Ledger Working Capital and Receivables/yamato-invoice-yam-2023-052-q2-platform-settlement-follow-up.eml",
+   "preview": "http://localhost:8765/view/12208"
+  }
+ ],
+ "search_text": "invoice gaming-strategic-acquisition 4.0 Financial Information/4.4 General Ledger Working Capital and Receivables 12 documents (12 eml) in “4.0 Financial Information/4.4 General Ledger Working Capital and Receivables” share the phrase “invoice”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc. Wording they share: “> To: Colin Beaumont <colin.beaumont@vermillionpublishing.com>” They contain 75 dollar amounts, from $260,000 to $31.2M, and 0 percentages. They differ in their subject matter: for example boostrail-invoice-brl-2023-006-launch-support-credit-request stands out for boostrail, localization, onboarding, support. subject message team regarding open amount please regards palisadeinteractive reply Vermillion Publishing LLC Palisade Interactive, Inc."
+}

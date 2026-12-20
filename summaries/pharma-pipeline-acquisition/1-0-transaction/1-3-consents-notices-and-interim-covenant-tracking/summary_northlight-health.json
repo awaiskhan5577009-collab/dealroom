@@ -1,0 +1,252 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/1-0-transaction-1-3-consents-notices-and-interim-covenant-tracking/northlight-health",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking",
+ "cluster_phrase": "northlight health",
+ "cluster_slug": "northlight-health",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “northlight health”. They run from 2023-05-08 to 2023-07-24. Companies named in many of them: Northlight Health Plan, Inc., Kestrel Biotherapeutics, Inc. They contain 8 dollar amounts, from $10.3M to $43.2M, and 6 percentages. They differ in their subject matter: for example northlight-health-formulary-review-follow-up-2023-05-08.eml stands out for impact, assumptions, transition, personnel.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "regarding",
+   "formulary",
+   "rebate",
+   "review",
+   "herantib",
+   "uroventix",
+   "susanna",
+   "plan",
+   "following"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Northlight Health Plan, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-05-08",
+   "2023-07-24"
+  ],
+  "size_chars": {
+   "smallest": 4830,
+   "largest": 7125
+  },
+  "per_document": [
+   {
+    "doc_id": 23105,
+    "file_name": "northlight-health-formulary-review-follow-up-2023-05-08.eml",
+    "date": "2023-05-08",
+    "distinct_terms": [
+     "impact",
+     "assumptions",
+     "transition",
+     "personnel",
+     "corvantis",
+     "transaction",
+     "therapy",
+     "term"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "28.0%",
+      "3.0%",
+      "29.0%",
+      "3.0%"
+     ],
+     "companies": [
+      "Corvantis Pharmaceuticals, Inc.",
+      "Corvantis Ridgeline Sub Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23106,
+    "file_name": "northlight-health-pbm-audit-and-formulary-notice-2023-07-24.eml",
+    "date": "2023-07-24",
+    "distinct_terms": [
+     "audit",
+     "credit",
+     "position",
+     "million",
+     "documentation",
+     "reopener",
+     "supporting",
+     "reconciliation"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Agreement and Covered Products",
+      "2. PBM Audit, Q1-Q2 2023 Rebate and Formulary Credit Position",
+      "3. Herantib Claims Dispute",
+      "4. Uroventix Formulary-Credit Position"
+     ],
+     "numbers": [
+      "$10.3 million",
+      "$10.3 million",
+      "$10.3 million",
+      "$43.2 million"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "percent": 6,
+   "money": 8
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$43.2 million",
+    "context": "Northlight disputes a Herantib claims balance of $43.2 million. The disputed balance relates to Herantib claims submitted through the PBM claims process and reviewed in the audit.",
+    "link": {
+     "doc_id": 23106,
+     "preview": "http://localhost:8765/view/23106?q=%2243.2+million%22",
+     "line": 19
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$43.2 million",
+    "context": "2. Kestrel’s position on the $43.2 million disputed Herantib claims balance.",
+    "link": {
+     "doc_id": 23106,
+     "preview": "http://localhost:8765/view/23106?q=%2243.2+million%22",
+     "line": 33
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$43.2 million",
+    "context": "Attachment 2 — Herantib Claims Dispute Schedule, identifying the $43.2 million disputed Herantib claims balance and referencing claims submitted without required step-edit documentation. The schedule does not include pro",
+    "link": {
+     "doc_id": 23106,
+     "preview": "http://localhost:8765/view/23106?q=%2243.2+million%22",
+     "line": 45
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$10.3 million",
+    "context": "Northlight asserts a rebate and formulary credit due for Q1-Q2 2023 of $10.3 million. The asserted $10.3 million relates to the PBM audit and formulary-credit position for the Covered Products, including Herantib and Uro",
+    "link": {
+     "doc_id": 23106,
+     "preview": "http://localhost:8765/view/23106?q=%2210.3+million%22",
+     "line": 16
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$10.3 million",
+    "context": "Northlight requests Kestrel’s written confirmation of its position regarding the $10.3 million asserted rebate and formulary credit.",
+    "link": {
+     "doc_id": 23106,
+     "preview": "http://localhost:8765/view/23106?q=%2210.3+million%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$10.3 million",
+    "context": "1. Kestrel’s position on the $10.3 million asserted rebate and formulary credit due for Q1-Q2 2023.",
+    "link": {
+     "doc_id": 23106,
+     "preview": "http://localhost:8765/view/23106?q=%2210.3+million%22",
+     "line": 32
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$10.3 million",
+    "context": "Attachment 3 — Uroventix Formulary Credit and Rebate Reconciliation, addressing Uroventix rebate calculations and Northlight’s formulary-credit position and supporting the asserted $10.3 million rebate and formulary cred",
+    "link": {
+     "doc_id": 23106,
+     "preview": "http://localhost:8765/view/23106?q=%2210.3+million%22",
+     "line": 46
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "3.0%",
+    "occurrences": 3
+   },
+   {
+    "text": "28.0%",
+    "occurrences": 1
+   },
+   {
+    "text": "29.0%",
+    "occurrences": 1
+   },
+   {
+    "text": "24.0%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$10.3M",
+   "$43.2M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 23105,
+   "file_name": "northlight-health-formulary-review-follow-up-2023-05-08.eml",
+   "type": "eml",
+   "date": "2023-05-08",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/northlight-health-formulary-review-follow-up-2023-05-08.eml",
+   "preview": "http://localhost:8765/view/23105"
+  },
+  {
+   "doc_id": 23106,
+   "file_name": "northlight-health-pbm-audit-and-formulary-notice-2023-07-24.eml",
+   "type": "eml",
+   "date": "2023-07-24",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/northlight-health-pbm-audit-and-formulary-notice-2023-07-24.eml",
+   "preview": "http://localhost:8765/view/23106"
+  }
+ ],
+ "search_text": "northlight health pharma-pipeline-acquisition 1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking 2 documents (2 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “northlight health”. They run from 2023-05-08 to 2023-07-24. Companies named in many of them: Northlight Health Plan, Inc., Kestrel Biotherapeutics, Inc. They contain 8 dollar amounts, from $10.3M to $43.2M, and 6 percentages. They differ in their subject matter: for example northlight-health-formulary-review-follow-up-2023-05-08.eml stands out for impact, assumptions, transition, personnel. subject regarding formulary rebate review herantib uroventix susanna plan following Northlight Health Plan, Inc. Kestrel Biotherapeutics, Inc."
+}

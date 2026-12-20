@@ -1,0 +1,551 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/7-0-human-capital-talent-and-compensation-7-3-talent-booking-development-and-rig/main-roster",
+ "deal": "sports-media-consolidation",
+ "folder": "7.0 Human Capital Talent and Compensation/7.3 Talent Booking Development and Rights",
+ "cluster_phrase": "main roster",
+ "cluster_slug": "main-roster",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “7.0 Human Capital Talent and Compensation/7.3 Talent Booking Development and Rights” share the phrase “main roster”. Companies named in many of them: Ironclad Productions, LLC. 2 workbooks with 20 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example main-roster-contract-status-roll-forward-q1-2023.xlsx stands out for independent, contractor, wrestling, enterprises.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "title",
+   "page",
+   "field",
+   "text",
+   "value",
+   "export",
+   "name",
+   "status",
+   "workbook",
+   "effective"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ironclad Productions, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Ring Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Formula or Source",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 68085,
+   "largest": 71156
+  },
+  "per_document": [
+   {
+    "doc_id": 36762,
+    "file_name": "main-roster-contract-status-roll-forward-q1-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "independent",
+     "contractor",
+     "wrestling",
+     "enterprises",
+     "booked",
+     "change",
+     "storyline",
+     "principal"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Ironclad Wrestling Enterprises, Inc."
+     ],
+     "sheets": [
+      "Title Page",
+      "Roster Roll-Forward",
+      "Reconciliation",
+      "Status Change Log"
+     ]
+    }
+   },
+   {
+    "doc_id": 36763,
+    "file_name": "main-roster-likeness-and-merchandise-rights-status-export-as-of-2023-0.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "holdings",
+     "approved",
+     "apparel",
+     "merchandise",
+     "categories",
+     "product",
+     "identified",
+     "tattoo"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Ironclad IP Holdings, LLC"
+     ],
+     "sheets": [
+      "README_Metadata",
+      "Main_Roster_Status",
+      "Rider_Source_Control",
+      "Product_Category_Lookup"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 20,
+  "formula_status": {
+   "text": 18,
+   "unsupported": 2
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 36702,
+    "refs": 62,
+    "link": {
+     "doc_id": 36702,
+     "preview": "http://localhost:8765/view/36702"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 36762,
+    "file_name": "main-roster-contract-status-roll-forward-q1-2023.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Title Page",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 36762,
+       "preview": "http://localhost:8765/view/36762",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36762&idx=0"
+      }
+     },
+     {
+      "name": "Roster Roll-Forward",
+      "rows": 61,
+      "columns": 25,
+      "headers": [
+       "Roster ID",
+       "Performer Legal Name",
+       "Ring Name",
+       "Contracting Company",
+       "Parent Company",
+       "Beginning Status (category)",
+       "Additions",
+       "Renewals"
+      ],
+      "link": {
+       "doc_id": 36762,
+       "preview": "http://localhost:8765/view/36762",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36762&idx=1"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 11,
+      "columns": 5,
+      "headers": [
+       "Line Item",
+       "Count",
+       "Formula or Source",
+       "Roster Treatment",
+       "Talent Relations Contract-Administration Notes"
+      ],
+      "link": {
+       "doc_id": 36762,
+       "preview": "http://localhost:8765/view/36762",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36762&idx=2"
+      }
+     },
+     {
+      "name": "Status Change Log",
+      "rows": 21,
+      "columns": 15,
+      "headers": [
+       "Change ID",
+       "Effective Date",
+       "Performer Legal Name",
+       "Ring Name",
+       "Change Type (category)",
+       "Beginning Status Before Change (category)",
+       "Ending Status After Change (category)",
+       "contract_form"
+      ],
+      "link": {
+       "doc_id": 36762,
+       "preview": "http://localhost:8765/view/36762",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36762&idx=3"
+      }
+     },
+     {
+      "name": "Booking and Championship Detail",
+      "rows": 61,
+      "columns": 15,
+      "headers": [
+       "Performer Legal Name",
+       "Ring Name",
+       "Booking Status (category)",
+       "Championship Status (category)",
+       "Company Championship Held",
+       "Principal Storyline Status (category)",
+       "Weekly Programming Appearance in Final 180 Days",
+       "Last Weekly Programming Date"
+      ],
+      "link": {
+       "doc_id": 36762,
+       "preview": "http://localhost:8765/view/36762",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36762&idx=4"
+      }
+     },
+     {
+      "name": "Contract Metadata",
+      "rows": 17,
+      "columns": 5,
+      "headers": [
+       "Workbook Field",
+       "Workbook Value or Rule",
+       "Source or Reference",
+       "Applies To",
+       "Talent Relations Contract-Administration Notes"
+      ],
+      "link": {
+       "doc_id": 36762,
+       "preview": "http://localhost:8765/view/36762",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36762&idx=5"
+      }
+     },
+     {
+      "name": "Domicile Tax Exclusivity",
+      "rows": 61,
+      "columns": 14,
+      "headers": [
+       "Performer Legal Name",
+       "Ring Name",
+       "Domicile",
+       "Worker Type (category)",
+       "Tax Form",
+       "Independent Contractor Acknowledgment",
+       "Exclusive Services During Term Acknowledgment",
+       "Outside Booking Restriction Months"
+      ],
+      "link": {
+       "doc_id": 36762,
+       "preview": "http://localhost:8765/view/36762",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36762&idx=6"
+      }
+     },
+     {
+      "name": "Lookups",
+      "rows": 37,
+      "columns": 6,
+      "headers": [
+       "Lookup Domain",
+       "Allowed Value",
+       "Sort Order",
+       "Workbook Sheet",
+       "Workbook Column",
+       "Definition or Source"
+      ],
+      "link": {
+       "doc_id": 36762,
+       "preview": "http://localhost:8765/view/36762",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36762&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 36763,
+    "file_name": "main-roster-likeness-and-merchandise-rights-status-export-as-of-2023-0.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "README_Metadata",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Metadata Field",
+       "Metadata Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 36763,
+       "preview": "http://localhost:8765/view/36763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36763&idx=0"
+      }
+     },
+     {
+      "name": "Main_Roster_Status",
+      "rows": 61,
+      "columns": 18,
+      "headers": [
+       "Talent ID",
+       "Legal Name",
+       "Ring Name",
+       "Contracting Entity",
+       "Active Roster Status",
+       "Likeness Rights Status",
+       "Merchandise Rider Status",
+       "Rider Effective Date"
+      ],
+      "link": {
+       "doc_id": 36763,
+       "preview": "http://localhost:8765/view/36763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36763&idx=1"
+      }
+     },
+     {
+      "name": "Rider_Source_Control",
+      "rows": 61,
+      "columns": 12,
+      "headers": [
+       "Talent ID",
+       "Legal Name",
+       "Ring Name",
+       "Contracting Entity",
+       "Merchandise Rider Status",
+       "Rider Effective Date",
+       "Rider Effective Year",
+       "Rider Source Form Title"
+      ],
+      "link": {
+       "doc_id": 36763,
+       "preview": "http://localhost:8765/view/36763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36763&idx=2"
+      }
+     },
+     {
+      "name": "Product_Category_Lookup",
+      "rows": 23,
+      "columns": 6,
+      "headers": [
+       "Product Category",
+       "Category Group",
+       "Use in Approved Product Categories (yes/no)",
+       "Royalty-Bearing Status Field",
+       "Source Form Schedule Reference",
+       "Validation Display"
+      ],
+      "link": {
+       "doc_id": 36763,
+       "preview": "http://localhost:8765/view/36763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36763&idx=3"
+      }
+     },
+     {
+      "name": "Tattoo_Costume_IP_Register",
+      "rows": 61,
+      "columns": 11,
+      "headers": [
+       "Talent ID",
+       "Legal Name",
+       "Ring Name",
+       "Item or Feature",
+       "Feature Type",
+       "Rights Treatment",
+       "Merchandise Use Treatment",
+       "Tattoo/Costume Exclusion Notes"
+      ],
+      "link": {
+       "doc_id": 36763,
+       "preview": "http://localhost:8765/view/36763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36763&idx=4"
+      }
+     },
+     {
+      "name": "Roster_Summary",
+      "rows": 21,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Formula or Source",
+       "Value as of 2023-07-15",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 36763,
+       "preview": "http://localhost:8765/view/36763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36763&idx=5"
+      }
+     },
+     {
+      "name": "Field_Dictionary",
+      "rows": 41,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Required Field (yes/no)",
+       "Permitted Values or Format",
+       "Source or Definition"
+      ],
+      "link": {
+       "doc_id": 36763,
+       "preview": "http://localhost:8765/view/36763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36763&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 18,
+     "unsupported": 2
+    },
+    "formulas": [
+     {
+      "sheet": "Roster_Summary",
+      "sheet_index": 5,
+      "cell": "B2",
+      "formula": "=COUNTA(Main_Roster_Status[Legal Name])",
+      "status": "unsupported",
+      "result": "table Main_Roster_Status[Legal Name]",
+      "link": {
+       "doc_id": 36763,
+       "preview": "http://localhost:8765/view/36763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36763&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Summary",
+      "sheet_index": 5,
+      "cell": "B3",
+      "formula": "=COUNTIF(Main_Roster_Status[Active Roster Status],\"Active\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 36763,
+       "preview": "http://localhost:8765/view/36763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36763&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Summary",
+      "sheet_index": 5,
+      "cell": "B4",
+      "formula": "=COUNTIF(Main_Roster_Status[Likeness Rights Status],\"Active\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 36763,
+       "preview": "http://localhost:8765/view/36763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36763&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Summary",
+      "sheet_index": 5,
+      "cell": "B5",
+      "formula": "=COUNTIF(Main_Roster_Status[Merchandise Rider Status],\"Executed\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 36763,
+       "preview": "http://localhost:8765/view/36763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36763&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Summary",
+      "sheet_index": 5,
+      "cell": "B6",
+      "formula": "=COUNTIF(Main_Roster_Status[Publicity Rights Status],\"Active\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 36763,
+       "preview": "http://localhost:8765/view/36763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36763&idx=5"
+      }
+     },
+     {
+      "sheet": "Roster_Summary",
+      "sheet_index": 5,
+      "cell": "B7",
+      "formula": "=COUNTIF(Main_Roster_Status[Video-Game/Interactive Products Status],\"Active\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 36763,
+       "preview": "http://localhost:8765/view/36763",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=36763&idx=5"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 36762,
+   "file_name": "main-roster-contract-status-roll-forward-q1-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/7.0 Human Capital Talent and Compensation/7.3 Talent Booking Development and Rights/main-roster-contract-status-roll-forward-q1-2023.xlsx",
+   "preview": "http://localhost:8765/view/36762"
+  },
+  {
+   "doc_id": 36763,
+   "file_name": "main-roster-likeness-and-merchandise-rights-status-export-as-of-2023-0.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/7.0 Human Capital Talent and Compensation/7.3 Talent Booking Development and Rights/main-roster-likeness-and-merchandise-rights-status-export-as-of-2023-0.xlsx",
+   "preview": "http://localhost:8765/view/36763"
+  }
+ ],
+ "search_text": "main roster sports-media-consolidation 7.0 Human Capital Talent and Compensation/7.3 Talent Booking Development and Rights 2 documents (2 xlsx) in “7.0 Human Capital Talent and Compensation/7.3 Talent Booking Development and Rights” share the phrase “main roster”. Companies named in many of them: Ironclad Productions, LLC. 2 workbooks with 20 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example main-roster-contract-status-roll-forward-q1-2023.xlsx stands out for independent, contractor, wrestling, enterprises. title page field text value export name status workbook effective Ironclad Productions, LLC"
+}

@@ -1,0 +1,453 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/5-0-commercial-contracts-5-4-commercial-correspondence-and-consents/update",
+ "deal": "enterprise-software-diversification",
+ "folder": "5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents",
+ "cluster_phrase": "update",
+ "cluster_slug": "update",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "eml": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 eml) in “5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents” share the phrase “update”. 1 workbooks with 15 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example customer-dpa-authorization-and-waiver-register-june-2023-upd stands out for helios, support, sterling, text.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "xlsx",
+   "novavault",
+   "subject",
+   "enterprise",
+   "type",
+   "file",
+   "provided",
+   "updated",
+   "holdings",
+   "detail"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 2672,
+   "largest": 36975
+  },
+  "per_document": [
+   {
+    "doc_id": 8581,
+    "file_name": "customer-dpa-authorization-and-waiver-register-june-2023-update.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "helios",
+     "support",
+     "sterling",
+     "text",
+     "data",
+     "access",
+     "date",
+     "notice"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Novavault Systems, Inc.",
+      "Novavault Ireland Ltd.",
+      "Novavault India Technology Pvt. Ltd."
+     ],
+     "sheets": [
+      "Cover",
+      "Core Register",
+      "Sterling Detail",
+      "Bellwether Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 8626,
+    "file_name": "meridian-apac-distributor-forecast-update.eml",
+    "date": null,
+    "distinct_terms": [
+     "apac",
+     "appliance",
+     "forecast",
+     "meridian",
+     "bundles",
+     "vnexus",
+     "plus",
+     "hyperstore"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Attached: `Meridian_APAC_Forecast_Update_Q3-Q4_FY2024_2023-05-18.xlsx`"
+     ],
+     "numbers": [],
+     "companies": [
+      "Meridian Servers Holdings Ltd."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 15,
+  "formula_status": {
+   "computed": 13,
+   "unsupported": 2
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 8581,
+    "file_name": "customer-dpa-authorization-and-waiver-register-june-2023-update.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=0"
+      }
+     },
+     {
+      "name": "Core Register",
+      "rows": 5,
+      "columns": 16,
+      "headers": [
+       "Register Title",
+       "As-of Date",
+       "Owner",
+       "Customer",
+       "Counterparty Role",
+       "DPA or Privacy Instrument",
+       "Instrument Effective Date",
+       "Amendment or Authorization Type"
+      ],
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=1"
+      }
+     },
+     {
+      "name": "Sterling Detail",
+      "rows": 20,
+      "columns": 7,
+      "headers": [
+       "Customer",
+       "Reference Type",
+       "Document or Source",
+       "Effective / Reference Date",
+       "Section / Field",
+       "Register Fact (long text)",
+       "Status / Notes"
+      ],
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=2"
+      }
+     },
+     {
+      "name": "Bellwether Detail",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Customer",
+       "Reference Type",
+       "Document or Source",
+       "Effective / Reference Date",
+       "Section / Field",
+       "Register Fact (long text)",
+       "Status / Notes"
+      ],
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=3"
+      }
+     },
+     {
+      "name": "Helios Access Detail",
+      "rows": 18,
+      "columns": 7,
+      "headers": [
+       "Customer",
+       "Reference Type",
+       "Document or Source",
+       "Effective / Reference Date",
+       "Section / Field",
+       "Register Fact (long text)",
+       "Status / Notes"
+      ],
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=4"
+      }
+     },
+     {
+      "name": "Helios Transaction Notice",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Customer",
+       "Agreement / Instrument",
+       "Reference Type",
+       "Reference Date",
+       "Section / Letter Field",
+       "Notice Text (long text)",
+       "Response Date",
+       "Response Text (long text)"
+      ],
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=5"
+      }
+     },
+     {
+      "name": "Support Access Events",
+      "rows": 5,
+      "columns": 16,
+      "headers": [
+       "Customer Program",
+       "Program Label",
+       "Customer / Cloud Partner",
+       "Ticket ID",
+       "Access Date",
+       "Access Time UTC (time)",
+       "User Account",
+       "User Affiliate"
+      ],
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=6"
+      }
+     },
+     {
+      "name": "Reference Inventory",
+      "rows": 14,
+      "columns": 8,
+      "headers": [
+       "Reference ID",
+       "Customer / Program",
+       "Reference Document or File",
+       "Reference Type",
+       "Effective / Last Updated / Letter Date",
+       "Owner / Source Party",
+       "Key Register Use (long text)",
+       "Folder / Location"
+      ],
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=7"
+      }
+     },
+     {
+      "name": "Consent File Status",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Customer",
+       "Matter",
+       "Required Consent / Notice / Amendment (long text)",
+       "As-of Date",
+       "File Status (long text)",
+       "Response Date",
+       "Response Text (long text)",
+       "Next Action"
+      ],
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=8"
+      }
+     },
+     {
+      "name": "Data Flow and TIA Map",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Customer",
+       "Reference Document",
+       "Reference Date",
+       "Reference Field",
+       "Reference Value (long text)",
+       "Register Row Link"
+      ],
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=9"
+      }
+     },
+     {
+      "name": "Controls Summary",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Control Name",
+       "Worksheet / Range",
+       "Formula (formula)",
+       "Expected Output",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 13,
+     "unsupported": 2
+    },
+    "formulas": [
+     {
+      "sheet": "Controls Summary",
+      "sheet_index": 10,
+      "cell": "C2",
+      "formula": "=DATE(2023,6,15)",
+      "status": "unsupported",
+      "result": "function DATE",
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=10"
+      }
+     },
+     {
+      "sheet": "Controls Summary",
+      "sheet_index": 10,
+      "cell": "C3",
+      "formula": "=COUNTA('Core Register'!D2:D5)",
+      "status": "computed",
+      "result": "4",
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=10"
+      }
+     },
+     {
+      "sheet": "Controls Summary",
+      "sheet_index": 10,
+      "cell": "C4",
+      "formula": "=COUNTA(UNIQUE('Core Register'!D2:D5))",
+      "status": "unsupported",
+      "result": "function UNIQUE",
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=10"
+      }
+     },
+     {
+      "sheet": "Controls Summary",
+      "sheet_index": 10,
+      "cell": "C5",
+      "formula": "=COUNTIF('Sterling Detail'!A:A,\"Sterling Enterprise Group plc\")",
+      "status": "computed",
+      "result": "19",
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=10"
+      }
+     },
+     {
+      "sheet": "Controls Summary",
+      "sheet_index": 10,
+      "cell": "C6",
+      "formula": "=COUNTIF('Bellwether Detail'!A:A,\"Bellwether Networks, Inc.\")",
+      "status": "computed",
+      "result": "12",
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=10"
+      }
+     },
+     {
+      "sheet": "Controls Summary",
+      "sheet_index": 10,
+      "cell": "C7",
+      "formula": "=COUNTIF('Helios Access Detail'!A:A,\"Helios Cloud Platform LLC\")",
+      "status": "computed",
+      "result": "17",
+      "link": {
+       "doc_id": 8581,
+       "preview": "http://localhost:8765/view/8581",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=8581&idx=10"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 8581,
+   "file_name": "customer-dpa-authorization-and-waiver-register-june-2023-update.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/customer-dpa-authorization-and-waiver-register-june-2023-update.xlsx",
+   "preview": "http://localhost:8765/view/8581"
+  },
+  {
+   "doc_id": 8626,
+   "file_name": "meridian-apac-distributor-forecast-update.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents/meridian-apac-distributor-forecast-update.eml",
+   "preview": "http://localhost:8765/view/8626"
+  }
+ ],
+ "search_text": "update enterprise-software-diversification 5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents 2 documents (1 xlsx, 1 eml) in “5.0 Commercial Contracts/5.4 Commercial Correspondence and Consents” share the phrase “update”. 1 workbooks with 15 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example customer-dpa-authorization-and-waiver-register-june-2023-upd stands out for helios, support, sterling, text. xlsx novavault subject enterprise type file provided updated holdings detail"
+}

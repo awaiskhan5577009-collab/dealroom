@@ -1,0 +1,540 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/11-0-human-capital-benefits-and-compensation-11-3-wage-hour-classification-and-c/store",
+ "deal": "restaurant-pe-buyout",
+ "folder": "11.0 Human Capital Benefits and Compensation/11.3 Wage-Hour Classification and Contractor Records",
+ "cluster_phrase": "store",
+ "cluster_slug": "store",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “11.0 Human Capital Benefits and Compensation/11.3 Wage-Hour Classification and Contractor Records” share the phrase “store”. Companies named in many of them: Franchise World Headquarters, LLC. 2 workbooks with 6 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example fwh-new-store-opening-readiness-and-franchisee-onboarding-ca stands out for eastern, readiness, development, employees.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "export",
+   "metadata",
+   "field",
+   "text",
+   "value",
+   "date",
+   "document",
+   "title",
+   "opening",
+   "workbook"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Franchise World Headquarters, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 28312,
+   "largest": 75706
+  },
+  "per_document": [
+   {
+    "doc_id": 31592,
+    "file_name": "fwh-new-store-opening-readiness-and-franchisee-onboarding-calendar-exp.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "eastern",
+     "readiness",
+     "development",
+     "employees",
+     "dial",
+     "video",
+     "conference",
+     "completed"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "BSC Technologies, LLC"
+     ],
+     "sheets": [
+      "Export Metadata",
+      "Recurring Series",
+      "Calendar Export 2023 YTD",
+      "Attendee Groups"
+     ]
+    }
+   },
+   {
+    "doc_id": 31597,
+    "file_name": "fwh-training-store-operations-field-expense-certification-export-conne.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "operated",
+     "florida",
+     "connecticut",
+     "expense",
+     "ctfl",
+     "support",
+     "exception",
+     "subs"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Boardwalk Subs, Inc."
+     ],
+     "sheets": [
+      "00 Cover",
+      "01 Entity and Store Scope",
+      "02 Raw Time Entries",
+      "03 Store Support Assignment Sum"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 6,
+  "formula_status": {
+   "ok": 6
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 31592,
+    "file_name": "fwh-new-store-opening-readiness-and-franchisee-onboarding-calendar-exp.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "Export Metadata",
+      "rows": 12,
+      "columns": 3,
+      "headers": [
+       "Metadata Field",
+       "Metadata Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 31592,
+       "preview": "http://localhost:8765/view/31592",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31592&idx=0"
+      }
+     },
+     {
+      "name": "Recurring Series",
+      "rows": 3,
+      "columns": 15,
+      "headers": [
+       "Series ID",
+       "Recurring Invitation Subject",
+       "Calendar Owner",
+       "Record Owner",
+       "Technology Onboarding Participant",
+       "Recurrence",
+       "First YTD Occurrence",
+       "Last YTD Occurrence"
+      ],
+      "link": {
+       "doc_id": 31592,
+       "preview": "http://localhost:8765/view/31592",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31592&idx=1"
+      }
+     },
+     {
+      "name": "Calendar Export 2023 YTD",
+      "rows": 69,
+      "columns": 12,
+      "headers": [
+       "Occurrence ID",
+       "Series ID",
+       "Subject",
+       "Calendar Owner",
+       "Start Time",
+       "End Time",
+       "Recurrence",
+       "Attendee Group"
+      ],
+      "link": {
+       "doc_id": 31592,
+       "preview": "http://localhost:8765/view/31592",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31592&idx=2"
+      }
+     },
+     {
+      "name": "Attendee Groups",
+      "rows": 4,
+      "columns": 6,
+      "headers": [
+       "Attendee Group",
+       "Entity Affiliation",
+       "Meeting Role",
+       "Included Recurring Invitations",
+       "Export Display Name",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 31592,
+       "preview": "http://localhost:8765/view/31592",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31592&idx=3"
+      }
+     },
+     {
+      "name": "Export Summary",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Summary Metric",
+       "Value",
+       "Calculation or Link (formula/text)",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 31592,
+       "preview": "http://localhost:8765/view/31592",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31592&idx=4"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 6
+    },
+    "formulas": [
+     {
+      "sheet": "Export Summary",
+      "sheet_index": 4,
+      "cell": "C6",
+      "formula": "=COUNTA('Calendar Export 2023 YTD'!A:A)-1",
+      "status": "ok",
+      "result": "68",
+      "link": {
+       "doc_id": 31592,
+       "preview": "http://localhost:8765/view/31592",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31592&idx=4"
+      }
+     },
+     {
+      "sheet": "Export Summary",
+      "sheet_index": 4,
+      "cell": "C7",
+      "formula": "=COUNTIF('Calendar Export 2023 YTD'!C:C,\"New Store Opening Readiness Huddle\")",
+      "status": "ok",
+      "result": "45",
+      "link": {
+       "doc_id": 31592,
+       "preview": "http://localhost:8765/view/31592",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31592&idx=4"
+      }
+     },
+     {
+      "sheet": "Export Summary",
+      "sheet_index": 4,
+      "cell": "C8",
+      "formula": "=COUNTIF('Calendar Export 2023 YTD'!C:C,\"Franchisee Onboarding / BoardwalkNext Readiness\")",
+      "status": "ok",
+      "result": "23",
+      "link": {
+       "doc_id": 31592,
+       "preview": "http://localhost:8765/view/31592",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31592&idx=4"
+      }
+     },
+     {
+      "sheet": "Export Summary",
+      "sheet_index": 4,
+      "cell": "C9",
+      "formula": "=COUNTIF('Calendar Export 2023 YTD'!H:H,\"*FWH Field Development Employees*\")",
+      "status": "ok",
+      "result": "68",
+      "link": {
+       "doc_id": 31592,
+       "preview": "http://localhost:8765/view/31592",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31592&idx=4"
+      }
+     },
+     {
+      "sheet": "Export Summary",
+      "sheet_index": 4,
+      "cell": "C10",
+      "formula": "=COUNTIF('Calendar Export 2023 YTD'!H:H,\"*Training & Operations*\")",
+      "status": "ok",
+      "result": "68",
+      "link": {
+       "doc_id": 31592,
+       "preview": "http://localhost:8765/view/31592",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31592&idx=4"
+      }
+     },
+     {
+      "sheet": "Export Summary",
+      "sheet_index": 4,
+      "cell": "C11",
+      "formula": "=COUNTIF('Calendar Export 2023 YTD'!H:H,\"*BSC Technologies POS Onboarding*\")",
+      "status": "ok",
+      "result": "23",
+      "link": {
+       "doc_id": 31592,
+       "preview": "http://localhost:8765/view/31592",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31592&idx=4"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 31597,
+    "file_name": "fwh-training-store-operations-field-expense-certification-export-conne.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00 Cover",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Data Type"
+      ],
+      "link": {
+       "doc_id": 31597,
+       "preview": "http://localhost:8765/view/31597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31597&idx=0"
+      }
+     },
+     {
+      "name": "01 Entity and Store Scope",
+      "rows": 3,
+      "columns": 16,
+      "headers": [
+       "Operations Employer",
+       "Report Owner",
+       "Company-Operated Training Store Owner",
+       "Store Operator",
+       "Store Category",
+       "Training-Store Market",
+       "State",
+       "State Code"
+      ],
+      "link": {
+       "doc_id": 31597,
+       "preview": "http://localhost:8765/view/31597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31597&idx=1"
+      }
+     },
+     {
+      "name": "02 Raw Time Entries",
+      "rows": 61,
+      "columns": 30,
+      "headers": [
+       "Entry ID",
+       "Export Batch ID",
+       "Operations Employer",
+       "Report Owner",
+       "Company-Operated Training Store Owner",
+       "Employee ID",
+       "Training-Store Market",
+       "State"
+      ],
+      "link": {
+       "doc_id": 31597,
+       "preview": "http://localhost:8765/view/31597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31597&idx=2"
+      }
+     },
+     {
+      "name": "03 Store Support Assignment Sum",
+      "rows": 28,
+      "columns": 23,
+      "headers": [
+       "Employee ID",
+       "Operations Employer",
+       "Company-Operated Training Store Owner",
+       "Training-Store Market",
+       "State Code",
+       "Store Support Location Key",
+       "Company-Operated Status",
+       "First Store Support Date"
+      ],
+      "link": {
+       "doc_id": 31597,
+       "preview": "http://localhost:8765/view/31597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31597&idx=3"
+      }
+     },
+     {
+      "name": "04 Expense Certifications",
+      "rows": 12,
+      "columns": 25,
+      "headers": [
+       "Certification ID",
+       "Export Batch ID",
+       "Employee ID",
+       "Operations Employer",
+       "Report Owner",
+       "Company-Operated Training Store Owner",
+       "Training-Store Market",
+       "State Code"
+      ],
+      "link": {
+       "doc_id": 31597,
+       "preview": "http://localhost:8765/view/31597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31597&idx=4"
+      }
+     },
+     {
+      "name": "05 Approval Exceptions",
+      "rows": 52,
+      "columns": 24,
+      "headers": [
+       "Exception ID",
+       "Certification ID",
+       "Entry ID",
+       "Employee ID",
+       "Operations Employer",
+       "Training-Store Market",
+       "State Code",
+       "Store Support Date"
+      ],
+      "link": {
+       "doc_id": 31597,
+       "preview": "http://localhost:8765/view/31597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31597&idx=5"
+      }
+     },
+     {
+      "name": "06 Expense Summary",
+      "rows": 4,
+      "columns": 19,
+      "headers": [
+       "Summary View",
+       "Training-Store Market",
+       "State Code",
+       "Period Start",
+       "Period End",
+       "Operations Employer",
+       "Company-Operated Training Store Owner",
+       "Weekly Hours (decimal hours)"
+      ],
+      "link": {
+       "doc_id": 31597,
+       "preview": "http://localhost:8765/view/31597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31597&idx=6"
+      }
+     },
+     {
+      "name": "07 Activity Code Lookup",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Activity Code",
+       "Activity Description",
+       "Store Support Category",
+       "Applies to Training-Store Market",
+       "Company-Operated Status",
+       "Hours Included in Weekly Hours",
+       "Expenses Included in Reimbursed Total",
+       "Field Export Use"
+      ],
+      "link": {
+       "doc_id": 31597,
+       "preview": "http://localhost:8765/view/31597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31597&idx=7"
+      }
+     },
+     {
+      "name": "08 Data Dictionary",
+      "rows": 39,
+      "columns": 6,
+      "headers": [
+       "Column Name",
+       "Definition",
+       "Data Type",
+       "Applies To Sheet",
+       "Format",
+       "Source or Calculation Treatment"
+      ],
+      "link": {
+       "doc_id": 31597,
+       "preview": "http://localhost:8765/view/31597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31597&idx=8"
+      }
+     },
+     {
+      "name": "09 Parameters and Export Totals",
+      "rows": 14,
+      "columns": 5,
+      "headers": [
+       "Parameter Name",
+       "Parameter Value",
+       "Data Type",
+       "Applies To Sheet",
+       "Formula Reference or Use"
+      ],
+      "link": {
+       "doc_id": 31597,
+       "preview": "http://localhost:8765/view/31597",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=31597&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 31592,
+   "file_name": "fwh-new-store-opening-readiness-and-franchisee-onboarding-calendar-exp.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/11.0 Human Capital Benefits and Compensation/11.3 Wage-Hour Classification and Contractor Records/fwh-new-store-opening-readiness-and-franchisee-onboarding-calendar-exp.xlsx",
+   "preview": "http://localhost:8765/view/31592"
+  },
+  {
+   "doc_id": 31597,
+   "file_name": "fwh-training-store-operations-field-expense-certification-export-conne.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/11.0 Human Capital Benefits and Compensation/11.3 Wage-Hour Classification and Contractor Records/fwh-training-store-operations-field-expense-certification-export-conne.xlsx",
+   "preview": "http://localhost:8765/view/31597"
+  }
+ ],
+ "search_text": "store restaurant-pe-buyout 11.0 Human Capital Benefits and Compensation/11.3 Wage-Hour Classification and Contractor Records 2 documents (2 xlsx) in “11.0 Human Capital Benefits and Compensation/11.3 Wage-Hour Classification and Contractor Records” share the phrase “store”. Companies named in many of them: Franchise World Headquarters, LLC. 2 workbooks with 6 formulas (6 agree with the number beside them, 0 differ). They differ in their subject matter: for example fwh-new-store-opening-readiness-and-franchisee-onboarding-ca stands out for eastern, readiness, development, employees. export metadata field text value date document title opening workbook Franchise World Headquarters, LLC"
+}

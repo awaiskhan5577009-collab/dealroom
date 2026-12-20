@@ -1,0 +1,569 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/11-0-real-estate-and-ehs-11-3-ehs-permits-compliance-logs-and-hazardous-material/everett-drug-product-facility",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "11.0 Real Estate and EHS/11.3 EHS Permits Compliance Logs and Hazardous Materials",
+ "cluster_phrase": "everett drug product facility",
+ "cluster_slug": "everett-drug-product-facility",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “11.0 Real Estate and EHS/11.3 EHS Permits Compliance Logs and Hazardous Materials” share the phrase “everett drug product facility”. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 25 formulas (1 agree with the number beside them, 0 differ). They differ in their subject matter: for example everett-drug-product-facility-construction-and-commissioning stands out for unit, cylinders, measure, liters.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "notes",
+   "title",
+   "construction",
+   "commissioning"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "List name",
+    "workbooks": 2
+   },
+   {
+    "name": "Facility address",
+    "workbooks": 2
+   },
+   {
+    "name": "Allowed value",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 39269,
+   "largest": 55275
+  },
+  "per_document": [
+   {
+    "doc_id": 23531,
+    "file_name": "everett-drug-product-facility-construction-and-commissioning-chemical-.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "unit",
+     "cylinders",
+     "measure",
+     "liters",
+     "compressed",
+     "irritant",
+     "flammable",
+     "cabinet"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Control",
+      "Chemical Inventory",
+      "Storage Areas",
+      "Waste Accumulation"
+     ]
+    }
+   },
+   {
+    "doc_id": 23532,
+    "file_name": "everett-drug-product-facility-ehs-permit-register-august-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "maintained",
+     "environmental",
+     "phase",
+     "fire",
+     "stormwater",
+     "city",
+     "expiration",
+     "current"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Granite Peak Constructors LLC",
+      "Northstar Process Systems LLC"
+     ],
+     "sheets": [
+      "00 Title & Control",
+      "01 EHS Permit Register",
+      "02 Renewal & Reissuance Log",
+      "03 Source References"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 25,
+  "formula_status": {
+   "ok": 1,
+   "text": 2,
+   "unsupported": 22
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 23531,
+    "file_name": "everett-drug-product-facility-construction-and-commissioning-chemical-.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 23531,
+       "preview": "http://localhost:8765/view/23531",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23531&idx=0"
+      }
+     },
+     {
+      "name": "Chemical Inventory",
+      "rows": 31,
+      "columns": 13,
+      "headers": [
+       "Inventory ID",
+       "Material name",
+       "Hazard class",
+       "Storage area",
+       "Quantity on hand",
+       "Unit of measure",
+       "Container type",
+       "Commissioning activity supported"
+      ],
+      "link": {
+       "doc_id": 23531,
+       "preview": "http://localhost:8765/view/23531",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23531&idx=1"
+      }
+     },
+     {
+      "name": "Storage Areas",
+      "rows": 14,
+      "columns": 9,
+      "headers": [
+       "Storage area ID/name",
+       "Area type",
+       "Facility address",
+       "Primary materials or streams",
+       "Supported activity",
+       "Containment or storage control",
+       "On-hand quantity reference",
+       "Operator"
+      ],
+      "link": {
+       "doc_id": 23531,
+       "preview": "http://localhost:8765/view/23531",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23531&idx=2"
+      }
+     },
+     {
+      "name": "Waste Accumulation",
+      "rows": 2,
+      "columns": 14,
+      "headers": [
+       "Area ID",
+       "Area name",
+       "Facility address",
+       "Waste stream or contents",
+       "Container label",
+       "Container count",
+       "Container nominal capacity",
+       "Capacity unit"
+      ],
+      "link": {
+       "doc_id": 23531,
+       "preview": "http://localhost:8765/view/23531",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23531&idx=3"
+      }
+     },
+     {
+      "name": "Commissioning Activity Matrix",
+      "rows": 16,
+      "columns": 9,
+      "headers": [
+       "Commissioning activity",
+       "Material name",
+       "Storage area",
+       "Quantity on hand",
+       "Unit of measure",
+       "Hazard class",
+       "Primary waste or residual stream",
+       "Waste area reference"
+      ],
+      "link": {
+       "doc_id": 23531,
+       "preview": "http://localhost:8765/view/23531",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23531&idx=4"
+      }
+     },
+     {
+      "name": "Quantity Summary",
+      "rows": 26,
+      "columns": 6,
+      "headers": [
+       "Summary category",
+       "Filter value",
+       "Unit of measure",
+       "Formula or source",
+       "Calculated total",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 23531,
+       "preview": "http://localhost:8765/view/23531",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23531&idx=5"
+      }
+     },
+     {
+      "name": "SDS Register",
+      "rows": 31,
+      "columns": 9,
+      "headers": [
+       "Material name",
+       "Hazard class",
+       "SDS revision date",
+       "Inventory ID",
+       "Storage area",
+       "Quantity on hand",
+       "Unit of measure",
+       "Operator"
+      ],
+      "link": {
+       "doc_id": 23531,
+       "preview": "http://localhost:8765/view/23531",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23531&idx=6"
+      }
+     },
+     {
+      "name": "Data Lists",
+      "rows": 51,
+      "columns": 3,
+      "headers": [
+       "List name",
+       "Allowed value",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 23531,
+       "preview": "http://localhost:8765/view/23531",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23531&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 23532,
+    "file_name": "everett-drug-product-facility-ehs-permit-register-august-2023.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "00 Title & Control",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 23532,
+       "preview": "http://localhost:8765/view/23532",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23532&idx=0"
+      }
+     },
+     {
+      "name": "01 EHS Permit Register",
+      "rows": 15,
+      "columns": 20,
+      "headers": [
+       "Register Item ID",
+       "Facility Name",
+       "Facility Address",
+       "Facility Owner / Permittee",
+       "Permit or Authorization Number",
+       "Permit Category",
+       "Issuing Authority",
+       "Permitted Scope or Activity Description (long text)"
+      ],
+      "link": {
+       "doc_id": 23532,
+       "preview": "http://localhost:8765/view/23532",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23532&idx=1"
+      }
+     },
+     {
+      "name": "02 Renewal & Reissuance Log",
+      "rows": 15,
+      "columns": 13,
+      "headers": [
+       "Register Item ID",
+       "Permit or Authorization Number",
+       "Permit Category",
+       "Issuing Authority",
+       "Expiration Date",
+       "Current Status",
+       "Responsible Kestrel Function",
+       "Renewal / Extension / Reissuance Reference"
+      ],
+      "link": {
+       "doc_id": 23532,
+       "preview": "http://localhost:8765/view/23532",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23532&idx=2"
+      }
+     },
+     {
+      "name": "03 Source References",
+      "rows": 10,
+      "columns": 10,
+      "headers": [
+       "Source ID",
+       "Source Title or System",
+       "Source Type",
+       "Effective / Printout Date",
+       "Folder or Filing Location",
+       "Applies to Register Item IDs",
+       "Applies to Permit or Authorization Numbers",
+       "Facility Owner / Permittee"
+      ],
+      "link": {
+       "doc_id": 23532,
+       "preview": "http://localhost:8765/view/23532",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23532&idx=3"
+      }
+     },
+     {
+      "name": "04 Reporting & Inspection Calen",
+      "rows": 27,
+      "columns": 13,
+      "headers": [
+       "Calendar Item ID",
+       "Linked Register Item ID",
+       "Permit or Authorization Number",
+       "Permit Category",
+       "Activity Type",
+       "Activity Description (long text)",
+       "Frequency",
+       "Last Completed / Recorded Date"
+      ],
+      "link": {
+       "doc_id": 23532,
+       "preview": "http://localhost:8765/view/23532",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23532&idx=4"
+      }
+     },
+     {
+      "name": "05 Authorities & Roles",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Name",
+       "Role in Register",
+       "Jurisdiction / Location",
+       "Address or Site Reference",
+       "Applies to Categories",
+       "Applies to Permit or Authorization Numbers",
+       "Register Notes (long text)"
+      ],
+      "link": {
+       "doc_id": 23532,
+       "preview": "http://localhost:8765/view/23532",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23532&idx=5"
+      }
+     },
+     {
+      "name": "06 Summary Dashboard",
+      "rows": 26,
+      "columns": 4,
+      "headers": [
+       "Summary Metric",
+       "Filter / Basis",
+       "Formula or Linked Range (formula/text)",
+       "Displayed Value"
+      ],
+      "link": {
+       "doc_id": 23532,
+       "preview": "http://localhost:8765/view/23532",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23532&idx=6"
+      }
+     },
+     {
+      "name": "07 Validation Lists",
+      "rows": 45,
+      "columns": 4,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Applies To Column",
+       "Description (long text)"
+      ],
+      "link": {
+       "doc_id": 23532,
+       "preview": "http://localhost:8765/view/23532",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23532&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 1,
+     "text": 2,
+     "unsupported": 22
+    },
+    "formulas": [
+     {
+      "sheet": "06 Summary Dashboard",
+      "sheet_index": 6,
+      "cell": "C5",
+      "formula": "=COUNTA('01 EHS Permit Register'!A:A)-1",
+      "status": "ok",
+      "result": "14",
+      "link": {
+       "doc_id": 23532,
+       "preview": "http://localhost:8765/view/23532",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23532&idx=6"
+      }
+     },
+     {
+      "sheet": "06 Summary Dashboard",
+      "sheet_index": 6,
+      "cell": "C2",
+      "formula": "=Register_AsOf",
+      "status": "unsupported",
+      "result": "name Register_AsOf",
+      "link": {
+       "doc_id": 23532,
+       "preview": "http://localhost:8765/view/23532",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23532&idx=6"
+      }
+     },
+     {
+      "sheet": "06 Summary Dashboard",
+      "sheet_index": 6,
+      "cell": "C3",
+      "formula": "=Owner_Permittee",
+      "status": "unsupported",
+      "result": "name Owner_Permittee",
+      "link": {
+       "doc_id": 23532,
+       "preview": "http://localhost:8765/view/23532",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23532&idx=6"
+      }
+     },
+     {
+      "sheet": "06 Summary Dashboard",
+      "sheet_index": 6,
+      "cell": "C4",
+      "formula": "=Facility_Address",
+      "status": "unsupported",
+      "result": "name Facility_Address",
+      "link": {
+       "doc_id": 23532,
+       "preview": "http://localhost:8765/view/23532",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23532&idx=6"
+      }
+     },
+     {
+      "sheet": "06 Summary Dashboard",
+      "sheet_index": 6,
+      "cell": "C6",
+      "formula": "=COUNTIF('01 EHS Permit Register'![Current Status],\"Expired\")",
+      "status": "unsupported",
+      "result": "cannot read \"'01 EHS Perm\"",
+      "link": {
+       "doc_id": 23532,
+       "preview": "http://localhost:8765/view/23532",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23532&idx=6"
+      }
+     },
+     {
+      "sheet": "06 Summary Dashboard",
+      "sheet_index": 6,
+      "cell": "C7",
+      "formula": "=COUNTIF('01 EHS Permit Register'![Current Status],\"Maintained\")",
+      "status": "unsupported",
+      "result": "cannot read \"'01 EHS Perm\"",
+      "link": {
+       "doc_id": 23532,
+       "preview": "http://localhost:8765/view/23532",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23532&idx=6"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 23531,
+   "file_name": "everett-drug-product-facility-construction-and-commissioning-chemical-.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/11.0 Real Estate and EHS/11.3 EHS Permits Compliance Logs and Hazardous Materials/everett-drug-product-facility-construction-and-commissioning-chemical-.xlsx",
+   "preview": "http://localhost:8765/view/23531"
+  },
+  {
+   "doc_id": 23532,
+   "file_name": "everett-drug-product-facility-ehs-permit-register-august-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/11.0 Real Estate and EHS/11.3 EHS Permits Compliance Logs and Hazardous Materials/everett-drug-product-facility-ehs-permit-register-august-2023.xlsx",
+   "preview": "http://localhost:8765/view/23532"
+  }
+ ],
+ "search_text": "everett drug product facility pharma-pipeline-acquisition 11.0 Real Estate and EHS/11.3 EHS Permits Compliance Logs and Hazardous Materials 2 documents (2 xlsx) in “11.0 Real Estate and EHS/11.3 EHS Permits Compliance Logs and Hazardous Materials” share the phrase “everett drug product facility”. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 25 formulas (1 agree with the number beside them, 0 differ). They differ in their subject matter: for example everett-drug-product-facility-construction-and-commissioning stands out for unit, cylinders, measure, liters. workbook control field text value date notes title construction commissioning Kestrel Biotherapeutics, Inc."
+}

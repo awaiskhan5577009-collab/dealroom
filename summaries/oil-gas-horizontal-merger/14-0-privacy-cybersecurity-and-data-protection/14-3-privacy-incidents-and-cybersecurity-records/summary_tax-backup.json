@@ -1,0 +1,369 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/14-0-privacy-cybersecurity-and-data-protection-14-3-privacy-incidents-and-cybers/tax-backup",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records",
+ "cluster_phrase": "tax backup",
+ "cluster_slug": "tax-backup",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 xlsx) in “14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records” share the phrase “tax backup”. They run from 2024 to 2024-01-18. Companies named in many of them: Kestrel Petroleum Corporation. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2024-01-18-royalty-tax-backup-recall-request.eml stands out for please, original, kestrelpetroleum, message.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "recall",
+   "owner",
+   "references",
+   "type",
+   "text",
+   "kestrel",
+   "file",
+   "sent",
+   "tracking"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024-01-18"
+  ],
+  "size_chars": {
+   "smallest": 2340,
+   "largest": 19519
+  },
+  "per_document": [
+   {
+    "doc_id": 20382,
+    "file_name": "2024-01-18-royalty-tax-backup-recall-request.eml",
+    "date": "2024-01-18",
+    "distinct_terms": [
+     "please",
+     "original",
+     "kestrelpetroleum",
+     "message",
+     "shared",
+     "reply",
+     "lena",
+     "claudia"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Original attachment: `RoyaltyOwners_1099_Master_2023.xlsx`"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 20428,
+    "file_name": "pr-2024-017-royalty-owner-tax-backup-distribution.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "ticket",
+     "incident",
+     "privacy",
+     "source",
+     "count",
+     "state",
+     "recorded",
+     "affected"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Bramford Refining & Marketing, Inc."
+     ],
+     "sheets": [
+      "Workbook Index",
+      "Incident Ticket",
+      "Event Timeline",
+      "Source File Inventory"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 20428,
+    "file_name": "pr-2024-017-royalty-owner-tax-backup-distribution.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Workbook Index",
+      "rows": 25,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 20428,
+       "preview": "http://localhost:8765/view/20428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20428&idx=0"
+      }
+     },
+     {
+      "name": "Incident Ticket",
+      "rows": 2,
+      "columns": 20,
+      "headers": [
+       "Ticket ID",
+       "Opened Date",
+       "Incident Date",
+       "Incident Owner",
+       "Subject (long text)",
+       "Source File Name",
+       "Source File Row Count",
+       "Data Fields Summary (long text)"
+      ],
+      "link": {
+       "doc_id": 20428,
+       "preview": "http://localhost:8765/view/20428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20428&idx=1"
+      }
+     },
+     {
+      "name": "Event Timeline",
+      "rows": 10,
+      "columns": 9,
+      "headers": [
+       "Sequence",
+       "Ticket ID",
+       "Event Date",
+       "Event Timestamp / Date Detail",
+       "System / Record Location",
+       "Event Type",
+       "Event Identifier",
+       "Description (long text)"
+      ],
+      "link": {
+       "doc_id": 20428,
+       "preview": "http://localhost:8765/view/20428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20428&idx=2"
+      }
+     },
+     {
+      "name": "Source File Inventory",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "Ticket ID",
+       "File Name",
+       "File Type",
+       "File Year / Tax Period",
+       "Rows in File",
+       "Password Protected at Attachment Level",
+       "Encrypted at Attachment Level",
+       "Attachment Protection Note (long text)"
+      ],
+      "link": {
+       "doc_id": 20428,
+       "preview": "http://localhost:8765/view/20428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20428&idx=3"
+      }
+     },
+     {
+      "name": "Data Fields",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Ticket ID",
+       "File Name",
+       "Data Fields",
+       "Present in Source File",
+       "Field Group",
+       "Description / Note (long text)"
+      ],
+      "link": {
+       "doc_id": 20428,
+       "preview": "http://localhost:8765/view/20428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20428&idx=4"
+      }
+     },
+     {
+      "name": "Affected Owners by State",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Ticket ID",
+       "File Name",
+       "State / State Group",
+       "Affected Owner Count",
+       "Percent of File Rows",
+       "Source File Row Count",
+       "Reconciliation Included"
+      ],
+      "link": {
+       "doc_id": 20428,
+       "preview": "http://localhost:8765/view/20428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20428&idx=5"
+      }
+     },
+     {
+      "name": "External Recipients and Recall",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Recipient Sequence",
+       "Ticket ID",
+       "Recipient Organization",
+       "Destination / Recipient Label",
+       "Destination Inbox",
+       "External Recipient Counted",
+       "Recall Status",
+       "Recall Status Date"
+      ],
+      "link": {
+       "doc_id": 20428,
+       "preview": "http://localhost:8765/view/20428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20428&idx=6"
+      }
+     },
+     {
+      "name": "Ticket Notes",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Note ID",
+       "Ticket ID",
+       "Note Date",
+       "Note Category",
+       "Ticket Note (long text)",
+       "Linked Sheet / Record"
+      ],
+      "link": {
+       "doc_id": 20428,
+       "preview": "http://localhost:8765/view/20428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20428&idx=7"
+      }
+     },
+     {
+      "name": "Notification Assessment",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Step No.",
+       "Ticket ID",
+       "Workflow Step",
+       "Completion Date",
+       "Responsible Function",
+       "Input / Record (long text)",
+       "Output / Status (long text)",
+       "Linked Record"
+      ],
+      "link": {
+       "doc_id": 20428,
+       "preview": "http://localhost:8765/view/20428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20428&idx=8"
+      }
+     },
+     {
+      "name": "Closure Criteria",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Criterion ID",
+       "Ticket ID",
+       "Closure Criterion (long text)",
+       "Evidence / Source",
+       "Completion Date",
+       "Status",
+       "Linked Sheet / Rows"
+      ],
+      "link": {
+       "doc_id": 20428,
+       "preview": "http://localhost:8765/view/20428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20428&idx=9"
+      }
+     },
+     {
+      "name": "Summary Counts",
+      "rows": 25,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Value",
+       "Source Sheet",
+       "Formula / Calculation",
+       "Expected Value",
+       "Check Status"
+      ],
+      "link": {
+       "doc_id": 20428,
+       "preview": "http://localhost:8765/view/20428",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=20428&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 20382,
+   "file_name": "2024-01-18-royalty-tax-backup-recall-request.eml",
+   "type": "eml",
+   "date": "2024-01-18",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records/2024-01-18-royalty-tax-backup-recall-request.eml",
+   "preview": "http://localhost:8765/view/20382"
+  },
+  {
+   "doc_id": 20428,
+   "file_name": "pr-2024-017-royalty-owner-tax-backup-distribution.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records/pr-2024-017-royalty-owner-tax-backup-distribution.xlsx",
+   "preview": "http://localhost:8765/view/20428"
+  }
+ ],
+ "search_text": "tax backup oil-gas-horizontal-merger 14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records 2 documents (1 eml, 1 xlsx) in “14.0 Privacy Cybersecurity and Data Protection/14.3 Privacy Incidents and Cybersecurity Records” share the phrase “tax backup”. They run from 2024 to 2024-01-18. Companies named in many of them: Kestrel Petroleum Corporation. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example 2024-01-18-royalty-tax-backup-recall-request.eml stands out for please, original, kestrelpetroleum, message. subject recall owner references type text kestrel file sent tracking Kestrel Petroleum Corporation"
+}

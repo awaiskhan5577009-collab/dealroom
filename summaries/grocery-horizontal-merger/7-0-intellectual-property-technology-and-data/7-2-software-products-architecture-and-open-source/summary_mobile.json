@@ -1,0 +1,468 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/7-0-intellectual-property-technology-and-data-7-2-software-products-architecture/mobile",
+ "deal": "grocery-horizontal-merger",
+ "folder": "7.0 Intellectual Property Technology and Data/7.2 Software Products Architecture and Open Source",
+ "cluster_phrase": "mobile",
+ "cluster_slug": "mobile",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "txt": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 txt, 1 xlsx) in “7.0 Intellectual Property Technology and Data/7.2 Software Products Architecture and Open Source” share the phrase “mobile”. They run from 2023 to 2024. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 1 workbooks with 23 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example open-source-build-manifest-rollup-export-mobile-specialtyrx- stands out for component, export, portal, specialtyrx.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "open",
+   "source",
+   "build",
+   "document",
+   "control",
+   "title",
+   "effective",
+   "date",
+   "kind",
+   "format"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 75322,
+   "largest": 75366
+  },
+  "per_document": [
+   {
+    "doc_id": 15738,
+    "file_name": "open-source-build-manifest-rollup-export-mobile-specialtyrx-pos-2024-0.txt",
+    "date": "2024",
+    "distinct_terms": [
+     "component",
+     "export",
+     "portal",
+     "specialtyrx",
+     "connect",
+     "rollup",
+     "image",
+     "selfscan"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "2. Table of Contents",
+      "1. TXT Header and Document Control Block",
+      "2. Table of Contents",
+      "3. Rollup Scope and Covered Record Families"
+     ],
+     "numbers": [],
+     "companies": [
+      "Cottonwood Specialty Rx, LLC",
+      "Federated Health Networks, Inc.",
+      "Meritline Grocers, Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 15771,
+    "file_name": "storeops-mobile-associate-handheld-release-register-fy2023-fy2024.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "handheld",
+     "storeops",
+     "store",
+     "profile",
+     "associate",
+     "register",
+     "wave",
+     "pilot"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Product_Profile",
+      "Release Register",
+      "Release_Notes_Detail"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 23,
+  "formula_status": {
+   "computed": 20,
+   "error": 1,
+   "unsupported": 2
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 15771,
+    "file_name": "storeops-mobile-associate-handheld-release-register-fy2023-fy2024.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Basis"
+      ],
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=0"
+      }
+     },
+     {
+      "name": "Product_Profile",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Product Name",
+       "Application Domain",
+       "Store Operations Application Operator",
+       "Operator Statement",
+       "Record Custodian",
+       "Operations Sponsor",
+       "Distribution Channel",
+       "Workflows Covered"
+      ],
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=1"
+      }
+     },
+     {
+      "name": "Release Register",
+      "rows": 19,
+      "columns": 16,
+      "headers": [
+       "Product Name",
+       "Release Version",
+       "Release Date",
+       "Device Profile",
+       "Deployment Wave",
+       "Release Notes",
+       "Store Pilot Group",
+       "Production Approval Status"
+      ],
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=2"
+      }
+     },
+     {
+      "name": "Release_Notes_Detail",
+      "rows": 46,
+      "columns": 11,
+      "headers": [
+       "Product Name",
+       "Release Version",
+       "Release Date",
+       "Release Note Sequence",
+       "Release Note Text",
+       "Feature Annotation",
+       "Workflow Area",
+       "Device Profile"
+      ],
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=3"
+      }
+     },
+     {
+      "name": "Device_Profile_Register",
+      "rows": 9,
+      "columns": 11,
+      "headers": [
+       "Device Profile",
+       "Product Name",
+       "Platform Family",
+       "Distribution Channel",
+       "Scanner Capability",
+       "Camera Capability",
+       "Primary Workflows",
+       "First Release Version"
+      ],
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=4"
+      }
+     },
+     {
+      "name": "Deployment_Waves",
+      "rows": 19,
+      "columns": 13,
+      "headers": [
+       "Deployment Wave",
+       "Release Version",
+       "Release Date",
+       "Product Name",
+       "Store Pilot Group",
+       "Pilot Start Date",
+       "Pilot End Date",
+       "Production Rollout Start Date"
+      ],
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=5"
+      }
+     },
+     {
+      "name": "Approval_Rollback",
+      "rows": 19,
+      "columns": 13,
+      "headers": [
+       "Product Name",
+       "Release Version",
+       "Release Date",
+       "Production Approval Status",
+       "Approval Date",
+       "Operations Sponsor",
+       "Approver Function",
+       "Rollback Plan Reference"
+      ],
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=6"
+      }
+     },
+     {
+      "name": "Workflow_Coverage",
+      "rows": 19,
+      "columns": 11,
+      "headers": [
+       "Product Name",
+       "Release Version",
+       "Release Date",
+       "Inventory Workflow",
+       "Order Picking Workflow",
+       "Shelf Audit Workflow",
+       "Backroom Transfer Workflow",
+       "Store Operations Workflow"
+      ],
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=7"
+      }
+     },
+     {
+      "name": "Pilot_Group_Register",
+      "rows": 12,
+      "columns": 9,
+      "headers": [
+       "Store Pilot Group",
+       "Product Name",
+       "Representative Market / Function",
+       "Release Versions Used",
+       "Pilot Workflow Focus",
+       "Device Profile",
+       "Distribution Channel",
+       "Sponsor Function"
+      ],
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=8"
+      }
+     },
+     {
+      "name": "Workbook_Calculations",
+      "rows": 23,
+      "columns": 5,
+      "headers": [
+       "Calculation Name",
+       "Formula / Source",
+       "Stored Value",
+       "Referenced Sheet",
+       "Record Purpose"
+      ],
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=9"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 101,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Column Name",
+       "Data Type",
+       "Definition",
+       "Population Rule"
+      ],
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 20,
+     "error": 1,
+     "unsupported": 2
+    },
+    "formulas": [
+     {
+      "sheet": "Cover",
+      "sheet_index": 0,
+      "cell": "B15",
+      "formula": "=COUNTA('Release Register'!B:B)-1",
+      "status": "computed",
+      "result": "18",
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=0"
+      }
+     },
+     {
+      "sheet": "Workbook_Calculations",
+      "sheet_index": 9,
+      "cell": "B2",
+      "formula": "=XLOOKUP(\"Product Name\",Cover!A:A,Cover!B:B)",
+      "status": "computed",
+      "result": "StoreOps Mobile Associate Handheld",
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=9"
+      }
+     },
+     {
+      "sheet": "Workbook_Calculations",
+      "sheet_index": 9,
+      "cell": "B3",
+      "formula": "=XLOOKUP(\"Operator Statement\",Cover!A:A,Cover!B:B)",
+      "status": "computed",
+      "result": "Cottonwood Retail Operations, LLC operates the store operations handheld applica",
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=9"
+      }
+     },
+     {
+      "sheet": "Workbook_Calculations",
+      "sheet_index": 9,
+      "cell": "B4",
+      "formula": "=XLOOKUP(\"Operations Sponsor\",Cover!A:A,Cover!B:B)",
+      "status": "computed",
+      "result": "Frank D. Amaya, President & Chief Operating Officer",
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=9"
+      }
+     },
+     {
+      "sheet": "Workbook_Calculations",
+      "sheet_index": 9,
+      "cell": "B5",
+      "formula": "=XLOOKUP(\"Distribution Channel\",Cover!A:A,Cover!B:B)",
+      "status": "computed",
+      "result": "managed Android enterprise handheld distribution for store devices",
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=9"
+      }
+     },
+     {
+      "sheet": "Workbook_Calculations",
+      "sheet_index": 9,
+      "cell": "B6",
+      "formula": "=XLOOKUP(\"Effective Date\",Cover!A:A,Cover!B:B)",
+      "status": "computed",
+      "result": "2024-08-06",
+      "link": {
+       "doc_id": 15771,
+       "preview": "http://localhost:8765/view/15771",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15771&idx=9"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15738,
+   "file_name": "open-source-build-manifest-rollup-export-mobile-specialtyrx-pos-2024-0.txt",
+   "type": "txt",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/7.0 Intellectual Property Technology and Data/7.2 Software Products Architecture and Open Source/open-source-build-manifest-rollup-export-mobile-specialtyrx-pos-2024-0.txt",
+   "preview": "http://localhost:8765/view/15738"
+  },
+  {
+   "doc_id": 15771,
+   "file_name": "storeops-mobile-associate-handheld-release-register-fy2023-fy2024.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/7.0 Intellectual Property Technology and Data/7.2 Software Products Architecture and Open Source/storeops-mobile-associate-handheld-release-register-fy2023-fy2024.xlsx",
+   "preview": "http://localhost:8765/view/15771"
+  }
+ ],
+ "search_text": "mobile grocery-horizontal-merger 7.0 Intellectual Property Technology and Data/7.2 Software Products Architecture and Open Source 2 documents (1 txt, 1 xlsx) in “7.0 Intellectual Property Technology and Data/7.2 Software Products Architecture and Open Source” share the phrase “mobile”. They run from 2023 to 2024. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. 1 workbooks with 23 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example open-source-build-manifest-rollup-export-mobile-specialtyrx- stands out for component, export, portal, specialtyrx. open source build document control title effective date kind format Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

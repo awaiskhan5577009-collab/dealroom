@@ -1,0 +1,14 @@
+{
+  "name": "list_sheets",
+  "description": "Inspect the structure of an .xlsx workbook: returns every sheet's name, sanitized SQL table name, row/column counts, detected header row, column headers, formula count, and cross-sheet formula links.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "workbook": {
+        "type": "string",
+        "description": "Absolute path to the .xlsx workbook."
+      }
+    },
+    "required": ["workbook"]
+  }
+}

@@ -1,0 +1,978 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/4-0-tax-4-1-tax-returns-provisions-and-filing-footprint/asc-740",
+ "deal": "grocery-horizontal-merger",
+ "folder": "4.0 Tax/4.1 Tax Returns Provisions and Filing Footprint",
+ "cluster_phrase": "asc 740",
+ "cluster_slug": "asc-740",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 xlsx) in “4.0 Tax/4.1 Tax Returns Provisions and Filing Footprint” share the phrase “asc 740”. Companies named in many of them: Monarch Merger Sub, Inc., Meritline Grocers, Inc., Cottonwood Companies, Inc. They contain 181 dollar amounts, from $0 to $79.2B, and 6 percentages. 21 tables in 1 document. 1 workbooks with 68 formulas (21 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-asc-740-tax-contingency-summary-and-reserve-rollforwa stands out for pharmacy, positions, workpapers, financial.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "summary",
+   "reserve",
+   "rollforward",
+   "cottonwood",
+   "companies",
+   "consolidated",
+   "effective",
+   "date",
+   "fiscal",
+   "year"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Monarch Merger Sub, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meritline Grocers, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 60612,
+   "largest": 86048
+  },
+  "per_document": [
+   {
+    "doc_id": 14967,
+    "file_name": "fy2023-asc-740-tax-contingency-summary-and-reserve-rollforward.docx",
+    "date": "2023",
+    "distinct_terms": [
+     "pharmacy",
+     "positions",
+     "workpapers",
+     "financial",
+     "sales",
+     "return",
+     "nexus",
+     "memorandum"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Covered Fiscal Year: Fiscal year ended February 24, 2024",
+      "Cottonwood Specialty Rx, LLC",
+      "Prepared For",
+      "1. Executive Summary"
+     ],
+     "numbers": [
+      "$517 million",
+      "$103 million",
+      "$402 million",
+      "$1.530 billion"
+     ],
+     "companies": [
+      "Cottonwood Retail Operations, LLC",
+      "Cottonwood Specialty Rx, LLC",
+      "Cottonwood IP Holdings, LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 14988,
+    "file_name": "transaction-tax-attribute-asc-740-support-meritline-acquisition.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "text",
+     "model",
+     "limitation",
+     "projected",
+     "control",
+     "package",
+     "millions",
+     "link"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover_Control",
+      "01_Schedule_Index",
+      "02_Deal_Terms_CapTable",
+      "03_Special_Dividend"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 181,
+   "percent": 6,
+   "quantity": 3
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$79.2 billion",
+    "context": "•  Revenue of $79.2 billion.",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%2279.2+billion%22",
+     "line": 142
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$79.2 billion",
+    "context": "•  FY2023 revenue of $79.2 billion.",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%2279.2+billion%22",
+     "line": 747
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$24.6 billion",
+    "context": "•  Headline enterprise value: approximately $24.6 billion.",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%2224.6+billion%22",
+     "line": 674
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$19.9 billion",
+    "context": "•  Equity purchase price: approximately $19.9 billion.",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%2219.9+billion%22",
+     "line": 675
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6.85 billion",
+    "context": "Merger Agreement §5.14 authorized a pre-closing special cash dividend. The aggregate amount was $6.85 billion. The record date was January 9, 2023, and the payment date was January 20, 2023. The per-share amount was $11.",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%226.85+billion%22",
+     "line": 680
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6.85 billion",
+    "context": "$6.85 billion / 584.0 million shares = $11.73 per share",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%226.85+billion%22",
+     "line": 681
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$6.85 billion",
+    "context": "Cottonwood paid a special cash dividend in FY2022 under Merger Agreement §5.14. The aggregate amount was $6.85 billion. The record date was January 9, 2023, and the payment date was January 20, 2023. The per-share amount",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%226.85+billion%22",
+     "line": 845
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.900 billion",
+    "context": "•  Adjusted EBITDA of $4.900 billion.",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%224.900+billion%22",
+     "line": 144
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$4.7 billion",
+    "context": "•  Assumed Cottonwood net debt: approximately $4.7 billion.",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%224.7+billion%22",
+     "line": 676
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3.974 billion",
+    "context": "•  Accrued expenses and other current liabilities: $3.974 billion.",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%223.974+billion%22",
+     "line": 726
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.808 billion",
+    "context": "•  Self-insurance and other long-term liabilities: $2.808 billion.",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%222.808+billion%22",
+     "line": 728
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.710 billion",
+    "context": "•  Operating income of $2.710 billion.",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%222.710+billion%22",
+     "line": 143
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "25.6%",
+    "occurrences": 3
+   },
+   {
+    "text": "83%",
+    "occurrences": 1
+   },
+   {
+    "text": "21.0%",
+    "occurrences": 1
+   },
+   {
+    "text": "27.3%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$0",
+   "$79.2B"
+  ]
+ },
+ "tables": {
+  "count": 21,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 14967,
+    "file_name": "fy2023-asc-740-tax-contingency-summary-and-reserve-rollforward.docx",
+    "table_index": 16,
+    "rows": 13,
+    "columns": 10,
+    "header": [
+     "Category",
+     "Subcategory",
+     "Beginning Balance",
+     "Current-Year Additions",
+     "Prior-Year Additions",
+     "Payments / Settlements",
+     "Releases / Statute Expirations",
+     "Ending Balance",
+     "Financial Statement Classification",
+     "Support File"
+    ],
+    "first_rows": [
+     [
+      "Income/franchise tax",
+      "Federal and state income/franchise tax ASC 740 pos",
+      "$29.2",
+      "$3.9",
+      "$1.8",
+      "$(1.7)",
+      "$(1.6)",
+      "$31.6"
+     ],
+     [
+      "Sales and use tax",
+      "Sales/use non-income tax contingency reserve",
+      "$29.6",
+      "$15.2",
+      "$0.0",
+      "$(8.9)",
+      "$(3.1)",
+      "$32.8"
+     ]
+    ],
+    "introduced_by": "The following detailed reserve rollforward combines ASC 740 unrecognized tax benefits and supplemental non-income tax reserves tracked in th",
+    "summary": "13 rows x 10 columns: Category, Subcategory, Beginning Balance, Current-Year Additions, Prior-Year Additions, Payments / Settlements",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%22Category%22"
+    }
+   },
+   {
+    "doc_id": 14967,
+    "file_name": "fy2023-asc-740-tax-contingency-summary-and-reserve-rollforward.docx",
+    "table_index": 9,
+    "rows": 8,
+    "columns": 7,
+    "header": [
+     "ASC 740 Category",
+     "Beginning Balance",
+     "Current-Year Additions",
+     "Prior-Year Additions",
+     "Settlements / Payments",
+     "Statute Releases",
+     "Ending Balance"
+    ],
+    "first_rows": [
+     [
+      "Income/franchise tax",
+      "$29.2",
+      "$3.9",
+      "$1.8",
+      "$(1.7)",
+      "$(1.6)",
+      "$31.6"
+     ],
+     [
+      "Pharmacy and state nexus",
+      "18.0",
+      "3.4",
+      "1.1",
+      "$(0.8)",
+      "$(1.0)",
+      "20.7"
+     ]
+    ],
+    "introduced_by": "7.2 Category-Level UTB Rollforward",
+    "summary": "8 rows x 7 columns: ASC 740 Category, Beginning Balance, Current-Year Additions, Prior-Year Additions, Settlements / Payments, Statute Releases",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%22ASC+740+Category%22"
+    }
+   },
+   {
+    "doc_id": 14967,
+    "file_name": "fy2023-asc-740-tax-contingency-summary-and-reserve-rollforward.docx",
+    "table_index": 1,
+    "rows": 27,
+    "columns": 2,
+    "header": [
+     "Section",
+     "Page"
+    ],
+    "first_rows": [
+     [
+      "1. Executive Summary",
+      "1"
+     ],
+     [
+      "2. Scope, Covered Period and Covered Subsidiaries",
+      "3"
+     ]
+    ],
+    "introduced_by": "Table of Contents",
+    "summary": "27 rows x 2 columns: Section, Page",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%22Section%22"
+    }
+   },
+   {
+    "doc_id": 14967,
+    "file_name": "fy2023-asc-740-tax-contingency-summary-and-reserve-rollforward.docx",
+    "table_index": 19,
+    "rows": 9,
+    "columns": 6,
+    "header": [
+     "Filing Area",
+     "Entity",
+     "Period",
+     "Status",
+     "Responsible Provision File",
+     "Support Reference"
+    ],
+    "first_rows": [
+     [
+      "Federal income tax filing support",
+      "Cottonwood consolidated group",
+      "FY2023",
+      "Maintained for provision close and return preparat",
+      "Federal provision file",
+      "Federal taxable income, NOL and current tax provis"
+     ],
+     [
+      "State income/franchise filing calendar",
+      "Cottonwood Companies, Inc. and covered subsidiarie",
+      "FY2019–FY2023 open years depending on jurisdiction",
+      "Maintained and updated during provision close",
+      "State income/franchise file",
+      "State apportionment matrix, state filing calendar,"
+     ]
+    ],
+    "introduced_by": "The following filing calendar and return support index identifies the principal filing areas included in the FY2023 provision file.",
+    "summary": "9 rows x 6 columns: Filing Area, Entity, Period, Status, Responsible Provision File, Support Reference",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%22Filing+Area%22"
+    }
+   },
+   {
+    "doc_id": 14967,
+    "file_name": "fy2023-asc-740-tax-contingency-summary-and-reserve-rollforward.docx",
+    "table_index": 20,
+    "rows": 13,
+    "columns": 4,
+    "header": [
+     "Workpaper Identifier",
+     "Description",
+     "Chesterton Naidu LLP Request List Cross-Reference",
+     "Status"
+    ],
+    "first_rows": [
+     [
+      "Tax provision workbook",
+      "FY2023 consolidated current and deferred tax provi",
+      "Provision request list; income tax provision suppo",
+      "Final"
+     ],
+     [
+      "UTB rollforward",
+      "ASC 740 unrecognized tax benefits rollforward",
+      "ASC 740 request list; Note 10 support",
+      "Final"
+     ]
+    ],
+    "introduced_by": "The following audit-support workpaper index cross-references the Chesterton Naidu LLP request list and the FY2023 tax provision support file",
+    "summary": "13 rows x 4 columns: Workpaper Identifier, Description, Chesterton Naidu LLP Request List Cross-Reference, Status",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%22Workpaper+Identifier%22"
+    }
+   },
+   {
+    "doc_id": 14967,
+    "file_name": "fy2023-asc-740-tax-contingency-summary-and-reserve-rollforward.docx",
+    "table_index": 18,
+    "rows": 7,
+    "columns": 7,
+    "header": [
+     "Document Number",
+     "Full Memorandum Title",
+     "Effective Date",
+     "Covered Entity / Entities",
+     "Reserve Category",
+     "Workpaper Folder",
+     "Provision Tie-Out"
+    ],
+    "first_rows": [
+     [
+      "002",
+      "Cottonwood Specialty Rx State Filing Footprint ASC",
+      "March 12, 2024",
+      "Cottonwood Specialty Rx, LLC",
+      "Pharmacy and state nexus",
+      "4.0 Tax/4.1 Tax Returns Provisions and Filing Foot",
+      "Pharmacy/state nexus ASC 740 reserve and non-incom"
+     ],
+     [
+      "003",
+      "Federal NOL Utilization and Section 382 ASC 740 Po",
+      "March 14, 2024",
+      "Cottonwood Companies, Inc. consolidated group",
+      "Income/franchise tax",
+      "4.0 Tax/4.1 Tax Returns Provisions and Filing Foot",
+      "Income/franchise tax ASC 740 reserve, NOL support,"
+     ]
+    ],
+    "introduced_by": "The following issue-specific memoranda are included in the FY2023 provision file and support the category-level reserve amounts summarized i",
+    "summary": "7 rows x 7 columns: Document Number, Full Memorandum Title, Effective Date, Covered Entity / Entities, Reserve Category, Workpaper Folder",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%22Document+Number%22"
+    }
+   },
+   {
+    "doc_id": 14967,
+    "file_name": "fy2023-asc-740-tax-contingency-summary-and-reserve-rollforward.docx",
+    "table_index": 7,
+    "rows": 9,
+    "columns": 5,
+    "header": [
+     "Reserve Category",
+     "FY2023 Ending ASC 740 UTB",
+     "FY2023 Ending Non-Income Tax Reserve",
+     "Total Tracked Reserve",
+     "Primary Support"
+    ],
+    "first_rows": [
+     [
+      "Income/franchise tax",
+      "$31.6 million",
+      "—",
+      "$31.6 million",
+      "Federal and state income/franchise tax workpapers;"
+     ],
+     [
+      "Sales and use tax",
+      "—",
+      "$32.8 million",
+      "$32.8 million",
+      "Sales and use tax reserve adequacy memo"
+     ]
+    ],
+    "introduced_by": "The FY2023 tax contingency reserve categories and ending balances are summarized below. The ASC 740 UTB column includes income and franchise",
+    "summary": "9 rows x 5 columns: Reserve Category, FY2023 Ending ASC 740 UTB, FY2023 Ending Non-Income Tax Reserve, Total Tracked Reserve, Primary Support",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%22Reserve+Category%22"
+    }
+   },
+   {
+    "doc_id": 14967,
+    "file_name": "fy2023-asc-740-tax-contingency-summary-and-reserve-rollforward.docx",
+    "table_index": 10,
+    "rows": 5,
+    "columns": 6,
+    "header": [
+     "Non-Income Tax Reserve",
+     "Beginning Balance",
+     "Current-Year Additions",
+     "Payments / Settlements",
+     "Releases",
+     "Ending Balance"
+    ],
+    "first_rows": [
+     [
+      "Sales and use tax",
+      "$29.6",
+      "$15.2",
+      "$(8.9)",
+      "$(3.1)",
+      "$32.8"
+     ],
+     [
+      "Pharmacy-related non-income tax",
+      "3.7",
+      "1.4",
+      "$(0.6)",
+      "$(0.3)",
+      "4.2"
+     ]
+    ],
+    "introduced_by": "Cottonwood maintains supplemental tax contingency reserves for non-income tax matters in the FY2023 provision file. These amounts are tracke",
+    "summary": "5 rows x 6 columns: Non-Income Tax Reserve, Beginning Balance, Current-Year Additions, Payments / Settlements, Releases, Ending Balance",
+    "link": {
+     "doc_id": 14967,
+     "preview": "http://localhost:8765/view/14967?q=%22Non-Income+Tax+Reserve%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 68,
+  "formula_status": {
+   "computed": 12,
+   "ok": 21,
+   "text": 29,
+   "unsupported": 6
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 13413,
+    "refs": 17,
+    "link": {
+     "doc_id": 13413,
+     "preview": "http://localhost:8765/view/13413"
+    }
+   },
+   {
+    "doc_id": 13415,
+    "refs": 9,
+    "link": {
+     "doc_id": 13415,
+     "preview": "http://localhost:8765/view/13415"
+    }
+   },
+   {
+    "doc_id": 14869,
+    "refs": 4,
+    "link": {
+     "doc_id": 14869,
+     "preview": "http://localhost:8765/view/14869"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 14988,
+    "file_name": "transaction-tax-attribute-asc-740-support-meritline-acquisition.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "00_Cover_Control",
+      "rows": 25,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Unit",
+       "Source / Reference"
+      ],
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=0"
+      }
+     },
+     {
+      "name": "01_Schedule_Index",
+      "rows": 17,
+      "columns": 7,
+      "headers": [
+       "Schedule ID",
+       "Schedule Name",
+       "Workbook Sheet",
+       "Workbook Link",
+       "Primary Data Type",
+       "Fiscal / Model Period",
+       "Linked Support / Source"
+      ],
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=1"
+      }
+     },
+     {
+      "name": "02_Deal_Terms_CapTable",
+      "rows": 32,
+      "columns": 7,
+      "headers": [
+       "Line No.",
+       "Input / Attribute",
+       "Amount / Date / Text",
+       "Unit",
+       "Model Use",
+       "Source / Reference",
+       "Formula / Link"
+      ],
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=2"
+      }
+     },
+     {
+      "name": "03_Special_Dividend",
+      "rows": 25,
+      "columns": 8,
+      "headers": [
+       "Line No.",
+       "Dividend Item",
+       "Amount / Date / Text",
+       "Unit",
+       "Share Denominator",
+       "Per-Share Amount",
+       "Source / Reference",
+       "Model Treatment / Formula"
+      ],
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=3"
+      }
+     },
+     {
+      "name": "04_Outside_Date_Chronology",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+       "Line No.",
+       "Event / Document",
+       "Effective / Notice Date",
+       "Prior Outside Date",
+       "New Outside Date",
+       "Merger Agreement Section / Document Reference",
+       "Model Use",
+       "Statement / Note"
+      ],
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=4"
+      }
+     },
+     {
+      "name": "05_Divestiture_Basis_Inputs",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Line No.",
+       "Transferred Asset Class / Input",
+       "Allocated Transaction Value USD mm",
+       "Tax Basis USD mm",
+       "Preliminary Tax Gain Before Transaction Costs USD mm (formula/number)",
+       "Source Workbook / Schedule",
+       "Source Sheet",
+       "Model Use"
+      ],
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=5"
+      }
+     },
+     {
+      "name": "06_Section382_Limitation",
+      "rows": 33,
+      "columns": 7,
+      "headers": [
+       "Line No.",
+       "Model Input / Calculation",
+       "Amount / Date / Text",
+       "Unit",
+       "Formula / Link",
+       "Source / Reference",
+       "Model Note"
+      ],
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=6"
+      }
+     },
+     {
+      "name": "07_Projected_Tax_Attributes",
+      "rows": 21,
+      "columns": 11,
+      "headers": [
+       "Line No.",
+       "Tax Attribute",
+       "Jurisdiction",
+       "Starting / Source Amount USD mm",
+       "Projected Pre-Close Activity USD mm",
+       "Projected Carryforward at November 2024 Close USD mm",
+       "Projected Carryforward at November 2024 Close USD bn (formula)",
+       "Federal Tax Rate"
+      ],
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=7"
+      }
+     },
+     {
+      "name": "08_ASC740_DTA_Inputs",
+      "rows": 19,
+      "columns": 10,
+      "headers": [
+       "Line No.",
+       "ASC 740 DTA Line",
+       "Tax Attribute",
+       "Projected Carryforward USD mm",
+       "Federal Tax Rate",
+       "Gross Federal DTA USD mm (formula)",
+       "Source Attribute Sheet",
+       "Deferred Tax Provision Destination"
+      ],
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=8"
+      }
+     },
+     {
+      "name": "09_Valuation_Allowance_Link",
+      "rows": 19,
+      "columns": 9,
+      "headers": [
+       "Line No.",
+       "Jurisdiction",
+       "Attribute / Deferred Tax Asset Category",
+       "Gross DTA Input USD mm",
+       "Section 382 Limitation Input USD mm",
+       "Valuation Allowance Support Destination",
+       "Deferred Tax Provision Destination",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=9"
+      }
+     },
+     {
+      "name": "10_Source_Cross_Reference",
+      "rows": 42,
+      "columns": 8,
+      "headers": [
+       "Line No.",
+       "Data Element",
+       "Amount / Date / Text",
+       "Unit",
+       "Source Document / Schedule",
+       "Source Section / Sheet",
+       "Workbook Sheet Using Amount",
+       "Source Type"
+      ],
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=10"
+      }
+     },
+     {
+      "name": "11_Control_Checks",
+      "rows": 36,
+      "columns": 7,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Workbook Formula",
+       "Expected Amount / Result",
+       "Calculated Amount / Result",
+       "Difference",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 12,
+     "ok": 21,
+     "text": 29,
+     "unsupported": 6
+    },
+    "formulas": [
+     {
+      "sheet": "02_Deal_Terms_CapTable",
+      "sheet_index": 2,
+      "cell": "G9",
+      "formula": "=ROUND(34.10*584.0/1000,3)",
+      "status": "ok",
+      "result": "19.914",
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Deal_Terms_CapTable",
+      "sheet_index": 2,
+      "cell": "G10",
+      "formula": "=24.6-4.7",
+      "status": "ok",
+      "result": "19.9",
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Deal_Terms_CapTable",
+      "sheet_index": 2,
+      "cell": "G13",
+      "formula": "=19.914-(24.6-4.7)",
+      "status": "ok",
+      "result": "0.014",
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=2"
+      }
+     },
+     {
+      "sheet": "03_Special_Dividend",
+      "sheet_index": 3,
+      "cell": "H3",
+      "formula": "=6.85*1000",
+      "status": "ok",
+      "result": "6850",
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=3"
+      }
+     },
+     {
+      "sheet": "03_Special_Dividend",
+      "sheet_index": 3,
+      "cell": "H9",
+      "formula": "=ROUND(6850.0/584.0,2)",
+      "status": "ok",
+      "result": "11.73",
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=3"
+      }
+     },
+     {
+      "sheet": "03_Special_Dividend",
+      "sheet_index": 3,
+      "cell": "H10",
+      "formula": "=6850.0/584.0",
+      "status": "ok",
+      "result": "11.7295",
+      "link": {
+       "doc_id": 14988,
+       "preview": "http://localhost:8765/view/14988",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14988&idx=3"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14967,
+   "file_name": "fy2023-asc-740-tax-contingency-summary-and-reserve-rollforward.docx",
+   "type": "docx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.1 Tax Returns Provisions and Filing Footprint/fy2023-asc-740-tax-contingency-summary-and-reserve-rollforward.docx",
+   "preview": "http://localhost:8765/view/14967"
+  },
+  {
+   "doc_id": 14988,
+   "file_name": "transaction-tax-attribute-asc-740-support-meritline-acquisition.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.1 Tax Returns Provisions and Filing Footprint/transaction-tax-attribute-asc-740-support-meritline-acquisition.xlsx",
+   "preview": "http://localhost:8765/view/14988"
+  }
+ ],
+ "search_text": "asc 740 grocery-horizontal-merger 4.0 Tax/4.1 Tax Returns Provisions and Filing Footprint 2 documents (1 docx, 1 xlsx) in “4.0 Tax/4.1 Tax Returns Provisions and Filing Footprint” share the phrase “asc 740”. Companies named in many of them: Monarch Merger Sub, Inc., Meritline Grocers, Inc., Cottonwood Companies, Inc. They contain 181 dollar amounts, from $0 to $79.2B, and 6 percentages. 21 tables in 1 document. 1 workbooks with 68 formulas (21 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-asc-740-tax-contingency-summary-and-reserve-rollforwa stands out for pharmacy, positions, workpapers, financial. summary reserve rollforward cottonwood companies consolidated effective date fiscal year Monarch Merger Sub, Inc. Meritline Grocers, Inc. Cottonwood Companies, Inc."
+}

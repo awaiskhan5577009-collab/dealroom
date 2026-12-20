@@ -1,0 +1,574 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/2-0-financial-information-2-3-revenue-arr-billing-and-customer-metrics/cohort",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics",
+ "cluster_phrase": "cohort",
+ "cluster_slug": "cohort",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics” share the phrase “cohort”. Companies named in many of them: Sentinel Cloud Security, Inc. Sheets they share: Data Dictionary. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2024-nrr-grr-and-logo-churn-cohort-schedule.xlsx stands out for ending, opening, churn, anon.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "summary",
+   "text",
+   "metric",
+   "value",
+   "number",
+   "date",
+   "source",
+   "formula",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Data Dictionary",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Metric",
+    "workbooks": 2
+   },
+   {
+    "name": "Definition",
+    "workbooks": 2
+   },
+   {
+    "name": "Data Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Customer Legal Name",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 47329,
+   "largest": 61849
+  },
+  "per_document": [
+   {
+    "doc_id": 3702,
+    "file_name": "fy2024-nrr-grr-and-logo-churn-cohort-schedule.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "ending",
+     "opening",
+     "churn",
+     "anon",
+     "movement",
+     "logo",
+     "active",
+     "beginning"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Westbrook Defense Systems, Inc.",
+      "Crescent River Energy LLC",
+      "Nordhaven Retail Group AB"
+     ],
+     "sheets": [
+      "Workbook Summary",
+      "Source Crosswalk",
+      "Metric Summary",
+      "Methodology"
+     ]
+    }
+   },
+   {
+    "doc_id": 3703,
+    "file_name": "fy2024-renewal-cohort-contract-term-report.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "term",
+     "database",
+     "through",
+     "commission",
+     "cancelable",
+     "band",
+     "weighted",
+     "june"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Northbridge Retail Services LLC",
+      "Orion Logistics Group, Inc.",
+      "Summit BioPharma LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Export_Parameters",
+      "Contract_Term_Export",
+      "Cohort_Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 3895,
+    "refs": 1,
+    "link": {
+     "doc_id": 3895,
+     "preview": "http://localhost:8765/view/3895"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 3702,
+    "file_name": "fy2024-nrr-grr-and-logo-churn-cohort-schedule.xlsx",
+    "sheet_count": 15,
+    "sheets": [
+     {
+      "name": "Workbook Summary",
+      "rows": 32,
+      "columns": 4,
+      "headers": [
+       "Section",
+       "Metric",
+       "Value",
+       "Source / Formula"
+      ],
+      "link": {
+       "doc_id": 3702,
+       "preview": "http://localhost:8765/view/3702",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3702&idx=0"
+      }
+     },
+     {
+      "name": "Source Crosswalk",
+      "rows": 17,
+      "columns": 7,
+      "headers": [
+       "Source Workbook / Document",
+       "Source Sheet / Section",
+       "Source Metric",
+       "Source Date",
+       "Imported Value",
+       "Destination Sheet",
+       "Destination Field / Metric"
+      ],
+      "link": {
+       "doc_id": 3702,
+       "preview": "http://localhost:8765/view/3702",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3702&idx=1"
+      }
+     },
+     {
+      "name": "Metric Summary",
+      "rows": 31,
+      "columns": 8,
+      "headers": [
+       "Metric Group",
+       "Metric",
+       "Period Start / As-of Date",
+       "Period End / As-of Date",
+       "Value",
+       "Unit",
+       "Formula / Source",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 3702,
+       "preview": "http://localhost:8765/view/3702",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3702&idx=2"
+      }
+     },
+     {
+      "name": "Methodology",
+      "rows": 23,
+      "columns": 8,
+      "headers": [
+       "Rule Category",
+       "Movement Type",
+       "Definition",
+       "Included in NRR Calculation",
+       "Included in GRR Calculation",
+       "Included in Logo Churn Calculation",
+       "Formula Treatment",
+       "Applied Sheet(s)"
+      ],
+      "link": {
+       "doc_id": 3702,
+       "preview": "http://localhost:8765/view/3702",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3702&idx=3"
+      }
+     },
+     {
+      "name": "Beginning Cohort",
+      "rows": 9,
+      "columns": 15,
+      "headers": [
+       "As-of Date",
+       "Count Date",
+       "Reporting Company Legal Name",
+       "Customer Legal Name / Anonymized Account Code",
+       "Customer Name Display Type",
+       "Customer Account ID",
+       "Billing Account ID",
+       "Primary Contract Number"
+      ],
+      "link": {
+       "doc_id": 3702,
+       "preview": "http://localhost:8765/view/3702",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3702&idx=4"
+      }
+     },
+     {
+      "name": "Ending ARR Detail",
+      "rows": 14,
+      "columns": 22,
+      "headers": [
+       "Snapshot Date",
+       "Reporting Company Legal Name",
+       "Customer Legal Name",
+       "Customer Account ID",
+       "Primary Contract Number",
+       "Product Bundle",
+       "Product SKU",
+       "Subscription Start Date"
+      ],
+      "link": {
+       "doc_id": 3702,
+       "preview": "http://localhost:8765/view/3702",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3702&idx=5"
+      }
+     },
+     {
+      "name": "Customer Cohort Detail",
+      "rows": 15,
+      "columns": 23,
+      "headers": [
+       "Customer Account ID",
+       "Customer Legal Name / Anonymized Account Code",
+       "Customer Name Display Type",
+       "Opening Customer Flag",
+       "Ending Customer Flag",
+       "Lost Customer Flag",
+       "New Logo Flag",
+       "Reactivated Customer Flag"
+      ],
+      "link": {
+       "doc_id": 3702,
+       "preview": "http://localhost:8765/view/3702",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3702&idx=6"
+      }
+     },
+     {
+      "name": "Movement Summary",
+      "rows": 8,
+      "columns": 13,
+      "headers": [
+       "Movement Category",
+       "Customer Rows",
+       "Opening Customer Count",
+       "Ending Customer Count",
+       "Opening ARR USD",
+       "Ending ARR USD",
+       "Expansion ARR USD",
+       "Contraction ARR USD"
+      ],
+      "link": {
+       "doc_id": 3702,
+       "preview": "http://localhost:8765/view/3702",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3702&idx=7"
+      }
+     },
+     {
+      "name": "NRR GRR Calculation",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Calculation Line",
+       "Period Start",
+       "Period End",
+       "Amount USD",
+       "Customer Count",
+       "Formula / Source",
+       "Display Value"
+      ],
+      "link": {
+       "doc_id": 3702,
+       "preview": "http://localhost:8765/view/3702",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3702&idx=8"
+      }
+     },
+     {
+      "name": "Logo Churn Calculation",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Metric",
+       "Period Start / Count Date",
+       "Period End / Count Date",
+       "Customer Count",
+       "Formula / Source",
+       "Display Value"
+      ],
+      "link": {
+       "doc_id": 3702,
+       "preview": "http://localhost:8765/view/3702",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3702&idx=9"
+      }
+     },
+     {
+      "name": "ARR Growth Bridge",
+      "rows": 10,
+      "columns": 6,
+      "headers": [
+       "Bridge Line",
+       "Movement Type",
+       "Customer Count",
+       "ARR Movement USD",
+       "Cumulative ARR USD",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 3702,
+       "preview": "http://localhost:8765/view/3702",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3702&idx=10"
+      }
+     },
+     {
+      "name": "Lost Customer Detail",
+      "rows": 25,
+      "columns": 14,
+      "headers": [
+       "Customer Account ID",
+       "Customer Legal Name / Anonymized Account Code",
+       "Customer Name Display Type",
+       "Opening ARR USD",
+       "Ending ARR USD",
+       "Churned ARR USD",
+       "Last Active Contract Number",
+       "Sales Region"
+      ],
+      "link": {
+       "doc_id": 3702,
+       "preview": "http://localhost:8765/view/3702",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3702&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 3703,
+    "file_name": "fy2024-renewal-cohort-contract-term-report.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 18,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3703,
+       "preview": "http://localhost:8765/view/3703",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3703&idx=0"
+      }
+     },
+     {
+      "name": "Export_Parameters",
+      "rows": 12,
+      "columns": 5,
+      "headers": [
+       "Parameter Name",
+       "Parameter Value",
+       "Contract Database Field",
+       "Applied Filter Logic",
+       "Included in Report"
+      ],
+      "link": {
+       "doc_id": 3703,
+       "preview": "http://localhost:8765/view/3703",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3703&idx=1"
+      }
+     },
+     {
+      "name": "Contract_Term_Export",
+      "rows": 104,
+      "columns": 17,
+      "headers": [
+       "Export Row ID",
+       "Reporting Company",
+       "Customer Legal Name",
+       "Renewal Order Identifier",
+       "Customer Contract Number",
+       "Renewal Cohort",
+       "Countersignature Date",
+       "Renewal Start Date"
+      ],
+      "link": {
+       "doc_id": 3703,
+       "preview": "http://localhost:8765/view/3703",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3703&idx=2"
+      }
+     },
+     {
+      "name": "Cohort_Summary",
+      "rows": 12,
+      "columns": 10,
+      "headers": [
+       "Summary Line ID",
+       "Metric",
+       "Renewal Cohort",
+       "Commission-Accounting Cohort",
+       "Included Customer Population",
+       "Renewal Order Count",
+       "Renewal ARR USD",
+       "Weighted Term-Months USD"
+      ],
+      "link": {
+       "doc_id": 3703,
+       "preview": "http://localhost:8765/view/3703",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3703&idx=3"
+      }
+     },
+     {
+      "name": "Term_Profile_By_Band",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Band Line ID",
+       "Renewal Cohort",
+       "Commission-Accounting Cohort",
+       "Non-Cancelable Term Band",
+       "Minimum Months",
+       "Maximum Months",
+       "Renewal Order Count",
+       "Renewal ARR USD"
+      ],
+      "link": {
+       "doc_id": 3703,
+       "preview": "http://localhost:8765/view/3703",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3703&idx=4"
+      }
+     },
+     {
+      "name": "Commission_Cohort_Map",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Map Line ID",
+       "Contract Database Field",
+       "Contract Database Value",
+       "Report Column",
+       "Report Value",
+       "Commission-Accounting Cohort",
+       "Sales Compensation Category",
+       "Deferred Commission Rollforward Reference"
+      ],
+      "link": {
+       "doc_id": 3703,
+       "preview": "http://localhost:8765/view/3703",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3703&idx=5"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 25,
+      "columns": 5,
+      "headers": [
+       "Column Name",
+       "Data Type",
+       "Definition",
+       "Source or Formula",
+       "Required Field"
+      ],
+      "link": {
+       "doc_id": 3703,
+       "preview": "http://localhost:8765/view/3703",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3703&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3702,
+   "file_name": "fy2024-nrr-grr-and-logo-churn-cohort-schedule.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics/fy2024-nrr-grr-and-logo-churn-cohort-schedule.xlsx",
+   "preview": "http://localhost:8765/view/3702"
+  },
+  {
+   "doc_id": 3703,
+   "file_name": "fy2024-renewal-cohort-contract-term-report.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics/fy2024-renewal-cohort-contract-term-report.xlsx",
+   "preview": "http://localhost:8765/view/3703"
+  }
+ ],
+ "search_text": "cohort cybersecurity-tuck-in 2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics 2 documents (2 xlsx) in “2.0 Financial Information/2.3 Revenue ARR Billing and Customer Metrics” share the phrase “cohort”. Companies named in many of them: Sentinel Cloud Security, Inc. Sheets they share: Data Dictionary. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2024-nrr-grr-and-logo-churn-cohort-schedule.xlsx stands out for ending, opening, churn, anon. workbook summary text metric value number date source formula title Sentinel Cloud Security, Inc."
+}

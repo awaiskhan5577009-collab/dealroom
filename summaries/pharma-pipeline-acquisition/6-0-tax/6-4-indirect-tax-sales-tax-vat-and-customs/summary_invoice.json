@@ -1,0 +1,671 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/6-0-tax-6-4-indirect-tax-sales-tax-vat-and-customs/invoice",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs",
+ "cluster_phrase": "invoice",
+ "cluster_slug": "invoice",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 1,
+  "docx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 xlsx, 1 docx) in “6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs” share the phrase “invoice”. Companies named in many of them: Kestrel Biotherapeutics, Inc. 9 tables in 1 document. 1 workbooks with 99 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-companion-diagnostic-control-slides-and-reagent-kit-i stands out for reagent, slides, extract, amount.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "value",
+   "date",
+   "number",
+   "notes",
+   "reference",
+   "document",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 39100,
+   "largest": 42359
+  },
+  "per_document": [
+   {
+    "doc_id": 25415,
+    "file_name": "fy2022-companion-diagnostic-control-slides-and-reagent-kit-invoice-ext.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "reagent",
+     "slides",
+     "extract",
+     "amount",
+     "charged",
+     "facility",
+     "sentara",
+     "lyric"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentara Diagnostics Corp.",
+      "Lyric Biosciences, Inc.",
+      "FY2022 Sentara Diagnostics Corp."
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Customer_Product_Terms",
+      "FY2022_Invoice_Extract",
+      "State_Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 25457,
+    "file_name": "toriyama-global-pharmaceuticals-japan-qualified-invoice-and-resale-cer.docx",
+    "date": null,
+    "distinct_terms": [
+     "lymvedan",
+     "toriyama",
+     "collaboration",
+     "materials",
+     "import",
+     "promotion",
+     "purchaser",
+     "switzerland"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Certificate Recipient / Supplier",
+      "Purchaser / Collaboration Partner",
+      "Related Contract",
+      "Document Control and Certificate File Key"
+     ],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics International GmbH",
+      "Toriyama Global Pharmaceuticals K.K."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 9,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 25457,
+    "file_name": "toriyama-global-pharmaceuticals-japan-qualified-invoice-and-resale-cer.docx",
+    "table_index": 1,
+    "rows": 15,
+    "columns": 3,
+    "header": [
+     "Section",
+     "Title",
+     "Page"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Certificate Recitals and Background",
+      "_"
+     ],
+     [
+      "2",
+      "Parties and Tax Identification Details",
+      "_"
+     ]
+    ],
+    "introduced_by": "Table of Contents",
+    "summary": "15 rows x 3 columns: Section, Title, Page",
+    "link": {
+     "doc_id": 25457,
+     "preview": "http://localhost:8765/view/25457?q=%22Section%22"
+    }
+   },
+   {
+    "doc_id": 25457,
+    "file_name": "toriyama-global-pharmaceuticals-japan-qualified-invoice-and-resale-cer.docx",
+    "table_index": 5,
+    "rows": 20,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Value"
+    ],
+    "first_rows": [
+     [
+      "Certificate title",
+      "Toriyama Global Pharmaceuticals Japan Qualified In"
+     ],
+     [
+      "Effective date",
+      "April 1, 2023"
+     ]
+    ],
+    "introduced_by": "This Exhibit A summarizes the key certificate data for reference in customer master records, indirect tax files, invoice support, and annual",
+    "summary": "20 rows x 2 columns: Field, Value",
+    "link": {
+     "doc_id": 25457,
+     "preview": "http://localhost:8765/view/25457?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 25457,
+    "file_name": "toriyama-global-pharmaceuticals-japan-qualified-invoice-and-resale-cer.docx",
+    "table_index": 4,
+    "rows": 5,
+    "columns": 6,
+    "header": [
+     "Transaction type",
+     "Covered item",
+     "Purchaser",
+     "Supplier / certificate recipient",
+     "Tax treatment support",
+     "Required document references"
+    ],
+    "first_rows": [
+     [
+      "Finished-product purchase",
+      "Lymvedan finished-product units",
+      "Toriyama Global Pharmaceuticals K.K.",
+      "Kestrel Biotherapeutics International GmbH",
+      "Resale/import transaction support",
+      "Purchase order, invoice, shipment record, batch or"
+     ],
+     [
+      "Co-promotion materials purchase",
+      "Lymvedan co-promotion materials",
+      "Toriyama Global Pharmaceuticals K.K.",
+      "Kestrel Biotherapeutics International GmbH",
+      "Resale/collaboration-use support",
+      "Purchase order, invoice, materials approval refere"
+     ]
+    ],
+    "introduced_by": "6.3 Covered Transaction Types",
+    "summary": "5 rows x 6 columns: Transaction type, Covered item, Purchaser, Supplier / certificate recipient, Tax treatment support, Required document references",
+    "link": {
+     "doc_id": 25457,
+     "preview": "http://localhost:8765/view/25457?q=%22Transaction+type%22"
+    }
+   },
+   {
+    "doc_id": 25457,
+    "file_name": "toriyama-global-pharmaceuticals-japan-qualified-invoice-and-resale-cer.docx",
+    "table_index": 6,
+    "rows": 5,
+    "columns": 6,
+    "header": [
+     "Category number",
+     "Covered item",
+     "Description",
+     "Collaboration agreement reference",
+     "Certificate treatment",
+     "Invoice description examples"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Lymvedan finished-product units",
+      "Finished, packaged, labeled, or relabeled commerci",
+      "Lymvedan collaboration; Toriyama Territory commerc",
+      "Covered by resale certificate.",
+      "“Lymvedan finished-product units — purchaser resal"
+     ],
+     [
+      "2",
+      "Lymvedan co-promotion materials",
+      "Printed and packaged co-promotion materials, launc",
+      "Section 4.7 co-promotion activities; Section 9.4(d",
+      "Covered by resale certificate.",
+      "“Lymvedan co-promotion materials — purchaser resal"
+     ]
+    ],
+    "introduced_by": "This Exhibit B describes the supply categories covered by the 2023 certificate. Coverage applies only where the applicable transaction is ti",
+    "summary": "5 rows x 6 columns: Category number, Covered item, Description, Collaboration agreement reference, Certificate treatment, Invoice description examples",
+    "link": {
+     "doc_id": 25457,
+     "preview": "http://localhost:8765/view/25457?q=%22Category+number%22"
+    }
+   },
+   {
+    "doc_id": 25457,
+    "file_name": "toriyama-global-pharmaceuticals-japan-qualified-invoice-and-resale-cer.docx",
+    "table_index": 8,
+    "rows": 13,
+    "columns": 2,
+    "header": [
+     "Checklist item",
+     "Confirmed"
+    ],
+    "first_rows": [
+     [
+      "Confirm certificate effective date: April 1, 2023.",
+      "__"
+     ],
+     [
+      "Confirm purchaser legal name: Toriyama Global Phar",
+      "__"
+     ]
+    ],
+    "introduced_by": "This checklist may be used by Kestrel Switzerland Tax to confirm annual retention, customer master accuracy, and renewal requirements for th",
+    "summary": "13 rows x 2 columns: Checklist item, Confirmed",
+    "link": {
+     "doc_id": 25457,
+     "preview": "http://localhost:8765/view/25457?q=%22Checklist+item%22"
+    }
+   },
+   {
+    "doc_id": 25457,
+    "file_name": "toriyama-global-pharmaceuticals-japan-qualified-invoice-and-resale-cer.docx",
+    "table_index": 0,
+    "rows": 12,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Certificate File Information"
+    ],
+    "first_rows": [
+     [
+      "Document title",
+      "Toriyama Global Pharmaceuticals Japan Qualified In"
+     ],
+     [
+      "Effective date",
+      "April 1, 2023"
+     ]
+    ],
+    "introduced_by": "This certificate file is maintained as part of Kestrel Biotherapeutics International GmbH’s indirect tax records for customer resale, exempt",
+    "summary": "12 rows x 2 columns: Field, Certificate File Information",
+    "link": {
+     "doc_id": 25457,
+     "preview": "http://localhost:8765/view/25457?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 25457,
+    "file_name": "toriyama-global-pharmaceuticals-japan-qualified-invoice-and-resale-cer.docx",
+    "table_index": 2,
+    "rows": 6,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Details"
+    ],
+    "first_rows": [
+     [
+      "Legal name",
+      "Kestrel Biotherapeutics International GmbH"
+     ],
+     [
+      "Capacity",
+      "Supplier and certificate recipient"
+     ]
+    ],
+    "introduced_by": "Kestrel Switzerland’s details are as follows:",
+    "summary": "6 rows x 2 columns: Field, Details",
+    "link": {
+     "doc_id": 25457,
+     "preview": "http://localhost:8765/view/25457?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 25457,
+    "file_name": "toriyama-global-pharmaceuticals-japan-qualified-invoice-and-resale-cer.docx",
+    "table_index": 3,
+    "rows": 6,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Details"
+    ],
+    "first_rows": [
+     [
+      "Legal name",
+      "Toriyama Global Pharmaceuticals K.K."
+     ],
+     [
+      "Capacity",
+      "Collaboration partner and purchaser"
+     ]
+    ],
+    "introduced_by": "Toriyama’s details are as follows:",
+    "summary": "6 rows x 2 columns: Field, Details",
+    "link": {
+     "doc_id": 25457,
+     "preview": "http://localhost:8765/view/25457?q=%22Field%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 99,
+  "formula_status": {
+   "text": 83,
+   "unsupported": 16
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 25415,
+    "file_name": "fy2022-companion-diagnostic-control-slides-and-reagent-kit-invoice-ext.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Notes / Source Reference"
+      ],
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=0"
+      }
+     },
+     {
+      "name": "Customer_Product_Terms",
+      "rows": 3,
+      "columns": 10,
+      "headers": [
+       "Seller",
+       "Invoice Issuer",
+       "Customer",
+       "Customer Role",
+       "Product Schedule",
+       "Product Description for Invoice Lines",
+       "Title and Risk of Loss Terms",
+       "Invoice Line Item Tax Code"
+      ],
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=1"
+      }
+     },
+     {
+      "name": "FY2022_Invoice_Extract",
+      "rows": 33,
+      "columns": 18,
+      "headers": [
+       "Invoice Number",
+       "Invoice Date",
+       "Fiscal Year",
+       "Seller",
+       "Invoice Issuer",
+       "Customer",
+       "Product Schedule",
+       "Product Description"
+      ],
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=2"
+      }
+     },
+     {
+      "name": "State_Summary",
+      "rows": 10,
+      "columns": 10,
+      "headers": [
+       "Fiscal Year",
+       "Customer",
+       "Product Schedule",
+       "Ship-To State",
+       "Invoice Count (formula)",
+       "Invoice Amount (USD) (formula)",
+       "Sales Tax Charged (USD) (formula)",
+       "Invoice Total Including Tax (USD) (formula)"
+      ],
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=3"
+      }
+     },
+     {
+      "name": "Customer_Summary",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Fiscal Year",
+       "Seller",
+       "Invoice Issuer",
+       "Customer",
+       "Product Schedule",
+       "Ship-To States Included",
+       "Invoice Count (formula)",
+       "Invoice Amount (USD) (formula)"
+      ],
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=4"
+      }
+     },
+     {
+      "name": "Tax_Code_Register",
+      "rows": 10,
+      "columns": 11,
+      "headers": [
+       "Fiscal Year",
+       "Seller",
+       "Invoice Issuer",
+       "Customer",
+       "Product Schedule",
+       "Ship-To State",
+       "Invoice Line Item Tax Code",
+       "Sales Tax Charged (USD) (formula)"
+      ],
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=5"
+      }
+     },
+     {
+      "name": "Monthly_Summary",
+      "rows": 28,
+      "columns": 8,
+      "headers": [
+       "Fiscal Month",
+       "Month End Date",
+       "Customer",
+       "Product Schedule",
+       "Invoice Count (formula)",
+       "Invoice Amount (USD) (formula)",
+       "Sales Tax Charged (USD) (formula)",
+       "Invoice Total Including Tax (USD) (formula)"
+      ],
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=6"
+      }
+     },
+     {
+      "name": "AR_Tax_Reconciliation",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Reconciliation Line",
+       "Source Sheet",
+       "Customer / Scope",
+       "Invoice Amount (USD) (formula/number)",
+       "Sales Tax Charged (USD) (formula/number)",
+       "Invoice Total Including Tax (USD) (formula/number)",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=7"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 25,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Definition",
+       "Data Type",
+       "Allowed / Expected Values",
+       "Used In Sheets"
+      ],
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 83,
+     "unsupported": 16
+    },
+    "formulas": [
+     {
+      "sheet": "FY2022_Invoice_Extract",
+      "sheet_index": 2,
+      "cell": "P2",
+      "formula": "=[@[Invoice Amount (USD)]]+[@[Sales Tax Charged (USD)]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=2"
+      }
+     },
+     {
+      "sheet": "FY2022_Invoice_Extract",
+      "sheet_index": 2,
+      "cell": "P3",
+      "formula": "=[@[Invoice Amount (USD)]]+[@[Sales Tax Charged (USD)]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=2"
+      }
+     },
+     {
+      "sheet": "FY2022_Invoice_Extract",
+      "sheet_index": 2,
+      "cell": "P4",
+      "formula": "=[@[Invoice Amount (USD)]]+[@[Sales Tax Charged (USD)]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=2"
+      }
+     },
+     {
+      "sheet": "FY2022_Invoice_Extract",
+      "sheet_index": 2,
+      "cell": "P5",
+      "formula": "=[@[Invoice Amount (USD)]]+[@[Sales Tax Charged (USD)]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=2"
+      }
+     },
+     {
+      "sheet": "FY2022_Invoice_Extract",
+      "sheet_index": 2,
+      "cell": "P6",
+      "formula": "=[@[Invoice Amount (USD)]]+[@[Sales Tax Charged (USD)]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=2"
+      }
+     },
+     {
+      "sheet": "FY2022_Invoice_Extract",
+      "sheet_index": 2,
+      "cell": "P7",
+      "formula": "=[@[Invoice Amount (USD)]]+[@[Sales Tax Charged (USD)]]",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 25415,
+       "preview": "http://localhost:8765/view/25415",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25415&idx=2"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25415,
+   "file_name": "fy2022-companion-diagnostic-control-slides-and-reagent-kit-invoice-ext.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs/fy2022-companion-diagnostic-control-slides-and-reagent-kit-invoice-ext.xlsx",
+   "preview": "http://localhost:8765/view/25415"
+  },
+  {
+   "doc_id": 25457,
+   "file_name": "toriyama-global-pharmaceuticals-japan-qualified-invoice-and-resale-cer.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs/toriyama-global-pharmaceuticals-japan-qualified-invoice-and-resale-cer.docx",
+   "preview": "http://localhost:8765/view/25457"
+  }
+ ],
+ "search_text": "invoice pharma-pipeline-acquisition 6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs 2 documents (1 xlsx, 1 docx) in “6.0 Tax/6.4 Indirect Tax Sales Tax VAT and Customs” share the phrase “invoice”. Companies named in many of them: Kestrel Biotherapeutics, Inc. 9 tables in 1 document. 1 workbooks with 99 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-companion-diagnostic-control-slides-and-reagent-kit-i stands out for reagent, slides, extract, amount. cover control field value date number notes reference document title Kestrel Biotherapeutics, Inc."
+}

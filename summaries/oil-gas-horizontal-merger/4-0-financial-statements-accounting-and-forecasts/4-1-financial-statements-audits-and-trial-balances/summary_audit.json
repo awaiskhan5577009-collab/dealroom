@@ -1,0 +1,577 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/4-0-financial-statements-accounting-and-forecasts-4-1-financial-statements-audit/audit",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances",
+ "cluster_phrase": "audit",
+ "cluster_slug": "audit",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances” share the phrase “audit”. Companies named in many of them: Kestrel Petroleum Corporation. 2 workbooks with 496 formulas (38 agree with the number beside them, 0 differ). They differ in their subject matter: for example chandler-peck-fy2023-audit-pbc-index-and-support-control-log stands out for delivered, william, prosser, xlsx.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "metadata",
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "document",
+   "title",
+   "chandler",
+   "peck"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Petroleum Corporation",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Financial statement area",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 42255,
+   "largest": 153499
+  },
+  "per_document": [
+   {
+    "doc_id": 21423,
+    "file_name": "chandler-peck-fy2023-audit-pbc-index-and-support-control-log.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "delivered",
+     "william",
+     "prosser",
+     "xlsx",
+     "ordway",
+     "nathaniel",
+     "millions",
+     "partner"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover_Metadata",
+      "01_Control_Log",
+      "02_PBC_Index"
+     ]
+    }
+   },
+   {
+    "doc_id": 21477,
+    "file_name": "kpm-balfour-gas-plant-carve-out-audit-support.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "operating",
+     "plant",
+     "balfour",
+     "expenses",
+     "direct",
+     "depreciation",
+     "allocation",
+     "records"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Ptarmigan Midstream LP",
+      "Kestrel E&P Operating LLC",
+      "Torrent Global Energy Corp."
+     ],
+     "sheets": [
+      "00_Cover_Index",
+      "01_FS_Tie_Out",
+      "02_TB_Mapping",
+      "03_Revenue_Support"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 496,
+  "formula_status": {
+   "computed": 230,
+   "error": 30,
+   "ok": 38,
+   "text": 35,
+   "unsupported": 163
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 21357,
+    "refs": 3,
+    "link": {
+     "doc_id": 21357,
+     "preview": "http://localhost:8765/view/21357"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 21423,
+    "file_name": "chandler-peck-fy2023-audit-pbc-index-and-support-control-log.xlsx",
+    "sheet_count": 3,
+    "sheets": [
+     {
+      "name": "00_Cover_Metadata",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 21423,
+       "preview": "http://localhost:8765/view/21423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21423&idx=0"
+      }
+     },
+     {
+      "name": "01_Control_Log",
+      "rows": 41,
+      "columns": 16,
+      "headers": [
+       "Control log ID",
+       "Control log date",
+       "Control record type",
+       "PBC request ID",
+       "Financial statement area",
+       "Support category",
+       "Preparer owner",
+       "Preparer title or role"
+      ],
+      "link": {
+       "doc_id": 21423,
+       "preview": "http://localhost:8765/view/21423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21423&idx=1"
+      }
+     },
+     {
+      "name": "02_PBC_Index",
+      "rows": 87,
+      "columns": 18,
+      "headers": [
+       "PBC request ID",
+       "Financial statement area",
+       "Support category",
+       "PBC request description",
+       "Preparer owner",
+       "Reviewer owner",
+       "Requested date",
+       "Delivery date"
+      ],
+      "link": {
+       "doc_id": 21423,
+       "preview": "http://localhost:8765/view/21423",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21423&idx=2"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 21477,
+    "file_name": "kpm-balfour-gas-plant-carve-out-audit-support.xlsx",
+    "sheet_count": 16,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 36,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Related Sheet",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=0"
+      }
+     },
+     {
+      "name": "01_FS_Tie_Out",
+      "rows": 50,
+      "columns": 10,
+      "headers": [
+       "Statement",
+       "Line Item",
+       "FY2023 Reported USD 000",
+       "FY2023 Support USD 000",
+       "FY2023 Difference USD 000 (formula)",
+       "FY2022 Reported USD 000",
+       "FY2022 Support USD 000",
+       "FY2022 Difference USD 000 (formula)"
+      ],
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=1"
+      }
+     },
+     {
+      "name": "02_TB_Mapping",
+      "rows": 135,
+      "columns": 12,
+      "headers": [
+       "Entity",
+       "Plant / Cost Center",
+       "GL Account",
+       "GL Account Description",
+       "FS Statement",
+       "FS Line Item",
+       "Debit / Credit Sign",
+       "FY2023 TB USD 000"
+      ],
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=2"
+      }
+     },
+     {
+      "name": "03_Revenue_Support",
+      "rows": 25,
+      "columns": 8,
+      "headers": [
+       "Revenue Category",
+       "FY2023 USD 000",
+       "FY2022 USD 000",
+       "FY2023 Full USD (formula)",
+       "Primary Source",
+       "Allocation Basis",
+       "Related Party / Counterparty",
+       "FS Line Item"
+      ],
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=3"
+      }
+     },
+     {
+      "name": "04_Expense_Support",
+      "rows": 51,
+      "columns": 8,
+      "headers": [
+       "Expense Category",
+       "FY2023 USD 000",
+       "FY2022 USD 000",
+       "FY2023 Full USD (formula)",
+       "Primary Source",
+       "Assignment / Allocation Basis",
+       "FS Line Item",
+       "Included in Balfour Plant Adjusted EBITDA"
+      ],
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=4"
+      }
+     },
+     {
+      "name": "05_Adjusted_EBITDA_CVR",
+      "rows": 25,
+      "columns": 8,
+      "headers": [
+       "Schedule Section",
+       "Item",
+       "Fiscal Period",
+       "FY2023 USD 000",
+       "FY2023 Full USD",
+       "FY2022 USD 000",
+       "Formula / Source",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=5"
+      }
+     },
+     {
+      "name": "06_PPE_Rollforward",
+      "rows": 64,
+      "columns": 8,
+      "headers": [
+       "Section",
+       "PP&E Category / Rollforward Item",
+       "December 31 2023 USD 000",
+       "December 31 2022 USD 000",
+       "FY2023 Activity USD 000",
+       "Source",
+       "Formula / Calculation",
+       "Note Reference"
+      ],
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=6"
+      }
+     },
+     {
+      "name": "07_Current_Assets",
+      "rows": 29,
+      "columns": 7,
+      "headers": [
+       "Current Asset Category",
+       "December 31 2023 USD 000",
+       "December 31 2022 USD 000",
+       "Change USD 000 (formula)",
+       "Primary Source",
+       "Balance Description",
+       "FS Line Item"
+      ],
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=7"
+      }
+     },
+     {
+      "name": "08_Current_Liabilities",
+      "rows": 39,
+      "columns": 8,
+      "headers": [
+       "Liability Category",
+       "December 31 2023 USD 000",
+       "December 31 2022 USD 000",
+       "Change USD 000 (formula)",
+       "Current / Noncurrent",
+       "Primary Source",
+       "Balance Description",
+       "FS Line Item"
+      ],
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=8"
+      }
+     },
+     {
+      "name": "09_Cash_Flow_NPI",
+      "rows": 39,
+      "columns": 7,
+      "headers": [
+       "Section",
+       "Line Item",
+       "FY2023 USD 000",
+       "FY2022 USD 000",
+       "Formula / Source",
+       "Support Sheet",
+       "Statement Line"
+      ],
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=9"
+      }
+     },
+     {
+      "name": "10_ARO_Environmental",
+      "rows": 34,
+      "columns": 8,
+      "headers": [
+       "Section",
+       "Item",
+       "FY2023 / Dec 31 2023 USD 000",
+       "FY2022 / Dec 31 2022 USD 000",
+       "Current / Noncurrent / Expense",
+       "Source",
+       "Description",
+       "Related FS Line Item"
+      ],
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=10"
+      }
+     },
+     {
+      "name": "11_Related_Party_Allocations",
+      "rows": 38,
+      "columns": 8,
+      "headers": [
+       "Section",
+       "Party",
+       "Activity / Allocation",
+       "FY2023 USD 000",
+       "FY2022 USD 000",
+       "Allocation Driver / Settlement Method",
+       "Source",
+       "Related FS Line Item"
+      ],
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 230,
+     "error": 30,
+     "ok": 38,
+     "text": 35,
+     "unsupported": 163
+    },
+    "formulas": [
+     {
+      "sheet": "01_FS_Tie_Out",
+      "sheet_index": 1,
+      "cell": "E31",
+      "formula": "=D31-C31",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=1"
+      }
+     },
+     {
+      "sheet": "01_FS_Tie_Out",
+      "sheet_index": 1,
+      "cell": "H31",
+      "formula": "=G31-F31",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=1"
+      }
+     },
+     {
+      "sheet": "01_FS_Tie_Out",
+      "sheet_index": 1,
+      "cell": "E37",
+      "formula": "=D37-C37",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=1"
+      }
+     },
+     {
+      "sheet": "01_FS_Tie_Out",
+      "sheet_index": 1,
+      "cell": "H37",
+      "formula": "=G37-F37",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=1"
+      }
+     },
+     {
+      "sheet": "01_FS_Tie_Out",
+      "sheet_index": 1,
+      "cell": "E44",
+      "formula": "=D44-C44",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=1"
+      }
+     },
+     {
+      "sheet": "01_FS_Tie_Out",
+      "sheet_index": 1,
+      "cell": "H44",
+      "formula": "=G44-F44",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 21477,
+       "preview": "http://localhost:8765/view/21477",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=21477&idx=1"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 21423,
+   "file_name": "chandler-peck-fy2023-audit-pbc-index-and-support-control-log.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances/chandler-peck-fy2023-audit-pbc-index-and-support-control-log.xlsx",
+   "preview": "http://localhost:8765/view/21423"
+  },
+  {
+   "doc_id": 21477,
+   "file_name": "kpm-balfour-gas-plant-carve-out-audit-support.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances/kpm-balfour-gas-plant-carve-out-audit-support.xlsx",
+   "preview": "http://localhost:8765/view/21477"
+  }
+ ],
+ "search_text": "audit oil-gas-horizontal-merger 4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances 2 documents (2 xlsx) in “4.0 Financial Statements Accounting and Forecasts/4.1 Financial Statements Audits and Trial Balances” share the phrase “audit”. Companies named in many of them: Kestrel Petroleum Corporation. 2 workbooks with 496 formulas (38 agree with the number beside them, 0 differ). They differ in their subject matter: for example chandler-peck-fy2023-audit-pbc-index-and-support-control-log stands out for delivered, william, prosser, xlsx. cover metadata field text value workbook document title chandler peck Kestrel Petroleum Corporation"
+}

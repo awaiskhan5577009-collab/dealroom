@@ -1,0 +1,186 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/5-0-real-estate-environmental-and-insurance-5-3-insurance-policies-and-claims/broker-update",
+ "deal": "grocery-horizontal-merger",
+ "folder": "5.0 Real Estate Environmental and Insurance/5.3 Insurance Policies and Claims",
+ "cluster_phrase": "broker update",
+ "cluster_slug": "broker-update",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 2
+ },
+ "summary": {
+  "text": "2 documents (2 eml) in “5.0 Real Estate Environmental and Insurance/5.3 Insurance Policies and Claims” share the phrase “broker update”. They run from 2024-05-15 to 2024-08-05. Companies named in many of them: Seaboard Risk Advisors LLC, Cottonwood Companies, Inc. They contain 2 dollar amounts, from $2,000 to $1.8M, and 0 percentages. They differ in their subject matter: for example 2024-05-15-epl-broker-update-local-770-settlement-obligation stands out for local, settlement, obligations, bargaining.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "notice",
+   "message",
+   "cottonwood",
+   "seaboard",
+   "existing",
+   "claim",
+   "file",
+   "please",
+   "real"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Seaboard Risk Advisors LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-05-15",
+   "2024-08-05"
+  ],
+  "size_chars": {
+   "smallest": 3626,
+   "largest": 7592
+  },
+  "per_document": [
+   {
+    "doc_id": 15304,
+    "file_name": "2024-05-15-epl-broker-update-local-770-settlement-obligations.eml",
+    "date": "2024-05-15",
+    "distinct_terms": [
+     "local",
+     "settlement",
+     "obligations",
+     "bargaining",
+     "harborview",
+     "effects",
+     "continuing",
+     "whole"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Local 770 Settlement Agreement dated February 9, 2024.pdf",
+      "2. Local 770 Continuing Obligations Tracker through December 31, 2025.xlsx",
+      "3. Draft Local 770 120-Day Notice Template.docx"
+     ],
+     "numbers": [
+      "$2,000"
+     ],
+     "companies": [
+      "Cottonwood Retail Operations, LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 15317,
+    "file_name": "2024-08-05-broker-update-ftc-sanctions-motion.eml",
+    "date": "2024-08-05",
+    "distinct_terms": [
+     "sanctions",
+     "motion",
+     "project",
+     "prairie",
+     "pricing",
+     "meridian",
+     "defense",
+     "costs"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Sensitivity: Confidential",
+      "1. FTC_Motion_Adverse_Inference_Monetary_Sanctions_Project_Prairie_2024-08-05.pdf",
+      "2. FTC_Motion_Exhibits_Project_Prairie_2024-08-05.pdf",
+      "3. Cottonwood_July_29_2024_Project_Prairie_Production_Transmittal.pdf"
+     ],
+     "numbers": [
+      "$1,800,000"
+     ],
+     "companies": [
+      "Meritline Grocers, Inc.",
+      "Monarch Merger Sub, Inc.",
+      "State AG"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 1,
+   "money": 2
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$1,800,000",
+    "context": "- The FTC seeks $1,800,000 in fees and costs associated with reopening discovery and depositions.",
+    "link": {
+     "doc_id": 15317,
+     "preview": "http://localhost:8765/view/15317?q=%221800000%22",
+     "line": 21
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,000",
+    "context": "- The settlement provides liquidated make-whole relief of $2,000 per affected bargaining-unit employee for noncompliance.",
+    "link": {
+     "doc_id": 15304,
+     "preview": "http://localhost:8765/view/15304?q=%222000%22",
+     "line": 13
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$2,000",
+   "$1.8M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 15304,
+   "file_name": "2024-05-15-epl-broker-update-local-770-settlement-obligations.eml",
+   "type": "eml",
+   "date": "2024-05-15",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/5.0 Real Estate Environmental and Insurance/5.3 Insurance Policies and Claims/2024-05-15-epl-broker-update-local-770-settlement-obligations.eml",
+   "preview": "http://localhost:8765/view/15304"
+  },
+  {
+   "doc_id": 15317,
+   "file_name": "2024-08-05-broker-update-ftc-sanctions-motion.eml",
+   "type": "eml",
+   "date": "2024-08-05",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/5.0 Real Estate Environmental and Insurance/5.3 Insurance Policies and Claims/2024-08-05-broker-update-ftc-sanctions-motion.eml",
+   "preview": "http://localhost:8765/view/15317"
+  }
+ ],
+ "search_text": "broker update grocery-horizontal-merger 5.0 Real Estate Environmental and Insurance/5.3 Insurance Policies and Claims 2 documents (2 eml) in “5.0 Real Estate Environmental and Insurance/5.3 Insurance Policies and Claims” share the phrase “broker update”. They run from 2024-05-15 to 2024-08-05. Companies named in many of them: Seaboard Risk Advisors LLC, Cottonwood Companies, Inc. They contain 2 dollar amounts, from $2,000 to $1.8M, and 0 percentages. They differ in their subject matter: for example 2024-05-15-epl-broker-update-local-770-settlement-obligation stands out for local, settlement, obligations, bargaining. subject notice message cottonwood seaboard existing claim file please real Seaboard Risk Advisors LLC Cottonwood Companies, Inc."
+}

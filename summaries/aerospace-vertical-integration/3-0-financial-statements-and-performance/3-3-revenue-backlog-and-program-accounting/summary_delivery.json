@@ -1,0 +1,562 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/3-0-financial-statements-and-performance-3-3-revenue-backlog-and-program-account/delivery",
+ "deal": "aerospace-vertical-integration",
+ "folder": "3.0 Financial Statements and Performance/3.3 Revenue Backlog and Program Accounting",
+ "cluster_phrase": "delivery",
+ "cluster_slug": "delivery",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Statements and Performance/3.3 Revenue Backlog and Program Accounting” share the phrase “delivery”. They run from 2024 to 2025. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example ega-780-max10-retrofit-kits-delivery-forecast-fy2025-signing stands out for retrofit, post, document, basis.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "data",
+   "type",
+   "source",
+   "formula",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Customer",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2025"
+  ],
+  "size_chars": {
+   "smallest": 17891,
+   "largest": 75045
+  },
+  "per_document": [
+   {
+    "doc_id": 1421,
+    "file_name": "ega-780-max10-retrofit-kits-delivery-forecast-fy2025-signing-case.xlsx",
+    "date": "2025",
+    "distinct_terms": [
+     "retrofit",
+     "post",
+     "document",
+     "basis",
+     "calculation",
+     "unit",
+     "match",
+     "fiscal"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Prairie Aerostructures Operating LLC",
+      "Trentwood Aerospace Corporation"
+     ],
+     "sheets": [
+      "Workbook Control",
+      "Program Line Summary",
+      "Backlog Calculation",
+      "FY25 Monthly Forecast"
+     ]
+    }
+   },
+   {
+    "doc_id": 1446,
+    "file_name": "rh-ne-aigle-s250-and-s320-wing-programs-delivery-schedule-june-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "prestwick",
+     "site",
+     "belfast",
+     "aigle",
+     "ronautique",
+     "wing",
+     "presented",
+     "progress"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Prairie Aerostructures UK Ltd.",
+      "Prairie Aerostructures Holdings, Inc."
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Contract_References",
+      "Delivery_Register",
+      "S250_Belfast_Detail"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 1723,
+    "refs": 1,
+    "link": {
+     "doc_id": 1723,
+     "preview": "http://localhost:8765/view/1723"
+    }
+   },
+   {
+    "doc_id": 1695,
+    "refs": 1,
+    "link": {
+     "doc_id": 1695,
+     "preview": "http://localhost:8765/view/1695"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 1421,
+    "file_name": "ega-780-max10-retrofit-kits-delivery-forecast-fy2025-signing-case.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 20,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Data Type",
+       "Source / Formula"
+      ],
+      "link": {
+       "doc_id": 1421,
+       "preview": "http://localhost:8765/view/1421",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1421&idx=0"
+      }
+     },
+     {
+      "name": "Program Line Summary",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Customer",
+       "Program Line",
+       "Customer / Program Line",
+       "Supplier / Forecast Owner",
+       "OEM Program Referenced",
+       "Backlog Status",
+       "Forecast-Basis Document",
+       "Forecast-Basis Effective Date"
+      ],
+      "link": {
+       "doc_id": 1421,
+       "preview": "http://localhost:8765/view/1421",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1421&idx=1"
+      }
+     },
+     {
+      "name": "Backlog Calculation",
+      "rows": 3,
+      "columns": 9,
+      "headers": [
+       "Backlog Line",
+       "Customer / Program Line",
+       "Backlog Status",
+       "Forecast-Basis Document",
+       "Included Shipsets",
+       "Unit Revenue Used in Backlog ($M per shipset)",
+       "Implied Backlog Included ($M) (formula)",
+       "Backlog Currency"
+      ],
+      "link": {
+       "doc_id": 1421,
+       "preview": "http://localhost:8765/view/1421",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1421&idx=2"
+      }
+     },
+     {
+      "name": "FY25 Monthly Forecast",
+      "rows": 14,
+      "columns": 10,
+      "headers": [
+       "Fiscal Year",
+       "Forecast Month (period)",
+       "Customer / Program Line",
+       "Backlog Status",
+       "Planned Prairie Deliveries (shipsets)",
+       "Forecast Revenue per Shipset ($M)",
+       "Forecast Revenue ($M) (formula)",
+       "Cumulative FY25 Shipsets (formula)"
+      ],
+      "link": {
+       "doc_id": 1421,
+       "preview": "http://localhost:8765/view/1421",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1421&idx=3"
+      }
+     },
+     {
+      "name": "Shipset Schedule",
+      "rows": 51,
+      "columns": 10,
+      "headers": [
+       "Included Shipset No.",
+       "Customer / Program Line",
+       "Backlog Status",
+       "Forecast-Basis Document",
+       "Forecast Period",
+       "Forecast Month (period)",
+       "FY25 Forecast Included",
+       "Unit Revenue ($M per shipset)"
+      ],
+      "link": {
+       "doc_id": 1421,
+       "preview": "http://localhost:8765/view/1421",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1421&idx=4"
+      }
+     },
+     {
+      "name": "Quarterly Rollup",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Fiscal Year",
+       "Fiscal Quarter",
+       "Months Included",
+       "Customer / Program Line",
+       "Backlog Status",
+       "Forecast Shipsets (formula)",
+       "Forecast Revenue per Shipset ($M)",
+       "Forecast Revenue ($M) (formula)"
+      ],
+      "link": {
+       "doc_id": 1421,
+       "preview": "http://localhost:8765/view/1421",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1421&idx=5"
+      }
+     },
+     {
+      "name": "Source Documents",
+      "rows": 2,
+      "columns": 7,
+      "headers": [
+       "Source Document",
+       "Effective Date",
+       "Parties",
+       "Relevant Program / Defined Term",
+       "Relevant Section or Exhibit",
+       "Use in Forecast Workbook",
+       "Linked Workbook Fields"
+      ],
+      "link": {
+       "doc_id": 1421,
+       "preview": "http://localhost:8765/view/1421",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1421&idx=6"
+      }
+     },
+     {
+      "name": "Validation Totals",
+      "rows": 11,
+      "columns": 5,
+      "headers": [
+       "Validation Item",
+       "Expected Value",
+       "Calculated Value (formula/text)",
+       "Result (formula/text)",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 1421,
+       "preview": "http://localhost:8765/view/1421",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1421&idx=7"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 27,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Definition",
+       "Data Type",
+       "Allowed Values / Format",
+       "Primary Sheet"
+      ],
+      "link": {
+       "doc_id": 1421,
+       "preview": "http://localhost:8765/view/1421",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1421&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 1446,
+    "file_name": "rh-ne-aigle-s250-and-s320-wing-programs-delivery-schedule-june-2024.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Use"
+      ],
+      "link": {
+       "doc_id": 1446,
+       "preview": "http://localhost:8765/view/1446",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1446&idx=0"
+      }
+     },
+     {
+      "name": "Contract_References",
+      "rows": 3,
+      "columns": 12,
+      "headers": [
+       "Program",
+       "Program Description",
+       "Contract ID",
+       "Contract Title",
+       "Contract Effective Date",
+       "Supplier / Site Operator",
+       "Customer",
+       "Site"
+      ],
+      "link": {
+       "doc_id": 1446,
+       "preview": "http://localhost:8765/view/1446",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1446&idx=1"
+      }
+     },
+     {
+      "name": "Delivery_Register",
+      "rows": 73,
+      "columns": 19,
+      "headers": [
+       "Schedule Freeze / Status Date",
+       "Program (validated text)",
+       "Contract ID (validated text)",
+       "Supplier / Site Operator (validated text)",
+       "Customer (validated text)",
+       "Site (validated text)",
+       "Shipset or Component Identifier",
+       "Delivery Release / PO Reference"
+      ],
+      "link": {
+       "doc_id": 1446,
+       "preview": "http://localhost:8765/view/1446",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1446&idx=2"
+      }
+     },
+     {
+      "name": "S250_Belfast_Detail",
+      "rows": 25,
+      "columns": 20,
+      "headers": [
+       "Schedule Freeze / Status Date",
+       "Program",
+       "Contract ID",
+       "Customer",
+       "Supplier / Site Operator",
+       "Site",
+       "Site Address",
+       "Purchase Order Reference"
+      ],
+      "link": {
+       "doc_id": 1446,
+       "preview": "http://localhost:8765/view/1446",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1446&idx=3"
+      }
+     },
+     {
+      "name": "S320_Prestwick_Detail",
+      "rows": 49,
+      "columns": 19,
+      "headers": [
+       "Schedule Freeze / Status Date",
+       "Program",
+       "Contract ID",
+       "Customer",
+       "Supplier / Site Operator",
+       "Site",
+       "Site Address",
+       "Purchase Order Reference"
+      ],
+      "link": {
+       "doc_id": 1446,
+       "preview": "http://localhost:8765/view/1446",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1446&idx=4"
+      }
+     },
+     {
+      "name": "Acceptance_Summary",
+      "rows": 4,
+      "columns": 13,
+      "headers": [
+       "Program",
+       "Contract ID",
+       "Site",
+       "Total Delivery Lines (formula/number)",
+       "Planned On or Before Freeze Date (formula/number)",
+       "Customer / Buyer Accepted (formula/number)",
+       "Under Customer Conformity Review (formula/number)",
+       "Conditional Acceptance (formula/number)"
+      ],
+      "link": {
+       "doc_id": 1446,
+       "preview": "http://localhost:8765/view/1446",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1446&idx=5"
+      }
+     },
+     {
+      "name": "Monthly_Program_View",
+      "rows": 18,
+      "columns": 12,
+      "headers": [
+       "Schedule Freeze / Status Date",
+       "Program",
+       "Contract ID",
+       "Site",
+       "Delivery Month",
+       "Scheduled Delivery Lines (formula/number)",
+       "Customer / Buyer Accepted Lines (formula/number)",
+       "Under Review Lines (formula/number)"
+      ],
+      "link": {
+       "doc_id": 1446,
+       "preview": "http://localhost:8765/view/1446",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1446&idx=6"
+      }
+     },
+     {
+      "name": "Station_Status_View",
+      "rows": 18,
+      "columns": 10,
+      "headers": [
+       "Program",
+       "Contract ID",
+       "Site",
+       "Current Production Station",
+       "Delivery Lines at Station (formula/number)",
+       "Earliest Planned Delivery Date (formula/date)",
+       "Latest Planned Delivery Date (formula/date)",
+       "Accepted Lines at Station (formula/number)"
+      ],
+      "link": {
+       "doc_id": 1446,
+       "preview": "http://localhost:8765/view/1446",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1446&idx=7"
+      }
+     },
+     {
+      "name": "Lookups",
+      "rows": 42,
+      "columns": 5,
+      "headers": [
+       "Lookup Category",
+       "Key",
+       "Display Value",
+       "Applies To",
+       "Sort Order"
+      ],
+      "link": {
+       "doc_id": 1446,
+       "preview": "http://localhost:8765/view/1446",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1446&idx=8"
+      }
+     },
+     {
+      "name": "Change_Log",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Version",
+       "Freeze / Status Date",
+       "Entry Date",
+       "Changed By Role",
+       "Change Summary",
+       "Affected Sheets"
+      ],
+      "link": {
+       "doc_id": 1446,
+       "preview": "http://localhost:8765/view/1446",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1446&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 1421,
+   "file_name": "ega-780-max10-retrofit-kits-delivery-forecast-fy2025-signing-case.xlsx",
+   "type": "xlsx",
+   "date": "2025",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/3.0 Financial Statements and Performance/3.3 Revenue Backlog and Program Accounting/ega-780-max10-retrofit-kits-delivery-forecast-fy2025-signing-case.xlsx",
+   "preview": "http://localhost:8765/view/1421"
+  },
+  {
+   "doc_id": 1446,
+   "file_name": "rh-ne-aigle-s250-and-s320-wing-programs-delivery-schedule-june-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/3.0 Financial Statements and Performance/3.3 Revenue Backlog and Program Accounting/rh-ne-aigle-s250-and-s320-wing-programs-delivery-schedule-june-2024.xlsx",
+   "preview": "http://localhost:8765/view/1446"
+  }
+ ],
+ "search_text": "delivery aerospace-vertical-integration 3.0 Financial Statements and Performance/3.3 Revenue Backlog and Program Accounting 2 documents (2 xlsx) in “3.0 Financial Statements and Performance/3.3 Revenue Backlog and Program Accounting” share the phrase “delivery”. They run from 2024 to 2025. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example ega-780-max10-retrofit-kits-delivery-forecast-fy2025-signing stands out for retrofit, post, document, basis. workbook control field text value data type source formula title"
+}

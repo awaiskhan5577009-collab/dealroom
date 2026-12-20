@@ -1,0 +1,292 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "oil-gas-horizontal-merger/9-0-real-property-and-facilities-9-4-rent-ledgers-invoices-and-access-records/zuidas-amsterdam-workspace-license-fee",
+ "deal": "oil-gas-horizontal-merger",
+ "folder": "9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records",
+ "cluster_phrase": "zuidas amsterdam workspace license fee",
+ "cluster_slug": "zuidas-amsterdam-workspace-license-fee",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "eml": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 eml, 1 xlsx) in “9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records” share the phrase “zuidas amsterdam workspace license fee”. Companies named in many of them: Kestrel Aurantia Holdings B.V. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example wtc-zuidas-amsterdam-workspace-license-fee-ledger-jan-may-20 stands out for text, currency, cash, ledger.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "march",
+   "april",
+   "regus",
+   "provider",
+   "kestrel",
+   "aurantia",
+   "holdings",
+   "licensee",
+   "serviced",
+   "office"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Aurantia Holdings B.V.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 2986,
+   "largest": 11102
+  },
+  "per_document": [
+   {
+    "doc_id": 22976,
+    "file_name": "regus-zuidas-amsterdam-workspace-license-fee-reminder-april-2024.eml",
+    "date": "2024",
+    "distinct_terms": [
+     "reminder",
+     "please",
+     "change",
+     "statement",
+     "administration"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Current term end date: September 30, 2025"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 22983,
+    "file_name": "wtc-zuidas-amsterdam-workspace-license-fee-ledger-jan-may-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "text",
+     "currency",
+     "cash",
+     "ledger",
+     "basis",
+     "number",
+     "disbursement",
+     "applied"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Control",
+      "License Fee Basis",
+      "AP Ledger",
+      "Invoice Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 22983,
+    "file_name": "wtc-zuidas-amsterdam-workspace-license-fee-ledger-jan-may-2024.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Control",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 22983,
+       "preview": "http://localhost:8765/view/22983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22983&idx=0"
+      }
+     },
+     {
+      "name": "License Fee Basis",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Licensee",
+       "Workspace Provider",
+       "Agreement Title",
+       "License Effective Date",
+       "Workspace Address",
+       "Current Term Start Date",
+       "Current Term End Date",
+       "Licensed User Basis"
+      ],
+      "link": {
+       "doc_id": 22983,
+       "preview": "http://localhost:8765/view/22983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22983&idx=1"
+      }
+     },
+     {
+      "name": "AP Ledger",
+      "rows": 12,
+      "columns": 18,
+      "headers": [
+       "Line No.",
+       "Posting Date",
+       "Property / Workspace",
+       "Account Code",
+       "Invoice Date",
+       "Service Period Start",
+       "Service Period End",
+       "Fee Category"
+      ],
+      "link": {
+       "doc_id": 22983,
+       "preview": "http://localhost:8765/view/22983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22983&idx=2"
+      }
+     },
+     {
+      "name": "Invoice Register",
+      "rows": 6,
+      "columns": 15,
+      "headers": [
+       "Invoice No.",
+       "Invoice Date",
+       "Provider Invoice Reference",
+       "Workspace Provider",
+       "Licensee",
+       "Workspace Address",
+       "Fee Category",
+       "Service Period Start"
+      ],
+      "link": {
+       "doc_id": 22983,
+       "preview": "http://localhost:8765/view/22983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22983&idx=3"
+      }
+     },
+     {
+      "name": "Cash Disbursements",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Payment No.",
+       "Payment Date",
+       "Applied Cash Reference",
+       "Provider Invoice Reference",
+       "Workspace Provider",
+       "Licensee",
+       "Applied Fee Category",
+       "Applied Service Period Start"
+      ],
+      "link": {
+       "doc_id": 22983,
+       "preview": "http://localhost:8765/view/22983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22983&idx=4"
+      }
+     },
+     {
+      "name": "Accrual Recognition",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Month",
+       "Service Period Start",
+       "Service Period End",
+       "Days in Month",
+       "Days Covered Through 2024-05-24",
+       "Monthly License Fee EUR",
+       "Daily License Fee for Proration EUR",
+       "Recognized License Fee Through 2024-05-24 EUR"
+      ],
+      "link": {
+       "doc_id": 22983,
+       "preview": "http://localhost:8765/view/22983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22983&idx=5"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 12,
+      "columns": 7,
+      "headers": [
+       "Reconciliation Item",
+       "Source Sheet",
+       "Source Value",
+       "Comparison Sheet",
+       "Comparison Value",
+       "Difference",
+       "As Of Date"
+      ],
+      "link": {
+       "doc_id": 22983,
+       "preview": "http://localhost:8765/view/22983",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=22983&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 22976,
+   "file_name": "regus-zuidas-amsterdam-workspace-license-fee-reminder-april-2024.eml",
+   "type": "eml",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records/regus-zuidas-amsterdam-workspace-license-fee-reminder-april-2024.eml",
+   "preview": "http://localhost:8765/view/22976"
+  },
+  {
+   "doc_id": 22983,
+   "file_name": "wtc-zuidas-amsterdam-workspace-license-fee-ledger-jan-may-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/oil-gas-horizontal-merger/documents/9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records/wtc-zuidas-amsterdam-workspace-license-fee-ledger-jan-may-2024.xlsx",
+   "preview": "http://localhost:8765/view/22983"
+  }
+ ],
+ "search_text": "zuidas amsterdam workspace license fee oil-gas-horizontal-merger 9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records 2 documents (1 eml, 1 xlsx) in “9.0 Real Property and Facilities/9.4 Rent Ledgers Invoices and Access Records” share the phrase “zuidas amsterdam workspace license fee”. Companies named in many of them: Kestrel Aurantia Holdings B.V. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example wtc-zuidas-amsterdam-workspace-license-fee-ledger-jan-may-20 stands out for text, currency, cash, ledger. march april regus provider kestrel aurantia holdings licensee serviced office Kestrel Aurantia Holdings B.V."
+}

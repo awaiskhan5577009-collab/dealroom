@@ -1,0 +1,705 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-1-financial-statements-audit-and-management-accounts/forecast-and",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts",
+ "cluster_phrase": "forecast and",
+ "cluster_slug": "forecast-and",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “forecast and”. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 45 formulas (21 agree with the number beside them, 0 differ). They differ in their subject matter: for example forecast-and-current-performance-pbc-extract.xlsx stands out for hokusan, guidance, sales, flash.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "unit",
+   "workbook",
+   "extract",
+   "title",
+   "reporting"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 10522,
+   "largest": 26031
+  },
+  "per_document": [
+   {
+    "doc_id": 24986,
+    "file_name": "forecast-and-current-performance-pbc-extract.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "hokusan",
+     "guidance",
+     "sales",
+     "flash",
+     "cogs",
+     "cash",
+     "inflow",
+     "verdict"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Hokusan Pharmaceuticals Ltd."
+     ],
+     "sheets": [
+      "Cover",
+      "Workbook Index",
+      "Guidance Summary",
+      "Current Performance"
+     ]
+    }
+   },
+   {
+    "doc_id": 24989,
+    "file_name": "fy2023-account-forecast-and-diagnostics-support-budget-extract.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "northlight",
+     "budget",
+     "lyric",
+     "account",
+     "health",
+     "test",
+     "aligned",
+     "tests"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Oncology Network LLC",
+      "CarePath Oncology Alliance, Inc.",
+      "Northlight Health Plan, Inc."
+     ],
+     "sheets": [
+      "00 Cover",
+      "01 Account Revenue Forecast",
+      "02 Northlight FY2024 Forecast",
+      "03 CDx Support Budget"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 45,
+  "formula_status": {
+   "computed": 5,
+   "ok": 21,
+   "text": 18,
+   "unsupported": 1
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 24986,
+    "file_name": "forecast-and-current-performance-pbc-extract.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Format or Unit"
+      ],
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=0"
+      }
+     },
+     {
+      "name": "Workbook Index",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Purpose",
+       "Primary Output",
+       "Primary Unit",
+       "Approximate Row Count"
+      ],
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=1"
+      }
+     },
+     {
+      "name": "Guidance Summary",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Section",
+       "Metric",
+       "Amount ($mm)",
+       "Amount ($bn)",
+       "Range Position",
+       "Formula or Source",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=2"
+      }
+     },
+     {
+      "name": "Current Performance",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Period",
+       "Period Start Date",
+       "Period End Date",
+       "Net Revenue ($mm)",
+       "Net Revenue ($bn)",
+       "Formula or Source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=3"
+      }
+     },
+     {
+      "name": "July Flash Revenue Extract",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Line Type",
+       "Product or Category",
+       "July 2023 Flash Amount ($mm)",
+       "Formula or Source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=4"
+      }
+     },
+     {
+      "name": "Uroventix FY2022 Actuals",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Line Item",
+       "FY2022 Amount ($mm)",
+       "Amount Treatment",
+       "Formula or Source",
+       "Calculated Ratio",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=5"
+      }
+     },
+     {
+      "name": "Uroventix 2024 Forecast",
+      "rows": 16,
+      "columns": 6,
+      "headers": [
+       "Forecast Line Item",
+       "2024 Forecast Amount ($mm)",
+       "Assumption Percent",
+       "Formula or Source",
+       "Related Actual Line",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=6"
+      }
+     },
+     {
+      "name": "Hokusan Forecast Inputs",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Forecast Classification",
+       "Forecast Line Item",
+       "Counterparty",
+       "Matter Identifier",
+       "Forecast Year",
+       "Forecast Inflow ($mm)",
+       "Formula or Source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=7"
+      }
+     },
+     {
+      "name": "Hokusan Accounting Snapshot",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Accounting or Disclosure Line",
+       "Counterparty",
+       "Measurement Date",
+       "Recorded Amount ($mm)",
+       "Disclosed Amount ($mm)",
+       "Matter Identifier",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=8"
+      }
+     },
+     {
+      "name": "Q4 2023 Cash Inflows",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Forecast Date",
+       "Line Item",
+       "Counterparty",
+       "Cash Flow Category",
+       "Amount ($mm)",
+       "Formula or Source",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=9"
+      }
+     },
+     {
+      "name": "Source Cross-References",
+      "rows": 11,
+      "columns": 5,
+      "headers": [
+       "Source Name",
+       "Source Date or Period",
+       "Content Used",
+       "Linked Sheet",
+       "Primary Values"
+      ],
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=10"
+      }
+     },
+     {
+      "name": "Formula Tie-Outs",
+      "rows": 21,
+      "columns": 5,
+      "headers": [
+       "Tie-Out Name",
+       "Formula Description",
+       "Expected Result",
+       "Linked Sheets",
+       "Display Result"
+      ],
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 1,
+     "ok": 9,
+     "text": 18,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "Guidance Summary",
+      "sheet_index": 2,
+      "cell": "F4",
+      "formula": "=(2200.0 + 2350.0) / 2",
+      "status": "ok",
+      "result": "2275",
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=2"
+      }
+     },
+     {
+      "sheet": "Guidance Summary",
+      "sheet_index": 2,
+      "cell": "F5",
+      "formula": "=2350.0 - 2200.0",
+      "status": "ok",
+      "result": "150",
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=2"
+      }
+     },
+     {
+      "sheet": "Guidance Summary",
+      "sheet_index": 2,
+      "cell": "F6",
+      "formula": "=2200.0 - 1021.0",
+      "status": "ok",
+      "result": "1179",
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=2"
+      }
+     },
+     {
+      "sheet": "Guidance Summary",
+      "sheet_index": 2,
+      "cell": "F7",
+      "formula": "=2350.0 - 1021.0",
+      "status": "ok",
+      "result": "1329",
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=2"
+      }
+     },
+     {
+      "sheet": "Guidance Summary",
+      "sheet_index": 2,
+      "cell": "F8",
+      "formula": "=2200.0 - 1172.2",
+      "status": "ok",
+      "result": "1027.8",
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=2"
+      }
+     },
+     {
+      "sheet": "Guidance Summary",
+      "sheet_index": 2,
+      "cell": "F9",
+      "formula": "=2350.0 - 1172.2",
+      "status": "ok",
+      "result": "1177.8",
+      "link": {
+       "doc_id": 24986,
+       "preview": "http://localhost:8765/view/24986",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24986&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 24989,
+    "file_name": "fy2023-account-forecast-and-diagnostics-support-budget-extract.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "00 Cover",
+      "rows": 13,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 24989,
+       "preview": "http://localhost:8765/view/24989",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24989&idx=0"
+      }
+     },
+     {
+      "name": "01 Account Revenue Forecast",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Forecast line ID",
+       "Account legal name",
+       "Account short name",
+       "Account type",
+       "Forecast period",
+       "Forecast H2 2023 revenue $MM",
+       "Currency",
+       "Products covered"
+      ],
+      "link": {
+       "doc_id": 24989,
+       "preview": "http://localhost:8765/view/24989",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24989&idx=1"
+      }
+     },
+     {
+      "name": "02 Northlight FY2024 Forecast",
+      "rows": 4,
+      "columns": 11,
+      "headers": [
+       "Forecast line ID",
+       "Account legal name",
+       "Account short name",
+       "Product",
+       "Forecast period",
+       "FY2024 net revenue forecast $MM",
+       "Currency",
+       "Forecast assumption"
+      ],
+      "link": {
+       "doc_id": 24989,
+       "preview": "http://localhost:8765/view/24989",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24989&idx=2"
+      }
+     },
+     {
+      "name": "03 CDx Support Budget",
+      "rows": 4,
+      "columns": 16,
+      "headers": [
+       "Budget line ID",
+       "Budget line",
+       "Partner legal name",
+       "Partner short name",
+       "Product",
+       "Assay",
+       "Budget owner",
+       "Budget category"
+      ],
+      "link": {
+       "doc_id": 24989,
+       "preview": "http://localhost:8765/view/24989",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24989&idx=3"
+      }
+     },
+     {
+      "name": "04 CDx Volume Extract",
+      "rows": 3,
+      "columns": 12,
+      "headers": [
+       "Forecast line ID",
+       "Partner legal name",
+       "Partner short name",
+       "Product",
+       "Assay",
+       "Forecast period",
+       "Forecasted covered commercial tests",
+       "Test-volume unit"
+      ],
+      "link": {
+       "doc_id": 24989,
+       "preview": "http://localhost:8765/view/24989",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24989&idx=4"
+      }
+     },
+     {
+      "name": "05 Source Mapping",
+      "rows": 10,
+      "columns": 10,
+      "headers": [
+       "Mapping ID",
+       "Extract sheet",
+       "Extract row / line ID",
+       "Mapped item",
+       "Mapped value",
+       "Source workbook / schedule",
+       "Source reference",
+       "Source effective or report date"
+      ],
+      "link": {
+       "doc_id": 24989,
+       "preview": "http://localhost:8765/view/24989",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24989&idx=5"
+      }
+     },
+     {
+      "name": "06 Extract Checks",
+      "rows": 17,
+      "columns": 6,
+      "headers": [
+       "Check ID",
+       "Check description",
+       "Formula / value tested",
+       "Expected value",
+       "Calculated value",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 24989,
+       "preview": "http://localhost:8765/view/24989",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24989&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 4,
+     "ok": 12
+    },
+    "formulas": [
+     {
+      "sheet": "06 Extract Checks",
+      "sheet_index": 6,
+      "cell": "C4",
+      "formula": "='01 Account Revenue Forecast'!F2",
+      "status": "ok",
+      "result": "244",
+      "link": {
+       "doc_id": 24989,
+       "preview": "http://localhost:8765/view/24989",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24989&idx=6"
+      }
+     },
+     {
+      "sheet": "06 Extract Checks",
+      "sheet_index": 6,
+      "cell": "C5",
+      "formula": "='01 Account Revenue Forecast'!F3",
+      "status": "ok",
+      "result": "203",
+      "link": {
+       "doc_id": 24989,
+       "preview": "http://localhost:8765/view/24989",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24989&idx=6"
+      }
+     },
+     {
+      "sheet": "06 Extract Checks",
+      "sheet_index": 6,
+      "cell": "C6",
+      "formula": "='01 Account Revenue Forecast'!F4",
+      "status": "ok",
+      "result": "116",
+      "link": {
+       "doc_id": 24989,
+       "preview": "http://localhost:8765/view/24989",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24989&idx=6"
+      }
+     },
+     {
+      "sheet": "06 Extract Checks",
+      "sheet_index": 6,
+      "cell": "C7",
+      "formula": "='01 Account Revenue Forecast'!F5",
+      "status": "ok",
+      "result": "563",
+      "link": {
+       "doc_id": 24989,
+       "preview": "http://localhost:8765/view/24989",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24989&idx=6"
+      }
+     },
+     {
+      "sheet": "06 Extract Checks",
+      "sheet_index": 6,
+      "cell": "C8",
+      "formula": "='02 Northlight FY2024 Forecast'!F2",
+      "status": "ok",
+      "result": "245",
+      "link": {
+       "doc_id": 24989,
+       "preview": "http://localhost:8765/view/24989",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24989&idx=6"
+      }
+     },
+     {
+      "sheet": "06 Extract Checks",
+      "sheet_index": 6,
+      "cell": "C9",
+      "formula": "='02 Northlight FY2024 Forecast'!F3",
+      "status": "ok",
+      "result": "136",
+      "link": {
+       "doc_id": 24989,
+       "preview": "http://localhost:8765/view/24989",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24989&idx=6"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 24986,
+   "file_name": "forecast-and-current-performance-pbc-extract.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/forecast-and-current-performance-pbc-extract.xlsx",
+   "preview": "http://localhost:8765/view/24986"
+  },
+  {
+   "doc_id": 24989,
+   "file_name": "fy2023-account-forecast-and-diagnostics-support-budget-extract.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/fy2023-account-forecast-and-diagnostics-support-budget-extract.xlsx",
+   "preview": "http://localhost:8765/view/24989"
+  }
+ ],
+ "search_text": "forecast and pharma-pipeline-acquisition 4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts 2 documents (2 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “forecast and”. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 45 formulas (21 agree with the number beside them, 0 differ). They differ in their subject matter: for example forecast-and-current-performance-pbc-extract.xlsx stands out for hokusan, guidance, sales, flash. cover field text value date unit workbook extract title reporting Kestrel Biotherapeutics, Inc."
+}

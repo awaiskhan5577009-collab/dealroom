@@ -1,0 +1,618 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/2-0-transaction-documents-and-signing-records-2-1-merger-agreement-and-core-tran/allocation-schedule",
+ "deal": "media-recap",
+ "folder": "2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents",
+ "cluster_phrase": "allocation schedule",
+ "cluster_slug": "allocation-schedule",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents” share the phrase “allocation schedule”. Companies named in many of them: Meridian Media Group, Inc., Halcyon Pictures Holdings, LLC. 2 workbooks with 19 formulas (18 agree with the number beside them, 0 differ). They differ in their subject matter: for example section-6-12-company-cash-retention-pool-allocation-schedule stands out for closing, award, docs, anniversary.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "item",
+   "text",
+   "value",
+   "number",
+   "date",
+   "reference",
+   "workbook",
+   "title",
+   "retention",
+   "description"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Halcyon Pictures Holdings, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Expected Result",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 11667,
+   "largest": 164844
+  },
+  "per_document": [
+   {
+    "doc_id": 17579,
+    "file_name": "section-6-12-company-cash-retention-pool-allocation-schedule.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "closing",
+     "award",
+     "docs",
+     "anniversary",
+     "cause",
+     "through",
+     "first",
+     "tranche"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Pictures, Inc.",
+      "StreamOne Media Services, LLC",
+      "Meridian Cable Networks Group, LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Section 6.12 Terms",
+      "Allocation Register",
+      "Other Participant Bands"
+     ]
+    }
+   },
+   {
+    "doc_id": 17580,
+    "file_name": "sponsor-primary-investment-commitment-allocation-schedule.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "commitment",
+     "scheduled",
+     "class",
+     "primary",
+     "shares",
+     "share",
+     "investor",
+     "reconciliation"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Control",
+      "Leg C Inputs",
+      "Sponsor Commitment Allocation",
+      "Leg C Reconciliation"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 19,
+  "formula_status": {
+   "computed": 1,
+   "ok": 18
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 17567,
+    "refs": 19,
+    "link": {
+     "doc_id": 17567,
+     "preview": "http://localhost:8765/view/17567"
+    }
+   },
+   {
+    "doc_id": 19078,
+    "refs": 5,
+    "link": {
+     "doc_id": 19078,
+     "preview": "http://localhost:8765/view/19078"
+    }
+   },
+   {
+    "doc_id": 19077,
+    "refs": 3,
+    "link": {
+     "doc_id": 19077,
+     "preview": "http://localhost:8765/view/19077"
+    }
+   },
+   {
+    "doc_id": 19079,
+    "refs": 2,
+    "link": {
+     "doc_id": 19079,
+     "preview": "http://localhost:8765/view/19079"
+    }
+   },
+   {
+    "doc_id": 17597,
+    "refs": 1,
+    "link": {
+     "doc_id": 17597,
+     "preview": "http://localhost:8765/view/17597"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 17579,
+    "file_name": "section-6-12-company-cash-retention-pool-allocation-schedule.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Item",
+       "Value",
+       "Agreement Reference"
+      ],
+      "link": {
+       "doc_id": 17579,
+       "preview": "http://localhost:8765/view/17579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17579&idx=0"
+      }
+     },
+     {
+      "name": "Section 6.12 Terms",
+      "rows": 10,
+      "columns": 4,
+      "headers": [
+       "Term Category",
+       "Term Description",
+       "Applicable Value",
+       "Register Field"
+      ],
+      "link": {
+       "doc_id": 17579,
+       "preview": "http://localhost:8765/view/17579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17579&idx=1"
+      }
+     },
+     {
+      "name": "Allocation Register",
+      "rows": 231,
+      "columns": 15,
+      "headers": [
+       "Participant ID",
+       "Employee Name or Participant ID",
+       "Employer / Business Unit",
+       "Title / Role",
+       "Award Type",
+       "Retention Award Amount",
+       "Vesting Notation",
+       "Closing Vesting %"
+      ],
+      "link": {
+       "doc_id": 17579,
+       "preview": "http://localhost:8765/view/17579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17579&idx=2"
+      }
+     },
+     {
+      "name": "Other Participant Bands",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Participant ID Range",
+       "Row Count",
+       "Employer / Business Unit Group",
+       "Award per Employee",
+       "Band Total",
+       "Vesting Notation",
+       "Closing Payment per Employee",
+       "Anniversary Payment per Employee"
+      ],
+      "link": {
+       "doc_id": 17579,
+       "preview": "http://localhost:8765/view/17579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17579&idx=3"
+      }
+     },
+     {
+      "name": "Payment Tranches",
+      "rows": 461,
+      "columns": 10,
+      "headers": [
+       "Participant ID",
+       "Employee Name or Participant ID",
+       "Retention Award Amount",
+       "Tranche",
+       "Vesting Date",
+       "Vesting %",
+       "Payment Amount",
+       "Vesting Condition"
+      ],
+      "link": {
+       "doc_id": 17579,
+       "preview": "http://localhost:8765/view/17579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17579&idx=4"
+      }
+     },
+     {
+      "name": "Summary by Group",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Group",
+       "Participant Count",
+       "Retention Award Total",
+       "Closing Date Payment Total",
+       "First-Anniversary Payment Total",
+       "Average Award Amount",
+       "Vesting Notation"
+      ],
+      "link": {
+       "doc_id": 17579,
+       "preview": "http://localhost:8765/view/17579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17579&idx=5"
+      }
+     },
+     {
+      "name": "Named Awards",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Employee Name",
+       "Employer / Business Unit",
+       "Title / Role",
+       "Retention Award Amount",
+       "Closing Date Payment Amount",
+       "First-Anniversary Payment Amount",
+       "Vesting Notation"
+      ],
+      "link": {
+       "doc_id": 17579,
+       "preview": "http://localhost:8765/view/17579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17579&idx=6"
+      }
+     },
+     {
+      "name": "Award Documentation Fields",
+      "rows": 231,
+      "columns": 8,
+      "headers": [
+       "Participant ID",
+       "Employee Name or Participant ID",
+       "Award Letter Status",
+       "Individual Documentation Exceptions",
+       "Cause Repayment Window Days",
+       "Repayment Trigger",
+       "Voluntary Resignation Repayment After Closing Date",
+       "Withholding Applies"
+      ],
+      "link": {
+       "doc_id": 17579,
+       "preview": "http://localhost:8765/view/17579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17579&idx=7"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 17,
+      "columns": 4,
+      "headers": [
+       "Control Item",
+       "Formula / Method",
+       "Result",
+       "Expected Result"
+      ],
+      "link": {
+       "doc_id": 17579,
+       "preview": "http://localhost:8765/view/17579",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17579&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 17580,
+    "file_name": "sponsor-primary-investment-commitment-allocation-schedule.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 23,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Cross-Reference"
+      ],
+      "link": {
+       "doc_id": 17580,
+       "preview": "http://localhost:8765/view/17580",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17580&idx=0"
+      }
+     },
+     {
+      "name": "Leg C Inputs",
+      "rows": 11,
+      "columns": 5,
+      "headers": [
+       "Input / Summary Metric",
+       "Value",
+       "Unit",
+       "Formula / Link (formula/text)",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 17580,
+       "preview": "http://localhost:8765/view/17580",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17580&idx=1"
+      }
+     },
+     {
+      "name": "Sponsor Commitment Allocation",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Line Type",
+       "Investor Legal Name",
+       "Jurisdiction",
+       "Role",
+       "Leg",
+       "Issuance Entity / Recipient",
+       "Security",
+       "Subscription Commitment ($)"
+      ],
+      "link": {
+       "doc_id": 17580,
+       "preview": "http://localhost:8765/view/17580",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17580&idx=2"
+      }
+     },
+     {
+      "name": "Leg C Reconciliation",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Reconciliation Line",
+       "Amount ($)",
+       "Scheduled Investor Share Count",
+       "Price per Class B Share ($)",
+       "Formula / Derivation (formula/text)",
+       "Scheduled Investor Rows Included",
+       "Commitment Reference"
+      ],
+      "link": {
+       "doc_id": 17580,
+       "preview": "http://localhost:8765/view/17580",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17580&idx=3"
+      }
+     },
+     {
+      "name": "Issuance Rounding Detail",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Investor / Line",
+       "Subscription Commitment ($)",
+       "Price per Class B Share ($)",
+       "Exact Shares",
+       "Scheduled Whole Shares",
+       "Rounding Method",
+       "Rounding Difference (shares/formula)"
+      ],
+      "link": {
+       "doc_id": 17580,
+       "preview": "http://localhost:8765/view/17580",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17580&idx=4"
+      }
+     },
+     {
+      "name": "Source References",
+      "rows": 10,
+      "columns": 5,
+      "headers": [
+       "Workbook Field",
+       "Applies To",
+       "Reference",
+       "Scheduled Value",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 17580,
+       "preview": "http://localhost:8765/view/17580",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17580&idx=5"
+      }
+     },
+     {
+      "name": "Capitalization Context",
+      "rows": 10,
+      "columns": 5,
+      "headers": [
+       "Capitalization Item",
+       "Value",
+       "Unit",
+       "Source",
+       "Linked Workbook Location"
+      ],
+      "link": {
+       "doc_id": 17580,
+       "preview": "http://localhost:8765/view/17580",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17580&idx=6"
+      }
+     },
+     {
+      "name": "Workbook Checks",
+      "rows": 10,
+      "columns": 5,
+      "headers": [
+       "Check Name",
+       "Formula (formula/text)",
+       "Expected Result",
+       "Displayed Result",
+       "Status"
+      ],
+      "link": {
+       "doc_id": 17580,
+       "preview": "http://localhost:8765/view/17580",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17580&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 1,
+     "ok": 18
+    },
+    "formulas": [
+     {
+      "sheet": "Leg C Inputs",
+      "sheet_index": 1,
+      "cell": "D5",
+      "formula": "=SUM('Sponsor Commitment Allocation'!H2:H4)",
+      "status": "ok",
+      "result": "1000000000 (1,000,000,000)",
+      "link": {
+       "doc_id": 17580,
+       "preview": "http://localhost:8765/view/17580",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17580&idx=1"
+      }
+     },
+     {
+      "sheet": "Leg C Inputs",
+      "sheet_index": 1,
+      "cell": "D7",
+      "formula": "=SUM('Sponsor Commitment Allocation'!K2:K4)",
+      "status": "ok",
+      "result": "66666667 (66,666,667)",
+      "link": {
+       "doc_id": 17580,
+       "preview": "http://localhost:8765/view/17580",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17580&idx=1"
+      }
+     },
+     {
+      "sheet": "Leg C Inputs",
+      "sheet_index": 1,
+      "cell": "D8",
+      "formula": "=SUM('Sponsor Commitment Allocation'!J2:J4)",
+      "status": "ok",
+      "result": "66666666.67",
+      "link": {
+       "doc_id": 17580,
+       "preview": "http://localhost:8765/view/17580",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17580&idx=1"
+      }
+     },
+     {
+      "sheet": "Leg C Inputs",
+      "sheet_index": 1,
+      "cell": "D9",
+      "formula": "=B7-B8",
+      "status": "ok",
+      "result": "0.333333",
+      "link": {
+       "doc_id": 17580,
+       "preview": "http://localhost:8765/view/17580",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17580&idx=1"
+      }
+     },
+     {
+      "sheet": "Leg C Inputs",
+      "sheet_index": 1,
+      "cell": "D10",
+      "formula": "=B2-B5",
+      "status": "ok",
+      "result": "500000000 (500,000,000)",
+      "link": {
+       "doc_id": 17580,
+       "preview": "http://localhost:8765/view/17580",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17580&idx=1"
+      }
+     },
+     {
+      "sheet": "Leg C Inputs",
+      "sheet_index": 1,
+      "cell": "D11",
+      "formula": "=B2-(B5+B10)",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 17580,
+       "preview": "http://localhost:8765/view/17580",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=17580&idx=1"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 17579,
+   "file_name": "section-6-12-company-cash-retention-pool-allocation-schedule.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents/section-6-12-company-cash-retention-pool-allocation-schedule.xlsx",
+   "preview": "http://localhost:8765/view/17579"
+  },
+  {
+   "doc_id": 17580,
+   "file_name": "sponsor-primary-investment-commitment-allocation-schedule.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents/sponsor-primary-investment-commitment-allocation-schedule.xlsx",
+   "preview": "http://localhost:8765/view/17580"
+  }
+ ],
+ "search_text": "allocation schedule media-recap 2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents 2 documents (2 xlsx) in “2.0 Transaction Documents and Signing Records/2.1 Merger Agreement and Core Transaction Documents” share the phrase “allocation schedule”. Companies named in many of them: Meridian Media Group, Inc., Halcyon Pictures Holdings, LLC. 2 workbooks with 19 formulas (18 agree with the number beside them, 0 differ). They differ in their subject matter: for example section-6-12-company-cash-retention-pool-allocation-schedule stands out for closing, award, docs, anniversary. item text value number date reference workbook title retention description Meridian Media Group, Inc. Halcyon Pictures Holdings, LLC"
+}

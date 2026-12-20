@@ -1,0 +1,588 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/1-0-corporate-and-transaction-1-3-public-company-and-stockholder-materials/merger",
+ "deal": "enterprise-software-diversification",
+ "folder": "1.0 Corporate and Transaction/1.3 Public Company and Stockholder Materials",
+ "cluster_phrase": "merger",
+ "cluster_slug": "merger",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “1.0 Corporate and Transaction/1.3 Public Company and Stockholder Materials” share the phrase “merger”. Companies named in many of them: Vault Merger Sub, Inc., Novavault Systems, Inc., Aurelion Semiconductor Holdings, Inc. Common headings: NVLT. Wording they share: “No fractional shares of Aurelion common stock will be issued in the Merger.” They contain 26 dollar amounts, from $142 to $69.0B, and 21 percentages. 8 tables in 2 documents. They differ in their subject matter: for example form-8-k-entry-into-agreement-and-plan-of-merger.docx stands out for filed, warranties, financing, covenants.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "securities",
+   "exchange",
+   "form",
+   "current",
+   "report",
+   "pursuant",
+   "date",
+   "event",
+   "novavault",
+   "systems"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [
+   {
+    "heading": "NVLT",
+    "documents": 2,
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%22NVLT%22",
+     "line": 30
+    }
+   }
+  ],
+  "sentences": [
+   {
+    "text": "No fractional shares of Aurelion common stock will be issued in the Merger.",
+    "documents": 2,
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%22No+fractional+shares+of+Aurelion+common+stock+will%22",
+     "line": 48
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Vault Merger Sub, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Aurelion Semiconductor Holdings, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "0.25200 shares",
+    "kind": "quantity",
+    "documents": 2,
+    "context": "Consideration Summary.  At the effective time of the Merger, and subject to the terms and conditions of the Merger Agreement, each share of Novavault common sto",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%220.25200+shares%22",
+     "line": 45
+    }
+   },
+   {
+    "text": "50%",
+    "kind": "percent",
+    "documents": 2,
+    "context": "The election procedures contemplated by Section 3.3 of the Merger Agreement permit Novavault stockholders to elect, with respect to their shares of Novavault co",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%2250%22",
+     "line": 46
+    }
+   },
+   {
+    "text": "$142.50",
+    "kind": "money",
+    "documents": 2,
+    "context": "Consideration Summary.  At the effective time of the Merger, and subject to the terms and conditions of the Merger Agreement, each share of Novavault common sto",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%22142.50%22",
+     "line": 45
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 34065,
+   "largest": 62065
+  },
+  "per_document": [
+   {
+    "doc_id": 6581,
+    "file_name": "form-8-k-entry-into-agreement-and-plan-of-merger.docx",
+    "date": null,
+    "distinct_terms": [
+     "filed",
+     "warranties",
+     "financing",
+     "covenants",
+     "filing",
+     "agreed",
+     "obligations",
+     "billion"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "FORM 8-K",
+      "CURRENT REPORT",
+      "New York Stock Exchange",
+      "Introductory Note"
+     ],
+     "numbers": [
+      "$61.0 billion",
+      "$69.0 billion",
+      "$8.0 billion",
+      "100%"
+     ],
+     "companies": [
+      "Windham Ridge Advisors LLC",
+      "Beaumont Ashe Securities LLC",
+      "Kettleridge Partners LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 6605,
+    "file_name": "stockholder-frequently-asked-questions-on-merger-consideration-and-ele.docx",
+    "date": null,
+    "distinct_terms": [
+     "instructions",
+     "clearbrook",
+     "nominee",
+     "consequences",
+     "broker",
+     "allocated",
+     "beneficial",
+     "questions"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Table of Contents",
+      "Purpose of this FAQ",
+      "Read the Definitive Proxy Statement",
+      "No legal, tax or investment advice"
+     ],
+     "numbers": [
+      "$14,250",
+      "$14,250"
+     ],
+     "companies": [
+      "Clearbrook Shareholder Services LLC"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 26,
+   "quantity": 20,
+   "percent": 21
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$69.0 billion",
+    "context": "The transaction has an equity value of approximately $61.0 billion. The transaction has an enterprise value of approximately $69.0 billion, assuming approximately $8.0 billion of net debt. The values stated in this Curre",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%2269.0+billion%22",
+     "line": 44
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$69.0 billion",
+    "context": "The press release announced that Novavault and Aurelion had entered into a cash-and-stock merger transaction with an equity value of approximately $61.0 billion and an enterprise value of approximately $69.0 billion. The",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%2269.0+billion%22",
+     "line": 91
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$61.0 billion",
+    "context": "The transaction has an equity value of approximately $61.0 billion. The transaction has an enterprise value of approximately $69.0 billion, assuming approximately $8.0 billion of net debt. The values stated in this Curre",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%2261.0+billion%22",
+     "line": 44
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$61.0 billion",
+    "context": "The press release announced that Novavault and Aurelion had entered into a cash-and-stock merger transaction with an equity value of approximately $61.0 billion and an enterprise value of approximately $69.0 billion. The",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%2261.0+billion%22",
+     "line": 91
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$32,000,000,000",
+    "context": "Financing.  Aurelion has obtained committed financing for the transaction. The financing includes a $32,000,000,000 secured term-loan facility arranged through a 12-lender syndicate, with Northgate Trust Bank, N.A. servi",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%2232000000000%22",
+     "line": 73
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$8.0 billion",
+    "context": "The transaction has an equity value of approximately $61.0 billion. The transaction has an enterprise value of approximately $69.0 billion, assuming approximately $8.0 billion of net debt. The values stated in this Curre",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%228.0+billion%22",
+     "line": 44
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.5 billion",
+    "context": "The Merger Agreement provides for a $1.5 billion Aurelion regulatory reverse termination fee. The fee is payable by Aurelion upon specified termination events tied to the failure to obtain required antitrust approvals, s",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%221.5+billion%22",
+     "line": 81
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1.5 billion",
+    "context": "The Merger Agreement also provides for a $1.5 billion Novavault termination fee. The fee is payable by Novavault upon specified termination events, including termination by Novavault to enter into a definitive agreement ",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%221.5+billion%22",
+     "line": 82
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$750,000,000",
+    "context": "The regulatory efforts provisions include negotiated limitations on remedies. Under Section 6.5(d) of the Merger Agreement, Aurelion is not required to divest or hold separate assets or businesses generating more than $7",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%22750000000%22",
+     "line": 72
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$450,000,000",
+    "context": "The regulatory efforts provisions include negotiated limitations on remedies. Under Section 6.5(d) of the Merger Agreement, Aurelion is not required to divest or hold separate assets or businesses generating more than $7",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%22450000000%22",
+     "line": 72
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$14,250",
+    "context": "•  Cash election amount before proration would be 100 x $142.50 = $14,250.",
+    "link": {
+     "doc_id": 6605,
+     "preview": "http://localhost:8765/view/6605?q=%2214250%22",
+     "line": 372
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$14,250",
+    "context": "If valid Cash Elections are not oversubscribed and sufficient cash is available under the aggregate consideration mix, the holder may receive cash for all 100 shares. In that case, the holder would receive $14,250 in cas",
+    "link": {
+     "doc_id": 6605,
+     "preview": "http://localhost:8765/view/6605?q=%2214250%22",
+     "line": 374
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "50%",
+    "occurrences": 18
+   },
+   {
+    "text": "100%",
+    "occurrences": 1
+   },
+   {
+    "text": "40.2%",
+    "occurrences": 1
+   },
+   {
+    "text": "300%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$142",
+   "$69.0B"
+  ]
+ },
+ "tables": {
+  "count": 8,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 6605,
+    "file_name": "stockholder-frequently-asked-questions-on-merger-consideration-and-ele.docx",
+    "table_index": 2,
+    "rows": 9,
+    "columns": 2,
+    "header": [
+     "Contact Item",
+     "Information"
+    ],
+    "first_rows": [
+     [
+      "Name",
+      "Clearbrook Shareholder Services LLC"
+     ],
+     [
+      "Role",
+      "Election and Information Agent"
+     ]
+    ],
+    "introduced_by": "Clearbrook cannot provide legal, tax, investment or financial advice and cannot advise stockholders whether to elect cash, stock, a permitte",
+    "summary": "9 rows x 2 columns: Contact Item, Information",
+    "link": {
+     "doc_id": 6605,
+     "preview": "http://localhost:8765/view/6605?q=%22Contact+Item%22"
+    }
+   },
+   {
+    "doc_id": 6605,
+    "file_name": "stockholder-frequently-asked-questions-on-merger-consideration-and-ele.docx",
+    "table_index": 1,
+    "rows": 4,
+    "columns": 4,
+    "header": [
+     "Election Choice",
+     "What You Are Electing",
+     "Important Notes",
+     "Subject to Proration?"
+    ],
+    "first_rows": [
+     [
+      "Cash Election",
+      "Novavault stockholders may elect to receive $142.5",
+      "Cash consideration is payable without interest and",
+      "Yes — subject to proration."
+     ],
+     [
+      "Stock Election",
+      "Novavault stockholders may elect to receive 0.2520",
+      "No fractional shares of Aurelion common stock will",
+      "Yes — subject to proration."
+     ]
+    ],
+    "introduced_by": "The following table provides a brief summary of the election choices available to Novavault stockholders. This summary is qualified in its e",
+    "summary": "4 rows x 4 columns: Election Choice, What You Are Electing, Important Notes, Subject to Proration?",
+    "link": {
+     "doc_id": 6605,
+     "preview": "http://localhost:8765/view/6605?q=%22Election+Choice%22"
+    }
+   },
+   {
+    "doc_id": 6581,
+    "file_name": "form-8-k-entry-into-agreement-and-plan-of-merger.docx",
+    "table_index": 3,
+    "rows": 4,
+    "columns": 3,
+    "header": [
+     "Exhibit No.",
+     "Description",
+     "Filing Status"
+    ],
+    "first_rows": [
+     [
+      "2.1",
+      "Agreement and Plan of Merger, dated as of May 26, ",
+      "Filed"
+     ],
+     [
+      "99.1",
+      "Joint Press Release, dated May 26, 2022, issued by",
+      "Furnished"
+     ]
+    ],
+    "introduced_by": "Item 9.01(d). Exhibits.",
+    "summary": "4 rows x 3 columns: Exhibit No., Description, Filing Status",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%22Exhibit+No.%22"
+    }
+   },
+   {
+    "doc_id": 6605,
+    "file_name": "stockholder-frequently-asked-questions-on-merger-consideration-and-ele.docx",
+    "table_index": 0,
+    "rows": 3,
+    "columns": 4,
+    "header": [
+     "Security",
+     "Exchange",
+     "Ticker Symbol",
+     "CUSIP"
+    ],
+    "first_rows": [
+     [
+      "Aurelion common stock",
+      "NASDAQ",
+      "AURL",
+      "05248G109"
+     ],
+     [
+      "Novavault common stock",
+      "NYSE",
+      "NVLT",
+      "66989K107"
+     ]
+    ],
+    "introduced_by": "What are the trading symbols and CUSIPs?",
+    "summary": "3 rows x 4 columns: Security, Exchange, Ticker Symbol, CUSIP",
+    "link": {
+     "doc_id": 6605,
+     "preview": "http://localhost:8765/view/6605?q=%22Security%22"
+    }
+   },
+   {
+    "doc_id": 6581,
+    "file_name": "form-8-k-entry-into-agreement-and-plan-of-merger.docx",
+    "table_index": 0,
+    "rows": 2,
+    "columns": 3,
+    "header": [
+     "Delaware",
+     "001-40827",
+     "26-3714488"
+    ],
+    "first_rows": [
+     [
+      "(State or other jurisdiction of incorporation)",
+      "(Commission File Number)",
+      "(IRS Employer Identification No.)"
+     ]
+    ],
+    "introduced_by": "(Exact name of registrant as specified in its charter)",
+    "summary": "2 rows x 3 columns: Delaware, 001-40827, 26-3714488",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%22Delaware%22"
+    }
+   },
+   {
+    "doc_id": 6581,
+    "file_name": "form-8-k-entry-into-agreement-and-plan-of-merger.docx",
+    "table_index": 2,
+    "rows": 2,
+    "columns": 3,
+    "header": [
+     "Title of each class",
+     "Trading symbol",
+     "Name of each exchange on which registered"
+    ],
+    "first_rows": [
+     [
+      "Common Stock",
+      "NVLT",
+      "New York Stock Exchange"
+     ]
+    ],
+    "introduced_by": "Securities registered pursuant to Section 12(b) of the Act:",
+    "summary": "2 rows x 3 columns: Title of each class, Trading symbol, Name of each exchange on which registered",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%22Title+of+each+class%22"
+    }
+   },
+   {
+    "doc_id": 6605,
+    "file_name": "stockholder-frequently-asked-questions-on-merger-consideration-and-ele.docx",
+    "table_index": 3,
+    "rows": 3,
+    "columns": 2,
+    "header": [
+     "Company",
+     "Reference Information"
+    ],
+    "first_rows": [
+     [
+      "Novavault Systems, Inc.",
+      "1600 Middlefield Way, Palo Alto, CA 94304. Common "
+     ],
+     [
+      "Aurelion Semiconductor Holdings, Inc.",
+      "3100 Great Oaks Parkway, San Jose, CA 95119. Commo"
+     ]
+    ],
+    "introduced_by": "Company and acquirer reference information",
+    "summary": "3 rows x 2 columns: Company, Reference Information",
+    "link": {
+     "doc_id": 6605,
+     "preview": "http://localhost:8765/view/6605?q=%22Company%22"
+    }
+   },
+   {
+    "doc_id": 6581,
+    "file_name": "form-8-k-entry-into-agreement-and-plan-of-merger.docx",
+    "table_index": 1,
+    "rows": 2,
+    "columns": 2,
+    "header": [
+     "Principal executive offices",
+     "Zip Code"
+    ],
+    "first_rows": [
+     [
+      "1600 Middlefield Way, Palo Alto, CA",
+      "94304"
+     ]
+    ],
+    "introduced_by": "(Exact name of registrant as specified in its charter)",
+    "summary": "2 rows x 2 columns: Principal executive offices, Zip Code",
+    "link": {
+     "doc_id": 6581,
+     "preview": "http://localhost:8765/view/6581?q=%22Principal+executive+offices%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 6581,
+   "file_name": "form-8-k-entry-into-agreement-and-plan-of-merger.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/1.0 Corporate and Transaction/1.3 Public Company and Stockholder Materials/form-8-k-entry-into-agreement-and-plan-of-merger.docx",
+   "preview": "http://localhost:8765/view/6581"
+  },
+  {
+   "doc_id": 6605,
+   "file_name": "stockholder-frequently-asked-questions-on-merger-consideration-and-ele.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/1.0 Corporate and Transaction/1.3 Public Company and Stockholder Materials/stockholder-frequently-asked-questions-on-merger-consideration-and-ele.docx",
+   "preview": "http://localhost:8765/view/6605"
+  }
+ ],
+ "search_text": "merger enterprise-software-diversification 1.0 Corporate and Transaction/1.3 Public Company and Stockholder Materials 2 documents (2 docx) in “1.0 Corporate and Transaction/1.3 Public Company and Stockholder Materials” share the phrase “merger”. Companies named in many of them: Vault Merger Sub, Inc., Novavault Systems, Inc., Aurelion Semiconductor Holdings, Inc. Common headings: NVLT. Wording they share: “No fractional shares of Aurelion common stock will be issued in the Merger.” They contain 26 dollar amounts, from $142 to $69.0B, and 21 percentages. 8 tables in 2 documents. They differ in their subject matter: for example form-8-k-entry-into-agreement-and-plan-of-merger.docx stands out for filed, warranties, financing, covenants. securities exchange form current report pursuant date event novavault systems Vault Merger Sub, Inc. Novavault Systems, Inc. Aurelion Semiconductor Holdings, Inc. NVLT"
+}

@@ -1,0 +1,605 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/3-0-financial-results-and-forecasts-3-3-expenses-ebitda-adjustments-and-software/reserve-ledger",
+ "deal": "enterprise-software-diversification",
+ "folder": "3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization",
+ "cluster_phrase": "reserve ledger",
+ "cluster_slug": "reserve-ledger",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization” share the phrase “reserve ledger”. Companies named in many of them: Novavault Systems, Inc. Sheets they share: Reconciliation. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-helios-platform-fee-credit-reserve-ledger.xlsx stands out for helios, platform, invoice, base.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "source",
+   "location",
+   "workbook",
+   "title",
+   "credit"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Reconciliation",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Ledger Line ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Entry Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Applies To Sheet(s)",
+    "workbooks": 2
+   },
+   {
+    "name": "Account Name",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 32996,
+   "largest": 102336
+  },
+  "per_document": [
+   {
+    "doc_id": 7876,
+    "file_name": "fy2023-helios-platform-fee-credit-reserve-ledger.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "helios",
+     "platform",
+     "invoice",
+     "base",
+     "forecast",
+     "extract",
+     "batch",
+     "weekly"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Helios Cloud Platform LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Data Dictionary",
+      "Source Inputs",
+      "Invoice Base Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 7880,
+    "file_name": "fy2023-nimbus-capacity-order-credits-and-refund-reserve-ledger.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "nimbus",
+     "capacity",
+     "order",
+     "strategic",
+     "collaboration",
+     "dated",
+     "amended",
+     "public"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Nimbus Public Cloud Corp."
+     ],
+     "sheets": [
+      "Workbook Control",
+      "Posting Summary",
+      "Capacity Order Credits",
+      "SLA Service Credits"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 8344,
+    "refs": 198,
+    "link": {
+     "doc_id": 8344,
+     "preview": "http://localhost:8765/view/8344"
+    }
+   },
+   {
+    "doc_id": 6898,
+    "refs": 49,
+    "link": {
+     "doc_id": 6898,
+     "preview": "http://localhost:8765/view/6898"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 7876,
+    "file_name": "fy2023-helios-platform-fee-credit-reserve-ledger.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Location"
+      ],
+      "link": {
+       "doc_id": 7876,
+       "preview": "http://localhost:8765/view/7876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7876&idx=0"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 15,
+      "columns": 4,
+      "headers": [
+       "Term",
+       "Definition",
+       "Applies To Sheet(s)",
+       "Source Reference"
+      ],
+      "link": {
+       "doc_id": 7876,
+       "preview": "http://localhost:8765/view/7876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7876&idx=1"
+      }
+     },
+     {
+      "name": "Source Inputs",
+      "rows": 11,
+      "columns": 11,
+      "headers": [
+       "Input ID",
+       "Input Category",
+       "Seller / Preparer",
+       "Customer",
+       "Source / Assumption Name",
+       "Source Reference",
+       "Period Start",
+       "Period End"
+      ],
+      "link": {
+       "doc_id": 7876,
+       "preview": "http://localhost:8765/view/7876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7876&idx=2"
+      }
+     },
+     {
+      "name": "Invoice Base Detail",
+      "rows": 47,
+      "columns": 13,
+      "headers": [
+       "Source Row ID",
+       "Seller",
+       "Customer",
+       "Contract Section",
+       "Invoice Date",
+       "Invoice Period Start",
+       "Invoice Period End",
+       "Invoice Type"
+      ],
+      "link": {
+       "doc_id": 7876,
+       "preview": "http://localhost:8765/view/7876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7876&idx=3"
+      }
+     },
+     {
+      "name": "Monthly Invoice Summary",
+      "rows": 11,
+      "columns": 11,
+      "headers": [
+       "Fiscal Period",
+       "Period Start",
+       "Period End",
+       "Seller",
+       "Customer",
+       "Covered Platform Fees",
+       "Helios Section 14.6 Credit Percentage",
+       "Tracked Credit Amount"
+      ],
+      "link": {
+       "doc_id": 7876,
+       "preview": "http://localhost:8765/view/7876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7876&idx=4"
+      }
+     },
+     {
+      "name": "Section 14.6 Credit Calc",
+      "rows": 7,
+      "columns": 12,
+      "headers": [
+       "Calculation Line",
+       "Seller",
+       "Customer",
+       "Contract Section",
+       "Period Start",
+       "Period End",
+       "Covered Platform Fees",
+       "Credit Percentage"
+      ],
+      "link": {
+       "doc_id": 7876,
+       "preview": "http://localhost:8765/view/7876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7876&idx=5"
+      }
+     },
+     {
+      "name": "Reserve Roll-Forward",
+      "rows": 13,
+      "columns": 13,
+      "headers": [
+       "Ledger Line ID",
+       "Ledger Date",
+       "Fiscal Period",
+       "Seller",
+       "Customer",
+       "Credit Program",
+       "Beginning Reserve Liability",
+       "Reserve Additions"
+      ],
+      "link": {
+       "doc_id": 7876,
+       "preview": "http://localhost:8765/view/7876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7876&idx=6"
+      }
+     },
+     {
+      "name": "Contra-Revenue Journal Entries",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Entry Date",
+       "Entry Description",
+       "Seller",
+       "Customer",
+       "Contract Section",
+       "Account Name",
+       "Debit Amount",
+       "Credit Amount"
+      ],
+      "link": {
+       "doc_id": 7876,
+       "preview": "http://localhost:8765/view/7876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7876&idx=7"
+      }
+     },
+     {
+      "name": "FY2024 Forecast Handoff",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "Handoff Line ID",
+       "Forecast Source",
+       "Effective Date",
+       "Provider / Customer",
+       "Offering / Credit Program",
+       "Forecast Metric",
+       "Rate / Percentage",
+       "FY2024 Q1 Amount"
+      ],
+      "link": {
+       "doc_id": 7876,
+       "preview": "http://localhost:8765/view/7876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7876&idx=8"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 14,
+      "columns": 8,
+      "headers": [
+       "Check ID",
+       "Metric",
+       "Primary Sheet",
+       "Primary Value",
+       "Supporting Sheet",
+       "Supporting Value",
+       "Variance",
+       "Check Formula"
+      ],
+      "link": {
+       "doc_id": 7876,
+       "preview": "http://localhost:8765/view/7876",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7876&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 7880,
+    "file_name": "fy2023-nimbus-capacity-order-credits-and-refund-reserve-ledger.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 20,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7880,
+       "preview": "http://localhost:8765/view/7880",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7880&idx=0"
+      }
+     },
+     {
+      "name": "Posting Summary",
+      "rows": 8,
+      "columns": 12,
+      "headers": [
+       "As-of Date",
+       "Seller / Revenue-Accounting Preparer",
+       "Hyperscaler Partner / Customer",
+       "Agreement Reference",
+       "Source Category",
+       "Dedicated Capacity Order ID",
+       "Credit or Reserve Description",
+       "Amount USD"
+      ],
+      "link": {
+       "doc_id": 7880,
+       "preview": "http://localhost:8765/view/7880",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7880&idx=1"
+      }
+     },
+     {
+      "name": "Capacity Order Credits",
+      "rows": 38,
+      "columns": 16,
+      "headers": [
+       "Ledger Line ID",
+       "As-of Date",
+       "Seller / Revenue-Accounting Preparer",
+       "Hyperscaler Partner / Customer",
+       "Agreement Reference",
+       "Schedule Reference",
+       "Dedicated Capacity Order ID",
+       "Order Description"
+      ],
+      "link": {
+       "doc_id": 7880,
+       "preview": "http://localhost:8765/view/7880",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7880&idx=2"
+      }
+     },
+     {
+      "name": "SLA Service Credits",
+      "rows": 22,
+      "columns": 14,
+      "headers": [
+       "SLA Credit Line ID",
+       "As-of Date",
+       "Seller / Revenue-Accounting Preparer",
+       "Hyperscaler Partner / Customer",
+       "Agreement Reference",
+       "Program",
+       "Related Dedicated Capacity Order IDs",
+       "Credit Description"
+      ],
+      "link": {
+       "doc_id": 7880,
+       "preview": "http://localhost:8765/view/7880",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7880&idx=3"
+      }
+     },
+     {
+      "name": "Refund Reserve",
+      "rows": 11,
+      "columns": 16,
+      "headers": [
+       "Reserve Line ID",
+       "As-of Date",
+       "Seller / Revenue-Accounting Preparer",
+       "Hyperscaler Partner / Customer",
+       "Agreement Reference",
+       "Reserve Category",
+       "Balance Type",
+       "Beginning Balance USD"
+      ],
+      "link": {
+       "doc_id": 7880,
+       "preview": "http://localhost:8765/view/7880",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7880&idx=4"
+      }
+     },
+     {
+      "name": "Journal Entry Detail",
+      "rows": 119,
+      "columns": 16,
+      "headers": [
+       "Journal Entry Reference",
+       "Line Number",
+       "Entry Date",
+       "Accounting Period",
+       "Seller / Revenue-Accounting Preparer",
+       "Hyperscaler Partner / Customer",
+       "Agreement Reference",
+       "Source Ledger"
+      ],
+      "link": {
+       "doc_id": 7880,
+       "preview": "http://localhost:8765/view/7880",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7880&idx=5"
+      }
+     },
+     {
+      "name": "Order Schedule Mapping",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Schedule As-of Date",
+       "Agreement Reference",
+       "Schedule Title",
+       "Program",
+       "Dedicated Capacity Order ID",
+       "Order Description",
+       "Order Remaining Amount USD",
+       "Scheduled End Date"
+      ],
+      "link": {
+       "doc_id": 7880,
+       "preview": "http://localhost:8765/view/7880",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7880&idx=6"
+      }
+     },
+     {
+      "name": "Account Classification",
+      "rows": 20,
+      "columns": 9,
+      "headers": [
+       "Posting Category",
+       "Dedicated Capacity Order ID",
+       "Account Name",
+       "Account Classification",
+       "Normal Balance",
+       "Applies To Amount USD",
+       "Included in Contra-Revenue Posting Total",
+       "Refund Liability Presentation"
+      ],
+      "link": {
+       "doc_id": 7880,
+       "preview": "http://localhost:8765/view/7880",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7880&idx=7"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 28,
+      "columns": 7,
+      "headers": [
+       "Reconciliation Item",
+       "Source Formula / Source Sheet",
+       "Expected Amount USD",
+       "Calculated Amount USD",
+       "Difference USD",
+       "Count",
+       "As-of Date"
+      ],
+      "link": {
+       "doc_id": 7880,
+       "preview": "http://localhost:8765/view/7880",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7880&idx=8"
+      }
+     },
+     {
+      "name": "Field Dictionary",
+      "rows": 51,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Field Type",
+       "Permitted / Source Value",
+       "Applies To Sheet(s)",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 7880,
+       "preview": "http://localhost:8765/view/7880",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7880&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7876,
+   "file_name": "fy2023-helios-platform-fee-credit-reserve-ledger.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization/fy2023-helios-platform-fee-credit-reserve-ledger.xlsx",
+   "preview": "http://localhost:8765/view/7876"
+  },
+  {
+   "doc_id": 7880,
+   "file_name": "fy2023-nimbus-capacity-order-credits-and-refund-reserve-ledger.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization/fy2023-nimbus-capacity-order-credits-and-refund-reserve-ledger.xlsx",
+   "preview": "http://localhost:8765/view/7880"
+  }
+ ],
+ "search_text": "reserve ledger enterprise-software-diversification 3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization 2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization” share the phrase “reserve ledger”. Companies named in many of them: Novavault Systems, Inc. Sheets they share: Reconciliation. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-helios-platform-fee-credit-reserve-ledger.xlsx stands out for helios, platform, invoice, base. field text value date number source location workbook title credit Novavault Systems, Inc."
+}

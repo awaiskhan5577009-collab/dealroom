@@ -1,0 +1,698 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/2-0-financial-information-2-4-cash-working-capital-and-debt-like-items/control",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items",
+ "cluster_phrase": "control",
+ "cluster_slug": "control",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 xlsx) in “2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items” share the phrase “control”. Companies named in many of them: Sentinel Cloud Security, Inc. They contain 13 dollar amounts, from $1.1M to $75.0M, and 1 percentages. 3 tables in 1 document. 1 workbooks with 44 formulas (19 agree with the number beside them, 0 differ). They differ in their subject matter: for example deposit-account-control-agreement-svb-operating-and-collater stands out for account, bank, secured, accounts.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "july",
+   "sentinel",
+   "cloud",
+   "security",
+   "delaware",
+   "corporation",
+   "effective",
+   "date",
+   "schedules",
+   "reference"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 26167,
+   "largest": 80061
+  },
+  "per_document": [
+   {
+    "doc_id": 3740,
+    "file_name": "deposit-account-control-agreement-svb-operating-and-collateral-account.docx",
+    "date": null,
+    "distinct_terms": [
+     "account",
+     "bank",
+     "secured",
+     "accounts",
+     "holder",
+     "activation",
+     "instructions",
+     "credit"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Execution Copy",
+      "Article I — Definitions; Interpretation; Capacity of SVB/Coastal Pacific",
+      "Section 1.01",
+      "Section 1.02"
+     ],
+     "numbers": [
+      "$75,000,000",
+      "$75,000,000",
+      "$3,500,000",
+      "$3,500,000"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 3760,
+    "file_name": "sentinel-india-phantom-sar-change-of-control-payment-schedule.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "plan",
+     "shadow",
+     "text",
+     "share",
+     "batch",
+     "phantom",
+     "india",
+     "shares"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud India Private Limited",
+      "Helios Cloud Holdings, Inc."
+     ],
+     "sheets": [
+      "Cover & Control",
+      "Party Directory",
+      "Plan Summary",
+      "Grant Batch Register"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 13,
+   "percent": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$75,000,000",
+    "context": "The related credit facility is a $75,000,000 senior secured revolving credit facility made available to Sentinel Cloud Security, Inc. by Silicon Valley Bank, a division of Coastal Pacific Bancorp. The effective date of t",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%2275000000%22",
+     "line": 6
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$75,000,000",
+    "context": "Sentinel Cloud Security, Inc., as Borrower, and Silicon Valley Bank, a division of Coastal Pacific Bancorp, as Lender and Administrative Agent, have entered into the Revolving Credit and Security Agreement No. CPBC-RCF-2",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%2275000000%22",
+     "line": 236
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$75,000,000",
+    "context": "“Obligations” has the meaning given in the Credit Agreement and includes all present and future debts, liabilities and obligations of Sentinel Cloud Security, Inc. to Lender or Administrative Agent under the Loan Documen",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%2275000000%22",
+     "line": 269
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,500,000",
+    "context": "Sentinel Cloud Security, Inc. is required to maintain an SVB/Coastal Pacific compensating balance of $3,500,000 in the account identified on Schedule B. The compensating balance is part of the Collateral and remains subj",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%223500000%22",
+     "line": 244
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,500,000",
+    "context": "“Compensating Balance” means the minimum SVB/Coastal Pacific deposit balance of $3,500,000 required to be maintained by Account Holder in the Compensating Balance Account identified on Schedule B.",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%223500000%22",
+     "line": 261
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,500,000",
+    "context": "“Compensating Balance Account” means the Covered Account identified on Schedule B as the account in which the $3,500,000 Compensating Balance is maintained.",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%223500000%22",
+     "line": 262
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,500,000",
+    "context": "Account Holder must maintain a compensating balance of $3,500,000 with Silicon Valley Bank, a division of Coastal Pacific Bancorp. The Compensating Balance is held in the Compensating Balance Account listed on Schedule B",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%223500000%22",
+     "line": 295
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,500,000,",
+    "context": "Before activation, Account Holder may not withdraw or transfer funds from the Compensating Balance Account if the withdrawal or transfer would reduce the balance in that account below $3,500,000, except with Secured Part",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%223500000%22",
+     "line": 297
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,500,000",
+    "context": "9.  implementing separate treatment for the Compensating Balance Account, including blocking or applying the $3,500,000 Compensating Balance.",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%223500000%22",
+     "line": 347
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,500,000",
+    "context": "Account Holder will maintain the $3,500,000 Compensating Balance in the Compensating Balance Account unless Secured Party agrees otherwise in writing. Account Holder will not withdraw, transfer or otherwise reduce the ba",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%223500000%22",
+     "line": 406
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,500,000",
+    "context": "$3,500,000",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%223500000%22",
+     "line": 575
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$3,500,000",
+    "context": "•  [ ] Block the Compensating Balance Account and preserve or apply the $3,500,000 Compensating Balance as instructed.",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%223500000%22",
+     "line": 623
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "1.50%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$1.1M",
+   "$75.0M"
+  ]
+ },
+ "tables": {
+  "count": 3,
+  "documents_with_tables": 1,
+  "largest": [
+   {
+    "doc_id": 3740,
+    "file_name": "deposit-account-control-agreement-svb-operating-and-collateral-account.docx",
+    "table_index": 0,
+    "rows": 80,
+    "columns": 3,
+    "header": [
+     "Section",
+     "Description",
+     "Page"
+    ],
+    "first_rows": [
+     [
+      "",
+      "Preamble",
+      "1"
+     ],
+     [
+      "",
+      "Recitals",
+      "1"
+     ]
+    ],
+    "introduced_by": "Table of Contents",
+    "summary": "80 rows x 3 columns: Section, Description, Page",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%22Section%22"
+    }
+   },
+   {
+    "doc_id": 3740,
+    "file_name": "deposit-account-control-agreement-svb-operating-and-collateral-account.docx",
+    "table_index": 1,
+    "rows": 7,
+    "columns": 6,
+    "header": [
+     "Account Name",
+     "Account Type",
+     "Masked Account Number",
+     "Purpose",
+     "Control Status",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Sentinel Cloud Security, Inc. — Primary Operating ",
+      "Demand deposit account",
+      "XXXXXX3104",
+      "Main operating account for corporate receipts and ",
+      "Controlled account",
+      "Ordinary-course access before activation; exclusiv"
+     ],
+     [
+      "Sentinel Cloud Security, Inc. — Customer Collectio",
+      "Demand deposit / collections account",
+      "XXXXXX7719",
+      "Receipt of customer payments and subscription coll",
+      "Controlled account",
+      "Deposits and incoming credits accepted before and "
+     ]
+    ],
+    "introduced_by": "This Schedule A identifies the Covered Accounts maintained by Sentinel Cloud Security, Inc. with Silicon Valley Bank, a division of Coastal ",
+    "summary": "7 rows x 6 columns: Account Name, Account Type, Masked Account Number, Purpose, Control Status, Notes",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%22Account+Name%22"
+    }
+   },
+   {
+    "doc_id": 3740,
+    "file_name": "deposit-account-control-agreement-svb-operating-and-collateral-account.docx",
+    "table_index": 2,
+    "rows": 6,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Description"
+    ],
+    "first_rows": [
+     [
+      "Account name",
+      "Sentinel Cloud Security, Inc. — Collateral Reserve"
+     ],
+     [
+      "Account type",
+      "Deposit reserve account"
+     ]
+    ],
+    "introduced_by": "This Schedule B identifies the Compensating Balance Account and the required Compensating Balance maintained with Silicon Valley Bank, a div",
+    "summary": "6 rows x 2 columns: Item, Description",
+    "link": {
+     "doc_id": 3740,
+     "preview": "http://localhost:8765/view/3740?q=%22Item%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 44,
+  "formula_status": {
+   "computed": 11,
+   "ok": 19,
+   "text": 3,
+   "unsupported": 11
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 3758,
+    "refs": 6,
+    "link": {
+     "doc_id": 3758,
+     "preview": "http://localhost:8765/view/3758"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 3760,
+    "file_name": "sentinel-india-phantom-sar-change-of-control-payment-schedule.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover & Control",
+      "rows": 29,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Location",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=0"
+      }
+     },
+     {
+      "name": "Party Directory",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Party Name",
+       "Short Name",
+       "Party Role",
+       "Entity Type",
+       "Jurisdiction",
+       "Parent",
+       "Identifier Type",
+       "Identifier Value"
+      ],
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=1"
+      }
+     },
+     {
+      "name": "Plan Summary",
+      "rows": 17,
+      "columns": 6,
+      "headers": [
+       "Plan / Term Category",
+       "Plan / Term Item",
+       "Value",
+       "Applies To",
+       "Source / Cross-Reference",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=2"
+      }
+     },
+     {
+      "name": "Grant Batch Register",
+      "rows": 4,
+      "columns": 12,
+      "headers": [
+       "Grant Batch Date",
+       "Plan Name",
+       "Plan Sponsor",
+       "Award Instrument",
+       "Shadow Shares Outstanding",
+       "Base Price Per Shadow Share",
+       "Per Share Merger Consideration",
+       "Per-Shadow Share Spread"
+      ],
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=3"
+      }
+     },
+     {
+      "name": "Payment Calculation",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Line No.",
+       "Calculation Step",
+       "Input / Formula Label",
+       "Value",
+       "Formula / Arithmetic (formula text)",
+       "Displayed Result",
+       "Source / Cross-Reference"
+      ],
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=4"
+      }
+     },
+     {
+      "name": "Transaction Expense Tie-Out",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Schedule / Statement",
+       "Line Item",
+       "Amount",
+       "Treatment",
+       "Source / Cross-Reference",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=5"
+      }
+     },
+     {
+      "name": "Agreement References",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Reference Type",
+       "Agreement Section / Schedule",
+       "Reference Topic",
+       "Referenced Value / Statement",
+       "Workbook Sheet Using Reference",
+       "Workbook Field / Line"
+      ],
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=6"
+      }
+     },
+     {
+      "name": "Payment Timing",
+      "rows": 3,
+      "columns": 7,
+      "headers": [
+       "Trigger Event",
+       "Reference Company",
+       "Trigger Date",
+       "Payment Timing Provision",
+       "Payment Due Date Formula (formula text)",
+       "Payment Due Date",
+       "Source / Cross-Reference"
+      ],
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=7"
+      }
+     },
+     {
+      "name": "Reconciliation Checks",
+      "rows": 17,
+      "columns": 7,
+      "headers": [
+       "Check Category",
+       "Check Name",
+       "Formula / Rule (formula text)",
+       "Expected Result",
+       "Workbook Result",
+       "Status",
+       "Workbook Location Tested"
+      ],
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=8"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 21,
+      "columns": 6,
+      "headers": [
+       "Field Name",
+       "Applies To Sheet",
+       "Expected Data Type",
+       "Allowed / Derived Values",
+       "Formula / Rule (formula/text)",
+       "Example Value"
+      ],
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=9"
+      }
+     },
+     {
+      "name": "Print View",
+      "rows": 30,
+      "columns": 5,
+      "headers": [
+       "Section",
+       "Line Item",
+       "Displayed Value",
+       "Linked Source Sheet",
+       "Linked Source Row / Field"
+      ],
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 11,
+     "ok": 19,
+     "text": 3,
+     "unsupported": 11
+    },
+    "formulas": [
+     {
+      "sheet": "Payment Calculation",
+      "sheet_index": 4,
+      "cell": "E2",
+      "formula": "=97.56097561",
+      "status": "ok",
+      "result": "97.561",
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=4"
+      }
+     },
+     {
+      "sheet": "Payment Calculation",
+      "sheet_index": 4,
+      "cell": "E3",
+      "formula": "=1.00",
+      "status": "ok",
+      "result": "1",
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=4"
+      }
+     },
+     {
+      "sheet": "Payment Calculation",
+      "sheet_index": 4,
+      "cell": "E4",
+      "formula": "=97.56097561-1.00",
+      "status": "ok",
+      "result": "96.561",
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=4"
+      }
+     },
+     {
+      "sheet": "Payment Calculation",
+      "sheet_index": 4,
+      "cell": "E5",
+      "formula": "=210000",
+      "status": "ok",
+      "result": "210000 (210,000)",
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=4"
+      }
+     },
+     {
+      "sheet": "Payment Calculation",
+      "sheet_index": 4,
+      "cell": "E6",
+      "formula": "=140000",
+      "status": "ok",
+      "result": "140000 (140,000)",
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=4"
+      }
+     },
+     {
+      "sheet": "Payment Calculation",
+      "sheet_index": 4,
+      "cell": "E7",
+      "formula": "=210000+140000",
+      "status": "ok",
+      "result": "350000 (350,000)",
+      "link": {
+       "doc_id": 3760,
+       "preview": "http://localhost:8765/view/3760",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=3760&idx=4"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 3740,
+   "file_name": "deposit-account-control-agreement-svb-operating-and-collateral-account.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items/deposit-account-control-agreement-svb-operating-and-collateral-account.docx",
+   "preview": "http://localhost:8765/view/3740"
+  },
+  {
+   "doc_id": 3760,
+   "file_name": "sentinel-india-phantom-sar-change-of-control-payment-schedule.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items/sentinel-india-phantom-sar-change-of-control-payment-schedule.xlsx",
+   "preview": "http://localhost:8765/view/3760"
+  }
+ ],
+ "search_text": "control cybersecurity-tuck-in 2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items 2 documents (1 docx, 1 xlsx) in “2.0 Financial Information/2.4 Cash Working Capital and Debt-Like Items” share the phrase “control”. Companies named in many of them: Sentinel Cloud Security, Inc. They contain 13 dollar amounts, from $1.1M to $75.0M, and 1 percentages. 3 tables in 1 document. 1 workbooks with 44 formulas (19 agree with the number beside them, 0 differ). They differ in their subject matter: for example deposit-account-control-agreement-svb-operating-and-collater stands out for account, bank, secured, accounts. july sentinel cloud security delaware corporation effective date schedules reference Sentinel Cloud Security, Inc."
+}

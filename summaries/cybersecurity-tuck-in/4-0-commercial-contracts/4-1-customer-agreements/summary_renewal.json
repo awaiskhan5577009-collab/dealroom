@@ -1,0 +1,488 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/4-0-commercial-contracts-4-1-customer-agreements/renewal",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "4.0 Commercial Contracts/4.1 Customer Agreements",
+ "cluster_phrase": "renewal",
+ "cluster_slug": "renewal",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “4.0 Commercial Contracts/4.1 Customer Agreements” share the phrase “renewal”. They contain 21 dollar amounts, from $64,750 to $989,750, and 19 percentages. 7 tables in 2 documents; a layout with columns item, detail repeats in 2 documents. They differ in their subject matter: for example borealis-retail-group-renewal-price-hold-letter.docx stands out for enterprise, retail, borealis, hold.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "price",
+   "letter",
+   "customer",
+   "side",
+   "concession",
+   "effective",
+   "date",
+   "november",
+   "supplier",
+   "sentinel"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 19516,
+   "largest": 21347
+  },
+  "per_document": [
+   {
+    "doc_id": 4200,
+    "file_name": "borealis-retail-group-renewal-price-hold-letter.docx",
+    "date": null,
+    "distinct_terms": [
+     "enterprise",
+     "retail",
+     "borealis",
+     "hold",
+     "group",
+     "standard",
+     "december",
+     "january"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: November 22, 2024",
+      "1. Background and Purpose",
+      "2. Definitions and Incorporated Terms",
+      "3. Renewal Term Covered by Price Hold"
+     ],
+     "numbers": [
+      "$925,000",
+      "7%",
+      "$925,000",
+      "$925,000"
+     ],
+     "companies": [
+      "Sentinel Cloud Security, Inc.",
+      "Borealis Retail Group Inc."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 4389,
+    "file_name": "seaboard-telecom-early-renewal-incentive-letter.docx",
+    "date": null,
+    "distinct_terms": [
+     "early",
+     "seaboard",
+     "protected",
+     "emea",
+     "cnapp",
+     "telecom",
+     "deadline",
+     "signature"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Attention: Oliver Grant",
+      "1. Defined Terms",
+      "2. Existing Subscription Fee Baseline",
+      "STP-SCS-UK-2023-0188"
+     ],
+     "numbers": [
+      "8%",
+      "8%",
+      "8%",
+      "8%"
+     ],
+     "companies": [
+      "Sentinel Cloud UK Ltd."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 21,
+   "percent": 19,
+   "quantity": 3
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$989,750",
+    "context": "For clarity, a 7% uplift on $925,000 would equal $64,750. If that uplift were applied, the uplifted amount would be $989,750. Sentinel Cloud Security, Inc. is waiving that uplift for the Renewal Term, so the renewal fee ",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22989750%22",
+     "line": 86
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$989,750",
+    "context": "Sentinel Cloud Security, Inc. will not invoice Borealis Retail Group Inc. for the waived 7% uplift for the Renewal Term. The invoice or invoices issued for the Renewal Term should therefore reflect Annual Subscription Fe",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22989750%22",
+     "line": 90
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$989,750",
+    "context": "$989,750",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22989750%22",
+     "line": 181
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$925,000",
+    "context": "5.  “Annual Subscription Fees” means $925,000 for the Renewal Term.",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22925000%22",
+     "line": 25
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$925,000",
+    "context": "Borealis’s annual subscription fees for the Renewal Term are $925,000. This $925,000 amount applies to the Renewal Term of January 1, 2025 through December 31, 2025 and is the annual subscription fee for Borealis Retail ",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22925000%22",
+     "line": 67
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$925,000",
+    "context": "$925,000",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22925000%22",
+     "line": 76
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$925,000",
+    "context": "The annual subscription fees will remain at $925,000 for the Renewal Term. Sentinel Cloud Security, Inc. will not increase the Annual Subscription Fees for the Renewal Term by applying the Standard Renewal Uplift.",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22925000%22",
+     "line": 85
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$925,000",
+    "context": "For clarity, a 7% uplift on $925,000 would equal $64,750. If that uplift were applied, the uplifted amount would be $989,750. Sentinel Cloud Security, Inc. is waiving that uplift for the Renewal Term, so the renewal fee ",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22925000%22",
+     "line": 86
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$925,000",
+    "context": "Sentinel Cloud Security, Inc. will not invoice Borealis Retail Group Inc. for the waived 7% uplift for the Renewal Term. The invoice or invoices issued for the Renewal Term should therefore reflect Annual Subscription Fe",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22925000%22",
+     "line": 90
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$925,000",
+    "context": "The parties will continue to administer the subscription services during the Renewal Term in accordance with enterprise subscription BRG-SCS-2023-0446, except that the Annual Subscription Fees for the Renewal Term will b",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22925000%22",
+     "line": 113
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$925,000",
+    "context": "Invoices for the Renewal Term should reflect annual subscription fees of $925,000. Sentinel Cloud Security, Inc. will use commercially reasonable efforts to ensure that the applicable renewal invoice references this Bore",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22925000%22",
+     "line": 115
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$925,000,",
+    "context": "The parties intend the renewal invoice to be issued at the price-held amount of $925,000, without inclusion of the waived 7% Standard Renewal Uplift. No separate credit memo is required if the renewal invoice is issued a",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22925000%22",
+     "line": 116
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "7%",
+    "occurrences": 10
+   },
+   {
+    "text": "8%",
+    "occurrences": 9
+   }
+  ],
+  "dollar_range": [
+   "$64,750",
+   "$989,750"
+  ]
+ },
+ "tables": {
+  "count": 7,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 4200,
+    "file_name": "borealis-retail-group-renewal-price-hold-letter.docx",
+    "table_index": 2,
+    "rows": 14,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Summary"
+    ],
+    "first_rows": [
+     [
+      "Supplier",
+      "Sentinel Cloud Security, Inc."
+     ],
+     [
+      "Customer",
+      "Borealis Retail Group Inc."
+     ]
+    ],
+    "introduced_by": "This Schedule 1 summarizes the renewal price-hold concession documented in this Borealis Retail Group Renewal Price Hold Letter.",
+    "summary": "14 rows x 2 columns: Item, Summary",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 4389,
+    "file_name": "seaboard-telecom-early-renewal-incentive-letter.docx",
+    "table_index": 3,
+    "rows": 14,
+    "columns": 2,
+    "header": [
+     "Commercial Term",
+     "Summary"
+    ],
+    "first_rows": [
+     [
+      "Letter title",
+      "Seaboard Telecom Early Renewal Incentive Letter"
+     ],
+     [
+      "Effective Date",
+      "October 30, 2024"
+     ]
+    ],
+    "introduced_by": "This Schedule 1 summarizes the principal commercial terms of the Seaboard Telecom Early Renewal Incentive Letter for convenience.",
+    "summary": "14 rows x 2 columns: Commercial Term, Summary",
+    "link": {
+     "doc_id": 4389,
+     "preview": "http://localhost:8765/view/4389?q=%22Commercial+Term%22"
+    }
+   },
+   {
+    "doc_id": 4200,
+    "file_name": "borealis-retail-group-renewal-price-hold-letter.docx",
+    "table_index": 0,
+    "rows": 7,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Detail"
+    ],
+    "first_rows": [
+     [
+      "Customer",
+      "Borealis Retail Group Inc."
+     ],
+     [
+      "Supplier",
+      "Sentinel Cloud Security, Inc."
+     ]
+    ],
+    "introduced_by": "For administrative convenience, the price-hold coverage is summarized below:",
+    "summary": "7 rows x 2 columns: Item, Detail",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 4200,
+    "file_name": "borealis-retail-group-renewal-price-hold-letter.docx",
+    "table_index": 1,
+    "rows": 7,
+    "columns": 2,
+    "header": [
+     "Fee Item",
+     "Renewal Treatment"
+    ],
+    "first_rows": [
+     [
+      "Contract",
+      "enterprise subscription BRG-SCS-2023-0446"
+     ],
+     [
+      "Renewal Term",
+      "January 1, 2025 through December 31, 2025"
+     ]
+    ],
+    "introduced_by": "The parties acknowledge that this renewal pricing reflects Sentinel Cloud Security, Inc.’s price-hold concession for the Renewal Term. The a",
+    "summary": "7 rows x 2 columns: Fee Item, Renewal Treatment",
+    "link": {
+     "doc_id": 4200,
+     "preview": "http://localhost:8765/view/4200?q=%22Fee+Item%22"
+    }
+   },
+   {
+    "doc_id": 4389,
+    "file_name": "seaboard-telecom-early-renewal-incentive-letter.docx",
+    "table_index": 0,
+    "rows": 7,
+    "columns": 2,
+    "header": [
+     "Item",
+     "Detail"
+    ],
+    "first_rows": [
+     [
+      "Customer",
+      "Seaboard Telecom plc"
+     ],
+     [
+      "Supplier",
+      "Sentinel Cloud UK Ltd."
+     ]
+    ],
+    "introduced_by": "For purposes of calculating the early-renewal incentive and renewal price protection described in this letter, the parties acknowledge that ",
+    "summary": "7 rows x 2 columns: Item, Detail",
+    "link": {
+     "doc_id": 4389,
+     "preview": "http://localhost:8765/view/4389?q=%22Item%22"
+    }
+   },
+   {
+    "doc_id": 4389,
+    "file_name": "seaboard-telecom-early-renewal-incentive-letter.docx",
+    "table_index": 2,
+    "rows": 7,
+    "columns": 2,
+    "header": [
+     "Invoice Treatment Item",
+     "Detail"
+    ],
+    "first_rows": [
+     [
+      "Agreement reference",
+      "STP-SCS-UK-2023-0188"
+     ],
+     [
+      "Annual Subscription Fees before discount",
+      "£720,000"
+     ]
+    ],
+    "introduced_by": "Invoices for the renewed subscription should reflect the applicable annual subscription fee and any Early-Renewal Discount if earned. If the",
+    "summary": "7 rows x 2 columns: Invoice Treatment Item, Detail",
+    "link": {
+     "doc_id": 4389,
+     "preview": "http://localhost:8765/view/4389?q=%22Invoice+Treatment+Item%22"
+    }
+   },
+   {
+    "doc_id": 4389,
+    "file_name": "seaboard-telecom-early-renewal-incentive-letter.docx",
+    "table_index": 1,
+    "rows": 5,
+    "columns": 2,
+    "header": [
+     "Calculation Item",
+     "Amount or Percentage"
+    ],
+    "first_rows": [
+     [
+      "Annual Subscription Fees before discount",
+      "£720,000"
+     ],
+     [
+      "Early-Renewal Discount",
+      "8%"
+     ]
+    ],
+    "introduced_by": "The Early-Renewal Discount will be calculated against the Annual Subscription Fees baseline of £720,000.",
+    "summary": "5 rows x 2 columns: Calculation Item, Amount or Percentage",
+    "link": {
+     "doc_id": 4389,
+     "preview": "http://localhost:8765/view/4389?q=%22Calculation+Item%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": [
+   {
+    "header": [
+     "item",
+     "detail"
+    ],
+    "documents": 2
+   }
+  ]
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 4200,
+   "file_name": "borealis-retail-group-renewal-price-hold-letter.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/4.0 Commercial Contracts/4.1 Customer Agreements/borealis-retail-group-renewal-price-hold-letter.docx",
+   "preview": "http://localhost:8765/view/4200"
+  },
+  {
+   "doc_id": 4389,
+   "file_name": "seaboard-telecom-early-renewal-incentive-letter.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/4.0 Commercial Contracts/4.1 Customer Agreements/seaboard-telecom-early-renewal-incentive-letter.docx",
+   "preview": "http://localhost:8765/view/4389"
+  }
+ ],
+ "search_text": "renewal cybersecurity-tuck-in 4.0 Commercial Contracts/4.1 Customer Agreements 2 documents (2 docx) in “4.0 Commercial Contracts/4.1 Customer Agreements” share the phrase “renewal”. They contain 21 dollar amounts, from $64,750 to $989,750, and 19 percentages. 7 tables in 2 documents; a layout with columns item, detail repeats in 2 documents. They differ in their subject matter: for example borealis-retail-group-renewal-price-hold-letter.docx stands out for enterprise, retail, borealis, hold. price letter customer side concession effective date november supplier sentinel"
+}

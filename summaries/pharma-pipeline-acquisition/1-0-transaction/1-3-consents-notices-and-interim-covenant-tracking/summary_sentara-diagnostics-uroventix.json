@@ -1,0 +1,232 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/1-0-transaction-1-3-consents-notices-and-interim-covenant-tracking/sentara-diagnostics-uroventix",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking",
+ "cluster_phrase": "sentara diagnostics uroventix",
+ "cluster_slug": "sentara-diagnostics-uroventix",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "eml": 3
+ },
+ "summary": {
+  "text": "3 documents (3 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “sentara diagnostics uroventix”. They run from 2023-05-10 to 2023-08-02. Companies named in many of them: Sentara Diagnostics Corp., Kestrel Biotherapeutics, Inc., Corvantis Ridgeline Sub Inc., Corvantis Pharmaceuticals, Inc. Wording they share: “Kestrel requests Sentara's approval of the Corvantis transaction under Section 15.4.” They contain 1 dollar amounts, from $228 to $228, and 1 percentages. They differ in their subject matter: for example 2023-06-12-sentara-diagnostics-uroventix-assay-work-order-re stands out for support, work, order, regulatory.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "nectin",
+   "companion",
+   "diagnostic",
+   "request",
+   "message",
+   "kestrel",
+   "biotherapeutics",
+   "corp",
+   "corvantis"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Kestrel requests Sentara's approval of the Corvantis transaction under Section 15.4.",
+    "documents": 2,
+    "link": {
+     "doc_id": 23057,
+     "preview": "http://localhost:8765/view/23057?q=%22Kestrel+requests+Sentaras+approval+of+the+Corvantis+transact%22",
+     "line": 16
+    }
+   },
+   {
+    "text": "Kestrel currently expects closing to occur following satisfaction of antitrust conditions.",
+    "documents": 2,
+    "link": {
+     "doc_id": 23057,
+     "preview": "http://localhost:8765/view/23057?q=%22Kestrel+currently+expects+closing+to+occur+following+satisfa%22",
+     "line": 14
+    }
+   },
+   {
+    "text": "Emerald Ridge Tower, 900 Bellevue Way NE",
+    "documents": 2,
+    "link": {
+     "doc_id": 23057,
+     "preview": "http://localhost:8765/view/23057?q=%22Emerald+Ridge+Tower+900+Bellevue+Way+NE%22",
+     "line": 25
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Sentara Diagnostics Corp.",
+    "documents": 3
+   },
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 3
+   },
+   {
+    "name": "Corvantis Ridgeline Sub Inc.",
+    "documents": 3
+   },
+   {
+    "name": "Corvantis Pharmaceuticals, Inc.",
+    "documents": 3
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2023-05-10",
+   "2023-08-02"
+  ],
+  "size_chars": {
+   "smallest": 3121,
+   "largest": 6089
+  },
+  "per_document": [
+   {
+    "doc_id": 23057,
+    "file_name": "2023-05-10-sentara-diagnostics-uroventix-cdx-approval-request.eml",
+    "date": "2023-05-10",
+    "distinct_terms": [
+     "approval",
+     "transaction",
+     "form",
+     "written",
+     "bellevue",
+     "required"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "May 10, 2023"
+     ],
+     "numbers": [
+      "$228.00",
+      "100%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23060,
+    "file_name": "2023-06-12-sentara-diagnostics-uroventix-assay-work-order-request.eml",
+    "date": "2023-06-12",
+    "distinct_terms": [
+     "support",
+     "work",
+     "order",
+     "regulatory",
+     "development",
+     "amendment",
+     "data",
+     "drafting"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23114,
+    "file_name": "sentara-diagnostics-uroventix-approval-correspondence-2023-08-02.eml",
+    "date": "2023-08-02",
+    "distinct_terms": [
+     "approval",
+     "notice",
+     "support",
+     "days",
+     "transaction",
+     "data",
+     "prior",
+     "rights"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Legal Notices"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 1,
+   "percent": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "The transaction was signed on March 12, 2023 and is structured as a reverse triangular merger in which Corvantis Ridgeline Sub Inc. will merge with and into Kestrel, with Kestrel surviving as a wholly owned subsidiary of",
+    "link": {
+     "doc_id": 23057,
+     "preview": "http://localhost:8765/view/23057?q=%22228.00%22",
+     "line": 14
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "100%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$228",
+   "$228"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 23057,
+   "file_name": "2023-05-10-sentara-diagnostics-uroventix-cdx-approval-request.eml",
+   "type": "eml",
+   "date": "2023-05-10",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-05-10-sentara-diagnostics-uroventix-cdx-approval-request.eml",
+   "preview": "http://localhost:8765/view/23057"
+  },
+  {
+   "doc_id": 23060,
+   "file_name": "2023-06-12-sentara-diagnostics-uroventix-assay-work-order-request.eml",
+   "type": "eml",
+   "date": "2023-06-12",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-06-12-sentara-diagnostics-uroventix-assay-work-order-request.eml",
+   "preview": "http://localhost:8765/view/23060"
+  },
+  {
+   "doc_id": 23114,
+   "file_name": "sentara-diagnostics-uroventix-approval-correspondence-2023-08-02.eml",
+   "type": "eml",
+   "date": "2023-08-02",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/sentara-diagnostics-uroventix-approval-correspondence-2023-08-02.eml",
+   "preview": "http://localhost:8765/view/23114"
+  }
+ ],
+ "search_text": "sentara diagnostics uroventix pharma-pipeline-acquisition 1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking 3 documents (3 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “sentara diagnostics uroventix”. They run from 2023-05-10 to 2023-08-02. Companies named in many of them: Sentara Diagnostics Corp., Kestrel Biotherapeutics, Inc., Corvantis Ridgeline Sub Inc., Corvantis Pharmaceuticals, Inc. Wording they share: “Kestrel requests Sentara's approval of the Corvantis transaction under Section 15.4.” They contain 1 dollar amounts, from $228 to $228, and 1 percentages. They differ in their subject matter: for example 2023-06-12-sentara-diagnostics-uroventix-assay-work-order-re stands out for support, work, order, regulatory. subject nectin companion diagnostic request message kestrel biotherapeutics corp corvantis Sentara Diagnostics Corp. Kestrel Biotherapeutics, Inc. Corvantis Ridgeline Sub Inc. Corvantis Pharmaceuticals, Inc."
+}

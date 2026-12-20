@@ -1,0 +1,760 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/4-0-financial-information-4-1-financial-statements-audit-and-non-gaap-reporting/management-non-gaap",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting",
+ "cluster_phrase": "management non gaap",
+ "cluster_slug": "management-non-gaap",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting” share the phrase “management non gaap”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC, Confetti Mobile Ltd. 2 workbooks with 461 formulas (323 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-management-non-gaap-ebitda-reconciliation-support.xls stands out for workpapers, files, monthly, reduction.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "index",
+   "field",
+   "text",
+   "value",
+   "reference",
+   "sheet",
+   "workbook",
+   "title",
+   "ebitda",
+   "reconciliation"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Vermillion Publishing LLC",
+    "documents": 2
+   },
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Studios LLC",
+    "documents": 2
+   },
+   {
+    "name": "Confetti Mobile Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Line item",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Cost center",
+    "workbooks": 2
+   },
+   {
+    "name": "Category",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 85223,
+   "largest": 136540
+  },
+  "per_document": [
+   {
+    "doc_id": 11911,
+    "file_name": "fy2022-management-non-gaap-ebitda-reconciliation-support.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "workpapers",
+     "files",
+     "monthly",
+     "reduction",
+     "additions",
+     "capitalized",
+     "subset",
+     "rollup"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Helion Ridge Web Services Inc.",
+      "Yamato Interactive Corporation"
+     ],
+     "sheets": [
+      "00 Cover_Index",
+      "01_Mgmt_NonGAAP_Recon",
+      "02_Addback_Reduction_Summary",
+      "03_Workplace_Remediation"
+     ]
+    }
+   },
+   {
+    "doc_id": 11929,
+    "file_name": "palisade-fy2022-adjusted-ebitda-and-management-non-gaap-reconciliation.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "posted",
+     "quality",
+     "earnings",
+     "label",
+     "journal",
+     "rollforward",
+     "adjustment",
+     "addbacks"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Title_Page",
+      "01_Metadata_Index",
+      "02_Executive_Summary",
+      "03_GAAP_Results"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 461,
+  "formula_status": {
+   "computed": 98,
+   "ok": 323,
+   "text": 29,
+   "unsupported": 11
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 11911,
+    "file_name": "fy2022-management-non-gaap-ebitda-reconciliation-support.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "00 Cover_Index",
+      "rows": 36,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference Sheet",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 11911,
+       "preview": "http://localhost:8765/view/11911",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11911&idx=0"
+      }
+     },
+     {
+      "name": "01_Mgmt_NonGAAP_Recon",
+      "rows": 32,
+      "columns": 7,
+      "headers": [
+       "Line ID",
+       "Presentation section",
+       "Line item",
+       "FY2022 amount $mm",
+       "Presentation source",
+       "Formula / tie-out (formula/text)",
+       "Source detail sheet"
+      ],
+      "link": {
+       "doc_id": 11911,
+       "preview": "http://localhost:8765/view/11911",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11911&idx=1"
+      }
+     },
+     {
+      "name": "02_Addback_Reduction_Summary",
+      "rows": 18,
+      "columns": 7,
+      "headers": [
+       "Add-back category",
+       "Management add-back $mm",
+       "Reduction component $mm",
+       "Carryforward amount after listed reduction $mm",
+       "Reduction detail",
+       "Source detail sheet",
+       "Formula / tie-out (formula/text)"
+      ],
+      "link": {
+       "doc_id": 11911,
+       "preview": "http://localhost:8765/view/11911",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11911&idx=2"
+      }
+     },
+     {
+      "name": "03_Workplace_Remediation",
+      "rows": 64,
+      "columns": 10,
+      "headers": [
+       "Cost center",
+       "Cost-center grouping",
+       "Expense classification",
+       "Entity",
+       "FY2022 GL amount $mm",
+       "Management add-back category",
+       "Reduction subset flag",
+       "FY2023 active budget $mm"
+      ],
+      "link": {
+       "doc_id": 11911,
+       "preview": "http://localhost:8765/view/11911",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11911&idx=3"
+      }
+     },
+     {
+      "name": "04_Cloud_Transition",
+      "rows": 28,
+      "columns": 8,
+      "headers": [
+       "Line ID",
+       "Vendor / population",
+       "Cost type",
+       "Description",
+       "FY2022 amount $mm",
+       "Management add-back category",
+       "Source workpaper",
+       "Formula / tie-out (formula/text)"
+      ],
+      "link": {
+       "doc_id": 11911,
+       "preview": "http://localhost:8765/view/11911",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11911&idx=4"
+      }
+     },
+     {
+      "name": "05_EmberwingII_Launch_Delay",
+      "rows": 26,
+      "columns": 9,
+      "headers": [
+       "Line ID",
+       "Project / title",
+       "Entity",
+       "Cost type",
+       "FY2022 amount $mm",
+       "Management add-back category",
+       "Product-finance note",
+       "Source workpaper"
+      ],
+      "link": {
+       "doc_id": 11911,
+       "preview": "http://localhost:8765/view/11911",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11911&idx=5"
+      }
+     },
+     {
+      "name": "06_Retention_Transaction_Bonus",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Plan / accrual",
+       "Population / entity",
+       "FY2022 accrual $mm",
+       "Management add-back category",
+       "Payment condition",
+       "Source",
+       "Formula / tie-out (formula/text)"
+      ],
+      "link": {
+       "doc_id": 11911,
+       "preview": "http://localhost:8765/view/11911",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11911&idx=6"
+      }
+     },
+     {
+      "name": "07_Ashes_Kharon_Revenue",
+      "rows": 16,
+      "columns": 10,
+      "headers": [
+       "Product / bundle",
+       "Entity",
+       "Transaction month",
+       "Billings $mm",
+       "SSP component",
+       "SSP allocation $mm",
+       "Recognized revenue in December 2022 $mm",
+       "Deferred revenue at 2022-12-31 $mm"
+      ],
+      "link": {
+       "doc_id": 11911,
+       "preview": "http://localhost:8765/view/11911",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11911&idx=7"
+      }
+     },
+     {
+      "name": "08_WarCredits_Breakage",
+      "rows": 18,
+      "columns": 7,
+      "headers": [
+       "Product / currency",
+       "Revenue type",
+       "Fiscal quarter",
+       "Recognized revenue $mm",
+       "Revenue line",
+       "Source",
+       "Formula / tie-out (formula/text)"
+      ],
+      "link": {
+       "doc_id": 11911,
+       "preview": "http://localhost:8765/view/11911",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11911&idx=8"
+      }
+     },
+     {
+      "name": "09_Yamato_Other_Licensing",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Counterparty",
+       "Agreement / fee",
+       "Execution date",
+       "Term start date",
+       "Term years",
+       "Term end date",
+       "Revenue line",
+       "Month recognized"
+      ],
+      "link": {
+       "doc_id": 11911,
+       "preview": "http://localhost:8765/view/11911",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11911&idx=9"
+      }
+     },
+     {
+      "name": "10_Capitalized_Software",
+      "rows": 37,
+      "columns": 8,
+      "headers": [
+       "Line ID",
+       "Project / product line",
+       "Entity",
+       "Classification",
+       "FY2022 capitalized additions $mm",
+       "Policy extract",
+       "Source workpaper",
+       "Formula / tie-out (formula/text)"
+      ],
+      "link": {
+       "doc_id": 11911,
+       "preview": "http://localhost:8765/view/11911",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11911&idx=10"
+      }
+     },
+     {
+      "name": "11_Revenue_Cap_Bridge_Detail",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Bridge input ID",
+       "Bridge input category",
+       "Detail item",
+       "Source sheet",
+       "Amount $mm",
+       "Sign in bridge",
+       "Formula / tie-out (formula/text)"
+      ],
+      "link": {
+       "doc_id": 11911,
+       "preview": "http://localhost:8765/view/11911",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11911&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 11929,
+    "file_name": "palisade-fy2022-adjusted-ebitda-and-management-non-gaap-reconciliation.xlsx",
+    "sheet_count": 22,
+    "sheets": [
+     {
+      "name": "00_Title_Page",
+      "rows": 23,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Reference"
+      ],
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=0"
+      }
+     },
+     {
+      "name": "01_Metadata_Index",
+      "rows": 42,
+      "columns": 9,
+      "headers": [
+       "Sheet / Field",
+       "Section",
+       "Description / Value",
+       "Owner",
+       "Executive Reviewer",
+       "Effective Date",
+       "Primary Source Sheet",
+       "Control Metric"
+      ],
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=1"
+      }
+     },
+     {
+      "name": "02_Executive_Summary",
+      "rows": 34,
+      "columns": 6,
+      "headers": [
+       "Metric / Line Item",
+       "Category",
+       "FY2022 Amount USD mm",
+       "FY2022 Margin / Percent",
+       "Formula / Source",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=2"
+      }
+     },
+     {
+      "name": "03_GAAP_Results",
+      "rows": 40,
+      "columns": 9,
+      "headers": [
+       "Line Item",
+       "Statement Section",
+       "Q1 2022 USD mm",
+       "Q2 2022 USD mm",
+       "Q3 2022 USD mm",
+       "Q4 2022 USD mm",
+       "FY2022 USD mm",
+       "FY2022 % of Revenue"
+      ],
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=3"
+      }
+     },
+     {
+      "name": "04_NonGAAP_OI_Recon",
+      "rows": 23,
+      "columns": 8,
+      "headers": [
+       "Line Type",
+       "Reconciliation Line Item",
+       "FY2022 Amount USD mm",
+       "FY2022 % of Revenue",
+       "Included in Non-GAAP Operating Income",
+       "Included in Adjusted EBITDA Bridge",
+       "Source Sheet",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=4"
+      }
+     },
+     {
+      "name": "05_Adj_EBITDA_Recon",
+      "rows": 15,
+      "columns": 7,
+      "headers": [
+       "Line Type",
+       "Adjusted EBITDA Line Item",
+       "FY2022 Amount USD mm",
+       "FY2022 % of Revenue",
+       "Included in Adjusted EBITDA",
+       "Source Sheet",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=5"
+      }
+     },
+     {
+      "name": "06_Qtr_RollForward",
+      "rows": 41,
+      "columns": 10,
+      "headers": [
+       "Metric / Adjustment Category",
+       "Measure Type",
+       "Q1 2022 USD mm",
+       "Q2 2022 USD mm",
+       "Q3 2022 USD mm",
+       "Q4 2022 USD mm",
+       "Annual Close Classification USD mm",
+       "FY2022 USD mm"
+      ],
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=6"
+      }
+     },
+     {
+      "name": "07_Q1_RollForward",
+      "rows": 26,
+      "columns": 7,
+      "headers": [
+       "Metric / Line Item",
+       "Q1 2022 Amount USD mm",
+       "FY2022 Amount USD mm",
+       "Q1 Contribution %",
+       "Source Workbook",
+       "Source Sheet",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=7"
+      }
+     },
+     {
+      "name": "08_Q2_RollForward",
+      "rows": 26,
+      "columns": 7,
+      "headers": [
+       "Metric / Line Item",
+       "Q2 2022 Amount USD mm",
+       "FY2022 Amount USD mm",
+       "Q2 Contribution %",
+       "Source Workbook",
+       "Source Sheet",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=8"
+      }
+     },
+     {
+      "name": "09_Q3_RollForward",
+      "rows": 26,
+      "columns": 7,
+      "headers": [
+       "Metric / Line Item",
+       "Q3 2022 Amount USD mm",
+       "FY2022 Amount USD mm",
+       "Q3 Contribution %",
+       "Source Workbook",
+       "Source Sheet",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=9"
+      }
+     },
+     {
+      "name": "10_Q4_RollForward",
+      "rows": 27,
+      "columns": 7,
+      "headers": [
+       "Metric / Line Item",
+       "Q4 2022 Amount USD mm",
+       "FY2022 Amount USD mm",
+       "Q4 Contribution %",
+       "Source Workbook",
+       "Source Sheet",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=10"
+      }
+     },
+     {
+      "name": "11_Addback_Register",
+      "rows": 34,
+      "columns": 11,
+      "headers": [
+       "Register ID",
+       "Measure Bridge",
+       "Adjustment Category",
+       "Subcategory",
+       "Legal Entity / Label",
+       "FY2022 Amount USD mm",
+       "Included in Non-GAAP OI",
+       "Included in Adjusted EBITDA Bridge"
+      ],
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 98,
+     "ok": 323,
+     "text": 29,
+     "unsupported": 11
+    },
+    "formulas": [
+     {
+      "sheet": "02_Executive_Summary",
+      "sheet_index": 2,
+      "cell": "E2",
+      "formula": "=1742.0+1886.0+1802.0+2070.0",
+      "status": "ok",
+      "result": "7500",
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Executive_Summary",
+      "sheet_index": 2,
+      "cell": "E3",
+      "formula": "=535.0+587.0+612.0+637.0",
+      "status": "ok",
+      "result": "2371",
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Executive_Summary",
+      "sheet_index": 2,
+      "cell": "E4",
+      "formula": "=7500.0-2371.0",
+      "status": "ok",
+      "result": "5129",
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Executive_Summary",
+      "sheet_index": 2,
+      "cell": "E5",
+      "formula": "=1105.5+974.8+957.8+0.8",
+      "status": "ok",
+      "result": "3038.9",
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Executive_Summary",
+      "sheet_index": 2,
+      "cell": "E6",
+      "formula": "=5129.0-3038.9",
+      "status": "ok",
+      "result": "2090.1",
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Executive_Summary",
+      "sheet_index": 2,
+      "cell": "E8",
+      "formula": "=2090.1+459.9",
+      "status": "ok",
+      "result": "2550",
+      "link": {
+       "doc_id": 11929,
+       "preview": "http://localhost:8765/view/11929",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=11929&idx=2"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 11911,
+   "file_name": "fy2022-management-non-gaap-ebitda-reconciliation-support.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting/fy2022-management-non-gaap-ebitda-reconciliation-support.xlsx",
+   "preview": "http://localhost:8765/view/11911"
+  },
+  {
+   "doc_id": 11929,
+   "file_name": "palisade-fy2022-adjusted-ebitda-and-management-non-gaap-reconciliation.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting/palisade-fy2022-adjusted-ebitda-and-management-non-gaap-reconciliation.xlsx",
+   "preview": "http://localhost:8765/view/11929"
+  }
+ ],
+ "search_text": "management non gaap gaming-strategic-acquisition 4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting 2 documents (2 xlsx) in “4.0 Financial Information/4.1 Financial Statements Audit and Non-GAAP Reporting” share the phrase “management non gaap”. Companies named in many of them: Vermillion Publishing LLC, Palisade Interactive, Inc., Meridian Studios LLC, Confetti Mobile Ltd. 2 workbooks with 461 formulas (323 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-management-non-gaap-ebitda-reconciliation-support.xls stands out for workpapers, files, monthly, reduction. index field text value reference sheet workbook title ebitda reconciliation Vermillion Publishing LLC Palisade Interactive, Inc. Meridian Studios LLC Confetti Mobile Ltd."
+}

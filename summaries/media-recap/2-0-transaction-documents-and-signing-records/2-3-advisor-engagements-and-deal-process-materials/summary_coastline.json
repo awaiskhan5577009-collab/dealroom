@@ -1,0 +1,295 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/2-0-transaction-documents-and-signing-records-2-3-advisor-engagements-and-deal-p/coastline",
+ "deal": "media-recap",
+ "folder": "2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials",
+ "cluster_phrase": "coastline",
+ "cluster_slug": "coastline",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 1,
+  "eml": 1
+ },
+ "summary": {
+  "text": "2 documents (1 docx, 1 eml) in “2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials” share the phrase “coastline”. Companies named in many of them: Meridian Media Group, Inc. They contain 15 dollar amounts, from $15 to $2.4B, and 3 percentages. They differ in their subject matter: for example alder-creek-partners-llc-coastline-cinemas-strategic-advisor stands out for creek, alder, information, cinemas.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "june",
+   "amusements",
+   "letter",
+   "dated",
+   "client",
+   "advisor",
+   "connection",
+   "alternatives",
+   "consideration",
+   "meridian"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 4712,
+   "largest": 66149
+  },
+  "per_document": [
+   {
+    "doc_id": 17610,
+    "file_name": "alder-creek-partners-llc-coastline-cinemas-strategic-advisory-engageme.docx",
+    "date": null,
+    "distinct_terms": [
+     "creek",
+     "alder",
+     "information",
+     "cinemas",
+     "engagement",
+     "theatre",
+     "indemnified",
+     "strategic"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Attention: Sarah Ellery-Whitmore",
+      "1. Engagement and Role of Alder Creek",
+      "2. Scope of Services",
+      "3. Information, Cooperation, and Due Diligence Materials"
+     ],
+     "numbers": [
+      "$750,000",
+      "$250,000",
+      "$250,000",
+      "$250,000"
+     ],
+     "companies": [
+      "Coastline Amusements Holdings, LLC",
+      "Coastline Cinemas, LLC",
+      "Alder Creek Partners LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 17661,
+    "file_name": "sec-voluntary-production-request-coastline-halcyon-transaction.eml",
+    "date": null,
+    "distinct_terms": [
+     "voluntary",
+     "production",
+     "halcyon",
+     "pictures",
+     "says",
+     "proxy",
+     "filed",
+     "holders"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "References: <20240816193124.mmgb-voluntary-request@sec.gov>",
+      "Robert, Judge Coleman, Peter and Elena —",
+      "Date: Fri, 16 Aug 2024 15:31:24 -0400",
+      "Message-ID: <20240816193124.mmgb-voluntary-request@sec.gov>"
+     ],
+     "numbers": [
+      "$2.4 billion",
+      "$187 million",
+      "45%",
+      "$2.4 billion"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 15,
+   "percent": 3,
+   "quantity": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$2.4 billion",
+    "context": "- SEC Request 1 seeks all board and Special Committee minutes, presentations and written consents concerning the $2.4 billion Coastline buyout leg and the public Class B merger consideration.",
+    "link": {
+     "doc_id": 17661,
+     "preview": "http://localhost:8765/view/17661?q=%222.4+billion%22",
+     "line": 10
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2.4 billion",
+    "context": "- The filed proxy/S-4 disclosure says Coastline will receive $2.4 billion in cash for its Class A shares.",
+    "link": {
+     "doc_id": 17661,
+     "preview": "http://localhost:8765/view/17661?q=%222.4+billion%22",
+     "line": 18
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$187 million",
+    "context": "- SEC Request 3 seeks documents concerning Halcyon’s 45% co-financing interest in Iron Vanguard and Skyreach and the $187 million receivable from Meridian Pictures.",
+    "link": {
+     "doc_id": 17661,
+     "preview": "http://localhost:8765/view/17661?q=%22187+million%22",
+     "line": 11
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$187 million",
+    "context": "- The filed proxy/S-4 disclosure says that, as of June 30, 2024, Halcyon had advances receivable from Meridian Pictures of $187 million.",
+    "link": {
+     "doc_id": 17661,
+     "preview": "http://localhost:8765/view/17661?q=%22187+million%22",
+     "line": 21
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5,000,000",
+    "context": "5.3 Cap.  The Success Fee payable to Alder Creek will be capped at $5,000,000. In no event shall the Success Fee payable to Alder Creek in respect of any Covered Transaction or series of related Covered Transactions exce",
+    "link": {
+     "doc_id": 17610,
+     "preview": "http://localhost:8765/view/17610?q=%225000000%22",
+     "line": 96
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5,000,000",
+    "context": "For deferred or contingent consideration, including seller notes, earn-outs, contingent payments, escrow releases, holdbacks, purchase price adjustments, or similar amounts, the portion of the Success Fee attributable to",
+    "link": {
+     "doc_id": 17610,
+     "preview": "http://localhost:8765/view/17610?q=%225000000%22",
+     "line": 100
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$5,000,000",
+    "context": "The tail fee will remain subject to the 1.00% Success Fee rate and the $5,000,000 cap. The tail will not require Coastline to pay a Success Fee for a transaction that is unrelated to Coastline Cinemas or the theatre-circ",
+    "link": {
+     "doc_id": 17610,
+     "preview": "http://localhost:8765/view/17610?q=%225000000%22",
+     "line": 111
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$750,000",
+    "context": "As compensation for Alder Creek’s strategic advisory services under this engagement, Coastline will pay Alder Creek a fixed advisory fee in the aggregate amount of $750,000 (the “Advisory Fee”). The Advisory Fee will be ",
+    "link": {
+     "doc_id": 17610,
+     "preview": "http://localhost:8765/view/17610?q=%22750000%22",
+     "line": 73
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$250,000",
+    "context": "1.  $250,000 upon execution and delivery of this letter agreement;",
+    "link": {
+     "doc_id": 17610,
+     "preview": "http://localhost:8765/view/17610?q=%22250000%22",
+     "line": 74
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$250,000",
+    "context": "2.  $250,000 upon delivery of Alder Creek’s initial valuation overview and operating-model review memorandum, and in any event no later than September 30, 2024, provided that the engagement has not been terminated before",
+    "link": {
+     "doc_id": 17610,
+     "preview": "http://localhost:8765/view/17610?q=%22250000%22",
+     "line": 75
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$250,000",
+    "context": "3.  $250,000 upon delivery of Alder Creek’s strategic alternatives presentation or commencement of Coastline-approved buyer or lender market soundings, and in any event no later than December 31, 2024, provided that the ",
+    "link": {
+     "doc_id": 17610,
+     "preview": "http://localhost:8765/view/17610?q=%22250000%22",
+     "line": 76
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$25,000",
+    "context": "Alder Creek will obtain Coastline’s prior written approval before incurring any single out-of-pocket expense in excess of $10,000 or aggregate reimbursable expenses in excess of $25,000 in any calendar month. Any outside",
+    "link": {
+     "doc_id": 17610,
+     "preview": "http://localhost:8765/view/17610?q=%2225000%22",
+     "line": 114
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "1.00%",
+    "occurrences": 2
+   },
+   {
+    "text": "45%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$15",
+   "$2.4B"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 17610,
+   "file_name": "alder-creek-partners-llc-coastline-cinemas-strategic-advisory-engageme.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials/alder-creek-partners-llc-coastline-cinemas-strategic-advisory-engageme.docx",
+   "preview": "http://localhost:8765/view/17610"
+  },
+  {
+   "doc_id": 17661,
+   "file_name": "sec-voluntary-production-request-coastline-halcyon-transaction.eml",
+   "type": "eml",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials/sec-voluntary-production-request-coastline-halcyon-transaction.eml",
+   "preview": "http://localhost:8765/view/17661"
+  }
+ ],
+ "search_text": "coastline media-recap 2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials 2 documents (1 docx, 1 eml) in “2.0 Transaction Documents and Signing Records/2.3 Advisor Engagements and Deal Process Materials” share the phrase “coastline”. Companies named in many of them: Meridian Media Group, Inc. They contain 15 dollar amounts, from $15 to $2.4B, and 3 percentages. They differ in their subject matter: for example alder-creek-partners-llc-coastline-cinemas-strategic-advisor stands out for creek, alder, information, cinemas. june amusements letter dated client advisor connection alternatives consideration meridian Meridian Media Group, Inc."
+}

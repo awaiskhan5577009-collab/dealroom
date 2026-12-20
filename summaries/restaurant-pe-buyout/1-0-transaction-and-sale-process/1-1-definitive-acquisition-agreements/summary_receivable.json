@@ -1,0 +1,639 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/1-0-transaction-and-sale-process-1-1-definitive-acquisition-agreements/receivable",
+ "deal": "restaurant-pe-buyout",
+ "folder": "1.0 Transaction and Sale Process/1.1 Definitive Acquisition Agreements",
+ "cluster_phrase": "receivable",
+ "cluster_slug": "receivable",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “1.0 Transaction and Sale Process/1.1 Definitive Acquisition Agreements” share the phrase “receivable”. Companies named in many of them: Franchise World Headquarters, LLC, Founders Associates Inc., Boardwalk Subs, Inc., BFP Sandwich Holdings, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example accounts-receivable-aging-and-subsequent-collections-support stands out for domestic, brasil, subledger, collections.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "workbook",
+   "reference",
+   "formula"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Franchise World Headquarters, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Founders Associates Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Boardwalk Subs, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "BFP Sandwich Holdings, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Receivable Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Counterparty",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 42011,
+   "largest": 91252
+  },
+  "per_document": [
+   {
+    "doc_id": 30903,
+    "file_name": "accounts-receivable-aging-and-subsequent-collections-support-september.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "domestic",
+     "brasil",
+     "subledger",
+     "collections",
+     "reserve",
+     "aggregated",
+     "collection",
+     "subseq"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Boardwalk Brasil Empreendimentos S.A."
+     ],
+     "sheets": [
+      "Cover & Control",
+      "Seller NWC Support",
+      "Exhibit 2.6 AR Mapping",
+      "AR Aging Summary"
+     ]
+    }
+   },
+   {
+    "doc_id": 30906,
+    "file_name": "current-asset-support-inventory-prepaids-deposits-and-other-receivable.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "extract",
+     "unaudited",
+     "currency",
+     "inventory",
+     "technologies",
+     "franchising",
+     "deposits",
+     "deposit"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "BSC Technologies, LLC",
+      "Boardwalk IP Holdings, Inc.",
+      "Boardwalk UK Franchising Ltd."
+     ],
+     "sheets": [
+      "Cover",
+      "Source Index",
+      "Exhibit 2.6 Mapping",
+      "CA Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 30910,
+    "refs": 186,
+    "link": {
+     "doc_id": 30910,
+     "preview": "http://localhost:8765/view/30910"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 30903,
+    "file_name": "accounts-receivable-aging-and-subsequent-collections-support-september.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover & Control",
+      "rows": 25,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference",
+       "Control Formula or Tie-Out"
+      ],
+      "link": {
+       "doc_id": 30903,
+       "preview": "http://localhost:8765/view/30903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30903&idx=0"
+      }
+     },
+     {
+      "name": "Seller NWC Support",
+      "rows": 26,
+      "columns": 12,
+      "headers": [
+       "Line No.",
+       "Exhibit 2.6 Classification",
+       "Seller NWC Account Caption",
+       "Entity / Population",
+       "GL Account Group",
+       "Sign Convention",
+       "September 30 2023 Gross Balance US$M",
+       "Allowance for Doubtful Accounts US$M"
+      ],
+      "link": {
+       "doc_id": 30903,
+       "preview": "http://localhost:8765/view/30903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30903&idx=1"
+      }
+     },
+     {
+      "name": "Exhibit 2.6 AR Mapping",
+      "rows": 46,
+      "columns": 12,
+      "headers": [
+       "Mapping ID",
+       "Entity",
+       "Counterparty / Population",
+       "GL Account Group",
+       "Receivable Type",
+       "Exhibit 2.6 Classification",
+       "Included in Seller NWC? (yes/no)",
+       "September 30 2023 Gross AR US$M"
+      ],
+      "link": {
+       "doc_id": 30903,
+       "preview": "http://localhost:8765/view/30903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30903&idx=2"
+      }
+     },
+     {
+      "name": "AR Aging Summary",
+      "rows": 13,
+      "columns": 15,
+      "headers": [
+       "Receivable Population",
+       "Entity / Counterparty",
+       "Exhibit 2.6 Classification",
+       "Current US$M",
+       "1-30 Days US$M",
+       "31-60 Days US$M",
+       "61-90 Days US$M",
+       "91-120 Days US$M"
+      ],
+      "link": {
+       "doc_id": 30903,
+       "preview": "http://localhost:8765/view/30903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30903&idx=3"
+      }
+     },
+     {
+      "name": "Domestic Aging Detail",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Population",
+       "Age Bucket",
+       "Age Bucket Sort",
+       "September 30 2023 Gross AR US$M",
+       "Cash Collected 2023-10-01 to 2023-10-31 US$M",
+       "Open Balance After Collections US$M",
+       "Exhibit 2.6 Classification",
+       "Source System / Source Tab"
+      ],
+      "link": {
+       "doc_id": 30903,
+       "preview": "http://localhost:8765/view/30903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30903&idx=4"
+      }
+     },
+     {
+      "name": "Boardwalk Brasil AR",
+      "rows": 8,
+      "columns": 10,
+      "headers": [
+       "Counterparty",
+       "Receivable Category",
+       "Age Bucket",
+       "September 30 2023 Gross AR US$M",
+       "Specific Reserve in Seller NWC Support US$M",
+       "Boardwalk Brasil Separate Reserve Line Included? (yes/no)",
+       "Cash Collected 2023-10-01 to 2023-10-31 US$M",
+       "Open Balance After Collections US$M"
+      ],
+      "link": {
+       "doc_id": 30903,
+       "preview": "http://localhost:8765/view/30903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30903&idx=5"
+      }
+     },
+     {
+      "name": "Subseq Collections",
+      "rows": 21,
+      "columns": 10,
+      "headers": [
+       "Collection Population",
+       "Entity / Counterparty",
+       "September 30 2023 Aging Population",
+       "September 30 2023 Gross AR US$M",
+       "Collection Through Date",
+       "Cash Collected US$M",
+       "Uncollected Balance US$M",
+       "Cash Application Basis"
+      ],
+      "link": {
+       "doc_id": 30903,
+       "preview": "http://localhost:8765/view/30903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30903&idx=6"
+      }
+     },
+     {
+      "name": "Allowance Support",
+      "rows": 12,
+      "columns": 9,
+      "headers": [
+       "Allowance Component",
+       "Entity / Population",
+       "Allowance Method Caption",
+       "September 30 2023 Allowance US$M",
+       "Related Gross AR US$M",
+       "Boardwalk Brasil Separate Reserve Line Included? (yes/no)",
+       "Exhibit 2.6 Classification",
+       "Source Tab"
+      ],
+      "link": {
+       "doc_id": 30903,
+       "preview": "http://localhost:8765/view/30903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30903&idx=7"
+      }
+     },
+     {
+      "name": "Illustrative NWC Calc",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Line No.",
+       "Calculation Component",
+       "Source Tab",
+       "Amount US$M",
+       "Formula",
+       "Normalized NWC Treatment"
+      ],
+      "link": {
+       "doc_id": 30903,
+       "preview": "http://localhost:8765/view/30903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30903&idx=8"
+      }
+     },
+     {
+      "name": "Controls",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+       "Control ID",
+       "Control Description",
+       "Source A",
+       "Source A Amount US$M",
+       "Source B",
+       "Source B Amount US$M",
+       "Difference US$M",
+       "Control Status"
+      ],
+      "link": {
+       "doc_id": 30903,
+       "preview": "http://localhost:8765/view/30903",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30903&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 30906,
+    "file_name": "current-asset-support-inventory-prepaids-deposits-and-other-receivable.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Workbook Field",
+       "Workbook Value",
+       "Effective Date",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 30906,
+       "preview": "http://localhost:8765/view/30906",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30906&idx=0"
+      }
+     },
+     {
+      "name": "Source Index",
+      "rows": 11,
+      "columns": 12,
+      "headers": [
+       "Entity Legal Name",
+       "Short Name",
+       "Entity Role",
+       "Jurisdiction",
+       "GL Extract Reference",
+       "GL Extract As-of Date",
+       "GL Extract Basis",
+       "Trial Balance Reference"
+      ],
+      "link": {
+       "doc_id": 30906,
+       "preview": "http://localhost:8765/view/30906",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30906&idx=1"
+      }
+     },
+     {
+      "name": "Exhibit 2.6 Mapping",
+      "rows": 21,
+      "columns": 11,
+      "headers": [
+       "Mapping Code",
+       "Exhibit 2.6 Account Classification",
+       "Account Category Section",
+       "Current Asset Account Type",
+       "Target Net Working Capital Treatment",
+       "Inclusion or Exclusion Marker",
+       "GL Account Range or Identifier",
+       "September 30, 2023 Trial Balance Tie-Out Column"
+      ],
+      "link": {
+       "doc_id": 30906,
+       "preview": "http://localhost:8765/view/30906",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30906&idx=2"
+      }
+     },
+     {
+      "name": "CA Summary",
+      "rows": 37,
+      "columns": 20,
+      "headers": [
+       "Section",
+       "Account Category",
+       "Summary Line",
+       "Exhibit 2.6 Mapping Code",
+       "Target Net Working Capital Treatment",
+       "Founders Associates Inc.",
+       "Boardwalk Subs, Inc.",
+       "Franchise World Headquarters, LLC"
+      ],
+      "link": {
+       "doc_id": 30906,
+       "preview": "http://localhost:8765/view/30906",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30906&idx=3"
+      }
+     },
+     {
+      "name": "Inventory Detail",
+      "rows": 18,
+      "columns": 23,
+      "headers": [
+       "Line ID",
+       "Entity",
+       "GL Account Number",
+       "GL Account Name",
+       "Inventory Subclass",
+       "Location or Business Area",
+       "Source GL Extract Reference",
+       "Source GL Extract Date"
+      ],
+      "link": {
+       "doc_id": 30906,
+       "preview": "http://localhost:8765/view/30906",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30906&idx=4"
+      }
+     },
+     {
+      "name": "Prepaids Detail",
+      "rows": 17,
+      "columns": 29,
+      "headers": [
+       "Line ID",
+       "Entity",
+       "GL Account Number",
+       "GL Account Name",
+       "Prepaid Operating Expense Type",
+       "Counterparty or Description",
+       "Service Period Start",
+       "Service Period End"
+      ],
+      "link": {
+       "doc_id": 30906,
+       "preview": "http://localhost:8765/view/30906",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30906&idx=5"
+      }
+     },
+     {
+      "name": "Deposits Detail",
+      "rows": 13,
+      "columns": 26,
+      "headers": [
+       "Line ID",
+       "Entity",
+       "GL Account Number",
+       "GL Account Name",
+       "Deposit Type",
+       "Counterparty",
+       "Related Facility or Arrangement",
+       "Lease or Arrangement Expiry"
+      ],
+      "link": {
+       "doc_id": 30906,
+       "preview": "http://localhost:8765/view/30906",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30906&idx=6"
+      }
+     },
+     {
+      "name": "Supplier Rec Detail",
+      "rows": 14,
+      "columns": 25,
+      "headers": [
+       "Line ID",
+       "Entity",
+       "GL Account Number",
+       "GL Account Name",
+       "Receivable Type",
+       "Counterparty",
+       "Related Agreement or Program",
+       "Aging Bucket"
+      ],
+      "link": {
+       "doc_id": 30906,
+       "preview": "http://localhost:8765/view/30906",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30906&idx=7"
+      }
+     },
+     {
+      "name": "Tax Rec Detail",
+      "rows": 16,
+      "columns": 26,
+      "headers": [
+       "Line ID",
+       "Entity",
+       "GL Account Number",
+       "GL Account Name",
+       "Tax Receivable Type",
+       "Jurisdiction or Market",
+       "Income Tax Asset",
+       "Source GL Extract Reference"
+      ],
+      "link": {
+       "doc_id": 30906,
+       "preview": "http://localhost:8765/view/30906",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30906&idx=8"
+      }
+     },
+     {
+      "name": "Other CA Detail",
+      "rows": 14,
+      "columns": 24,
+      "headers": [
+       "Line ID",
+       "Entity",
+       "GL Account Number",
+       "GL Account Name",
+       "Other Current Asset Subclass",
+       "Counterparty or Description",
+       "Aging Bucket",
+       "Source GL Extract Reference"
+      ],
+      "link": {
+       "doc_id": 30906,
+       "preview": "http://localhost:8765/view/30906",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30906&idx=9"
+      }
+     },
+     {
+      "name": "Excluded CA",
+      "rows": 19,
+      "columns": 25,
+      "headers": [
+       "Line ID",
+       "Excluded Current Asset Type",
+       "Entity",
+       "GL Account Number",
+       "GL Account Name",
+       "Exhibit 2.6 Mapping Code",
+       "Target Net Working Capital Treatment",
+       "Exclusion Marker"
+      ],
+      "link": {
+       "doc_id": 30906,
+       "preview": "http://localhost:8765/view/30906",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30906&idx=10"
+      }
+     },
+     {
+      "name": "TB Tie-Out",
+      "rows": 99,
+      "columns": 23,
+      "headers": [
+       "Line ID",
+       "Entity",
+       "GL Account Number",
+       "GL Account Name",
+       "Account Category Section",
+       "Detail Sheet",
+       "Exhibit 2.6 Mapping Code",
+       "Target Net Working Capital Treatment"
+      ],
+      "link": {
+       "doc_id": 30906,
+       "preview": "http://localhost:8765/view/30906",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=30906&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 30903,
+   "file_name": "accounts-receivable-aging-and-subsequent-collections-support-september.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/1.0 Transaction and Sale Process/1.1 Definitive Acquisition Agreements/accounts-receivable-aging-and-subsequent-collections-support-september.xlsx",
+   "preview": "http://localhost:8765/view/30903"
+  },
+  {
+   "doc_id": 30906,
+   "file_name": "current-asset-support-inventory-prepaids-deposits-and-other-receivable.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/1.0 Transaction and Sale Process/1.1 Definitive Acquisition Agreements/current-asset-support-inventory-prepaids-deposits-and-other-receivable.xlsx",
+   "preview": "http://localhost:8765/view/30906"
+  }
+ ],
+ "search_text": "receivable restaurant-pe-buyout 1.0 Transaction and Sale Process/1.1 Definitive Acquisition Agreements 2 documents (2 xlsx) in “1.0 Transaction and Sale Process/1.1 Definitive Acquisition Agreements” share the phrase “receivable”. Companies named in many of them: Franchise World Headquarters, LLC, Founders Associates Inc., Boardwalk Subs, Inc., BFP Sandwich Holdings, LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example accounts-receivable-aging-and-subsequent-collections-support stands out for domestic, brasil, subledger, collections. cover control field text value date number workbook reference formula Franchise World Headquarters, LLC Founders Associates Inc. Boardwalk Subs, Inc. BFP Sandwich Holdings, LLC"
+}

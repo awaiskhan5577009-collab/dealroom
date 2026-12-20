@@ -1,0 +1,632 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-1-financial-statements-audit-and-management-accounts/adjusted-ebitda-bridge",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts",
+ "cluster_phrase": "adjusted ebitda bridge",
+ "cluster_slug": "adjusted-ebitda-bridge",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “adjusted ebitda bridge”. They run from 2022 to 2023. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 17 formulas (15 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-adjusted-ebitda-bridge-pbc-schedule-extract.xlsx stands out for board, addback, ctrl, consolidated.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "format",
+   "workbook",
+   "location",
+   "title",
+   "extract",
+   "xlsx",
+   "document"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Tie-out Reference",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 14216,
+   "largest": 72731
+  },
+  "per_document": [
+   {
+    "doc_id": 24987,
+    "file_name": "fy2022-adjusted-ebitda-bridge-pbc-schedule-extract.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "board",
+     "addback",
+     "ctrl",
+     "consolidated",
+     "gaap",
+     "uroventix",
+     "selkirk",
+     "sedgwick"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Cascadia Oncology Corp.",
+      "Longview Biologics Ltd.",
+      "Hokusan Pharmaceuticals Ltd."
+     ],
+     "sheets": [
+      "00_ReadMe",
+      "01_EBITDA_Bridge",
+      "02_Addback_Detail",
+      "03_FS_TieOut"
+     ]
+    }
+   },
+   {
+    "doc_id": 24990,
+    "file_name": "h1-2023-adjusted-ebitda-bridge-and-facility-readiness-extract.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "readiness",
+     "facility",
+     "everett",
+     "costs",
+     "expense",
+     "underutilization",
+     "drug",
+     "excluded"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Basis & Definitions",
+      "Adjusted EBITDA Bridge",
+      "Monthly EBITDA Bridge"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 17,
+  "formula_status": {
+   "ok": 15,
+   "unsupported": 2
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 24987,
+    "file_name": "fy2022-adjusted-ebitda-bridge-pbc-schedule-extract.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "00_ReadMe",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Format / Units",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 24987,
+       "preview": "http://localhost:8765/view/24987",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24987&idx=0"
+      }
+     },
+     {
+      "name": "01_EBITDA_Bridge",
+      "rows": 11,
+      "columns": 11,
+      "headers": [
+       "Line No.",
+       "Bridge Section",
+       "Line Item",
+       "Adjustment Type",
+       "FY2022 Amount USD mm",
+       "Add/(Deduct) Factor",
+       "Adjusted EBITDA Impact USD mm (formula/number)",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 24987,
+       "preview": "http://localhost:8765/view/24987",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24987&idx=1"
+      }
+     },
+     {
+      "name": "02_Addback_Detail",
+      "rows": 9,
+      "columns": 10,
+      "headers": [
+       "Category ID",
+       "Management Adjustment Category",
+       "Description",
+       "FY2022 Amount USD mm",
+       "PBC Support Reference",
+       "Included in March 2023 Board Finance Materials",
+       "Source",
+       "Bridge Line No."
+      ],
+      "link": {
+       "doc_id": 24987,
+       "preview": "http://localhost:8765/view/24987",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24987&idx=2"
+      }
+     },
+     {
+      "name": "03_FS_TieOut",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+       "Tie-out ID",
+       "Schedule Line Item",
+       "Schedule Amount USD mm",
+       "Source Document",
+       "Source Section",
+       "Source Line",
+       "Fiscal Period",
+       "Tie-out Column Entry Used In 01_EBITDA_Bridge"
+      ],
+      "link": {
+       "doc_id": 24987,
+       "preview": "http://localhost:8765/view/24987",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24987&idx=3"
+      }
+     },
+     {
+      "name": "04_Source_Crosswalk",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Bridge Line No.",
+       "Line Item",
+       "Source Type",
+       "Source Document / Material",
+       "Prepared / Maintained By",
+       "Date / Period",
+       "Tie-out Reference",
+       "Amount USD mm"
+      ],
+      "link": {
+       "doc_id": 24987,
+       "preview": "http://localhost:8765/view/24987",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24987&idx=4"
+      }
+     },
+     {
+      "name": "05_Account_Caption_Map",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Management Adjustment Category",
+       "Related Operating Caption / Area",
+       "Treatment in Bridge",
+       "FY2022 Amount USD mm",
+       "Source",
+       "Related Entity / Product / Matter",
+       "Bridge Line No."
+      ],
+      "link": {
+       "doc_id": 24987,
+       "preview": "http://localhost:8765/view/24987",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24987&idx=5"
+      }
+     },
+     {
+      "name": "06_Control_Checks",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Control ID",
+       "Control Description",
+       "Formula (formula/text)",
+       "Derived Value",
+       "Source Range",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 24987,
+       "preview": "http://localhost:8765/view/24987",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24987&idx=6"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 15,
+     "unsupported": 2
+    },
+    "formulas": [
+     {
+      "sheet": "02_Addback_Detail",
+      "sheet_index": 2,
+      "cell": "J2",
+      "formula": "='01_EBITDA_Bridge'!G3",
+      "status": "ok",
+      "result": "151.7",
+      "link": {
+       "doc_id": 24987,
+       "preview": "http://localhost:8765/view/24987",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24987&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Addback_Detail",
+      "sheet_index": 2,
+      "cell": "J3",
+      "formula": "='01_EBITDA_Bridge'!G4",
+      "status": "ok",
+      "result": "96.2",
+      "link": {
+       "doc_id": 24987,
+       "preview": "http://localhost:8765/view/24987",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24987&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Addback_Detail",
+      "sheet_index": 2,
+      "cell": "J4",
+      "formula": "='01_EBITDA_Bridge'!G5",
+      "status": "ok",
+      "result": "38.5",
+      "link": {
+       "doc_id": 24987,
+       "preview": "http://localhost:8765/view/24987",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24987&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Addback_Detail",
+      "sheet_index": 2,
+      "cell": "J5",
+      "formula": "='01_EBITDA_Bridge'!G6",
+      "status": "ok",
+      "result": "31.7",
+      "link": {
+       "doc_id": 24987,
+       "preview": "http://localhost:8765/view/24987",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24987&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Addback_Detail",
+      "sheet_index": 2,
+      "cell": "J6",
+      "formula": "='01_EBITDA_Bridge'!G7",
+      "status": "ok",
+      "result": "13.4",
+      "link": {
+       "doc_id": 24987,
+       "preview": "http://localhost:8765/view/24987",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24987&idx=2"
+      }
+     },
+     {
+      "sheet": "02_Addback_Detail",
+      "sheet_index": 2,
+      "cell": "J7",
+      "formula": "='01_EBITDA_Bridge'!G8",
+      "status": "ok",
+      "result": "4.6",
+      "link": {
+       "doc_id": 24987,
+       "preview": "http://localhost:8765/view/24987",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24987&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 24990,
+    "file_name": "h1-2023-adjusted-ebitda-bridge-and-facility-readiness-extract.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 15,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 24990,
+       "preview": "http://localhost:8765/view/24990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24990&idx=0"
+      }
+     },
+     {
+      "name": "Basis & Definitions",
+      "rows": 25,
+      "columns": 4,
+      "headers": [
+       "Topic",
+       "Definition / Basis",
+       "Applies To",
+       "Source / Reference"
+      ],
+      "link": {
+       "doc_id": 24990,
+       "preview": "http://localhost:8765/view/24990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24990&idx=1"
+      }
+     },
+     {
+      "name": "Adjusted EBITDA Bridge",
+      "rows": 19,
+      "columns": 10,
+      "headers": [
+       "Bridge Sequence",
+       "Bridge Line",
+       "H1 2023 Amount USDm",
+       "Bridge Treatment",
+       "EBITDA Impact USDm",
+       "Tie-Out to H1 2023 Management Accounts USDm",
+       "Difference USDm",
+       "H1 2023 Management Accounts Line / Cost Pool"
+      ],
+      "link": {
+       "doc_id": 24990,
+       "preview": "http://localhost:8765/view/24990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24990&idx=2"
+      }
+     },
+     {
+      "name": "Monthly EBITDA Bridge",
+      "rows": 19,
+      "columns": 11,
+      "headers": [
+       "Bridge Line",
+       "January 2023 USDm",
+       "February 2023 USDm",
+       "March 2023 USDm",
+       "April 2023 USDm",
+       "May 2023 USDm",
+       "June 2023 USDm",
+       "H1 2023 Total USDm"
+      ],
+      "link": {
+       "doc_id": 24990,
+       "preview": "http://localhost:8765/view/24990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24990&idx=3"
+      }
+     },
+     {
+      "name": "Everett Readiness Summary",
+      "rows": 11,
+      "columns": 10,
+      "headers": [
+       "Facility",
+       "Readiness Category",
+       "Category Description",
+       "H1 2023 Extract Amount USDm",
+       "Tie-Out to H1 2023 Management Accounts USDm",
+       "Difference USDm",
+       "Expense / Capital Classification",
+       "Adjusted EBITDA Bridge Line"
+      ],
+      "link": {
+       "doc_id": 24990,
+       "preview": "http://localhost:8765/view/24990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24990&idx=4"
+      }
+     },
+     {
+      "name": "Readiness Category Matrix",
+      "rows": 11,
+      "columns": 11,
+      "headers": [
+       "Readiness Category",
+       "January 2023 USDm",
+       "February 2023 USDm",
+       "March 2023 USDm",
+       "April 2023 USDm",
+       "May 2023 USDm",
+       "June 2023 USDm",
+       "H1 2023 Total USDm"
+      ],
+      "link": {
+       "doc_id": 24990,
+       "preview": "http://localhost:8765/view/24990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24990&idx=5"
+      }
+     },
+     {
+      "name": "Cost Detail Extract",
+      "rows": 99,
+      "columns": 13,
+      "headers": [
+       "Period End Date",
+       "Month",
+       "Document / Journal Reference",
+       "Management Accounts Line",
+       "Cost Center / Site",
+       "Readiness Category",
+       "Cost Description",
+       "Extract Amount USDm"
+      ],
+      "link": {
+       "doc_id": 24990,
+       "preview": "http://localhost:8765/view/24990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24990&idx=6"
+      }
+     },
+     {
+      "name": "H1 Mgmt Accounts Tie-Out",
+      "rows": 46,
+      "columns": 9,
+      "headers": [
+       "Tie-Out Reference",
+       "Extract Sheet",
+       "Extract Line / Category",
+       "Extract Amount USDm",
+       "H1 2023 Management Accounts Location",
+       "Tie-Out to H1 2023 Management Accounts USDm",
+       "Difference USDm",
+       "Formula / Link"
+      ],
+      "link": {
+       "doc_id": 24990,
+       "preview": "http://localhost:8765/view/24990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24990&idx=7"
+      }
+     },
+     {
+      "name": "Facility Readiness Categories",
+      "rows": 17,
+      "columns": 7,
+      "headers": [
+       "Category Label",
+       "Category Definition",
+       "Budget Period Label",
+       "Everett Scope",
+       "Included in H1 2023 Extract",
+       "Adjusted EBITDA Bridge Line",
+       "Management Note"
+      ],
+      "link": {
+       "doc_id": 24990,
+       "preview": "http://localhost:8765/view/24990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24990&idx=8"
+      }
+     },
+     {
+      "name": "Everett Site Data",
+      "rows": 19,
+      "columns": 5,
+      "headers": [
+       "Data Category",
+       "Data Field",
+       "Value",
+       "Unit",
+       "Source / Reference"
+      ],
+      "link": {
+       "doc_id": 24990,
+       "preview": "http://localhost:8765/view/24990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24990&idx=9"
+      }
+     },
+     {
+      "name": "GL Mapping Crosswalk",
+      "rows": 26,
+      "columns": 9,
+      "headers": [
+       "Source Area",
+       "Cost Center / Site",
+       "Management Accounts Line",
+       "Readiness Category",
+       "Expense / Capital Classification",
+       "Included in Everett Add-Back",
+       "Adjusted EBITDA Bridge Line",
+       "Tie-Out to H1 2023 Management Accounts Column Used"
+      ],
+      "link": {
+       "doc_id": 24990,
+       "preview": "http://localhost:8765/view/24990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24990&idx=10"
+      }
+     },
+     {
+      "name": "Control Totals",
+      "rows": 21,
+      "columns": 7,
+      "headers": [
+       "Control Name",
+       "Source Sheet / Line",
+       "Source Amount USDm",
+       "Comparison Sheet / Line",
+       "Comparison Amount USDm",
+       "Difference USDm",
+       "Formula"
+      ],
+      "link": {
+       "doc_id": 24990,
+       "preview": "http://localhost:8765/view/24990",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24990&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 24987,
+   "file_name": "fy2022-adjusted-ebitda-bridge-pbc-schedule-extract.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/fy2022-adjusted-ebitda-bridge-pbc-schedule-extract.xlsx",
+   "preview": "http://localhost:8765/view/24987"
+  },
+  {
+   "doc_id": 24990,
+   "file_name": "h1-2023-adjusted-ebitda-bridge-and-facility-readiness-extract.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/h1-2023-adjusted-ebitda-bridge-and-facility-readiness-extract.xlsx",
+   "preview": "http://localhost:8765/view/24990"
+  }
+ ],
+ "search_text": "adjusted ebitda bridge pharma-pipeline-acquisition 4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts 2 documents (2 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “adjusted ebitda bridge”. They run from 2022 to 2023. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 17 formulas (15 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-adjusted-ebitda-bridge-pbc-schedule-extract.xlsx stands out for board, addback, ctrl, consolidated. field text value format workbook location title extract xlsx document Kestrel Biotherapeutics, Inc."
+}

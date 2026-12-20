@@ -1,0 +1,454 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/10-0-real-estate-and-facilities-10-5-facilities-equipment-environmental-and-safe/fire",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety",
+ "cluster_phrase": "fire",
+ "cluster_slug": "fire",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety” share the phrase “fire”. Companies named in many of them: Sentinel Cloud Israel Ltd., Azrieli Group Properties Ltd. 32 tables in 2 documents. They differ in their subject matter: for example azrieli-floors-22-25-annual-fire-safety-inspection-notice.do stands out for backed, closets, riser, notice.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "azrieli",
+   "floors",
+   "annual",
+   "safety",
+   "inspection",
+   "environmental",
+   "materials",
+   "facilities",
+   "date",
+   "records"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Israel Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Azrieli Group Properties Ltd.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 27390,
+   "largest": 80106
+  },
+  "per_document": [
+   {
+    "doc_id": 3474,
+    "file_name": "azrieli-floors-22-25-annual-fire-safety-inspection-notice.docx",
+    "date": null,
+    "distinct_terms": [
+     "backed",
+     "closets",
+     "riser",
+     "notice",
+     "mounted",
+     "window",
+     "postings",
+     "integrated"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Notice Date: November 26, 2024",
+      "November 26, 2024",
+      "Premises and Lease Context",
+      "Use"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 3499,
+    "file_name": "tel-aviv-r-d-hq-emergency-evacuation-and-fire-wardens-plan.docx",
+    "date": null,
+    "distinct_terms": [
+     "visitor",
+     "engineering",
+     "contractor",
+     "meeting",
+     "work",
+     "plan",
+     "alternate",
+     "alarm"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Document Scope",
+      "Facility",
+      "Confidentiality / Distribution",
+      "Approval and Acknowledgement Page"
+     ],
+     "numbers": [],
+     "companies": [
+      "Magen Fire Engineering Ltd.",
+      "Notify Azrieli Group Properties Ltd."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 2
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 32,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 3474,
+    "file_name": "azrieli-floors-22-25-annual-fire-safety-inspection-notice.docx",
+    "table_index": 3,
+    "rows": 9,
+    "columns": 11,
+    "header": [
+     "Floor",
+     "Room / Area",
+     "Equipment Description",
+     "Equipment Category",
+     "Approximate Quantity",
+     "Rack-Mounted, Freestanding, or Integrated",
+     "Dedicated Circuit or Supplemental Power: Yes / No / Unknown",
+     "Ventilation or Clearance Condition Observed",
+     "Identified to Building Management During Inspection: Yes / N",
+     "Additional Landlord Review Requested: Yes / No"
+    ],
+    "first_rows": [
+     [
+      "22",
+      "Network lab",
+      "Rack-mounted UPS units",
+      "UPS",
+      "To be confirmed during inspection",
+      "Rack-mounted",
+      "Unknown",
+      "To be observed during inspection"
+     ],
+     [
+      "23",
+      "Network equipment area",
+      "Battery-backed network appliances",
+      "Battery-backed network equipment",
+      "To be confirmed during inspection",
+      "Integrated or rack-mounted",
+      "Unknown",
+      "To be observed during inspection"
+     ]
+    ],
+    "introduced_by": "Sentinel Israel facilities personnel should use this log during the inspection to identify supplemental electrical equipment, UPS systems, b",
+    "summary": "9 rows x 11 columns: Floor, Room / Area, Equipment Description, Equipment Category, Approximate Quantity, Rack-Mounted, Freestanding, or Integrated",
+    "link": {
+     "doc_id": 3474,
+     "preview": "http://localhost:8765/view/3474?q=%22Floor%22"
+    }
+   },
+   {
+    "doc_id": 3499,
+    "file_name": "tel-aviv-r-d-hq-emergency-evacuation-and-fire-wardens-plan.docx",
+    "table_index": 14,
+    "rows": 22,
+    "columns": 3,
+    "header": [
+     "Checklist Item",
+     "Yes / No / N.A.",
+     "Findings / Corrective Action"
+    ],
+    "first_rows": [
+     [
+      "Rack aisles are clear.",
+      "__",
+      "________"
+     ],
+     [
+      "At least 900 mm front rack clearance is maintained",
+      "__",
+      "________"
+     ]
+    ],
+    "introduced_by": "This checklist is used for network-lab, QA, rack, equipment staging and related technical work areas. Findings are reported to Facilities / ",
+    "summary": "22 rows x 3 columns: Checklist Item, Yes / No / N.A., Findings / Corrective Action",
+    "link": {
+     "doc_id": 3499,
+     "preview": "http://localhost:8765/view/3499?q=%22Checklist+Item%22"
+    }
+   },
+   {
+    "doc_id": 3499,
+    "file_name": "tel-aviv-r-d-hq-emergency-evacuation-and-fire-wardens-plan.docx",
+    "table_index": 12,
+    "rows": 5,
+    "columns": 10,
+    "header": [
+     "Floor",
+     "Primary Floor Warden",
+     "Alternate Warden 1",
+     "Alternate Warden 2",
+     "North-Zone Sweeper",
+     "South-Zone Sweeper",
+     "Stairwell Monitor",
+     "Accessibility Assistant",
+     "Visitor / Meeting-Room Responsibility",
+     "Muster Reporting Responsibility"
+    ],
+    "first_rows": [
+     [
+      "22",
+      "Floor 22 Reception / Facilities Warden",
+      "QA Area Alternate",
+      "Network Lab Alternate",
+      "Reception / Visitor Area Sweeper",
+      "QA / Lab Support Sweeper",
+      "North Stair Monitor and South Stair Monitor by zon",
+      "Floor 22 Accessibility Assistance Designee"
+     ],
+     [
+      "23",
+      "Floor 23 Engineering Warden",
+      "North Engineering Pod Alternate",
+      "South Engineering Pod Alternate",
+      "North Engineering Sweeper",
+      "South Engineering Sweeper",
+      "North Stair Monitor and South Stair Monitor by zon",
+      "Floor 23 Accessibility Assistance Designee"
+     ]
+    ],
+    "introduced_by": "The fire warden roster may be maintained by role-based assignment where names are updated separately by Facilities / EHS. The roster must be",
+    "summary": "5 rows x 10 columns: Floor, Primary Floor Warden, Alternate Warden 1, Alternate Warden 2, North-Zone Sweeper, South-Zone Sweeper",
+    "link": {
+     "doc_id": 3499,
+     "preview": "http://localhost:8765/view/3499?q=%22Floor%22"
+    }
+   },
+   {
+    "doc_id": 3499,
+    "file_name": "tel-aviv-r-d-hq-emergency-evacuation-and-fire-wardens-plan.docx",
+    "table_index": 10,
+    "rows": 16,
+    "columns": 3,
+    "header": [
+     "Contact / Role",
+     "Number / Method",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Fire Emergency",
+      "102",
+      "Call immediately for fire, smoke or life-safety em"
+     ],
+     [
+      "Medical Emergency",
+      "101",
+      "Call for urgent medical assistance."
+     ]
+    ],
+    "introduced_by": "Emergency Contacts",
+    "summary": "16 rows x 3 columns: Contact / Role, Number / Method, Notes",
+    "link": {
+     "doc_id": 3499,
+     "preview": "http://localhost:8765/view/3499?q=%22Contact++Role%22"
+    }
+   },
+   {
+    "doc_id": 3499,
+    "file_name": "tel-aviv-r-d-hq-emergency-evacuation-and-fire-wardens-plan.docx",
+    "table_index": 17,
+    "rows": 6,
+    "columns": 8,
+    "header": [
+     "Date Received",
+     "Battery Type",
+     "Quantity",
+     "Storage Location",
+     "Condition",
+     "Owner Team",
+     "Disposal / Removal Date",
+     "Disposal Method"
+    ],
+    "first_rows": [
+     [
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__"
+     ],
+     [
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__"
+     ]
+    ],
+    "introduced_by": "Battery Log",
+    "summary": "6 rows x 8 columns: Date Received, Battery Type, Quantity, Storage Location, Condition, Owner Team",
+    "link": {
+     "doc_id": 3499,
+     "preview": "http://localhost:8765/view/3499?q=%22Date+Received%22"
+    }
+   },
+   {
+    "doc_id": 3499,
+    "file_name": "tel-aviv-r-d-hq-emergency-evacuation-and-fire-wardens-plan.docx",
+    "table_index": 18,
+    "rows": 6,
+    "columns": 8,
+    "header": [
+     "Asset Type",
+     "Asset Tag",
+     "Data-Bearing Device Yes / No",
+     "Battery-Containing Device Yes / No",
+     "Staging Date",
+     "Removal Date",
+     "Disposal / Recycling Reference",
+     "Facilities Sign-Off"
+    ],
+    "first_rows": [
+     [
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__"
+     ],
+     [
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__",
+      "__"
+     ]
+    ],
+    "introduced_by": "E-Waste Log",
+    "summary": "6 rows x 8 columns: Asset Type, Asset Tag, Data-Bearing Device Yes / No, Battery-Containing Device Yes / No, Staging Date, Removal Date",
+    "link": {
+     "doc_id": 3499,
+     "preview": "http://localhost:8765/view/3499?q=%22Asset+Type%22"
+    }
+   },
+   {
+    "doc_id": 3499,
+    "file_name": "tel-aviv-r-d-hq-emergency-evacuation-and-fire-wardens-plan.docx",
+    "table_index": 16,
+    "rows": 15,
+    "columns": 3,
+    "header": [
+     "Review Item",
+     "Confirmed / N.A.",
+     "Notes"
+    ],
+    "first_rows": [
+     [
+      "Electrical capacity confirmed.",
+      "__",
+      "________"
+     ],
+     [
+      "Circuit and plug requirements confirmed.",
+      "__",
+      "________"
+     ]
+    ],
+    "introduced_by": "Approval Checklist",
+    "summary": "15 rows x 3 columns: Review Item, Confirmed / N.A., Notes",
+    "link": {
+     "doc_id": 3499,
+     "preview": "http://localhost:8765/view/3499?q=%22Review+Item%22"
+    }
+   },
+   {
+    "doc_id": 3474,
+    "file_name": "azrieli-floors-22-25-annual-fire-safety-inspection-notice.docx",
+    "table_index": 5,
+    "rows": 22,
+    "columns": 2,
+    "header": [
+     "Inspection Item",
+     "Completion / Notes"
+    ],
+    "first_rows": [
+     [
+      "Inspection date",
+      "________"
+     ],
+     [
+      "Inspection start time",
+      "________"
+     ]
+    ],
+    "introduced_by": "This completion and follow-up record may be completed at or after the annual fire-safety inspection to document areas reviewed, equipment id",
+    "summary": "22 rows x 2 columns: Inspection Item, Completion / Notes",
+    "link": {
+     "doc_id": 3474,
+     "preview": "http://localhost:8765/view/3474?q=%22Inspection+Item%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 3474,
+   "file_name": "azrieli-floors-22-25-annual-fire-safety-inspection-notice.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety/azrieli-floors-22-25-annual-fire-safety-inspection-notice.docx",
+   "preview": "http://localhost:8765/view/3474"
+  },
+  {
+   "doc_id": 3499,
+   "file_name": "tel-aviv-r-d-hq-emergency-evacuation-and-fire-wardens-plan.docx",
+   "type": "docx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety/tel-aviv-r-d-hq-emergency-evacuation-and-fire-wardens-plan.docx",
+   "preview": "http://localhost:8765/view/3499"
+  }
+ ],
+ "search_text": "fire cybersecurity-tuck-in 10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety 2 documents (2 docx) in “10.0 Real Estate and Facilities/10.5 Facilities Equipment Environmental and Safety” share the phrase “fire”. Companies named in many of them: Sentinel Cloud Israel Ltd., Azrieli Group Properties Ltd. 32 tables in 2 documents. They differ in their subject matter: for example azrieli-floors-22-25-annual-fire-safety-inspection-notice.do stands out for backed, closets, riser, notice. azrieli floors annual safety inspection environmental materials facilities date records Sentinel Cloud Israel Ltd. Azrieli Group Properties Ltd."
+}

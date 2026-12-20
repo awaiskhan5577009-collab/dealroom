@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "media-recap",
+ "company": "PrismStream Digital, Inc.",
+ "company_names_in_group": ["PrismStream Digital, Inc."],
+ "year": 2022,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 3, "rows": 69, "formulas": 0, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 1, "most_common_sheet_names": [["Cover", 1], ["Source Field Map", 1], ["AP Detail", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":17145,"file_name":"fy2022-california-r-d-credit-ap-reconciliation-streamone-engineering-c.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/11.0 Tax/11.3 Apportionment Indirect Tax and R&D Credits/fy2022-california-r-d-credit-ap-reconciliation-streamone-engineering-c.xlsx","sheet_count":3,"formulas":0,"formulas_that_differ":0,"sheets":[{"index":0,"name":"Cover","rows":18,"columns":2,"column_headers":["Field","Value"],"formulas":0,"formulas_that_differ":0},{"index":1,"name":"Source Field Map","rows":21,"columns":6,"column_headers":["Source Record","Source Field","Workbook Header","Data Type","Workbook Sheet","Field Use"],"formulas":0,"formulas_that_differ":0},{"index":2,"name":"AP Detail","rows":30,"columns":20,"column_headers":["AP Voucher Number","Vendor ID","Vendor Name","Invoice Number","Invoice Date","Service Period","Service Period Start","Service Period End","Fiscal Year","Cost Owner Entity","California Location Code","Project Code","Cost Center","Gross Amount USD","Support Percentage"],"formulas":0,"formulas_that_differ":0}],"sheet_links":[{"from_sheet":"Source Field Map","to_sheet":"AP Detail","via":"named","references":20}]}
+ ]
+}

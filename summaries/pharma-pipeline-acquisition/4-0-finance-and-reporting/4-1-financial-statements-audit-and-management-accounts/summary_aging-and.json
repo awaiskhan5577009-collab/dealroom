@@ -1,0 +1,552 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-1-financial-statements-audit-and-management-accounts/aging-and",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts",
+ "cluster_phrase": "aging and",
+ "cluster_slug": "aging-and",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “aging and”. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example july-2023-accounts-receivable-aging-and-allowance-extract.xl stands out for account, customer, allowance, northlight.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "reference",
+   "sheet",
+   "document",
+   "title",
+   "accounts",
+   "extract",
+   "workbook"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 19114,
+   "largest": 75646
+  },
+  "per_document": [
+   {
+    "doc_id": 24994,
+    "file_name": "july-2023-accounts-receivable-aging-and-allowance-extract.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "account",
+     "customer",
+     "allowance",
+     "northlight",
+     "specific",
+     "health",
+     "plan",
+     "days"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Northlight Health Plan, Inc.",
+      "Meridian Oncology Network LLC",
+      "CarePath Oncology Alliance, Inc."
+     ],
+     "sheets": [
+      "Cover",
+      "Workbook Control",
+      "AR Aging Extract",
+      "Customer Account Extract"
+     ]
+    }
+   },
+   {
+    "doc_id": 25031,
+    "file_name": "uroventix-inventory-aging-and-lot-valuation-extract.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "forecast",
+     "expiry",
+     "carrying",
+     "demand",
+     "august",
+     "february",
+     "sell",
+     "obsolescence"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Helvetica Bioworks AG"
+     ],
+     "sheets": [
+      "Workbook Header",
+      "Product Source Reference",
+      "Lot Aging Detail",
+      "Expiry Bucket Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 24994,
+    "file_name": "july-2023-accounts-receivable-aging-and-allowance-extract.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 35,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference / Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 24994,
+       "preview": "http://localhost:8765/view/24994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24994&idx=0"
+      }
+     },
+     {
+      "name": "Workbook Control",
+      "rows": 47,
+      "columns": 6,
+      "headers": [
+       "Control Area",
+       "Control Field",
+       "Control Value",
+       "Date Value",
+       "Numeric Value USDm",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 24994,
+       "preview": "http://localhost:8765/view/24994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24994&idx=1"
+      }
+     },
+     {
+      "name": "AR Aging Extract",
+      "rows": 23,
+      "columns": 16,
+      "headers": [
+       "Extract Row Type",
+       "Aging Date",
+       "Reporting Company",
+       "Customer Account",
+       "Account Type",
+       "Product / Program Scope",
+       "Current USDm",
+       "1-30 Days Past Due USDm"
+      ],
+      "link": {
+       "doc_id": 24994,
+       "preview": "http://localhost:8765/view/24994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24994&idx=2"
+      }
+     },
+     {
+      "name": "Customer Account Extract",
+      "rows": 16,
+      "columns": 17,
+      "headers": [
+       "Customer Account Code",
+       "Customer Account",
+       "Account Type",
+       "Primary Legal Entity",
+       "Product(s) / Program(s)",
+       "Current USDm",
+       "1-30 Days Past Due USDm",
+       "31-60 Days Past Due USDm"
+      ],
+      "link": {
+       "doc_id": 24994,
+       "preview": "http://localhost:8765/view/24994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24994&idx=3"
+      }
+     },
+     {
+      "name": "Northlight Invoice Extract",
+      "rows": 28,
+      "columns": 20,
+      "headers": [
+       "Detail Row Type",
+       "Aging Date",
+       "Legal Entity",
+       "Customer Account Code",
+       "Customer Account",
+       "Invoice Number",
+       "Invoice Date",
+       "Due Date"
+      ],
+      "link": {
+       "doc_id": 24994,
+       "preview": "http://localhost:8765/view/24994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24994&idx=4"
+      }
+     },
+     {
+      "name": "Northlight Letter Extract",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Letter Extract ID",
+       "Letter Date",
+       "Sender / Customer Account",
+       "Recipient",
+       "Products Referenced",
+       "Includes Herantib",
+       "Disputed Claims Balance USDm",
+       "Quoted Letter Text"
+      ],
+      "link": {
+       "doc_id": 24994,
+       "preview": "http://localhost:8765/view/24994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24994&idx=5"
+      }
+     },
+     {
+      "name": "Specific Allowance Extract",
+      "rows": 26,
+      "columns": 16,
+      "headers": [
+       "Allowance Row Type",
+       "Aging Date",
+       "Reporting Company",
+       "Customer Account Code",
+       "Customer Account",
+       "Product / Program",
+       "Total Open AR USDm",
+       "Herantib Over-120 AR USDm"
+      ],
+      "link": {
+       "doc_id": 24994,
+       "preview": "http://localhost:8765/view/24994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24994&idx=6"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 32,
+      "columns": 11,
+      "headers": [
+       "Reconciliation Row Type",
+       "Aging Date",
+       "Reporting Company",
+       "Reconciliation Area",
+       "Source Sheet",
+       "Source Amount USDm",
+       "Offset / Adjustment USDm",
+       "Mapped Sheet / Account"
+      ],
+      "link": {
+       "doc_id": 24994,
+       "preview": "http://localhost:8765/view/24994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24994&idx=7"
+      }
+     },
+     {
+      "name": "Source Crosswalk",
+      "rows": 41,
+      "columns": 9,
+      "headers": [
+       "Crosswalk ID",
+       "Extract Sheet",
+       "Extract Field / Amount",
+       "Extract Value",
+       "Source Document",
+       "Source Sheet / Source Reference",
+       "Source Field / Row Reference",
+       "Source Date"
+      ],
+      "link": {
+       "doc_id": 24994,
+       "preview": "http://localhost:8765/view/24994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24994&idx=8"
+      }
+     },
+     {
+      "name": "Support Index",
+      "rows": 46,
+      "columns": 9,
+      "headers": [
+       "Support ID",
+       "Support Category",
+       "Support Description",
+       "Party / Counterparty",
+       "Product / Program",
+       "Source Date",
+       "Amount USDm",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 24994,
+       "preview": "http://localhost:8765/view/24994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24994&idx=9"
+      }
+     },
+     {
+      "name": "Lookups",
+      "rows": 93,
+      "columns": 6,
+      "headers": [
+       "Lookup Type",
+       "Code",
+       "Description",
+       "Value",
+       "Active for Extract",
+       "Used On Sheet"
+      ],
+      "link": {
+       "doc_id": 24994,
+       "preview": "http://localhost:8765/view/24994",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24994&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25031,
+    "file_name": "uroventix-inventory-aging-and-lot-valuation-extract.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "Workbook Header",
+      "rows": 23,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25031,
+       "preview": "http://localhost:8765/view/25031",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25031&idx=0"
+      }
+     },
+     {
+      "name": "Product Source Reference",
+      "rows": 15,
+      "columns": 6,
+      "headers": [
+       "Reference Category",
+       "Reference Item",
+       "Legal Entity / Product",
+       "Identifier / Date",
+       "Value",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 25031,
+       "preview": "http://localhost:8765/view/25031",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25031&idx=1"
+      }
+     },
+     {
+      "name": "Lot Aging Detail",
+      "rows": 6,
+      "columns": 18,
+      "headers": [
+       "Line No.",
+       "Line Type",
+       "Lot ID",
+       "Product",
+       "Product Identifier",
+       "Product Form",
+       "Inventory Stage",
+       "Storage Location / Supply Node"
+      ],
+      "link": {
+       "doc_id": 25031,
+       "preview": "http://localhost:8765/view/25031",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25031&idx=2"
+      }
+     },
+     {
+      "name": "Expiry Bucket Summary",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "Bucket Line No.",
+       "Expiry Bucket",
+       "Expiry Month / Cutoff",
+       "Lot Count",
+       "Lot IDs",
+       "Earliest Expiry Date",
+       "Latest Expiry Date",
+       "Carrying Value USD mm"
+      ],
+      "link": {
+       "doc_id": 25031,
+       "preview": "http://localhost:8765/view/25031",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25031&idx=3"
+      }
+     },
+     {
+      "name": "Obsolescence Reserve Support",
+      "rows": 6,
+      "columns": 14,
+      "headers": [
+       "Reserve Line No.",
+       "Line Type",
+       "Lot ID / Population",
+       "Product",
+       "Product Identifier",
+       "Product Form",
+       "Expiry Date",
+       "Carrying Value USD mm"
+      ],
+      "link": {
+       "doc_id": 25031,
+       "preview": "http://localhost:8765/view/25031",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25031&idx=4"
+      }
+     },
+     {
+      "name": "Forecast Sell-Through Support",
+      "rows": 8,
+      "columns": 15,
+      "headers": [
+       "Support Line No.",
+       "Line Type",
+       "Forecast Source",
+       "Forecast Source Effective Date",
+       "Product",
+       "Product Identifier",
+       "Forecast Period",
+       "Forecast Period Start"
+      ],
+      "link": {
+       "doc_id": 25031,
+       "preview": "http://localhost:8765/view/25031",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25031&idx=5"
+      }
+     },
+     {
+      "name": "Carrying Value Reconciliation",
+      "rows": 17,
+      "columns": 8,
+      "headers": [
+       "Reconciliation Item",
+       "Source Sheet",
+       "Source Measure",
+       "Source Value",
+       "Comparison Sheet",
+       "Comparison Measure",
+       "Comparison Value",
+       "Difference USD mm"
+      ],
+      "link": {
+       "doc_id": 25031,
+       "preview": "http://localhost:8765/view/25031",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25031&idx=6"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 17,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Field / Measure",
+       "Data Type",
+       "Definition",
+       "Calculation / Source"
+      ],
+      "link": {
+       "doc_id": 25031,
+       "preview": "http://localhost:8765/view/25031",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25031&idx=7"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 24994,
+   "file_name": "july-2023-accounts-receivable-aging-and-allowance-extract.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/july-2023-accounts-receivable-aging-and-allowance-extract.xlsx",
+   "preview": "http://localhost:8765/view/24994"
+  },
+  {
+   "doc_id": 25031,
+   "file_name": "uroventix-inventory-aging-and-lot-valuation-extract.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/uroventix-inventory-aging-and-lot-valuation-extract.xlsx",
+   "preview": "http://localhost:8765/view/25031"
+  }
+ ],
+ "search_text": "aging and pharma-pipeline-acquisition 4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts 2 documents (2 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “aging and”. Companies named in many of them: Kestrel Biotherapeutics, Inc. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example july-2023-accounts-receivable-aging-and-allowance-extract.xl stands out for account, customer, allowance, northlight. field text value reference sheet document title accounts extract workbook Kestrel Biotherapeutics, Inc."
+}

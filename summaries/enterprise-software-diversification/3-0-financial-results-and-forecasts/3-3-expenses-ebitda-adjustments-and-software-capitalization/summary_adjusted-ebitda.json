@@ -1,0 +1,668 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "enterprise-software-diversification/3-0-financial-results-and-forecasts-3-3-expenses-ebitda-adjustments-and-software/adjusted-ebitda",
+ "deal": "enterprise-software-diversification",
+ "folder": "3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization",
+ "cluster_phrase": "adjusted ebitda",
+ "cluster_slug": "adjusted-ebitda",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization” share the phrase “adjusted ebitda”. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 31 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-adjusted-ebitda-to-free-cash-flow-conversion-bridge.x stands out for deferred, note, input, free.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "source",
+   "formula",
+   "workbook",
+   "title",
+   "cash"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Novavault Systems, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Tie-Out Item",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Document",
+    "workbooks": 2
+   },
+   {
+    "name": "Line Item",
+    "workbooks": 2
+   },
+   {
+    "name": "Fiscal Period",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Check ID",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 17631,
+   "largest": 80136
+  },
+  "per_document": [
+   {
+    "doc_id": 7860,
+    "file_name": "fy2023-adjusted-ebitda-to-free-cash-flow-conversion-bridge.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "deferred",
+     "note",
+     "input",
+     "free",
+     "balance",
+     "additions",
+     "reported",
+     "presentation"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover & Control",
+      "Source Index",
+      "Input Extract",
+      "Bridge Detail"
+     ]
+    }
+   },
+   {
+    "doc_id": 7878,
+    "file_name": "fy2023-management-non-gaap-operating-income-and-adjusted-ebitda-bridge.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "expense",
+     "nvlt",
+     "readiness",
+     "integration",
+     "deal",
+     "ledger",
+     "general",
+     "serena"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "AtlasCloud Web Services, Inc."
+     ],
+     "sheets": [
+      "01_Cover_Control",
+      "02_Bridge_Summary",
+      "03_Addback_Category_Index",
+      "04_Deal_Readiness_Detail"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 31,
+  "formula_status": {
+   "text": 8,
+   "unsupported": 23
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 7860,
+    "file_name": "fy2023-adjusted-ebitda-to-free-cash-flow-conversion-bridge.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover & Control",
+      "rows": 17,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Unit / Basis",
+       "Source / Formula"
+      ],
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=0"
+      }
+     },
+     {
+      "name": "Source Index",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "Source ID",
+       "Document / Source Name",
+       "Effective / Period Date",
+       "Source Location",
+       "Metric Supported",
+       "Amount USD mm",
+       "Workbook Link"
+      ],
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=1"
+      }
+     },
+     {
+      "name": "Input Extract",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Input Code",
+       "Metric",
+       "Fiscal Period",
+       "Amount USD mm",
+       "Sign Convention",
+       "Source ID",
+       "Used In",
+       "Named Range"
+      ],
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=2"
+      }
+     },
+     {
+      "name": "Bridge Detail",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Line #",
+       "Section",
+       "Bridge Line Item",
+       "Fiscal Period",
+       "Amount USD mm",
+       "Sign Convention",
+       "Source / Cell Link",
+       "Formula"
+      ],
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=3"
+      }
+     },
+     {
+      "name": "Deferred Commissions Support",
+      "rows": 7,
+      "columns": 7,
+      "headers": [
+       "Support Line",
+       "FY2023 Amount USD mm",
+       "Source Note",
+       "Source Document",
+       "Bridge Treatment",
+       "Bridge Amount USD mm",
+       "Formula / Relationship"
+      ],
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=4"
+      }
+     },
+     {
+      "name": "FCF Reconciliation",
+      "rows": 5,
+      "columns": 7,
+      "headers": [
+       "Line #",
+       "Cash Flow Line Item",
+       "Fiscal Period",
+       "Amount USD mm",
+       "Source / Cell Link",
+       "Formula",
+       "Presentation Amount USD bn"
+      ],
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=5"
+      }
+     },
+     {
+      "name": "Starting Point Tie-Out",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Tie-Out Item",
+       "Source Amount USD mm",
+       "Workbook Amount USD mm",
+       "Difference USD mm",
+       "Source Document",
+       "Effective / Period Date",
+       "Formula"
+      ],
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=6"
+      }
+     },
+     {
+      "name": "Checks",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Check ID",
+       "Description",
+       "Expected Value USD mm",
+       "Workbook Value USD mm",
+       "Difference USD mm",
+       "Formula",
+       "Result"
+      ],
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=7"
+      }
+     },
+     {
+      "name": "Presentation Summary",
+      "rows": 14,
+      "columns": 5,
+      "headers": [
+       "Section",
+       "Line Item",
+       "FY2023 Amount USD mm",
+       "FY2023 Amount USD bn",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 8,
+     "unsupported": 23
+    },
+    "formulas": [
+     {
+      "sheet": "Bridge Detail",
+      "sheet_index": 3,
+      "cell": "H2",
+      "formula": "=rng_adj_ebitda_ngoi",
+      "status": "unsupported",
+      "result": "name rng_adj_ebitda_ngoi",
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=3"
+      }
+     },
+     {
+      "sheet": "Bridge Detail",
+      "sheet_index": 3,
+      "cell": "H3",
+      "formula": "=rng_dca_amortization",
+      "status": "unsupported",
+      "result": "name rng_dca_amortization",
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=3"
+      }
+     },
+     {
+      "sheet": "Bridge Detail",
+      "sheet_index": 3,
+      "cell": "H4",
+      "formula": "=rng_cap_comm_cash_paid_mgmt",
+      "status": "unsupported",
+      "result": "name rng_cap_comm_cash_paid_mgmt",
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=3"
+      }
+     },
+     {
+      "sheet": "Bridge Detail",
+      "sheet_index": 3,
+      "cell": "H5",
+      "formula": "=rng_cfo-rng_adj_ebitda_ngoi-rng_dca_amortization-rng_cap_comm_cash_paid_mgmt",
+      "status": "unsupported",
+      "result": "name rng_cfo",
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=3"
+      }
+     },
+     {
+      "sheet": "Bridge Detail",
+      "sheet_index": 3,
+      "cell": "H6",
+      "formula": "=SUM(Line 1:Line 4)",
+      "status": "unsupported",
+      "result": "cannot read ':Line 4)'",
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=3"
+      }
+     },
+     {
+      "sheet": "Bridge Detail",
+      "sheet_index": 3,
+      "cell": "H7",
+      "formula": "=rng_ppe_purchases",
+      "status": "unsupported",
+      "result": "name rng_ppe_purchases",
+      "link": {
+       "doc_id": 7860,
+       "preview": "http://localhost:8765/view/7860",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7860&idx=3"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 7878,
+    "file_name": "fy2023-management-non-gaap-operating-income-and-adjusted-ebitda-bridge.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "01_Cover_Control",
+      "rows": 13,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Control Reference"
+      ],
+      "link": {
+       "doc_id": 7878,
+       "preview": "http://localhost:8765/view/7878",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7878&idx=0"
+      }
+     },
+     {
+      "name": "02_Bridge_Summary",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Line No.",
+       "Bridge Section",
+       "Add-back Code",
+       "Line Item",
+       "FY2023 Amount $M",
+       "Formula / Link (formula text)",
+       "Bridge Classification",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 7878,
+       "preview": "http://localhost:8765/view/7878",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7878&idx=1"
+      }
+     },
+     {
+      "name": "03_Addback_Category_Index",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Add-back Code",
+       "Add-back Category",
+       "Bridge Classification",
+       "Category Owner",
+       "Included in Adjusted Operating Income?",
+       "Included in Adjusted EBITDA?",
+       "FY2023 Amount $M",
+       "Summary Line Ref"
+      ],
+      "link": {
+       "doc_id": 7878,
+       "preview": "http://localhost:8765/view/7878",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7878&idx=2"
+      }
+     },
+     {
+      "name": "04_Deal_Readiness_Detail",
+      "rows": 10,
+      "columns": 14,
+      "headers": [
+       "Add-back Code",
+       "Component Code",
+       "GL Cost Center",
+       "Category Owner",
+       "Component Description",
+       "Bridge Classification",
+       "FY2023 Amount $M",
+       "FY2024 Budget Comparison $M"
+      ],
+      "link": {
+       "doc_id": 7878,
+       "preview": "http://localhost:8765/view/7878",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7878&idx=3"
+      }
+     },
+     {
+      "name": "05_Strategic_Credits",
+      "rows": 3,
+      "columns": 11,
+      "headers": [
+       "Add-back Code",
+       "Strategic Partner",
+       "GL Cost Center",
+       "Category Owner",
+       "Credit / Program Description",
+       "Bridge Classification",
+       "FY2023 Amount $M",
+       "FY2024 Budget Source $M"
+      ],
+      "link": {
+       "doc_id": 7878,
+       "preview": "http://localhost:8765/view/7878",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7878&idx=4"
+      }
+     },
+     {
+      "name": "06_FY2024_Budget_Comparison",
+      "rows": 10,
+      "columns": 12,
+      "headers": [
+       "Component Code",
+       "Component Description",
+       "Add-back Code",
+       "GL Cost Center",
+       "Category Owner",
+       "Bridge Classification",
+       "FY2023 Add-back Amount $M",
+       "FY2024 Budget Comparison $M"
+      ],
+      "link": {
+       "doc_id": 7878,
+       "preview": "http://localhost:8765/view/7878",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7878&idx=5"
+      }
+     },
+     {
+      "name": "07_GL_Detail_Extract",
+      "rows": 169,
+      "columns": 14,
+      "headers": [
+       "Fiscal Period",
+       "Legal Entity",
+       "GL Account",
+       "Account Description",
+       "GL Cost Center",
+       "Cost Center Description",
+       "Add-back Code",
+       "Category Owner"
+      ],
+      "link": {
+       "doc_id": 7878,
+       "preview": "http://localhost:8765/view/7878",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7878&idx=6"
+      }
+     },
+     {
+      "name": "08_Source_Mapping",
+      "rows": 14,
+      "columns": 10,
+      "headers": [
+       "Add-back Code",
+       "Component Description",
+       "GL Cost Center",
+       "Category Owner",
+       "Bridge Classification",
+       "FY2023 Amount $M",
+       "Primary Source Document",
+       "Secondary Source Document"
+      ],
+      "link": {
+       "doc_id": 7878,
+       "preview": "http://localhost:8765/view/7878",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7878&idx=7"
+      }
+     },
+     {
+      "name": "09_Adjusted_EBITDA_Bridge",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Line No.",
+       "EBITDA Bridge Line",
+       "Add-back Code",
+       "FY2023 Amount $M",
+       "Formula / Link (formula text)",
+       "Bridge Classification",
+       "Source Sheet",
+       "Source Document"
+      ],
+      "link": {
+       "doc_id": 7878,
+       "preview": "http://localhost:8765/view/7878",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7878&idx=8"
+      }
+     },
+     {
+      "name": "10_Source_Tie_Outs",
+      "rows": 21,
+      "columns": 7,
+      "headers": [
+       "Tie-Out Item",
+       "Workbook Amount $M",
+       "Source Amount $M",
+       "Difference $M (formula)",
+       "Source Document",
+       "Source Section / Sheet",
+       "Tie-Out Status"
+      ],
+      "link": {
+       "doc_id": 7878,
+       "preview": "http://localhost:8765/view/7878",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7878&idx=9"
+      }
+     },
+     {
+      "name": "11_Checks",
+      "rows": 15,
+      "columns": 6,
+      "headers": [
+       "Check ID",
+       "Check Description",
+       "Expected Value",
+       "Actual Value (formula)",
+       "Pass / Fail (formula)",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 7878,
+       "preview": "http://localhost:8765/view/7878",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=7878&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 7860,
+   "file_name": "fy2023-adjusted-ebitda-to-free-cash-flow-conversion-bridge.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization/fy2023-adjusted-ebitda-to-free-cash-flow-conversion-bridge.xlsx",
+   "preview": "http://localhost:8765/view/7860"
+  },
+  {
+   "doc_id": 7878,
+   "file_name": "fy2023-management-non-gaap-operating-income-and-adjusted-ebitda-bridge.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/enterprise-software-diversification/documents/3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization/fy2023-management-non-gaap-operating-income-and-adjusted-ebitda-bridge.xlsx",
+   "preview": "http://localhost:8765/view/7878"
+  }
+ ],
+ "search_text": "adjusted ebitda enterprise-software-diversification 3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization 2 documents (2 xlsx) in “3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization” share the phrase “adjusted ebitda”. Companies named in many of them: Novavault Systems, Inc. 2 workbooks with 31 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-adjusted-ebitda-to-free-cash-flow-conversion-bridge.x stands out for deferred, note, input, free. cover control field text value source formula workbook title cash Novavault Systems, Inc."
+}

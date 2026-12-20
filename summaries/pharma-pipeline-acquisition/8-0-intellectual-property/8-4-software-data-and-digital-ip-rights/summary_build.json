@@ -1,0 +1,287 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/8-0-intellectual-property-8-4-software-data-and-digital-ip-rights/build",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "8.0 Intellectual Property/8.4 Software Data and Digital IP Rights",
+ "cluster_phrase": "build",
+ "cluster_slug": "build",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 3,
+ "document_types": {
+  "txt": 3
+ },
+ "summary": {
+  "text": "3 documents (3 txt) in “8.0 Intellectual Property/8.4 Software Data and Digital IP Rights” share the phrase “build”. They run from 2023-01-02 to 2023-03-01. Companies named in many of them: Kestrel Biotherapeutics, Inc. Wording they share: “Application owner: Kestrel Biotherapeutics, Inc.” They contain 4 dollar amounts, from $1 to $3, and 0 percentages. They differ in their subject matter: for example kestrellink-data-subject-request-service-build-config-2023-0 stands out for privacy, queue, request, string.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "kestrellink",
+   "data",
+   "subject",
+   "service",
+   "effective",
+   "date",
+   "application",
+   "owner",
+   "kestrel",
+   "biotherapeutics"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [
+   {
+    "text": "Application owner: Kestrel Biotherapeutics, Inc.",
+    "documents": 3,
+    "link": {
+     "doc_id": 26257,
+     "preview": "http://localhost:8765/view/26257?q=%22Application+owner+Kestrel+Biotherapeutics+Inc.%22",
+     "line": 5
+    }
+   },
+   {
+    "text": "LABEL org.opencontainers.image.vendor=\"Kestrel Biotherapeutics, Inc.\"",
+    "documents": 2,
+    "link": {
+     "doc_id": 26257,
+     "preview": "http://localhost:8765/view/26257?q=%22LABEL+org.opencontainers.image.vendorKestrel+Biotherapeutics%22",
+     "line": 1175
+    }
+   },
+   {
+    "text": "HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \\",
+    "documents": 2,
+    "link": {
+     "doc_id": 26257,
+     "preview": "http://localhost:8765/view/26257?q=%22HEALTHCHECK+--interval30s+--timeout5s+--start-period20s+--re%22",
+     "line": 1202
+    }
+   },
+   {
+    "text": "Folder: 8.0 Intellectual Property/8.4 Software, Data and Digital IP Rights",
+    "documents": 2,
+    "link": {
+     "doc_id": 26265,
+     "preview": "http://localhost:8765/view/26265?q=%22Folder+8.0+Intellectual+Property8.4+Software+Data+and+Digita%22",
+     "line": 8
+    }
+   },
+   {
+    "text": "Controlled folder: 8.0 Intellectual Property/8.4 Software, Data and Digital IP Rights",
+    "documents": 2,
+    "link": {
+     "doc_id": 26257,
+     "preview": "http://localhost:8765/view/26257?q=%22Controlled+folder+8.0+Intellectual+Property8.4+Software+Data%22",
+     "line": 7
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 3
+   }
+  ],
+  "numbers": [
+   {
+    "text": "$2,",
+    "kind": "money",
+    "documents": 2,
+    "context": "SET workflow_status = $2,",
+    "link": {
+     "doc_id": 26257,
+     "preview": "http://localhost:8765/view/26257?q=%222%22",
+     "line": 931
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 3,
+  "date_range": [
+   "2023-01-02",
+   "2023-03-01"
+  ],
+  "size_chars": {
+   "smallest": 13566,
+   "largest": 48326
+  },
+  "per_document": [
+   {
+    "doc_id": 26257,
+    "file_name": "kestrellink-data-subject-request-service-build-config-2023-01-02.txt",
+    "date": "2023-01-02",
+    "distinct_terms": [
+     "privacy",
+     "queue",
+     "request",
+     "string",
+     "bullmq",
+     "worker",
+     "const",
+     "nestjs"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Docker image tag: kestrellink/dsr-service:1.9.0",
+      "Inventory class: controlled software build configuration bundle",
+      "EFFECTIVE_DATE=2023-01-02",
+      "PACKAGE_VERSION=1.9.0"
+     ],
+     "numbers": [
+      "$3,",
+      "$1"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26265,
+    "file_name": "kestrellink-rems-portal-docker-build-2023-03-01.txt",
+    "date": "2023-03-01",
+    "distinct_terms": [
+     "rems",
+     "node",
+     "kestrelink",
+     "vite",
+     "label",
+     "image",
+     "lockfile",
+     "container"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "ENV KESTRELLINK_ENV=${KESTRELLINK_ENV}",
+      "ENV REMS_API_BASE_URL=${REMS_API_BASE_URL}",
+      "ENV VITE_KESTRELLINK_ENV=${KESTRELLINK_ENV}",
+      "ENV VITE_REMS_API_BASE_URL=${REMS_API_BASE_URL}"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 26275,
+    "file_name": "rems-site-certification-exporter-build-script-2023-01-19.txt",
+    "date": "2023-01-19",
+    "distinct_terms": [
+     "rems",
+     "info",
+     "wheel",
+     "exporter",
+     "export",
+     "python",
+     "cert",
+     "hatch"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Regulator: US Food and Drug Administration",
+      "EFFECTIVE_DATE=\"2023-01-19\"",
+      "PYTHON_RUNTIME_TARGET=\"3.11\"",
+      "PACKAGE_VERSION=\"0.8.4\""
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 4
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$3,",
+    "context": "assigned_workflow = COALESCE($3, assigned_workflow),",
+    "link": {
+     "doc_id": 26257,
+     "preview": "http://localhost:8765/view/26257?q=%223%22",
+     "line": 932
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2,",
+    "context": "SET workflow_status = $2,",
+    "link": {
+     "doc_id": 26257,
+     "preview": "http://localhost:8765/view/26257?q=%222%22",
+     "line": 931
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$2",
+    "context": "installed_version=\"$(\"${PYTHON_BIN}\" -m pip show \"${PACKAGE_NAME}\" | awk -F': ' '/^Version:/ {print $2}')\"",
+    "link": {
+     "doc_id": 26275,
+     "preview": "http://localhost:8765/view/26275?q=%222%22",
+     "line": 458
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$1",
+    "context": "WHERE id = $1`,",
+    "link": {
+     "doc_id": 26257,
+     "preview": "http://localhost:8765/view/26257?q=%221%22",
+     "line": 934
+    }
+   }
+  ],
+  "common_percentages": [],
+  "dollar_range": [
+   "$1",
+   "$3"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 26257,
+   "file_name": "kestrellink-data-subject-request-service-build-config-2023-01-02.txt",
+   "type": "txt",
+   "date": "2023-01-02",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/8.0 Intellectual Property/8.4 Software Data and Digital IP Rights/kestrellink-data-subject-request-service-build-config-2023-01-02.txt",
+   "preview": "http://localhost:8765/view/26257"
+  },
+  {
+   "doc_id": 26265,
+   "file_name": "kestrellink-rems-portal-docker-build-2023-03-01.txt",
+   "type": "txt",
+   "date": "2023-03-01",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/8.0 Intellectual Property/8.4 Software Data and Digital IP Rights/kestrellink-rems-portal-docker-build-2023-03-01.txt",
+   "preview": "http://localhost:8765/view/26265"
+  },
+  {
+   "doc_id": 26275,
+   "file_name": "rems-site-certification-exporter-build-script-2023-01-19.txt",
+   "type": "txt",
+   "date": "2023-01-19",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/8.0 Intellectual Property/8.4 Software Data and Digital IP Rights/rems-site-certification-exporter-build-script-2023-01-19.txt",
+   "preview": "http://localhost:8765/view/26275"
+  }
+ ],
+ "search_text": "build pharma-pipeline-acquisition 8.0 Intellectual Property/8.4 Software Data and Digital IP Rights 3 documents (3 txt) in “8.0 Intellectual Property/8.4 Software Data and Digital IP Rights” share the phrase “build”. They run from 2023-01-02 to 2023-03-01. Companies named in many of them: Kestrel Biotherapeutics, Inc. Wording they share: “Application owner: Kestrel Biotherapeutics, Inc.” They contain 4 dollar amounts, from $1 to $3, and 0 percentages. They differ in their subject matter: for example kestrellink-data-subject-request-service-build-config-2023-0 stands out for privacy, queue, request, string. kestrellink data subject service effective date application owner kestrel biotherapeutics Kestrel Biotherapeutics, Inc."
+}

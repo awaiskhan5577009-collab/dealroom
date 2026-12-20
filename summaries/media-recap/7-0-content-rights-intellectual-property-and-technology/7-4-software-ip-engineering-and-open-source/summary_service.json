@@ -1,0 +1,396 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/7-0-content-rights-intellectual-property-and-technology-7-4-software-ip-engineer/service",
+ "deal": "media-recap",
+ "folder": "7.0 Content Rights Intellectual Property and Technology/7.4 Software IP Engineering and Open Source",
+ "cluster_phrase": "service",
+ "cluster_slug": "service",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "txt": 1,
+  "xlsx": 1
+ },
+ "summary": {
+  "text": "2 documents (1 txt, 1 xlsx) in “7.0 Content Rights Intellectual Property and Technology/7.4 Software IP Engineering and Open Source” share the phrase “service”. They run from 2024 to 2024-07-29. Companies named in many of them: StreamOne Media Services, LLC. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example billing-service-go-sum-production-snapshot-2024-07-29.txt stands out for github, golang, jackc, billing.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "title",
+   "production",
+   "snapshot",
+   "effective",
+   "date",
+   "artifact",
+   "type",
+   "dependency",
+   "checksum",
+   "repository"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "StreamOne Media Services, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024-07-29"
+  ],
+  "size_chars": {
+   "smallest": 14330,
+   "largest": 96912
+  },
+  "per_document": [
+   {
+    "doc_id": 18704,
+    "file_name": "billing-service-go-sum-production-snapshot-2024-07-29.txt",
+    "date": "2024-07-29",
+    "distinct_terms": [
+     "github",
+     "golang",
+     "jackc",
+     "billing",
+     "opentelemetry",
+     "module",
+     "prometheus",
+     "google"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 18739,
+    "file_name": "startnext-recommendation-service-june-2024-launch-contribution-report.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "startnext",
+     "personalization",
+     "churn",
+     "prod",
+     "ranking",
+     "recommendation",
+     "worker",
+     "save"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Media Group, Inc."
+     ],
+     "sheets": [
+      "Cover",
+      "Release Summary",
+      "Repositories",
+      "Author ID Map"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 1,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 18739,
+    "file_name": "startnext-recommendation-service-june-2024-launch-contribution-report.xlsx",
+    "sheet_count": 16,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 22,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 18739,
+       "preview": "http://localhost:8765/view/18739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18739&idx=0"
+      }
+     },
+     {
+      "name": "Release Summary",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Release Identifier",
+       "Covered Launch Release",
+       "Release Owner",
+       "Parent Company",
+       "Product Area",
+       "Service Scope",
+       "Effective Date",
+       "Production Launch Date"
+      ],
+      "link": {
+       "doc_id": 18739,
+       "preview": "http://localhost:8765/view/18739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18739&idx=1"
+      }
+     },
+     {
+      "name": "Repositories",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Repository Name",
+       "Repository Family",
+       "Service / Component",
+       "Owner Legal Entity",
+       "Product Area",
+       "Primary Function",
+       "Release Identifier",
+       "Release Tag"
+      ],
+      "link": {
+       "doc_id": 18739,
+       "preview": "http://localhost:8765/view/18739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18739&idx=2"
+      }
+     },
+     {
+      "name": "Author ID Map",
+      "rows": 19,
+      "columns": 11,
+      "headers": [
+       "Author ID",
+       "Author Function",
+       "Owner Entity",
+       "Primary Repository",
+       "Additional Covered Repositories",
+       "Contribution Role",
+       "First Contribution Date",
+       "Last Contribution Date"
+      ],
+      "link": {
+       "doc_id": 18739,
+       "preview": "http://localhost:8765/view/18739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18739&idx=3"
+      }
+     },
+     {
+      "name": "Contrib recommendation-service",
+      "rows": 32,
+      "columns": 20,
+      "headers": [
+       "Contribution ID",
+       "Repository",
+       "Author ID",
+       "Author Function",
+       "Commit Hash",
+       "Commit Date",
+       "Merged Date",
+       "Pull Request / Change ID"
+      ],
+      "link": {
+       "doc_id": 18739,
+       "preview": "http://localhost:8765/view/18739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18739&idx=4"
+      }
+     },
+     {
+      "name": "Contrib recs-ranking-api",
+      "rows": 25,
+      "columns": 20,
+      "headers": [
+       "Contribution ID",
+       "Repository",
+       "Author ID",
+       "Author Function",
+       "Commit Hash",
+       "Commit Date",
+       "Merged Date",
+       "Pull Request / Change ID"
+      ],
+      "link": {
+       "doc_id": 18739,
+       "preview": "http://localhost:8765/view/18739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18739&idx=5"
+      }
+     },
+     {
+      "name": "Contrib churn-save-worker",
+      "rows": 21,
+      "columns": 20,
+      "headers": [
+       "Contribution ID",
+       "Repository",
+       "Author ID",
+       "Author Function",
+       "Commit Hash",
+       "Commit Date",
+       "Merged Date",
+       "Pull Request / Change ID"
+      ],
+      "link": {
+       "doc_id": 18739,
+       "preview": "http://localhost:8765/view/18739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18739&idx=6"
+      }
+     },
+     {
+      "name": "Contrib personalization-ui",
+      "rows": 22,
+      "columns": 20,
+      "headers": [
+       "Contribution ID",
+       "Repository",
+       "Author ID",
+       "Author Function",
+       "Commit Hash",
+       "Commit Date",
+       "Merged Date",
+       "Pull Request / Change ID"
+      ],
+      "link": {
+       "doc_id": 18739,
+       "preview": "http://localhost:8765/view/18739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18739&idx=7"
+      }
+     },
+     {
+      "name": "Repo Rollup",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "Repository Name",
+       "Service / Component",
+       "Contribution Records",
+       "Distinct Author IDs",
+       "Files Changed",
+       "Lines Added",
+       "Lines Deleted",
+       "Net Line Change"
+      ],
+      "link": {
+       "doc_id": 18739,
+       "preview": "http://localhost:8765/view/18739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18739&idx=8"
+      }
+     },
+     {
+      "name": "All Contributions",
+      "rows": 97,
+      "columns": 21,
+      "headers": [
+       "Contribution ID",
+       "Repository",
+       "Service / Component",
+       "Author ID",
+       "Author Function",
+       "Commit Hash",
+       "Commit Date",
+       "Merged Date"
+      ],
+      "link": {
+       "doc_id": 18739,
+       "preview": "http://localhost:8765/view/18739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18739&idx=9"
+      }
+     },
+     {
+      "name": "Deployment Environments",
+      "rows": 6,
+      "columns": 16,
+      "headers": [
+       "Environment Name",
+       "Environment Type",
+       "Service / Component",
+       "Repository",
+       "Release Identifier",
+       "Release Tag",
+       "Deployment Date",
+       "Deployment Window"
+      ],
+      "link": {
+       "doc_id": 18739,
+       "preview": "http://localhost:8765/view/18739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18739&idx=10"
+      }
+     },
+     {
+      "name": "Build Manifest",
+      "rows": 6,
+      "columns": 16,
+      "headers": [
+       "Build ID",
+       "Release Identifier",
+       "Repository",
+       "Service / Component",
+       "Release Tag",
+       "Build Date",
+       "Build Lane",
+       "Build Status"
+      ],
+      "link": {
+       "doc_id": 18739,
+       "preview": "http://localhost:8765/view/18739",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18739&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 18704,
+   "file_name": "billing-service-go-sum-production-snapshot-2024-07-29.txt",
+   "type": "txt",
+   "date": "2024-07-29",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/7.0 Content Rights Intellectual Property and Technology/7.4 Software IP Engineering and Open Source/billing-service-go-sum-production-snapshot-2024-07-29.txt",
+   "preview": "http://localhost:8765/view/18704"
+  },
+  {
+   "doc_id": 18739,
+   "file_name": "startnext-recommendation-service-june-2024-launch-contribution-report.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/7.0 Content Rights Intellectual Property and Technology/7.4 Software IP Engineering and Open Source/startnext-recommendation-service-june-2024-launch-contribution-report.xlsx",
+   "preview": "http://localhost:8765/view/18739"
+  }
+ ],
+ "search_text": "service media-recap 7.0 Content Rights Intellectual Property and Technology/7.4 Software IP Engineering and Open Source 2 documents (1 txt, 1 xlsx) in “7.0 Content Rights Intellectual Property and Technology/7.4 Software IP Engineering and Open Source” share the phrase “service”. They run from 2024 to 2024-07-29. Companies named in many of them: StreamOne Media Services, LLC. 1 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example billing-service-go-sum-production-snapshot-2024-07-29.txt stands out for github, golang, jackc, billing. title production snapshot effective date artifact type dependency checksum repository StreamOne Media Services, LLC"
+}

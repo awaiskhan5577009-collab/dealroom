@@ -1,0 +1,700 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-1-financial-statements-audit-and-management-accounts/operating",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts",
+ "cluster_phrase": "operating",
+ "cluster_slug": "operating",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “operating”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: 00 Cover. 2 workbooks with 75 formulas (50 agree with the number beside them, 0 differ). They differ in their subject matter: for example asc-842-operating-lease-liability-extract.xlsx stands out for lease, office, facility, items.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "workbook",
+   "reference",
+   "title",
+   "liability"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "00 Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Workbook Reference",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Result",
+    "workbooks": 2
+   },
+   {
+    "name": "Line Item",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 25651,
+   "largest": 26595
+  },
+  "per_document": [
+   {
+    "doc_id": 24977,
+    "file_name": "asc-842-operating-lease-liability-extract.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "lease",
+     "office",
+     "facility",
+     "items",
+     "total",
+     "tenant",
+     "update",
+     "mississauga"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Pacific Crown Realty LLC",
+      "Kestrel Biotherapeutics International GmbH",
+      "Alpvista Immobilien AG"
+     ],
+     "sheets": [
+      "01 Scope and Conventions",
+      "02 Facility Lease Liability Ext",
+      "03 Tenant and Geography Summary",
+      "04 Net Debt Bridge Cross-Refere"
+     ]
+    }
+   },
+   {
+    "doc_id": 25024,
+    "file_name": "operating-working-capital-and-july-balance-sheet-extract.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "assets",
+     "working",
+     "capital",
+     "balance",
+     "july",
+     "target",
+     "inventory",
+     "asset"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "01 Source Index",
+      "02 OWC Extract",
+      "03 Current Assets",
+      "04 Current Liabilities"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 75,
+  "formula_status": {
+   "text": 17,
+   "unsupported": 1,
+   "computed": 7,
+   "ok": 50
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 24977,
+    "file_name": "asc-842-operating-lease-liability-extract.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "00 Cover",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=0"
+      }
+     },
+     {
+      "name": "01 Scope and Conventions",
+      "rows": 16,
+      "columns": 5,
+      "headers": [
+       "Convention / Input",
+       "Value",
+       "Unit",
+       "Source / Reference",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=1"
+      }
+     },
+     {
+      "name": "02 Facility Lease Liability Ext",
+      "rows": 10,
+      "columns": 12,
+      "headers": [
+       "Facility / Site",
+       "Location",
+       "Legal Tenant",
+       "Lease Identification",
+       "Lease Classification",
+       "Landlord",
+       "Lease Expiration",
+       "Annual Base Rent (local currency)"
+      ],
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=2"
+      }
+     },
+     {
+      "name": "03 Tenant and Geography Summary",
+      "rows": 17,
+      "columns": 7,
+      "headers": [
+       "Summary Type",
+       "Tenant / Geography",
+       "Facility Count",
+       "Lease Liability Amount ($mm)",
+       "Percent of Total Lease Liability",
+       "Linked Facility Rows",
+       "Formula / Reference"
+      ],
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=3"
+      }
+     },
+     {
+      "name": "04 Net Debt Bridge Cross-Refere",
+      "rows": 8,
+      "columns": 8,
+      "headers": [
+       "Bridge / Workbook",
+       "Effective Date",
+       "Sheet / Line",
+       "Line Item",
+       "Reference Amount from ASC 842 Extract ($mm)",
+       "Amount Included in Management Net Debt Bridge ($mm)",
+       "Bridge Location / Treatment",
+       "Source / Reference"
+      ],
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=4"
+      }
+     },
+     {
+      "name": "05 Debt Item Context",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Management Net Debt Bridge Line",
+       "Instrument / Item",
+       "Reported Principal / Reference Amount ($mm)",
+       "Amount Included in Management Net Debt Bridge ($mm)",
+       "Coupon / Rate",
+       "Maturity / Status",
+       "Source Bridge Location",
+       "Formula / Notes"
+      ],
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=5"
+      }
+     },
+     {
+      "name": "06 Facility Source Map",
+      "rows": 9,
+      "columns": 9,
+      "headers": [
+       "Facility / Site",
+       "Real Property Footprint Source",
+       "Source Effective Date",
+       "Location",
+       "Legal Tenant",
+       "Lease Identification",
+       "Lease Classification",
+       "Lease Liability Amount ($mm)"
+      ],
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=6"
+      }
+     },
+     {
+      "name": "07 Source References",
+      "rows": 14,
+      "columns": 6,
+      "headers": [
+       "Source Document / Schedule",
+       "Date",
+       "Section / Identifier",
+       "Input Used",
+       "Value",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=7"
+      }
+     },
+     {
+      "name": "08 Calculation Checks",
+      "rows": 19,
+      "columns": 6,
+      "headers": [
+       "Check Name",
+       "Expected Amount / Value",
+       "Calculated Amount / Value",
+       "Difference",
+       "Result",
+       "Formula / Source"
+      ],
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=8"
+      }
+     },
+     {
+      "name": "09 Output Summary",
+      "rows": 23,
+      "columns": 4,
+      "headers": [
+       "Output Line",
+       "Amount / Value",
+       "Linked Sheet",
+       "Print Section"
+      ],
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=9"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 17,
+     "unsupported": 1
+    },
+    "formulas": [
+     {
+      "sheet": "03 Tenant and Geography Summary",
+      "sheet_index": 3,
+      "cell": "G2",
+      "formula": "=SUMIF(Legal Tenant, Kestrel Biotherapeutics, Inc., Lease Liability Amount)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=3"
+      }
+     },
+     {
+      "sheet": "03 Tenant and Geography Summary",
+      "sheet_index": 3,
+      "cell": "G3",
+      "formula": "=$21.8 million + $7.4 million + $1.2 million",
+      "status": "unsupported",
+      "result": "cannot read '$21.8 millio'",
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=3"
+      }
+     },
+     {
+      "sheet": "03 Tenant and Geography Summary",
+      "sheet_index": 3,
+      "cell": "G4",
+      "formula": "=SUMIF(Legal Tenant, Kestrel Biotherapeutics UK Ltd., Lease Liability Amount)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=3"
+      }
+     },
+     {
+      "sheet": "03 Tenant and Geography Summary",
+      "sheet_index": 3,
+      "cell": "G5",
+      "formula": "=SUMIF(Legal Tenant, Kestrel Biotherapeutics Canada Inc., Lease Liability Amount)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=3"
+      }
+     },
+     {
+      "sheet": "03 Tenant and Geography Summary",
+      "sheet_index": 3,
+      "cell": "G6",
+      "formula": "=SUMIF(Legal Tenant, Kestrel Biotherapeutics K.K., Lease Liability Amount)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=3"
+      }
+     },
+     {
+      "sheet": "03 Tenant and Geography Summary",
+      "sheet_index": 3,
+      "cell": "G7",
+      "formula": "=SUMIF(Legal Tenant, Kestrel Biotherapeutics Australia Pty Ltd., Lease Liability Amount)",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 24977,
+       "preview": "http://localhost:8765/view/24977",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=24977&idx=3"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 25024,
+    "file_name": "operating-working-capital-and-july-balance-sheet-extract.xlsx",
+    "sheet_count": 8,
+    "sheets": [
+     {
+      "name": "00 Cover",
+      "rows": 19,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook reference",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 25024,
+       "preview": "http://localhost:8765/view/25024",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25024&idx=0"
+      }
+     },
+     {
+      "name": "01 Source Index",
+      "rows": 11,
+      "columns": 6,
+      "headers": [
+       "Source ID",
+       "Source document / model",
+       "Referenced tab / section",
+       "Effective / measurement date",
+       "Data used",
+       "Linked sheet(s)"
+      ],
+      "link": {
+       "doc_id": 25024,
+       "preview": "http://localhost:8765/view/25024",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25024&idx=1"
+      }
+     },
+     {
+      "name": "02 OWC Extract",
+      "rows": 19,
+      "columns": 9,
+      "headers": [
+       "Extract line ID",
+       "Section",
+       "Line item",
+       "Balance sheet classification",
+       "June 30, 2023 target / normalized amount $m",
+       "July 31, 2023 amount $m",
+       "Sign convention",
+       "Source tab / schedule"
+      ],
+      "link": {
+       "doc_id": 25024,
+       "preview": "http://localhost:8765/view/25024",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25024&idx=2"
+      }
+     },
+     {
+      "name": "03 Current Assets",
+      "rows": 16,
+      "columns": 8,
+      "headers": [
+       "Asset line ID",
+       "Line item",
+       "Balance sheet classification",
+       "July 31, 2023 amount $m",
+       "In operating working capital",
+       "Source tab / schedule",
+       "Linked OWC line ID",
+       "Formula / source link"
+      ],
+      "link": {
+       "doc_id": 25024,
+       "preview": "http://localhost:8765/view/25024",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25024&idx=3"
+      }
+     },
+     {
+      "name": "04 Current Liabilities",
+      "rows": 19,
+      "columns": 8,
+      "headers": [
+       "Liability line ID",
+       "Line item",
+       "Balance sheet classification",
+       "July 31, 2023 amount $m",
+       "In operating working capital",
+       "Source tab / schedule",
+       "Linked OWC line ID",
+       "Formula / source link"
+      ],
+      "link": {
+       "doc_id": 25024,
+       "preview": "http://localhost:8765/view/25024",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25024&idx=4"
+      }
+     },
+     {
+      "name": "05 OWC Calculation",
+      "rows": 19,
+      "columns": 7,
+      "headers": [
+       "Calculation line ID",
+       "Calculation section",
+       "Line item",
+       "Amount $m",
+       "Formula / link",
+       "Source sheet",
+       "Sign convention"
+      ],
+      "link": {
+       "doc_id": 25024,
+       "preview": "http://localhost:8765/view/25024",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25024&idx=5"
+      }
+     },
+     {
+      "name": "06 Extract Tie-Outs",
+      "rows": 21,
+      "columns": 7,
+      "headers": [
+       "Tie-out ID",
+       "Tie-out item",
+       "Expected value",
+       "Calculated / linked value",
+       "Variance",
+       "Result",
+       "Linked sheet(s)"
+      ],
+      "link": {
+       "doc_id": 25024,
+       "preview": "http://localhost:8765/view/25024",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25024&idx=6"
+      }
+     },
+     {
+      "name": "07 Data Dictionary",
+      "rows": 26,
+      "columns": 5,
+      "headers": [
+       "Term",
+       "Definition",
+       "Used in sheet(s)",
+       "Data type",
+       "Sign convention / unit"
+      ],
+      "link": {
+       "doc_id": 25024,
+       "preview": "http://localhost:8765/view/25024",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25024&idx=7"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 7,
+     "ok": 50
+    },
+    "formulas": [
+     {
+      "sheet": "02 OWC Extract",
+      "sheet_index": 2,
+      "cell": "I6",
+      "formula": "=SUM(F3:F5)",
+      "status": "ok",
+      "result": "1140.5",
+      "link": {
+       "doc_id": 25024,
+       "preview": "http://localhost:8765/view/25024",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25024&idx=2"
+      }
+     },
+     {
+      "sheet": "02 OWC Extract",
+      "sheet_index": 2,
+      "cell": "I11",
+      "formula": "=SUM(F7:F10)",
+      "status": "ok",
+      "result": "-926.7",
+      "link": {
+       "doc_id": 25024,
+       "preview": "http://localhost:8765/view/25024",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25024&idx=2"
+      }
+     },
+     {
+      "sheet": "02 OWC Extract",
+      "sheet_index": 2,
+      "cell": "I12",
+      "formula": "=F6+F11",
+      "status": "ok",
+      "result": "213.8",
+      "link": {
+       "doc_id": 25024,
+       "preview": "http://localhost:8765/view/25024",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25024&idx=2"
+      }
+     },
+     {
+      "sheet": "02 OWC Extract",
+      "sheet_index": 2,
+      "cell": "I13",
+      "formula": "=F12-E12",
+      "status": "ok",
+      "result": "-196.2",
+      "link": {
+       "doc_id": 25024,
+       "preview": "http://localhost:8765/view/25024",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25024&idx=2"
+      }
+     },
+     {
+      "sheet": "02 OWC Extract",
+      "sheet_index": 2,
+      "cell": "I14",
+      "formula": "='03 Current Assets'!D16",
+      "status": "ok",
+      "result": "1140.5",
+      "link": {
+       "doc_id": 25024,
+       "preview": "http://localhost:8765/view/25024",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25024&idx=2"
+      }
+     },
+     {
+      "sheet": "02 OWC Extract",
+      "sheet_index": 2,
+      "cell": "I15",
+      "formula": "=F6-F14",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 25024,
+       "preview": "http://localhost:8765/view/25024",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25024&idx=2"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 24977,
+   "file_name": "asc-842-operating-lease-liability-extract.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/asc-842-operating-lease-liability-extract.xlsx",
+   "preview": "http://localhost:8765/view/24977"
+  },
+  {
+   "doc_id": 25024,
+   "file_name": "operating-working-capital-and-july-balance-sheet-extract.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts/operating-working-capital-and-july-balance-sheet-extract.xlsx",
+   "preview": "http://localhost:8765/view/25024"
+  }
+ ],
+ "search_text": "operating pharma-pipeline-acquisition 4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts 2 documents (2 xlsx) in “4.0 Finance and Reporting/4.1 Financial Statements Audit and Management Accounts” share the phrase “operating”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: 00 Cover. 2 workbooks with 75 formulas (50 agree with the number beside them, 0 differ). They differ in their subject matter: for example asc-842-operating-lease-liability-extract.xlsx stands out for lease, office, facility, items. cover field text value number date workbook reference title liability Kestrel Biotherapeutics, Inc."
+}

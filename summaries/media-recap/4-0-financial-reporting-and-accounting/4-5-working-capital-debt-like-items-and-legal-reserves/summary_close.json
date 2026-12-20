@@ -1,0 +1,629 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "media-recap/4-0-financial-reporting-and-accounting-4-5-working-capital-debt-like-items-and-l/close",
+ "deal": "media-recap",
+ "folder": "4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves",
+ "cluster_phrase": "close",
+ "cluster_slug": "close",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves” share the phrase “close”. Companies named in many of them: Meridian Media Group, Inc. 2 workbooks with 34 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example q2-2024-legal-accrual-schedule-finance-and-legal-close.xlsx stands out for reserve, name, disclosure, settlement.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "title",
+   "legal",
+   "accrual",
+   "effective",
+   "date",
+   "reporting"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Meridian Media Group, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 14638,
+   "largest": 23230
+  },
+  "per_document": [
+   {
+    "doc_id": 18043,
+    "file_name": "q2-2024-legal-accrual-schedule-finance-and-legal-close.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "reserve",
+     "name",
+     "disclosure",
+     "settlement",
+     "guild",
+     "broadcast",
+     "accrued",
+     "vistari"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Vistari Studios PLC",
+      "Meridian Pictures, Inc.",
+      "Meridian Broadcast Network, LLC"
+     ],
+     "sheets": [
+      "Close Metadata",
+      "Matter Detail",
+      "Accrual Summary",
+      "Reserve Rollforward"
+     ]
+    }
+   },
+   {
+    "doc_id": 18046,
+    "file_name": "sign-to-close-transaction-cost-tracker-august-2024-vdr-update.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "forecast",
+     "transaction",
+     "advisor",
+     "workstream",
+     "actual",
+     "estimate",
+     "commitment",
+     "unbilled"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Halcyon Pictures Holdings, LLC",
+      "Ironford Advisors LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Status Summary",
+      "Workstream Forecast",
+      "Detailed Tracker"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 34,
+  "formula_status": {
+   "text": 1,
+   "unsupported": 33
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 18043,
+    "file_name": "q2-2024-legal-accrual-schedule-finance-and-legal-close.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Close Metadata",
+      "rows": 19,
+      "columns": 3,
+      "headers": [
+       "metadata-field",
+       "metadata-value",
+       "close-note"
+      ],
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=0"
+      }
+     },
+     {
+      "name": "Matter Detail",
+      "rows": 5,
+      "columns": 14,
+      "headers": [
+       "matter-id",
+       "matter name",
+       "matter description",
+       "subsidiary",
+       "outside counsel",
+       "matter category",
+       "status",
+       "accrual/reserve amount"
+      ],
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=1"
+      }
+     },
+     {
+      "name": "Accrual Summary",
+      "rows": 11,
+      "columns": 7,
+      "headers": [
+       "summary-section",
+       "summary-line",
+       "matter count",
+       "accrued amount",
+       "disclosure-only amount",
+       "total scheduled amount",
+       "source formula"
+      ],
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=2"
+      }
+     },
+     {
+      "name": "Reserve Rollforward",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "matter-id",
+       "matter name",
+       "subsidiary",
+       "beginning reserve",
+       "Q2 additions",
+       "Q2 payments",
+       "Q2 releases",
+       "ending reserve"
+      ],
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=3"
+      }
+     },
+     {
+      "name": "Disclosure Support",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "matter-id",
+       "matter name",
+       "disclosure status",
+       "accrual/reserve amount",
+       "low exposure reference",
+       "high exposure reference",
+       "damages sought reference",
+       "unaccrued disclosed amount"
+      ],
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=4"
+      }
+     },
+     {
+      "name": "GL Posting Tie-Out",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "posting-line-id",
+       "matter-id",
+       "matter name",
+       "subsidiary",
+       "debit financial-statement line",
+       "credit financial-statement line",
+       "debit amount",
+       "credit amount"
+      ],
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=5"
+      }
+     },
+     {
+      "name": "Outside Counsel Input",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "input-id",
+       "outside counsel",
+       "counsel contact",
+       "matter-id",
+       "matter name",
+       "reserve input date",
+       "outside counsel status input",
+       "reserve amount input"
+      ],
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=6"
+      }
+     },
+     {
+      "name": "Matter Reference Data",
+      "rows": 4,
+      "columns": 8,
+      "headers": [
+       "matter-id",
+       "matter name",
+       "primary counterparty or group",
+       "Meridian party",
+       "case number or reference",
+       "original filing or consolidation date",
+       "reference detail",
+       "owned or affected content reference"
+      ],
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=7"
+      }
+     },
+     {
+      "name": "Close Checks",
+      "rows": 25,
+      "columns": 7,
+      "headers": [
+       "check-id",
+       "check-name",
+       "formula",
+       "expected-value",
+       "result",
+       "status",
+       "owner"
+      ],
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 1,
+     "unsupported": 33
+    },
+    "formulas": [
+     {
+      "sheet": "Accrual Summary",
+      "sheet_index": 2,
+      "cell": "G2",
+      "formula": "=SUMIFS(Matter_Detail[accrual/reserve amount],Matter_Detail[matter category],B2,Matter_Detail[matter-id],\"LEG-*\")",
+      "status": "unsupported",
+      "result": "table Matter_Detail[accrual/reserve amount]",
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=2"
+      }
+     },
+     {
+      "sheet": "Accrual Summary",
+      "sheet_index": 2,
+      "cell": "G3",
+      "formula": "=SUMIFS(Matter_Detail[accrual/reserve amount],Matter_Detail[matter category],B3,Matter_Detail[matter-id],\"LEG-*\")",
+      "status": "unsupported",
+      "result": "table Matter_Detail[accrual/reserve amount]",
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=2"
+      }
+     },
+     {
+      "sheet": "Accrual Summary",
+      "sheet_index": 2,
+      "cell": "G4",
+      "formula": "=SUMIFS(Matter_Detail[accrual/reserve amount],Matter_Detail[matter category],B4,Matter_Detail[matter-id],\"LEG-*\")",
+      "status": "unsupported",
+      "result": "table Matter_Detail[accrual/reserve amount]",
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=2"
+      }
+     },
+     {
+      "sheet": "Accrual Summary",
+      "sheet_index": 2,
+      "cell": "G5",
+      "formula": "=SUMIFS(Matter_Detail[accrual/reserve amount],Matter_Detail[disclosure status],B5,Matter_Detail[matter-id],\"LEG-*\")",
+      "status": "unsupported",
+      "result": "table Matter_Detail[accrual/reserve amount]",
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=2"
+      }
+     },
+     {
+      "sheet": "Accrual Summary",
+      "sheet_index": 2,
+      "cell": "G6",
+      "formula": "=SUMIFS(Matter_Detail[accrual/reserve amount],Matter_Detail[disclosure status],B6,Matter_Detail[matter-id],\"LEG-*\")",
+      "status": "unsupported",
+      "result": "table Matter_Detail[accrual/reserve amount]",
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=2"
+      }
+     },
+     {
+      "sheet": "Accrual Summary",
+      "sheet_index": 2,
+      "cell": "G7",
+      "formula": "=SUMIFS(Matter_Detail[accrual/reserve amount],Matter_Detail[disclosure status],B7,Matter_Detail[matter-id],\"LEG-*\")",
+      "status": "unsupported",
+      "result": "table Matter_Detail[accrual/reserve amount]",
+      "link": {
+       "doc_id": 18043,
+       "preview": "http://localhost:8765/view/18043",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18043&idx=2"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 18046,
+    "file_name": "sign-to-close-transaction-cost-tracker-august-2024-vdr-update.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Currency / Unit",
+       "Source / Reference"
+      ],
+      "link": {
+       "doc_id": 18046,
+       "preview": "http://localhost:8765/view/18046",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18046&idx=0"
+      }
+     },
+     {
+      "name": "Status Summary",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Line No.",
+       "Status Line",
+       "Amount",
+       "Display Amount",
+       "Included Cost Types",
+       "Cutoff / Period",
+       "Formula / Source",
+       "Matter Code"
+      ],
+      "link": {
+       "doc_id": 18046,
+       "preview": "http://localhost:8765/view/18046",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18046&idx=1"
+      }
+     },
+     {
+      "name": "Workstream Forecast",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Line No.",
+       "Workstream / Forecast Line",
+       "Signing Budget",
+       "Actual Invoice Received",
+       "Approved Commitment",
+       "Unbilled Estimate",
+       "Total Sign-to-Close Forecast",
+       "Display Forecast Amount"
+      ],
+      "link": {
+       "doc_id": 18046,
+       "preview": "http://localhost:8765/view/18046",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18046&idx=2"
+      }
+     },
+     {
+      "name": "Detailed Tracker",
+      "rows": 13,
+      "columns": 16,
+      "headers": [
+       "Line No.",
+       "Advisor / Vendor",
+       "Workstream",
+       "Fee Type",
+       "Signing Budget",
+       "Actual Invoice Received",
+       "Approved Commitment",
+       "Unbilled Estimate"
+      ],
+      "link": {
+       "doc_id": 18046,
+       "preview": "http://localhost:8765/view/18046",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18046&idx=3"
+      }
+     },
+     {
+      "name": "Invoices Received",
+      "rows": 8,
+      "columns": 14,
+      "headers": [
+       "Invoice Line No.",
+       "Invoice Date",
+       "Received Date",
+       "Advisor / Vendor",
+       "Workstream",
+       "Service Period Start",
+       "Service Period End",
+       "Invoice Amount"
+      ],
+      "link": {
+       "doc_id": 18046,
+       "preview": "http://localhost:8765/view/18046",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18046&idx=4"
+      }
+     },
+     {
+      "name": "Commitments PO-SOW",
+      "rows": 8,
+      "columns": 12,
+      "headers": [
+       "Commitment Line No.",
+       "Approval Date",
+       "Advisor / Vendor",
+       "Workstream",
+       "Description",
+       "Approved Commitment Amount",
+       "Currency",
+       "Remaining Commitment USD MM"
+      ],
+      "link": {
+       "doc_id": 18046,
+       "preview": "http://localhost:8765/view/18046",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18046&idx=5"
+      }
+     },
+     {
+      "name": "Unbilled Estimates",
+      "rows": 8,
+      "columns": 12,
+      "headers": [
+       "Estimate Line No.",
+       "Estimate Date",
+       "Advisor / Vendor",
+       "Workstream",
+       "Estimate Period Start",
+       "Estimate Period End",
+       "Estimate Amount",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 18046,
+       "preview": "http://localhost:8765/view/18046",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18046&idx=6"
+      }
+     },
+     {
+      "name": "Advisor Fee Reference",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Advisor / Counsel",
+       "Engagement Date",
+       "Client / Fee Payor",
+       "Fee Category",
+       "Amount",
+       "Payment Trigger / Billing Term",
+       "Tracker Treatment",
+       "Reference Section"
+      ],
+      "link": {
+       "doc_id": 18046,
+       "preview": "http://localhost:8765/view/18046",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18046&idx=7"
+      }
+     },
+     {
+      "name": "Matter Code Map",
+      "rows": 21,
+      "columns": 6,
+      "headers": [
+       "Matter Code",
+       "Workstream",
+       "Advisor / Vendor",
+       "Cost Type",
+       "Responsible Workstream Owner",
+       "Primary Rollup Sheet"
+      ],
+      "link": {
+       "doc_id": 18046,
+       "preview": "http://localhost:8765/view/18046",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18046&idx=8"
+      }
+     },
+     {
+      "name": "Controls",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Control No.",
+       "Control Check",
+       "Formula / Logic",
+       "Expected Result",
+       "Difference",
+       "Source Sheets"
+      ],
+      "link": {
+       "doc_id": 18046,
+       "preview": "http://localhost:8765/view/18046",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=18046&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 18043,
+   "file_name": "q2-2024-legal-accrual-schedule-finance-and-legal-close.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves/q2-2024-legal-accrual-schedule-finance-and-legal-close.xlsx",
+   "preview": "http://localhost:8765/view/18043"
+  },
+  {
+   "doc_id": 18046,
+   "file_name": "sign-to-close-transaction-cost-tracker-august-2024-vdr-update.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves/sign-to-close-transaction-cost-tracker-august-2024-vdr-update.xlsx",
+   "preview": "http://localhost:8765/view/18046"
+  }
+ ],
+ "search_text": "close media-recap 4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves 2 documents (2 xlsx) in “4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves” share the phrase “close”. Companies named in many of them: Meridian Media Group, Inc. 2 workbooks with 34 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example q2-2024-legal-accrual-schedule-finance-and-legal-close.xlsx stands out for reserve, name, disclosure, settlement. field text value workbook title legal accrual effective date reporting Meridian Media Group, Inc."
+}

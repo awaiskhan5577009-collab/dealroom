@@ -1,0 +1,460 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/3-0-tax-3-5-payroll-tax-and-statutory-remittances/annual-remittance-statement-fy2024",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "3.0 Tax/3.5 Payroll Tax and Statutory Remittances",
+ "cluster_phrase": "annual remittance statement fy2024",
+ "cluster_slug": "annual-remittance-statement-fy2024",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Tax/3.5 Payroll Tax and Statutory Remittances” share the phrase “annual remittance statement fy2024”. Companies named in many of them: Sentinel Cloud India Private Limited. Sheets they share: Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example sentinel-india-epf-annual-remittance-statement-fy2024.xlsx stands out for charges, pensionable, edli, allocation.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "document",
+   "title",
+   "sentinel",
+   "india",
+   "reporting",
+   "period"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Sentinel Cloud India Private Limited",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Statutory authority",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Covered participant count",
+    "workbooks": 2
+   },
+   {
+    "name": "Applies to",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 6540,
+   "largest": 12647
+  },
+  "per_document": [
+   {
+    "doc_id": 4146,
+    "file_name": "sentinel-india-epf-annual-remittance-statement-fy2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "charges",
+     "pensionable",
+     "edli",
+     "allocation",
+     "administrative",
+     "used",
+     "name",
+     "amount"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Employer_Profile",
+      "EPF_Rates",
+      "Annual_Summary",
+      "Monthly_Register"
+     ]
+    }
+   },
+   {
+    "doc_id": 4147,
+    "file_name": "sentinel-india-esi-annual-remittance-statement-fy2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "state",
+     "insurance",
+     "corporation",
+     "esic",
+     "start",
+     "location",
+     "coverage",
+     "calculation"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Employees' State Insurance Corporation"
+     ],
+     "sheets": [
+      "Annual ESI Summary",
+      "Monthly Remittance",
+      "Covered Employees",
+      "Rate and Code Reference"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 4146,
+    "file_name": "sentinel-india-epf-annual-remittance-statement-fy2024.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 10,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 4146,
+       "preview": "http://localhost:8765/view/4146",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4146&idx=0"
+      }
+     },
+     {
+      "name": "Employer_Profile",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "Employer legal name",
+       "Employer short name",
+       "Jurisdiction",
+       "Registered office",
+       "Statutory authority",
+       "EPFO establishment code",
+       "Payroll year",
+       "Covered participant count"
+      ],
+      "link": {
+       "doc_id": 4146,
+       "preview": "http://localhost:8765/view/4146",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4146&idx=1"
+      }
+     },
+     {
+      "name": "EPF_Rates",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Contribution item",
+       "Rate basis",
+       "Rate",
+       "Applies to",
+       "Annual wage base used",
+       "Annual amount",
+       "Formula reference"
+      ],
+      "link": {
+       "doc_id": 4146,
+       "preview": "http://localhost:8765/view/4146",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4146&idx=2"
+      }
+     },
+     {
+      "name": "Annual_Summary",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "Payroll year",
+       "Employer legal name",
+       "Statutory authority",
+       "EPFO establishment code",
+       "Covered participant count",
+       "EPF pensionable wage base",
+       "Employee EPF contribution rate",
+       "Employee EPF contribution"
+      ],
+      "link": {
+       "doc_id": 4146,
+       "preview": "http://localhost:8765/view/4146",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4146&idx=3"
+      }
+     },
+     {
+      "name": "Monthly_Register",
+      "rows": 14,
+      "columns": 12,
+      "headers": [
+       "Payroll month",
+       "Employer legal name",
+       "EPFO establishment code",
+       "Covered participant count",
+       "EPF pensionable wage base",
+       "Employee EPF contribution rate",
+       "Employee EPF contribution",
+       "Employer EPF statutory contribution rate"
+      ],
+      "link": {
+       "doc_id": 4146,
+       "preview": "http://localhost:8765/view/4146",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4146&idx=4"
+      }
+     },
+     {
+      "name": "Contribution_Split",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Component",
+       "Payer / source",
+       "Rate basis",
+       "Rate",
+       "Amount",
+       "Share of total remitted"
+      ],
+      "link": {
+       "doc_id": 4146,
+       "preview": "http://localhost:8765/view/4146",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4146&idx=5"
+      }
+     },
+     {
+      "name": "Remittance_Reconciliation",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Reconciliation line",
+       "Annual Summary amount",
+       "Monthly Register amount",
+       "Contribution Split amount",
+       "Variance: Annual Summary vs Monthly Register",
+       "Variance: Annual Summary vs Contribution Split"
+      ],
+      "link": {
+       "doc_id": 4146,
+       "preview": "http://localhost:8765/view/4146",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4146&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 4147,
+    "file_name": "sentinel-india-esi-annual-remittance-statement-fy2024.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 11,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 4147,
+       "preview": "http://localhost:8765/view/4147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4147&idx=0"
+      }
+     },
+     {
+      "name": "Annual ESI Summary",
+      "rows": 2,
+      "columns": 12,
+      "headers": [
+       "Fiscal year",
+       "Employer",
+       "Statutory authority",
+       "ESIC employer code",
+       "Covered participant count",
+       "ESI wage base INR",
+       "Employee ESI contribution rate",
+       "Employer ESI contribution rate"
+      ],
+      "link": {
+       "doc_id": 4147,
+       "preview": "http://localhost:8765/view/4147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4147&idx=1"
+      }
+     },
+     {
+      "name": "Monthly Remittance",
+      "rows": 14,
+      "columns": 12,
+      "headers": [
+       "Month",
+       "Period start date",
+       "Period end date",
+       "ESI wage base INR",
+       "Employee ESI contribution rate",
+       "Employer ESI contribution rate",
+       "Employee ESI contribution INR",
+       "Employer ESI contribution INR"
+      ],
+      "link": {
+       "doc_id": 4147,
+       "preview": "http://localhost:8765/view/4147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4147&idx=2"
+      }
+     },
+     {
+      "name": "Covered Employees",
+      "rows": 27,
+      "columns": 12,
+      "headers": [
+       "Employee payroll ID",
+       "Employer",
+       "Work location",
+       "Coverage status",
+       "FY2024 ESI wage base INR",
+       "Employee ESI contribution rate",
+       "Employer ESI contribution rate",
+       "Employee ESI contribution INR"
+      ],
+      "link": {
+       "doc_id": 4147,
+       "preview": "http://localhost:8765/view/4147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4147&idx=3"
+      }
+     },
+     {
+      "name": "Rate and Code Reference",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Reference item",
+       "Value",
+       "Numeric value",
+       "Applies to",
+       "Effective period start",
+       "Effective period end"
+      ],
+      "link": {
+       "doc_id": 4147,
+       "preview": "http://localhost:8765/view/4147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4147&idx=4"
+      }
+     },
+     {
+      "name": "Annual Reconciliation",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Reconciliation item",
+       "Annual Summary INR / count",
+       "Monthly Remittance INR / count",
+       "Covered Employees INR / count",
+       "Difference: Summary vs Monthly",
+       "Difference: Summary vs Covered Employees"
+      ],
+      "link": {
+       "doc_id": 4147,
+       "preview": "http://localhost:8765/view/4147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4147&idx=5"
+      }
+     },
+     {
+      "name": "Remittance Register",
+      "rows": 14,
+      "columns": 9,
+      "headers": [
+       "Payment month",
+       "Employer",
+       "Statutory authority",
+       "ESIC employer code",
+       "Remittance date",
+       "Employee contribution remitted INR",
+       "Employer contribution remitted INR",
+       "Total remitted INR"
+      ],
+      "link": {
+       "doc_id": 4147,
+       "preview": "http://localhost:8765/view/4147",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=4147&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 4146,
+   "file_name": "sentinel-india-epf-annual-remittance-statement-fy2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/3.0 Tax/3.5 Payroll Tax and Statutory Remittances/sentinel-india-epf-annual-remittance-statement-fy2024.xlsx",
+   "preview": "http://localhost:8765/view/4146"
+  },
+  {
+   "doc_id": 4147,
+   "file_name": "sentinel-india-esi-annual-remittance-statement-fy2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/3.0 Tax/3.5 Payroll Tax and Statutory Remittances/sentinel-india-esi-annual-remittance-statement-fy2024.xlsx",
+   "preview": "http://localhost:8765/view/4147"
+  }
+ ],
+ "search_text": "annual remittance statement fy2024 cybersecurity-tuck-in 3.0 Tax/3.5 Payroll Tax and Statutory Remittances 2 documents (2 xlsx) in “3.0 Tax/3.5 Payroll Tax and Statutory Remittances” share the phrase “annual remittance statement fy2024”. Companies named in many of them: Sentinel Cloud India Private Limited. Sheets they share: Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example sentinel-india-epf-annual-remittance-statement-fy2024.xlsx stands out for charges, pensionable, edli, allocation. cover field text value document title sentinel india reporting period Sentinel Cloud India Private Limited"
+}

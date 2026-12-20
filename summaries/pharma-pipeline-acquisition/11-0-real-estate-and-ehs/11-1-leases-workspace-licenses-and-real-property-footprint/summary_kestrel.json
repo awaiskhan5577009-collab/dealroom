@@ -1,0 +1,595 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/11-0-real-estate-and-ehs-11-1-leases-workspace-licenses-and-real-property-footpr/kestrel",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint",
+ "cluster_phrase": "kestrel",
+ "cluster_slug": "kestrel",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint” share the phrase “kestrel”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Cover. 2 workbooks with 3 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example kestrel-global-real-property-footprint-schedule-active-sites stands out for rent, lease, gmbh, base.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "title",
+   "global",
+   "real",
+   "property",
+   "footprint",
+   "active"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Site Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Landlord",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Address",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023-07-31",
+   "2023-07-31"
+  ],
+  "size_chars": {
+   "smallest": 19157,
+   "largest": 28902
+  },
+  "per_document": [
+   {
+    "doc_id": 23413,
+    "file_name": "kestrel-global-real-property-footprint-schedule-active-sites-as-of-202.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "rent",
+     "lease",
+     "gmbh",
+     "base",
+     "annual",
+     "australia",
+     "calendar",
+     "germany"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics International GmbH",
+      "Kestrel Biotherapeutics UK Ltd.",
+      "Kestrel Biotherapeutics Canada Inc."
+     ],
+     "sheets": [
+      "Data Dictionary",
+      "Party & Occupant Master",
+      "Active Sites",
+      "Lease Calendar"
+     ]
+    }
+   },
+   {
+    "doc_id": 23414,
+    "file_name": "kestrel-owned-site-footprint-register-bothell-and-everett-2023-07-31.xlsx",
+    "date": "2023-07-31",
+    "distinct_terms": [
+     "washington",
+     "subtotal",
+     "campus",
+     "scope",
+     "parcel",
+     "started",
+     "commissioning",
+     "record"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Owned Site Register",
+      "Control Summary",
+      "Area and Tenure Summary",
+      "Headcount and Function"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 3,
+  "formula_status": {
+   "ok": 3
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 23413,
+    "file_name": "kestrel-global-real-property-footprint-schedule-active-sites-as-of-202.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 16,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 23413,
+       "preview": "http://localhost:8765/view/23413",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23413&idx=0"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 31,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies To Sheet(s)",
+       "Allowed Values / Format",
+       "Definition"
+      ],
+      "link": {
+       "doc_id": 23413,
+       "preview": "http://localhost:8765/view/23413",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23413&idx=1"
+      }
+     },
+     {
+      "name": "Party & Occupant Master",
+      "rows": 18,
+      "columns": 4,
+      "headers": [
+       "Entity / Party Name",
+       "Role in Schedule",
+       "Jurisdiction / Location",
+       "Active Site(s)"
+      ],
+      "link": {
+       "doc_id": 23413,
+       "preview": "http://localhost:8765/view/23413",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23413&idx=2"
+      }
+     },
+     {
+      "name": "Active Sites",
+      "rows": 12,
+      "columns": 21,
+      "headers": [
+       "Site ID",
+       "Site Name",
+       "Country",
+       "City / Area",
+       "Legal Occupant",
+       "Operating Entity",
+       "Owner Entity",
+       "Address"
+      ],
+      "link": {
+       "doc_id": 23413,
+       "preview": "http://localhost:8765/view/23413",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23413&idx=3"
+      }
+     },
+     {
+      "name": "Lease Calendar",
+      "rows": 9,
+      "columns": 12,
+      "headers": [
+       "Site Name",
+       "Legal Occupant",
+       "Address",
+       "Landlord",
+       "Area Amount",
+       "Area Unit",
+       "Annual Base Rent Amount",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 23413,
+       "preview": "http://localhost:8765/view/23413",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23413&idx=4"
+      }
+     },
+     {
+      "name": "Owned Sites",
+      "rows": 3,
+      "columns": 14,
+      "headers": [
+       "Site Name",
+       "Owner Entity",
+       "Legal Occupant",
+       "Address",
+       "Tenure Type (enum)",
+       "Landlord",
+       "Area Amount",
+       "Area Unit"
+      ],
+      "link": {
+       "doc_id": 23413,
+       "preview": "http://localhost:8765/view/23413",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23413&idx=5"
+      }
+     },
+     {
+      "name": "Summary by Tenure",
+      "rows": 22,
+      "columns": 9,
+      "headers": [
+       "Summary Category",
+       "Tenure / Currency / Function",
+       "Site Count",
+       "Square Feet",
+       "Acres",
+       "Annual Base Rent Total",
+       "Value / Capex Total",
+       "Currency"
+      ],
+      "link": {
+       "doc_id": 23413,
+       "preview": "http://localhost:8765/view/23413",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23413&idx=6"
+      }
+     },
+     {
+      "name": "Headcount Tie-Out",
+      "rows": 17,
+      "columns": 8,
+      "headers": [
+       "Population Category",
+       "Country",
+       "HRIS Work Location Rollup",
+       "HRIS Headcount",
+       "Active Sites Site Name",
+       "Active Sites Headcount",
+       "Active Sites Row Count",
+       "Difference"
+      ],
+      "link": {
+       "doc_id": 23413,
+       "preview": "http://localhost:8765/view/23413",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23413&idx=7"
+      }
+     },
+     {
+      "name": "Address Row Counts",
+      "rows": 4,
+      "columns": 4,
+      "headers": [
+       "Address / Location String",
+       "Expected Active Sites Row Count",
+       "Formula (formula text)",
+       "Result"
+      ],
+      "link": {
+       "doc_id": 23413,
+       "preview": "http://localhost:8765/view/23413",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23413&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "ok": 3
+    },
+    "formulas": [
+     {
+      "sheet": "Address Row Counts",
+      "sheet_index": 8,
+      "cell": "C2",
+      "formula": "=COUNTIF('Active Sites'!$H:$H,A2)",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 23413,
+       "preview": "http://localhost:8765/view/23413",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23413&idx=8"
+      }
+     },
+     {
+      "sheet": "Address Row Counts",
+      "sheet_index": 8,
+      "cell": "C3",
+      "formula": "=COUNTIF('Active Sites'!$H:$H,A3)",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 23413,
+       "preview": "http://localhost:8765/view/23413",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23413&idx=8"
+      }
+     },
+     {
+      "sheet": "Address Row Counts",
+      "sheet_index": 8,
+      "cell": "C4",
+      "formula": "=COUNTIF('Active Sites'!$H:$H,A4)",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 23413,
+       "preview": "http://localhost:8765/view/23413",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23413&idx=8"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 23414,
+    "file_name": "kestrel-owned-site-footprint-register-bothell-and-everett-2023-07-31.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 22,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Linked Sheet / Reference"
+      ],
+      "link": {
+       "doc_id": 23414,
+       "preview": "http://localhost:8765/view/23414",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23414&idx=0"
+      }
+     },
+     {
+      "name": "Owned Site Register",
+      "rows": 10,
+      "columns": 25,
+      "headers": [
+       "Record Type",
+       "As Of Date",
+       "Site Name",
+       "Legal Owner",
+       "Occupant",
+       "Address",
+       "City",
+       "State"
+      ],
+      "link": {
+       "doc_id": 23414,
+       "preview": "http://localhost:8765/view/23414",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23414&idx=1"
+      }
+     },
+     {
+      "name": "Control Summary",
+      "rows": 26,
+      "columns": 6,
+      "headers": [
+       "Control Area",
+       "Metric / Category",
+       "Workbook Value",
+       "Numeric Amount",
+       "Source Sheet",
+       "Formula / Source Logic"
+      ],
+      "link": {
+       "doc_id": 23414,
+       "preview": "http://localhost:8765/view/23414",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23414&idx=2"
+      }
+     },
+     {
+      "name": "Area and Tenure Summary",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Site Name",
+       "Legal Owner",
+       "Address",
+       "Tenure Type",
+       "Landlord",
+       "Building Area Sqft",
+       "Parcel Area Acres",
+       "Area Display"
+      ],
+      "link": {
+       "doc_id": 23414,
+       "preview": "http://localhost:8765/view/23414",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23414&idx=3"
+      }
+     },
+     {
+      "name": "Headcount and Function",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Site Name",
+       "Legal Owner",
+       "Address",
+       "Assigned Headcount",
+       "Headcount Group",
+       "Business Function",
+       "Operating Status",
+       "Percent of Owned Washington Headcount"
+      ],
+      "link": {
+       "doc_id": 23414,
+       "preview": "http://localhost:8765/view/23414",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23414&idx=4"
+      }
+     },
+     {
+      "name": "Value and Capex Summary",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Site Name",
+       "Legal Owner",
+       "Address",
+       "Value Type",
+       "Carrying Value USD",
+       "Capex Spent To Date USD",
+       "Displayed Amount",
+       "As Of Date"
+      ],
+      "link": {
+       "doc_id": 23414,
+       "preview": "http://localhost:8765/view/23414",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23414&idx=5"
+      }
+     },
+     {
+      "name": "Status and Milestones",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Site Name",
+       "Legal Owner",
+       "Address",
+       "Operating Status",
+       "Business Function",
+       "Construction Status",
+       "Commissioning Status",
+       "Targeted Mechanical Completion Date"
+      ],
+      "link": {
+       "doc_id": 23414,
+       "preview": "http://localhost:8765/view/23414",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23414&idx=6"
+      }
+     },
+     {
+      "name": "Out-of-Scope Reference",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Scope Category",
+       "Included in Owned-Site Register",
+       "Description",
+       "Examples / Locations",
+       "Reason for Scope Treatment",
+       "Linked Sheet / Reference"
+      ],
+      "link": {
+       "doc_id": 23414,
+       "preview": "http://localhost:8765/view/23414",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23414&idx=7"
+      }
+     },
+     {
+      "name": "Source Index",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Source ID",
+       "Source Title",
+       "Effective Date",
+       "Source Type",
+       "Workbook Use",
+       "Linked Sheets"
+      ],
+      "link": {
+       "doc_id": 23414,
+       "preview": "http://localhost:8765/view/23414",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23414&idx=8"
+      }
+     },
+     {
+      "name": "Lookups",
+      "rows": 37,
+      "columns": 5,
+      "headers": [
+       "Lookup Type",
+       "Code",
+       "Description",
+       "Mapped Value",
+       "Active As Of 2023-07-31"
+      ],
+      "link": {
+       "doc_id": 23414,
+       "preview": "http://localhost:8765/view/23414",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=23414&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 23413,
+   "file_name": "kestrel-global-real-property-footprint-schedule-active-sites-as-of-202.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint/kestrel-global-real-property-footprint-schedule-active-sites-as-of-202.xlsx",
+   "preview": "http://localhost:8765/view/23413"
+  },
+  {
+   "doc_id": 23414,
+   "file_name": "kestrel-owned-site-footprint-register-bothell-and-everett-2023-07-31.xlsx",
+   "type": "xlsx",
+   "date": "2023-07-31",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint/kestrel-owned-site-footprint-register-bothell-and-everett-2023-07-31.xlsx",
+   "preview": "http://localhost:8765/view/23414"
+  }
+ ],
+ "search_text": "kestrel pharma-pipeline-acquisition 11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint 2 documents (2 xlsx) in “11.0 Real Estate and EHS/11.1 Leases Workspace Licenses and Real Property Footprint” share the phrase “kestrel”. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Cover. 2 workbooks with 3 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example kestrel-global-real-property-footprint-schedule-active-sites stands out for rent, lease, gmbh, base. cover field text value title global real property footprint active Kestrel Biotherapeutics, Inc."
+}

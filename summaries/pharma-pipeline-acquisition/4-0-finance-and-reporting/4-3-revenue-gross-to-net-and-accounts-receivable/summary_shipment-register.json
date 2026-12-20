@@ -1,0 +1,436 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-3-revenue-gross-to-net-and-accounts-receivable/shipment-register",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable",
+ "cluster_phrase": "shipment register",
+ "cluster_slug": "shipment-register",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable” share the phrase “shipment register”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Cascadia Oncology Corp. Sheets they share: Shipment_Register. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example kestrel-compassionate-use-shipment-register-q4-2022.xlsx stands out for country, program, tehran, levant.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "workbook",
+   "title",
+   "kestrel",
+   "finance",
+   "reporting",
+   "revenue"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Cascadia Oncology Corp.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Shipment_Register",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Shipper",
+    "workbooks": 2
+   },
+   {
+    "name": "Shipment Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Shipment Count",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2022"
+  ],
+  "size_chars": {
+   "smallest": 5004,
+   "largest": 8954
+  },
+  "per_document": [
+   {
+    "doc_id": 25095,
+    "file_name": "kestrel-compassionate-use-shipment-register-q4-2022.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "country",
+     "program",
+     "tehran",
+     "levant",
+     "initiative",
+     "humanitarian",
+     "center",
+     "authorization"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover",
+      "Request_Index",
+      "Program_Authorizations",
+      "Consignee_Country_Map"
+     ]
+    }
+   },
+   {
+    "doc_id": 25096,
+    "file_name": "kestrel-order-and-shipment-register-california-commercial-accounts-jun.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "california",
+     "account",
+     "state",
+     "june",
+     "july",
+     "ship",
+     "kesb",
+     "lymvedan"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "CalVista Specialty Pharmacy LLC",
+      "Pacific Oncology Supply Network Inc.",
+      "Sierra Coast Oncology Distribution LLC"
+     ],
+     "sheets": [
+      "Register Cover",
+      "Product License Reference",
+      "Ship-To Accounts",
+      "Monthly Product Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 25095,
+    "file_name": "kestrel-compassionate-use-shipment-register-q4-2022.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 9,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 25095,
+       "preview": "http://localhost:8765/view/25095",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25095&idx=0"
+      }
+     },
+     {
+      "name": "Shipment_Register",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Shipment ID",
+       "Request ID",
+       "Shipment Date",
+       "Product",
+       "Quantity",
+       "Country Code",
+       "Consignee",
+       "Invoice Value"
+      ],
+      "link": {
+       "doc_id": 25095,
+       "preview": "http://localhost:8765/view/25095",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25095&idx=1"
+      }
+     },
+     {
+      "name": "Request_Index",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Request ID",
+       "Shipment ID",
+       "Product",
+       "Country Code",
+       "Consignee",
+       "Program Authorization Reference",
+       "Shipper",
+       "Program Sponsor"
+      ],
+      "link": {
+       "doc_id": 25095,
+       "preview": "http://localhost:8765/view/25095",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25095&idx=2"
+      }
+     },
+     {
+      "name": "Program_Authorizations",
+      "rows": 3,
+      "columns": 5,
+      "headers": [
+       "Product",
+       "Authorization Type",
+       "Program Authorization Reference",
+       "Program Sponsor",
+       "Commercial Authorization Holder"
+      ],
+      "link": {
+       "doc_id": 25095,
+       "preview": "http://localhost:8765/view/25095",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25095&idx=3"
+      }
+     },
+     {
+      "name": "Consignee_Country_Map",
+      "rows": 3,
+      "columns": 4,
+      "headers": [
+       "Country Code",
+       "Consignee",
+       "Shipment IDs",
+       "Invoice Value Total"
+      ],
+      "link": {
+       "doc_id": 25095,
+       "preview": "http://localhost:8765/view/25095",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25095&idx=4"
+      }
+     },
+     {
+      "name": "Summary",
+      "rows": 10,
+      "columns": 6,
+      "headers": [
+       "Summary Category",
+       "Product",
+       "Country Code",
+       "Month",
+       "Shipment Count",
+       "Invoice Value Total"
+      ],
+      "link": {
+       "doc_id": 25095,
+       "preview": "http://localhost:8765/view/25095",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25095&idx=5"
+      }
+     },
+     {
+      "name": "Validation_Lists",
+      "rows": 10,
+      "columns": 3,
+      "headers": [
+       "Validation Field",
+       "Allowed Value",
+       "Reference Notes"
+      ],
+      "link": {
+       "doc_id": 25095,
+       "preview": "http://localhost:8765/view/25095",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25095&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25096,
+    "file_name": "kestrel-order-and-shipment-register-california-commercial-accounts-jun.xlsx",
+    "sheet_count": 6,
+    "sheets": [
+     {
+      "name": "Register Cover",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Register Placement"
+      ],
+      "link": {
+       "doc_id": 25096,
+       "preview": "http://localhost:8765/view/25096",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25096&idx=0"
+      }
+     },
+     {
+      "name": "Shipment Register",
+      "rows": 6,
+      "columns": 19,
+      "headers": [
+       "Row ID",
+       "Seller",
+       "Shipper",
+       "Order Number",
+       "Invoice Number",
+       "Order Date",
+       "Shipment Date",
+       "Shipment Month"
+      ],
+      "link": {
+       "doc_id": 25096,
+       "preview": "http://localhost:8765/view/25096",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25096&idx=1"
+      }
+     },
+     {
+      "name": "Product License Reference",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "License No.",
+       "License Type",
+       "Issuing Authority",
+       "Licensee",
+       "Licensed Nonresident Premises",
+       "Issue Date",
+       "Effective Date",
+       "License Expiration Date"
+      ],
+      "link": {
+       "doc_id": 25096,
+       "preview": "http://localhost:8765/view/25096",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25096&idx=2"
+      }
+     },
+     {
+      "name": "Ship-To Accounts",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Ship-To Account",
+       "Account Role",
+       "Ship-To State",
+       "Sales Channel",
+       "Register Coverage",
+       "Seller",
+       "Shipper"
+      ],
+      "link": {
+       "doc_id": 25096,
+       "preview": "http://localhost:8765/view/25096",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25096&idx=3"
+      }
+     },
+     {
+      "name": "Monthly Product Summary",
+      "rows": 8,
+      "columns": 7,
+      "headers": [
+       "Summary Line",
+       "Shipment Month",
+       "Product Scope",
+       "Ship-To State",
+       "Shipment Count",
+       "Invoice Value USD",
+       "Formula Basis"
+      ],
+      "link": {
+       "doc_id": 25096,
+       "preview": "http://localhost:8765/view/25096",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25096&idx=4"
+      }
+     },
+     {
+      "name": "Field Dictionary",
+      "rows": 17,
+      "columns": 4,
+      "headers": [
+       "Shipment Register Field",
+       "Data Type",
+       "Population Rule",
+       "Example Value"
+      ],
+      "link": {
+       "doc_id": 25096,
+       "preview": "http://localhost:8765/view/25096",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25096&idx=5"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25095,
+   "file_name": "kestrel-compassionate-use-shipment-register-q4-2022.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable/kestrel-compassionate-use-shipment-register-q4-2022.xlsx",
+   "preview": "http://localhost:8765/view/25095"
+  },
+  {
+   "doc_id": 25096,
+   "file_name": "kestrel-order-and-shipment-register-california-commercial-accounts-jun.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable/kestrel-order-and-shipment-register-california-commercial-accounts-jun.xlsx",
+   "preview": "http://localhost:8765/view/25096"
+  }
+ ],
+ "search_text": "shipment register pharma-pipeline-acquisition 4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable 2 documents (2 xlsx) in “4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable” share the phrase “shipment register”. Companies named in many of them: Kestrel Biotherapeutics, Inc., Cascadia Oncology Corp. Sheets they share: Shipment_Register. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example kestrel-compassionate-use-shipment-register-q4-2022.xlsx stands out for country, program, tehran, levant. cover field text value workbook title kestrel finance reporting revenue Kestrel Biotherapeutics, Inc. Cascadia Oncology Corp."
+}

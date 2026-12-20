@@ -1,0 +1,14 @@
+{
+  "name": "formula_audit",
+  "description": "Deterministic zero-LLM pre-pass auditing every sheet in an .xlsx workbook: verifies SUM() formulas against cached values, flags Excel errors (#REF!, #DIV/0!), extracts RECONCILIATION NOTE and caveat rows, and maps cross-sheet formula links.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "workbook": {
+        "type": "string",
+        "description": "Absolute path to the .xlsx workbook."
+      }
+    },
+    "required": ["workbook"]
+  }
+}

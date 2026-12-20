@@ -1,0 +1,543 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/2-0-corporate-organization-and-governance-2-3-capitalization-and-equity-incentiv/equity",
+ "deal": "aerospace-vertical-integration",
+ "folder": "2.0 Corporate Organization and Governance/2.3 Capitalization and Equity Incentives",
+ "cluster_phrase": "equity",
+ "cluster_slug": "equity",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “2.0 Corporate Organization and Governance/2.3 Capitalization and Equity Incentives” share the phrase “equity”. Companies named in many of them: Prairie Aerostructures Holdings, Inc. 2 workbooks with 35 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example equity-administration-hr-demographics-extract-2024-06-30.xls stands out for hris, paer, active, none.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "date",
+   "type",
+   "applies",
+   "source",
+   "reference",
+   "file"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Prairie Aerostructures Holdings, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "value",
+    "workbooks": 2
+   },
+   {
+    "name": "employer",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024-06-30",
+   "2024-06-30"
+  ],
+  "size_chars": {
+   "smallest": 17724,
+   "largest": 30229
+  },
+  "per_document": [
+   {
+    "doc_id": 1200,
+    "file_name": "equity-administration-hr-demographics-extract-2024-06-30.xlsx",
+    "date": "2024-06-30",
+    "distinct_terms": [
+     "hris",
+     "paer",
+     "active",
+     "none",
+     "operating",
+     "leave",
+     "demographics",
+     "status"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Prairie Aerostructures Operating LLC",
+      "Prairie Defense & Space Systems Inc.",
+      "Prairie Tooling & Assembly LLC"
+     ],
+     "sheets": [
+      "Cover Metadata",
+      "Participant Demographics",
+      "Summary",
+      "Field Dictionary"
+     ]
+    }
+   },
+   {
+    "doc_id": 1201,
+    "file_name": "executive-outstanding-equity-summary-quality-and-certification-workstr.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "outstanding",
+     "incentive",
+     "target",
+     "awards",
+     "subtotal",
+     "options",
+     "sumif",
+     "termination"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Trentwood Aerospace Corporation"
+     ],
+     "sheets": [
+      "Workbook Control",
+      "Executive Profile",
+      "Outstanding Equity Ledger",
+      "Severance References"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 35,
+  "formula_status": {
+   "computed": 29,
+   "error": 3,
+   "ok": 3
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 1231,
+    "refs": 10,
+    "link": {
+     "doc_id": 1231,
+     "preview": "http://localhost:8765/view/1231"
+    }
+   },
+   {
+    "doc_id": 13,
+    "refs": 9,
+    "link": {
+     "doc_id": 13,
+     "preview": "http://localhost:8765/view/13"
+    }
+   },
+   {
+    "doc_id": 1190,
+    "refs": 4,
+    "link": {
+     "doc_id": 1190,
+     "preview": "http://localhost:8765/view/1190"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 1200,
+    "file_name": "equity-administration-hr-demographics-extract-2024-06-30.xlsx",
+    "sheet_count": 4,
+    "sheets": [
+     {
+      "name": "Cover Metadata",
+      "rows": 14,
+      "columns": 5,
+      "headers": [
+       "metadata_field",
+       "metadata_value",
+       "data_type",
+       "applies_to",
+       "source_or_reference"
+      ],
+      "link": {
+       "doc_id": 1200,
+       "preview": "http://localhost:8765/view/1200",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1200&idx=0"
+      }
+     },
+     {
+      "name": "Participant Demographics",
+      "rows": 101,
+      "columns": 15,
+      "headers": [
+       "participant_id",
+       "legal_name",
+       "employer",
+       "job_title",
+       "work_location",
+       "date_of_birth",
+       "original_service_commencement_date",
+       "continuous_service_years_as_of_2024-06-30"
+      ],
+      "link": {
+       "doc_id": 1200,
+       "preview": "http://localhost:8765/view/1200",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1200&idx=1"
+      }
+     },
+     {
+      "name": "Summary",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "summary_metric",
+       "population_filter",
+       "value",
+       "as_of_date",
+       "export_date",
+       "formula_or_definition",
+       "source_system"
+      ],
+      "link": {
+       "doc_id": 1200,
+       "preview": "http://localhost:8765/view/1200",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1200&idx=2"
+      }
+     },
+     {
+      "name": "Field Dictionary",
+      "rows": 28,
+      "columns": 6,
+      "headers": [
+       "worksheet_name",
+       "field_name",
+       "data_type",
+       "permitted_values_or_format",
+       "field_definition",
+       "source_system"
+      ],
+      "link": {
+       "doc_id": 1200,
+       "preview": "http://localhost:8765/view/1200",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1200&idx=3"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 1201,
+    "file_name": "executive-outstanding-equity-summary-quality-and-certification-workstr.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Reference"
+      ],
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=0"
+      }
+     },
+     {
+      "name": "Executive Profile",
+      "rows": 2,
+      "columns": 13,
+      "headers": [
+       "Executive",
+       "Employer",
+       "Current Title",
+       "Current Title Statement",
+       "Current Principal Place of Employment",
+       "Current Base Salary USD",
+       "Target Annual Bonus Percent",
+       "Compensation Reference - Base Salary"
+      ],
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=1"
+      }
+     },
+     {
+      "name": "Outstanding Equity Ledger",
+      "rows": 7,
+      "columns": 16,
+      "headers": [
+       "Executive",
+       "Issuer and Plan Sponsor",
+       "Plan or Authority",
+       "Award Type",
+       "Award Classification",
+       "Ledger Statement",
+       "Outstanding Quantity",
+       "Quantity Basis"
+      ],
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=2"
+      }
+     },
+     {
+      "name": "Severance References",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Executive",
+       "Reference Category",
+       "Severance Reference Note",
+       "Protection Period",
+       "Severance Multiple",
+       "Payment Timing",
+       "Equity Acceleration Note",
+       "Compensation Inputs Used"
+      ],
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=3"
+      }
+     },
+     {
+      "name": "Severance Calculation",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Executive",
+       "Calculation Line",
+       "Input or Formula Label",
+       "Value",
+       "Formula (formula/text)",
+       "Result Display"
+      ],
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=4"
+      }
+     },
+     {
+      "name": "Equity Acceleration Summary",
+      "rows": 5,
+      "columns": 11,
+      "headers": [
+       "Executive",
+       "Award Type",
+       "Award Classification",
+       "Outstanding Quantity",
+       "Unvested Quantity",
+       "Target Quantity",
+       "Qualifying Termination Vesting Treatment",
+       "Accelerated Quantity"
+      ],
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=5"
+      }
+     },
+     {
+      "name": "Post-Closing Role Reference",
+      "rows": 2,
+      "columns": 10,
+      "headers": [
+       "Executive",
+       "Current Title",
+       "Pre-Closing Employer",
+       "Post-Closing Role Reference",
+       "Post-Closing Role",
+       "Proposed Reporting Line Reference",
+       "Proposed Reporting Line",
+       "Proposed Principal Office Reference"
+      ],
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=6"
+      }
+     },
+     {
+      "name": "Plan and Agreement Map",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Source Document",
+       "Section or Exhibit",
+       "Provision Topic",
+       "Workbook Field or Sheet",
+       "Reference Text"
+      ],
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=7"
+      }
+     },
+     {
+      "name": "Committee Approval Schedule",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Plan Administrator",
+       "Issuer and Plan Sponsor",
+       "Executive Award Holder",
+       "Award Type",
+       "Award Classification",
+       "Share or Unit Count",
+       "Count Basis",
+       "Governing Plan Section"
+      ],
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=8"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 29,
+     "error": 3,
+     "ok": 3
+    },
+    "formulas": [
+     {
+      "sheet": "Severance Calculation",
+      "sheet_index": 4,
+      "cell": "E4",
+      "formula": "=D2*D3",
+      "status": "ok",
+      "result": "850000 (850,000)",
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=4"
+      }
+     },
+     {
+      "sheet": "Severance Calculation",
+      "sheet_index": 4,
+      "cell": "E5",
+      "formula": "=D2+D4",
+      "status": "ok",
+      "result": "1700000 (1,700,000)",
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=4"
+      }
+     },
+     {
+      "sheet": "Severance Calculation",
+      "sheet_index": 4,
+      "cell": "E7",
+      "formula": "=D6*D5",
+      "status": "ok",
+      "result": "3400000 (3,400,000)",
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=4"
+      }
+     },
+     {
+      "sheet": "Executive Profile",
+      "sheet_index": 1,
+      "cell": "J2",
+      "formula": "=F2*G2",
+      "status": "computed",
+      "result": "850000 (850,000)",
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=1"
+      }
+     },
+     {
+      "sheet": "Executive Profile",
+      "sheet_index": 1,
+      "cell": "K2",
+      "formula": "=F2+J2",
+      "status": "error",
+      "result": "#VALUE!",
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=1"
+      }
+     },
+     {
+      "sheet": "Outstanding Equity Ledger",
+      "sheet_index": 2,
+      "cell": "N2",
+      "formula": "=G2*M2",
+      "status": "computed",
+      "result": "77422.5",
+      "link": {
+       "doc_id": 1201,
+       "preview": "http://localhost:8765/view/1201",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1201&idx=2"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 1200,
+   "file_name": "equity-administration-hr-demographics-extract-2024-06-30.xlsx",
+   "type": "xlsx",
+   "date": "2024-06-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/2.0 Corporate Organization and Governance/2.3 Capitalization and Equity Incentives/equity-administration-hr-demographics-extract-2024-06-30.xlsx",
+   "preview": "http://localhost:8765/view/1200"
+  },
+  {
+   "doc_id": 1201,
+   "file_name": "executive-outstanding-equity-summary-quality-and-certification-workstr.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/2.0 Corporate Organization and Governance/2.3 Capitalization and Equity Incentives/executive-outstanding-equity-summary-quality-and-certification-workstr.xlsx",
+   "preview": "http://localhost:8765/view/1201"
+  }
+ ],
+ "search_text": "equity aerospace-vertical-integration 2.0 Corporate Organization and Governance/2.3 Capitalization and Equity Incentives 2 documents (2 xlsx) in “2.0 Corporate Organization and Governance/2.3 Capitalization and Equity Incentives” share the phrase “equity”. Companies named in many of them: Prairie Aerostructures Holdings, Inc. 2 workbooks with 35 formulas (3 agree with the number beside them, 0 differ). They differ in their subject matter: for example equity-administration-hr-demographics-extract-2024-06-30.xls stands out for hris, paer, active, none. cover field text value date type applies source reference file Prairie Aerostructures Holdings, Inc."
+}

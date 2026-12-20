@@ -1,0 +1,548 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/1-0-transaction-1-3-consents-notices-and-interim-covenant-tracking/consent-request",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking",
+ "cluster_phrase": "consent request",
+ "cluster_slug": "consent-request",
+ "parent_cluster": "consent",
+ "subclusters": [],
+ "member_count": 11,
+ "document_types": {
+  "eml": 11
+ },
+ "summary": {
+  "text": "11 documents (11 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “consent request”. They run from 2023-03-22 to 2023-07-28. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Pharmaceuticals, Inc., Corvantis Ridgeline Sub Inc. They contain 8 dollar amounts, from $228 to $18.6M, and 1 percentages. They differ in their subject matter: for example 2023-03-22-toriyama-global-pharmaceuticals-transaction-conse stands out for toriyama, collaboration, proposed, lymvedan.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "subject",
+   "notice",
+   "corvantis",
+   "transaction",
+   "kestrel",
+   "biotherapeutics",
+   "pharmaceuticals",
+   "march",
+   "please",
+   "form"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 3,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 11
+   },
+   {
+    "name": "Corvantis Pharmaceuticals, Inc.",
+    "documents": 11
+   },
+   {
+    "name": "Corvantis Ridgeline Sub Inc.",
+    "documents": 10
+   }
+  ],
+  "numbers": [
+   {
+    "text": "$228.00",
+    "kind": "money",
+    "documents": 7,
+    "context": "Corvantis Pharmaceuticals, Inc., Corvantis Ridgeline Sub Inc. and Kestrel entered into an Agreement and Plan of Merger dated as of March 12, 2023. Corvantis is ",
+    "link": {
+     "doc_id": 23045,
+     "preview": "http://localhost:8765/view/23045?q=%22228.00%22",
+     "line": 7
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 11,
+  "date_range": [
+   "2023-03-22",
+   "2023-07-28"
+  ],
+  "size_chars": {
+   "smallest": 2652,
+   "largest": 8419
+  },
+  "per_document": [
+   {
+    "doc_id": 23044,
+    "file_name": "2023-03-22-toriyama-global-pharmaceuticals-transaction-consent-request.eml",
+    "date": "2023-03-22",
+    "distinct_terms": [
+     "toriyama",
+     "collaboration",
+     "proposed",
+     "lymvedan",
+     "global",
+     "waiver",
+     "acknowledgment",
+     "kesb"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Toriyama Global Pharmaceuticals K.K."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23045,
+    "file_name": "2023-03-24-rakuyo-pharma-transaction-notice-and-consent-request.eml",
+    "date": "2023-03-24",
+    "distinct_terms": [
+     "rakuyo",
+     "collaboration",
+     "uroventix",
+     "governance",
+     "joint",
+     "waiver",
+     "contacts",
+     "merger"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "100%"
+     ],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23046,
+    "file_name": "2023-03-29-selkirk-pharmaceuticals-transaction-consent-request.eml",
+    "date": "2023-03-29",
+    "distinct_terms": [
+     "selkirk",
+     "investor",
+     "development",
+     "restricted",
+     "excerpts",
+     "waiver",
+     "rights",
+     "merger"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Selkirk consents to Kestrel consummating the Corvantis transaction;",
+      "Bellevue, WA 98004"
+     ],
+     "numbers": [],
+     "companies": [
+      "Selkirk Pharmaceuticals AG"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23048,
+    "file_name": "2023-04-03-pacific-crown-realty-bellevue-lease-consent-request.eml",
+    "date": "2023-04-03",
+    "distinct_terms": [
+     "pacific",
+     "crown",
+     "realty",
+     "lease",
+     "bellevue",
+     "proposed",
+     "acknowledgment",
+     "merger"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [
+      "$18,600,000,"
+     ],
+     "companies": [
+      "Pacific Crown Realty LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23051,
+    "file_name": "2023-04-17-threadneedle-estates-london-lease-consent-request.eml",
+    "date": "2023-04-17",
+    "distinct_terms": [
+     "london",
+     "threadneedle",
+     "lease",
+     "estates",
+     "ludgate",
+     "hill",
+     "fees",
+     "tenant"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics UK Ltd."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23054,
+    "file_name": "2023-05-05-regus-seine-ouest-workspace-consent-request.eml",
+    "date": "2023-05-05",
+    "distinct_terms": [
+     "regus",
+     "seine",
+     "ouest",
+     "france",
+     "workspace",
+     "member",
+     "licensee",
+     "clause"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23063,
+    "file_name": "2023-06-19-harborline-property-trust-sydney-lease-consent-request.eml",
+    "date": "2023-06-19",
+    "distinct_terms": [
+     "australia",
+     "trust",
+     "harborline",
+     "sydney",
+     "property",
+     "lease",
+     "documentation",
+     "chain"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Proposed Corvantis transaction",
+      "Post-closing control chain",
+      "Request for prior written consent",
+      "Required consent documentation"
+     ],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics Australia Pty Ltd."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23070,
+    "file_name": "2023-07-20-toranomon-estate-holdings-tokyo-lease-consent-request.eml",
+    "date": "2023-07-20",
+    "distinct_terms": [
+     "toranomon",
+     "tokyo",
+     "lease",
+     "holdings",
+     "estate",
+     "hills",
+     "landlord",
+     "form"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "2. Toranomon_Landlord_Consent_and_Acknowledgment_Form.pdf"
+     ],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics K.K.",
+      "Toranomon Estate Holdings K.K.",
+      "If Toranomon Estate Holdings K.K."
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23071,
+    "file_name": "2023-07-21-longview-biologics-supply-agreement-consent-request.eml",
+    "date": "2023-07-21",
+    "distinct_terms": [
+     "longview",
+     "quality",
+     "supply",
+     "herantib",
+     "campaign",
+     "starts",
+     "substance",
+     "acknowledgment"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "1. Draft Longview Consent and Acknowledgment - Corvantis Transaction.docx",
+      "2. Corvantis Transaction Notice Summary - Longview.pdf"
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23072,
+    "file_name": "2023-07-26-longview-biologics-process-transfer-consent-request.eml",
+    "date": "2023-07-26",
+    "distinct_terms": [
+     "longview",
+     "improvements",
+     "manufacturing",
+     "process",
+     "integration",
+     "protocol",
+     "planning",
+     "product"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "2. Longview’s proposed written protocol for any such transfer, access, or use."
+     ],
+     "numbers": [],
+     "companies": [],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 23074,
+    "file_name": "2023-07-28-alpvista-immobilien-change-of-control-consent-request.eml",
+    "date": "2023-07-28",
+    "distinct_terms": [
+     "international",
+     "gmbh",
+     "alpvista",
+     "immobilien",
+     "lease",
+     "grafenauweg",
+     "switzerland",
+     "indirect"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "July 28, 2023",
+      "Landlord Consent and Acknowledgment"
+     ],
+     "numbers": [],
+     "companies": [
+      "Kestrel Biotherapeutics International GmbH",
+      "Alpvista Immobilien AG"
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "money": 8,
+   "percent": 1
+  },
+  "largest_dollar_amounts": [
+   {
+    "kind": "money",
+    "text": "$18,600,000,",
+    "context": "The relevant lease covers Kestrel’s Bellevue headquarters premises at Emerald Ridge Tower, 900 Bellevue Way NE, Bellevue, WA 98004. The current annual base rent is approximately $18,600,000, and the lease term expires on",
+    "link": {
+     "doc_id": 23048,
+     "preview": "http://localhost:8765/view/23048?q=%2218600000%22",
+     "line": 5
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "Corvantis Pharmaceuticals, Inc., Corvantis Ridgeline Sub Inc. and Kestrel entered into an Agreement and Plan of Merger dated as of March 12, 2023. Corvantis is the proposed acquirer, and Corvantis Ridgeline Sub Inc. is t",
+    "link": {
+     "doc_id": 23045,
+     "preview": "http://localhost:8765/view/23045?q=%22228.00%22",
+     "line": 7
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "On March 12, 2023, Kestrel, Corvantis Pharmaceuticals, Inc. and Corvantis Ridgeline Sub Inc. executed the Agreement and Plan of Merger, Contract No. CVTS-KESB-MA-2023-001. Under that agreement, Corvantis Ridgeline Sub In",
+    "link": {
+     "doc_id": 23046,
+     "preview": "http://localhost:8765/view/23046?q=%22228.00%22",
+     "line": 4
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "On March 12, 2023, Kestrel entered into an Agreement and Plan of Merger with Corvantis Pharmaceuticals, Inc. and Corvantis Ridgeline Sub Inc. Under the proposed transaction, Corvantis will acquire Kestrel through a rever",
+    "link": {
+     "doc_id": 23048,
+     "preview": "http://localhost:8765/view/23048?q=%22228.00%22",
+     "line": 6
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "As you may have seen from public announcements, Kestrel Biotherapeutics, Inc. entered into an Agreement and Plan of Merger dated March 12, 2023 with Corvantis Pharmaceuticals, Inc. and Corvantis Ridgeline Sub Inc. Under ",
+    "link": {
+     "doc_id": 23054,
+     "preview": "http://localhost:8765/view/23054?q=%22228.00%22",
+     "line": 5
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "At the Effective Time, each issued and outstanding share of Kestrel common stock will be converted into the right to receive $228.00 in cash, without interest, subject to the terms of the merger agreement.",
+    "link": {
+     "doc_id": 23063,
+     "preview": "http://localhost:8765/view/23063?q=%22228.00%22",
+     "line": 17
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "Corvantis Pharmaceuticals, Inc. has entered into an Agreement and Plan of Merger dated March 12, 2023 with Corvantis Ridgeline Sub Inc. and Kestrel Biotherapeutics, Inc. Under that agreement, Corvantis Ridgeline Sub Inc.",
+    "link": {
+     "doc_id": 23070,
+     "preview": "http://localhost:8765/view/23070?q=%22228.00%22",
+     "line": 6
+    }
+   },
+   {
+    "kind": "money",
+    "text": "$228.00",
+    "context": "By way of transaction context, on March 12, 2023, Corvantis Pharmaceuticals, Inc., Corvantis Ridgeline Sub Inc., and Kestrel Biotherapeutics, Inc. entered into the Agreement and Plan of Merger, Contract No. CVTS-KESB-MA-",
+    "link": {
+     "doc_id": 23072,
+     "preview": "http://localhost:8765/view/23072?q=%22228.00%22",
+     "line": 11
+    }
+   }
+  ],
+  "common_percentages": [
+   {
+    "text": "100%",
+    "occurrences": 1
+   }
+  ],
+  "dollar_range": [
+   "$228",
+   "$18.6M"
+  ]
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 23044,
+   "file_name": "2023-03-22-toriyama-global-pharmaceuticals-transaction-consent-request.eml",
+   "type": "eml",
+   "date": "2023-03-22",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-03-22-toriyama-global-pharmaceuticals-transaction-consent-request.eml",
+   "preview": "http://localhost:8765/view/23044"
+  },
+  {
+   "doc_id": 23045,
+   "file_name": "2023-03-24-rakuyo-pharma-transaction-notice-and-consent-request.eml",
+   "type": "eml",
+   "date": "2023-03-24",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-03-24-rakuyo-pharma-transaction-notice-and-consent-request.eml",
+   "preview": "http://localhost:8765/view/23045"
+  },
+  {
+   "doc_id": 23046,
+   "file_name": "2023-03-29-selkirk-pharmaceuticals-transaction-consent-request.eml",
+   "type": "eml",
+   "date": "2023-03-29",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-03-29-selkirk-pharmaceuticals-transaction-consent-request.eml",
+   "preview": "http://localhost:8765/view/23046"
+  },
+  {
+   "doc_id": 23048,
+   "file_name": "2023-04-03-pacific-crown-realty-bellevue-lease-consent-request.eml",
+   "type": "eml",
+   "date": "2023-04-03",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-04-03-pacific-crown-realty-bellevue-lease-consent-request.eml",
+   "preview": "http://localhost:8765/view/23048"
+  },
+  {
+   "doc_id": 23051,
+   "file_name": "2023-04-17-threadneedle-estates-london-lease-consent-request.eml",
+   "type": "eml",
+   "date": "2023-04-17",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-04-17-threadneedle-estates-london-lease-consent-request.eml",
+   "preview": "http://localhost:8765/view/23051"
+  },
+  {
+   "doc_id": 23054,
+   "file_name": "2023-05-05-regus-seine-ouest-workspace-consent-request.eml",
+   "type": "eml",
+   "date": "2023-05-05",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-05-05-regus-seine-ouest-workspace-consent-request.eml",
+   "preview": "http://localhost:8765/view/23054"
+  },
+  {
+   "doc_id": 23063,
+   "file_name": "2023-06-19-harborline-property-trust-sydney-lease-consent-request.eml",
+   "type": "eml",
+   "date": "2023-06-19",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-06-19-harborline-property-trust-sydney-lease-consent-request.eml",
+   "preview": "http://localhost:8765/view/23063"
+  },
+  {
+   "doc_id": 23070,
+   "file_name": "2023-07-20-toranomon-estate-holdings-tokyo-lease-consent-request.eml",
+   "type": "eml",
+   "date": "2023-07-20",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-07-20-toranomon-estate-holdings-tokyo-lease-consent-request.eml",
+   "preview": "http://localhost:8765/view/23070"
+  },
+  {
+   "doc_id": 23071,
+   "file_name": "2023-07-21-longview-biologics-supply-agreement-consent-request.eml",
+   "type": "eml",
+   "date": "2023-07-21",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-07-21-longview-biologics-supply-agreement-consent-request.eml",
+   "preview": "http://localhost:8765/view/23071"
+  },
+  {
+   "doc_id": 23072,
+   "file_name": "2023-07-26-longview-biologics-process-transfer-consent-request.eml",
+   "type": "eml",
+   "date": "2023-07-26",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-07-26-longview-biologics-process-transfer-consent-request.eml",
+   "preview": "http://localhost:8765/view/23072"
+  },
+  {
+   "doc_id": 23074,
+   "file_name": "2023-07-28-alpvista-immobilien-change-of-control-consent-request.eml",
+   "type": "eml",
+   "date": "2023-07-28",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking/2023-07-28-alpvista-immobilien-change-of-control-consent-request.eml",
+   "preview": "http://localhost:8765/view/23074"
+  }
+ ],
+ "search_text": "consent request pharma-pipeline-acquisition 1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking 11 documents (11 eml) in “1.0 Transaction/1.3 Consents Notices and Interim Covenant Tracking” share the phrase “consent request”. They run from 2023-03-22 to 2023-07-28. Companies named in many of them: Kestrel Biotherapeutics, Inc., Corvantis Pharmaceuticals, Inc., Corvantis Ridgeline Sub Inc. They contain 8 dollar amounts, from $228 to $18.6M, and 1 percentages. They differ in their subject matter: for example 2023-03-22-toriyama-global-pharmaceuticals-transaction-conse stands out for toriyama, collaboration, proposed, lymvedan. subject notice corvantis transaction kestrel biotherapeutics pharmaceuticals march please form Kestrel Biotherapeutics, Inc. Corvantis Pharmaceuticals, Inc. Corvantis Ridgeline Sub Inc."
+}

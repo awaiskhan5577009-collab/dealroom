@@ -1,0 +1,609 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "pharma-pipeline-acquisition/4-0-finance-and-reporting-4-3-revenue-gross-to-net-and-accounts-receivable/customer",
+ "deal": "pharma-pipeline-acquisition",
+ "folder": "4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable",
+ "cluster_phrase": "customer",
+ "cluster_slug": "customer",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable” share the phrase “customer”. They run from 2022 to 2023. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example customer-claims-reserve-detail-june-2023.xlsx stands out for counterparty, reserve, claims, oncology.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "field",
+   "text",
+   "value",
+   "reference",
+   "document",
+   "title",
+   "detail",
+   "june",
+   "gross"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Kestrel Biotherapeutics, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Cover",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Posting Date",
+    "workbooks": 2
+   },
+   {
+    "name": "Description",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 36618,
+   "largest": 80248
+  },
+  "per_document": [
+   {
+    "doc_id": 25066,
+    "file_name": "customer-claims-reserve-detail-june-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "counterparty",
+     "reserve",
+     "claims",
+     "oncology",
+     "rebate",
+     "uroventix",
+     "herantib",
+     "meridian"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Meridian Oncology Network LLC",
+      "CarePath Oncology Alliance, Inc.",
+      "Northlight Health Plan, Inc."
+     ],
+     "sheets": [
+      "Workbook Control",
+      "Product Master",
+      "Counterparty Master",
+      "Reserve Class Mapping"
+     ]
+    }
+   },
+   {
+    "doc_id": 25080,
+    "file_name": "fy2022-u-s-net-product-receipts-by-customer-location-state.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "receipts",
+     "cust",
+     "biologic",
+     "state",
+     "beta",
+     "alpha",
+     "injectable",
+     "infusion"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "State Summary",
+      "Source Criteria",
+      "Customer Master Mapping",
+      "Monthly Rollup"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 25671,
+    "refs": 5,
+    "link": {
+     "doc_id": 25671,
+     "preview": "http://localhost:8765/view/25671"
+    }
+   },
+   {
+    "doc_id": 25655,
+    "refs": 4,
+    "link": {
+     "doc_id": 25655,
+     "preview": "http://localhost:8765/view/25655"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 25066,
+    "file_name": "customer-claims-reserve-detail-june-2023.xlsx",
+    "sheet_count": 16,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 34,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Reference / Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 25066,
+       "preview": "http://localhost:8765/view/25066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25066&idx=0"
+      }
+     },
+     {
+      "name": "Workbook Control",
+      "rows": 46,
+      "columns": 6,
+      "headers": [
+       "Control Area",
+       "Control Field",
+       "Control Value",
+       "Date Value",
+       "Numeric Value USDm",
+       "Linked Sheet"
+      ],
+      "link": {
+       "doc_id": 25066,
+       "preview": "http://localhost:8765/view/25066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25066&idx=1"
+      }
+     },
+     {
+      "name": "Product Master",
+      "rows": 16,
+      "columns": 8,
+      "headers": [
+       "Product Code",
+       "Product Name",
+       "Regulatory Approval Type",
+       "Regulatory Approval Number",
+       "Product Identifier",
+       "Marketed Product Status",
+       "Customer Claim Applicability",
+       "Linked Sheets"
+      ],
+      "link": {
+       "doc_id": 25066,
+       "preview": "http://localhost:8765/view/25066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25066&idx=2"
+      }
+     },
+     {
+      "name": "Counterparty Master",
+      "rows": 21,
+      "columns": 8,
+      "headers": [
+       "Counterparty Code",
+       "Counterparty Legal Name",
+       "Counterparty Type",
+       "Gross-to-Net Counterparty Category",
+       "Covered Product(s)",
+       "Primary Agreement / Source",
+       "Customer Claim Reserve Class",
+       "Linked Counterparty Tab"
+      ],
+      "link": {
+       "doc_id": 25066,
+       "preview": "http://localhost:8765/view/25066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25066&idx=3"
+      }
+     },
+     {
+      "name": "Reserve Class Mapping",
+      "rows": 21,
+      "columns": 8,
+      "headers": [
+       "Customer Claim Reserve Class Code",
+       "Customer Claim Reserve Class",
+       "Claim Category Description",
+       "Gross-to-Net Reserve Class Code",
+       "Gross-to-Net Reserve Class",
+       "Typical Counterparty Type",
+       "Calculation Basis",
+       "Used On Sheets"
+      ],
+      "link": {
+       "doc_id": 25066,
+       "preview": "http://localhost:8765/view/25066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25066&idx=4"
+      }
+     },
+     {
+      "name": "Source Support",
+      "rows": 32,
+      "columns": 10,
+      "headers": [
+       "Support Item ID",
+       "Support Type",
+       "Source Name",
+       "Source Date / Effective Date",
+       "Counterparty",
+       "Product / Identifier",
+       "Section / Reference",
+       "Customer Claim Reserve Class"
+      ],
+      "link": {
+       "doc_id": 25066,
+       "preview": "http://localhost:8765/view/25066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25066&idx=5"
+      }
+     },
+     {
+      "name": "Customer Claims Detail",
+      "rows": 33,
+      "columns": 22,
+      "headers": [
+       "Claim Line ID",
+       "Fiscal Month End",
+       "Reporting Company",
+       "Counterparty Code",
+       "Counterparty Legal Name",
+       "Counterparty Type",
+       "Product Code",
+       "Product Name"
+      ],
+      "link": {
+       "doc_id": 25066,
+       "preview": "http://localhost:8765/view/25066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25066&idx=6"
+      }
+     },
+     {
+      "name": "Counterparty Summary",
+      "rows": 21,
+      "columns": 14,
+      "headers": [
+       "Counterparty Code",
+       "Counterparty Legal Name",
+       "Counterparty Type",
+       "Covered Product(s)",
+       "Customer Claim Reserve Class",
+       "Gross-to-Net Reserve Class Code",
+       "Opening Reserve USDm",
+       "Current-Period Accrual USDm"
+      ],
+      "link": {
+       "doc_id": 25066,
+       "preview": "http://localhost:8765/view/25066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25066&idx=7"
+      }
+     },
+     {
+      "name": "Product Summary",
+      "rows": 12,
+      "columns": 12,
+      "headers": [
+       "Product Code",
+       "Product Name",
+       "Regulatory Identifier",
+       "Counterparty / Claim Line Mapping",
+       "Customer Claim Reserve Class(es)",
+       "Gross-to-Net Reserve Class Code(s)",
+       "Opening Reserve USDm",
+       "Current-Period Accrual USDm"
+      ],
+      "link": {
+       "doc_id": 25066,
+       "preview": "http://localhost:8765/view/25066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25066&idx=8"
+      }
+     },
+     {
+      "name": "Meridian Oncology Network LLC",
+      "rows": 12,
+      "columns": 15,
+      "headers": [
+       "Row Type",
+       "Fiscal Month End",
+       "Counterparty",
+       "Counterparty Type",
+       "Product Name",
+       "Regulatory Identifier",
+       "Customer Claim Reserve Class",
+       "Gross-to-Net Reserve Class Code"
+      ],
+      "link": {
+       "doc_id": 25066,
+       "preview": "http://localhost:8765/view/25066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25066&idx=9"
+      }
+     },
+     {
+      "name": "CarePath Oncology Alliance",
+      "rows": 10,
+      "columns": 15,
+      "headers": [
+       "Row Type",
+       "Fiscal Month End",
+       "Counterparty",
+       "Counterparty Type",
+       "Product Name",
+       "Regulatory Identifier",
+       "Customer Claim Reserve Class",
+       "Gross-to-Net Reserve Class Code"
+      ],
+      "link": {
+       "doc_id": 25066,
+       "preview": "http://localhost:8765/view/25066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25066&idx=10"
+      }
+     },
+     {
+      "name": "Northlight Health Plan, Inc.",
+      "rows": 11,
+      "columns": 15,
+      "headers": [
+       "Row Type",
+       "Fiscal Month End",
+       "Counterparty",
+       "Counterparty Type",
+       "Product Name",
+       "Regulatory Identifier",
+       "Customer Claim Reserve Class",
+       "Gross-to-Net Reserve Class Code"
+      ],
+      "link": {
+       "doc_id": 25066,
+       "preview": "http://localhost:8765/view/25066",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25066&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 25080,
+    "file_name": "fy2022-u-s-net-product-receipts-by-customer-location-state.xlsx",
+    "sheet_count": 9,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 18,
+      "columns": 3,
+      "headers": [
+       "Item",
+       "Value",
+       "Workbook reference"
+      ],
+      "link": {
+       "doc_id": 25080,
+       "preview": "http://localhost:8765/view/25080",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25080&idx=0"
+      }
+     },
+     {
+      "name": "State Summary",
+      "rows": 10,
+      "columns": 8,
+      "headers": [
+       "Rank",
+       "Customer location state",
+       "State abbreviation",
+       "FY2022 net product receipts (USD millions)",
+       "Percent of listed-state total",
+       "Period start",
+       "Period end",
+       "Included in listed-state total"
+      ],
+      "link": {
+       "doc_id": 25080,
+       "preview": "http://localhost:8765/view/25080",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25080&idx=1"
+      }
+     },
+     {
+      "name": "Source Criteria",
+      "rows": 17,
+      "columns": 5,
+      "headers": [
+       "Criterion or field",
+       "Data type",
+       "Source or value",
+       "Use in report",
+       "Treatment"
+      ],
+      "link": {
+       "doc_id": 25080,
+       "preview": "http://localhost:8765/view/25080",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25080&idx=2"
+      }
+     },
+     {
+      "name": "Customer Master Mapping",
+      "rows": 33,
+      "columns": 9,
+      "headers": [
+       "ERP customer identifier",
+       "Customer location state from ERP customer master",
+       "Ship-to state from ERP customer master",
+       "Normalized customer-location state",
+       "Normalized ship-to state",
+       "State classification used in report",
+       "Country code",
+       "FY2022 active customer flag"
+      ],
+      "link": {
+       "doc_id": 25080,
+       "preview": "http://localhost:8765/view/25080",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25080&idx=3"
+      }
+     },
+     {
+      "name": "Monthly Rollup",
+      "rows": 10,
+      "columns": 16,
+      "headers": [
+       "Customer location state",
+       "State abbreviation",
+       "January 2022 net product receipts (USD millions)",
+       "February 2022 net product receipts (USD millions)",
+       "March 2022 net product receipts (USD millions)",
+       "April 2022 net product receipts (USD millions)",
+       "May 2022 net product receipts (USD millions)",
+       "June 2022 net product receipts (USD millions)"
+      ],
+      "link": {
+       "doc_id": 25080,
+       "preview": "http://localhost:8765/view/25080",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25080&idx=4"
+      }
+     },
+     {
+      "name": "Product Receipt Rollup",
+      "rows": 42,
+      "columns": 6,
+      "headers": [
+       "Customer location state",
+       "State abbreviation",
+       "Product",
+       "FY2022 net product receipts (USD millions)",
+       "State total net product receipts (USD millions)",
+       "Product share of state total"
+      ],
+      "link": {
+       "doc_id": 25080,
+       "preview": "http://localhost:8765/view/25080",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25080&idx=5"
+      }
+     },
+     {
+      "name": "Exclusion Rules",
+      "rows": 8,
+      "columns": 6,
+      "headers": [
+       "Receipt category or flag",
+       "Treatment",
+       "ERP source field or flag",
+       "Formula condition",
+       "Included in State Summary",
+       "Description"
+      ],
+      "link": {
+       "doc_id": 25080,
+       "preview": "http://localhost:8765/view/25080",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25080&idx=6"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 17,
+      "columns": 5,
+      "headers": [
+       "Reconciliation item",
+       "Formula or source",
+       "Expected amount (USD millions)",
+       "Calculated amount (USD millions)",
+       "Difference (USD millions)"
+      ],
+      "link": {
+       "doc_id": 25080,
+       "preview": "http://localhost:8765/view/25080",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25080&idx=7"
+      }
+     },
+     {
+      "name": "Source Extract Detail",
+      "rows": 105,
+      "columns": 19,
+      "headers": [
+       "Fiscal year",
+       "Posting date",
+       "Invoice date",
+       "Accounting period",
+       "ERP document number",
+       "ERP customer identifier",
+       "Customer location state from ERP customer master",
+       "Ship-to state from ERP customer master"
+      ],
+      "link": {
+       "doc_id": 25080,
+       "preview": "http://localhost:8765/view/25080",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=25080&idx=8"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 25066,
+   "file_name": "customer-claims-reserve-detail-june-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable/customer-claims-reserve-detail-june-2023.xlsx",
+   "preview": "http://localhost:8765/view/25066"
+  },
+  {
+   "doc_id": 25080,
+   "file_name": "fy2022-u-s-net-product-receipts-by-customer-location-state.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/pharma-pipeline-acquisition/documents/4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable/fy2022-u-s-net-product-receipts-by-customer-location-state.xlsx",
+   "preview": "http://localhost:8765/view/25080"
+  }
+ ],
+ "search_text": "customer pharma-pipeline-acquisition 4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable 2 documents (2 xlsx) in “4.0 Finance and Reporting/4.3 Revenue Gross-to-Net and Accounts Receivable” share the phrase “customer”. They run from 2022 to 2023. Companies named in many of them: Kestrel Biotherapeutics, Inc. Sheets they share: Cover. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example customer-claims-reserve-detail-june-2023.xlsx stands out for counterparty, reserve, claims, oncology. cover field text value reference document title detail june gross Kestrel Biotherapeutics, Inc."
+}

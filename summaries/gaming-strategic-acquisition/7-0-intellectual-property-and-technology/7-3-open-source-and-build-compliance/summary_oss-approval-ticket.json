@@ -1,0 +1,753 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "gaming-strategic-acquisition/7-0-intellectual-property-and-technology-7-3-open-source-and-build-compliance/oss-approval-ticket",
+ "deal": "gaming-strategic-acquisition",
+ "folder": "7.0 Intellectual Property and Technology/7.3 Open Source and Build Compliance",
+ "cluster_phrase": "oss approval ticket",
+ "cluster_slug": "oss-approval-ticket",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “7.0 Intellectual Property and Technology/7.3 Open Source and Build Compliance” share the phrase “oss approval ticket”. Companies named in many of them: Palisade Interactive, Inc., Meridian Studios LLC. 2 workbooks with 14 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example netherforge-beta-oss-approval-ticket-export-content-complete stands out for netherforge, beta, export, distribution.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "field",
+   "text",
+   "value",
+   "date",
+   "sheet",
+   "workbook",
+   "reference",
+   "title",
+   "branch",
+   "kind"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Palisade Interactive, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Meridian Studios LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Ticket ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Role",
+    "workbooks": 2
+   },
+   {
+    "name": "License",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Entity Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Component",
+    "workbooks": 2
+   },
+   {
+    "name": "Approval Date",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021",
+   "2021"
+  ],
+  "size_chars": {
+   "smallest": 18766,
+   "largest": 37571
+  },
+  "per_document": [
+   {
+    "doc_id": 12830,
+    "file_name": "netherforge-beta-oss-approval-ticket-export-content-complete-branch.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "netherforge",
+     "beta",
+     "export",
+     "distribution",
+     "gate",
+     "match",
+     "equal",
+     "cover"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Cover_Export",
+      "Parties",
+      "Export_Scope",
+      "OSS_Approval_Register"
+     ]
+    }
+   },
+   {
+    "doc_id": 12833,
+    "file_name": "oss-approval-ticket-oss-2021-4478-libterrainnav-engine-client-use.xlsx",
+    "date": "2021",
+    "distinct_terms": [
+     "aegisforge",
+     "client",
+     "libterrainnav",
+     "core",
+     "static",
+     "link",
+     "clients",
+     "builds"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Workbook Metadata",
+      "Ticket Header",
+      "Component Register",
+      "Requested Use and Scope"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 14,
+  "formula_status": {
+   "computed": 14
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 12830,
+    "file_name": "netherforge-beta-oss-approval-ticket-export-content-complete-branch.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover_Export",
+      "rows": 16,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Linked Sheet",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 12830,
+       "preview": "http://localhost:8765/view/12830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12830&idx=0"
+      }
+     },
+     {
+      "name": "Parties",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Party",
+       "Short Name",
+       "Role",
+       "Entity Type",
+       "Jurisdiction",
+       "Parent",
+       "Address / Location",
+       "Identifier"
+      ],
+      "link": {
+       "doc_id": 12830,
+       "preview": "http://localhost:8765/view/12830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12830&idx=1"
+      }
+     },
+     {
+      "name": "Export_Scope",
+      "rows": 11,
+      "columns": 4,
+      "headers": [
+       "Scope Field",
+       "Scope Value",
+       "Source / Linked Sheet",
+       "Validation Rule"
+      ],
+      "link": {
+       "doc_id": 12830,
+       "preview": "http://localhost:8765/view/12830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12830&idx=2"
+      }
+     },
+     {
+      "name": "OSS_Approval_Register",
+      "rows": 5,
+      "columns": 17,
+      "headers": [
+       "Ticket ID",
+       "Product / Branch",
+       "Component",
+       "Version",
+       "License",
+       "License Treatment",
+       "Request Date",
+       "Approval Date"
+      ],
+      "link": {
+       "doc_id": 12830,
+       "preview": "http://localhost:8765/view/12830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12830&idx=3"
+      }
+     },
+     {
+      "name": "Component_License_Register",
+      "rows": 6,
+      "columns": 16,
+      "headers": [
+       "Component Register ID",
+       "Ticket ID",
+       "Component",
+       "Version",
+       "License",
+       "License Treatment",
+       "License Category",
+       "Copyleft Flag"
+      ],
+      "link": {
+       "doc_id": 12830,
+       "preview": "http://localhost:8765/view/12830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12830&idx=4"
+      }
+     },
+     {
+      "name": "Required_Notices",
+      "rows": 6,
+      "columns": 12,
+      "headers": [
+       "Notice ID",
+       "Ticket ID",
+       "Component",
+       "Version",
+       "License",
+       "Required Notices",
+       "Notice File / Location",
+       "Notice Inclusion Status"
+      ],
+      "link": {
+       "doc_id": 12830,
+       "preview": "http://localhost:8765/view/12830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12830&idx=5"
+      }
+     },
+     {
+      "name": "Repository_Paths",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Repository Path ID",
+       "Ticket ID",
+       "Component",
+       "Version",
+       "Product / Branch",
+       "Repository Path",
+       "Repository Area",
+       "Build Inclusion"
+      ],
+      "link": {
+       "doc_id": 12830,
+       "preview": "http://localhost:8765/view/12830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12830&idx=6"
+      }
+     },
+     {
+      "name": "Release_Gate_Status",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Release-Gate Category",
+       "Ticket Count",
+       "Ticket IDs",
+       "Components",
+       "Distribution Status",
+       "Notice File / Location",
+       "Export As Of Date"
+      ],
+      "link": {
+       "doc_id": 12830,
+       "preview": "http://localhost:8765/view/12830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12830&idx=7"
+      }
+     },
+     {
+      "name": "Approval_Workflow",
+      "rows": 6,
+      "columns": 11,
+      "headers": [
+       "Workflow ID",
+       "Ticket ID",
+       "Component",
+       "Request Date",
+       "Approval Date",
+       "Days From Request To Approval",
+       "Requester Team",
+       "Studio Owner"
+      ],
+      "link": {
+       "doc_id": 12830,
+       "preview": "http://localhost:8765/view/12830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12830&idx=8"
+      }
+     },
+     {
+      "name": "Notice_Text_Summary",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Notice Text ID",
+       "Ticket ID",
+       "Component",
+       "License Treatment",
+       "Notice Text Summary",
+       "Notice Destination",
+       "Release-Gate Status",
+       "Required Notices"
+      ],
+      "link": {
+       "doc_id": 12830,
+       "preview": "http://localhost:8765/view/12830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12830&idx=9"
+      }
+     },
+     {
+      "name": "Reconciliation_Checks",
+      "rows": 19,
+      "columns": 6,
+      "headers": [
+       "Check ID",
+       "Check Name",
+       "Formula / Test",
+       "Expected Value",
+       "Calculated Value",
+       "Linked Sheets"
+      ],
+      "link": {
+       "doc_id": 12830,
+       "preview": "http://localhost:8765/view/12830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12830&idx=10"
+      }
+     },
+     {
+      "name": "Data_Dictionary",
+      "rows": 107,
+      "columns": 7,
+      "headers": [
+       "Sheet Name",
+       "Column Name",
+       "Data Type",
+       "Description",
+       "Required Field",
+       "Validation Rule",
+       "Source / Linked Field"
+      ],
+      "link": {
+       "doc_id": 12830,
+       "preview": "http://localhost:8765/view/12830",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12830&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 12833,
+    "file_name": "oss-approval-ticket-oss-2021-4478-libterrainnav-engine-client-use.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Workbook Metadata",
+      "rows": 17,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=0"
+      }
+     },
+     {
+      "name": "Ticket Header",
+      "rows": 2,
+      "columns": 15,
+      "headers": [
+       "Ticket ID",
+       "Component",
+       "Requester",
+       "Requesting Organization",
+       "Engineering Organization Responsible",
+       "Approval-Record Owner",
+       "Technology Rights Holder",
+       "Product Family"
+      ],
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=1"
+      }
+     },
+     {
+      "name": "Component Register",
+      "rows": 2,
+      "columns": 17,
+      "headers": [
+       "Component",
+       "Ticket ID",
+       "License",
+       "License Family",
+       "Approval Status",
+       "Approval Date",
+       "Requester",
+       "Requesting Organization"
+      ],
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=2"
+      }
+     },
+     {
+      "name": "Requested Use and Scope",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "Ticket ID",
+       "Use Item",
+       "Requested Use",
+       "Requesting Organization",
+       "Requester",
+       "Product Family",
+       "Repository",
+       "Branch or Release Reference"
+      ],
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=3"
+      }
+     },
+     {
+      "name": "Approval Terms",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Ticket ID",
+       "Approval Date",
+       "Approval Status",
+       "License Field",
+       "Approver Note",
+       "Approved Use",
+       "Approved Linkage",
+       "Approved Scope"
+      ],
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=4"
+      }
+     },
+     {
+      "name": "Implementation Tracking",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Ticket ID",
+       "Component",
+       "Implementation Item",
+       "Responsible Organization",
+       "Record Owner",
+       "Repository",
+       "Repository Component Path",
+       "Build Scope"
+      ],
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=5"
+      }
+     },
+     {
+      "name": "Organizations and Roles",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Organization",
+       "Role",
+       "Entity Type",
+       "Jurisdiction",
+       "Record Function",
+       "Address or Reference",
+       "Ticket ID"
+      ],
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=6"
+      }
+     },
+     {
+      "name": "Repository Build Mapping",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Ticket ID",
+       "Component",
+       "Repository",
+       "Source Root",
+       "Module Path",
+       "Repository Component Path",
+       "Product Family",
+       "Build Scope"
+      ],
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=7"
+      }
+     },
+     {
+      "name": "License Register",
+      "rows": 2,
+      "columns": 11,
+      "headers": [
+       "Component",
+       "Ticket ID",
+       "License Field",
+       "License Type",
+       "Notice Required",
+       "Approved Use",
+       "Approved Linkage",
+       "Approval Date"
+      ],
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=8"
+      }
+     },
+     {
+      "name": "Record Cross References",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Reference Type",
+       "Reference Title or Record",
+       "Reference Date",
+       "Relevant Field",
+       "Referenced Value",
+       "Ticket ID",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=9"
+      }
+     },
+     {
+      "name": "Approval Log",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Log Date",
+       "Ticket ID",
+       "Event Type",
+       "Component",
+       "Organization",
+       "Record Owner",
+       "Status",
+       "Log Note"
+      ],
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=10"
+      }
+     },
+     {
+      "name": "Dashboard",
+      "rows": 15,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Value",
+       "Source Sheet",
+       "Formula or Source"
+      ],
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 14
+    },
+    "formulas": [
+     {
+      "sheet": "Dashboard",
+      "sheet_index": 11,
+      "cell": "D2",
+      "formula": "='Ticket Header'!A2",
+      "status": "computed",
+      "result": "OSS-2021-4478",
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=11"
+      }
+     },
+     {
+      "sheet": "Dashboard",
+      "sheet_index": 11,
+      "cell": "D3",
+      "formula": "='Ticket Header'!B2",
+      "status": "computed",
+      "result": "libterrainnav",
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=11"
+      }
+     },
+     {
+      "sheet": "Dashboard",
+      "sheet_index": 11,
+      "cell": "D4",
+      "formula": "='Ticket Header'!C2",
+      "status": "computed",
+      "result": "Aegisforge engine team",
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=11"
+      }
+     },
+     {
+      "sheet": "Dashboard",
+      "sheet_index": 11,
+      "cell": "D5",
+      "formula": "='Ticket Header'!K2",
+      "status": "computed",
+      "result": "MIT",
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=11"
+      }
+     },
+     {
+      "sheet": "Dashboard",
+      "sheet_index": 11,
+      "cell": "D6",
+      "formula": "='Ticket Header'!L2",
+      "status": "computed",
+      "result": "2021-11-12",
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=11"
+      }
+     },
+     {
+      "sheet": "Dashboard",
+      "sheet_index": 11,
+      "cell": "D7",
+      "formula": "='Ticket Header'!M2",
+      "status": "computed",
+      "result": "Approved",
+      "link": {
+       "doc_id": 12833,
+       "preview": "http://localhost:8765/view/12833",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=12833&idx=11"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 12830,
+   "file_name": "netherforge-beta-oss-approval-ticket-export-content-complete-branch.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/7.0 Intellectual Property and Technology/7.3 Open Source and Build Compliance/netherforge-beta-oss-approval-ticket-export-content-complete-branch.xlsx",
+   "preview": "http://localhost:8765/view/12830"
+  },
+  {
+   "doc_id": 12833,
+   "file_name": "oss-approval-ticket-oss-2021-4478-libterrainnav-engine-client-use.xlsx",
+   "type": "xlsx",
+   "date": "2021",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/gaming-strategic-acquisition/documents/7.0 Intellectual Property and Technology/7.3 Open Source and Build Compliance/oss-approval-ticket-oss-2021-4478-libterrainnav-engine-client-use.xlsx",
+   "preview": "http://localhost:8765/view/12833"
+  }
+ ],
+ "search_text": "oss approval ticket gaming-strategic-acquisition 7.0 Intellectual Property and Technology/7.3 Open Source and Build Compliance 2 documents (2 xlsx) in “7.0 Intellectual Property and Technology/7.3 Open Source and Build Compliance” share the phrase “oss approval ticket”. Companies named in many of them: Palisade Interactive, Inc., Meridian Studios LLC. 2 workbooks with 14 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example netherforge-beta-oss-approval-ticket-export-content-complete stands out for netherforge, beta, export, distribution. field text value date sheet workbook reference title branch kind Palisade Interactive, Inc. Meridian Studios LLC"
+}

@@ -1,0 +1,694 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/3-0-financial-information-3-2-accounting-ledgers-reserves-and-debt-like-items/count-exception-report",
+ "deal": "grocery-horizontal-merger",
+ "folder": "3.0 Financial Information/3.2 Accounting Ledgers Reserves and Debt-Like Items",
+ "cluster_phrase": "count exception report",
+ "cluster_slug": "count-exception-report",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Information/3.2 Accounting Ledgers Reserves and Debt-Like Items” share the phrase “count exception report”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. Sheets they share: 00_Cover_and_Control. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2024-q1-cycle-count-exception-report-grocery-and-fresh.xls stands out for events, distribution, center, event.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "control",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "responsible",
+   "workbook",
+   "reference"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Cottonwood Companies, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "00_Cover_and_Control",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Workbook Section Reference",
+    "workbooks": 2
+   },
+   {
+    "name": "Workbook Formula / Link",
+    "workbooks": 2
+   },
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Summary Line",
+    "workbooks": 2
+   },
+   {
+    "name": "State",
+    "workbooks": 2
+   },
+   {
+    "name": "Source Sheet",
+    "workbooks": 2
+   },
+   {
+    "name": "SKU / Class ID",
+    "workbooks": 2
+   },
+   {
+    "name": "Responsible Party",
+    "workbooks": 2
+   },
+   {
+    "name": "Reserve Line",
+    "workbooks": 2
+   },
+   {
+    "name": "Posting Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Physical Inventory Counted ($ millions)",
+    "workbooks": 2
+   },
+   {
+    "name": "Location ID",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 41203,
+   "largest": 61356
+  },
+  "per_document": [
+   {
+    "doc_id": 14782,
+    "file_name": "fy2024-q1-cycle-count-exception-report-grocery-and-fresh.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "events",
+     "distribution",
+     "center",
+     "event",
+     "multiple",
+     "true",
+     "register",
+     "centers"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "01_Q1_Summary",
+      "02_Count_Event_Register",
+      "03_Store_Count_Events",
+      "04_DC_Count_Events"
+     ]
+    }
+   },
+   {
+    "doc_id": 14795,
+    "file_name": "high-shrink-store-physical-count-exception-report-january-2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "private",
+     "pharmacy",
+     "merchandise",
+     "label",
+     "general",
+     "front",
+     "high",
+     "foods"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "01_Report_Summary",
+      "02_High_Shrink_Store_Population",
+      "03_State_Coverage_Summary",
+      "04_Physical_Count_Calendar"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 14782,
+    "file_name": "fy2024-q1-cycle-count-exception-report-grocery-and-fresh.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "00_Cover_and_Control",
+      "rows": 23,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Responsible Party",
+       "Workbook Section Reference"
+      ],
+      "link": {
+       "doc_id": 14782,
+       "preview": "http://localhost:8765/view/14782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14782&idx=0"
+      }
+     },
+     {
+      "name": "01_Q1_Summary",
+      "rows": 13,
+      "columns": 11,
+      "headers": [
+       "Summary Line",
+       "Quarter Ended",
+       "Department Scope",
+       "Location Scope",
+       "Count Events",
+       "Inventory Counted ($ millions)",
+       "Physical Inventory Counted ($ millions)",
+       "Net Book-to-Physical Variance ($ millions)"
+      ],
+      "link": {
+       "doc_id": 14782,
+       "preview": "http://localhost:8765/view/14782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14782&idx=1"
+      }
+     },
+     {
+      "name": "02_Count_Event_Register",
+      "rows": 18,
+      "columns": 15,
+      "headers": [
+       "Count Event ID",
+       "Event Date",
+       "Quarter Ended",
+       "Legal Entity",
+       "Location Type",
+       "Location ID",
+       "State / DC Indicator",
+       "Department Group"
+      ],
+      "link": {
+       "doc_id": 14782,
+       "preview": "http://localhost:8765/view/14782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14782&idx=2"
+      }
+     },
+     {
+      "name": "03_Store_Count_Events",
+      "rows": 30,
+      "columns": 14,
+      "headers": [
+       "Store Count Event ID",
+       "Event Date",
+       "Quarter Ended",
+       "Legal Entity",
+       "Location ID",
+       "State",
+       "Department Group",
+       "Count Status"
+      ],
+      "link": {
+       "doc_id": 14782,
+       "preview": "http://localhost:8765/view/14782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14782&idx=3"
+      }
+     },
+     {
+      "name": "04_DC_Count_Events",
+      "rows": 26,
+      "columns": 14,
+      "headers": [
+       "DC Count Event ID",
+       "Event Date",
+       "Quarter Ended",
+       "Legal Entity",
+       "Distribution Center ID",
+       "State / DC Indicator",
+       "Department Group",
+       "Count Status"
+      ],
+      "link": {
+       "doc_id": 14782,
+       "preview": "http://localhost:8765/view/14782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14782&idx=4"
+      }
+     },
+     {
+      "name": "05_Exception_Detail",
+      "rows": 14,
+      "columns": 17,
+      "headers": [
+       "Exception ID",
+       "Count Event ID",
+       "Event Date",
+       "Quarter Ended",
+       "Location Type",
+       "Location ID",
+       "Department Group",
+       "SKU / Class ID"
+      ],
+      "link": {
+       "doc_id": 14782,
+       "preview": "http://localhost:8765/view/14782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14782&idx=5"
+      }
+     },
+     {
+      "name": "06_Department_Location_Summary",
+      "rows": 10,
+      "columns": 11,
+      "headers": [
+       "Department Group",
+       "Location Type",
+       "Quarter Ended",
+       "Count Event Count",
+       "Inventory Counted ($ millions)",
+       "Physical Inventory Counted ($ millions)",
+       "Net Book-to-Physical Variance ($ millions)",
+       "Net Variance Rate (%)"
+      ],
+      "link": {
+       "doc_id": 14782,
+       "preview": "http://localhost:8765/view/14782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14782&idx=6"
+      }
+     },
+     {
+      "name": "07_Reserve_True_Up",
+      "rows": 10,
+      "columns": 12,
+      "headers": [
+       "Reserve Line",
+       "Quarter Ended",
+       "Department Group",
+       "Location Type",
+       "Inventory Counted ($ millions)",
+       "Net Book-to-Physical Variance ($ millions)",
+       "Existing Q1 Shrink Reserve Absorption ($ millions)",
+       "Q1 Shrink Reserve True-Up ($ millions)"
+      ],
+      "link": {
+       "doc_id": 14782,
+       "preview": "http://localhost:8765/view/14782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14782&idx=7"
+      }
+     },
+     {
+      "name": "08_GL_Tie_Out",
+      "rows": 16,
+      "columns": 8,
+      "headers": [
+       "GL Tie-Out Line",
+       "Quarter Ended",
+       "Booked Account",
+       "Amount per Report ($ millions)",
+       "Amount per GL / Control ($ millions)",
+       "Difference ($ millions)",
+       "Posting Entity",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 14782,
+       "preview": "http://localhost:8765/view/14782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14782&idx=8"
+      }
+     },
+     {
+      "name": "09_Prior_FY2023_Baseline",
+      "rows": 13,
+      "columns": 5,
+      "headers": [
+       "Baseline Field",
+       "Baseline Value",
+       "Baseline Source Workbook",
+       "Baseline Source Sheet",
+       "Q1 Report Use"
+      ],
+      "link": {
+       "doc_id": 14782,
+       "preview": "http://localhost:8765/view/14782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14782&idx=9"
+      }
+     },
+     {
+      "name": "10_Location_Coverage",
+      "rows": 46,
+      "columns": 13,
+      "headers": [
+       "Location ID",
+       "Legal Entity",
+       "Location Type",
+       "State / DC Indicator",
+       "Department Group",
+       "Quarter Ended",
+       "Included in Count Population",
+       "Count Event Count"
+      ],
+      "link": {
+       "doc_id": 14782,
+       "preview": "http://localhost:8765/view/14782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14782&idx=10"
+      }
+     },
+     {
+      "name": "11_Reconciliation_Checks",
+      "rows": 19,
+      "columns": 6,
+      "headers": [
+       "Check ID",
+       "Control Item",
+       "Expected Value",
+       "Workbook Formula / Link",
+       "Calculated Value",
+       "Difference"
+      ],
+      "link": {
+       "doc_id": 14782,
+       "preview": "http://localhost:8765/view/14782",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14782&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 14795,
+    "file_name": "high-shrink-store-physical-count-exception-report-january-2024.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "00_Cover_and_Control",
+      "rows": 25,
+      "columns": 4,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Responsible Party",
+       "Workbook Section Reference"
+      ],
+      "link": {
+       "doc_id": 14795,
+       "preview": "http://localhost:8765/view/14795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14795&idx=0"
+      }
+     },
+     {
+      "name": "01_Report_Summary",
+      "rows": 13,
+      "columns": 10,
+      "headers": [
+       "Summary Line",
+       "Effective Date",
+       "Inventory Operator",
+       "Reporting Parent",
+       "Store Count",
+       "Inventory Counted ($ millions)",
+       "Gross Shrink Identified ($ millions)",
+       "Sample Shrink Rate (%)"
+      ],
+      "link": {
+       "doc_id": 14795,
+       "preview": "http://localhost:8765/view/14795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14795&idx=1"
+      }
+     },
+     {
+      "name": "02_High_Shrink_Store_Population",
+      "rows": 147,
+      "columns": 13,
+      "headers": [
+       "Location ID",
+       "Legal Entity",
+       "State",
+       "Operating Division / Banner",
+       "High-Shrink Monitoring Flag",
+       "Included in January 2024 Report",
+       "Count Completion Date",
+       "Department Groups Counted"
+      ],
+      "link": {
+       "doc_id": 14795,
+       "preview": "http://localhost:8765/view/14795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14795&idx=2"
+      }
+     },
+     {
+      "name": "03_State_Coverage_Summary",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "State",
+       "State Sample Included Flag",
+       "High-Shrink Stores Counted",
+       "Inventory Counted ($ millions)",
+       "Physical Inventory Counted ($ millions)",
+       "Gross Shrink Identified ($ millions)",
+       "State Sample Shrink Rate (%)",
+       "Incremental Reserve Recommended ($ millions)"
+      ],
+      "link": {
+       "doc_id": 14795,
+       "preview": "http://localhost:8765/view/14795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14795&idx=3"
+      }
+     },
+     {
+      "name": "04_Physical_Count_Calendar",
+      "rows": 17,
+      "columns": 12,
+      "headers": [
+       "Count Batch ID",
+       "Count Date",
+       "Report Effective Date",
+       "Location ID",
+       "State",
+       "Department Group",
+       "Count Type",
+       "Count Status"
+      ],
+      "link": {
+       "doc_id": 14795,
+       "preview": "http://localhost:8765/view/14795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14795&idx=4"
+      }
+     },
+     {
+      "name": "05_Department_Summary",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Department Group",
+       "Included in Report",
+       "High-Shrink Stores Counted",
+       "Inventory Counted ($ millions)",
+       "Physical Inventory Counted ($ millions)",
+       "Gross Shrink Identified ($ millions)",
+       "Department Sample Shrink Rate (%)",
+       "Booked Shrink Reserve Rate (%)"
+      ],
+      "link": {
+       "doc_id": 14795,
+       "preview": "http://localhost:8765/view/14795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14795&idx=5"
+      }
+     },
+     {
+      "name": "06_Exception_Detail",
+      "rows": 17,
+      "columns": 17,
+      "headers": [
+       "Exception ID",
+       "Count Batch ID",
+       "Count Date",
+       "Report Effective Date",
+       "Location ID",
+       "State",
+       "Department Group",
+       "SKU / Class ID"
+      ],
+      "link": {
+       "doc_id": 14795,
+       "preview": "http://localhost:8765/view/14795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14795&idx=6"
+      }
+     },
+     {
+      "name": "07_Store_Department_Rollup",
+      "rows": 17,
+      "columns": 11,
+      "headers": [
+       "Location ID",
+       "Legal Entity",
+       "State",
+       "Department Group",
+       "Included in Report",
+       "Book Inventory Counted ($)",
+       "Physical Inventory Counted ($)",
+       "Gross Shrink Amount ($)"
+      ],
+      "link": {
+       "doc_id": 14795,
+       "preview": "http://localhost:8765/view/14795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14795&idx=7"
+      }
+     },
+     {
+      "name": "08_Reserve_Recommendation",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Reserve Line",
+       "Effective Date",
+       "Department Group",
+       "Inventory Counted ($ millions)",
+       "Gross Shrink Identified ($ millions)",
+       "Sample Shrink Rate (%)",
+       "Booked Shrink Reserve Rate (%)",
+       "Booked Shrink Reserve Coverage ($ millions)"
+      ],
+      "link": {
+       "doc_id": 14795,
+       "preview": "http://localhost:8765/view/14795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14795&idx=8"
+      }
+     },
+     {
+      "name": "09_GL_Tie_Out",
+      "rows": 16,
+      "columns": 8,
+      "headers": [
+       "GL Tie-Out Line",
+       "Effective Date",
+       "Booked Account",
+       "Amount per Report ($ millions)",
+       "Amount per Supporting Sheet ($ millions)",
+       "Variance ($ millions)",
+       "Posting Entity",
+       "Source Sheet"
+      ],
+      "link": {
+       "doc_id": 14795,
+       "preview": "http://localhost:8765/view/14795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14795&idx=9"
+      }
+     },
+     {
+      "name": "10_State_Department_Matrix",
+      "rows": 20,
+      "columns": 9,
+      "headers": [
+       "State",
+       "Department Group",
+       "State Sample Included Flag",
+       "High-Shrink Stores Counted",
+       "Inventory Counted ($ millions)",
+       "Gross Shrink Identified ($ millions)",
+       "State-Department Shrink Rate (%)",
+       "Incremental Reserve Recommended ($ millions)"
+      ],
+      "link": {
+       "doc_id": 14795,
+       "preview": "http://localhost:8765/view/14795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14795&idx=10"
+      }
+     },
+     {
+      "name": "11_Methodology_Crosswalk",
+      "rows": 15,
+      "columns": 5,
+      "headers": [
+       "Methodology Item",
+       "Current Report Value",
+       "FY2023 Methodology Reference",
+       "Linked Sheet in Current Workbook",
+       "Linked Sheet in FY2023 Workbook"
+      ],
+      "link": {
+       "doc_id": 14795,
+       "preview": "http://localhost:8765/view/14795",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=14795&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 14782,
+   "file_name": "fy2024-q1-cycle-count-exception-report-grocery-and-fresh.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.2 Accounting Ledgers Reserves and Debt-Like Items/fy2024-q1-cycle-count-exception-report-grocery-and-fresh.xlsx",
+   "preview": "http://localhost:8765/view/14782"
+  },
+  {
+   "doc_id": 14795,
+   "file_name": "high-shrink-store-physical-count-exception-report-january-2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/3.0 Financial Information/3.2 Accounting Ledgers Reserves and Debt-Like Items/high-shrink-store-physical-count-exception-report-january-2024.xlsx",
+   "preview": "http://localhost:8765/view/14795"
+  }
+ ],
+ "search_text": "count exception report grocery-horizontal-merger 3.0 Financial Information/3.2 Accounting Ledgers Reserves and Debt-Like Items 2 documents (2 xlsx) in “3.0 Financial Information/3.2 Accounting Ledgers Reserves and Debt-Like Items” share the phrase “count exception report”. Companies named in many of them: Cottonwood Retail Operations, LLC, Cottonwood Companies, Inc. Sheets they share: 00_Cover_and_Control. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2024-q1-cycle-count-exception-report-grocery-and-fresh.xls stands out for events, distribution, center, event. cover control field text value number date responsible workbook reference Cottonwood Retail Operations, LLC Cottonwood Companies, Inc."
+}

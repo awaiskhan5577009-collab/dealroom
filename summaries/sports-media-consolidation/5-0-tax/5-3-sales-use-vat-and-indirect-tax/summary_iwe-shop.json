@@ -1,0 +1,549 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/5-0-tax-5-3-sales-use-vat-and-indirect-tax/iwe-shop",
+ "deal": "sports-media-consolidation",
+ "folder": "5.0 Tax/5.3 Sales Use VAT and Indirect Tax",
+ "cluster_phrase": "iwe shop",
+ "cluster_slug": "iwe-shop",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “5.0 Tax/5.3 Sales Use VAT and Indirect Tax” share the phrase “iwe shop”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc. Sheets they share: Workbook Control, Validation Lists. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example iwe-shop-merchandise-state-collection-settings-matrix-june-2 stands out for merch, apparel, adult, youth.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "control",
+   "field",
+   "text",
+   "value",
+   "date",
+   "number",
+   "location",
+   "document",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [
+   {
+    "name": "Workbook Control",
+    "workbooks": 2
+   },
+   {
+    "name": "Validation Lists",
+    "workbooks": 2
+   }
+  ],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Storefront",
+    "workbooks": 2
+   },
+   {
+    "name": "State Rate",
+    "workbooks": 2
+   },
+   {
+    "name": "State Code",
+    "workbooks": 2
+   },
+   {
+    "name": "State",
+    "workbooks": 2
+   },
+   {
+    "name": "Sort Order",
+    "workbooks": 2
+   },
+   {
+    "name": "Registration Number",
+    "workbooks": 2
+   },
+   {
+    "name": "List Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Legal Entity",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction Type",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Filing Frequency",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2023"
+  ],
+  "size_chars": {
+   "smallest": 48396,
+   "largest": 68082
+  },
+  "per_document": [
+   {
+    "doc_id": 35974,
+    "file_name": "iwe-shop-merchandise-state-collection-settings-matrix-june-2023.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "merch",
+     "apparel",
+     "adult",
+     "youth",
+     "file",
+     "fields",
+     "taxability",
+     "tangible"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "Party & Scope",
+      "Merchandise Product Codes",
+      "Ship-To State Collection Settin",
+      "State Registration Fields"
+     ]
+    }
+   },
+   {
+    "doc_id": 35975,
+    "file_name": "iwe-shop-sales-tax-registration-and-filing-matrix-u-s-e-commerce-state.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "productions",
+     "rates",
+     "administered",
+     "based",
+     "separate",
+     "maintained",
+     "option",
+     "transit"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Ironclad Productions, LLC"
+     ],
+     "sheets": [
+      "Entity Roles",
+      "Registration Matrix",
+      "Tax Engine State Settings",
+      "Jurisdiction Rate Table"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 35974,
+    "file_name": "iwe-shop-merchandise-state-collection-settings-matrix-june-2023.xlsx",
+    "sheet_count": 10,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 16,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Value",
+       "Workbook Location"
+      ],
+      "link": {
+       "doc_id": 35974,
+       "preview": "http://localhost:8765/view/35974",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35974&idx=0"
+      }
+     },
+     {
+      "name": "Party & Scope",
+      "rows": 3,
+      "columns": 9,
+      "headers": [
+       "Party Role",
+       "Legal Entity",
+       "Short Name",
+       "Entity Type",
+       "Jurisdiction of Organization",
+       "Storefront",
+       "Product Family",
+       "Configuration Export Date"
+      ],
+      "link": {
+       "doc_id": 35974,
+       "preview": "http://localhost:8765/view/35974",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35974&idx=1"
+      }
+     },
+     {
+      "name": "Merchandise Product Codes",
+      "rows": 19,
+      "columns": 15,
+      "headers": [
+       "Storefront",
+       "Ledger Product Family",
+       "Tax Engine Product Family",
+       "Product Code",
+       "SKU Prefix",
+       "Product Description",
+       "Product Class",
+       "Tangible Personal Property Flag (Y/N text)"
+      ],
+      "link": {
+       "doc_id": 35974,
+       "preview": "http://localhost:8765/view/35974",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35974&idx=2"
+      }
+     },
+     {
+      "name": "Ship-To State Collection Settin",
+      "rows": 52,
+      "columns": 15,
+      "headers": [
+       "Tax-Engine Configuration Export Date",
+       "Storefront",
+       "Product Family",
+       "Ship-To State",
+       "State Code",
+       "Ship-To Category",
+       "Collect (Y/N text)",
+       "Collection Start Date"
+      ],
+      "link": {
+       "doc_id": 35974,
+       "preview": "http://localhost:8765/view/35974",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35974&idx=3"
+      }
+     },
+     {
+      "name": "State Registration Fields",
+      "rows": 52,
+      "columns": 16,
+      "headers": [
+       "State",
+       "State Code",
+       "Legal Entity",
+       "Storefront",
+       "Product Family",
+       "Registration Number",
+       "Filing Frequency",
+       "Effective Date"
+      ],
+      "link": {
+       "doc_id": 35974,
+       "preview": "http://localhost:8765/view/35974",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35974&idx=4"
+      }
+     },
+     {
+      "name": "Collection Flag & State Rate Ta",
+      "rows": 52,
+      "columns": 14,
+      "headers": [
+       "Tax-Engine Configuration Export Date",
+       "State",
+       "State Code",
+       "Jurisdiction Type",
+       "Jurisdiction Name",
+       "Product Family",
+       "Collect (Y/N text)",
+       "State Rate"
+      ],
+      "link": {
+       "doc_id": 35974,
+       "preview": "http://localhost:8765/view/35974",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35974&idx=5"
+      }
+     },
+     {
+      "name": "Product-State Taxability Matrix",
+      "rows": 103,
+      "columns": 15,
+      "headers": [
+       "Storefront",
+       "Product Family",
+       "Product Code",
+       "Product Class",
+       "Ship-To State",
+       "State Code",
+       "Taxable Merchandise Flag (Y/N text)",
+       "Collect (Y/N text)"
+      ],
+      "link": {
+       "doc_id": 35974,
+       "preview": "http://localhost:8765/view/35974",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35974&idx=6"
+      }
+     },
+     {
+      "name": "Tax Engine Export Log",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "Export Item",
+       "Tax-Engine Configuration Export Date",
+       "Storefront",
+       "Product Family",
+       "Sheet Populated",
+       "Expected Row Count",
+       "Control Total Description",
+       "Owner"
+      ],
+      "link": {
+       "doc_id": 35974,
+       "preview": "http://localhost:8765/view/35974",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35974&idx=7"
+      }
+     },
+     {
+      "name": "Summary",
+      "rows": 23,
+      "columns": 4,
+      "headers": [
+       "Metric",
+       "Displayed Value",
+       "Formula / Source (formula/text)",
+       "Workbook Range"
+      ],
+      "link": {
+       "doc_id": 35974,
+       "preview": "http://localhost:8765/view/35974",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35974&idx=8"
+      }
+     },
+     {
+      "name": "Validation Lists",
+      "rows": 33,
+      "columns": 5,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Applies To Sheet",
+       "Applies To Column",
+       "Sort Order"
+      ],
+      "link": {
+       "doc_id": 35974,
+       "preview": "http://localhost:8765/view/35974",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35974&idx=9"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 35975,
+    "file_name": "iwe-shop-sales-tax-registration-and-filing-matrix-u-s-e-commerce-state.xlsx",
+    "sheet_count": 7,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 11,
+      "columns": 2,
+      "headers": [
+       "Control Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 35975,
+       "preview": "http://localhost:8765/view/35975",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35975&idx=0"
+      }
+     },
+     {
+      "name": "Entity Roles",
+      "rows": 3,
+      "columns": 7,
+      "headers": [
+       "Taxpayer Group Parent",
+       "Storefront",
+       "Legal Entity",
+       "Role",
+       "Parent Entity",
+       "Effective Date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 35975,
+       "preview": "http://localhost:8765/view/35975",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35975&idx=1"
+      }
+     },
+     {
+      "name": "Registration Matrix",
+      "rows": 52,
+      "columns": 11,
+      "headers": [
+       "State",
+       "Legal Entity",
+       "Registration Number",
+       "Filing Frequency",
+       "Effective Date",
+       "Registration Status",
+       "Tax-Engine Collection Flag (Y/N)",
+       "State Rate"
+      ],
+      "link": {
+       "doc_id": 35975,
+       "preview": "http://localhost:8765/view/35975",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35975&idx=2"
+      }
+     },
+     {
+      "name": "Tax Engine State Settings",
+      "rows": 52,
+      "columns": 10,
+      "headers": [
+       "State",
+       "Legal Entity",
+       "Storefront",
+       "Taxable Product Category",
+       "Collect (Y/N)",
+       "Collection Start Date",
+       "Collection End Date",
+       "State Rate"
+      ],
+      "link": {
+       "doc_id": 35975,
+       "preview": "http://localhost:8765/view/35975",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35975&idx=3"
+      }
+     },
+     {
+      "name": "Jurisdiction Rate Table",
+      "rows": 65,
+      "columns": 8,
+      "headers": [
+       "State",
+       "State Code",
+       "Jurisdiction Type",
+       "Jurisdiction Name",
+       "State Rate",
+       "Local-Rate Handling",
+       "Rate Effective Date",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 35975,
+       "preview": "http://localhost:8765/view/35975",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35975&idx=4"
+      }
+     },
+     {
+      "name": "Filing Calendar",
+      "rows": 90,
+      "columns": 10,
+      "headers": [
+       "State",
+       "Legal Entity",
+       "Filing Frequency",
+       "Period Label",
+       "Period Start Date",
+       "Period End Date",
+       "Due Date",
+       "Return Filing Status"
+      ],
+      "link": {
+       "doc_id": 35975,
+       "preview": "http://localhost:8765/view/35975",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35975&idx=5"
+      }
+     },
+     {
+      "name": "Validation Lists",
+      "rows": 25,
+      "columns": 4,
+      "headers": [
+       "List Name",
+       "Allowed Value",
+       "Sort Order",
+       "Applies To"
+      ],
+      "link": {
+       "doc_id": 35975,
+       "preview": "http://localhost:8765/view/35975",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35975&idx=6"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 35974,
+   "file_name": "iwe-shop-merchandise-state-collection-settings-matrix-june-2023.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/5.0 Tax/5.3 Sales Use VAT and Indirect Tax/iwe-shop-merchandise-state-collection-settings-matrix-june-2023.xlsx",
+   "preview": "http://localhost:8765/view/35974"
+  },
+  {
+   "doc_id": 35975,
+   "file_name": "iwe-shop-sales-tax-registration-and-filing-matrix-u-s-e-commerce-state.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/5.0 Tax/5.3 Sales Use VAT and Indirect Tax/iwe-shop-sales-tax-registration-and-filing-matrix-u-s-e-commerce-state.xlsx",
+   "preview": "http://localhost:8765/view/35975"
+  }
+ ],
+ "search_text": "iwe shop sports-media-consolidation 5.0 Tax/5.3 Sales Use VAT and Indirect Tax 2 documents (2 xlsx) in “5.0 Tax/5.3 Sales Use VAT and Indirect Tax” share the phrase “iwe shop”. Companies named in many of them: Ironclad Wrestling Enterprises, Inc. Sheets they share: Workbook Control, Validation Lists. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example iwe-shop-merchandise-state-collection-settings-matrix-june-2 stands out for merch, apparel, adult, youth. workbook control field text value date number location document title Ironclad Wrestling Enterprises, Inc."
+}

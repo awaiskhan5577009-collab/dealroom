@@ -1,0 +1,735 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "restaurant-pe-buyout/3-0-financial-reporting-and-accounting-3-1-financial-statements-audit-and-trial/and-field",
+ "deal": "restaurant-pe-buyout",
+ "folder": "3.0 Financial Reporting and Accounting/3.1 Financial Statements Audit and Trial Balances",
+ "cluster_phrase": "and field",
+ "cluster_slug": "and-field",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Reporting and Accounting/3.1 Financial Statements Audit and Trial Balances” share the phrase “and field”. Companies named in many of them: Franchise World Headquarters, LLC, BSC Technologies, LLC. 2 workbooks with 46 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example bsc-technologies-boardwalknext-support-hosting-and-field-sup stands out for hosting, cloud, production, actual.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "cover",
+   "text",
+   "value",
+   "date",
+   "number",
+   "workbook",
+   "title",
+   "technologies",
+   "boardwalknext",
+   "support"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Franchise World Headquarters, LLC",
+    "documents": 2
+   },
+   {
+    "name": "BSC Technologies, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Value",
+    "workbooks": 2
+   },
+   {
+    "name": "Field",
+    "workbooks": 2
+   },
+   {
+    "name": "Applies To",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": null,
+  "size_chars": {
+   "smallest": 82921,
+   "largest": 99499
+  },
+  "per_document": [
+   {
+    "doc_id": 32330,
+    "file_name": "bsc-technologies-boardwalknext-support-hosting-and-field-support-gl-de.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "hosting",
+     "cloud",
+     "production",
+     "actual",
+     "budget",
+     "host",
+     "affiliate",
+     "subtotal"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Franchise World Headquarters LLC"
+     ],
+     "sheets": [
+      "Cover",
+      "Data Dictionary",
+      "Cost Center Mapping",
+      "Account Mapping"
+     ]
+    }
+   },
+   {
+    "doc_id": 32379,
+    "file_name": "payroll-contractor-and-field-workforce-classification-support.xlsx",
+    "date": null,
+    "distinct_terms": [
+     "remote",
+     "consultant",
+     "development",
+     "workforce",
+     "weekly",
+     "boardwalk",
+     "subs",
+     "exempt"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Boardwalk Subs, Inc."
+     ],
+     "sheets": [
+      "Cover_Workbook_Control",
+      "Audit_Request_Linkage",
+      "Executive_Separation_AddBack",
+      "Jared_Cornish_Ledger_Accrual"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 46,
+  "formula_status": {
+   "computed": 46
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 32330,
+    "file_name": "bsc-technologies-boardwalknext-support-hosting-and-field-support-gl-de.xlsx",
+    "sheet_count": 14,
+    "sheets": [
+     {
+      "name": "Cover",
+      "rows": 21,
+      "columns": 2,
+      "headers": [
+       "Field",
+       "Value"
+      ],
+      "link": {
+       "doc_id": 32330,
+       "preview": "http://localhost:8765/view/32330",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32330&idx=0"
+      }
+     },
+     {
+      "name": "Data Dictionary",
+      "rows": 47,
+      "columns": 5,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Applies To",
+       "Definition",
+       "Example Value"
+      ],
+      "link": {
+       "doc_id": 32330,
+       "preview": "http://localhost:8765/view/32330",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32330&idx=1"
+      }
+     },
+     {
+      "name": "Cost Center Mapping",
+      "rows": 21,
+      "columns": 11,
+      "headers": [
+       "Reporting Entity",
+       "Affiliate Cost-Center Participant",
+       "Cost Center",
+       "Cost Center Name",
+       "Cost Category",
+       "Responsible Function",
+       "Entity Owner",
+       "Included in BoardwalkNext Cost View"
+      ],
+      "link": {
+       "doc_id": 32330,
+       "preview": "http://localhost:8765/view/32330",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32330&idx=2"
+      }
+     },
+     {
+      "name": "Account Mapping",
+      "rows": 36,
+      "columns": 10,
+      "headers": [
+       "Reporting Entity",
+       "Account Number",
+       "Account Name",
+       "Account Type",
+       "Natural Balance",
+       "Cost Category",
+       "Consolidation Line Mapping",
+       "Included in BoardwalkNext Cost View"
+      ],
+      "link": {
+       "doc_id": 32330,
+       "preview": "http://localhost:8765/view/32330",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32330&idx=3"
+      }
+     },
+     {
+      "name": "Actual GL Detail FY2021",
+      "rows": 41,
+      "columns": 19,
+      "headers": [
+       "Row Type",
+       "Reporting Entity",
+       "Affiliate Cost-Center Participant",
+       "Fiscal Year",
+       "Period",
+       "Posting Date",
+       "Cost Center",
+       "Cost Center Name"
+      ],
+      "link": {
+       "doc_id": 32330,
+       "preview": "http://localhost:8765/view/32330",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32330&idx=4"
+      }
+     },
+     {
+      "name": "Actual GL Detail FY2022",
+      "rows": 41,
+      "columns": 19,
+      "headers": [
+       "Row Type",
+       "Reporting Entity",
+       "Affiliate Cost-Center Participant",
+       "Fiscal Year",
+       "Period",
+       "Posting Date",
+       "Cost Center",
+       "Cost Center Name"
+      ],
+      "link": {
+       "doc_id": 32330,
+       "preview": "http://localhost:8765/view/32330",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32330&idx=5"
+      }
+     },
+     {
+      "name": "Actual GL Detail LTM Sep 2023",
+      "rows": 41,
+      "columns": 20,
+      "headers": [
+       "Row Type",
+       "Reporting Entity",
+       "Affiliate Cost-Center Participant",
+       "LTM Period Ended",
+       "Fiscal Year",
+       "Period",
+       "Posting Date",
+       "Cost Center"
+      ],
+      "link": {
+       "doc_id": 32330,
+       "preview": "http://localhost:8765/view/32330",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32330&idx=6"
+      }
+     },
+     {
+      "name": "FY2024 Budget Detail",
+      "rows": 41,
+      "columns": 20,
+      "headers": [
+       "Row Type",
+       "Reporting Entity",
+       "Affiliate Cost-Center Participant",
+       "Fiscal Year",
+       "Period",
+       "Budget Month",
+       "Cost Center",
+       "Cost Center Name"
+      ],
+      "link": {
+       "doc_id": 32330,
+       "preview": "http://localhost:8765/view/32330",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32330&idx=7"
+      }
+     },
+     {
+      "name": "FY2024 FTE Budget",
+      "rows": 5,
+      "columns": 13,
+      "headers": [
+       "Reporting Entity",
+       "Affiliate Cost-Center Participant",
+       "Budget Version",
+       "Fiscal Year",
+       "Period",
+       "Cost Center",
+       "Cost Center Name",
+       "Cost Category"
+      ],
+      "link": {
+       "doc_id": 32330,
+       "preview": "http://localhost:8765/view/32330",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32330&idx=8"
+      }
+     },
+     {
+      "name": "Period Category Summary",
+      "rows": 8,
+      "columns": 10,
+      "headers": [
+       "Period Set",
+       "Budget Version",
+       "Period Start",
+       "Period End",
+       "Production Support Cost (USD number)",
+       "Cloud Hosting Cost (USD number)",
+       "Field Support Cost (USD number)",
+       "Total BoardwalkNext Cost (USD number)"
+      ],
+      "link": {
+       "doc_id": 32330,
+       "preview": "http://localhost:8765/view/32330",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32330&idx=9"
+      }
+     },
+     {
+      "name": "Monthly Trend",
+      "rows": 53,
+      "columns": 9,
+      "headers": [
+       "Budget Version",
+       "Period",
+       "Period Start",
+       "Period End",
+       "Production Support Cost (USD number)",
+       "Cloud Hosting Cost (USD number)",
+       "Field Support Cost (USD number)",
+       "Total Monthly Cost (USD number)"
+      ],
+      "link": {
+       "doc_id": 32330,
+       "preview": "http://localhost:8765/view/32330",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32330&idx=10"
+      }
+     },
+     {
+      "name": "Source Rollup",
+      "rows": 17,
+      "columns": 12,
+      "headers": [
+       "Period Set",
+       "Budget Version",
+       "Vendor or Payroll Source",
+       "Reporting Entity",
+       "Affiliate Cost-Center Participant",
+       "Cost Center",
+       "Account Number",
+       "Account Name"
+      ],
+      "link": {
+       "doc_id": 32330,
+       "preview": "http://localhost:8765/view/32330",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32330&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 32379,
+    "file_name": "payroll-contractor-and-field-workforce-classification-support.xlsx",
+    "sheet_count": 12,
+    "sheets": [
+     {
+      "name": "Cover_Workbook_Control",
+      "rows": 20,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference",
+       "Owner / Reviewer"
+      ],
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=0"
+      }
+     },
+     {
+      "name": "Audit_Request_Linkage",
+      "rows": 11,
+      "columns": 13,
+      "headers": [
+       "Supplemental Request ID",
+       "Related Upstream Audit Request ID(s)",
+       "Related Upstream Schedule ID(s)",
+       "Audit Area",
+       "Support Schedule ID",
+       "Support Schedule / Sheet Name",
+       "Request Title",
+       "Source Documents"
+      ],
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=1"
+      }
+     },
+     {
+      "name": "Executive_Separation_AddBack",
+      "rows": 9,
+      "columns": 12,
+      "headers": [
+       "Line Item ID",
+       "Add-Back Line Item",
+       "Executive",
+       "Agreement Date",
+       "Agreement Section",
+       "Section Description",
+       "Amount (USD currency)",
+       "Amount Label"
+      ],
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=2"
+      }
+     },
+     {
+      "name": "Jared_Cornish_Ledger_Accrual",
+      "rows": 13,
+      "columns": 14,
+      "headers": [
+       "Entry ID",
+       "Entry Type",
+       "Executive",
+       "Ledger / Accrual Date",
+       "Service Period Start",
+       "Service Period End",
+       "Payroll Employee ID",
+       "Compensation Type"
+      ],
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=3"
+      }
+     },
+     {
+      "name": "FDC_Agreement_Terms",
+      "rows": 9,
+      "columns": 7,
+      "headers": [
+       "Term ID",
+       "Agreement",
+       "Section",
+       "Provision Area",
+       "Provision Text",
+       "Applies To",
+       "Source Document"
+      ],
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=4"
+      }
+     },
+     {
+      "name": "FDC_Contractor_Register",
+      "rows": 39,
+      "columns": 12,
+      "headers": [
+       "FDC Row ID",
+       "Vendor Type",
+       "Payroll Employee ID",
+       "Form W-2 Issued",
+       "Role",
+       "Service Month Start",
+       "Service Month End",
+       "Service Months"
+      ],
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=5"
+      }
+     },
+     {
+      "name": "FDC_Row_Block_Summary",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Row Group",
+       "FDC Row IDs Included",
+       "Row Count",
+       "Vendor Type",
+       "Payroll Employee ID Field",
+       "Form W-2 Issued Field",
+       "Monthly Retainer (USD currency)",
+       "Service Months"
+      ],
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=6"
+      }
+     },
+     {
+      "name": "Org_Calendar_SPD",
+      "rows": 13,
+      "columns": 6,
+      "headers": [
+       "Artifact Type",
+       "Artifact / Document Name",
+       "Section / Field",
+       "Value",
+       "Applies To",
+       "Effective / Source Date"
+      ],
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=7"
+      }
+     },
+     {
+      "name": "FBC_Census_Extract",
+      "rows": 117,
+      "columns": 19,
+      "headers": [
+       "Employee ID",
+       "Employee Name",
+       "Employing Entity",
+       "HR Administrator",
+       "Title",
+       "Department / Function",
+       "Worksite",
+       "Worksite Address"
+      ],
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=8"
+      }
+     },
+     {
+      "name": "FBC_Job_Description",
+      "rows": 9,
+      "columns": 6,
+      "headers": [
+       "Job Description Row ID",
+       "Role",
+       "Section",
+       "Job Description Text",
+       "Applies To",
+       "Source Document"
+      ],
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=9"
+      }
+     },
+     {
+      "name": "FBC_Weekly_Activity_Export",
+      "rows": 117,
+      "columns": 8,
+      "headers": [
+       "Employee ID",
+       "Title",
+       "Q1 2023 Weekly Average Hours",
+       "Q2 2023 Weekly Average Hours",
+       "Q3 2023 Weekly Average Hours",
+       "Primary Work Arrangement",
+       "Source Export",
+       "Census Effective Date"
+      ],
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=10"
+      }
+     },
+     {
+      "name": "FBC_Payroll_Earnings_Export",
+      "rows": 31,
+      "columns": 10,
+      "headers": [
+       "Employee ID",
+       "Payroll Year",
+       "Title",
+       "Earnings Codes Present",
+       "REG-SAL Entry Count",
+       "BONUS Entry Count",
+       "OT Entry Count",
+       "Overtime Earnings Amount (USD currency)"
+      ],
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 46
+    },
+    "formulas": [
+     {
+      "sheet": "Executive_Separation_AddBack",
+      "sheet_index": 2,
+      "cell": "L2",
+      "formula": "=31500000+9000000+6500000",
+      "status": "computed",
+      "result": "47000000 (47,000,000)",
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=2"
+      }
+     },
+     {
+      "sheet": "Executive_Separation_AddBack",
+      "sheet_index": 2,
+      "cell": "L5",
+      "formula": "=12*750000",
+      "status": "computed",
+      "result": "9000000 (9,000,000)",
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=2"
+      }
+     },
+     {
+      "sheet": "Executive_Separation_AddBack",
+      "sheet_index": 2,
+      "cell": "L8",
+      "formula": "=7*750000",
+      "status": "computed",
+      "result": "5250000 (5,250,000)",
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=2"
+      }
+     },
+     {
+      "sheet": "Executive_Separation_AddBack",
+      "sheet_index": 2,
+      "cell": "L9",
+      "formula": "=9000000-5250000",
+      "status": "computed",
+      "result": "3750000 (3,750,000)",
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=2"
+      }
+     },
+     {
+      "sheet": "FDC_Contractor_Register",
+      "sheet_index": 5,
+      "cell": "J2",
+      "formula": "=I2*12",
+      "status": "computed",
+      "result": "150000 (150,000)",
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=5"
+      }
+     },
+     {
+      "sheet": "FDC_Contractor_Register",
+      "sheet_index": 5,
+      "cell": "J3",
+      "formula": "=I3*12",
+      "status": "computed",
+      "result": "150000 (150,000)",
+      "link": {
+       "doc_id": 32379,
+       "preview": "http://localhost:8765/view/32379",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=32379&idx=5"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 32330,
+   "file_name": "bsc-technologies-boardwalknext-support-hosting-and-field-support-gl-de.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.1 Financial Statements Audit and Trial Balances/bsc-technologies-boardwalknext-support-hosting-and-field-support-gl-de.xlsx",
+   "preview": "http://localhost:8765/view/32330"
+  },
+  {
+   "doc_id": 32379,
+   "file_name": "payroll-contractor-and-field-workforce-classification-support.xlsx",
+   "type": "xlsx",
+   "date": null,
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/restaurant-pe-buyout/documents/3.0 Financial Reporting and Accounting/3.1 Financial Statements Audit and Trial Balances/payroll-contractor-and-field-workforce-classification-support.xlsx",
+   "preview": "http://localhost:8765/view/32379"
+  }
+ ],
+ "search_text": "and field restaurant-pe-buyout 3.0 Financial Reporting and Accounting/3.1 Financial Statements Audit and Trial Balances 2 documents (2 xlsx) in “3.0 Financial Reporting and Accounting/3.1 Financial Statements Audit and Trial Balances” share the phrase “and field”. Companies named in many of them: Franchise World Headquarters, LLC, BSC Technologies, LLC. 2 workbooks with 46 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example bsc-technologies-boardwalknext-support-hosting-and-field-sup stands out for hosting, cloud, production, actual. cover text value date number workbook title technologies boardwalknext support Franchise World Headquarters, LLC BSC Technologies, LLC"
+}

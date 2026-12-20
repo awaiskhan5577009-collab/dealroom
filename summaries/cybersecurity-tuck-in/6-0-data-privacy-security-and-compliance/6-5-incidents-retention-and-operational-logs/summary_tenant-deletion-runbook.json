@@ -1,0 +1,721 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "cybersecurity-tuck-in/6-0-data-privacy-security-and-compliance-6-5-incidents-retention-and-operational/tenant-deletion-runbook",
+ "deal": "cybersecurity-tuck-in",
+ "folder": "6.0 Data Privacy Security and Compliance/6.5 Incidents Retention and Operational Logs",
+ "cluster_phrase": "tenant deletion runbook",
+ "cluster_slug": "tenant-deletion-runbook",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "docx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 docx) in “6.0 Data Privacy Security and Compliance/6.5 Incidents Retention and Operational Logs” share the phrase “tenant deletion runbook”. They run from 2024 to 2025. Companies named in many of them: Sentinel Cloud Security, Inc., Orion Web Services LLC, CloudForge Infrastructure, Inc. Common headings: Tenant ID; 3. Scope and Applicability; Runbook owner and service provider; 7. Roles and Responsibilities. Wording they share: “Validation, Reconciliation, and Evidence Collection” 46 tables in 2 documents; a layout with columns version, effective date, summary of changes repeats in 2 documents. They differ in their subject matter: for example tenant-deletion-runbook-fedramp-and-govcloud-enclave-v2024-3 stands out for enclave, govcloud, incident, cross.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "deprovisioning",
+   "workflow",
+   "effective",
+   "date",
+   "sentinel",
+   "cloud",
+   "security",
+   "delaware",
+   "corporation",
+   "west"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [
+   {
+    "heading": "Tenant ID",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Tenant+ID%22",
+     "line": 321
+    }
+   },
+   {
+    "heading": "3. Scope and Applicability",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%223.+Scope+and+Applicability%22",
+     "line": 127
+    }
+   },
+   {
+    "heading": "Runbook owner and service provider",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Runbook+owner+and+service+provider%22",
+     "line": 137
+    }
+   },
+   {
+    "heading": "7. Roles and Responsibilities",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%227.+Roles+and+Responsibilities%22",
+     "line": 325
+    }
+   },
+   {
+    "heading": "Review Cycle",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Review+Cycle%22",
+     "line": 58
+    }
+   },
+   {
+    "heading": "2. Reference Standards and Operating Alignment",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%222.+Reference+Standards+and+Operating+Alignment%22",
+     "line": 96
+    }
+   },
+   {
+    "heading": "1. Purpose",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%221.+Purpose%22",
+     "line": 78
+    }
+   },
+   {
+    "heading": "Object metadata index records",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Object+metadata+index+records%22",
+     "line": 281
+    }
+   },
+   {
+    "heading": "6. Definitions",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%226.+Definitions%22",
+     "line": 290
+    }
+   },
+   {
+    "heading": "5. Covered Systems and Data Categories",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%225.+Covered+Systems+and+Data+Categories%22",
+     "line": 211
+    }
+   },
+   {
+    "heading": "Audit logs",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Audit+logs%22",
+     "line": 285
+    }
+   }
+  ],
+  "sentences": [
+   {
+    "text": "Validation, Reconciliation, and Evidence Collection",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Validation+Reconciliation+and+Evidence+Collection%22",
+     "line": 761
+    }
+   },
+   {
+    "text": "This runbook supports the following operational activities:",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22This+runbook+supports+the+following+operational+activities%22",
+     "line": 81
+    }
+   },
+   {
+    "text": "The default folder is 6.0 Data Privacy, Security and Compliance/6.5 Incidents, Retention and Operational Logs.",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22The+default+folder+is+6.0+Data+Privacy+Security%22",
+     "line": 970
+    }
+   },
+   {
+    "text": "SRE runs the approved deletion job using the validated tenant ID.",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22SRE+runs+the+approved+deletion+job+using+the%22",
+     "line": 620
+    }
+   },
+   {
+    "text": "SRE opens a remediation ticket for each failure.",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22SRE+opens+a+remediation+ticket+for+each+failure.%22",
+     "line": 954
+    }
+   },
+   {
+    "text": "Signature or electronic approval fields:",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Signature+or+electronic+approval+fields%22",
+     "line": 1472
+    }
+   },
+   {
+    "text": "Sentinel Cloud Security, Inc. / Security Engineering",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Sentinel+Cloud+Security+Inc.++Security+Engineering%22",
+     "line": 1650
+    }
+   },
+   {
+    "text": "Security investigations suspend normal retention or deletion only for records within the scoped investigation.",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Security+investigations+suspend+normal+retention+or+deletion%22",
+     "line": 524
+    }
+   },
+   {
+    "text": "•  Security investigation checked: Yes / No / Not applicable.",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Security+investigation+checked+Yes++No%22",
+     "line": 893
+    }
+   },
+   {
+    "text": "Security Engineering reviews technical deletion control changes.",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Security+Engineering+reviews+technical+deletion+control+chan%22",
+     "line": 1125
+    }
+   },
+   {
+    "text": "Security Engineering reviewer identified.",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Security+Engineering+reviewer+identified.%22",
+     "line": 1148
+    }
+   },
+   {
+    "text": "Security Engineering responsibilities include:",
+    "documents": 2,
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Security+Engineering+responsibilities+include%22",
+     "line": 340
+    }
+   }
+  ],
+  "companies": [
+   {
+    "name": "Sentinel Cloud Security, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Orion Web Services LLC",
+    "documents": 2
+   },
+   {
+    "name": "CloudForge Infrastructure, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [
+   {
+    "text": "365 days",
+    "kind": "quantity",
+    "documents": 2,
+    "context": "Production database backups and object-store backups are maintained for recovery, continuity, restoration, and disaster recovery. These backups are separate fro",
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22365+days%22",
+     "line": 122
+    }
+   },
+   {
+    "text": "30 days",
+    "kind": "quantity",
+    "documents": 2,
+    "context": "Any unresolved deletion failure older than 30 days must be tracked to closure. The tracking record must identify the affected tenant, data category, system, own",
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%2230+days%22",
+     "line": 1062
+    }
+   },
+   {
+    "text": "3 years",
+    "kind": "quantity",
+    "documents": 2,
+    "context": "At least 3 years after supersession",
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%223+years%22",
+     "line": 979
+    }
+   }
+  ],
+  "sheet_names": [],
+  "column_headers": []
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2024",
+   "2025"
+  ],
+  "size_chars": {
+   "smallest": 123391,
+   "largest": 125159
+  },
+  "per_document": [
+   {
+    "doc_id": 5459,
+    "file_name": "tenant-deletion-runbook-fedramp-and-govcloud-enclave-v2024-3.docx",
+    "date": "2024",
+    "distinct_terms": [
+     "enclave",
+     "govcloud",
+     "incident",
+     "cross",
+     "fedramp",
+     "federal",
+     "dedicated",
+     "shutdown"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Security Owner Function: Security Engineering / Security",
+      "August 6, 2024",
+      "1.  GovCloud and federal enclave tenant deprovisioning.",
+      "2.  Enclave tenant account disabling."
+     ],
+     "numbers": [],
+     "companies": [
+      "Driftwood Data Centers LLC"
+     ],
+     "sheets": []
+    }
+   },
+   {
+    "doc_id": 5461,
+    "file_name": "trial-and-developer-sandbox-tenant-deletion-runbook-v2025-1.docx",
+    "date": "2025",
+    "distinct_terms": [
+     "trial",
+     "teardown",
+     "package",
+     "entitlement",
+     "evaluation",
+     "sample",
+     "developer",
+     "download"
+    ],
+    "only_in_this_document": {
+     "headings": [
+      "Effective Date: January 28, 2025",
+      "Operational Owner: Site Reliability Engineering",
+      "Subject",
+      "Covered Affiliates"
+     ],
+     "numbers": [],
+     "companies": [
+      "Sentinel Cloud Israel Ltd.",
+      "Sentinel Cloud UK Ltd.",
+      "Sentinel Cloud Singapore Pte. Ltd."
+     ],
+     "sheets": []
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {
+   "quantity": 52
+  },
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 46,
+  "documents_with_tables": 2,
+  "largest": [
+   {
+    "doc_id": 5461,
+    "file_name": "trial-and-developer-sandbox-tenant-deletion-runbook-v2025-1.docx",
+    "table_index": 15,
+    "rows": 16,
+    "columns": 7,
+    "header": [
+     "Step",
+     "Execution Step",
+     "Complete",
+     "Operator Initials",
+     "Timestamp",
+     "Evidence Link",
+     "Reviewer"
+    ],
+    "first_rows": [
+     [
+      "1",
+      "Confirm ticket readiness and execution authorizati",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "Confirm tenant identity, account type and non-prod",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "introduced_by": "Use this checklist during execution. Each step should include completion status, operator initials, timestamp, evidence link and reviewer.",
+    "summary": "16 rows x 7 columns: Step, Execution Step, Complete, Operator Initials, Timestamp, Evidence Link",
+    "link": {
+     "doc_id": 5461,
+     "preview": "http://localhost:8765/view/5461?q=%22Step%22"
+    }
+   },
+   {
+    "doc_id": 5459,
+    "file_name": "tenant-deletion-runbook-fedramp-and-govcloud-enclave-v2024-3.docx",
+    "table_index": 10,
+    "rows": 17,
+    "columns": 5,
+    "header": [
+     "System / Data Store",
+     "Data Category",
+     "Deletion or Revocation Action",
+     "Owner",
+     "Evidence"
+    ],
+    "first_rows": [
+     [
+      "Enclave tenant account system",
+      "Enclave tenant accounts; tenant metadata",
+      "Disable tenant administrator accounts and Authoriz",
+      "SRE / Product Engineering",
+      "Tenant account disablement log; ticket approval re"
+     ],
+     [
+      "Enclave tenant console",
+      "Customer tenant console records",
+      "Disable console access; delete tenant console reco",
+      "Product Engineering / SRE",
+      "Console disablement log; console deletion report."
+     ]
+    ],
+    "introduced_by": "12. Data Store and Infrastructure Execution Matrix",
+    "summary": "17 rows x 5 columns: System / Data Store, Data Category, Deletion or Revocation Action, Owner, Evidence",
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22System++Data+Store%22"
+    }
+   },
+   {
+    "doc_id": 5459,
+    "file_name": "tenant-deletion-runbook-fedramp-and-govcloud-enclave-v2024-3.docx",
+    "table_index": 11,
+    "rows": 28,
+    "columns": 3,
+    "header": [
+     "Record Type",
+     "Minimum Retention",
+     "Owner"
+    ],
+    "first_rows": [
+     [
+      "Current approved runbook",
+      "Life of current version",
+      "SRE / Security Engineering"
+     ],
+     [
+      "Prior approved runbook versions",
+      "At least 3 years after supersession",
+      "SRE / Security Engineering"
+     ]
+    ],
+    "introduced_by": "Incident-related records follow applicable incident record retention requirements, including Security Incident Response Plan v2024.1 Section",
+    "summary": "28 rows x 3 columns: Record Type, Minimum Retention, Owner",
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Record+Type%22"
+    }
+   },
+   {
+    "doc_id": 5459,
+    "file_name": "tenant-deletion-runbook-fedramp-and-govcloud-enclave-v2024-3.docx",
+    "table_index": 14,
+    "rows": 14,
+    "columns": 6,
+    "header": [
+     "Step",
+     "Completion",
+     "Operator Initials",
+     "Timestamp",
+     "Evidence Link",
+     "Reviewer"
+    ],
+    "first_rows": [
+     [
+      "1. Confirm ticket readiness and execution authoriz",
+      "____",
+      "____",
+      "____",
+      "____",
+      "____"
+     ],
+     [
+      "2. Confirm enclave tenant identity and infrastruct",
+      "____",
+      "____",
+      "____",
+      "____",
+      "____"
+     ]
+    ],
+    "introduced_by": "25. Appendix C — Enclave Deletion Execution Checklist",
+    "summary": "14 rows x 6 columns: Step, Completion, Operator Initials, Timestamp, Evidence Link, Reviewer",
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Step%22"
+    }
+   },
+   {
+    "doc_id": 5459,
+    "file_name": "tenant-deletion-runbook-fedramp-and-govcloud-enclave-v2024-3.docx",
+    "table_index": 12,
+    "rows": 35,
+    "columns": 2,
+    "header": [
+     "Checklist Item",
+     "Completion Record"
+    ],
+    "first_rows": [
+     [
+      "Deprovisioning ticket ID recorded.",
+      "______"
+     ],
+     [
+      "Customer legal name recorded.",
+      "______"
+     ]
+    ],
+    "introduced_by": "This checklist is used at intake and again before execution authorization.",
+    "summary": "35 rows x 2 columns: Checklist Item, Completion Record",
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Checklist+Item%22"
+    }
+   },
+   {
+    "doc_id": 5461,
+    "file_name": "trial-and-developer-sandbox-tenant-deletion-runbook-v2025-1.docx",
+    "table_index": 11,
+    "rows": 14,
+    "columns": 5,
+    "header": [
+     "System / Data Store",
+     "Data Category",
+     "Teardown Action",
+     "Owner",
+     "Evidence"
+    ],
+    "first_rows": [
+     [
+      "Self-service trial tenant registry",
+      "Trial tenant metadata",
+      "Mark closed or teardown pending; delete active non",
+      "Product Operations / SRE",
+      "Registry status log; deletion job log."
+     ],
+     [
+      "Developer sandbox tenant registry",
+      "Sandbox tenant metadata",
+      "Disable sandbox tenant; delete tenant records by t",
+      "Product Engineering / SRE",
+      "Sandbox deletion report."
+     ]
+    ],
+    "introduced_by": "The execution matrix identifies the covered system or data store, the applicable data category, the teardown action, the operational owner a",
+    "summary": "14 rows x 5 columns: System / Data Store, Data Category, Teardown Action, Owner, Evidence",
+    "link": {
+     "doc_id": 5461,
+     "preview": "http://localhost:8765/view/5461?q=%22System++Data+Store%22"
+    }
+   },
+   {
+    "doc_id": 5461,
+    "file_name": "trial-and-developer-sandbox-tenant-deletion-runbook-v2025-1.docx",
+    "table_index": 16,
+    "rows": 32,
+    "columns": 2,
+    "header": [
+     "Field",
+     "Entry"
+    ],
+    "first_rows": [
+     [
+      "Completion report ID",
+      "________"
+     ],
+     [
+      "Tenant ID",
+      "________"
+     ]
+    ],
+    "introduced_by": "Use this template for each completed trial, sandbox or evaluation account teardown.",
+    "summary": "32 rows x 2 columns: Field, Entry",
+    "link": {
+     "doc_id": 5461,
+     "preview": "http://localhost:8765/view/5461?q=%22Field%22"
+    }
+   },
+   {
+    "doc_id": 5459,
+    "file_name": "tenant-deletion-runbook-fedramp-and-govcloud-enclave-v2024-3.docx",
+    "table_index": 9,
+    "rows": 21,
+    "columns": 3,
+    "header": [
+     "Variable",
+     "Source",
+     "Required"
+    ],
+    "first_rows": [
+     [
+      "Customer legal name",
+      "Terminated-customer deprovisioning ticket",
+      "Yes"
+     ],
+     [
+      "Tenant ID",
+      "Terminated-customer deprovisioning ticket and encl",
+      "Yes"
+     ]
+    ],
+    "introduced_by": "11.1 Procedure Variables",
+    "summary": "21 rows x 3 columns: Variable, Source, Required",
+    "link": {
+     "doc_id": 5459,
+     "preview": "http://localhost:8765/view/5459?q=%22Variable%22"
+    }
+   }
+  ],
+  "layouts_repeated_across_documents": [
+   {
+    "header": [
+     "version",
+     "effective date",
+     "summary of changes",
+     "owner"
+    ],
+    "documents": 2
+   },
+   {
+    "header": [
+     "variable",
+     "source",
+     "required"
+    ],
+    "documents": 2
+   },
+   {
+    "header": [
+     "term",
+     "definition"
+    ],
+    "documents": 2
+   },
+   {
+    "header": [
+     "role",
+     "name function",
+     "approval"
+    ],
+    "documents": 2
+   },
+   {
+    "header": [
+     "required field",
+     "requirement"
+    ],
+    "documents": 2
+   },
+   {
+    "header": [
+     "record type",
+     "minimum retention",
+     "owner"
+    ],
+    "documents": 2
+   }
+  ]
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": null,
+ "members": [
+  {
+   "doc_id": 5459,
+   "file_name": "tenant-deletion-runbook-fedramp-and-govcloud-enclave-v2024-3.docx",
+   "type": "docx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/6.0 Data Privacy Security and Compliance/6.5 Incidents Retention and Operational Logs/tenant-deletion-runbook-fedramp-and-govcloud-enclave-v2024-3.docx",
+   "preview": "http://localhost:8765/view/5459"
+  },
+  {
+   "doc_id": 5461,
+   "file_name": "trial-and-developer-sandbox-tenant-deletion-runbook-v2025-1.docx",
+   "type": "docx",
+   "date": "2025",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/cybersecurity-tuck-in/documents/6.0 Data Privacy Security and Compliance/6.5 Incidents Retention and Operational Logs/trial-and-developer-sandbox-tenant-deletion-runbook-v2025-1.docx",
+   "preview": "http://localhost:8765/view/5461"
+  }
+ ],
+ "search_text": "tenant deletion runbook cybersecurity-tuck-in 6.0 Data Privacy Security and Compliance/6.5 Incidents Retention and Operational Logs 2 documents (2 docx) in “6.0 Data Privacy Security and Compliance/6.5 Incidents Retention and Operational Logs” share the phrase “tenant deletion runbook”. They run from 2024 to 2025. Companies named in many of them: Sentinel Cloud Security, Inc., Orion Web Services LLC, CloudForge Infrastructure, Inc. Common headings: Tenant ID; 3. Scope and Applicability; Runbook owner and service provider; 7. Roles and Responsibilities. Wording they share: “Validation, Reconciliation, and Evidence Collection” 46 tables in 2 documents; a layout with columns version, effective date, summary of changes repeats in 2 documents. They differ in their subject matter: for example tenant-deletion-runbook-fedramp-and-govcloud-enclave-v2024-3 stands out for enclave, govcloud, incident, cross. deprovisioning workflow effective date sentinel cloud security delaware corporation west Sentinel Cloud Security, Inc. Orion Web Services LLC CloudForge Infrastructure, Inc. Tenant ID 3. Scope and Applicability Runbook owner and service provider 7. Roles and Responsibilities Review Cycle 2. Reference Standards and Operating Alignment 1. Purpose Object metadata index records"
+}

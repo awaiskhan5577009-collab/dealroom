@@ -1,0 +1,13 @@
+{
+ "about": "One group of Excel workbooks from one deal's data room: the workbooks about one company (or company group) and one year. Open a workbook from `path` (an absolute .xlsx path). `sheets` lists each sheet with its row count and column headers, so you can pick the sheet to read before opening the file. `sheet_links` says which sheet refers to which (by a formula or a Related Tab column); links stay inside one workbook. Companies and years are heuristics, not facts: check the workbook.",
+ "deal": "media-recap",
+ "company": "Consolidated Meridian Media Group, Inc.",
+ "company_names_in_group": ["Consolidated Meridian Media Group, Inc."],
+ "year": 2024,
+ "workbook_count": 1,
+ "summary": {"workbooks": 1, "sheets": 4, "rows": 122, "formulas": 88, "formulas_that_differ": 0, "workbooks_with_linked_sheets": 1, "most_common_sheet_names": [["Cover", 1], ["Presentation Rules", 1], ["NWC Summary", 1], ["NWC Detail", 1]]},
+ "reading_this_file": "The header above is indented; below it each workbook is ONE line of JSON. In a large group read the summary, then use grep/jq/python to pick workbooks by file_name or sheet name instead of loading every line.",
+ "workbooks": [
+  {"doc_id":18032,"file_name":"meridian-monthly-net-working-capital-schedule-may-2024.xlsx","path":"/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/media-recap/documents/4.0 Financial Reporting and Accounting/4.5 Working Capital Debt-Like Items and Legal Reserves/meridian-monthly-net-working-capital-schedule-may-2024.xlsx","sheet_count":4,"formulas":88,"formulas_that_differ":0,"sheets":[{"index":0,"name":"Cover","rows":19,"columns":3,"column_headers":["metadata-field","metadata-value","schedule-note"],"formulas":0,"formulas_that_differ":0},{"index":1,"name":"Presentation Rules","rows":13,"columns":5,"column_headers":["rule-id","rule-area","rule-description","application-to-schedule","formula-treatment"],"formulas":0,"formulas_that_differ":0},{"index":2,"name":"NWC Summary","rows":12,"columns":7,"column_headers":["line-id","nwc-section","nwc-category","balance-usd","source-formula","subtotal-formula","tie-status"],"formulas":11,"formulas_that_differ":0},{"index":3,"name":"NWC Detail","rows":78,"columns":14,"column_headers":["detail-line-id","entity","segment","account-number","account-description","nwc-category","current-asset-or-liability","subledger-detail","period-end","tb-balance-usd","included-balance-usd","tb-row-count","source-tb-formula","mapping-status"],"formulas":77,"formulas_that_differ":0}],"sheet_links":[{"from_sheet":"NWC Summary","to_sheet":"NWC Detail","via":"formula","references":16}]}
+ ]
+}

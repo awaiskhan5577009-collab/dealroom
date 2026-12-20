@@ -1,0 +1,655 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "sports-media-consolidation/4-0-financial-statements-and-accounting-4-3-ledgers-subledgers-and-bank-records/cash",
+ "deal": "sports-media-consolidation",
+ "folder": "4.0 Financial Statements and Accounting/4.3 Ledgers Subledgers and Bank Records",
+ "cluster_phrase": "cash",
+ "cluster_slug": "cash",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Financial Statements and Accounting/4.3 Ledgers Subledgers and Bank Records” share the phrase “cash”. They run from 2022 to 2023-06-30. Companies named in many of them: Ironclad Wrestling Enterprises, Inc., Ironclad Productions, LLC, Ironclad International Ltd., Ironclad Al-Qassar Events LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-intercompany-settlement-and-cash-application-register stands out for invoice, ledger, shared, foreign.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "document",
+   "control",
+   "record",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "reference",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Ironclad Wrestling Enterprises, Inc.",
+    "documents": 2
+   },
+   {
+    "name": "Ironclad Productions, LLC",
+    "documents": 2
+   },
+   {
+    "name": "Ironclad International Ltd.",
+    "documents": 2
+   },
+   {
+    "name": "Ironclad Al-Qassar Events LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Short Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Legal Name",
+    "workbooks": 2
+   },
+   {
+    "name": "Jurisdiction",
+    "workbooks": 2
+   },
+   {
+    "name": "Entity Type",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2022",
+   "2023-06-30"
+  ],
+  "size_chars": {
+   "smallest": 24570,
+   "largest": 96908
+  },
+  "per_document": [
+   {
+    "doc_id": 35683,
+    "file_name": "fy2022-intercompany-settlement-and-cash-application-register.xlsx",
+    "date": "2022",
+    "distinct_terms": [
+     "invoice",
+     "ledger",
+     "shared",
+     "foreign",
+     "icrc",
+     "eliminated",
+     "domestic",
+     "posting"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Ironclad IP Holdings, LLC",
+      "Performance Center Kentucky, LLC",
+      "Ironclad Studios, LLC"
+     ],
+     "sheets": [
+      "Document Control",
+      "Party Master",
+      "Source Ledger Posting Summary",
+      "Opening AR Carryforward"
+     ]
+    }
+   },
+   {
+    "doc_id": 35715,
+    "file_name": "iwe-cash-and-restricted-cash-summary-schedule-2023-06-30.xlsx",
+    "date": "2023-06-30",
+    "distinct_terms": [
+     "account",
+     "restricted",
+     "statement",
+     "restriction",
+     "unrestricted",
+     "consolidated",
+     "dividend",
+     "payroll"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Halcyon Media Group, Inc."
+     ],
+     "sheets": [
+      "Cover & Workbook Index",
+      "Consolidation Scope",
+      "Source Statement Index",
+      "Consolidated Cash Summary"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 0,
+  "formula_status": {},
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 34281,
+    "refs": 3,
+    "link": {
+     "doc_id": 34281,
+     "preview": "http://localhost:8765/view/34281"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 35683,
+    "file_name": "fy2022-intercompany-settlement-and-cash-application-register.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Document Control",
+      "rows": 18,
+      "columns": 3,
+      "headers": [
+       "Record Field",
+       "Record Value",
+       "Register Reference"
+      ],
+      "link": {
+       "doc_id": 35683,
+       "preview": "http://localhost:8765/view/35683",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35683&idx=0"
+      }
+     },
+     {
+      "name": "Party Master",
+      "rows": 9,
+      "columns": 12,
+      "headers": [
+       "Legal Name",
+       "Short Name",
+       "Register Role",
+       "Entity Type",
+       "Jurisdiction",
+       "Invoice Role(s) in Register",
+       "Primary Invoice Currency / Currencies",
+       "Related Source Invoice Ledger(s)"
+      ],
+      "link": {
+       "doc_id": 35683,
+       "preview": "http://localhost:8765/view/35683",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35683&idx=1"
+      }
+     },
+     {
+      "name": "Source Ledger Posting Summary",
+      "rows": 6,
+      "columns": 13,
+      "headers": [
+       "Source Invoice Ledger",
+       "Source Sheet Used",
+       "Invoice Population / Register Basis",
+       "Invoice Count Posted",
+       "Source Invoice Number Pattern",
+       "Primary Payer(s)",
+       "Primary Payee",
+       "Invoice Currency / Currencies"
+      ],
+      "link": {
+       "doc_id": 35683,
+       "preview": "http://localhost:8765/view/35683",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35683&idx=2"
+      }
+     },
+     {
+      "name": "Opening AR Carryforward",
+      "rows": 9,
+      "columns": 11,
+      "headers": [
+       "Carryforward Line ID",
+       "Opening Balance Date",
+       "Source Invoice Ledger",
+       "Payer",
+       "Payee",
+       "Opening Invoice Currency",
+       "Opening AR Balance Functional-Currency Equivalent",
+       "FY2022 Cash Receipt Date(s)"
+      ],
+      "link": {
+       "doc_id": 35683,
+       "preview": "http://localhost:8765/view/35683",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35683&idx=3"
+      }
+     },
+     {
+      "name": "Settlement Register",
+      "rows": 133,
+      "columns": 18,
+      "headers": [
+       "Register Line ID",
+       "Transaction Type",
+       "Source Invoice Ledger",
+       "Source Sheet / Upstream Tab",
+       "Invoice Number",
+       "Invoice Date",
+       "Service Period / Month",
+       "Payer"
+      ],
+      "link": {
+       "doc_id": 35683,
+       "preview": "http://localhost:8765/view/35683",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35683&idx=4"
+      }
+     },
+     {
+      "name": "Cash Receipt Applications",
+      "rows": 87,
+      "columns": 14,
+      "headers": [
+       "Cash Receipt Reference",
+       "Cash Receipt Date",
+       "Payer",
+       "Payee",
+       "Applied Source Invoice Ledger",
+       "Applied Invoice Number",
+       "Receipt Currency",
+       "Cash Received in Receipt Currency"
+      ],
+      "link": {
+       "doc_id": 35683,
+       "preview": "http://localhost:8765/view/35683",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35683&idx=5"
+      }
+     },
+     {
+      "name": "FX Remeasurement",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Foreign Counterparty",
+       "Balance Currency",
+       "Related Source Invoice Ledger",
+       "Opening Foreign-Currency Balance",
+       "FY2022 Foreign-Currency Invoice Postings",
+       "FY2022 Foreign-Currency Cash Applied",
+       "Closing Foreign-Currency Balance",
+       "Functional-Currency Equivalent of FY2022 Invoices"
+      ],
+      "link": {
+       "doc_id": 35683,
+       "preview": "http://localhost:8765/view/35683",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35683&idx=6"
+      }
+     },
+     {
+      "name": "Counterparty Rollforward",
+      "rows": 9,
+      "columns": 8,
+      "headers": [
+       "Counterparty / Payer",
+       "Primary Payee(s)",
+       "Opening AR Balance at 2022-01-01",
+       "FY2022 Invoices Posted Functional-Currency Equivalent",
+       "FY2022 Cash Applied Functional-Currency Equivalent",
+       "FX Remeasurement Gain / (Loss) Memo",
+       "Closing AR Balance at 2022-12-31",
+       "Closing Balance Formula"
+      ],
+      "link": {
+       "doc_id": 35683,
+       "preview": "http://localhost:8765/view/35683",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35683&idx=7"
+      }
+     },
+     {
+      "name": "Elimination Summary",
+      "rows": 15,
+      "columns": 8,
+      "headers": [
+       "Source Invoice Ledger",
+       "Elimination Status",
+       "Invoice / Carryforward Row Count",
+       "Functional-Currency Equivalent",
+       "Cash Applied",
+       "Open Balance",
+       "Primary Payer(s)",
+       "Primary Payee(s)"
+      ],
+      "link": {
+       "doc_id": 35683,
+       "preview": "http://localhost:8765/view/35683",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35683&idx=8"
+      }
+     },
+     {
+      "name": "Aging Summary",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Counterparty / Payer",
+       "Primary Source Invoice Ledger(s)",
+       "Current",
+       "1-30 Days",
+       "31-60 Days",
+       "61-90 Days",
+       "Over 90 Days",
+       "Closing Open Balance"
+      ],
+      "link": {
+       "doc_id": 35683,
+       "preview": "http://localhost:8765/view/35683",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35683&idx=9"
+      }
+     },
+     {
+      "name": "Reconciliation",
+      "rows": 14,
+      "columns": 6,
+      "headers": [
+       "Reconciliation Line",
+       "Source Sheet",
+       "Formula Basis",
+       "Amount / Count",
+       "Currency / Unit",
+       "Related Register Field"
+      ],
+      "link": {
+       "doc_id": 35683,
+       "preview": "http://localhost:8765/view/35683",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35683&idx=10"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   },
+   {
+    "doc_id": 35715,
+    "file_name": "iwe-cash-and-restricted-cash-summary-schedule-2023-06-30.xlsx",
+    "sheet_count": 13,
+    "sheets": [
+     {
+      "name": "Cover & Workbook Index",
+      "rows": 28,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Workbook Reference"
+      ],
+      "link": {
+       "doc_id": 35715,
+       "preview": "http://localhost:8765/view/35715",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35715&idx=0"
+      }
+     },
+     {
+      "name": "Consolidation Scope",
+      "rows": 6,
+      "columns": 7,
+      "headers": [
+       "Legal Name",
+       "Short Name",
+       "Role in Schedule",
+       "Entity Type",
+       "Jurisdiction",
+       "Consolidation Treatment",
+       "Related Cash Category"
+      ],
+      "link": {
+       "doc_id": 35715,
+       "preview": "http://localhost:8765/view/35715",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35715&idx=1"
+      }
+     },
+     {
+      "name": "Source Statement Index",
+      "rows": 14,
+      "columns": 7,
+      "headers": [
+       "Source Document",
+       "Effective Date",
+       "Primary Source Sheet / Section",
+       "Account Owner / Party",
+       "Referenced Amount",
+       "Cash Classification",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 35715,
+       "preview": "http://localhost:8765/view/35715",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35715&idx=2"
+      }
+     },
+     {
+      "name": "Consolidated Cash Summary",
+      "rows": 10,
+      "columns": 8,
+      "headers": [
+       "Cash Category",
+       "Account Owner / Scope",
+       "Cash Classification",
+       "Bank Statement Support",
+       "Ending Balance 2023-06-30",
+       "Included in Total Cash and Cash Equivalents",
+       "Included in Restricted or Economically Unavailable Cash",
+       "Included in Unrestricted Cash Before Special Dividend"
+      ],
+      "link": {
+       "doc_id": 35715,
+       "preview": "http://localhost:8765/view/35715",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35715&idx=3"
+      }
+     },
+     {
+      "name": "Account-Level Cash Detail",
+      "rows": 14,
+      "columns": 9,
+      "headers": [
+       "Cash Category",
+       "Account Name",
+       "Account Owner",
+       "Bank / Custodian",
+       "Masked Account Number",
+       "Ending Balance 2023-06-30",
+       "Restriction Classification",
+       "Supporting Statement Package"
+      ],
+      "link": {
+       "doc_id": 35715,
+       "preview": "http://localhost:8765/view/35715",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35715&idx=4"
+      }
+     },
+     {
+      "name": "Operating Cash Reconciliation",
+      "rows": 5,
+      "columns": 9,
+      "headers": [
+       "Account Name",
+       "Masked Account Number",
+       "Opening Balance 2023-06-01",
+       "Deposits and Credits",
+       "Withdrawals and Debits",
+       "Bank Fees",
+       "Ending Balance 2023-06-30",
+       "Restriction Status"
+      ],
+      "link": {
+       "doc_id": 35715,
+       "preview": "http://localhost:8765/view/35715",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35715&idx=5"
+      }
+     },
+     {
+      "name": "Treasury Reconciliation",
+      "rows": 4,
+      "columns": 10,
+      "headers": [
+       "Account Type",
+       "Account Owner",
+       "Treasury Custodian",
+       "Masked Account Number",
+       "Sweep / Investment Description",
+       "Ending Balance 2023-06-30",
+       "Restricted Amount",
+       "Unrestricted Amount"
+      ],
+      "link": {
+       "doc_id": 35715,
+       "preview": "http://localhost:8765/view/35715",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35715&idx=6"
+      }
+     },
+     {
+      "name": "Restricted Cash Rollforward",
+      "rows": 6,
+      "columns": 9,
+      "headers": [
+       "Restricted Cash Category",
+       "Account Owner",
+       "Opening Balance 2023-06-01",
+       "Additions / Deposits / Funding Transfers",
+       "Deductions / Withdrawals / Disbursements",
+       "Bank Charges",
+       "Ending Balance 2023-06-30",
+       "Restriction Classification"
+      ],
+      "link": {
+       "doc_id": 35715,
+       "preview": "http://localhost:8765/view/35715",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35715&idx=7"
+      }
+     },
+     {
+      "name": "Restricted Use & Source Tie-Out",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Restricted-Cash Category",
+       "Account Owner",
+       "Ending Balance 2023-06-30",
+       "Bank Statement Support",
+       "Supporting Sheet / Schedule",
+       "Bank / Custodian",
+       "Masked Account Number",
+       "Contractual Restriction Source"
+      ],
+      "link": {
+       "doc_id": 35715,
+       "preview": "http://localhost:8765/view/35715",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35715&idx=8"
+      }
+     },
+     {
+      "name": "Availability Reconciliation",
+      "rows": 8,
+      "columns": 5,
+      "headers": [
+       "Line No.",
+       "Reconciliation Line Item",
+       "Amount 2023-06-30",
+       "Add / Deduct / Reference",
+       "Source / Formula"
+      ],
+      "link": {
+       "doc_id": 35715,
+       "preview": "http://localhost:8765/view/35715",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35715&idx=9"
+      }
+     },
+     {
+      "name": "Dividend Source Detail",
+      "rows": 3,
+      "columns": 6,
+      "headers": [
+       "Source Document",
+       "Section / Defined Term",
+       "Description",
+       "Amount",
+       "Availability Reconciliation Line",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 35715,
+       "preview": "http://localhost:8765/view/35715",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35715&idx=10"
+      }
+     },
+     {
+      "name": "Supporting Restriction Text",
+      "rows": 5,
+      "columns": 6,
+      "headers": [
+       "Cash Category",
+       "Account Owner",
+       "Restriction Classification",
+       "Permitted Use Statement",
+       "Economic Availability Treatment",
+       "Source Document"
+      ],
+      "link": {
+       "doc_id": 35715,
+       "preview": "http://localhost:8765/view/35715",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=35715&idx=11"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 35683,
+   "file_name": "fy2022-intercompany-settlement-and-cash-application-register.xlsx",
+   "type": "xlsx",
+   "date": "2022",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/4.0 Financial Statements and Accounting/4.3 Ledgers Subledgers and Bank Records/fy2022-intercompany-settlement-and-cash-application-register.xlsx",
+   "preview": "http://localhost:8765/view/35683"
+  },
+  {
+   "doc_id": 35715,
+   "file_name": "iwe-cash-and-restricted-cash-summary-schedule-2023-06-30.xlsx",
+   "type": "xlsx",
+   "date": "2023-06-30",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/sports-media-consolidation/documents/4.0 Financial Statements and Accounting/4.3 Ledgers Subledgers and Bank Records/iwe-cash-and-restricted-cash-summary-schedule-2023-06-30.xlsx",
+   "preview": "http://localhost:8765/view/35715"
+  }
+ ],
+ "search_text": "cash sports-media-consolidation 4.0 Financial Statements and Accounting/4.3 Ledgers Subledgers and Bank Records 2 documents (2 xlsx) in “4.0 Financial Statements and Accounting/4.3 Ledgers Subledgers and Bank Records” share the phrase “cash”. They run from 2022 to 2023-06-30. Companies named in many of them: Ironclad Wrestling Enterprises, Inc., Ironclad Productions, LLC, Ironclad International Ltd., Ironclad Al-Qassar Events LLC. 2 workbooks with 0 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2022-intercompany-settlement-and-cash-application-register stands out for invoice, ledger, shared, foreign. document control record field text value number date reference title Ironclad Wrestling Enterprises, Inc. Ironclad Productions, LLC Ironclad International Ltd. Ironclad Al-Qassar Events LLC"
+}

@@ -1,0 +1,771 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "aerospace-vertical-integration/3-0-financial-statements-and-performance-3-1-audited-financials-sec-reports-and/contingency",
+ "deal": "aerospace-vertical-integration",
+ "folder": "3.0 Financial Statements and Performance/3.1 Audited Financials SEC Reports and Close Packages",
+ "cluster_phrase": "contingency",
+ "cluster_slug": "contingency",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “3.0 Financial Statements and Performance/3.1 Audited Financials SEC Reports and Close Packages” share the phrase “contingency”. They run from 2023 to 2024. Companies named in many of them: Prairie Aerostructures Holdings, Inc. 2 workbooks with 20 formulas (5 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-and-h1-2024-environmental-and-indirect-tax-contingenc stands out for reserve, reserves, meridian, indirect.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "control",
+   "field",
+   "text",
+   "value",
+   "number",
+   "date",
+   "source",
+   "reference",
+   "workbook",
+   "title"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Prairie Aerostructures Holdings, Inc.",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Source ID",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2023",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 43008,
+   "largest": 44840
+  },
+  "per_document": [
+   {
+    "doc_id": 1297,
+    "file_name": "fy2023-and-h1-2024-environmental-and-indirect-tax-contingency-reserve-.xlsx",
+    "date": "2023",
+    "distinct_terms": [
+     "reserve",
+     "reserves",
+     "meridian",
+     "indirect",
+     "invoice",
+     "composite",
+     "great",
+     "tieout"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Prairie Aerostructures Operating LLC",
+      "Prairie Aerostructures Holdings Inc",
+      "Prairie Composite Manufacturing LLC"
+     ],
+     "sheets": [
+      "Cover_Control",
+      "Workbook_Index",
+      "Entity_Roles",
+      "Reviewer_Log"
+     ]
+    }
+   },
+   {
+    "doc_id": 1364,
+    "file_name": "securities-litigation-and-pbgc-contingency-support-q1-2024-and-subsequ.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "pbgc",
+     "litigation",
+     "securities",
+     "plan",
+     "demand",
+     "pension",
+     "motion",
+     "dismiss"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Pension Benefit Guaranty Corporation"
+     ],
+     "sheets": [
+      "Workbook Control",
+      "Source Index",
+      "Securities Litigation",
+      "Disclosure Schedule Reconciliat"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 20,
+  "formula_status": {
+   "computed": 8,
+   "ok": 5,
+   "unsupported": 7
+  },
+  "documents_cited_by_cells": [],
+  "workbook_details": [
+   {
+    "doc_id": 1297,
+    "file_name": "fy2023-and-h1-2024-environmental-and-indirect-tax-contingency-reserve-.xlsx",
+    "sheet_count": 17,
+    "sheets": [
+     {
+      "name": "Cover_Control",
+      "rows": 34,
+      "columns": 4,
+      "headers": [
+       "Field",
+       "Value",
+       "Source / Reference",
+       "Workbook Use"
+      ],
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=0"
+      }
+     },
+     {
+      "name": "Workbook_Index",
+      "rows": 18,
+      "columns": 5,
+      "headers": [
+       "Sheet Name",
+       "Purpose",
+       "Primary Source",
+       "Feeds To",
+       "Key Output"
+      ],
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=1"
+      }
+     },
+     {
+      "name": "Entity_Roles",
+      "rows": 11,
+      "columns": 8,
+      "headers": [
+       "Entity Legal Name",
+       "Short Name",
+       "Entity Role in Workbook",
+       "Jurisdiction",
+       "Parent",
+       "Workbook Area",
+       "Primary Location / Address",
+       "Source"
+      ],
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=2"
+      }
+     },
+     {
+      "name": "Reviewer_Log",
+      "rows": 5,
+      "columns": 8,
+      "headers": [
+       "Review Area",
+       "Reviewer Name",
+       "Reviewer Title",
+       "Employer",
+       "Review Role",
+       "Review Date",
+       "Workbook Tabs Covered",
+       "Notation"
+      ],
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=3"
+      }
+     },
+     {
+      "name": "Reserve_Summary",
+      "rows": 13,
+      "columns": 8,
+      "headers": [
+       "Reserve Area",
+       "Entity / Group",
+       "Source Tab",
+       "Balance Sheet Date",
+       "Recorded Reserve USD",
+       "Unrecognized Tax Benefits USD",
+       "Financial Statement Source",
+       "Statement / Note Support"
+      ],
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=4"
+      }
+     },
+     {
+      "name": "Environmental_Reserve_Tieout",
+      "rows": 12,
+      "columns": 9,
+      "headers": [
+       "Reserve Category",
+       "Supporting Entity",
+       "Site / Area",
+       "Current Portion 2023-12-31 USD",
+       "Long-Term Portion 2023-12-31 USD",
+       "Total Recorded Reserve 2023-12-31 USD",
+       "Source Tab",
+       "Audited Note / Table"
+      ],
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=5"
+      }
+     },
+     {
+      "name": "Wichita_Environmental_Support",
+      "rows": 10,
+      "columns": 15,
+      "headers": [
+       "Support ID",
+       "Site Name",
+       "Site Owner / Operating Subsidiary",
+       "Address",
+       "Impacted Area",
+       "Building / Area Reference",
+       "Contaminants of Concern",
+       "Media / Measurement"
+      ],
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=6"
+      }
+     },
+     {
+      "name": "FY2023_Note14_Support",
+      "rows": 14,
+      "columns": 9,
+      "headers": [
+       "Table Title",
+       "Reserve Category / Statement",
+       "Current Portion 2023-12-31 USD",
+       "Long-Term Portion 2023-12-31 USD",
+       "Total 2023-12-31 USD",
+       "Total 2022-12-31 USD",
+       "Narrative Statement",
+       "Source Tab"
+      ],
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=7"
+      }
+     },
+     {
+      "name": "H1_2024_Env_Rollforward",
+      "rows": 12,
+      "columns": 9,
+      "headers": [
+       "Reserve Category",
+       "Supporting Entity",
+       "Opening Reserve 2023-12-31 USD",
+       "Additions H1 2024 USD",
+       "Payments / Utilization H1 2024 USD",
+       "Reclassifications H1 2024 USD",
+       "Ending Reserve 2024-06-30 USD",
+       "Source Tab"
+      ],
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=8"
+      }
+     },
+     {
+      "name": "Indirect_Tax_Provision",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "Row Type",
+       "Line Item / Validation",
+       "Entity / Scope",
+       "Tax Category",
+       "Beginning Reserve USD",
+       "Current Provision USD",
+       "Payments / Reversals USD",
+       "Ending Reserve 2023-12-31 USD"
+      ],
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=9"
+      }
+     },
+     {
+      "name": "Trentwood_Exemption_Support",
+      "rows": 8,
+      "columns": 9,
+      "headers": [
+       "Record Type",
+       "Customer",
+       "Certificate / Invoice Number",
+       "Certificate Expiration / Invoice Date",
+       "Ship-To Location",
+       "Amount USD",
+       "Sales Tax Charged USD",
+       "Tax Code"
+      ],
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=10"
+      }
+     },
+     {
+      "name": "Great_Meridian_Tax_Master",
+      "rows": 3,
+      "columns": 7,
+      "headers": [
+       "Customer",
+       "Tax Status",
+       "Certificate Number",
+       "Certificate Effective Date",
+       "Certificate Expiration Date",
+       "Customer Address",
+       "Source / Support"
+      ],
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=11"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 4
+    },
+    "formulas": [
+     {
+      "sheet": "Great_Meridian_Invoices",
+      "sheet_index": 12,
+      "cell": "H2",
+      "formula": "=Great_Meridian_Tax_Master!B2",
+      "status": "computed",
+      "result": "EXEMPT-CERT",
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=12"
+      }
+     },
+     {
+      "sheet": "Great_Meridian_Invoices",
+      "sheet_index": 12,
+      "cell": "H3",
+      "formula": "=Great_Meridian_Tax_Master!B2",
+      "status": "computed",
+      "result": "EXEMPT-CERT",
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=12"
+      }
+     },
+     {
+      "sheet": "Great_Meridian_Invoices",
+      "sheet_index": 12,
+      "cell": "H4",
+      "formula": "=Great_Meridian_Tax_Master!B2",
+      "status": "computed",
+      "result": "EXEMPT-CERT",
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=12"
+      }
+     },
+     {
+      "sheet": "Great_Meridian_Invoices",
+      "sheet_index": 12,
+      "cell": "H5",
+      "formula": "=Great_Meridian_Tax_Master!B2",
+      "status": "computed",
+      "result": "EXEMPT-CERT",
+      "link": {
+       "doc_id": 1297,
+       "preview": "http://localhost:8765/view/1297",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1297&idx=12"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 1364,
+    "file_name": "securities-litigation-and-pbgc-contingency-support-q1-2024-and-subsequ.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Workbook Control",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Source / Basis"
+      ],
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=0"
+      }
+     },
+     {
+      "name": "Source Index",
+      "rows": 12,
+      "columns": 7,
+      "headers": [
+       "Source ID",
+       "Source Date",
+       "Source Name",
+       "Source Provider / Party",
+       "Subject Matter",
+       "Referenced Sheet(s)",
+       "Key Data Points Captured"
+      ],
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=1"
+      }
+     },
+     {
+      "name": "Securities Litigation",
+      "rows": 19,
+      "columns": 16,
+      "headers": [
+       "Matter Name",
+       "Case Number",
+       "Court / Forum",
+       "Complaint Filed Date",
+       "Putative Class Period Start",
+       "Putative Class Period End",
+       "Alleged Statement / Communication",
+       "Alleged Statement Category"
+      ],
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=2"
+      }
+     },
+     {
+      "name": "Disclosure Schedule Reconciliat",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Schedule Reference",
+       "Agreement Date",
+       "Disclosure Schedule Entry Text",
+       "Matter Name",
+       "Case Number",
+       "Schedule Procedural Status",
+       "Schedule Demand Statement",
+       "Support Demand Letter Date"
+      ],
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=3"
+      }
+     },
+     {
+      "name": "Q1 Litigation Contingency Note ",
+      "rows": 7,
+      "columns": 11,
+      "headers": [
+       "Reporting Period End",
+       "Financial Statement Area",
+       "Matter Name",
+       "Case Number",
+       "Complaint Filed Date",
+       "Procedural Status at Support Date",
+       "Recorded Loss Contingency Amount",
+       "Loss Range Amount"
+      ],
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=4"
+      }
+     },
+     {
+      "name": "PBGC",
+      "rows": 13,
+      "columns": 12,
+      "headers": [
+       "PBGC Item ID",
+       "Document Date",
+       "Document Type",
+       "Sender / Referenced Regulator",
+       "Plan Name",
+       "EIN / PN",
+       "Subject",
+       "Transferred Operations / Sites"
+      ],
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=5"
+      }
+     },
+     {
+      "name": "Pension Valuation Inputs",
+      "rows": 13,
+      "columns": 9,
+      "headers": [
+       "Valuation / Measurement Date",
+       "Plan Name",
+       "EIN / PN",
+       "Metric",
+       "Amount",
+       "Unit",
+       "Source Report",
+       "Source Section / Table"
+      ],
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=6"
+      }
+     },
+     {
+      "name": "Q1 Pension Note Support",
+      "rows": 7,
+      "columns": 10,
+      "headers": [
+       "Reporting Period End",
+       "Plan Name",
+       "EIN / PN",
+       "Projected Benefit Obligation",
+       "Fair Value of Assets",
+       "Underfunded Amount",
+       "Participant Count Reference",
+       "Support Statement"
+      ],
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=7"
+      }
+     },
+     {
+      "name": "Q1 Contingency Note Support",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Reporting Period End",
+       "Contingency Category",
+       "Matter / Plan",
+       "Related Source Date",
+       "Recorded Accrual Amount",
+       "Specific Accrual Description",
+       "Disclosure Support Text",
+       "Financial Statement Note Caption"
+      ],
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=8"
+      }
+     },
+     {
+      "name": "Subsequent Events Through Q2 Cl",
+      "rows": 11,
+      "columns": 9,
+      "headers": [
+       "Event Date",
+       "Event Category",
+       "Matter / Plan",
+       "Event Description",
+       "Amount",
+       "Deadline",
+       "Related Financial Statement Area",
+       "Workbook Sheet Reference"
+      ],
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=9"
+      }
+     },
+     {
+      "name": "Financial Statement Output Summ",
+      "rows": 10,
+      "columns": 8,
+      "headers": [
+       "Output Line ID",
+       "Reporting Area",
+       "Matter / Plan",
+       "Recorded Q1 Accrual Amount",
+       "Subsequent Event Amount",
+       "Key Support Statement",
+       "Source Sheet",
+       "Formula / Link (formula/text)"
+      ],
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "computed": 4,
+     "ok": 5,
+     "unsupported": 7
+    },
+    "formulas": [
+     {
+      "sheet": "Pension Valuation Inputs",
+      "sheet_index": 6,
+      "cell": "I4",
+      "formula": "=1900000000-1600000000",
+      "status": "ok",
+      "result": "300000000 (300,000,000)",
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=6"
+      }
+     },
+     {
+      "sheet": "Pension Valuation Inputs",
+      "sheet_index": 6,
+      "cell": "I11",
+      "formula": "=18984+7416+5208",
+      "status": "ok",
+      "result": "31608 (31,608)",
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=6"
+      }
+     },
+     {
+      "sheet": "Financial Statement Output Summ",
+      "sheet_index": 10,
+      "cell": "H3",
+      "formula": "=SUMIFS('Q1 Contingency Note Support'!E:E,'Q1 Contingency Note Support'!B:B,\"PBGC 4062(e)\")",
+      "status": "ok",
+      "result": "0",
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=10"
+      }
+     },
+     {
+      "sheet": "Financial Statement Output Summ",
+      "sheet_index": 10,
+      "cell": "H6",
+      "formula": "=286000000+118000000",
+      "status": "ok",
+      "result": "404000000 (404,000,000)",
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=10"
+      }
+     },
+     {
+      "sheet": "Financial Statement Output Summ",
+      "sheet_index": 10,
+      "cell": "H9",
+      "formula": "=3421/18984",
+      "status": "ok",
+      "result": "0.180204",
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=10"
+      }
+     },
+     {
+      "sheet": "Disclosure Schedule Reconciliat",
+      "sheet_index": 3,
+      "cell": "J4",
+      "formula": "=IF(\"6:24-cv-01142-JAR\"=\"6:24-cv-01142-JAR\",\"Case number agrees\",\"Case number difference\")",
+      "status": "computed",
+      "result": "Case number agrees",
+      "link": {
+       "doc_id": 1364,
+       "preview": "http://localhost:8765/view/1364",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=1364&idx=3"
+      }
+     }
+    ]
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 1297,
+   "file_name": "fy2023-and-h1-2024-environmental-and-indirect-tax-contingency-reserve-.xlsx",
+   "type": "xlsx",
+   "date": "2023",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/3.0 Financial Statements and Performance/3.1 Audited Financials SEC Reports and Close Packages/fy2023-and-h1-2024-environmental-and-indirect-tax-contingency-reserve-.xlsx",
+   "preview": "http://localhost:8765/view/1297"
+  },
+  {
+   "doc_id": 1364,
+   "file_name": "securities-litigation-and-pbgc-contingency-support-q1-2024-and-subsequ.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/aerospace-vertical-integration/documents/3.0 Financial Statements and Performance/3.1 Audited Financials SEC Reports and Close Packages/securities-litigation-and-pbgc-contingency-support-q1-2024-and-subsequ.xlsx",
+   "preview": "http://localhost:8765/view/1364"
+  }
+ ],
+ "search_text": "contingency aerospace-vertical-integration 3.0 Financial Statements and Performance/3.1 Audited Financials SEC Reports and Close Packages 2 documents (2 xlsx) in “3.0 Financial Statements and Performance/3.1 Audited Financials SEC Reports and Close Packages” share the phrase “contingency”. They run from 2023 to 2024. Companies named in many of them: Prairie Aerostructures Holdings, Inc. 2 workbooks with 20 formulas (5 agree with the number beside them, 0 differ). They differ in their subject matter: for example fy2023-and-h1-2024-environmental-and-indirect-tax-contingenc stands out for reserve, reserves, meridian, indirect. control field text value number date source reference workbook title Prairie Aerostructures Holdings, Inc."
+}

@@ -1,0 +1,577 @@
+{
+ "schema": "cluster-summary/1",
+ "id": "grocery-horizontal-merger/4-0-tax-4-3-indirect-tax-and-r-d-credits/tax-flag",
+ "deal": "grocery-horizontal-merger",
+ "folder": "4.0 Tax/4.3 Indirect Tax and R&D Credits",
+ "cluster_phrase": "tax flag",
+ "cluster_slug": "tax-flag",
+ "parent_cluster": null,
+ "subclusters": [],
+ "member_count": 2,
+ "document_types": {
+  "xlsx": 2
+ },
+ "summary": {
+  "text": "2 documents (2 xlsx) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “tax flag”. They run from 2021-01-01 to 2024. Companies named in many of them: Cottonwood Retail Operations, LLC. 2 workbooks with 34 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example manufacturer-coupon-promotion-tax-flag-matrix-effective-2021 stands out for vdmfr, flags, result, manufacturer.",
+  "method": "extractive: sentences, headings and figures taken from the documents; no model wrote it",
+  "top_terms": [
+   "workbook",
+   "index",
+   "field",
+   "text",
+   "value",
+   "title",
+   "coupon",
+   "promotion",
+   "effective",
+   "primary"
+  ]
+ },
+ "similarities": {
+  "shared_in_at_least_documents": 2,
+  "headings": [],
+  "sentences": [],
+  "companies": [
+   {
+    "name": "Cottonwood Retail Operations, LLC",
+    "documents": 2
+   }
+  ],
+  "numbers": [],
+  "sheet_names": [],
+  "column_headers": [
+   {
+    "name": "Promotion Description",
+    "workbooks": 2
+   },
+   {
+    "name": "Effective Date",
+    "workbooks": 2
+   }
+  ]
+ },
+ "differences": {
+  "documents_listed": 2,
+  "date_range": [
+   "2021-01-01",
+   "2024"
+  ],
+  "size_chars": {
+   "smallest": 18234,
+   "largest": 30587
+  },
+  "per_document": [
+   {
+    "doc_id": 15110,
+    "file_name": "manufacturer-coupon-promotion-tax-flag-matrix-effective-2021-01-01.xlsx",
+    "date": "2021-01-01",
+    "distinct_terms": [
+     "vdmfr",
+     "flags",
+     "result",
+     "manufacturer",
+     "snacks",
+     "taxability",
+     "snack",
+     "check"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [
+      "Consolidated Snacks Corporation",
+      "Cottonwood Companies, Inc."
+     ],
+     "sheets": [
+      "Workbook_Index",
+      "Table_Owner",
+      "Promotion_Tax_Flags",
+      "Promotion_Types"
+     ]
+    }
+   },
+   {
+    "doc_id": 15138,
+    "file_name": "store-funded-loyalty-coupon-tax-flag-reference-q2-fy2024.xlsx",
+    "date": "2024",
+    "distinct_terms": [
+     "fuel",
+     "true",
+     "storecv",
+     "systems",
+     "reduce",
+     "ledger",
+     "false",
+     "jurisdiction"
+    ],
+    "only_in_this_document": {
+     "headings": [],
+     "numbers": [],
+     "companies": [],
+     "sheets": [
+      "00_Cover_Index",
+      "01_Field_Dictionary",
+      "02_Promotion_Class_Reference",
+      "03_Tax_Treatment_Code_Set"
+     ]
+    }
+   }
+  ]
+ },
+ "numbers": {
+  "counts": {},
+  "largest_dollar_amounts": [],
+  "common_percentages": [],
+  "dollar_range": null
+ },
+ "tables": {
+  "count": 0,
+  "documents_with_tables": 0,
+  "largest": [],
+  "layouts_repeated_across_documents": []
+ },
+ "figures": {
+  "images_in_documents": 0,
+  "documents_with_images": 0,
+  "captions": []
+ },
+ "excel": {
+  "workbooks": 2,
+  "formulas": 34,
+  "formula_status": {
+   "text": 17,
+   "unsupported": 17
+  },
+  "documents_cited_by_cells": [
+   {
+    "doc_id": 15068,
+    "refs": 2,
+    "link": {
+     "doc_id": 15068,
+     "preview": "http://localhost:8765/view/15068"
+    }
+   }
+  ],
+  "workbook_details": [
+   {
+    "doc_id": 15110,
+    "file_name": "manufacturer-coupon-promotion-tax-flag-matrix-effective-2021-01-01.xlsx",
+    "sheet_count": 11,
+    "sheets": [
+     {
+      "name": "Workbook_Index",
+      "rows": 12,
+      "columns": 3,
+      "headers": [
+       "Field",
+       "Value",
+       "Notes"
+      ],
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=0"
+      }
+     },
+     {
+      "name": "Table_Owner",
+      "rows": 4,
+      "columns": 7,
+      "headers": [
+       "Table Name",
+       "Owner Legal Entity",
+       "Owner Role",
+       "System Domain",
+       "Configuration Scope",
+       "Effective Date",
+       "Primary Use"
+      ],
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=1"
+      }
+     },
+     {
+      "name": "Promotion_Tax_Flags",
+      "rows": 5,
+      "columns": 12,
+      "headers": [
+       "Promotion Type Code",
+       "Promotion Description",
+       "Funding Source",
+       "Taxable-Base Reduction Flag",
+       "Applied Product Class",
+       "State Applicability",
+       "Effective Period",
+       "Effective Start Date"
+      ],
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=2"
+      }
+     },
+     {
+      "name": "Promotion_Types",
+      "rows": 7,
+      "columns": 9,
+      "headers": [
+       "Promotion Type Code",
+       "Promotion Description",
+       "Promotion Channel",
+       "Funding Source",
+       "Coupon Classification",
+       "Default Taxable-Base Reduction Flag",
+       "Default Effective Start Date",
+       "Default Effective End Date"
+      ],
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=3"
+      }
+     },
+     {
+      "name": "Product_Class_Map",
+      "rows": 13,
+      "columns": 7,
+      "headers": [
+       "Applied Product Class",
+       "Product Class Code",
+       "Product Group Family",
+       "Included in VDMFR Mapping",
+       "Taxable Item Indicator",
+       "Promotion Type Code",
+       "Source Alignment"
+      ],
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=4"
+      }
+     },
+     {
+      "name": "State_Applicability",
+      "rows": 7,
+      "columns": 8,
+      "headers": [
+       "State Applicability Code",
+       "State Applicability Description",
+       "Applies to Product Classes",
+       "Default Promotion Type Code",
+       "Default Taxable-Base Reduction Flag",
+       "Effective Start Date",
+       "Effective End Date",
+       "Override Priority"
+      ],
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=5"
+      }
+     },
+     {
+      "name": "Effective_Periods",
+      "rows": 2,
+      "columns": 6,
+      "headers": [
+       "Effective Period ID",
+       "Effective Start Date",
+       "Effective End Date",
+       "Effective Period Label",
+       "Configuration Coverage",
+       "Workbook Effective Date"
+      ],
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=6"
+      }
+     },
+     {
+      "name": "Vendor_Funding_Source",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+       "Vendor Short Name",
+       "Vendor Legal Name",
+       "Vendor Role",
+       "Funding Source",
+       "Promotion Type Code",
+       "Coupon Classification",
+       "Referenced Agreement",
+       "Referenced Section"
+      ],
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=7"
+      }
+     },
+     {
+      "name": "Source_Crosswalk",
+      "rows": 7,
+      "columns": 6,
+      "headers": [
+       "Source Crosswalk ID",
+       "Source Document Title",
+       "Effective Date",
+       "Parties",
+       "Aligned Workbook Fields",
+       "Relevant Section or Alignment Point"
+      ],
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=8"
+      }
+     },
+     {
+      "name": "Validation_Checks",
+      "rows": 18,
+      "columns": 7,
+      "headers": [
+       "Check ID",
+       "Check Name",
+       "Workbook Area",
+       "Formula or Rule",
+       "Expected Result",
+       "Calculated Result (formula)",
+       "Status Formula (formula)"
+      ],
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=9"
+      }
+     },
+     {
+      "name": "Change_Log",
+      "rows": 6,
+      "columns": 6,
+      "headers": [
+       "Version",
+       "Change Date",
+       "Changed By Group",
+       "Sheet Updated",
+       "Change Summary",
+       "Effective Date Impact"
+      ],
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=10"
+      }
+     }
+    ],
+    "formula_status": {
+     "text": 17,
+     "unsupported": 17
+    },
+    "formulas": [
+     {
+      "sheet": "Validation_Checks",
+      "sheet_index": 9,
+      "cell": "F2",
+      "formula": "=COUNTIFS(Promotion_Tax_Flags[Promotion Type Code],\"VDMFR\",Promotion_Tax_Flags[Applied Product Class],\"taxable snacks\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=9"
+      }
+     },
+     {
+      "sheet": "Validation_Checks",
+      "sheet_index": 9,
+      "cell": "G2",
+      "formula": "=IF([@[Calculated Result]]=[@[Expected Result]],\"Pass\",\"Check\")",
+      "status": "unsupported",
+      "result": "cannot read '[@[Calculate'",
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=9"
+      }
+     },
+     {
+      "sheet": "Validation_Checks",
+      "sheet_index": 9,
+      "cell": "F3",
+      "formula": "=COUNTIFS(Promotion_Tax_Flags[Promotion Type Code],\"VDMFR\",Promotion_Tax_Flags[Applied Product Class],\"candy\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=9"
+      }
+     },
+     {
+      "sheet": "Validation_Checks",
+      "sheet_index": 9,
+      "cell": "G3",
+      "formula": "=IF([@[Calculated Result]]=[@[Expected Result]],\"Pass\",\"Check\")",
+      "status": "unsupported",
+      "result": "cannot read '[@[Calculate'",
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=9"
+      }
+     },
+     {
+      "sheet": "Validation_Checks",
+      "sheet_index": 9,
+      "cell": "F4",
+      "formula": "=COUNTIFS(Promotion_Tax_Flags[Promotion Type Code],\"VDMFR\",Promotion_Tax_Flags[Applied Product Class],\"carbonated beverages\")",
+      "status": "text",
+      "result": "",
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=9"
+      }
+     },
+     {
+      "sheet": "Validation_Checks",
+      "sheet_index": 9,
+      "cell": "G4",
+      "formula": "=IF([@[Calculated Result]]=[@[Expected Result]],\"Pass\",\"Check\")",
+      "status": "unsupported",
+      "result": "cannot read '[@[Calculate'",
+      "link": {
+       "doc_id": 15110,
+       "preview": "http://localhost:8765/view/15110",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15110&idx=9"
+      }
+     }
+    ]
+   },
+   {
+    "doc_id": 15138,
+    "file_name": "store-funded-loyalty-coupon-tax-flag-reference-q2-fy2024.xlsx",
+    "sheet_count": 5,
+    "sheets": [
+     {
+      "name": "00_Cover_Index",
+      "rows": 15,
+      "columns": 3,
+      "headers": [
+       "Control Field",
+       "Control Value",
+       "Workbook Location / Use"
+      ],
+      "link": {
+       "doc_id": 15138,
+       "preview": "http://localhost:8765/view/15138",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15138&idx=0"
+      }
+     },
+     {
+      "name": "01_Field_Dictionary",
+      "rows": 46,
+      "columns": 6,
+      "headers": [
+       "Field Name",
+       "Data Type",
+       "Definition",
+       "Allowed Values / Format",
+       "Primary Sheets",
+       "Maintaining Function"
+      ],
+      "link": {
+       "doc_id": 15138,
+       "preview": "http://localhost:8765/view/15138",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15138&idx=1"
+      }
+     },
+     {
+      "name": "02_Promotion_Class_Reference",
+      "rows": 6,
+      "columns": 10,
+      "headers": [
+       "Promotion Class",
+       "Promotion Description",
+       "Taxable-Base Treatment (code)",
+       "Default Reduce Taxable Base Flag",
+       "Effective Date",
+       "Expiration Date",
+       "State Override Code",
+       "POS Configuration Owner"
+      ],
+      "link": {
+       "doc_id": 15138,
+       "preview": "http://localhost:8765/view/15138",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15138&idx=2"
+      }
+     },
+     {
+      "name": "03_Tax_Treatment_Code_Set",
+      "rows": 5,
+      "columns": 10,
+      "headers": [
+       "Taxable-Base Treatment (code)",
+       "Treatment Description",
+       "Reduce Taxable Base Flag",
+       "Apply Discount Before Tax Flag",
+       "Apply Discount After Tax Flag",
+       "Fuel Redemption Flag",
+       "Store Credit Flag",
+       "Effective Date"
+      ],
+      "link": {
+       "doc_id": 15138,
+       "preview": "http://localhost:8765/view/15138",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15138&idx=3"
+      }
+     },
+     {
+      "name": "04_State_Jurisdiction_Overrides",
+      "rows": 91,
+      "columns": 13,
+      "headers": [
+       "Promotion Class",
+       "Promotion Description",
+       "State / District",
+       "Tax Jurisdiction Code",
+       "Tax Jurisdiction Level",
+       "Taxable-Base Treatment (code)",
+       "State Override Code",
+       "Override Effective Date"
+      ],
+      "link": {
+       "doc_id": 15138,
+       "preview": "http://localhost:8765/view/15138",
+       "sheet_api": "http://localhost:8765/api/sheets/sheet?doc=15138&idx=4"
+      }
+     }
+    ],
+    "formula_status": {},
+    "formulas": []
+   }
+  ],
+  "note": "Formulas are text in the cells; status ok means the computed value agrees with the number beside it, differs that it does not (often a sampled sheet)."
+ },
+ "members": [
+  {
+   "doc_id": 15110,
+   "file_name": "manufacturer-coupon-promotion-tax-flag-matrix-effective-2021-01-01.xlsx",
+   "type": "xlsx",
+   "date": "2021-01-01",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/manufacturer-coupon-promotion-tax-flag-matrix-effective-2021-01-01.xlsx",
+   "preview": "http://localhost:8765/view/15110"
+  },
+  {
+   "doc_id": 15138,
+   "file_name": "store-funded-loyalty-coupon-tax-flag-reference-q2-fy2024.xlsx",
+   "type": "xlsx",
+   "date": "2024",
+   "path": "/Users/dc/dealroom/dealroom_data/harvey-labs/tasks/diligence/grocery-horizontal-merger/documents/4.0 Tax/4.3 Indirect Tax and R&D Credits/store-funded-loyalty-coupon-tax-flag-reference-q2-fy2024.xlsx",
+   "preview": "http://localhost:8765/view/15138"
+  }
+ ],
+ "search_text": "tax flag grocery-horizontal-merger 4.0 Tax/4.3 Indirect Tax and R&D Credits 2 documents (2 xlsx) in “4.0 Tax/4.3 Indirect Tax and R&D Credits” share the phrase “tax flag”. They run from 2021-01-01 to 2024. Companies named in many of them: Cottonwood Retail Operations, LLC. 2 workbooks with 34 formulas (0 agree with the number beside them, 0 differ). They differ in their subject matter: for example manufacturer-coupon-promotion-tax-flag-matrix-effective-2021 stands out for vdmfr, flags, result, manufacturer. workbook index field text value title coupon promotion effective primary Cottonwood Retail Operations, LLC"
+}
