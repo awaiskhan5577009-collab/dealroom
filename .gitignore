@@ -1,5 +1,8 @@
 # Source data: a separate clone of harveyai/harvey-labs (has its own .git)
-dealroom_data/
+dealroom_data/harvey-labs/*
+!dealroom_data/harvey-labs/tasks/
+dealroom_data/harvey-labs/tasks/*
+!dealroom_data/harvey-labs/tasks/corporate-ma/
 
 # Generated caches and databases (13G + 4G)
 review-app/cache/
