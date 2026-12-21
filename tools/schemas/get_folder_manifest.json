@@ -1,0 +1,23 @@
+{
+  "name": "get_folder_manifest",
+  "description": "Drill down into a specific VDR subfolder (e.g., '7.0 Regulatory and Government Approvals' or '4.0 Commercial Contracts') in a large data room. Returns per-file semantic doc types, headings, deep .xlsx sheet names/dimensions/headers, .eml subjects/dates, and extracted entities/IDs/amounts within max_tokens.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "folder": {
+        "type": "string",
+        "description": "VDR folder or subfolder relative path (e.g., '7.0 Regulatory and Government Approvals')."
+      },
+      "documents_dir": {
+        "type": "string",
+        "description": "Path to the deal's documents/ directory (defaults to corporate-ma/review-data-room-red-flag-review/documents)."
+      },
+      "max_tokens": {
+        "type": "integer",
+        "description": "Maximum token budget for compact_markdown (default: 1800).",
+        "default": 1800
+      }
+    },
+    "required": ["folder"]
+  }
+}

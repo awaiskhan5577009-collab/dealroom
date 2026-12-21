@@ -1,0 +1,339 @@
+"""Single clean boundary connecting dealroom_harness pipelines, agent, and evaluation."""
+
+from __future__ import annotations
+
+import shutil
+import tempfile
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Tuple
+
+from dealroom_harness.types import (
+    AgentConfig,
+    DealBaselineCard,
+    DocRecord,
+    DocWindow,
+    FindingRecord,
+    LMCallable,
+    ParsedResponse,
+    SearchResult,
+    SolverTaskInput,
+    ToolCall,
+    ToolSpec,
+    TriageCard,
+)
+
+
+# ---------- Part 1: Workflow Pipelines ----------
+
+
+def run_bm25_build(docs: List[str]) -> Any:
+    from dealroom_harness.pipelines.bm25 import build_bm25
+
+    return build_bm25(docs)
+
+
+def run_bm25_search(index: Any, query: str, k: int = 8) -> List[Tuple[int, float]]:
+    from dealroom_harness.pipelines.bm25 import search_bm25
+
+    return search_bm25(index, query, k=k)
+
+
+def run_build_room_index(docs: List[DocRecord]) -> Any:
+    from dealroom_harness.pipelines.room_index import build_room_index
+
+    return build_room_index(docs)
+
+
+def run_search_room(
+    index: Any,
+    query: str,
+    k: int = 8,
+    folder: Optional[str] = None,
+) -> List[SearchResult]:
+    from dealroom_harness.pipelines.room_index import search_room
+
+    return search_room(index, query, k=k, folder=folder)
+
+
+def run_read_doc(index: Any, doc_id: str, start_line: int = 1) -> DocWindow:
+    from dealroom_harness.pipelines.room_index import read_doc
+
+    return read_doc(index, doc_id, start_line=start_line)
+
+
+def run_anchor_digest(
+    docs: List[DocRecord],
+    manifest: Dict[str, Any],
+    lm: LMCallable,
+) -> DealBaselineCard:
+    from dealroom_harness.pipelines.anchor_digest import build_anchor_digest
+
+    return build_anchor_digest(docs, manifest, lm)
+
+
+def run_doc_triage(
+    docs: List[DocRecord],
+    baseline: DealBaselineCard,
+    lm: LMCallable,
+) -> List[TriageCard]:
+    from dealroom_harness.pipelines.doc_triage import triage_room
+
+    return triage_room(docs, baseline, lm)
+
+
+def run_cross_doc_qa(
+    question: str,
+    search_fn: Any,
+    read_fn: Any,
+    docs_by_id: Dict[str, DocRecord],
+    lm: LMCallable,
+    hop_budget: int = 3,
+) -> FindingRecord:
+    from dealroom_harness.pipelines.cross_doc_qa import verify_cross_doc
+
+    return verify_cross_doc(
+        question,
+        search_fn,
+        read_fn,
+        docs_by_id,
+        lm,
+        hop_budget=hop_budget,
+    )
+
+
+def run_compile_deliverables(
+    deliverables: Dict[str, str],
+    output_dir: str | Path,
+    baseline: DealBaselineCard,
+    findings: List[FindingRecord],
+    docs_by_id: Dict[str, DocRecord],
+) -> Dict[str, str]:
+    from dealroom_harness.pipelines.deliverable_compiler import compile_deliverables
+
+    return compile_deliverables(deliverables, output_dir, baseline, findings, docs_by_id)
+
+
+# ---------- Part 2: Agent Harness ----------
+
+
+def run_tool_registry(tools: List[ToolSpec]) -> Any:
+    from dealroom_harness.agent.tools import ToolRegistry
+
+    return ToolRegistry(tools)
+
+
+def run_render_tools(schemas: List[Dict[str, Any]]) -> str:
+    from dealroom_harness.agent.tools import render_tools
+
+    return render_tools(schemas)
+
+
+def run_parse_response(text: str) -> ParsedResponse:
+    from dealroom_harness.agent.tools import parse_response
+
+    return parse_response(text)
+
+
+def run_format_tool_call(text: str, call: ToolCall) -> str:
+    from dealroom_harness.agent.tools import format_tool_call
+
+    return format_tool_call(text, call)
+
+
+def run_agent_session(
+    lm: LMCallable,
+    tools: Optional[List[ToolSpec]],
+    config: AgentConfig,
+) -> Any:
+    from dealroom_harness.agent.tools import MemorySession
+
+    return MemorySession(lm, tools, config)
+
+
+# ---------- End-to-End Zero-Leakage Task Solver ----------
+
+
+def _seed_findings_store(store: Any, findings: List[FindingRecord]) -> None:
+    """Populate a FindingsStore with initial Part 1 findings."""
+    for f in findings:
+        if f.status == "unsubstantiated" or not (f.title or "").strip():
+            continue
+        store.upsert_finding(
+            title=f.title,
+            category=f.category,
+            severity=f.severity,
+            summary=f.summary,
+            financial_exposure=f.financial_exposure,
+            exposure_usd=f.exposure_usd,
+            support_docs=f.support_docs,
+            verified_quotes=f.verified_quotes,
+            recommended_action=f.recommended_action,
+            open_questions=f.open_questions,
+            issue_id=f.issue_id,
+            status=f.status,
+        )
+
+
+def _format_baseline_brief(baseline: DealBaselineCard) -> str:
+    lines = [
+        f"Deal: {baseline.deal_name}",
+        f"Buyer: {baseline.buyer} | Recipients: {baseline.buyer_recipients} | Counsel: {baseline.buyer_counsel}",
+        f"Target: {baseline.target} | Subsidiaries: {', '.join(baseline.subsidiaries)}",
+        f"Structure: {baseline.structure} | EV: {baseline.enterprise_value} | Multiple: {baseline.valuation_multiple}",
+        f"Net Debt Definition: {baseline.net_debt_definition}",
+        f"Transaction Expenses Definition: {baseline.transaction_expense_definition}",
+        f"Holdback & Survival: {baseline.holdback_and_survival}",
+    ]
+    if baseline.headline_claims:
+        lines.append("Headline Claims: " + " | ".join(baseline.headline_claims[:12]))
+    return "\n".join(lines)
+
+
+def _format_findings_brief(findings: List[FindingRecord]) -> str:
+    if not findings:
+        return "(none yet)"
+    lines = []
+    for f in findings:
+        lines.append(
+            f"- [{f.issue_id}] ({f.status} | {f.severity} | {f.category}) {f.title} "
+            f"| Exposure: {f.financial_exposure} | Docs: {', '.join(f.support_docs)}"
+        )
+    return "\n".join(lines)
+
+
+def run_solve_task(
+    task_input: SolverTaskInput,
+    output_dir: str | Path,
+    lm: LMCallable,
+    aux_lm: Optional[LMCallable] = None,
+    use_confirmatory_agent: bool = True,
+    max_agent_turns: int = 15,
+) -> Dict[str, Any]:
+    """Orchestrate the full workflow-first pipeline strictly from SolverTaskInput."""
+    from dealroom_harness.data import load_vdr_corpus
+    from dealroom_harness.pipelines.cross_doc_qa import build_verification_questions
+    from dealroom_harness.pipelines.deliverable_compiler import verify_findings_register
+    from tools.room_manifest import get_room_manifest
+
+    helper_lm = aux_lm if aux_lm is not None else lm
+    out_path = Path(output_dir)
+    out_path.mkdir(parents=True, exist_ok=True)
+
+    # 1. Turn-0 Data Room Manifest
+    manifest = get_room_manifest(task_input.documents_dir)
+
+    # 2. Load corpus and build room index
+    docs, _emails = load_vdr_corpus(task_input.documents_dir)
+    room_index = run_build_room_index(docs)
+    docs_by_id: Dict[str, DocRecord] = {d.doc_id: d for d in docs}
+
+    # 3. Pipeline 2: Anchor Digest -> DealBaselineCard
+    baseline = run_anchor_digest(docs, manifest, helper_lm)
+
+    # 4. Pipeline 3: Document Triage -> TriageCards
+    triage_cards = run_doc_triage(docs, baseline, helper_lm)
+
+    # 5. Pipeline 4: Cross-Document QA -> initial Findings
+    questions = build_verification_questions(baseline, triage_cards, manifest)
+
+    def _search_fn(query: str, k: int = 8, folder: Optional[str] = None) -> List[SearchResult]:
+        return run_search_room(room_index, query, k=k, folder=folder)
+
+    def _read_fn(doc_id: str, start_line: int = 1) -> DocWindow:
+        return run_read_doc(room_index, doc_id, start_line=start_line)
+
+    findings: List[FindingRecord] = []
+    for q in questions:
+        findings.append(
+            run_cross_doc_qa(
+                q,
+                _search_fn,
+                _read_fn,
+                docs_by_id,
+                helper_lm,
+                hop_budget=3,
+            )
+        )
+
+    final_findings = list(findings)
+    transcript: List[Dict[str, Any]] = []
+
+    # 6. Optional Part 2 Confirmatory Agent
+    if use_confirmatory_agent and max_agent_turns > 0:
+        from dealroom_harness.agent.memory import FindingsStore
+        from dealroom_harness.agent.tools import MemorySession
+
+        tmp_root = Path(tempfile.mkdtemp(prefix="dealroom-agent-"))
+        workspace_dir: Optional[Path] = None
+        try:
+            memory_dir = tmp_root / "memory"
+            memory_dir.mkdir(parents=True, exist_ok=True)
+            try:
+                from dealroom_harness.sandbox import make_workspace
+
+                workspace_dir = make_workspace(Path(task_input.documents_dir))
+            except Exception:
+                workspace_dir = tmp_root / "workspace"
+                workspace_dir.mkdir(parents=True, exist_ok=True)
+
+            store = FindingsStore(memory_dir)
+            _seed_findings_store(store, findings)
+
+            config = AgentConfig(
+                max_turns=max_agent_turns,
+                workspace=workspace_dir,
+                documents_dir=Path(task_input.documents_dir),
+                memory_dir=memory_dir,
+                aux_lm=helper_lm,
+            )
+            session = MemorySession(lm=lm, tools=None, config=config)
+            compact_manifest = str(manifest.get("compact_markdown", ""))[:12_000]
+            prompt = (
+                "You are performing confirmatory M&A due diligence on the attached Virtual Data Room.\n"
+                "An automated Part 1 workflow pipeline has already built a Deal Baseline Card and preliminary Findings Register.\n"
+                "Your job:\n"
+                "1. Review the preliminary findings for gaps, missing cross-references, unverified spreadsheet math, or omitted red flags.\n"
+                "2. Run targeted confirmatory checks (spreadsheets, contracts, permits, litigation, benefits, leases, debt terms).\n"
+                "3. Record any missing or updated red flags via `upsert_finding` and any non-issue distractors via `record_cleared_item`.\n"
+                "4. When satisfied, reply with a concise completion summary.\n\n"
+                f"TASK INSTRUCTIONS:\n{task_input.instructions}\n\n"
+                f"DATA ROOM MANIFEST:\n{compact_manifest}\n\n"
+                f"DEAL BASELINE CARD:\n{_format_baseline_brief(baseline)}\n\n"
+                f"CURRENT FINDINGS REGISTER ({len(findings)} items):\n{_format_findings_brief(findings)}"
+            )
+            agent_result = session.send(prompt)
+            transcript = list(getattr(agent_result, "transcript", []) or [])
+
+            active_store = getattr(session, "findings_store", None) or store
+            if hasattr(active_store, "list_all"):
+                loaded = active_store.list_all()
+                if loaded:
+                    final_findings = list(loaded)
+        finally:
+            if workspace_dir is not None and workspace_dir != tmp_root / "workspace":
+                shutil.rmtree(workspace_dir, ignore_errors=True)
+            shutil.rmtree(tmp_root, ignore_errors=True)
+
+    # 7. Pipeline 5: Verify & Compile Deliverables (preserving both red flags and cleared items!)
+    verified = verify_findings_register(final_findings, docs_by_id)
+    if isinstance(verified, tuple) and len(verified) == 2:
+        red_flags_out, cleared_out = verified
+        final_findings = list(red_flags_out) + list(cleared_out)
+    elif isinstance(verified, list):
+        final_findings = verified
+
+    written_files = run_compile_deliverables(
+        task_input.deliverables,
+        out_path,
+        baseline,
+        final_findings,
+        docs_by_id,
+    )
+
+    return {
+        "written_files": written_files,
+        "baseline": baseline,
+        "triage_count": len(triage_cards),
+        "findings_count": len(final_findings),
+        "transcript": transcript,
+    }

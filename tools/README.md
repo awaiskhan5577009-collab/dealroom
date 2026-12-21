@@ -1,11 +1,15 @@
-# Dealroom Spreadsheet Tools (`tools/`)
+# Dealroom VDR Manifest & Spreadsheet Tools (`tools/`)
 
-Four stdlib-only `.xlsx` tools for M&A due-diligence agents:
+Zero-LLM, stdlib-only VDR manifest & `.xlsx` tools for M&A due-diligence agents:
 
-1. `search_sheets(query, k=8, root=None)` — BM25 discovery over sheet names (`×10`), headers (`×5`), and `"Header: Value"` rows (`×1`).
-2. `list_sheets(workbook)` — workbook catalog: sheet names, SQL table names, dimensions, headers, formula counts, and cross-sheet links.
-3. `query_sql(workbook, sql, max_rows=200)` — read-only in-memory SQLite over workbook sheets for exact aggregations and joins.
-4. `read_range(workbook, sheet, start_row=1, end_row=50, show_formulas=True)` — cell-coordinate grid preserving cached values, formulas, and footnote rows.
+1. `get_room_manifest(documents_dir=None, max_tokens=2500, refresh=False)` — Turn-0 Data Room Map: pinned Anchor Docs, complete per-file & sheet inventory for small rooms (`<=50` files) or VDR top-folder rollups for large rooms (`>50` files), plus cross-room entities/regulators, permit/contract/docket/policy IDs, key dates, and headline `$`/`%` figures.
+2. `get_folder_manifest(folder, documents_dir=None, max_tokens=1800)` — On-demand drill-down for one VDR subfolder in 3,000+ file rooms (upgrades `.xlsx` sheets and `.eml` headers on demand).
+3. `search_sheets(query, k=8, root=None)` — BM25 discovery over sheet names (`×10`), headers (`×5`), and `"Header: Value"` rows (`×1`).
+4. `list_sheets(workbook)` — workbook catalog: sheet names, SQL table names, dimensions, headers, formula counts, and cross-sheet links.
+5. `query_sql(workbook, sql, max_rows=200)` — read-only in-memory SQLite over workbook sheets for exact aggregations and joins.
+6. `read_range(workbook, sheet, start_row=1, end_row=50, show_formulas=True)` — cell-coordinate grid preserving cached values, formulas, and footnote rows.
+7. `formula_audit(workbook)` — zero-LLM audit flagging `RECONCILIATION NOTE`s, formula mismatches, and Excel error tokens.
+8. `run_analysis(workbook, code)` — sandboxed read-only Python over parsed workbook sheets.
 
 ## Three ways an agent can access these tools
 
