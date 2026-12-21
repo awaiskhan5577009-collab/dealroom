@@ -1,6 +1,19 @@
 # Homework: Data Room Red-Flag Review
 
-**Time:** 4 to 6 hours. **Work alone.** **Hand in:** two files, named exactly as below.
+
+1) the react ui
+
+python3 review-app/server.py
+cd review-app/web && npm install && npm run dev
+
+2) BM25
+python3 tools/bm25_server.py --port 8768
+cd tools/bm25_ui && npm install && npm run dev
+
+3) xlsx
+python3 tools/xlsx_workbench_server.py --port 8769
+cd tools/xlsx_workbench_ui && npm install && npm run dev
+
 
 ## The scenario
 
@@ -85,8 +98,4 @@ A finding counts only if it is supported by the documents. A confident claim tha
 - For every number you put in the memo, be able to say which cell or paragraph it came from.
 - Do not stop at the first problem in a document. Most files hold more than one.
 
-## Rules
 
-- You may use any tool to read the files: Word, Excel, Python, search.
-- If you use an AI assistant, say so in one line at the end of the memo and state what you used it for. You are still responsible for every claim, and you must check each one against the source before you hand it in.
-- Do not share your findings with other students.
