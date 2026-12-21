@@ -6,7 +6,7 @@
 Every .xlsx strategy call executes through tools/mcp_server.py over JSON-RPC 2.0 stdio
 so the UI shows the exact live MCP request and response!
 
-Run from /Users/dc/dealroom:
+Run from the repository root:
     python3 tools/xlsx_workbench_server.py --port 8769
 """
 

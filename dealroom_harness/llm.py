@@ -317,7 +317,7 @@ class LM:
         if not api_key:
             raise RuntimeError(
                 "No LLM API key found. Set DEALROOM_API_KEY, OPENROUTER_API_KEY, "
-                "OPEN_ROUTER_KEY, or OPENAI_API_KEY (or add it to /Users/dc/dealroom/.env)."
+                "OPEN_ROUTER_KEY, or OPENAI_API_KEY (or add it to a .env file in the repository root)."
             )
         base_url = _resolve_base_url()
         url = f"{base_url}/chat/completions"

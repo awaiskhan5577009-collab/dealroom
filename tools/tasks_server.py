@@ -15,7 +15,7 @@ Serves:
 Static React UI served from tools/tasks_ui/dist/.
 
 Run:
-  python3 /Users/dc/dealroom/tools/tasks_server.py --port 8770
+  python3 tools/tasks_server.py --port 8770
 """
 
 from __future__ import annotations

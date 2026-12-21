@@ -20,7 +20,7 @@ Add to your MCP client config:
   "mcpServers": {
     "dealroom-xlsx": {
       "command": "python3",
-      "args": ["/Users/dc/dealroom/tools/mcp_server.py"]
+      "args": ["tools/mcp_server.py"]
     }
   }
 }
