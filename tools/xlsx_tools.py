@@ -605,6 +605,18 @@ def run_analysis(workbook: str, code: str) -> Dict[str, Any]:
     }
 
 
+def _get_room_manifest(**kwargs: Any) -> Dict[str, Any]:
+    from tools.room_manifest import get_room_manifest
+
+    return get_room_manifest(**kwargs)
+
+
+def _get_folder_manifest(**kwargs: Any) -> Dict[str, Any]:
+    from tools.room_manifest import get_folder_manifest
+
+    return get_folder_manifest(**kwargs)
+
+
 TOOL_MAP = {
     "search_sheets": search_sheets,
     "list_sheets": list_sheets,
@@ -612,6 +624,8 @@ TOOL_MAP = {
     "read_range": read_range,
     "formula_audit": formula_audit,
     "run_analysis": run_analysis,
+    "get_room_manifest": _get_room_manifest,
+    "get_folder_manifest": _get_folder_manifest,
 }
 
 

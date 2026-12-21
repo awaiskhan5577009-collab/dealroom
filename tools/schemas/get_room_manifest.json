@@ -1,0 +1,23 @@
+{
+  "name": "get_room_manifest",
+  "description": "Generate or load a compact, token-bounded Turn-0 Data Room Manifest for a deal's documents/ directory (zero-LLM). Returns pinned Anchor Documents (CIM, LOI, Merger Agreement/SPA, Disclosure Schedules, QofE, Org Chart), complete per-file & Excel sheet inventory for small rooms (<=50 files) or VDR top-folder rollups for large rooms (>50 files), plus cross-room entities/regulators, permit/contract/docket/policy IDs, key dates, and headline dollar/% amounts.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "documents_dir": {
+        "type": "string",
+        "description": "Path to the deal's documents/ directory (defaults to corporate-ma/review-data-room-red-flag-review/documents)."
+      },
+      "max_tokens": {
+        "type": "integer",
+        "description": "Maximum token budget for compact_markdown (default: 2500).",
+        "default": 2500
+      },
+      "refresh": {
+        "type": "boolean",
+        "description": "Force rebuild of the cached manifest.json on disk (default: false).",
+        "default": false
+      }
+    }
+  }
+}
