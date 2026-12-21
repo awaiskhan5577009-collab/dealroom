@@ -1,12 +1,9 @@
 # Homework: Data Room Red-Flag Review
 
 
-1) the react ui
 
-python3 review-app/server.py
-cd review-app/web && npm install && npm run dev
 
-2) BM25
+1) BM25
 python3 tools/bm25_server.py --port 8768
 cd tools/bm25_ui && npm install && npm run dev
 
