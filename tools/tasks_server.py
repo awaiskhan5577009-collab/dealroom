@@ -43,7 +43,7 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from dealroom_harness.data import load_eval_answer_key, load_task_for_solver, load_vdr_corpus  # noqa: E402
-from dealroom_harness.eval.runner import DEFAULT_RUNS_DIR, DEFAULT_TASKS_ROOT, discover_tasks, evaluate_task  # noqa: E402
+from dealroom_harness.eval.runner import DEFAULT_RUNS_DIR, DEFAULT_TASKS_ROOT, discover_tasks, evaluate_task, rescore_run  # noqa: E402
 from dealroom_harness.llm import DEFAULT_CACHE_DIR, ledger_total_usd  # noqa: E402
 from dealroom_harness.pipelines.doc_triage import select_triage_candidates  # noqa: E402
 from dealroom_harness.temporal_triage import DEFAULT_RUNNER, TriageWorkflowConfig  # noqa: E402
@@ -186,6 +186,59 @@ def _start_eval_run(
                 st["error"] = f"{type(exc).__name__}: {exc}"
                 st["elapsed_seconds"] = round(time.time() - t0, 2)
                 _ACTIVE_EVALS[rid] = st
+
+    threading.Thread(target=_runner, daemon=True).start()
+    return {**state, "recent_ledger": _read_recent_ledger(12)}
+
+
+def _start_rescore_run(
+    run_id: str,
+    *,
+    eval_slice: Optional[int] = None,
+    skip_judge: bool = False,
+) -> Dict[str, Any]:
+    safe_id = Path(run_id).name
+    matches = sorted(DEFAULT_RUNS_DIR.glob(f"{safe_id}/*/record.json"))
+    if not matches:
+        raise FileNotFoundError(f"Saved eval run not found for rescore: {safe_id}")
+    rec_path = matches[0]
+    existing = json.loads(rec_path.read_text(encoding="utf-8"))
+    tj = Path(str(existing.get("task_json_path") or ""))
+    total_criteria = len(load_eval_answer_key(tj).criteria) if tj.is_file() else None
+    # When user picks 0 / All criteria in UI, pass total_criteria explicitly so rescore_run
+    # overrides any previously saved smaller eval_slice (e.g. 10 -> 50).
+    effective_slice = (
+        int(eval_slice)
+        if (eval_slice is not None and int(eval_slice) > 0)
+        else total_criteria
+    )
+    t0 = time.time()
+    state: Dict[str, Any] = {
+        **existing,
+        "run_id": safe_id,
+        "status": "running",
+        "eval_slice": effective_slice,
+        "error": "",
+    }
+    with _EVAL_LOCK:
+        _ACTIVE_EVALS[safe_id] = state
+
+    def _runner() -> None:
+        try:
+            rec = rescore_run(
+                rec_path.parent,
+                eval_slice=effective_slice,
+                skip_judge=skip_judge,
+            )
+            with _EVAL_LOCK:
+                _ACTIVE_EVALS[safe_id] = {**rec, "status": "completed"}
+        except Exception as exc:
+            with _EVAL_LOCK:
+                st = _ACTIVE_EVALS.get(safe_id, {})
+                st["status"] = "failed"
+                st["error"] = f"{type(exc).__name__}: {exc}"
+                st["elapsed_seconds"] = round(time.time() - t0, 2)
+                _ACTIVE_EVALS[safe_id] = st
 
     threading.Thread(target=_runner, daemon=True).start()
     return {**state, "recent_ledger": _read_recent_ledger(12)}
@@ -881,6 +934,15 @@ class TasksHandler(BaseHTTPRequestHandler):
                 use_agent = bool(body.get("use_agent", True))
                 skip_judge = bool(body.get("skip_judge", False))
                 st = _start_eval_run(slug, eval_slice=eval_slice, use_agent=use_agent, skip_judge=skip_judge)
+                self._send_json(HTTPStatus.ACCEPTED, st)
+                return
+
+            if path.startswith("/api/eval/runs/") and path.endswith("/rescore"):
+                rid = path[len("/api/eval/runs/") : -len("/rescore")].strip("/")
+                raw_slice = body.get("eval_slice")
+                eval_slice = int(raw_slice) if raw_slice not in (None, "", 0, "0") else None
+                skip_judge = bool(body.get("skip_judge", False))
+                st = _start_rescore_run(rid, eval_slice=eval_slice, skip_judge=skip_judge)
                 self._send_json(HTTPStatus.ACCEPTED, st)
                 return
 
