@@ -662,6 +662,28 @@ export default function App() {
     }
   }
 
+  const rescoreSavedRun = async () => {
+    if (!activeEval || !selectedTask) return
+    setEvalStarting(true)
+    setErrMsg('')
+    try {
+      const res = await fetch(`/api/eval/runs/${encodeURIComponent(activeEval.run_id)}/rescore`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ eval_slice: evalSlice }),
+      })
+      const data = await res.json()
+      if (!res.ok) throw new Error(data.error || 'Failed to rescore run')
+      setActiveEval(data)
+      if (data.recent_ledger) setRecentLedger(data.recent_ledger)
+      await loadEvalRuns(selectedTask.slug, data.run_id)
+    } catch (e) {
+      setErrMsg(String(e))
+    } finally {
+      setEvalStarting(false)
+    }
+  }
+
   const toggleStep = (step: number) => {
     setExpandedSteps((prev) => ({ ...prev, [step]: !prev[step] }))
   }
@@ -1036,6 +1058,16 @@ export default function App() {
                           />
                           Part 2 Agent
                         </label>
+                        {activeEval && (
+                          <button
+                            className="btn"
+                            disabled={evalStarting || activeEval.status === 'running'}
+                            onClick={rescoreSavedRun}
+                            title="Re-grade this saved run's existing deliverables without re-running the solver"
+                          >
+                            Rescore (No Solve)
+                          </button>
+                        )}
                         <button className="btn primary" disabled={evalStarting} onClick={startLiveEval}>
                           {evalStarting ? 'Starting...' : 'Run Live Solve + Eval'}
                         </button>
