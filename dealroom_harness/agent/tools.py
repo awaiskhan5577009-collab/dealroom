@@ -271,6 +271,14 @@ def _resolve_workbook_path(workbook: str, documents_dir: Optional[Path]) -> str:
         for match in base.rglob("*.xlsx"):
             if match.name.lower() == target_name:
                 return str(match.resolve())
+        available = sorted(
+            str(p.relative_to(base))
+            for p in base.rglob("*.xlsx")
+            if not p.name.startswith(("~$", "."))
+        )[:15]
+        raise FileNotFoundError(
+            f"Workbook not found: {workbook}. Available .xlsx workbooks in VDR: {available}"
+        )
     return str(raw)
 
 
