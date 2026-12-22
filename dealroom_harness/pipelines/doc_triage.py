@@ -2,12 +2,14 @@
 
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 import json
+import os
 import re
 from typing import Any, Dict, List, Optional, Set, Tuple
 
 from dealroom_harness.data import verify_quote_in_text
-from dealroom_harness.llm import OutputTruncated, split_thinking
+from dealroom_harness.llm import OutputTruncated, ScriptedLM, split_thinking
 from dealroom_harness.types import DealBaselineCard, DocRecord, LMCallable, Message, TriageCard
 
 SMALL_ROOM_THRESHOLD = 50
@@ -197,6 +199,23 @@ def _as_str_list(val: Any) -> List[str]:
     return [str(val).strip()] if str(val).strip() else []
 
 
+def _triage_no_think_enabled() -> bool:
+    raw = os.environ.get("DEALROOM_TRIAGE_NO_THINK", "1").strip().lower()
+    return raw not in ("0", "false", "no", "off")
+
+
+def _default_concurrency(lm: LMCallable, override: Optional[int] = None) -> int:
+    if isinstance(lm, ScriptedLM):
+        return 1
+    if override is not None:
+        return max(1, int(override))
+    raw = os.environ.get("DEALROOM_CONCURRENCY", "6").strip()
+    try:
+        return max(1, int(raw))
+    except ValueError:
+        return 6
+
+
 def triage_document(
     doc: DocRecord,
     baseline: DealBaselineCard,
@@ -219,6 +238,7 @@ def triage_document(
         windows = _split_windows(doc.text)
 
     base_txt = _baseline_summary(baseline)
+    sys_prompt = _TRIAGE_SYSTEM_PROMPT + ("\n/no_think" if _triage_no_think_enabled() else "")
     cards: List[TriageCard] = []
     seen_keys: Set[Tuple[str, str, str]] = set()
 
@@ -229,7 +249,7 @@ def triage_document(
             else f"Document: {doc.doc_id} (type={doc.doc_type})"
         )
         messages: List[Message] = [
-            {"role": "system", "content": _TRIAGE_SYSTEM_PROMPT},
+            {"role": "system", "content": sys_prompt},
             {
                 "role": "user",
                 "content": (
@@ -367,16 +387,31 @@ def triage_room(
     docs: List[DocRecord],
     baseline: DealBaselineCard,
     lm: LMCallable,
+    *,
+    max_workers: Optional[int] = None,
 ) -> List[TriageCard]:
     """Triage all documents in a data room.
 
     Small rooms (<= 50 docs): scans every document completely.
     Large VDRs (> 50 docs): applies $0 Hop-0 regex trigger filter before calling `lm`.
+    Uses ThreadPoolExecutor concurrency (DEALROOM_CONCURRENCY, default 6) for real LMs
+    so vLLM continuous batching utilizes the GPU while preserving deterministic order.
     """
     use_trigger = len(docs) > SMALL_ROOM_THRESHOLD
-    all_cards: List[TriageCard] = []
-    for doc in docs:
-        all_cards.extend(
-            triage_document(doc, baseline, lm, _use_trigger_filter=use_trigger)
-        )
+    workers = _default_concurrency(lm, max_workers)
+    if workers <= 1 or len(docs) <= 1:
+        all_cards: List[TriageCard] = []
+        for doc in docs:
+            all_cards.extend(
+                triage_document(doc, baseline, lm, _use_trigger_filter=use_trigger)
+            )
+        return all_cards
+
+    def _run_one(d: DocRecord) -> List[TriageCard]:
+        return triage_document(d, baseline, lm, _use_trigger_filter=use_trigger)
+
+    all_cards = []
+    with ThreadPoolExecutor(max_workers=min(workers, len(docs))) as pool:
+        for doc_cards in pool.map(_run_one, docs):
+            all_cards.extend(doc_cards)
     return all_cards

@@ -112,10 +112,21 @@ def export_unified_trajectory(
             txt = str(item.get("content") or item.get("error") or "")
             is_err = etype in ("error", "parse_error")
             norm_kind = "error" if is_err else etype
-            # Strip raw <TOOL_CALL> tag from assistant thought display so reasoning stays readable
+            thinking_txt = str(item.get("thinking") or "").strip()
             display_txt = txt
-            if etype == "assistant" and "<TOOL_CALL>" in txt:
-                display_txt = txt.split("<TOOL_CALL>", 1)[0].strip() or "(invoking tool)"
+            if etype == "assistant":
+                from dealroom_harness.llm import split_thinking
+
+                inline_think, visible_txt = split_thinking(txt)
+                if inline_think and not thinking_txt:
+                    thinking_txt = inline_think
+                display_txt = visible_txt
+                # Strip raw <TOOL_CALL> tag from assistant thought display so reasoning stays readable
+                if "<TOOL_CALL>" in display_txt:
+                    display_txt = display_txt.split("<TOOL_CALL>", 1)[0].strip() or "(invoking tool)"
+            thinking_tokens = int(item.get("thinking_tokens") or 0)
+            if thinking_tokens <= 0 and thinking_txt:
+                thinking_tokens = max(1, (len(thinking_txt) + 3) // 4)
             _push(
                 {
                     "kind": norm_kind,
@@ -123,6 +134,8 @@ def export_unified_trajectory(
                     "turn": item.get("turn"),
                     "prompt_tokens": item.get("prompt_tokens"),
                     "completion_tokens": item.get("completion_tokens"),
+                    "thinking_tokens": thinking_tokens,
+                    "thinking": _clip(thinking_txt) if thinking_txt else "",
                     "tool": "",
                     "args": {},
                     "status": "error" if is_err else "ok",
@@ -131,6 +144,37 @@ def export_unified_trajectory(
                     "result_bytes": len(display_txt.encode("utf-8")),
                     "content": _clip(display_txt),
                     "preview": display_txt[:300],
+                }
+            )
+        elif etype == "compaction":
+            bt = int(item.get("before_tokens") or 0)
+            at = int(item.get("after_tokens") or 0)
+            mb = int(item.get("messages_before") or 0)
+            ma = int(item.get("messages_after") or 0)
+            budget = int(item.get("context_budget") or 0)
+            txt = str(item.get("content") or "")
+            summary_line = f"MHM-LRU compacted {bt:,} → {at:,} tok ({mb} → {ma} msgs, budget={budget:,})"
+            _push(
+                {
+                    "kind": "compaction",
+                    "source": "agent",
+                    "turn": item.get("turn"),
+                    "prompt_tokens": at,
+                    "completion_tokens": 0,
+                    "tool": "mhm_lru_compaction",
+                    "args": {
+                        "before_tokens": bt,
+                        "after_tokens": at,
+                        "messages_before": mb,
+                        "messages_after": ma,
+                        "context_budget": budget,
+                    },
+                    "status": "ok",
+                    "is_error": False,
+                    "duration_ms": 0.0,
+                    "result_bytes": len(txt.encode("utf-8")),
+                    "content": _clip(txt or summary_line),
+                    "preview": summary_line,
                 }
             )
         elif etype == "tool_call":
@@ -207,6 +251,7 @@ def export_unified_trajectory(
         "updated_at": _now_iso(),
         "step_count": len(unified),
         "reasoning_steps": sum(1 for e in unified if e["kind"] in ("assistant", "stage")),
+        "thinking_tokens": sum(int(e.get("thinking_tokens") or 0) for e in unified),
         "tool_calls": sum(1 for e in unified if e["kind"] == "tool_result"),
         "error_count": sum(1 for e in unified if e.get("is_error")),
         "total_duration_ms": round(sum(float(e.get("duration_ms") or 0.0) for e in unified), 2),

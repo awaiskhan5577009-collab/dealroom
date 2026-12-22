@@ -88,6 +88,7 @@ def run_cross_doc_qa(
     docs_by_id: Dict[str, DocRecord],
     lm: LMCallable,
     hop_budget: int = 3,
+    baseline_context: str = "",
 ) -> FindingRecord:
     from dealroom_harness.pipelines.cross_doc_qa import verify_cross_doc
 
@@ -98,6 +99,7 @@ def run_cross_doc_qa(
         docs_by_id,
         lm,
         hop_budget=hop_budget,
+        baseline_context=baseline_context,
     )
 
 
@@ -276,18 +278,39 @@ def run_solve_task(
     def _read_fn(doc_id: str, start_line: int = 1) -> DocWindow:
         return run_read_doc(room_index, doc_id, start_line=start_line)
 
-    findings: List[FindingRecord] = []
-    for q in questions:
-        findings.append(
-            run_cross_doc_qa(
-                q,
-                _search_fn,
-                _read_fn,
-                docs_by_id,
-                helper_lm,
-                hop_budget=3,
-            )
+    from concurrent.futures import ThreadPoolExecutor
+    import os as _os
+    from dealroom_harness.llm import ScriptedLM as _ScriptedLM
+
+    baseline_brief = _format_baseline_brief(baseline)
+    try:
+        qa_workers = 1 if isinstance(helper_lm, _ScriptedLM) else max(1, int(_os.environ.get("DEALROOM_CONCURRENCY", "6")))
+    except ValueError:
+        qa_workers = 6
+
+    def _run_qa(q: str) -> FindingRecord:
+        return run_cross_doc_qa(
+            q,
+            _search_fn,
+            _read_fn,
+            docs_by_id,
+            helper_lm,
+            hop_budget=3,
+            baseline_context=baseline_brief,
         )
+
+    findings: List[FindingRecord] = []
+    if qa_workers <= 1 or len(questions) <= 1:
+        for q in questions:
+            findings.append(_run_qa(q))
+    else:
+        with ThreadPoolExecutor(max_workers=min(qa_workers, len(questions))) as pool:
+            findings = list(pool.map(_run_qa, questions))
+    stage_events.append({
+        "stage": "cross_doc_qa",
+        "duration_ms": (_time.perf_counter() - t_st) * 1000.0,
+        "detail": f"Verified {len(questions)} cross-doc questions (workers={qa_workers}) -> {len(findings)} findings",
+    })
 
     final_findings = list(findings)
     transcript: List[Dict[str, Any]] = []

@@ -703,6 +703,72 @@ class TasksHandler(BaseHTTPRequestHandler):
                 self._send_json(HTTPStatus.OK, ev)
                 return
 
+            if path == "/api/llm/call":
+                from dealroom_harness.llm import DEFAULT_CACHE_DIR, split_thinking
+
+                key = (qs.get("key", [""])[0] or "").strip()
+                pt_q = qs.get("pt", [""])[0]
+                ct_q = qs.get("ct", [""])[0]
+                resp_dir = DEFAULT_CACHE_DIR / "responses"
+                found: Optional[Dict[str, Any]] = None
+                found_key = key
+
+                if key and len(key) >= 4:
+                    p = resp_dir / key[:2] / f"{key}.json"
+                    if p.is_file():
+                        try:
+                            found = json.loads(p.read_text(encoding="utf-8"))
+                        except Exception:
+                            found = None
+
+                if found is None and pt_q and ct_q and resp_dir.is_dir():
+                    try:
+                        want_pt = int(pt_q)
+                        want_ct = int(ct_q)
+                    except ValueError:
+                        want_pt, want_ct = -1, -1
+                    if want_pt >= 0 and want_ct >= 0:
+                        candidates = sorted(
+                            resp_dir.glob("*/*.json"),
+                            key=lambda x: x.stat().st_mtime,
+                            reverse=True,
+                        )[:250]
+                        for cand in candidates:
+                            try:
+                                d = json.loads(cand.read_text(encoding="utf-8"))
+                            except Exception:
+                                continue
+                            if (
+                                int(d.get("prompt_tokens") or -1) == want_pt
+                                and int(d.get("completion_tokens") or -1) == want_ct
+                            ):
+                                found = d
+                                found_key = cand.stem
+                                break
+
+                if found is None:
+                    self._send_json(HTTPStatus.NOT_FOUND, {"error": "Cached LLM response not found for this call."})
+                    return
+
+                raw_text = str(found.get("text") or "")
+                inline_think, visible = split_thinking(raw_text)
+                thinking = str(found.get("thinking") or "").strip() or inline_think
+                self._send_json(
+                    HTTPStatus.OK,
+                    {
+                        "cache_key": found_key,
+                        "model": found.get("model", ""),
+                        "tag": found.get("tag", ""),
+                        "prompt_tokens": int(found.get("prompt_tokens") or 0),
+                        "completion_tokens": int(found.get("completion_tokens") or 0),
+                        "reasoning_tokens": int(found.get("reasoning_tokens") or 0)
+                        or (max(1, (len(thinking) + 3) // 4) if thinking else 0),
+                        "thinking": thinking,
+                        "visible": visible,
+                    },
+                )
+                return
+
             if path == "/api/workers":
                 workers = DEFAULT_WORKER_POOL.list_workers()
                 queues = sorted({w["task_queue"] for w in workers if w.get("enabled", True)})
