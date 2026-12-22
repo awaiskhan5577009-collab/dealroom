@@ -11,6 +11,7 @@ import datetime as dt
 import hashlib
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.request
@@ -285,6 +286,29 @@ def ledger_total_usd(cache_dir: Optional[Path] = None) -> float:
     except OSError:
         return 0.0
     return total
+
+
+_THINK_BLOCK_RE = re.compile(r"<think>(.*?)</think>", re.DOTALL | re.IGNORECASE)
+_OPEN_THINK_RE = re.compile(r"<think>(.*)$", re.DOTALL | re.IGNORECASE)
+
+
+def split_thinking(text: str) -> Tuple[str, str]:
+    """Split `<think>...</think>` blocks from a model reply into `(thinking, visible)`."""
+    if not text or "<think>" not in text.lower():
+        return "", text or ""
+    thoughts: List[str] = []
+    for m in _THINK_BLOCK_RE.finditer(text):
+        chunk = m.group(1).strip()
+        if chunk:
+            thoughts.append(chunk)
+    visible = _THINK_BLOCK_RE.sub("", text)
+    open_m = _OPEN_THINK_RE.search(visible)
+    if open_m:
+        chunk = open_m.group(1).strip()
+        if chunk:
+            thoughts.append(chunk)
+        visible = visible[: open_m.start()]
+    return "\n\n".join(thoughts).strip(), visible.strip()
 
 
 def _append_ledger(cache_dir: Path, entry: Dict[str, Any]) -> None:

@@ -7,7 +7,7 @@ import re
 from typing import Any, Dict, List, Optional, Set, Tuple
 
 from dealroom_harness.data import verify_quote_in_text
-from dealroom_harness.llm import OutputTruncated
+from dealroom_harness.llm import OutputTruncated, split_thinking
 from dealroom_harness.types import DealBaselineCard, DocRecord, LMCallable, Message, TriageCard
 
 SMALL_ROOM_THRESHOLD = 50
@@ -68,7 +68,8 @@ _FENCE_RE = re.compile(r"```(?:json)?\s*(.*?)\s*```", re.DOTALL | re.IGNORECASE)
 def _extract_json_items(raw: str) -> Optional[List[Dict[str, Any]]]:
     if not raw or not raw.strip():
         return None
-    text = raw.strip()
+    _, visible = split_thinking(raw)
+    text = visible.strip() if visible.strip() else raw.strip()
     candidates = [text]
     for m in _FENCE_RE.finditer(text):
         candidates.insert(0, m.group(1).strip())
