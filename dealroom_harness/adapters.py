@@ -154,10 +154,17 @@ def run_agent_session(
 
 
 def _seed_findings_store(store: Any, findings: List[FindingRecord]) -> None:
-    """Populate a FindingsStore with initial Part 1 findings."""
+    """Populate a FindingsStore with initial Part 1 findings.
+
+    Clears placeholder default IDs (`""`, `"RF-00"`, `"CL-00"`) so FindingsStore
+    auto-assigns sequential IDs (`RF-01`, `RF-02`, ..., `CL-01`, `CL-02`, ...)
+    instead of overwriting the same `"RF-00"` slot on every upsert.
+    """
     for f in findings:
         if f.status == "unsubstantiated" or not (f.title or "").strip():
             continue
+        raw_id = (f.issue_id or "").strip()
+        seed_id = "" if raw_id in ("", "RF-00", "CL-00") else raw_id
         store.upsert_finding(
             title=f.title,
             category=f.category,
@@ -169,7 +176,7 @@ def _seed_findings_store(store: Any, findings: List[FindingRecord]) -> None:
             verified_quotes=f.verified_quotes,
             recommended_action=f.recommended_action,
             open_questions=f.open_questions,
-            issue_id=f.issue_id,
+            issue_id=seed_id,
             status=f.status,
         )
 
