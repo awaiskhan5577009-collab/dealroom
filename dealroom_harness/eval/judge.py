@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 import re
@@ -10,6 +11,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 from dealroom_harness.eval.checks import extract_deliverable_text
+from dealroom_harness.llm import ScriptedLM
 from dealroom_harness.types import CriterionSpec, CriterionVerdict, EvalAnswerKey, LMCallable
 
 MAX_DELIVERABLE_CHARS = 150_000
@@ -238,49 +240,64 @@ def judge_criteria(
     bsize = max(1, int(batch_size))
     trunc_exc = _get_output_truncated_exc()
     verdicts_by_id: Dict[str, CriterionVerdict] = {}
-
+    batch_jobs: List[Tuple[Tuple[str, ...], List[CriterionSpec]]] = []
     for deliv_key, group_criteria in groups.items():
         for start in range(0, len(group_criteria), bsize):
-            batch = group_criteria[start : start + bsize]
-            per_doc_budget = max(8_000, MAX_DELIVERABLE_CHARS // max(1, len(deliv_key)))
-            doc_sections: List[str] = []
-            for dname in deliv_key:
-                raw_text = text_cache.get(dname, "")
-                if not raw_text.strip():
-                    doc_sections.append(f"=== DELIVERABLE: {dname} ===\n(MISSING OR EMPTY)")
-                else:
-                    snippet = _excerpt_for_batch(raw_text, batch, per_doc_budget)
-                    doc_sections.append(f"=== DELIVERABLE: {dname} ===\n{snippet}")
+            batch_jobs.append((deliv_key, group_criteria[start : start + bsize]))
 
-            payload_criteria = [
-                {
-                    "id": c.id,
-                    "title": c.title,
-                    "match_criteria": c.match_criteria,
-                }
-                for c in batch
-            ]
-            user_prompt = (
-                "DELIVERABLES:\n\n"
-                + "\n\n".join(doc_sections)
-                + "\n\nCRITERIA TO GRADE (return JSON {\"verdicts\": [...]}):\n"
-                + json.dumps(payload_criteria, indent=2, ensure_ascii=False)
-            )
-            messages = [
-                {"role": "system", "content": SYSTEM_PROMPT},
-                {"role": "user", "content": user_prompt},
-            ]
+    def _grade_batch(job: Tuple[Tuple[str, ...], List[CriterionSpec]]) -> Dict[str, CriterionVerdict]:
+        deliv_key, batch = job
+        per_doc_budget = max(8_000, MAX_DELIVERABLE_CHARS // max(1, len(deliv_key)))
+        doc_sections: List[str] = []
+        for dname in deliv_key:
+            raw_text = text_cache.get(dname, "")
+            if not raw_text.strip():
+                doc_sections.append(f"=== DELIVERABLE: {dname} ===\n(MISSING OR EMPTY)")
+            else:
+                snippet = _excerpt_for_batch(raw_text, batch, per_doc_budget)
+                doc_sections.append(f"=== DELIVERABLE: {dname} ===\n{snippet}")
 
+        payload_criteria = [
+            {
+                "id": c.id,
+                "title": c.title,
+                "match_criteria": c.match_criteria,
+            }
+            for c in batch
+        ]
+        user_prompt = (
+            "DELIVERABLES:\n\n"
+            + "\n\n".join(doc_sections)
+            + "\n\nCRITERIA TO GRADE (return JSON {\"verdicts\": [...]}):\n"
+            + json.dumps(payload_criteria, indent=2, ensure_ascii=False)
+        )
+        messages = [
+            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "user", "content": user_prompt},
+        ]
+
+        raw_reply = ""
+        try:
+            raw_reply = judge_lm(messages)
+        except trunc_exc as exc:
+            raw_reply = str(getattr(exc, "text", "") or "")
+        except Exception:
             raw_reply = ""
-            try:
-                raw_reply = judge_lm(messages)
-            except trunc_exc as exc:
-                raw_reply = str(getattr(exc, "text", "") or "")
-            except Exception:
-                raw_reply = ""
 
-            batch_verdicts = _parse_batch_reply(raw_reply, batch)
-            verdicts_by_id.update(batch_verdicts)
+        return _parse_batch_reply(raw_reply, batch)
+
+    try:
+        judge_workers = 1 if isinstance(judge_lm, ScriptedLM) else max(1, int(os.environ.get("DEALROOM_CONCURRENCY", "6")))
+    except ValueError:
+        judge_workers = 6
+
+    if judge_workers <= 1 or len(batch_jobs) <= 1:
+        for job in batch_jobs:
+            verdicts_by_id.update(_grade_batch(job))
+    else:
+        with ThreadPoolExecutor(max_workers=min(judge_workers, len(batch_jobs))) as pool:
+            for batch_verdicts in pool.map(_grade_batch, batch_jobs):
+                verdicts_by_id.update(batch_verdicts)
 
     return [verdicts_by_id[c.id] for c in selected]
 

@@ -157,7 +157,49 @@ class WorkerPoolRegistry:
         )
         tmp.replace(self.registry_path)
 
-    def _compute_live_status(self, w: Dict[str, Any]) -> Dict[str, Any]:
+    def _latest_ledger_activity(self) -> Dict[str, Tuple[float, str, int]]:
+        """Read tail of .lm_cache/ledger.jsonl to infer live worker activity by model name."""
+        # Only infer from global ledger when using the default workers registry (keeps unit tests isolated)
+        if self.base_dir != DEFAULT_WORKERS_DIR:
+            return {}
+        ledger_path = REPO_ROOT / ".lm_cache" / "ledger.jsonl"
+        if not ledger_path.is_file():
+            return {}
+        try:
+            with ledger_path.open("rb") as fh:
+                fh.seek(0, 2)
+                size = fh.tell()
+                fh.seek(max(0, size - 32_768))
+                tail_lines = fh.read().decode("utf-8", errors="replace").splitlines()[-80:]
+        except OSError:
+            return {}
+        out: Dict[str, Tuple[float, str, int]] = {}
+        for line in tail_lines:
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                rec = json.loads(line)
+                model = str(rec.get("model") or "").strip().lower()
+                ts_str = str(rec.get("timestamp") or "").strip()
+                if not model or not ts_str:
+                    continue
+                iso = ts_str.replace("Z", "+00:00")
+                epoch = dt.datetime.fromisoformat(iso).timestamp()
+                prev_ep, prev_ts, cnt = out.get(model, (0.0, "", 0))
+                if epoch >= prev_ep:
+                    out[model] = (epoch, ts_str[:19] + "Z (ledger)", cnt + 1)
+                else:
+                    out[model] = (prev_ep, prev_ts, cnt + 1)
+            except Exception:
+                continue
+        return out
+
+    def _compute_live_status(
+        self,
+        w: Dict[str, Any],
+        ledger_activity: Optional[Dict[str, Tuple[float, str, int]]] = None,
+    ) -> Dict[str, Any]:
         out = dict(w)
         if not out.get("enabled", True):
             out["status"] = "drained"
@@ -166,22 +208,39 @@ class WorkerPoolRegistry:
             out["status"] = "online"
             return out
         hb = float(out.get("last_heartbeat_epoch") or 0.0)
+        # Also infer liveness from recent .lm_cache/ledger.jsonl activity for this worker's models
+        if ledger_activity:
+            model_keys = [str(out.get("model") or "").strip().lower()] + [
+                str(m).strip().lower() for m in (out.get("alt_models") or [])
+            ]
+            for mk in model_keys:
+                if mk and mk in ledger_activity:
+                    ep, ts_label, recent_cnt = ledger_activity[mk]
+                    if ep > hb:
+                        hb = ep
+                        out["last_heartbeat"] = ts_label
+                        out["last_heartbeat_epoch"] = ep
+                        if int(out.get("batches_completed") or 0) == 0:
+                            out["batches_completed"] = recent_cnt
+                    break
         if hb <= 0.0:
             out["status"] = "configured"
-        elif time.time() - hb <= HEARTBEAT_STALE_SEC:
+        elif time.time() - hb <= max(HEARTBEAT_STALE_SEC, 300.0):
             out["status"] = "online"
         else:
             out["status"] = "stale"
         return out
 
     def list_workers(self) -> List[Dict[str, Any]]:
+        activity = self._latest_ledger_activity()
         with self._lock:
-            return [self._compute_live_status(w) for w in self._workers.values()]
+            return [self._compute_live_status(w, activity) for w in self._workers.values()]
 
     def get_worker(self, worker_id: str) -> Optional[Dict[str, Any]]:
+        activity = self._latest_ledger_activity()
         with self._lock:
             w = self._workers.get(worker_id)
-            return self._compute_live_status(w) if w else None
+            return self._compute_live_status(w, activity) if w else None
 
     def upsert_worker(self, payload: Dict[str, Any]) -> Dict[str, Any]:
         wid = str(payload.get("worker_id") or "").strip()

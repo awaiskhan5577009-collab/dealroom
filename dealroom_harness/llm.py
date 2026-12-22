@@ -12,6 +12,7 @@ import hashlib
 import json
 import os
 import re
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -288,12 +289,16 @@ def ledger_total_usd(cache_dir: Optional[Path] = None) -> float:
     return total
 
 
+_LEDGER_LOCK = threading.Lock()
 _THINK_BLOCK_RE = re.compile(r"<think>(.*?)</think>", re.DOTALL | re.IGNORECASE)
 _OPEN_THINK_RE = re.compile(r"<think>(.*)$", re.DOTALL | re.IGNORECASE)
 
 
 def split_thinking(text: str) -> Tuple[str, str]:
-    """Split `<think>...</think>` blocks from a model reply into `(thinking, visible)`."""
+    """Split `<think>...</think>` blocks from a model reply into `(thinking, visible)`.
+
+    Handles both closed `<think>...</think>` tags and unclosed `<think>...` (e.g., on truncation).
+    """
     if not text or "<think>" not in text.lower():
         return "", text or ""
     thoughts: List[str] = []
@@ -302,6 +307,7 @@ def split_thinking(text: str) -> Tuple[str, str]:
         if chunk:
             thoughts.append(chunk)
     visible = _THINK_BLOCK_RE.sub("", text)
+    # Handle truncated unclosed <think>...
     open_m = _OPEN_THINK_RE.search(visible)
     if open_m:
         chunk = open_m.group(1).strip()
@@ -314,8 +320,10 @@ def split_thinking(text: str) -> Tuple[str, str]:
 def _append_ledger(cache_dir: Path, entry: Dict[str, Any]) -> None:
     path = _ledger_path(cache_dir)
     path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("a", encoding="utf-8") as fh:
-        fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
+    line = json.dumps(entry, ensure_ascii=False) + "\n"
+    with _LEDGER_LOCK:
+        with path.open("a", encoding="utf-8") as fh:
+            fh.write(line)
 
 
 class ScriptedLM:
@@ -393,6 +401,7 @@ class LM:
         completion_tokens: int,
         reasoning_tokens: int,
         cost_usd: float,
+        thinking: str = "",
     ) -> None:
         path = self._response_cache_path(key)
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -402,6 +411,7 @@ class LM:
             "max_tokens": self.max_tokens,
             "tag": self.tag,
             "text": text,
+            "thinking": thinking,
             "prompt_tokens": prompt_tokens,
             "completion_tokens": completion_tokens,
             "reasoning_tokens": reasoning_tokens,
@@ -493,15 +503,27 @@ class LM:
         completion_tokens = int(usage.get("completion_tokens") or 0)
         details = usage.get("completion_tokens_details") or {}
         reasoning_tokens = int(details.get("reasoning_tokens") or 0)
+
+        native_thinking = str(message.get("reasoning_content") or message.get("reasoning") or "").strip()
+        inline_thinking, _visible = split_thinking(text)
+        thinking_text = native_thinking or inline_thinking
+        if reasoning_tokens <= 0 and thinking_text:
+            # Estimate thinking tokens when server (e.g., vLLM without --reasoning-parser) omits reasoning_tokens
+            reasoning_tokens = max(1, (len(thinking_text) + 3) // 4)
+            if completion_tokens > 0:
+                reasoning_tokens = min(reasoning_tokens, completion_tokens)
+
         cost_usd = _estimate_cost_usd(self.model, prompt_tokens, completion_tokens, usage)
 
         entry = {
             "timestamp": dt.datetime.now(dt.timezone.utc).isoformat(),
+            "cache_key": key,
             "model": self.model,
             "tag": self.tag,
             "prompt_tokens": prompt_tokens,
             "completion_tokens": completion_tokens,
             "reasoning_tokens": reasoning_tokens,
+            "has_thinking": bool(thinking_text),
             "finish_reason": finish_reason,
             "cost_usd": round(cost_usd, 8),
             "elapsed_sec": round(elapsed, 3),
@@ -524,6 +546,7 @@ class LM:
             completion_tokens=completion_tokens,
             reasoning_tokens=reasoning_tokens,
             cost_usd=cost_usd,
+            thinking=thinking_text,
         )
         return text
 

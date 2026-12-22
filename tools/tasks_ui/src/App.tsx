@@ -110,6 +110,7 @@ interface McpTrajectorySummary {
   updated_at: string
   step_count: number
   reasoning_steps?: number
+  thinking_tokens?: number
   tool_calls?: number
   error_count: number
   total_duration_ms: number
@@ -122,11 +123,13 @@ interface McpTrajectoryEvent {
   step: number
   ts: string
   run_id: string
-  kind?: 'stage' | 'user' | 'assistant' | 'tool_call' | 'tool_result' | 'error'
+  kind?: 'stage' | 'user' | 'assistant' | 'compaction' | 'tool_call' | 'tool_result' | 'error'
   source?: string
   turn?: number | null
   prompt_tokens?: number | null
   completion_tokens?: number | null
+  thinking_tokens?: number | null
+  thinking?: string
   req_id?: unknown
   tool: string
   args: Record<string, unknown>
@@ -167,13 +170,27 @@ interface WorkerProfile {
 
 interface LedgerEntry {
   timestamp: string
+  cache_key?: string
   model: string
   tag: string
   prompt_tokens: number
   completion_tokens: number
+  reasoning_tokens?: number
+  has_thinking?: boolean
   finish_reason: string
   cost_usd: number
   elapsed_sec: number
+}
+
+interface LlmCallDetail {
+  cache_key: string
+  model: string
+  tag: string
+  prompt_tokens: number
+  completion_tokens: number
+  reasoning_tokens: number
+  thinking: string
+  visible: string
 }
 
 interface EvalRunRecord {
@@ -217,7 +234,7 @@ export default function App() {
   const [maxBudgetUsd, setMaxBudgetUsd] = useState(1.5)
   const [useTriggerFilter, setUseTriggerFilter] = useState(true)
   const [dryRun, setDryRun] = useState(true)
-  const [modelName, setModelName] = useState('accounts/fireworks/models/qwen3-30b-a3b')
+  const [modelName, setModelName] = useState('Qwen/Qwen3-32B-AWQ')
   const [taskQueue, setTaskQueue] = useState('dealroom-triage')
 
   // Worker Pool (Colab / Temporal) state
@@ -237,6 +254,28 @@ export default function App() {
   const [activeEval, setActiveEval] = useState<EvalRunRecord | null>(null)
   const [recentLedger, setRecentLedger] = useState<LedgerEntry[]>([])
   const [evalStarting, setEvalStarting] = useState<boolean>(false)
+  const [expandedLedgerKey, setExpandedLedgerKey] = useState<string>('')
+  const [ledgerDetailCache, setLedgerDetailCache] = useState<Record<string, LlmCallDetail | { error: string }>>({})
+
+  const toggleLedgerCall = async (le: LedgerEntry, rowKey: string) => {
+    if (expandedLedgerKey === rowKey) {
+      setExpandedLedgerKey('')
+      return
+    }
+    setExpandedLedgerKey(rowKey)
+    if (ledgerDetailCache[rowKey]) return
+    const params = new URLSearchParams()
+    if (le.cache_key) params.set('key', le.cache_key)
+    params.set('pt', String(le.prompt_tokens))
+    params.set('ct', String(le.completion_tokens))
+    try {
+      const r = await fetch(`/api/llm/call?${params.toString()}`)
+      const data = await r.json()
+      setLedgerDetailCache((prev) => ({ ...prev, [rowKey]: r.ok ? data : { error: data.error || 'Not found in cache' } }))
+    } catch (err) {
+      setLedgerDetailCache((prev) => ({ ...prev, [rowKey]: { error: String(err) } }))
+    }
+  }
 
   const [estimate, setEstimate] = useState<EstimateResult | null>(null)
   const [estimating, setEstimating] = useState(false)
@@ -796,8 +835,10 @@ export default function App() {
                         />
                       </div>
                       <div className="field">
-                        <label>Model (Fireworks / DeepSeek)</label>
+                        <label>Model (Colab A100 / Fireworks / DeepSeek)</label>
                         <select value={modelName} onChange={(e) => setModelName(e.target.value)}>
+                          <option value="Qwen/Qwen3-32B-AWQ">colab a100 vllm / Qwen3-32B-AWQ ($0.00)</option>
+                          <option value="Qwen3-Next-80B-A3B-Instruct-Q4_K_M.gguf">colab high-ram llama.cpp / Qwen3-80B-A3B ($0.00)</option>
                           <option value="accounts/fireworks/models/qwen3-30b-a3b">fireworks / qwen3-30b-a3b ($0.15/$0.60)</option>
                           <option value="accounts/fireworks/models/qwen3-32b">fireworks / qwen3-32b ($0.20/$0.60)</option>
                           <option value="accounts/fireworks/models/qwen3-235b-a22b">fireworks / qwen3-235b-a22b ($0.22/$0.88)</option>
@@ -1046,18 +1087,88 @@ export default function App() {
                   {recentLedger.length > 0 && (
                     <div className="card">
                       <div className="section-title">
-                        <span>Live LLM Call Stream (.lm_cache/ledger.jsonl — last {recentLedger.length} calls)</span>
+                        <span>Live LLM Call Stream (.lm_cache/ledger.jsonl — click any row to inspect &lt;think&gt; + reply)</span>
                       </div>
                       <div className="events-log">
-                        {recentLedger.map((le, i) => (
-                          <div key={i}>
-                            <span style={{ color: '#64748b' }}>{le.timestamp.slice(11, 19)}</span>{' '}
-                            <span style={{ color: '#38bdf8' }}>{le.model}</span>{' '}
-                            <span style={{ color: '#a78bfa' }}>[{le.tag}]</span>{' '}
-                            <span>{le.prompt_tokens}→{le.completion_tokens} tok</span>{' '}
-                            <span style={{ color: '#34d399' }}>{le.elapsed_sec.toFixed(1)}s</span>
-                          </div>
-                        ))}
+                        {recentLedger.map((le, i) => {
+                          const rowKey = `${le.timestamp}-${le.prompt_tokens}-${le.completion_tokens}-${i}`
+                          const isOpen = expandedLedgerKey === rowKey
+                          const detailObj = ledgerDetailCache[rowKey]
+                          return (
+                            <div key={rowKey} style={{ marginBottom: isOpen ? 8 : 2 }}>
+                              <div
+                                onClick={() => toggleLedgerCall(le, rowKey)}
+                                style={{
+                                  cursor: 'pointer',
+                                  padding: '3px 4px',
+                                  borderRadius: 4,
+                                  background: isOpen ? '#172033' : 'transparent',
+                                }}
+                                title="Click to inspect <think>...</think> and final reply"
+                              >
+                                <span style={{ color: '#38bdf8', marginRight: 6 }}>{isOpen ? '▼' : '▶'}</span>
+                                <span style={{ color: '#64748b' }}>{le.timestamp.slice(11, 19)}</span>{' '}
+                                <span style={{ color: '#38bdf8' }}>{le.model}</span>{' '}
+                                <span style={{ color: '#a78bfa' }}>[{le.tag}]</span>{' '}
+                                <span>{le.prompt_tokens}→{le.completion_tokens} tok</span>{' '}
+                                {le.reasoning_tokens && le.reasoning_tokens > 0 ? (
+                                  <span style={{ color: '#c084fc', fontWeight: 600 }}>(think: {le.reasoning_tokens}) </span>
+                                ) : null}
+                                <span style={{ color: '#34d399' }}>{le.elapsed_sec.toFixed(1)}s</span>
+                              </div>
+                              {isOpen && (
+                                <div
+                                  style={{
+                                    marginTop: 4,
+                                    marginLeft: 16,
+                                    padding: 10,
+                                    background: '#0b0f17',
+                                    border: '1px solid #24304a',
+                                    borderRadius: 6,
+                                  }}
+                                >
+                                  {!detailObj ? (
+                                    <div style={{ color: '#94a3b8', fontSize: 11 }}>Loading cached response...</div>
+                                  ) : 'error' in detailObj ? (
+                                    <div style={{ color: '#f87171', fontSize: 11 }}>{detailObj.error}</div>
+                                  ) : (
+                                    <>
+                                      {detailObj.thinking ? (
+                                        <div style={{ marginBottom: 10 }}>
+                                          <div style={{ fontSize: 11, fontWeight: 600, color: '#c084fc', marginBottom: 4 }}>
+                                            Thinking (&lt;think&gt;...&lt;/think&gt; · {detailObj.reasoning_tokens} tok)
+                                          </div>
+                                          <pre
+                                            className="manifest-pre"
+                                            style={{
+                                              maxHeight: 240,
+                                              overflowY: 'auto',
+                                              color: '#d8b4fe',
+                                              borderColor: '#4c1d95',
+                                              background: '#111022',
+                                            }}
+                                          >
+                                            {detailObj.thinking}
+                                          </pre>
+                                        </div>
+                                      ) : (
+                                        <div style={{ fontSize: 11, color: '#64748b', marginBottom: 6 }}>
+                                          (No &lt;think&gt; block — /no_think or direct reply)
+                                        </div>
+                                      )}
+                                      <div style={{ fontSize: 11, fontWeight: 600, color: '#94a3b8', marginBottom: 4 }}>
+                                        Final Reply
+                                      </div>
+                                      <pre className="manifest-pre" style={{ maxHeight: 220, overflowY: 'auto' }}>
+                                        {detailObj.visible}
+                                      </pre>
+                                    </>
+                                  )}
+                                </div>
+                              )}
+                            </div>
+                          )
+                        })}
                       </div>
                     </div>
                   )}
@@ -1186,6 +1297,11 @@ export default function App() {
                         {typeof trajectoryDetail.reasoning_steps === 'number' && (
                           <span>Reasoning/Stages: <strong>{trajectoryDetail.reasoning_steps}</strong></span>
                         )}
+                        {typeof trajectoryDetail.thinking_tokens === 'number' && trajectoryDetail.thinking_tokens > 0 && (
+                          <span style={{ color: '#c084fc' }}>
+                            Thinking Tokens: <strong>{trajectoryDetail.thinking_tokens.toLocaleString()}</strong>
+                          </span>
+                        )}
                         {typeof trajectoryDetail.tool_calls === 'number' && (
                           <span>Tool Calls: <strong>{trajectoryDetail.tool_calls}</strong></span>
                         )}
@@ -1205,11 +1321,28 @@ export default function App() {
                         {trajectoryDetail.events.map((ev) => {
                           const kind = ev.kind || 'tool_result'
                           const isOpen = !!expandedSteps[ev.step]
-                          const bodyText = ev.content || ev.result_text || ev.preview || ev.result_preview || ''
+                          const rawBody = ev.content || ev.result_text || ev.preview || ev.result_preview || ''
+                          let thinkingText = ev.thinking || ''
+                          let bodyText = rawBody
+                          if (!thinkingText && kind === 'assistant' && /<think>/i.test(rawBody)) {
+                            const matches = Array.from(rawBody.matchAll(/<think>([\s\S]*?)<\/think>/gi))
+                            if (matches.length > 0) {
+                              thinkingText = matches.map((m) => m[1].trim()).filter(Boolean).join('\n\n')
+                              bodyText = rawBody.replace(/<think>[\s\S]*?<\/think>/gi, '').trim()
+                            }
+                          }
+                          const thinkToks =
+                            ev.thinking_tokens && ev.thinking_tokens > 0
+                              ? ev.thinking_tokens
+                              : thinkingText
+                              ? Math.max(1, Math.ceil(thinkingText.length / 4))
+                              : 0
                           const previewText =
                             kind === 'tool_result'
                               ? JSON.stringify(ev.args || {}).slice(0, 110)
-                              : bodyText.replace(/\s+/g, ' ').slice(0, 130)
+                              : kind === 'compaction'
+                              ? (ev.preview || bodyText).replace(/\s+/g, ' ').slice(0, 130)
+                              : (bodyText || thinkingText).replace(/\s+/g, ' ').slice(0, 130)
                           const kindBadgeClass =
                             kind === 'stage'
                               ? 'vdr'
@@ -1217,7 +1350,7 @@ export default function App() {
                               ? 'accent'
                               : kind === 'error'
                               ? 'err'
-                              : kind === 'user'
+                              : kind === 'user' || kind === 'compaction'
                               ? 'warn'
                               : 'small'
                           const kindLabel =
@@ -1225,6 +1358,8 @@ export default function App() {
                               ? `${ev.source === 'mcp' ? 'MCP' : 'TOOL'}: ${ev.tool}`
                               : kind === 'stage'
                               ? `STAGE: ${ev.tool}`
+                              : kind === 'compaction'
+                              ? 'COMPACTION'
                               : kind.toUpperCase()
                           return (
                             <div key={ev.step} className={`traj-step kind-${kind} ${ev.is_error ? 'err' : ''}`}>
@@ -1235,6 +1370,11 @@ export default function App() {
                                   <span className="traj-args-preview">{previewText}</span>
                                 </span>
                                 <span className="traj-step-right">
+                                  {thinkToks > 0 && (
+                                    <span className="badge vdr" title="Chain-of-thought thinking tokens">
+                                      think {thinkToks} tok
+                                    </span>
+                                  )}
                                   {ev.prompt_tokens ? (
                                     <span style={{ color: '#94a3b8', fontSize: 11 }}>
                                       {ev.prompt_tokens}→{ev.completion_tokens ?? 0} tok
@@ -1254,6 +1394,41 @@ export default function App() {
                               </button>
                               {isOpen && (
                                 <div className="traj-step-body">
+                                  {thinkingText && (
+                                    <details
+                                      style={{
+                                        marginBottom: 10,
+                                        background: '#111022',
+                                        border: '1px solid #4c1d95',
+                                        borderRadius: 6,
+                                        padding: '8px 10px',
+                                      }}
+                                    >
+                                      <summary
+                                        style={{
+                                          cursor: 'pointer',
+                                          fontSize: 11,
+                                          fontWeight: 600,
+                                          color: '#c084fc',
+                                          userSelect: 'none',
+                                        }}
+                                      >
+                                        Thinking Process ({thinkToks.toLocaleString()} tokens) — click to expand
+                                      </summary>
+                                      <pre
+                                        className="manifest-pre"
+                                        style={{
+                                          marginTop: 8,
+                                          maxHeight: 280,
+                                          overflowY: 'auto',
+                                          color: '#d8b4fe',
+                                          borderColor: '#3b0764',
+                                        }}
+                                      >
+                                        {thinkingText}
+                                      </pre>
+                                    </details>
+                                  )}
                                   {kind === 'tool_result' && (
                                     <>
                                       <div className="traj-sub-label">
@@ -1267,6 +1442,8 @@ export default function App() {
                                   <div className="traj-sub-label">
                                     {kind === 'assistant'
                                       ? 'Agent Reasoning / Reply'
+                                      : kind === 'compaction'
+                                      ? 'Post-Compaction Context Window (What Survived)'
                                       : kind === 'stage'
                                       ? 'Pipeline Stage Output'
                                       : kind === 'user'
