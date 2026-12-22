@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import time
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
@@ -798,6 +799,7 @@ class MemorySession:
             self.transcript.append({"event": "tool_call", "turn": turn, "name": call.name, "args": call.args})
 
             # 1. Deny rules ALWAYS execute BEFORE user approval
+            t_tool0 = time.perf_counter()
             deny_reason = self._check_deny_rules(call)
             if deny_reason:
                 result = ToolResult(status="denied", content=deny_reason)
@@ -820,6 +822,7 @@ class MemorySession:
                 else:
                     result = self.registry.execute(call.name, call.args)
 
+            tool_ms = round((time.perf_counter() - t_tool0) * 1000.0, 2)
             clipped = clip_tool_result(result.content, self.config.context_budget)
             self.transcript.append(
                 {
@@ -827,6 +830,7 @@ class MemorySession:
                     "turn": turn,
                     "name": call.name,
                     "status": result.status,
+                    "duration_ms": tool_ms,
                     "content": result.content,
                 }
             )

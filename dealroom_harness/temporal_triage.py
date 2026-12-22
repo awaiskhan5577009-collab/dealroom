@@ -52,8 +52,8 @@ class TriageWorkflowConfig:
     dry_run: bool = True  # Safe default: simulates per-batch cost/latency without spending tokens
     input_usd_per_mtok: float = 0.15
     output_usd_per_mtok: float = 0.60
-    model: str = "openai/gpt-4.1-mini"
-    temporal_address: str = "localhost:7233"
+    model: str = "accounts/fireworks/models/qwen3-30b-a3b"
+    temporal_address: str = "quickstart-dougchang-c1d4bacb.jqhur.tmprl.cloud:7233"
     task_queue: str = "dealroom-triage"
 
 
@@ -217,6 +217,7 @@ def _execute_one_batch_sync(
     dry_run: bool = True,
     baseline: Optional[DealBaselineCard] = None,
     lm: Optional[LMCallable] = None,
+    model: Optional[str] = None,
     candidate_meta: Optional[Dict[str, Dict[str, Any]]] = None,
 ) -> Dict[str, Any]:
     """Run one triage batch (dry-run simulation or real LM execution)."""
@@ -256,7 +257,7 @@ def _execute_one_batch_sync(
         from dealroom_harness.llm import LM, ledger_total_usd
 
         cost_before = ledger_total_usd()
-        active_lm = LM("aux", tag=f"triage/batch-{batch_id}")
+        active_lm = LM(model or "aux", tag=f"triage/batch-{batch_id}")
 
     cards, processed = triage_batch(
         active_docs,
@@ -565,6 +566,7 @@ class LocalTemporalRunner:
                             dry_run=config.dry_run,
                             baseline=baseline,
                             lm=lm,
+                            model=config.model,
                             candidate_meta=cand_meta,
                         )
                         with self._lock:

@@ -101,7 +101,106 @@ interface EstimateResult {
   est_usd: number
 }
 
-type TabKey = 'triage' | 'manifest' | 'rubric'
+interface McpTrajectorySummary {
+  run_id: string
+  trajectory_type?: 'full_reasoning' | 'mcp_wire'
+  label: string
+  client_name: string
+  started_at: string
+  updated_at: string
+  step_count: number
+  reasoning_steps?: number
+  tool_calls?: number
+  error_count: number
+  total_duration_ms: number
+  tools_used: string[]
+  run_dir: string
+  trajectory_file: string
+}
+
+interface McpTrajectoryEvent {
+  step: number
+  ts: string
+  run_id: string
+  kind?: 'stage' | 'user' | 'assistant' | 'tool_call' | 'tool_result' | 'error'
+  source?: string
+  turn?: number | null
+  prompt_tokens?: number | null
+  completion_tokens?: number | null
+  req_id?: unknown
+  tool: string
+  args: Record<string, unknown>
+  status?: string
+  duration_ms: number
+  is_error: boolean
+  result_bytes: number
+  preview?: string
+  content?: string
+  result_preview?: string
+  result_text?: string
+}
+
+interface McpTrajectoryDetail extends McpTrajectorySummary {
+  events: McpTrajectoryEvent[]
+}
+
+interface WorkerProfile {
+  worker_id: string
+  name: string
+  runtime: 'vllm' | 'llama.cpp' | 'api' | string
+  hardware: string
+  model: string
+  alt_models: string[]
+  task_queue: string
+  endpoint_url: string
+  max_concurrency: number
+  enabled: boolean
+  temporal_address: string
+  temporal_namespace: string
+  status: 'online' | 'configured' | 'stale' | 'drained' | string
+  last_heartbeat: string | null
+  vram_gb: number | null
+  ram_gb: number | null
+  batches_completed: number
+  notes: string
+}
+
+interface LedgerEntry {
+  timestamp: string
+  model: string
+  tag: string
+  prompt_tokens: number
+  completion_tokens: number
+  finish_reason: string
+  cost_usd: number
+  elapsed_sec: number
+}
+
+interface EvalRunRecord {
+  run_id: string
+  task_slug: string
+  task_id: string
+  status: 'running' | 'completed' | 'failed' | string
+  mode?: string
+  eval_slice?: number | null
+  checks_passed: number
+  checks_total: number
+  summary?: {
+    total?: number
+    passed?: number
+    pass_rate?: number
+    issue_recall?: { passed: number; total: number }
+    distractor_precision?: { passed: number; total: number }
+  }
+  verdicts?: Array<{ id: string; title: string; passed: boolean; evidence: string; reason: string }>
+  checks?: Array<{ name: string; passed: boolean; detail: string }>
+  new_usd?: number
+  elapsed_seconds?: number
+  error?: string
+  recent_ledger?: LedgerEntry[]
+}
+
+type TabKey = 'triage' | 'manifest' | 'rubric' | 'trajectory' | 'workers'
 
 export default function App() {
   const [tasks, setTasks] = useState<TaskSummary[]>([])
@@ -118,7 +217,26 @@ export default function App() {
   const [maxBudgetUsd, setMaxBudgetUsd] = useState(1.5)
   const [useTriggerFilter, setUseTriggerFilter] = useState(true)
   const [dryRun, setDryRun] = useState(true)
-  const [modelName, setModelName] = useState('openai/gpt-4.1-mini')
+  const [modelName, setModelName] = useState('accounts/fireworks/models/qwen3-30b-a3b')
+  const [taskQueue, setTaskQueue] = useState('dealroom-triage')
+
+  // Worker Pool (Colab / Temporal) state
+  const [workers, setWorkers] = useState<WorkerProfile[]>([])
+  const [bootstrapScript, setBootstrapScript] = useState<{ worker_id: string; script: string } | null>(null)
+  const [copiedId, setCopiedId] = useState<string>('')
+  const [newWorkerId, setNewWorkerId] = useState('')
+  const [newWorkerRuntime, setNewWorkerRuntime] = useState<'vllm' | 'llama.cpp' | 'api'>('vllm')
+  const [newWorkerModel, setNewWorkerModel] = useState('Qwen/Qwen3-32B-AWQ')
+  const [newWorkerQueue, setNewWorkerQueue] = useState('llm-colab-a100')
+  const [newTemporalAddr, setNewTemporalAddr] = useState('quickstart-dougchang-c1d4bacb.jqhur.tmprl.cloud:7233')
+
+  // Live Solve & Eval state
+  const [evalSlice, setEvalSlice] = useState<number>(10)
+  const [evalUseAgent, setEvalUseAgent] = useState<boolean>(true)
+  const [evalRuns, setEvalRuns] = useState<EvalRunRecord[]>([])
+  const [activeEval, setActiveEval] = useState<EvalRunRecord | null>(null)
+  const [recentLedger, setRecentLedger] = useState<LedgerEntry[]>([])
+  const [evalStarting, setEvalStarting] = useState<boolean>(false)
 
   const [estimate, setEstimate] = useState<EstimateResult | null>(null)
   const [estimating, setEstimating] = useState(false)
@@ -126,6 +244,14 @@ export default function App() {
   const [manifestLoading, setManifestLoading] = useState(false)
   const [manifestData, setManifestData] = useState<{ compact_markdown: string; estimated_tokens: number; from_cache: boolean } | null>(null)
   const [errMsg, setErrMsg] = useState<string>('')
+
+  // MCP Trajectory state
+  const [trajectories, setTrajectories] = useState<McpTrajectorySummary[]>([])
+  const [selectedRunId, setSelectedRunId] = useState<string>('')
+  const [trajectoryDetail, setTrajectoryDetail] = useState<McpTrajectoryDetail | null>(null)
+  const [livePoll, setLivePoll] = useState<boolean>(true)
+  const [demoRunning, setDemoRunning] = useState<boolean>(false)
+  const [expandedSteps, setExpandedSteps] = useState<Record<number, boolean>>({})
 
   const loadTasks = useCallback(async () => {
     const res = await fetch('/api/tasks')
@@ -229,6 +355,7 @@ export default function App() {
           use_trigger_filter: useTriggerFilter,
           dry_run: dryRun,
           model: modelName,
+          task_queue: taskQueue,
         }),
       })
       const data = await res.json()
@@ -268,6 +395,236 @@ export default function App() {
     } finally {
       setManifestLoading(false)
     }
+  }
+
+  const loadTrajectories = useCallback(async (preferredRunId?: string) => {
+    try {
+      const res = await fetch('/api/mcp/trajectories')
+      const data = await res.json()
+      const list: McpTrajectorySummary[] = data.trajectories || []
+      setTrajectories(list)
+      const targetId = preferredRunId || selectedRunId || (list[0]?.run_id ?? '')
+      if (targetId && targetId !== selectedRunId) {
+        setSelectedRunId(targetId)
+      }
+      if (targetId) {
+        const dRes = await fetch(`/api/mcp/trajectories/${encodeURIComponent(targetId)}`)
+        if (dRes.ok) {
+          setTrajectoryDetail(await dRes.json())
+        }
+      }
+    } catch {
+      // ignore transient poll errors
+    }
+  }, [selectedRunId])
+
+  const loadWorkers = useCallback(async () => {
+    try {
+      const res = await fetch('/api/workers')
+      if (!res.ok) return
+      const data = await res.json()
+      setWorkers(data.workers || [])
+    } catch {
+      // ignore transient errors
+    }
+  }, [])
+
+  useEffect(() => {
+    loadTrajectories()
+    loadWorkers()
+  }, [loadTrajectories, loadWorkers])
+
+  const updateWorkerField = async (w: WorkerProfile, patch: Partial<WorkerProfile>) => {
+    try {
+      const res = await fetch('/api/workers', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...w, ...patch }),
+      })
+      const data = await res.json()
+      if (res.ok && data.workers) setWorkers(data.workers)
+    } catch (e) {
+      setErrMsg(String(e))
+    }
+  }
+
+  const toggleWorker = async (workerId: string) => {
+    try {
+      const res = await fetch(`/api/workers/${encodeURIComponent(workerId)}/toggle`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({}),
+      })
+      const data = await res.json()
+      if (res.ok && data.workers) setWorkers(data.workers)
+    } catch (e) {
+      setErrMsg(String(e))
+    }
+  }
+
+  const pingWorkerHeartbeat = async (w: WorkerProfile) => {
+    try {
+      const res = await fetch(`/api/workers/${encodeURIComponent(w.worker_id)}/heartbeat`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          vram_gb: w.runtime === 'api' ? 0 : 40,
+          ram_gb: w.runtime === 'llama.cpp' ? 83.5 : 51,
+        }),
+      })
+      const data = await res.json()
+      if (res.ok && data.workers) setWorkers(data.workers)
+    } catch (e) {
+      setErrMsg(String(e))
+    }
+  }
+
+  const fetchBootstrapScript = async (workerId: string) => {
+    try {
+      const res = await fetch(`/api/workers/${encodeURIComponent(workerId)}/bootstrap`)
+      const data = await res.json()
+      if (res.ok) setBootstrapScript({ worker_id: workerId, script: data.script })
+    } catch (e) {
+      setErrMsg(String(e))
+    }
+  }
+
+  const addCustomWorker = async () => {
+    const cleanId = newWorkerId.trim().replace(/\s+/g, '-')
+    if (!cleanId) return
+    try {
+      const res = await fetch('/api/workers', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          worker_id: cleanId,
+          name: `${cleanId} (${newWorkerRuntime})`,
+          runtime: newWorkerRuntime,
+          hardware: newWorkerRuntime === 'llama.cpp' ? 'Colab A100 40GB + 83.5GB High-RAM' : newWorkerRuntime === 'vllm' ? 'Colab A100 40GB VRAM' : 'CPU API Worker',
+          model: newWorkerModel,
+          task_queue: newWorkerQueue,
+          temporal_address: newTemporalAddr,
+          max_concurrency: newWorkerRuntime === 'llama.cpp' ? 2 : 4,
+          enabled: true,
+        }),
+      })
+      const data = await res.json()
+      if (res.ok && data.workers) {
+        setWorkers(data.workers)
+        setNewWorkerId('')
+      }
+    } catch (e) {
+      setErrMsg(String(e))
+    }
+  }
+
+  useEffect(() => {
+    if (!selectedRunId) {
+      setTrajectoryDetail(null)
+      return
+    }
+    fetch(`/api/mcp/trajectories/${encodeURIComponent(selectedRunId)}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (d) setTrajectoryDetail(d)
+      })
+      .catch(() => {})
+  }, [selectedRunId])
+
+  useEffect(() => {
+    if (tab !== 'trajectory' || !livePoll) return
+    const timer = setInterval(() => {
+      loadTrajectories()
+    }, 1500)
+    return () => clearInterval(timer)
+  }, [tab, livePoll, loadTrajectories])
+
+  const runDemoMcp = async (endpoint: '/api/mcp/demo-run' | '/api/mcp/demo-reasoning-run') => {
+    if (!selectedTask) return
+    setDemoRunning(true)
+    setErrMsg('')
+    try {
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ slug: selectedTask.slug }),
+      })
+      const data = await res.json()
+      if (!res.ok) throw new Error(data.error || 'Demo run failed')
+      setTrajectoryDetail(data)
+      setSelectedRunId(data.run_id)
+      setExpandedSteps({ 1: true, 3: true })
+      await loadTrajectories(data.run_id)
+    } catch (e) {
+      setErrMsg(String(e))
+    } finally {
+      setDemoRunning(false)
+    }
+  }
+
+  const loadEvalRuns = useCallback(async (slug?: string, selectRunId?: string) => {
+    try {
+      const q = slug ? `?slug=${encodeURIComponent(slug)}` : ''
+      const res = await fetch(`/api/eval/runs${q}`)
+      if (!res.ok) return
+      const data = await res.json()
+      const list: EvalRunRecord[] = data.runs || []
+      setEvalRuns(list)
+      setRecentLedger(data.recent_ledger || [])
+      const targetId = selectRunId || activeEval?.run_id || list[0]?.run_id
+      if (targetId) {
+        const dRes = await fetch(`/api/eval/runs/${encodeURIComponent(targetId)}`)
+        if (dRes.ok) {
+          const det: EvalRunRecord = await dRes.json()
+          setActiveEval(det)
+          if (det.recent_ledger) setRecentLedger(det.recent_ledger)
+        }
+      }
+    } catch {
+      // ignore transient errors
+    }
+  }, [activeEval?.run_id])
+
+  useEffect(() => {
+    if (selectedSlug) loadEvalRuns(selectedSlug)
+  }, [selectedSlug, loadEvalRuns])
+
+  useEffect(() => {
+    if (tab !== 'rubric') return
+    const timer = setInterval(() => {
+      loadEvalRuns(selectedSlug)
+    }, 2500)
+    return () => clearInterval(timer)
+  }, [tab, selectedSlug, loadEvalRuns])
+
+  const startLiveEval = async () => {
+    if (!selectedTask) return
+    setEvalStarting(true)
+    setErrMsg('')
+    try {
+      const res = await fetch('/api/eval/start', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          slug: selectedTask.slug,
+          eval_slice: evalSlice,
+          use_agent: evalUseAgent,
+        }),
+      })
+      const data = await res.json()
+      if (!res.ok) throw new Error(data.error || 'Failed to start eval')
+      setActiveEval(data)
+      if (data.recent_ledger) setRecentLedger(data.recent_ledger)
+      await loadEvalRuns(selectedTask.slug, data.run_id)
+    } catch (e) {
+      setErrMsg(String(e))
+    } finally {
+      setEvalStarting(false)
+    }
+  }
+
+  const toggleStep = (step: number) => {
+    setExpandedSteps((prev) => ({ ...prev, [step]: !prev[step] }))
   }
 
   const budgetPct = activeRun
@@ -344,7 +701,25 @@ export default function App() {
                 Turn-0 Manifest Map
               </button>
               <button className={`tab-btn ${tab === 'rubric' ? 'active' : ''}`} onClick={() => setTab('rubric')}>
-                Deliverables & Rubric ({selectedTask.criteria_count})
+                Live Solve &amp; Eval ({selectedTask.criteria_count})
+              </button>
+              <button
+                className={`tab-btn ${tab === 'trajectory' ? 'active' : ''}`}
+                onClick={() => {
+                  setTab('trajectory')
+                  loadTrajectories()
+                }}
+              >
+                MCP Trajectory ({trajectories.length})
+              </button>
+              <button
+                className={`tab-btn ${tab === 'workers' ? 'active' : ''}`}
+                onClick={() => {
+                  setTab('workers')
+                  loadWorkers()
+                }}
+              >
+                Worker Pool ({workers.filter((w) => w.status === 'online').length}/{workers.length})
               </button>
             </nav>
 
@@ -421,11 +796,15 @@ export default function App() {
                         />
                       </div>
                       <div className="field">
-                        <label>Triage Model (aux_lm)</label>
+                        <label>Model (Fireworks / DeepSeek)</label>
                         <select value={modelName} onChange={(e) => setModelName(e.target.value)}>
-                          <option value="openai/gpt-4.1-mini">openai/gpt-4.1-mini</option>
-                          <option value="openai/gpt-4.1-nano">openai/gpt-4.1-nano</option>
-                          <option value="deepseek/deepseek-chat">deepseek/deepseek-chat</option>
+                          <option value="accounts/fireworks/models/qwen3-30b-a3b">fireworks / qwen3-30b-a3b ($0.15/$0.60)</option>
+                          <option value="accounts/fireworks/models/qwen3-32b">fireworks / qwen3-32b ($0.20/$0.60)</option>
+                          <option value="accounts/fireworks/models/qwen3-235b-a22b">fireworks / qwen3-235b-a22b ($0.22/$0.88)</option>
+                          <option value="accounts/fireworks/models/deepseek-v3">fireworks / deepseek-v3 ($0.90/$0.90)</option>
+                          <option value="accounts/fireworks/models/deepseek-r1">fireworks / deepseek-r1 ($3.00/$8.00)</option>
+                          <option value="deepseek-chat">deepseek / deepseek-chat ($0.27/$1.10)</option>
+                          <option value="deepseek-reasoner">deepseek / deepseek-reasoner ($0.55/$2.19)</option>
                         </select>
                       </div>
                       <div className="field">
@@ -448,6 +827,23 @@ export default function App() {
                     </div>
 
                     <div className="btn-row">
+                      <select
+                        value={taskQueue}
+                        onChange={(e) => setTaskQueue(e.target.value)}
+                        style={{
+                          padding: '6px 8px',
+                          background: '#0b0f17',
+                          border: '1px solid #24304a',
+                          borderRadius: 6,
+                          color: '#e5e7eb',
+                          fontSize: 12,
+                        }}
+                        title="Target Temporal Task Queue"
+                      >
+                        <option value="dealroom-triage">Queue: dealroom-triage (API / shared)</option>
+                        <option value="llm-colab-a100">Queue: llm-colab-a100 (Colab A100 vLLM)</option>
+                        <option value="llm-colab-highram">Queue: llm-colab-highram (Colab High-RAM llama.cpp)</option>
+                      </select>
                       <button className="btn" disabled={estimating} onClick={runEstimate}>
                         {estimating ? 'Scanning Hop-0...' : 'Estimate Cost ($0 Hop-0 Scan)'}
                       </button>
@@ -575,36 +971,530 @@ export default function App() {
               )}
 
               {tab === 'rubric' && detail && (
-                <div className="card">
-                  <div className="section-title">
-                    <span>Task Instructions & Criteria Preview (first {detail.criteria_preview.length} of {detail.criteria_count})</span>
+                <>
+                  <div className="card">
+                    <div className="section-title">
+                      <span>Run Live Solve + Rubric Evaluation (uses `.env` Colab A100 / Fireworks / DeepSeek)</span>
+                      <div className="btn-row">
+                        <select
+                          value={evalSlice}
+                          onChange={(e) => setEvalSlice(Number(e.target.value))}
+                          style={{ padding: '6px 8px', background: '#0b0f17', border: '1px solid #24304a', borderRadius: 6, color: '#e5e7eb', fontSize: 12 }}
+                        >
+                          <option value={5}>Slice: 5 criteria</option>
+                          <option value={10}>Slice: 10 criteria</option>
+                          <option value={25}>Slice: 25 criteria</option>
+                          <option value={50}>Slice: 50 criteria</option>
+                          <option value={0}>All criteria ({selectedTask.criteria_count})</option>
+                        </select>
+                        <label style={{ display: 'flex', alignItems: 'center', gap: 5, fontSize: 12, color: '#cbd5e1' }}>
+                          <input
+                            type="checkbox"
+                            checked={evalUseAgent}
+                            onChange={(e) => setEvalUseAgent(e.target.checked)}
+                          />
+                          Part 2 Agent
+                        </label>
+                        <button className="btn primary" disabled={evalStarting} onClick={startLiveEval}>
+                          {evalStarting ? 'Starting...' : 'Run Live Solve + Eval'}
+                        </button>
+                      </div>
+                    </div>
+
+                    {evalRuns.length > 0 && (
+                      <div className="field" style={{ marginBottom: 10 }}>
+                        <label>Saved / Active Eval Runs ({evalRuns.length})</label>
+                        <select
+                          value={activeEval?.run_id || ''}
+                          onChange={async (e) => {
+                            const rid = e.target.value
+                            if (!rid) return
+                            const r = await fetch(`/api/eval/runs/${encodeURIComponent(rid)}`)
+                            if (r.ok) setActiveEval(await r.json())
+                          }}
+                        >
+                          {evalRuns.map((er) => (
+                            <option key={er.run_id} value={er.run_id}>
+                              {er.run_id} · {er.status}
+                              {er.summary?.total ? ` · ${er.summary.passed}/${er.summary.total} passed` : ''}
+                              {er.checks_total ? ` · checks ${er.checks_passed}/${er.checks_total}` : ''}
+                            </option>
+                          ))}
+                        </select>
+                      </div>
+                    )}
+
+                    {activeEval && (
+                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, fontSize: 12, color: '#cbd5e1', alignItems: 'center' }}>
+                        <span className={`badge ${activeEval.status === 'completed' ? 'small' : activeEval.status === 'failed' ? 'err' : 'accent'}`}>
+                          {activeEval.status}
+                        </span>
+                        <span>Checks: <strong>{activeEval.checks_passed}/{activeEval.checks_total}</strong></span>
+                        {activeEval.summary?.total ? (
+                          <span>
+                            Rubric Score: <strong style={{ color: '#34d399' }}>{activeEval.summary.passed}/{activeEval.summary.total}</strong>
+                            {activeEval.summary.issue_recall ? ` (Issues ${activeEval.summary.issue_recall.passed}/${activeEval.summary.issue_recall.total})` : ''}
+                            {activeEval.summary.distractor_precision ? ` (Distractors ${activeEval.summary.distractor_precision.passed}/${activeEval.summary.distractor_precision.total})` : ''}
+                          </span>
+                        ) : null}
+                        {activeEval.elapsed_seconds ? <span>Time: <strong>{activeEval.elapsed_seconds}s</strong></span> : null}
+                        {activeEval.error ? <span style={{ color: '#f87171' }}>{activeEval.error}</span> : null}
+                      </div>
+                    )}
                   </div>
-                  <p style={{ color: '#cbd5e1', marginTop: 0 }}>{detail.instructions}</p>
-                  <table className="data-table">
-                    <thead>
-                      <tr>
-                        <th>ID</th>
-                        <th>Type</th>
-                        <th>Criterion Title</th>
-                        <th>Deliverable</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {detail.criteria_preview.map((c) => (
-                        <tr key={c.id}>
-                          <td><code>{c.id}</code></td>
-                          <td>
-                            <span className={`badge ${c.kind === 'distractor' ? 'warn' : c.kind === 'issue' ? 'accent' : 'small'}`}>
-                              {c.kind}
-                            </span>
-                          </td>
-                          <td>{c.title}</td>
-                          <td style={{ color: '#94a3b8' }}>{c.deliverables.join(', ')}</td>
+
+                  {recentLedger.length > 0 && (
+                    <div className="card">
+                      <div className="section-title">
+                        <span>Live LLM Call Stream (.lm_cache/ledger.jsonl — last {recentLedger.length} calls)</span>
+                      </div>
+                      <div className="events-log">
+                        {recentLedger.map((le, i) => (
+                          <div key={i}>
+                            <span style={{ color: '#64748b' }}>{le.timestamp.slice(11, 19)}</span>{' '}
+                            <span style={{ color: '#38bdf8' }}>{le.model}</span>{' '}
+                            <span style={{ color: '#a78bfa' }}>[{le.tag}]</span>{' '}
+                            <span>{le.prompt_tokens}→{le.completion_tokens} tok</span>{' '}
+                            <span style={{ color: '#34d399' }}>{le.elapsed_sec.toFixed(1)}s</span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {activeEval?.verdicts && activeEval.verdicts.length > 0 && (
+                    <div className="card">
+                      <div className="section-title">
+                        <span>Criterion Verdicts ({activeEval.verdicts.filter((v) => v.passed).length}/{activeEval.verdicts.length} PASS)</span>
+                      </div>
+                      <table className="data-table">
+                        <thead>
+                          <tr>
+                            <th>ID</th>
+                            <th>Result</th>
+                            <th>Criterion</th>
+                            <th>Reason</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {activeEval.verdicts.map((v) => (
+                            <tr key={v.id}>
+                              <td><code>{v.id}</code></td>
+                              <td><span className={`badge ${v.passed ? 'small' : 'err'}`}>{v.passed ? 'PASS' : 'FAIL'}</span></td>
+                              <td>{v.title}</td>
+                              <td style={{ color: '#94a3b8' }}>{v.reason}</td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
+
+                  <div className="card">
+                    <div className="section-title">
+                      <span>Task Instructions &amp; Criteria Preview (first {detail.criteria_preview.length} of {detail.criteria_count})</span>
+                    </div>
+                    <p style={{ color: '#cbd5e1', marginTop: 0 }}>{detail.instructions}</p>
+                    <table className="data-table">
+                      <thead>
+                        <tr>
+                          <th>ID</th>
+                          <th>Type</th>
+                          <th>Criterion Title</th>
+                          <th>Deliverable</th>
                         </tr>
+                      </thead>
+                      <tbody>
+                        {detail.criteria_preview.map((c) => (
+                          <tr key={c.id}>
+                            <td><code>{c.id}</code></td>
+                            <td>
+                              <span className={`badge ${c.kind === 'distractor' ? 'warn' : c.kind === 'issue' ? 'accent' : 'small'}`}>
+                                {c.kind}
+                              </span>
+                            </td>
+                            <td>{c.title}</td>
+                            <td style={{ color: '#94a3b8' }}>{c.deliverables.join(', ')}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </>
+              )}
+
+              {tab === 'trajectory' && (
+                <>
+                  <div className="card">
+                    <div className="section-title">
+                      <span>Unified Reasoning + MCP Trajectories (runs/trajectories &amp; runs/mcp)</span>
+                      <div className="btn-row">
+                        <label style={{ display: 'flex', alignItems: 'center', gap: 5, fontSize: 11, color: '#94a3b8' }}>
+                          <input
+                            type="checkbox"
+                            checked={livePoll}
+                            onChange={(e) => setLivePoll(e.target.checked)}
+                          />
+                          Live Poll (1.5s)
+                        </label>
+                        <button className="btn" onClick={() => loadTrajectories()}>
+                          Refresh
+                        </button>
+                        <button className="btn" disabled={demoRunning} onClick={() => runDemoMcp('/api/mcp/demo-run')}>
+                          Run MCP Wire Demo
+                        </button>
+                        <button className="btn primary" disabled={demoRunning} onClick={() => runDemoMcp('/api/mcp/demo-reasoning-run')}>
+                          {demoRunning ? 'Running...' : 'Run Full Reasoning + MCP Demo'}
+                        </button>
+                      </div>
+                    </div>
+
+                    <div className="field" style={{ marginBottom: 10 }}>
+                      <label>Select Trajectory Run to Review ({trajectories.length} saved)</label>
+                      <select
+                        value={selectedRunId}
+                        onChange={(e) => {
+                          setSelectedRunId(e.target.value)
+                          setExpandedSteps({})
+                        }}
+                      >
+                        {trajectories.length === 0 ? (
+                          <option value="">No saved trajectories yet — click &quot;Run Full Reasoning + MCP Demo&quot;</option>
+                        ) : (
+                          trajectories.map((tr) => (
+                            <option key={tr.run_id} value={tr.run_id}>
+                              [{tr.trajectory_type === 'full_reasoning' ? 'FULL REASONING' : 'MCP WIRE'}] {tr.run_id}
+                              {tr.label ? ` · ${tr.label}` : ''}
+                              {` · ${tr.step_count} steps`}
+                              {typeof tr.tool_calls === 'number' ? ` (${tr.tool_calls} tools)` : ''}
+                              {` · ${tr.total_duration_ms.toFixed(0)}ms`}
+                              {tr.error_count > 0 ? ` · ${tr.error_count} err` : ''}
+                            </option>
+                          ))
+                        )}
+                      </select>
+                    </div>
+
+                    {trajectoryDetail && (
+                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, fontSize: 11, color: '#94a3b8', alignItems: 'center' }}>
+                        <span className={`badge ${trajectoryDetail.trajectory_type === 'full_reasoning' ? 'vdr' : 'accent'}`}>
+                          {trajectoryDetail.trajectory_type === 'full_reasoning' ? 'FULL REASONING + MCP' : 'MCP WIRE ONLY'}
+                        </span>
+                        <span>Run: <code>{trajectoryDetail.run_id}</code></span>
+                        {trajectoryDetail.client_name && <span>Client: <strong>{trajectoryDetail.client_name}</strong></span>}
+                        <span>Steps: <strong>{trajectoryDetail.step_count}</strong></span>
+                        {typeof trajectoryDetail.reasoning_steps === 'number' && (
+                          <span>Reasoning/Stages: <strong>{trajectoryDetail.reasoning_steps}</strong></span>
+                        )}
+                        {typeof trajectoryDetail.tool_calls === 'number' && (
+                          <span>Tool Calls: <strong>{trajectoryDetail.tool_calls}</strong></span>
+                        )}
+                        <span>Total Tool Latency: <strong>{trajectoryDetail.total_duration_ms.toFixed(1)} ms</strong></span>
+                        <span>Errors: <strong style={{ color: trajectoryDetail.error_count > 0 ? '#f87171' : '#34d399' }}>{trajectoryDetail.error_count}</strong></span>
+                      </div>
+                    )}
+                  </div>
+
+                  {trajectoryDetail && (
+                    <div className="card">
+                      <div className="section-title">
+                        <span>Reasoning &amp; Tool Call Timeline ({trajectoryDetail.events.length} events)</span>
+                        <span className="path">{trajectoryDetail.trajectory_file}</span>
+                      </div>
+                      <div className="traj-list">
+                        {trajectoryDetail.events.map((ev) => {
+                          const kind = ev.kind || 'tool_result'
+                          const isOpen = !!expandedSteps[ev.step]
+                          const bodyText = ev.content || ev.result_text || ev.preview || ev.result_preview || ''
+                          const previewText =
+                            kind === 'tool_result'
+                              ? JSON.stringify(ev.args || {}).slice(0, 110)
+                              : bodyText.replace(/\s+/g, ' ').slice(0, 130)
+                          const kindBadgeClass =
+                            kind === 'stage'
+                              ? 'vdr'
+                              : kind === 'assistant'
+                              ? 'accent'
+                              : kind === 'error'
+                              ? 'err'
+                              : kind === 'user'
+                              ? 'warn'
+                              : 'small'
+                          const kindLabel =
+                            kind === 'tool_result'
+                              ? `${ev.source === 'mcp' ? 'MCP' : 'TOOL'}: ${ev.tool}`
+                              : kind === 'stage'
+                              ? `STAGE: ${ev.tool}`
+                              : kind.toUpperCase()
+                          return (
+                            <div key={ev.step} className={`traj-step kind-${kind} ${ev.is_error ? 'err' : ''}`}>
+                              <button className="traj-step-head" onClick={() => toggleStep(ev.step)}>
+                                <span className="traj-step-left">
+                                  <span className="badge accent">#{ev.step}</span>
+                                  <span className={`badge ${kindBadgeClass}`}>{kindLabel}</span>
+                                  <span className="traj-args-preview">{previewText}</span>
+                                </span>
+                                <span className="traj-step-right">
+                                  {ev.prompt_tokens ? (
+                                    <span style={{ color: '#94a3b8', fontSize: 11 }}>
+                                      {ev.prompt_tokens}→{ev.completion_tokens ?? 0} tok
+                                    </span>
+                                  ) : null}
+                                  {kind === 'tool_result' && (
+                                    <span className={`badge ${ev.is_error ? 'err' : 'small'}`}>
+                                      {ev.is_error ? 'ERROR' : ev.status || 'OK'}
+                                    </span>
+                                  )}
+                                  {ev.duration_ms > 0 && (
+                                    <span style={{ color: '#94a3b8', fontSize: 11 }}>{ev.duration_ms.toFixed(1)}ms</span>
+                                  )}
+                                  <span style={{ color: '#64748b', fontSize: 11 }}>{ev.ts}</span>
+                                  <span style={{ color: '#38bdf8', fontSize: 11 }}>{isOpen ? '▲' : '▼'}</span>
+                                </span>
+                              </button>
+                              {isOpen && (
+                                <div className="traj-step-body">
+                                  {kind === 'tool_result' && (
+                                    <>
+                                      <div className="traj-sub-label">
+                                        Arguments ({ev.source || 'tool'}{ev.req_id ? ` · req_id=${String(ev.req_id)}` : ''})
+                                      </div>
+                                      <pre className="manifest-pre" style={{ marginBottom: 10 }}>
+                                        {JSON.stringify(ev.args || {}, null, 2)}
+                                      </pre>
+                                    </>
+                                  )}
+                                  <div className="traj-sub-label">
+                                    {kind === 'assistant'
+                                      ? 'Agent Reasoning / Reply'
+                                      : kind === 'stage'
+                                      ? 'Pipeline Stage Output'
+                                      : kind === 'user'
+                                      ? 'User / Task Prompt'
+                                      : `Tool Result (${(ev.result_bytes || bodyText.length).toLocaleString()} bytes)`}
+                                  </div>
+                                  <pre className="manifest-pre" style={{ maxHeight: 320, overflowY: 'auto' }}>
+                                    {bodyText}
+                                  </pre>
+                                </div>
+                              )}
+                            </div>
+                          )
+                        })}
+                      </div>
+                    </div>
+                  )}
+                </>
+              )}
+
+              {tab === 'workers' && (
+                <>
+                  <div className="card">
+                    <div className="section-title">
+                      <span>Temporal Triage Worker Pool — Colab A100 (vLLM + High-RAM llama.cpp) &amp; API Workers</span>
+                      <button className="btn" onClick={loadWorkers}>Refresh Pool</button>
+                    </div>
+                    <p style={{ color: '#94a3b8', marginTop: 0, fontSize: 12 }}>
+                      Colab workers connect <strong>outbound</strong> to Temporal Server / Temporal Cloud (no inbound firewall or tunnel needed).
+                      Switch models per worker, enable/drain workers, or click <strong>Show Colab Cell</strong> to launch a live worker in Google Colab.
+                    </p>
+
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+                      {workers.map((w) => (
+                        <div
+                          key={w.worker_id}
+                          style={{
+                            background: '#0b0f17',
+                            border: '1px solid #24304a',
+                            borderLeft: `3px solid ${
+                              w.status === 'online'
+                                ? '#34d399'
+                                : w.status === 'drained'
+                                ? '#f87171'
+                                : '#38bdf8'
+                            }`,
+                            borderRadius: 8,
+                            padding: 12,
+                          }}
+                        >
+                          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10, marginBottom: 8 }}>
+                            <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                              <strong>{w.name}</strong>
+                              <span className="badge accent">{w.runtime}</span>
+                              <span className="badge vdr">queue: {w.task_queue}</span>
+                              <span
+                                className={`badge ${
+                                  w.status === 'online'
+                                    ? 'small'
+                                    : w.status === 'drained'
+                                    ? 'err'
+                                    : 'warn'
+                                }`}
+                              >
+                                {w.status}
+                              </span>
+                            </div>
+                            <div className="btn-row">
+                              <button className="btn" onClick={() => fetchBootstrapScript(w.worker_id)}>
+                                Show Colab Cell
+                              </button>
+                              <button className="btn" onClick={() => pingWorkerHeartbeat(w)}>
+                                Test Heartbeat
+                              </button>
+                              <button
+                                className={`btn ${w.enabled ? 'warn' : 'primary'}`}
+                                onClick={() => toggleWorker(w.worker_id)}
+                              >
+                                {w.enabled ? 'Drain' : 'Enable'}
+                              </button>
+                            </div>
+                          </div>
+
+                          <div className="controls-grid" style={{ gridTemplateColumns: '2fr 1.2fr 1fr 0.7fr', marginBottom: 6 }}>
+                            <div className="field">
+                              <label>Active Model</label>
+                              {w.alt_models && w.alt_models.length > 0 ? (
+                                <select
+                                  value={w.model}
+                                  onChange={(e) => updateWorkerField(w, { model: e.target.value })}
+                                >
+                                  {w.alt_models.map((m) => (
+                                    <option key={m} value={m}>{m}</option>
+                                  ))}
+                                </select>
+                              ) : (
+                                <input
+                                  type="text"
+                                  value={w.model}
+                                  onChange={(e) => updateWorkerField(w, { model: e.target.value })}
+                                  style={{ width: '100%', padding: '6px 8px', background: '#111827', border: '1px solid #24304a', borderRadius: 6, color: '#e5e7eb', fontSize: 12 }}
+                                />
+                              )}
+                            </div>
+                            <div className="field">
+                              <label>Temporal Address</label>
+                              <input
+                                type="text"
+                                value={w.temporal_address}
+                                onChange={(e) => updateWorkerField(w, { temporal_address: e.target.value })}
+                                style={{ width: '100%', padding: '6px 8px', background: '#111827', border: '1px solid #24304a', borderRadius: 6, color: '#e5e7eb', fontSize: 12 }}
+                              />
+                            </div>
+                            <div className="field">
+                              <label>Task Queue</label>
+                              <input
+                                type="text"
+                                value={w.task_queue}
+                                onChange={(e) => updateWorkerField(w, { task_queue: e.target.value })}
+                                style={{ width: '100%', padding: '6px 8px', background: '#111827', border: '1px solid #24304a', borderRadius: 6, color: '#e5e7eb', fontSize: 12 }}
+                              />
+                            </div>
+                            <div className="field">
+                              <label>Concurrency</label>
+                              <input
+                                type="number"
+                                min={1}
+                                max={32}
+                                value={w.max_concurrency}
+                                onChange={(e) => updateWorkerField(w, { max_concurrency: Math.max(1, Number(e.target.value) || 1) })}
+                              />
+                            </div>
+                          </div>
+
+                          <div style={{ fontSize: 11, color: '#94a3b8', display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8 }}>
+                            <span>{w.hardware} · {w.notes}</span>
+                            <span>
+                              {w.last_heartbeat ? `Last HB: ${w.last_heartbeat}` : 'No heartbeat yet'}
+                              {w.vram_gb ? ` · ${w.vram_gb}GB VRAM` : ''}
+                              {w.ram_gb ? ` · ${w.ram_gb}GB RAM` : ''}
+                            </span>
+                          </div>
+                        </div>
                       ))}
-                    </tbody>
-                  </table>
-                </div>
+                    </div>
+                  </div>
+
+                  {bootstrapScript && (
+                    <div className="card">
+                      <div className="section-title">
+                        <span>Google Colab Bootstrap Cell — <code>{bootstrapScript.worker_id}</code></span>
+                        <div className="btn-row">
+                          <button
+                            className="btn primary"
+                            onClick={() => {
+                              navigator.clipboard?.writeText(bootstrapScript.script).catch(() => {})
+                              setCopiedId(bootstrapScript.worker_id)
+                              setTimeout(() => setCopiedId(''), 2000)
+                            }}
+                          >
+                            {copiedId === bootstrapScript.worker_id ? 'Copied!' : 'Copy Colab Cell'}
+                          </button>
+                          <button className="btn" onClick={() => setBootstrapScript(null)}>Close</button>
+                        </div>
+                      </div>
+                      <pre className="manifest-pre" style={{ maxHeight: 380, overflowY: 'auto' }}>
+                        {bootstrapScript.script}
+                      </pre>
+                    </div>
+                  )}
+
+                  <div className="card">
+                    <div className="section-title">Register Additional Colab / Azure Worker</div>
+                    <div className="controls-grid" style={{ gridTemplateColumns: '1fr 0.9fr 1.6fr 1fr 1.2fr' }}>
+                      <div className="field">
+                        <label>Worker ID</label>
+                        <input
+                          type="text"
+                          placeholder="colab-a100-2"
+                          value={newWorkerId}
+                          onChange={(e) => setNewWorkerId(e.target.value)}
+                          style={{ width: '100%', padding: '6px 8px', background: '#0b0f17', border: '1px solid #24304a', borderRadius: 6, color: '#e5e7eb', fontSize: 12 }}
+                        />
+                      </div>
+                      <div className="field">
+                        <label>Runtime</label>
+                        <select
+                          value={newWorkerRuntime}
+                          onChange={(e) => setNewWorkerRuntime(e.target.value as 'vllm' | 'llama.cpp' | 'api')}
+                        >
+                          <option value="vllm">vLLM (A100 GPU)</option>
+                          <option value="llama.cpp">llama.cpp (High-RAM)</option>
+                          <option value="api">CPU API</option>
+                        </select>
+                      </div>
+                      <div className="field">
+                        <label>Model</label>
+                        <input
+                          type="text"
+                          value={newWorkerModel}
+                          onChange={(e) => setNewWorkerModel(e.target.value)}
+                          style={{ width: '100%', padding: '6px 8px', background: '#0b0f17', border: '1px solid #24304a', borderRadius: 6, color: '#e5e7eb', fontSize: 12 }}
+                        />
+                      </div>
+                      <div className="field">
+                        <label>Task Queue</label>
+                        <input
+                          type="text"
+                          value={newWorkerQueue}
+                          onChange={(e) => setNewWorkerQueue(e.target.value)}
+                          style={{ width: '100%', padding: '6px 8px', background: '#0b0f17', border: '1px solid #24304a', borderRadius: 6, color: '#e5e7eb', fontSize: 12 }}
+                        />
+                      </div>
+                      <div className="field">
+                        <label>Temporal Address</label>
+                        <input
+                          type="text"
+                          value={newTemporalAddr}
+                          onChange={(e) => setNewTemporalAddr(e.target.value)}
+                          style={{ width: '100%', padding: '6px 8px', background: '#0b0f17', border: '1px solid #24304a', borderRadius: 6, color: '#e5e7eb', fontSize: 12 }}
+                        />
+                      </div>
+                    </div>
+                    <button className="btn primary" disabled={!newWorkerId.trim()} onClick={addCustomWorker}>
+                      Add Worker to Pool
+                    </button>
+                  </div>
+                </>
               )}
             </div>
           </>

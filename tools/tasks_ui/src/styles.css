@@ -342,4 +342,85 @@ table.data-table th {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 10px;
+}
+
+.traj-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.traj-step {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.traj-step.kind-assistant {
+  border-left: 3px solid var(--accent);
+}
+.traj-step.kind-stage {
+  border-left: 3px solid var(--purple);
+}
+.traj-step.kind-tool_result {
+  border-left: 3px solid var(--green);
+}
+.traj-step.err {
+  border-color: rgba(248, 113, 113, 0.55);
+  border-left: 3px solid var(--red);
+}
+
+.traj-step-head {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: var(--text);
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  text-align: left;
+}
+.traj-step-head:hover {
+  background: var(--panel-alt);
+}
+
+.traj-step-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1;
+}
+
+.traj-args-preview {
+  color: var(--muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.traj-step-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.traj-step-body {
+  padding: 10px 12px 12px;
+  border-top: 1px solid var(--border);
+  background: rgba(15, 23, 42, 0.5);
+}
+
+.traj-sub-label {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 5px;
 }
