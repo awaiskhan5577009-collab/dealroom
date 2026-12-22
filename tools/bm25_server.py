@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """HTTP server for the Dealroom .docx/.pptx BM25 Search UI (no .xlsx).
 
-Run from /Users/dc/dealroom:
+Run from the repository root:
     python3 tools/bm25_server.py --port 8768
 """
 
