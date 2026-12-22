@@ -3,8 +3,9 @@
 from __future__ import annotations
 
 import json
+import os
 import re
-from typing import Any, Callable, Dict, List, Optional, Set
+from typing import Any, Callable, Dict, List, Optional, Set, Tuple
 
 from dealroom_harness.data import verify_quote_in_text
 from dealroom_harness.llm import OutputTruncated, split_thinking
@@ -157,25 +158,102 @@ def _normalize_status(raw: Any) -> str:
     return s if s in VALID_STATUSES else "unsubstantiated"
 
 
+def _norm_title_tokens(text: str) -> Set[str]:
+    stop = {"the", "and", "for", "with", "from", "that", "this", "issue", "risk", "flag", "potential"}
+    toks = {t for t in re.findall(r"[a-z0-9]+", (text or "").lower()) if len(t) >= 3 and t not in stop}
+    return toks
+
+
 def build_verification_questions(
     baseline: DealBaselineCard,
     triage_cards: List[TriageCard],
     manifest: Dict[str, Any],
+    *,
+    max_questions: Optional[int] = None,
 ) -> List[str]:
-    """Generate deduplicated cross-document verification questions from triage + baseline + manifest."""
+    """Generate deduplicated, prioritized cross-document verification questions.
+
+    Prioritizes `candidate_red_flag` cards ahead of `cross_check_needed`, deduplicates
+    overlapping window cards by normalized title / token Jaccard overlap, and caps at
+    `max_questions` (default 25, override via `DEALROOM_MAX_QA_QUESTIONS`).
+    """
+    if max_questions is None:
+        raw_cap = os.environ.get("DEALROOM_MAX_QA_QUESTIONS", "25").strip()
+        try:
+            cap = int(raw_cap)
+        except ValueError:
+            cap = 25
+    else:
+        cap = int(max_questions)
+    effective_cap = cap if cap > 0 else 10_000
+
     questions: List[str] = []
     seen_norm: Set[str] = set()
+    seen_title_sets: List[Tuple[str, Set[str]]] = []
 
-    def _add(q: str) -> None:
+    def _is_near_dup(cat: str, title: str) -> bool:
+        toks = _norm_title_tokens(title)
+        if not toks:
+            return False
+        cat_low = (cat or "").strip().lower()
+        for prev_cat, prev_toks in seen_title_sets:
+            if prev_cat != cat_low:
+                continue
+            union = toks | prev_toks
+            if union and (len(toks & prev_toks) / len(union)) >= 0.60:
+                return True
+        return False
+
+    def _add(q: str, cat: str = "", title: str = "") -> bool:
+        if len(questions) >= effective_cap:
+            return False
         cleaned = re.sub(r"\s+", " ", q).strip()
         key = cleaned.lower()
-        if cleaned and key not in seen_norm:
-            seen_norm.add(key)
-            questions.append(cleaned)
+        if not cleaned or key in seen_norm:
+            return False
+        if title and _is_near_dup(cat, title):
+            return False
+        seen_norm.add(key)
+        if title:
+            toks = _norm_title_tokens(title)
+            if toks:
+                seen_title_sets.append(((cat or "").strip().lower(), toks))
+        questions.append(cleaned)
+        return True
 
-    for card in triage_cards:
-        if card.classification not in ("candidate_red_flag", "cross_check_needed"):
-            continue
+    def _round_robin_by_doc(cards: List[TriageCard]) -> List[TriageCard]:
+        """Interleave cards across distinct `doc_id`s so early docs cannot starve later docs."""
+        buckets: Dict[str, List[TriageCard]] = {}
+        order: List[str] = []
+        for card in cards:
+            key = card.doc_id or ""
+            if key not in buckets:
+                buckets[key] = []
+                order.append(key)
+            buckets[key].append(card)
+        out: List[TriageCard] = []
+        idx = 0
+        while True:
+            added_any = False
+            for key in order:
+                if idx < len(buckets[key]):
+                    out.append(buckets[key][idx])
+                    added_any = True
+            if not added_any:
+                break
+            idx += 1
+        return out
+
+    # Prioritize candidate_red_flag first, then cross_check_needed (round-robin across docs)
+    prioritized_cards = _round_robin_by_doc(
+        [c for c in triage_cards if c.classification == "candidate_red_flag"]
+    ) + _round_robin_by_doc(
+        [c for c in triage_cards if c.classification == "cross_check_needed"]
+    )
+
+    for card in prioritized_cards:
+        if len(questions) >= effective_cap:
+            break
         detail_bits: List[str] = []
         if card.title:
             detail_bits.append(card.title)
@@ -187,13 +265,19 @@ def build_verification_questions(
         _add(
             f"Verify '{detail}' flagged in {card.doc_id} ({card.risk_category}) against "
             f"governing deal documents, schedules, and related records to confirm whether it is a "
-            f"material red flag or cleared non-issue."
+            f"material red flag or cleared non-issue.",
+            cat=card.risk_category,
+            title=card.title or detail,
         )
 
     for claim in baseline.headline_claims[:8]:
+        if len(questions) >= effective_cap:
+            break
         _add(
             f"Cross-check headline management claim '{claim}' against underlying supporting "
-            f"schedules, contracts, and summaries for discrepancies or omissions."
+            f"schedules, contracts, and summaries for discrepancies or omissions.",
+            cat="headline_claim",
+            title=claim,
         )
 
     if not questions:
@@ -262,6 +346,7 @@ def verify_cross_doc(
     lm: LMCallable,
     hop_budget: int = 3,
     issue_id: str = "RF-00",
+    baseline_context: str = "",
 ) -> FindingRecord:
     """Run bounded multi-hop cross-document verification (default `hop_budget=3`).
 
@@ -275,8 +360,14 @@ def verify_cross_doc(
     seen_doc_ids: Set[str] = set()
     hops_used = 0
 
+    # Place static Deal Baseline Card inside the system prompt so vLLM prefix caching
+    # reuses the shared KV blocks across all cross-doc verification questions.
+    sys_content = _QA_SYSTEM_PROMPT
+    if baseline_context and baseline_context.strip():
+        sys_content = f"{_QA_SYSTEM_PROMPT}\n\n## Deal Baseline Card\n{baseline_context.strip()}"
+
     messages: List[Message] = [
-        {"role": "system", "content": _QA_SYSTEM_PROMPT},
+        {"role": "system", "content": sys_content},
         {
             "role": "user",
             "content": (

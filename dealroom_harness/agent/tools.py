@@ -694,6 +694,8 @@ class MemorySession:
         for turn in range(1, self.config.max_turns + 1):
             self._poll_steering()
 
+            before_tokens = count_message_tokens(self.messages)
+            before_msgs = len(self.messages)
             self.messages = compact_messages(
                 self.messages,
                 self.config.context_budget,
@@ -703,6 +705,23 @@ class MemorySession:
             )
 
             prompt_tokens = count_message_tokens(self.messages)
+            if prompt_tokens < before_tokens or len(self.messages) < before_msgs:
+                compacted_preview = "\n\n".join(
+                    f"[{m.get('role', '?')}] {str(m.get('content', ''))}"
+                    for m in self.messages[1:]
+                )
+                self.transcript.append(
+                    {
+                        "event": "compaction",
+                        "turn": turn,
+                        "before_tokens": before_tokens,
+                        "after_tokens": prompt_tokens,
+                        "messages_before": before_msgs,
+                        "messages_after": len(self.messages),
+                        "context_budget": self.config.context_budget,
+                        "content": compacted_preview,
+                    }
+                )
             if self.tokens_used + prompt_tokens > self.config.token_budget and self.tokens_used > 0:
                 return AgentResult(
                     text=last_text or "Stopped: token budget exhausted.",
