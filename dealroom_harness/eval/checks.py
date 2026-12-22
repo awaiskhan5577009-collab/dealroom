@@ -179,6 +179,8 @@ def _extract_cited_filenames(text: str, excluded_names: Set[str]) -> List[str]:
             tail = base.split()[-1]
             if re.search(r"\.(?:docx|xlsx|pptx|eml)$", tail, re.IGNORECASE):
                 base = tail
+        # Strip surrounding punctuation/wrappers like "(qoe-data-request-response.xlsx)" or "`file.docx`"
+        base = base.strip(" \t\r\n()[]{}<>`'\";:,")
         low = base.lower()
         if not low or low in excluded_names or low in seen:
             continue
