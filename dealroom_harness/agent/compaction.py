@@ -7,14 +7,40 @@ selection so the other H - 1 heads stay structurally shielded across compactions
 
 from __future__ import annotations
 
-from typing import List, Optional
+import re
+from typing import List, Optional, Sequence
 
 from dealroom_harness.tokens import count_message_tokens, count_tokens
 from dealroom_harness.types import LMCallable, Message
 
 MEMORY_HEADER = "[Recurrent Memory Bank (Multi-Head LRU)]"
+PINNED_FILES_HEADER = "[Pinned Exact VDR Filenames — use ONLY these exact names]: "
 _TOOL_RESULT_PREFIX = "Tool "
 _TRUNC_MARKER = "\n...[truncated]..."
+_FILENAME_RE = re.compile(
+    r"\b([A-Za-z0-9][A-Za-z0-9._-]{1,100}\.(?:xlsx|docx|pdf|eml|csv|txt|pptx|md))\b",
+    re.IGNORECASE,
+)
+
+
+def _extract_pinned_filenames(messages: Sequence[Message], limit: int = 30) -> List[str]:
+    """Deterministically harvest exact VDR filenames so compaction never evicts them."""
+    seen: set = set()
+    xlsx_first: List[str] = []
+    others: List[str] = []
+    for m in messages:
+        content = str(m.get("content") or "")
+        for match in _FILENAME_RE.finditer(content):
+            fname = match.group(1)
+            low = fname.lower()
+            if low in seen or low == "task.json":
+                continue
+            seen.add(low)
+            if low.endswith(".xlsx"):
+                xlsx_first.append(fname)
+            else:
+                others.append(fname)
+    return (xlsx_first + others)[:limit]
 
 
 def clip_tool_result(content: str, context_budget: int) -> str:
@@ -209,6 +235,10 @@ def compact_messages(
     if tier1_changed and count_message_tokens(msgs) <= context_budget:
         return msgs
 
+    # Harvest exact VDR filenames BEFORE any tier compacts or trims messages
+    pinned_files = _extract_pinned_filenames(msgs)
+    pinned_line = (PINNED_FILES_HEADER + ", ".join(pinned_files)) if pinned_files else ""
+
     # Tier 2: MHM-LRU select-then-update on evicted older turns (excluding existing memory bank)
     system_msg = msgs[0]
     cur_idx = _find_current_user_idx(msgs, current_user_msg)
@@ -218,6 +248,8 @@ def compact_messages(
 
     tail = msgs[cur_idx:]
     rendered_mem = bank.render()
+    if pinned_line:
+        rendered_mem = (f"{rendered_mem}\n\n{pinned_line}" if rendered_mem else f"{MEMORY_HEADER}\n{pinned_line}")
     rebuilt: List[Message] = [dict(system_msg)]
     if rendered_mem:
         rebuilt.append({"role": "user", "content": rendered_mem})
@@ -275,6 +307,8 @@ def compact_messages(
     # Extreme budget edge case: trim current_user_msg (and system_msg only if required)
     sys_copy = dict(system_msg)
     cur_copy = dict(cur_entry)
+    if pinned_line and PINNED_FILES_HEADER not in cur_copy.get("content", ""):
+        cur_copy["content"] = f"{pinned_line}\n\n{cur_copy.get('content', '')}"
     overhead = 12
     avail = max(0, context_budget - overhead)
     sys_tokens = count_tokens(sys_copy.get("content", ""))
