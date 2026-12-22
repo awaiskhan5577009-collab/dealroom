@@ -311,11 +311,26 @@ def query_sql(workbook: str, sql: str, max_rows: int = 200) -> Dict[str, Any]:
         if batch:
             conn.executemany(insert_sql, batch)
         table_schemas[tname] = ["_row"] + [cname for _, cname in cols]
+        # Register a VIEW alias under the exact raw Excel sheet name so queries like
+        # `SELECT * FROM [EBITDA Bridge & Adjustments]` work alongside snake_case names.
+        raw_alias = s.name.replace('"', '""')
+        if raw_alias and s.name != tname and s.name not in used_tables:
+            try:
+                conn.execute(f'CREATE VIEW "{raw_alias}" AS SELECT * FROM "{tname}"')
+                used_tables.add(s.name)
+            except sqlite3.OperationalError:
+                pass
 
     conn.execute("PRAGMA query_only = ON")
-    cur = conn.execute(cleaned_sql)
-    col_names = [d[0] for d in (cur.description or [])]
-    fetched = cur.fetchmany(max(1, min(int(max_rows), 1000)))
+    try:
+        cur = conn.execute(cleaned_sql)
+        col_names = [d[0] for d in (cur.description or [])]
+        fetched = cur.fetchmany(max(1, min(int(max_rows), 1000)))
+    except sqlite3.OperationalError as exc:
+        conn.close()
+        raise sqlite3.OperationalError(
+            f"{exc}. Available tables & columns: {json.dumps(table_schemas, ensure_ascii=False)}"
+        ) from exc
     conn.close()
 
     return {
