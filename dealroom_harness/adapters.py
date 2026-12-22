@@ -65,10 +65,11 @@ def run_anchor_digest(
     docs: List[DocRecord],
     manifest: Dict[str, Any],
     lm: LMCallable,
+    task_instructions: str = "",
 ) -> DealBaselineCard:
     from dealroom_harness.pipelines.anchor_digest import build_anchor_digest
 
-    return build_anchor_digest(docs, manifest, lm)
+    return build_anchor_digest(docs, manifest, lm, task_instructions=task_instructions)
 
 
 def run_doc_triage(
@@ -252,7 +253,12 @@ def run_solve_task(
 
     # 3. Pipeline 2: Anchor Digest -> DealBaselineCard
     t_st = _time.perf_counter()
-    baseline = run_anchor_digest(docs, manifest, helper_lm)
+    baseline = run_anchor_digest(
+        docs,
+        manifest,
+        helper_lm,
+        task_instructions=task_input.instructions,
+    )
     stage_events.append({
         "stage": "anchor_digest",
         "duration_ms": (_time.perf_counter() - t_st) * 1000.0,
@@ -270,7 +276,9 @@ def run_solve_task(
 
     # 5. Pipeline 4: Cross-Document QA -> initial Findings
     t_st = _time.perf_counter()
-    questions = build_verification_questions(baseline, triage_cards, manifest)
+    import os as _os_qa
+    small_room_cap = None if _os_qa.environ.get("DEALROOM_MAX_QA_QUESTIONS", "").strip() else (40 if len(docs) <= 50 else 25)
+    questions = build_verification_questions(baseline, triage_cards, manifest, max_questions=small_room_cap)
 
     def _search_fn(query: str, k: int = 8, folder: Optional[str] = None) -> List[SearchResult]:
         return run_search_room(room_index, query, k=k, folder=folder)
