@@ -49,6 +49,9 @@ At each turn respond with ONLY ONE valid JSON object — choose one action:
 Rules:
 - Cite ONLY doc_ids you actually retrieved via search or read in this session.
 - Copy verbatim quotes exactly from retrieved text.
+- Cross-check governing LOI definitions (Net Debt, Transaction Expenses, Holdback/Survival) against debt prepayment premiums, change-of-control severance, and unreserved liabilities, and cross-check insurance exclusions against known environmental/litigation reports.
+- Sum ALL individual executive/contract dollar amounts (do not stop at the first two entries) and itemize individual EBITDA add-backs or customer concentration percentages when present.
+- Classify material issues (>$500K exposure, regulatory/permit violations, uninsured environmental liabilities, change-of-control triggers, omitted labor/ERISA compliance violations) as "Critical" or "High".
 - Mark harmless distractors (timely renewals, standard commercial TFC clauses, automatic copyright vesting, normal appraisals) as "cleared_non_issue" rather than red flags."""
 
 _FENCE_RE = re.compile(r"```(?:json)?\s*(.*?)\s*```", re.DOTALL | re.IGNORECASE)

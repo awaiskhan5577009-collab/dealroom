@@ -576,7 +576,26 @@ def write_memo_docx(
             )
         )
 
-    blocks.append(_w_p("Top Critical & High-Severity Findings Summary", style="Heading2"))
+    if baseline.headline_claims:
+        blocks.append(
+            _w_p(
+                " | ".join(baseline.headline_claims[:10]),
+                bold_prefix="Key Management & Financial Baseline Figures: ",
+                space_after=80,
+            )
+        )
+
+    blocks.append(_w_p("Top 5 Critical & High-Severity Findings Summary", style="Heading2"))
+    top_five = red_flags[:5]
+    if top_five:
+        for rank, rf in enumerate(top_five, start=1):
+            blocks.append(
+                _w_p(
+                    f"[{rf.issue_id}] ({rf.severity} | {rf.category}) {rf.title} — Exposure: {_format_exposure(rf)}",
+                    bold_prefix=f"Top Finding #{rank}: ",
+                    space_after=40,
+                )
+            )
     top_flags = red_flags[: max(5, min(len(red_flags), 10))]
     if top_flags:
         summary_rows = [["Issue ID", "Category", "Severity", "Finding", "Estimated Exposure"]]

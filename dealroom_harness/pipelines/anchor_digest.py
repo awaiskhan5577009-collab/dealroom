@@ -6,10 +6,10 @@ import json
 import re
 from typing import Any, Dict, List, Optional
 
-from dealroom_harness.llm import OutputTruncated
+from dealroom_harness.llm import OutputTruncated, split_thinking
 from dealroom_harness.types import DealBaselineCard, DocRecord, LMCallable, Message
 
-_ANCHOR_SYSTEM_PROMPT = """You are an M&A due diligence analyst extracting a factual Deal Baseline Card from governing data room documents.
+_ANCHOR_SYSTEM_PROMPT = """You are an M&A due diligence analyst extracting a factual Deal Baseline Card from governing data room documents and task instructions.
 
 Return ONLY valid JSON with these exact keys (use "" for missing strings and [] for missing lists):
 {
@@ -32,8 +32,11 @@ Return ONLY valid JSON with these exact keys (use "" for missing strings and [] 
 
 Rules:
 - Copy exact party names, entity types, dollar figures, multiples, percentages, survival periods, and definitions directly from the provided text.
+- buyer_counsel and buyer_recipients MUST be the BUYER's legal counsel and deal team (often named in the Task Instructions or LOI buyer section) — NEVER put the seller's or target's counsel here.
+- holdback_and_survival MUST capture the LOI's indemnification escrow/holdback percentage and general vs. fundamental/environmental/tax survival periods — NEVER equity ownership percentages.
+- net_debt_definition and transaction_expense_definition should copy the exact LOI definition wording (noting whether prepayment premiums or change-of-control severance are included or omitted).
 - Never invent or infer figures not present in the excerpts.
-- Keep headline_claims focused on management representations (revenue, EBITDA, add-backs, customers, capex, employees, insurance, litigation) that should be cross-checked against supporting documents."""
+- Keep headline_claims focused on management representations (revenue, reported & adjusted EBITDA, itemized add-backs, top-customer concentration %, capex, employees, insurance, litigation) that should be cross-checked against supporting documents."""
 
 _FOLDER_SYSTEM_PROMPT = """You are an M&A due diligence analyst writing a concise factual VDR folder digest.
 Summarize the folder in <= 400 words covering:
@@ -48,7 +51,8 @@ _FENCE_RE = re.compile(r"```(?:json)?\s*(.*?)\s*```", re.DOTALL | re.IGNORECASE)
 def _extract_json_object(raw: str) -> Optional[Dict[str, Any]]:
     if not raw or not raw.strip():
         return None
-    text = raw.strip()
+    _, visible = split_thinking(raw)
+    text = visible.strip() if visible.strip() else raw.strip()
     candidates = [text]
     for m in _FENCE_RE.finditer(text):
         candidates.insert(0, m.group(1).strip())
@@ -98,12 +102,17 @@ def _build_anchor_context(
     anchors: List[DocRecord],
     manifest: Dict[str, Any],
     *,
-    per_doc_chars: int = 2000,
-    total_chars: int = 18000,
+    task_instructions: str = "",
+    per_doc_chars: int = 6500,
+    total_chars: int = 28000,
 ) -> str:
     parts: List[str] = []
-    compact_md = str((manifest or {}).get("compact_markdown") or "").strip()
     used = 0
+    if task_instructions and task_instructions.strip():
+        clipped_inst = task_instructions.strip()[:3000]
+        parts.append("## Task Instructions (Buyer / Counsel / Deliverable Context)\n" + clipped_inst)
+        used += len(clipped_inst)
+    compact_md = str((manifest or {}).get("compact_markdown") or "").strip()
     if compact_md:
         clipped_md = compact_md[:5000]
         parts.append("## Data Room Manifest\n" + clipped_md)
@@ -127,14 +136,16 @@ def build_anchor_digest(
     docs: List[DocRecord],
     manifest: Dict[str, Any],
     lm: LMCallable,
+    *,
+    task_instructions: str = "",
 ) -> DealBaselineCard:
-    """Extract a structured DealBaselineCard from anchor documents and manifest.
+    """Extract a structured DealBaselineCard from anchor documents, manifest, and task instructions.
 
     Never raises on malformed, empty, or truncated LM responses.
     """
     anchors = _select_anchor_docs(docs)
     anchor_ids = [d.doc_id for d in anchors]
-    context = _build_anchor_context(anchors, manifest)
+    context = _build_anchor_context(anchors, manifest, task_instructions=task_instructions)
 
     messages: List[Message] = [
         {"role": "system", "content": _ANCHOR_SYSTEM_PROMPT},
