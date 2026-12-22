@@ -220,20 +220,47 @@ def run_solve_task(
     out_path.mkdir(parents=True, exist_ok=True)
 
     # 1. Turn-0 Data Room Manifest
+    import time as _time
+    stage_events: List[Dict[str, Any]] = []
+    t_st = _time.perf_counter()
     manifest = get_room_manifest(task_input.documents_dir)
+    stage_events.append({
+        "stage": "manifest",
+        "duration_ms": (_time.perf_counter() - t_st) * 1000.0,
+        "detail": f"Loaded Turn-0 manifest ({manifest.get('file_count', 0)} files, {manifest.get('estimated_tokens', 0)} tokens, mode={manifest.get('mode')})",
+    })
 
     # 2. Load corpus and build room index
+    t_st = _time.perf_counter()
     docs, _emails = load_vdr_corpus(task_input.documents_dir)
     room_index = run_build_room_index(docs)
     docs_by_id: Dict[str, DocRecord] = {d.doc_id: d for d in docs}
+    stage_events.append({
+        "stage": "room_index",
+        "duration_ms": (_time.perf_counter() - t_st) * 1000.0,
+        "detail": f"Indexed {len(docs)} documents for BM25 search & read_doc",
+    })
 
     # 3. Pipeline 2: Anchor Digest -> DealBaselineCard
+    t_st = _time.perf_counter()
     baseline = run_anchor_digest(docs, manifest, helper_lm)
+    stage_events.append({
+        "stage": "anchor_digest",
+        "duration_ms": (_time.perf_counter() - t_st) * 1000.0,
+        "detail": f"Deal={baseline.deal_name or task_input.title} | Buyer={baseline.buyer} | Target={baseline.target} | EV={baseline.enterprise_value}",
+    })
 
     # 4. Pipeline 3: Document Triage -> TriageCards
+    t_st = _time.perf_counter()
     triage_cards = run_doc_triage(docs, baseline, helper_lm)
+    stage_events.append({
+        "stage": "doc_triage",
+        "duration_ms": (_time.perf_counter() - t_st) * 1000.0,
+        "detail": f"Extracted {len(triage_cards)} triage cards across {len(docs)} docs",
+    })
 
     # 5. Pipeline 4: Cross-Document QA -> initial Findings
+    t_st = _time.perf_counter()
     questions = build_verification_questions(baseline, triage_cards, manifest)
 
     def _search_fn(query: str, k: int = 8, folder: Optional[str] = None) -> List[SearchResult]:
@@ -329,6 +356,28 @@ def run_solve_task(
         final_findings,
         docs_by_id,
     )
+    stage_events.append({
+        "stage": "deliverable_compiler",
+        "duration_ms": 0.0,
+        "detail": f"Compiled {len(written_files)} deliverable(s): {', '.join(written_files.keys())} from {len(final_findings)} verified findings",
+    })
+
+    trajectory_info: Dict[str, Any] = {}
+    try:
+        from dealroom_harness.trajectory import export_unified_trajectory
+
+        traj = export_unified_trajectory(
+            label=task_input.task_id,
+            transcript=transcript,
+            stage_events=stage_events,
+            client_name="dealroom_harness.run_solve_task",
+        )
+        trajectory_info = {
+            "trajectory_run_id": traj["run_id"],
+            "trajectory_file": traj["trajectory_file"],
+        }
+    except Exception:
+        pass
 
     return {
         "written_files": written_files,
@@ -336,4 +385,5 @@ def run_solve_task(
         "triage_count": len(triage_cards),
         "findings_count": len(final_findings),
         "transcript": transcript,
+        **trajectory_info,
     }

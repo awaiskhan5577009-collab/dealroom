@@ -22,12 +22,52 @@ from dealroom_harness.types import Message
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_CACHE_DIR = REPO_ROOT / ".lm_cache"
-DEFAULT_BASE_URL = "https://openrouter.ai/api/v1"
-DEFAULT_MODEL = "deepseek/deepseek-chat"
+FIREWORKS_BASE_URL = "https://api.fireworks.ai/inference/v1"
+DEEPSEEK_BASE_URL = "https://api.deepseek.com/v1"
+DEFAULT_BASE_URL = FIREWORKS_BASE_URL
+DEFAULT_MODEL = "accounts/fireworks/models/deepseek-v3"
 ROLE_NAMES = ("grading", "solver", "aux", "judge")
+
+PROVIDER_PRESETS: Dict[str, Dict[str, Any]] = {
+    "fireworks": {
+        "base_url": FIREWORKS_BASE_URL,
+        "api_key_env": "FIREWORKS_API_KEY",
+        "models": {
+            "grading": "accounts/fireworks/models/deepseek-v3",
+            "solver": "accounts/fireworks/models/deepseek-v3",
+            "aux": "accounts/fireworks/models/qwen3-30b-a3b",
+            "judge": "accounts/fireworks/models/deepseek-r1",
+        },
+    },
+    "deepseek": {
+        "base_url": DEEPSEEK_BASE_URL,
+        "api_key_env": "DEEPSEEK_API_KEY",
+        "models": {
+            "grading": "deepseek-chat",
+            "solver": "deepseek-chat",
+            "aux": "deepseek-chat",
+            "judge": "deepseek-reasoner",
+        },
+    },
+}
+ROLE_DEFAULT_MODELS: Dict[str, str] = PROVIDER_PRESETS["fireworks"]["models"]
 
 # Fallback USD per 1M tokens (input, output) when provider usage lacks explicit `cost`.
 _MODEL_PRICING_PER_1M: List[Tuple[str, Tuple[float, float]]] = [
+    ("qwen/qwen3-32b-awq", (0.0, 0.0)),
+    ("qwen/qwen3-14b-awq", (0.0, 0.0)),
+    ("qwen/qwen3-30b-a3b", (0.0, 0.0)),
+    ("accounts/fireworks/models/qwen3-30b-a3b", (0.15, 0.60)),
+    ("accounts/fireworks/models/qwen3-32b", (0.20, 0.60)),
+    ("accounts/fireworks/models/qwen3-235b-a22b", (0.22, 0.88)),
+    ("accounts/fireworks/models/deepseek-v3p1", (0.56, 1.68)),
+    ("accounts/fireworks/models/deepseek-v3", (0.90, 0.90)),
+    ("accounts/fireworks/models/deepseek-r1-basic", (0.55, 2.19)),
+    ("accounts/fireworks/models/deepseek-r1-0528", (1.35, 5.40)),
+    ("accounts/fireworks/models/deepseek-r1", (3.00, 8.00)),
+    ("accounts/fireworks/models/llama-v3p3-70b-instruct", (0.90, 0.90)),
+    ("deepseek-reasoner", (0.55, 2.19)),
+    ("deepseek-chat", (0.27, 1.10)),
     ("deepseek/deepseek-chat", (0.27, 1.10)),
     ("deepseek/deepseek-r1", (0.55, 2.19)),
     ("openai/gpt-4.1-nano", (0.10, 0.40)),
@@ -97,27 +137,57 @@ def _load_dotenv(env_path: Optional[Path] = None) -> None:
             os.environ[key] = val
 
 
+def _resolve_provider() -> str:
+    _load_dotenv()
+    explicit = os.environ.get("DEALROOM_PROVIDER", "").strip().lower()
+    if explicit in PROVIDER_PRESETS:
+        return explicit
+    if os.environ.get("FIREWORKS_API_KEY", "").strip():
+        return "fireworks"
+    if os.environ.get("DEEPSEEK_API_KEY", "").strip():
+        return "deepseek"
+    return "fireworks"
+
+
 def _resolve_model(role_or_model: Optional[str]) -> str:
     _load_dotenv()
+    provider = _resolve_provider()
+    preset_models = PROVIDER_PRESETS[provider]["models"]
     if role_or_model:
         low = role_or_model.strip().lower()
         if low in ROLE_NAMES:
             role_env = os.environ.get(f"DEALROOM_{low.upper()}_MODEL", "").strip()
             if role_env:
                 return role_env
+            generic_env = (
+                os.environ.get("DEALROOM_MODEL", "").strip()
+                or os.environ.get("FIREWORKS_MODEL", "").strip()
+                or os.environ.get("DEEPSEEK_MODEL", "").strip()
+                or os.environ.get("OPENROUTER_MODEL", "").strip()
+            )
+            if generic_env:
+                return generic_env
+            return preset_models.get(low, DEFAULT_MODEL)
         else:
             return role_or_model.strip()
     return (
         os.environ.get("DEALROOM_MODEL", "").strip()
+        or os.environ.get("FIREWORKS_MODEL", "").strip()
+        or os.environ.get("DEEPSEEK_MODEL", "").strip()
         or os.environ.get("OPENROUTER_MODEL", "").strip()
-        or DEFAULT_MODEL
+        or preset_models["solver"]
     )
 
 
 def _resolve_api_key() -> str:
     _load_dotenv()
+    provider = _resolve_provider()
+    preferred = PROVIDER_PRESETS[provider]["api_key_env"]
     for var in (
+        preferred,
         "DEALROOM_API_KEY",
+        "FIREWORKS_API_KEY",
+        "DEEPSEEK_API_KEY",
         "OPENROUTER_API_KEY",
         "OPEN_ROUTER_KEY",
         "OPENAI_API_KEY",
@@ -130,10 +200,16 @@ def _resolve_api_key() -> str:
 
 def _resolve_base_url() -> str:
     _load_dotenv()
+    provider = _resolve_provider()
+    explicit = os.environ.get("DEALROOM_BASE_URL", "").strip()
+    if explicit:
+        return explicit.rstrip("/")
+    if provider == "deepseek":
+        return (os.environ.get("DEEPSEEK_BASE_URL", "").strip() or DEEPSEEK_BASE_URL).rstrip("/")
     return (
-        os.environ.get("DEALROOM_BASE_URL", "").strip()
+        os.environ.get("FIREWORKS_BASE_URL", "").strip()
         or os.environ.get("OPENROUTER_BASE_URL", "").strip()
-        or DEFAULT_BASE_URL
+        or PROVIDER_PRESETS[provider]["base_url"]
     ).rstrip("/")
 
 
