@@ -115,7 +115,7 @@ export default function Sheets() {
   }, [])
 
   useEffect(() => {
-    fetch('/static/corporate_ma_xlsx.json')
+    fetch(`${import.meta.env.BASE_URL}static/corporate_ma_xlsx.json`)
       .then(r => r.json() as Promise<{ tasks: CorpTask[]; presets: CorpPreset[] }>)
       .then(d => {
         setTasks(d.tasks)

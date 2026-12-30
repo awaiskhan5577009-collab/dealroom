@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export static JSON snapshots for tools/tasks_ui so it runs cleanly on Vercel without tasks_server.py."""
+"""Export static JSON snapshots for tools/tasks_ui so it runs cleanly on GitHub Pages without tasks_server.py."""
 import json
 import shutil
 import sys

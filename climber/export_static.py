@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export static JSON snapshots for climber/ui so it runs cleanly on Vercel without server.py."""
+"""Export static JSON snapshots for climber/ui so it runs cleanly on GitHub Pages without server.py."""
 import json
 import sys
 from pathlib import Path

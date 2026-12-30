@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { api } from './api'
+import { api, link } from './api'
 
 type Bit = { file: string; text: string }
 type Row = { id: string; question: string; known: string; search: boolean; cause: string; note: string; place: number | null; reply: string | null; same_file: boolean; cap: boolean; beside: boolean; good: Bit; first: Bit }
@@ -21,7 +21,7 @@ export default function Failures() {
   const [d, setD] = useState<Data | null>(null), [err, setErr] = useState(''), [pick, setPick] = useState('key'), [open, setOpen] = useState<string | null>(null)
   useEffect(() => { api<Data>('/api/failures').then(setD).catch(e => setErr(e.message)) }, [])
   const count = useMemo(() => { const c: Record<string, number> = {}; d && [...d.rows, ...d.fixed ?? []].forEach(r => { c[r.cause] = (c[r.cause] ?? 0) + 1 }); return c }, [d])
-  if (!d) return <p className={err ? 'note' : 'soft'}>{err ? <>{err} <a href="/compare#colab">Go there</a></> : 'Loading…'}</p>
+  if (!d) return <p className={err ? 'note' : 'soft'}>{err ? <>{err} <a href={link('/compare#colab')}>Go there</a></> : 'Loading…'}</p>
   const miss = d.rows.filter(r => r.search), bad = d.rows.filter(r => !r.search), n = (k: string) => count[k] ?? 0, real = miss.length, fixed = d.fixed ?? [], before = d.found - fixed.length, list = pick === 'key' ? fixed : d.rows.filter(r => r.cause === pick), now = [...SEARCH, ...ANSWER].find(x => x[0] === pick)!, files = miss.filter(r => r.same_file).length
   const card = ([k, name, what]: Kind) => <button key={k} className="why1" aria-pressed={pick === k} onClick={() => { setPick(k); setOpen(null) }}><b>{n(k)}</b><span><strong>{name}</strong>{what}</span></button>
   return <>

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export static JSON snapshots for tools/xlsx_workbench_ui so all 5 Excel strategies work on Vercel."""
+"""Export static JSON snapshots for tools/xlsx_workbench_ui so all 5 Excel strategies work on GitHub Pages."""
 import json
 import sys
 from pathlib import Path

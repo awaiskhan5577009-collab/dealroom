@@ -17,6 +17,7 @@ import Results from './Results'
 import Rooms from './Rooms'
 import Sheets from './Sheets'
 import Tryout from './TryIt'
+import { BASE, link } from './api'
 import './styles.css'
 
 const PAGES: Record<string, { link: string; title: string; about: ReactNode; page: ReactNode }> = {
@@ -46,13 +47,14 @@ class Safe extends Component<{ children: ReactNode }, { bad: string }> {
   render() { return this.state.bad ? <p className="note bad" role="alert">This page hit an error. Restart the server and reload. If it stays, send Claude this text: {this.state.bad}</p> : this.props.children }
 }
 const isLocal = location.hostname === '127.0.0.1' || location.hostname === 'localhost'
-const MOVED: Record<string, string> = { '/pipeline': '/bm25-models', '/beam': '/beam-models', '/mcts': '/mcts-models', ...(!isLocal ? { '/agent': '/' } : {}) } // removed tabs; hide local-only /agent on Vercel
-if (MOVED[location.pathname]) history.replaceState(null, '', MOVED[location.pathname])
+const MOVED: Record<string, string> = { '/pipeline': '/bm25-models', '/beam': '/beam-models', '/mcts': '/mcts-models', ...(!isLocal ? { '/agent': '/' } : {}) } // removed tabs; hide local-only /agent on the public site
+const asked = location.pathname.slice(BASE.length).replace(/(.)\/$/, '$1') || '/', path = MOVED[asked] ?? asked
+if (path !== asked) history.replaceState(null, '', link(path))
 const navEntries = Object.entries(PAGES).filter(([to]) => isLocal || to !== '/agent')
-const here = PAGES[location.pathname] && (isLocal || location.pathname !== '/agent') ? location.pathname : '/', p = PAGES[here]
+const here = PAGES[path] && (isLocal || path !== '/agent') ? path : '/', p = PAGES[here]
 document.title = p.title
 createRoot(document.getElementById('root')!).render(<main>
-  <nav aria-label="Pages">{navEntries.map(([to, x]) => <a key={to} href={to} aria-current={to === here ? 'page' : undefined}>{x.link}</a>)}</nav>
+  <nav aria-label="Pages">{navEntries.map(([to, x]) => <a key={to} href={link(to)} aria-current={to === here ? 'page' : undefined}>{x.link}</a>)}</nav>
   <header><h1>{p.title}</h1><p>{p.about}</p></header>
   <Safe>{p.page}</Safe>
 </main>)

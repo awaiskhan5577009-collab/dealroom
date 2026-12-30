@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { api } from './api'
+import { api, link } from './api'
 
 type Row = { key: string; name: string; first: Record<string, number>; before?: number; right: number; judged: number; against: string; verdict: string }
 type Reply = { model: string; full: boolean; k: number; right: number; judged: number }
@@ -17,17 +17,17 @@ function Goal({ d, pick }: { d: Data; pick: Row }) {
       {bar('Right passage in the first 100', pick.first[100], d.n)}{bar('Right passage in the first 20', pick.first[20], d.n)}{bar('Right passage in the first 10', pick.first[10], d.n)}
       {reply.map(r => bar(`Right answer, ${tail(r.model)}`, r.right, r.judged, `reads ${r.k} passages, ${r.full ? 'full questions' : 'short titles'}`))}</tbody></table></div>
     <h3>What could close the gap</h3><div className="scroll"><table className="plan"><thead><tr><th>Step</th><th>Aims at</th><th>How to test it</th></tr></thead><tbody>
-      <tr><td><b>Read 20 passages instead of 10</b></td><td>{pick.first[20] - pick.first[10]} more questions have the right passage</td><td rowSpan={3}>One Colab run: “Compare answering models” on the <a href="/compare#colab">Compare page</a></td></tr>
+      <tr><td><b>Read 20 passages instead of 10</b></td><td>{pick.first[20] - pick.first[10]} more questions have the right passage</td><td rowSpan={3}>One Colab run: “Compare answering models” on the <a href={link('/compare#colab')}>Compare page</a></td></tr>
       <tr><td><b>Ask full questions, not titles</b></td><td>{c('title')} answers about another part of the title</td></tr>
       <tr><td><b>Use a larger answering model</b></td><td>{c('number')} wrong figures and {c('blind')} overlooked answers</td></tr>
-      <tr><td><b>Let a model add search words</b></td><td>{lost} questions that the search never finds</td><td>Not built yet. <a href="/try">Test words by hand</a></td></tr></tbody></table></div>
-    <p className="soft">Not every one of these will work. And this is one data room: with BM25 alone, the 11 rooms range from 64% to 74% in the first 10. See <a href="/rooms">Other rooms</a>.</p></section>
+      <tr><td><b>Let a model add search words</b></td><td>{lost} questions that the search never finds</td><td>Not built yet. <a href={link('/try')}>Test words by hand</a></td></tr></tbody></table></div>
+    <p className="soft">Not every one of these will work. And this is one data room: with BM25 alone, the 11 rooms range from 64% to 74% in the first 10. See <a href={link('/rooms')}>Other rooms</a>.</p></section>
 }
 
 export default function Results() {
   const [d, setD] = useState<Data | null>(null), [err, setErr] = useState('')
   useEffect(() => { api<Data>('/api/summary').then(setD).catch(e => setErr(e.message)) }, [])
-  if (!d) return <p className={err ? 'note' : 'soft'}>{err ? <>{err} <a href="/compare#colab">Go there</a></> : 'Loading…'}</p>
+  if (!d) return <p className={err ? 'note' : 'soft'}>{err ? <>{err} <a href={link('/compare#colab')}>Go there</a></> : 'Loading…'}</p>
   const pick = d.rows.find(r => r.key === d.ref)!, plain = d.rows[0], trees = d.rows.filter(r => !r.key.startsWith('bm25')), better = trees.filter(r => r.verdict === 'Better'), answers = d.rows.some(r => r.judged)
   return <>
     <div className="paper versus">{pick.verdict === 'Better' ? <b className="ok1">Use {pick.name}</b> : <b className="mid1">No clear winner yet</b>}<span>{pick.name} puts the right passage in the first 10 for <b>{pick.first[10]}</b> of {d.n} questions. Plain BM25: <b>{plain.first[10]}</b>.</span>

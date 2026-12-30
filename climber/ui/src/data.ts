@@ -35,7 +35,7 @@ const staticCache = new Map<string, unknown>()
 
 async function staticJson<T>(file: string): Promise<T> {
   if (staticCache.has(file)) return staticCache.get(file) as T
-  const r = await fetch(`/static/${file}`)
+  const r = await fetch(`${import.meta.env.BASE_URL}static/${file}`)
   if (!r.ok) throw new Error(`Static snapshot missing: ${file}`)
   const data = await r.json()
   staticCache.set(file, data)
