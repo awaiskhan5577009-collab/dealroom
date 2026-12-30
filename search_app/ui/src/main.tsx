@@ -41,12 +41,14 @@ class Safe extends Component<{ children: ReactNode }, { bad: string }> {
   static getDerivedStateFromError(e: Error) { return { bad: e.message || 'Unknown error' } }
   render() { return this.state.bad ? <p className="note bad" role="alert">This page hit an error. Restart the server and reload. If it stays, send Claude this text: {this.state.bad}</p> : this.props.children }
 }
-const MOVED: Record<string, string> = { '/pipeline': '/bm25-models', '/beam': '/beam-models', '/mcts': '/mcts-models' } // removed tabs; these pages do the same
+const isLocal = location.hostname === '127.0.0.1' || location.hostname === 'localhost'
+const MOVED: Record<string, string> = { '/pipeline': '/bm25-models', '/beam': '/beam-models', '/mcts': '/mcts-models', ...(!isLocal ? { '/agent': '/' } : {}) } // removed tabs; hide local-only /agent on Vercel
 if (MOVED[location.pathname]) history.replaceState(null, '', MOVED[location.pathname])
-const here = PAGES[location.pathname] ? location.pathname : '/', p = PAGES[here]
+const navEntries = Object.entries(PAGES).filter(([to]) => isLocal || to !== '/agent')
+const here = PAGES[location.pathname] && (isLocal || location.pathname !== '/agent') ? location.pathname : '/', p = PAGES[here]
 document.title = p.title
 createRoot(document.getElementById('root')!).render(<main>
-  <nav aria-label="Pages">{Object.entries(PAGES).map(([to, x]) => <a key={to} href={to} aria-current={to === here ? 'page' : undefined}>{x.link}</a>)}</nav>
+  <nav aria-label="Pages">{navEntries.map(([to, x]) => <a key={to} href={to} aria-current={to === here ? 'page' : undefined}>{x.link}</a>)}</nav>
   <header><h1>{p.title}</h1><p>{p.about}</p></header>
   <Safe>{p.page}</Safe>
 </main>)
