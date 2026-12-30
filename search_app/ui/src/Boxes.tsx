@@ -176,6 +176,14 @@ export default function Boxes({ method }: { method: Method }) {
         </section>
 
         {on.a ? <>
+          <section><h2>Recall vs. reading precision vs. grading ({total} questions)</h2>
+            <ul className="fly">
+              <li><b>Actual recall problems ({otherRows.length + contextRows.length + crowdedRows.length + cutRows.length}):</b> <code>Not in the first 100</code> ({otherRows.length + contextRows.length + crowdedRows.length}) + <code>Too far down</code> ({cutRows.length}) — the right passage never reached the first {top} passages sent to the model.</li>
+              <li><b>Model reading / precision failures ({wrongRows.length} “Wrong”):</b> <i>not a recall problem</i> — the right passage was in the first {top} and the answer was a checkable number or name, yet the model still pulled the wrong value or hedged.</li>
+              <li><b>Grading limitation ({openRows.length} “Not checked”):</b> <i>neither a recall problem nor a model error</i> — the right passage reached the model and it wrote an answer, but the fast regex grader only checks exact numbers/dates/names; qualitative legal conclusions and “document missing” checks need an LLM judge or lawyer to score.</li>
+            </ul>
+          </section>
+
           <section><h2>Reached the model: “Right” ({rightRows.length})</h2>
             <p>The right passage landed in the <b>first {top}</b> passages sent to the answering model, and the model’s answer <b>matched the known number or entity</b> checked by the automated regex grader ({rightRows.filter(r => r.every === true).length} also included every supporting number/date in the grading rubric).</p>
             <ul className="fly">
