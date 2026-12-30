@@ -10,12 +10,37 @@ async function loadStatic<T>(file: string): Promise<T> {
   return data as T
 }
 
+function stableStringify(v: unknown): string {
+  if (v === null || typeof v !== 'object') return JSON.stringify(v)
+  if (Array.isArray(v)) return '[' + v.map(stableStringify).join(',') + ']'
+  const obj = v as Record<string, unknown>
+  const keys = Object.keys(obj).sort()
+  return '{' + keys.map((k) => JSON.stringify(k) + ':' + stableStringify(obj[k])).join(',') + '}'
+}
+
 async function staticApi<T>(url: string, body?: unknown): Promise<T> {
-  if (body !== undefined) {
-    throw new Error('Static demo mode — live runs and tool calls require the local server: python3 search_app/server.py')
-  }
   const u = new URL(url, location.origin)
   const p = u.pathname
+
+  if (body !== undefined) {
+    if (p === '/api/xlsx/tool') {
+      const b = body as { tool?: string; args?: Record<string, unknown> }
+      const tool = b.tool || ''
+      const args = b.args || {}
+      const tools = await loadStatic<Record<string, unknown>>('xlsx_tools.json')
+      const target = stableStringify(args)
+      for (const [k, val] of Object.entries(tools)) {
+        const idx = k.indexOf('::')
+        if (idx > 0 && k.slice(0, idx) === tool) {
+          try {
+            if (stableStringify(JSON.parse(k.slice(idx + 2))) === target) return val as T
+          } catch { /* ignore */ }
+        }
+      }
+      throw new Error('Static demo mode — custom workbook/SQL calls require the local server: python3 search_app/server.py')
+    }
+    throw new Error('Static demo mode — live runs and tool calls require the local server: python3 search_app/server.py')
+  }
 
   if (p === '/api/state') return loadStatic<T>('state.json')
   if (p === '/api/benchmark') return loadStatic<T>('benchmark.json')
@@ -30,6 +55,15 @@ async function staticApi<T>(url: string, body?: unknown): Promise<T> {
   if (p === '/api/try/questions') return loadStatic<T>('try_questions.json')
   if (p === '/api/xlsx/books') return loadStatic<T>('xlsx_books.json')
   if (p === '/api/xlsx/queries') return loadStatic<T>('xlsx_queries.json')
+  if (p === '/api/xlsx/search') {
+    const q = (u.searchParams.get('q') || '').trim()
+    const id = (u.searchParams.get('id') || '').trim()
+    const map = await loadStatic<Record<string, unknown>>('xlsx_search.json')
+    const hit = map[`${q}|${id}`]
+      ?? Object.entries(map).find(([k]) => k.startsWith(`${q}|`) || (id && k.endsWith(`|${id}`)))?.[1]
+    if (hit) return hit as T
+    throw new Error('Static demo mode — pick a question from the dropdown above, or run python3 search_app/server.py for custom queries.')
+  }
   if (p === '/api/bm25/example') return loadStatic<T>('bm25_example.json')
 
   if (p === '/api/bm25') {

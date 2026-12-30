@@ -130,7 +130,37 @@ def main() -> None:
         dump_json(OUT / "try_questions.json", tryout.page())
     dump_json(OUT / "lab.json", lab.overview())
     dump_json(OUT / "xlsx_books.json", sheets.books())
-    dump_json(OUT / "xlsx_queries.json", sheets.queries())
+    xlsx_queries = sheets.queries()
+    dump_json(OUT / "xlsx_queries.json", xlsx_queries)
+
+    # 5b. Pre-compute /api/xlsx/search for all known questions + default query
+    if search.INDEX.exists():
+        try_qs = tryout.page().get("rows", [])
+        xlsx_search_map = {}
+        xlsx_search_map["RSU grant exceeded plan reserve|"] = sheets.find("RSU grant exceeded plan reserve", "", k=10)
+        for row in try_qs:
+            title = row["title"]
+            qid = row["id"]
+            xlsx_search_map[f"{title}|{qid}"] = sheets.find(title, qid, k=10)
+        dump_json(OUT / "xlsx_search.json", xlsx_search_map)
+
+        # Pre-compute /api/xlsx/tool for all ready S1 SQL queries (list_sheets, query_sql, read_range)
+        xlsx_tool_map = {}
+        def cache_tool(name, args):
+            key = f"{name}::{json.dumps(args, sort_keys=True, ensure_ascii=False)}"
+            if key not in xlsx_tool_map:
+                code, out = sheets.tool({"tool": name, "args": args})
+                if code == 200:
+                    xlsx_tool_map[key] = out
+        for r in xlsx_queries.get("rows", []):
+            qobj = r.get("query")
+            if not qobj:
+                continue
+            b, s, sql_str = qobj["book"], qobj["sheet"], qobj["sql"]
+            cache_tool("list_sheets", {"workbook": b})
+            cache_tool("query_sql", {"workbook": b, "sql": sql_str})
+            cache_tool("read_range", {"workbook": b, "sheet": s, "start_row": 1, "end_row": 50})
+        dump_json(OUT / "xlsx_tools.json", xlsx_tool_map)
 
     # 6. /api/boxes for bm25, beam, mcts (all table combinations for default set)
     boxes_index = {}
