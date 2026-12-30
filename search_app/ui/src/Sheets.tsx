@@ -134,6 +134,7 @@ export default function Sheets() {
   const cols = range ? [...new Set(range.rows.flatMap(r => Object.keys(r.cells).map(c => c.replace(/\d+/g, ''))))].sort((a, b) => a.length - b.length || a.localeCompare(b)) : []
 
   return <>
+    <p className="note"><b>Note — Deal room: <code>corporate-ma</code> (not <code>media-recap</code>).</b> Almost every other tab on this site uses <b><code>media-recap</code></b> (370 questions across 2,600 files). This <b>Excel search</b> tab uses the 5 Excel issues from <b><code>corporate-ma/task.json</code></b> so all 5 Excel tools (<b>S5, S2, S1, S4, S3</b>) can be demonstrated.</p>
     <fieldset className="stages"><legend>Which tool? (auto-moves as you change task)</legend>{STAGES.map(([k, n, w]) => {
       const answered = activePreset?.strategy === k
       const alsoUsed = Boolean(activePreset && !answered && activePreset.solved_by.includes(k))
