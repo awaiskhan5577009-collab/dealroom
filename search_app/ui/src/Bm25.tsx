@@ -61,7 +61,7 @@ export default function Bm25() {
             <p><b>Follow a clue to the next search:</b></p><div className="row">{clues.length ? clues.map(c => <button key={c} disabled={busy} onClick={() => follow(c)}>{c}</button>) : <span className="soft">Looking for rare names, dates and figures in this passage…</span>}</div></div>}</li> })}</ol>
         {more < ranked.length && <button onClick={() => setMore(ranked.length)}>Show all {ranked.length}</button>}</section>
 
-      <section><h2>What BM25 can’t do</h2><p>It only knows words, not meaning. “Landlord approval” doesn’t find “lessor consent”, and a high score means many matching words, not a correct answer. Semantic search and reranking on the <a href="/compare">Compare page</a> are two ways to fix that.</p></section>
+      <section><h2>What BM25 can’t do</h2><p>It only knows words, not meaning. “Landlord approval” doesn’t find “lessor consent”, and a high score means many matching words, not a correct answer. Semantic search and reranking on the <a href="/compare">Compare page</a> are two ways to fix that — and when retrieved top-k passages disagree, see the <a href="/guardrail">Prompt guardrail demo</a>.</p></section>
     </>}
   </div>
 }
