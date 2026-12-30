@@ -53,7 +53,7 @@ export default function Boxes({ method }: { method: Method }) {
     if (there) all.forEach(o => { [o.x, o.y] = o.way.at(-1) ?? [o.x, o.y]; o.way = []; o.there = true })
     go()
   }, [method, still, dots, go, binOf])
-  useEffect(() => { if (d && dots.current.size) place(d, false); else if (d && mem.ran) place(d, true, true) }, [d, place, dots, mem])
+  useEffect(() => { if (!d) return; if (dots.current.size) place(d, false); else place(d, true, Boolean(mem.ran) || still) }, [d, place, dots, mem, still])
 
   if (!d) return <p className={err ? 'note bad' : 'soft'}>{err || 'Loading…'}</p>
   const src = d.sets.find(x => x.id === d.set), m = src?.models ?? { embed: '', rerank: '', answer: '' }, line = (o: On) => d.table.find(x => x.key === keyOf(method, o)), can = (o: On) => { const l = line(o); return !!l && (!o.a || l.answers > 0) }
