@@ -84,8 +84,25 @@ export default function Trace({ run }: { run: TraceRun }) {
     return out.sort((a, b) => a.from - b.from)
   }, [run, at])
   const end = Math.max(0.1, ...lanes.map((l) => l.to)), laneOf = (e: TraceEvent) => agentRow(e) ? 'agent' : `s${e.step}`
-  const steps = run.events.filter((e) => (!lane || laneOf(e) === lane) && (!kind || (kind === 'bad' ? e.is_error : kindOf(e) === kind)) && (!word || `${title(e)} ${args(e.args)} ${body(e)}`.toLowerCase().includes(word.toLowerCase()))).sort((a, b) => at[a.step] - at[b.step] || a.step - b.step)
-  const one = run.events.find((e) => e.step === sel), i = steps.findIndex((e) => e.step === sel), used = KINDS.filter(([k]) => run.events.some((e) => kindOf(e) === k))
+  // Detect silent compaction drops (prompt_tokens drops >35% between consecutive assistant steps without an explicit compaction event)
+  const silentDrop = useMemo(() => {
+    const drops: Record<number, { prev: number; next: number; pct: number }> = {}
+    let prevTok: number | null = null
+    let sawExplicit = false
+    for (const e of run.events) {
+      if (e.kind === 'compaction') { sawExplicit = true; continue }
+      if (e.kind === 'assistant' && e.prompt_tokens && e.prompt_tokens > 0) {
+        if (prevTok !== null && !sawExplicit && e.prompt_tokens < prevTok * 0.65 && prevTok - e.prompt_tokens >= 1000) {
+          drops[e.step] = { prev: prevTok, next: e.prompt_tokens, pct: Math.round((1 - e.prompt_tokens / prevTok) * 100) }
+        }
+        prevTok = e.prompt_tokens
+        sawExplicit = false
+      }
+    }
+    return drops
+  }, [run.events])
+  const steps = run.events.filter((e) => (!lane || laneOf(e) === lane) && (!kind || (kind === 'bad' ? e.is_error : kind === 'pack' ? (kindOf(e) === 'pack' || Boolean(silentDrop[e.step])) : kindOf(e) === kind)) && (!word || `${title(e)} ${args(e.args)} ${body(e)} ${silentDrop[e.step] ? 'compaction' : ''}`.toLowerCase().includes(word.toLowerCase()))).sort((a, b) => at[a.step] - at[b.step] || a.step - b.step)
+  const one = run.events.find((e) => e.step === sel), i = steps.findIndex((e) => e.step === sel), used = KINDS.filter(([k]) => run.events.some((e) => kindOf(e) === k) || (k === 'pack' && Object.keys(silentDrop).length > 0))
   const pick = (n: number) => { setSel(n); if (matchMedia('(max-width: 1100px)').matches) setTimeout(() => side.current?.scrollIntoView({ block: 'nearest' }), 50) }
 
   return <div className="trace card">
@@ -100,8 +117,11 @@ export default function Trace({ run }: { run: TraceRun }) {
     <div className="tr-pick"><label>Step or agent <select value={lane} onChange={(e) => { setLane(e.target.value); setSel(null) }}><option value="">All</option>{lanes.map((l) => <option key={l.id} value={l.id}>{l.name}</option>)}</select></label>
       <label>Kind <select value={kind} onChange={(e) => setKind(e.target.value)}><option value="">All</option>{used.map(([k, n]) => <option key={k} value={k}>{n}</option>)}<option value="bad">Refused or failed</option></select></label>
       <label>Find <input value={word} onChange={(e) => setWord(e.target.value)} placeholder="a file, a word, an amount" /></label><span className="tr-soft">{steps.length} of {run.events.length} steps</span></div>
-    <div className="tr-view"><ol className="tr-steps">{steps.map((e) => <li key={e.step}><button aria-pressed={sel === e.step} className={`t-${kindOf(e)}${e.is_error ? ' t-bad' : ''}`} onClick={() => pick(e.step)}>
-        <span className="tr-soft">{timed ? time(at[e.step]) : `#${e.step}`}</span><span><b>{title(e)}</b>{e.kind === 'tool_result' && <span className="tr-args">{args(e.args)}</span>}<span className="tr-brief">{e.is_error && <b className="tr-no">Refused or failed: </b>}{body(e).replace(/\s+/g, ' ').slice(0, 220)}</span></span></button></li>)}
+    <div className="tr-view"><ol className="tr-steps">{steps.map((e) => {
+        const drop = silentDrop[e.step]
+        return <li key={e.step}><button aria-pressed={sel === e.step} className={`t-${drop ? 'pack' : kindOf(e)}${e.is_error ? ' t-bad' : ''}`} onClick={() => pick(e.step)}>
+        <span className="tr-soft">{timed ? time(at[e.step]) : `#${e.step}`}</span><span><b>{title(e)}</b>{e.kind === 'compaction' && <span style={{ marginLeft: 8, padding: '1px 6px', borderRadius: 4, fontSize: 11, fontWeight: 700, background: 'rgba(245,158,11,0.2)', color: '#fbbf24' }}>COMPACTION</span>}{drop && <span style={{ marginLeft: 8, padding: '1px 6px', borderRadius: 4, fontSize: 11, fontWeight: 700, background: 'rgba(245,158,11,0.22)', color: '#fbbf24' }}>⚡ Silent compaction: {num(drop.prev)} → {num(drop.next)} tok (−{drop.pct}%)</span>}{e.kind === 'assistant' && e.prompt_tokens ? <span className="tr-soft" style={{ marginLeft: 8, fontSize: 11 }}>{num(e.prompt_tokens)} tok in{e.completion_tokens ? ` · ${num(e.completion_tokens)} out` : ''}</span> : null}{e.kind === 'tool_result' && <span className="tr-args">{args(e.args)}</span>}<span className="tr-brief">{e.is_error && <b className="tr-no">Refused or failed: </b>}{body(e).replace(/\s+/g, ' ').slice(0, 220)}</span></span></button></li>
+      })}
         {!steps.length && <li className="tr-note">No steps match this choice.</li>}</ol>
       <aside ref={side} aria-live="polite">{one ? <div className="tr-side"><p className="tr-nav"><button className="btn" disabled={i <= 0} onClick={() => setSel(steps[i - 1].step)}>Back</button><button className="btn" disabled={i < 0 || i >= steps.length - 1} onClick={() => setSel(steps[i + 1].step)}>Next</button><button className="tr-link" onClick={() => setSel(null)}>Close</button></p>
           <h3>Step {one.step}: {title(one)}</h3>
