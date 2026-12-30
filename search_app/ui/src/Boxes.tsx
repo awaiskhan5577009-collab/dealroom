@@ -125,6 +125,11 @@ export default function Boxes({ method }: { method: Method }) {
       const otherRows = d.rows.filter(r => r.place === null && r.cause === 'wording')
       const contextRows = d.rows.filter(r => r.place === null && r.cause === 'context')
       const crowdedRows = d.rows.filter(r => r.place === null && r.cause === 'crowded')
+      const cutRows = d.rows.filter(r => r.place !== null && r.place > top).sort((a, b) => a.place! - b.place!)
+      const reachedRows = d.rows.filter(r => r.place !== null && r.place <= top)
+      const rightRows = reachedRows.filter(r => r.right === true)
+      const openRows = reachedRows.filter(r => r.right === null)
+      const wrongRows = reachedRows.filter(r => r.right === false)
       return <>
         <section><h2>What causes “Other words”? ({otherRows.length})</h2>
           <p>The right passage <b>uses different wording or synonyms</b> than the search query — one or more query words never appear in the passage at all, so exact-word BM25 cannot match it. {on.e ? <>With <b>Embedding + Vector DB</b> on, semantic search rescued the synonym matches it could recognize, leaving <b>{otherRows.length}</b> still outside the top 100.</> : <>Turning <b>Embedding + Vector DB</b> on matches by meaning instead of exact words and cuts this group from <b>44</b> down to <b>35</b>.</>}</p>
@@ -158,6 +163,54 @@ export default function Boxes({ method }: { method: Method }) {
             <tbody>{crowdedRows.map(r => <tr key={r.id}><td><code>{r.id}</code></td><td><button className="link" onClick={() => setPick(r.id)}>{r.question}</button></td><td>{r.full}</td><td><small>{r.answer}</small></td></tr>)}</tbody>
           </table></div>}
         </section>
+
+        <section><h2>What causes “Too far down”? ({cutRows.length})</h2>
+          <p>The right passage <b>was found in the top 100</b>, but ranked between <b>#{top + 1}</b> and <b>#100</b> — so it was cut off before reaching the answering model (which only receives the first <b>{top}</b> passages). {on.r ? <>Even with the <b>Reranker</b> on, <b>{cutRows.length}</b> passages stayed below #{top}.</> : <>Turning the <b>Reranker</b> on reads each of the 100 passages with the question and promotes many of these into the first {top}.</>}</p>
+          <ul className="fly">
+            <li><b>Retrieval succeeded, ranking fell short:</b> the right passage is already in the candidate pool, so no new search is needed — only better ranking (reranker or higher `First N` cutoff).</li>
+            <li><b>Why they sit at #{top + 1}–#100:</b> competing passages share more surface keywords or higher bi-encoder similarity without actually containing the specific answer figure or clause.</li>
+          </ul>
+          {cutRows.length > 0 && <div className="scroll long"><table><thead><tr><th>Task</th><th>Rank</th><th>BM25 rank</th><th>Search query</th><th>Full question</th><th>Known answer</th></tr></thead>
+            <tbody>{cutRows.map(r => <tr key={r.id}><td><code>{r.id}</code></td><td><b>#{r.place}</b></td><td>{r.plain ? `#${r.plain}` : '—'}</td><td><button className="link" onClick={() => setPick(r.id)}>{r.question}</button></td><td>{r.full}</td><td><small>{r.answer}</small></td></tr>)}</tbody>
+          </table></div>}
+        </section>
+
+        {on.a ? <>
+          <section><h2>Reached the model: “Right” ({rightRows.length})</h2>
+            <p>The right passage landed in the <b>first {top}</b> passages sent to the answering model, and the model’s answer <b>matched the known figure or entity</b> checked by the automated grader ({rightRows.filter(r => r.every === true).length} also included every supporting figure/date in the grading rubric).</p>
+            <ul className="fly">
+              <li><b>End-to-end success:</b> both retrieval (top {top}) and reading comprehension (extracting the right answer from the {top} passages) succeeded.</li>
+              <li><b>How it’s graded:</b> automated rule matching on objective facts (dollar amounts, dates, counts, named parties) against the answer key.</li>
+            </ul>
+            {rightRows.length > 0 && <div className="scroll long"><table><thead><tr><th>Task</th><th>Rank</th><th>Search query</th><th>Known answer</th><th>Model’s answer</th></tr></thead>
+              <tbody>{rightRows.map(r => <tr key={r.id}><td><code>{r.id}</code></td><td>#{r.place}</td><td><button className="link" onClick={() => setPick(r.id)}>{r.question}</button></td><td><small>{r.answer}</small></td><td><small>{r.reply}</small></td></tr>)}</tbody>
+            </table></div>}
+          </section>
+
+          <section><h2>Reached the model: “Not checked” ({openRows.length})</h2>
+            <p>The right passage landed in the <b>first {top}</b> passages and the model wrote an answer, but <b>the automated rule grader did not score it</b> because the question asks for a qualitative or legal judgment rather than a single figure or name.</p>
+            <ul className="fly">
+              <li><b>No single deterministic target:</b> legal conclusions, risk summaries, and “absence of document” checks cannot be verified by a simple number/string match.</li>
+              <li><b>Needs judge or lawyer review:</b> these {openRows.length} answers are present in the table below and require a rubric judge or human reviewer to mark right or wrong.</li>
+            </ul>
+            {openRows.length > 0 && <div className="scroll long"><table><thead><tr><th>Task</th><th>Rank</th><th>Search query</th><th>Known answer</th><th>Model’s answer</th></tr></thead>
+              <tbody>{openRows.map(r => <tr key={r.id}><td><code>{r.id}</code></td><td>#{r.place}</td><td><button className="link" onClick={() => setPick(r.id)}>{r.question}</button></td><td><small>{r.answer}</small></td><td><small>{r.reply}</small></td></tr>)}</tbody>
+            </table></div>}
+          </section>
+
+          <section><h2>Reached the model: “Wrong” ({wrongRows.length})</h2>
+            <p>The right passage <b>was in the first {top} passages given to the model</b>, so retrieval succeeded — yet the answering model still produced the <b>wrong figure, wrong entity, or said it could not find it</b>.</p>
+            <ul className="fly">
+              <li><b>Context-reading / synthesis failure:</b> with {top} passages in context, a smaller model (e.g. <code>{tail(m.answer) || 'Qwen3-8B'}</code>) can pick a number from a distracting passage, misread a table row, or hedge instead of committing.</li>
+              <li><b>Fix is on the model side, not retrieval:</b> a stronger answering model, cleaner table formatting, or structured extraction tools (like the Excel SQL/Python tools) directly targets these {wrongRows.length} errors.</li>
+            </ul>
+            {wrongRows.length > 0 && <div className="scroll long"><table><thead><tr><th>Task</th><th>Rank</th><th>Search query</th><th>Known answer</th><th>Model’s answer</th></tr></thead>
+              <tbody>{wrongRows.map(r => <tr key={r.id}><td><code>{r.id}</code></td><td>#{r.place}</td><td><button className="link" onClick={() => setPick(r.id)}>{r.question}</button></td><td><small>{r.answer}</small></td><td><small>{r.reply}</small></td></tr>)}</tbody>
+            </table></div>}
+          </section>
+        </> : <section><h2>Would reach the model: “Ready to be answered” ({reachedRows.length})</h2>
+          <p>These <b>{reachedRows.length}</b> questions have their right passage in the <b>first {top}</b> results. Turn on the <b>Model / Answer</b> box above to split them into <b>Right</b>, <b>Not checked</b>, and <b>Wrong</b>.</p>
+        </section>}
       </>
     })()}
 
