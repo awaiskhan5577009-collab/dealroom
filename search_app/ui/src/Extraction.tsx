@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { api } from './api'
+import { api, link } from './api'
 
 type Tool = { failed: number; body: number; text: number | null; table: number | null; edge: number | null; rows: number | null; pairs: number; ins: [number, number]; ms: number; extra: number; worst: number }
 type Kind = { files: number; words: Record<'text' | 'table' | 'edge' | 'ins', number>; table_rows: number; edge_new: number; tools: Record<string, Tool>; rooms: { room: string; files: number; words: number; kept: number }[] }
@@ -45,7 +45,7 @@ export default function Extraction() {
         <li><b>PowerPoint (<code>.pptx</code>):</b> reads <code>ppt/slides/*.xml</code> and <code>ppt/notesSlides/*.xml</code>, skipping slide master/layout boilerplate.</li>
         <li><b>Chunk size (<code>SIZE = 1,200</code> chars):</b> ~250–300 tokens per passage (not 2k) — whole paragraphs and table rows are packed together until the next line would exceed 1,200 chars.</li>
         <li><b>Long paragraphs (&gt; 1,800 chars):</b> only split mid-paragraph at a space near 1,200 chars if a single paragraph exceeds <code>SIZE × 1.5</code>.</li>
-        <li><b>No chunk overlap → “Context lost”:</b> because chunks don’t overlap, a query word can sit in a neighboring chunk while the answer sits in the next — the exact same <b>“Context lost”</b> bucket shown on <a href="/bm25-models">BM25 + models</a> (<b>9</b> with BM25 only, <b>10</b> when Vector DB is turned on and <code>C-038</code> drops past #100).</li>
+        <li><b>No chunk overlap → “Context lost”:</b> because chunks don’t overlap, a query word can sit in a neighboring chunk while the answer sits in the next — the exact same <b>“Context lost”</b> bucket shown on <a href={link('/bm25-models')}>BM25 + models</a> (<b>9</b> with BM25 only, <b>10</b> when Vector DB is turned on and <code>C-038</code> drops past #100).</li>
       </ul>
       <details className="why" open><summary>Tasks &amp; documents in “Context lost” (9 with BM25 only · 10 with BM25 + Vector DB)</summary>
         <div className="scroll"><table><thead><tr><th>Task</th><th>Question</th><th>Word in neighbor chunk</th><th>Document</th><th>BM25 only</th><th>BM25 + Vector DB</th></tr></thead>

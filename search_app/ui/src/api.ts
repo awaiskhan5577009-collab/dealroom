@@ -1,9 +1,13 @@
+/** The address of a page of this app. On GitHub Pages the app sits in a folder, /dealroom/search. */
+export const BASE = import.meta.env.BASE_URL.replace(/\/$/, '')
+export const link = (page: string) => BASE + page
+
 let staticMode = false
 const cache = new Map<string, unknown>()
 
 async function loadStatic<T>(file: string): Promise<T> {
   if (cache.has(file)) return cache.get(file) as T
-  const r = await fetch(`/static/${file}`)
+  const r = await fetch(`${import.meta.env.BASE_URL}static/${file}`)
   if (!r.ok) throw new Error(`Static snapshot not available (${file}). Run python3 search_app/server.py for live queries.`)
   const data = await r.json()
   cache.set(file, data)

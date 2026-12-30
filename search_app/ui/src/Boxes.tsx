@@ -1,7 +1,7 @@
 import { Helps } from './TryIt'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
-import { api } from './api'
+import { api, link } from './api'
 import { useDots } from './dots'
 import { keep, oneOf, recall } from './keep'
 import { Save } from './Save'
@@ -92,7 +92,7 @@ export default function Boxes({ method }: { method: Method }) {
     <div className="row"><label className="pick1">Reranker model<select value={d.rerank} disabled={!d.rerankers.some(x => x.ready)} onChange={e => choose(e.target.value)}>{!d.rerank && <option value="">No results yet</option>}{d.rerankers.map(x => <option key={x.name} value={x.name} disabled={!x.ready}>{tail(x.name)}{x.ready ? '' : ' (not run in this source)'}</option>)}</select></label>{method !== 'bm25' && on.t && d.rerank !== m.rerank && <span className="soft">“Model rates them” always uses {tail(m.rerank)}.</span>}</div>
     <p className="note" role="note"><b>The live models are disabled on this page.</b> Clicking a box reads saved results from a file, made earlier on Colab. Nothing is installed, no model is called, and it costs nothing.</p>
     <div className="row" role="group" aria-label="How many passages the model gets"><span>Passages given to the model:</span>{TOP.map(k => <button key={k} aria-pressed={top === k} disabled={on.a} onClick={() => setN(k)}>First {k}</button>)}{on.a && <span className="soft">The saved answers used the first 10.</span>}</div>
-    {note && <p className="note" role="status">{note}{!d.sets.length || note.includes('Compare page') ? <> <a href="/compare#colab">Go there</a></> : null}</p>}
+    {note && <p className="note" role="status">{note}{!d.sets.length || note.includes('Compare page') ? <> <a href={link('/compare#colab')}>Go there</a></> : null}</p>}
     {modelsOn && (d.key !== keyOf(method, on) || (model.current && on.r && model.current !== d.rerank && d.rerankers.some(x => x.ready && x.name === model.current)) ? <div className="paper versus" role="status"><b>Loading…</b></div> : <div className="paper versus" role="status"><b className={now === was || !sure ? 'mid1' : now > was ? 'ok1' : 'bad1'}>{now === was ? 'No difference' : `${sure ? '' : 'Slightly '}${sure ? (now > was ? 'Better' : 'Worse') : now > was ? 'better' : 'worse'}${sure ? '' : ', but it could be luck'}`}</b>
       <span>In the first {top}: <b>{now}</b> instead of <b>{was}</b> with all boxes off ({change(now - was)}). It gained {won} and lost {lost}.</span>{top < 100 && <span>In the first 100: <b>{found}</b> instead of <b>{foundWas}</b> ({change(found - foundWas)}).{found > foundWas && now <= was ? ' It finds more, but too far down. A reranker can move those up.' : ''}</span>}</div>)}
     <div className="tree flow wideflow" tabIndex={0} aria-label={`Animated diagram of ${me}`}><svg viewBox="0 0 1400 660" role="group" onClick={e => { const id = (e.target as SVGElement).dataset?.id; if (id) setPick(id) }}>
@@ -225,7 +225,7 @@ export default function Boxes({ method }: { method: Method }) {
     <section><h2>Compare the mixes</h2><p>Every mix that is saved in this source. Click one to see it above. The verdict compares the first 10 with all boxes off.</p>
       <div className="scroll"><table><thead><tr><th>Mix</th><th>First 1</th><th>First 10</th><th>First 100</th><th>Won / lost</th><th>Verdict</th><th>Right answers</th><th>With every detail</th></tr></thead><tbody>{d.table.map(x => { const [, e, t, r] = x.key.split('|'); return <tr key={x.key} className={x.key === d.key ? 'here' : ''}><td><button className="link" onClick={() => { setNote(''); setPick(null); load({ e: e === '1', t: t === '1', r: r === '1', a: on.a && x.answers > 0 }, d.set) }}>{say(x.key)}</button></td><td>{x.first[1]}</td><td className={x.first[10] === best && d.table.length > 1 ? 'top' : ''}>{x.first[10]}</td><td>{x.first[100]}</td><td>{x.verdict ? `${x.won} / ${x.lost}` : ''}</td><td className={x.verdict === 'Better' ? 'top' : x.verdict === 'Worse' ? 'hit' : ''}>{x.verdict || 'All off'}</td><td>{x.judged ? `${x.right} of ${x.judged}` : 'not run'}</td><td>{x.every_of ? `${x.every} of ${x.every_of}` : ''}</td></tr> })}</tbody></table></div>
       <p className="soft">Of {total} questions. “Can’t tell” means it could be luck. “Right answers” checks only what the question asks for, in questions with a figure or a name to check. “With every detail” wants every figure and date of the grading point, which a finished report needs to pass it. With many mixes, the best one is partly luck too, so check it on new questions before you rely on it.</p>
-      {d.table.length === 1 && <p className="note">Only the mix without models is there so far. <a href="/compare#colab">Fill the boxes with Colab</a>. The results are saved, so each model runs only once.</p>}</section>
+      {d.table.length === 1 && <p className="note">Only the mix without models is there so far. <a href={link('/compare#colab')}>Fill the boxes with Colab</a>. The results are saved, so each model runs only once.</p>}</section>
     {d.sims && <Gap sims={d.sims} name={tail(m.embed)} />}
   </>
 }

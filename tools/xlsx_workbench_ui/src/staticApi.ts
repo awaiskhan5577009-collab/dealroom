@@ -19,7 +19,7 @@ function jsonResponse(data: unknown, status = 200): Response {
 
 async function loadStatic<T>(file: string): Promise<T> {
   if (cache.has(file)) return cache.get(file) as T
-  const r = await origFetch(`/static/${file}`)
+  const r = await origFetch(`${import.meta.env.BASE_URL}static/${file}`)
   if (!r.ok) throw new Error(`Static snapshot missing: ${file}`)
   const d = await r.json()
   cache.set(file, d)

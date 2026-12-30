@@ -712,12 +712,12 @@ export default function SearchDemo({ kind }: { kind: Kind }) {
   const [stages, setStages] = useState<Stages | null>(null)
   useEffect(() => {
     let live = true
-    fetch('/demo-thinking.json')
+    fetch(`${import.meta.env.BASE_URL}demo-thinking.json`)
       .then((r) => r.json())
       .then((d) => { if (live && d?.steps) setThinking(d) })
       .catch(() => {}) // not recorded yet
     if (kind === 'beam') {
-      fetch('/demo-beamsearch.json')
+      fetch(`${import.meta.env.BASE_URL}demo-beamsearch.json`)
         .then((r) => r.json())
         .then((d) => { if (live && d?.digest && d?.review) setStages(d) })
         .catch(() => {}) // not recorded yet

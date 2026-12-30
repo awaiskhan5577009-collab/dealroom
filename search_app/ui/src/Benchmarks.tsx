@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { api } from './api'
+import { api, link } from './api'
 
 type Score = { place: number | null }
 type Run = { id: string; system: string; model: string; embed: string; rerank: string; n: number; status: string; seconds: number; scores: Record<string, Score> }
@@ -46,17 +46,17 @@ export default function Benchmarks() {
         {has && <tr><td><b>Embedding</b>: find it</td><td>{finder.name}: {Math.round(finder.k[100])}% in the top 100</td><td><b className="hit">{gapE} questions</b> not found</td><td>That a question and a passage belong together, even with other words</td></tr>}
         {winner && <tr><td><b>Reranker</b>: move it up</td><td>{winner.name}: {Math.round(winner.k[10])}% in the top 10</td><td><b className="mid2t">About {gapR} questions</b> found, but below the top 10</td><td>Which of 100 similar passages really answers the question</td></tr>}</tbody></table></div>
       <h3>Do this first</h3>
-      <ol className="fly"><li><b>Run the winners together.</b> {has && winner ? `${finder.name.replace('BM25 + ', '')} finds more, then ${winner.name} sorts it.` : 'The best embedding finds more, then the best reranker sorts it.'} Use “Fill the grey boxes” on the <a href="/compare#colab">Compare page</a>.</li>
+      <ol className="fly"><li><b>Run the winners together.</b> {has && winner ? `${finder.name.replace('BM25 + ', '')} finds more, then ${winner.name} sorts it.` : 'The best embedding finds more, then the best reranker sorts it.'} Use “Fill the grey boxes” on the <a href={link('/compare#colab')}>Compare page</a>.</li>
         <li><b>Check 20 misses by hand.</b> The right passages were matched by a rule. If some “misses” are really correct, fine-tuning would teach the model a mistake.</li>
         <li><b>Then decide.</b> If the first 10 still miss many real answers, fine-tune the step with the larger gap.</li></ol></section>
 
     <section><h2>Embedding models: is the right passage in the top 100?</h2>
-      {has ? <><Bars rows={em} top={100} what="Right passage in the top 100" /><Numbers rows={em} top={100} unit="Minutes to read all" /><p className="soft">Verdicts compare the top 100 with BM25 alone. The known answers were matched by words, which favors BM25 a little.</p></> : <p className="note">No embedding results are loaded yet. Load <code>embedding_results.json</code> on the <a href="/compare#colab">Compare page</a>.</p>}</section>
+      {has ? <><Bars rows={em} top={100} what="Right passage in the top 100" /><Numbers rows={em} top={100} unit="Minutes to read all" /><p className="soft">Verdicts compare the top 100 with BM25 alone. The known answers were matched by words, which favors BM25 a little.</p></> : <p className="note">No embedding results are loaded yet. Load <code>embedding_results.json</code> on the <a href={link('/compare#colab')}>Compare page</a>.</p>}</section>
 
     <section><h2>Rerankers: is the right passage in the top 10?</h2>
       <Bars rows={rr} top={10} limit={found} what="Right passage in the top 10" /><Numbers rows={rr} top={10} unit="Seconds per question" />
       {winner && <p><b>{winner.name}</b> is the one to use: no other model is more than about a point better, and it is the fastest of the best.</p>}
-      {!real && <p className="note">These numbers were copied from your Colab screenshot. Load <code>reranker_results.json</code> on the <a href="/compare#colab">Compare page</a> to use the exact ones.</p>}</section>
+      {!real && <p className="note">These numbers were copied from your Colab screenshot. Load <code>reranker_results.json</code> on the <a href={link('/compare#colab')}>Compare page</a> to use the exact ones.</p>}</section>
 
     <section id="tuning"><h2>How is this fine-tuning different from the two in geha?</h2>
       <p>Same idea three times: show a model examples until it does one job better. The job, the examples and the model differ.</p>
