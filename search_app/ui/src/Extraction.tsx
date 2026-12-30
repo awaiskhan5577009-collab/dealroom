@@ -6,24 +6,17 @@ type Kind = { files: number; words: Record<'text' | 'table' | 'edge' | 'ins', nu
 type Data = { made: string; per_room: number; rooms: number; kinds: Record<'.docx' | '.pptx', Kind> }
 
 const NAME: Record<string, [string, string]> = { ours: ['This search app', 'search_app/build.py, used for all searches here'], older: ['Your older index', 'tools/bm25_docs.py'], library: ['python-docx / python-pptx', 'text and tables, in order'], simple: ['python-docx, paragraphs only', 'the usual short example from the web'], pandoc: ['pandoc', 'to Markdown'], markitdown: ['markitdown', 'Microsoft, to Markdown'] }
-const CONTEXT_LOST: { id: string; q: string; near: string; file: string; place: number | null }[] = [
-  { id: 'C-350', q: 'sweepstakes legal conclusion', near: 'legal', file: 'junior-jam-kaiju-legion-toy-drop-landing-page-and-entry-flow-capture.docx', place: null },
-  { id: 'C-436', q: 'controller-litigation legal conclusion', near: 'litigation, legal', file: 'post-signing-claims-and-regulatory-inquiry-matter-log-august-2024.xlsx', place: null },
-  { id: 'C-492', q: 'top talent consents absence', near: 'consents', file: 'special-committee-preliminary-halcyon-indication-review-may-31-2024.pptx', place: null },
-  { id: 'C-114', q: 'MBN FCC authorization requirement', near: 'requirement', file: 'meridian-broadcast-network-llc-amended-and-restated-limited-liability-.docx', place: null },
-  { id: 'C-469', q: 'updated reserve absence', near: 'reserve', file: 'post-signing-claims-and-regulatory-inquiry-matter-log-august-2024.xlsx', place: null },
-  { id: 'C-086', q: 'additional side economics', near: 'economics', file: 'meridian-special-committee-minutes-july-6-2024.docx', place: null },
-  { id: 'C-403', q: 'Washington tax legal conclusion', near: 'legal', file: 'streamone-fy2022-prepaid-subscription-and-gift-card-deferred-revenue-p.docx', place: null },
-  { id: 'C-384', q: 'transfer-pricing legal conclusion', near: 'transfer, pricing', file: 'palisade-networks-contingent-consideration-tax-memorandum.docx', place: null },
-  { id: 'C-165', q: 'UK worker-status legal conclusion', near: 'legal', file: 'priya-shah-digital-content-ops-freelance-services-agreement.docx', place: null },
-  { id: 'C-038', q: 'guild residuals debt-like total', near: 'residuals', file: 'debt-covenant-and-financing-obligation-support-june-30-2024.xlsx', place: 91 },
-  { id: 'C-402', q: 'Washington tax exposure', near: 'exposure', file: 'washington-sales-and-use-tax-returns-and-streaming-product-workpapers-.docx', place: 51 },
-  { id: 'C-439', q: 'stockholder-claims legal conclusion', near: 'conclusion', file: 'coverage-summary-transaction-stockholder-claims-and-d-o-tail-program.docx', place: 8 },
-  { id: 'C-242', q: 'Culver City excavation restriction', near: 'excavation', file: 'alta-nsps-land-title-survey-5555-melrose-studios-2024-update.docx', place: 7 },
-  { id: 'C-154', q: 'StreamOne international license amendment absence', near: 'international', file: 'meridian-group-intercompany-agreements-register-as-of-august-22-2024.xlsx', place: 7 },
-  { id: 'C-010', q: 'StreamOne dedicated corporate costs', near: 'costs', file: 'fy2023-corporate-technology-cost-center-allocation-memorandum-streamon.docx', place: 6 },
-  { id: 'C-338', q: 'ACMA foreign government representation', near: 'representation', file: 'hrv-international-regulatory-inquiry-assessment-letter-foreign-ownersh.docx', place: 3 },
-  { id: 'C-431', q: 'antitrust insurance legal conclusion', near: 'legal', file: 'coverage-analysis-local-broadcast-advertising-antitrust-mdl-2024-d-o-e.docx', place: 2 },
+const CONTEXT_LOST: { id: string; q: string; near: string; file: string; bm25: string; merged: string }[] = [
+  { id: 'C-350', q: 'sweepstakes legal conclusion', near: 'legal', file: 'junior-jam-kaiju-legion-toy-drop-landing-page-and-entry-flow-capture.docx', bm25: 'Missed (>100)', merged: 'Missed (>100)' },
+  { id: 'C-436', q: 'controller-litigation legal conclusion', near: 'litigation, legal', file: 'post-signing-claims-and-regulatory-inquiry-matter-log-august-2024.xlsx', bm25: 'Missed (>100)', merged: 'Missed (>100)' },
+  { id: 'C-492', q: 'top talent consents absence', near: 'consents', file: 'special-committee-preliminary-halcyon-indication-review-may-31-2024.pptx', bm25: 'Missed (>100)', merged: 'Missed (>100)' },
+  { id: 'C-114', q: 'MBN FCC authorization requirement', near: 'requirement', file: 'meridian-broadcast-network-llc-amended-and-restated-limited-liability-.docx', bm25: 'Missed (>100)', merged: 'Missed (>100)' },
+  { id: 'C-469', q: 'updated reserve absence', near: 'reserve', file: 'post-signing-claims-and-regulatory-inquiry-matter-log-august-2024.xlsx', bm25: 'Missed (>100)', merged: 'Missed (>100)' },
+  { id: 'C-086', q: 'additional side economics', near: 'economics', file: 'meridian-special-committee-minutes-july-6-2024.docx', bm25: 'Missed (>100)', merged: 'Missed (>100)' },
+  { id: 'C-403', q: 'Washington tax legal conclusion', near: 'legal', file: 'streamone-fy2022-prepaid-subscription-and-gift-card-deferred-revenue-p.docx', bm25: 'Missed (>100)', merged: 'Missed (>100)' },
+  { id: 'C-384', q: 'transfer-pricing legal conclusion', near: 'transfer, pricing', file: 'palisade-networks-contingent-consideration-tax-memorandum.docx', bm25: 'Missed (>100)', merged: 'Missed (>100)' },
+  { id: 'C-165', q: 'UK worker-status legal conclusion', near: 'legal', file: 'priya-shah-digital-content-ops-freelance-services-agreement.docx', bm25: 'Missed (>100)', merged: 'Missed (>100)' },
+  { id: 'C-038', q: 'guild residuals debt-like total', near: 'residuals', file: 'debt-covenant-and-financing-obligation-support-june-30-2024.xlsx', bm25: '#91 (found)', merged: 'Missed (>100)' },
 ]
 const num = (x: number) => x.toLocaleString('en-US'), pc = (x: number | null) => (x === null ? 'none here' : x === 1 ? '100%' : x > .9995 ? 'over 99.9%' : `${(100 * x).toFixed(1)}%`), tone = (x: number | null) => (x === null ? 'soft' : x >= .999 ? 'top' : x < .9 ? 'hit' : '')
 
@@ -52,11 +45,11 @@ export default function Extraction() {
         <li><b>PowerPoint (<code>.pptx</code>):</b> reads <code>ppt/slides/*.xml</code> and <code>ppt/notesSlides/*.xml</code>, skipping slide master/layout boilerplate.</li>
         <li><b>Chunk size (<code>SIZE = 1,200</code> chars):</b> ~250–300 tokens per passage (not 2k) — whole paragraphs and table rows are packed together until the next line would exceed 1,200 chars.</li>
         <li><b>Long paragraphs (&gt; 1,800 chars):</b> only split mid-paragraph at a space near 1,200 chars if a single paragraph exceeds <code>SIZE × 1.5</code>.</li>
-        <li><b>No chunk overlap → “Context lost”:</b> because chunks don’t overlap, a query word can sit in a neighboring chunk while the answer sits in the next — the exact same <b>“Context lost”</b> bucket shown on <a href="/bm25-models">BM25 + models</a> (9 missed in top 100, 17 total affected).</li>
+        <li><b>No chunk overlap → “Context lost”:</b> because chunks don’t overlap, a query word can sit in a neighboring chunk while the answer sits in the next — the exact same <b>“Context lost”</b> bucket shown on <a href="/bm25-models">BM25 + models</a> (<b>9</b> with BM25 only, <b>10</b> when Vector DB is turned on and <code>C-038</code> drops past #100).</li>
       </ul>
-      <details className="why" open><summary>Tasks &amp; documents with “Context lost” (9 missed in top 100 · 17 total)</summary>
-        <div className="scroll"><table><thead><tr><th>Task</th><th>Question</th><th>Word in neighbor chunk</th><th>Document</th><th>BM25 rank</th></tr></thead>
-          <tbody>{CONTEXT_LOST.map(r => <tr key={r.id}><td><code>{r.id}</code></td><td>{r.q}</td><td><code>{r.near}</code></td><td><small>{r.file}</small></td><td className={r.place === null ? 'hit' : ''}>{r.place === null ? 'Missed (>100)' : `#${r.place}`}</td></tr>)}</tbody>
+      <details className="why" open><summary>Tasks &amp; documents in “Context lost” (9 with BM25 only · 10 with BM25 + Vector DB)</summary>
+        <div className="scroll"><table><thead><tr><th>Task</th><th>Question</th><th>Word in neighbor chunk</th><th>Document</th><th>BM25 only</th><th>BM25 + Vector DB</th></tr></thead>
+          <tbody>{CONTEXT_LOST.map(r => <tr key={r.id}><td><code>{r.id}</code></td><td>{r.q}</td><td><code>{r.near}</code></td><td><small>{r.file}</small></td><td className={r.bm25.startsWith('Missed') ? 'hit' : ''}>{r.bm25}</td><td className="hit">{r.merged}</td></tr>)}</tbody>
         </table></div>
       </details>
     </section>
