@@ -1,4 +1,4 @@
-mv """Starts one Claude without a window (claude -p), follows it line by line, and stops it at its dollar limit.
+"""Starts one Claude without a window (claude -p), follows it line by line, and stops it at its dollar limit.
 It gets the room's tools and nothing else: no terminal, no files, no web, no other MCP servers, no CLAUDE.md, no hooks."""
 import json, os, shutil, signal, subprocess, tempfile, threading, time
 from pathlib import Path

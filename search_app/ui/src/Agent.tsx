@@ -15,7 +15,7 @@ type Q = { id: string; title: string; full: string; known: string }
 const KIND: Record<string, string> = { search: 'text', find_exact: 'text', read: 'read', word_tables: 'read', room_map: 'text', folder_files: 'text', search_sheets: 'excel', list_sheets: 'excel', read_range: 'excel', query_sql: 'excel', formula_audit: 'excel', save_finding: 'save' }
 const KINDS: [string, string][] = [['text', 'Search text'], ['excel', 'Excel'], ['read', 'Read'], ['save', 'Save a finding'], ['say', 'Claude’s own words']]
 const SAYS: Record<string, string> = { working: 'Working', done: 'Done', limit: 'Money used up', failed: 'Failed', stopped: 'Stopped', running: 'Running', 'broken off': 'Broken off' }
-const usd = (n: number) => n > 0 && n < .01 ? '< $0.01' : `$${n.toFixed(2)}`, num = (n: number) => n.toLocaleString('en-US')
+const usd = (n: number) => { const v = Number(n ?? 0); return v > 0 && v < .01 ? '< $0.01' : `$${v.toFixed(2)}` }, num = (n: number) => (n ?? 0).toLocaleString('en-US')
 const time = (s: number) => s < 60 ? `${s < 10 ? s.toFixed(1) : Math.round(s)} s` : `${Math.floor(s / 60)} min ${Math.round(s % 60)} s`
 const kindOf = (s: Step) => s.kind === 'say' ? 'say' : KIND[s.tool!] ?? 'text'
 const short = (a?: Record<string, unknown>) => Object.entries(a ?? {}).map(([k, v]) => `${k}: ${typeof v === 'string' ? v : JSON.stringify(v)}`).join(' · ')
