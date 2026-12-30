@@ -40,14 +40,40 @@ export default function Sheets() {
   const answer = (r: Ready) => { const x = r.query!; setAsked(r); top.current?.scrollIntoView({ block: 'start' }); act('Running the query…', async () => {
     if (opened.current !== x.book) { const l = (await run<{ sheets: Sheet[] }>('list_sheets', { workbook: x.book })).out.sheets; opened.current = x.book; setBook(x.book); setList(l); setAudit(null); setRange(null) }
     setSheet(x.sheet); setSql(x.sql); setCode(`rows = sheets[${JSON.stringify(x.sheet)}]\nresult = rows[:3]`); setResult(null); setTable((await run<{ columns: string[]; rows: Record<string, unknown>[]; row_count: number }>('query_sql', { workbook: x.book, sql: x.sql })).out); await read(x.book, x.sheet, 1) }) }
+  const readyById = new Map(ready0.map(r => [r.id, r]))
+  const pickQuestion = (id: string) => {
+    const x = qs.find(y => y.id === id)
+    setQid(id)
+    if (!x) { setAsked(null); return }
+    setQ(x.title)
+    const r = readyById.get(id)
+    if (r?.query) {
+      setStage('S1')
+      answer(r)
+    } else {
+      setAsked(null)
+      setStage('S5')
+      search(x.title, x.id)
+    }
+  }
   const made = ready0.filter(r => r.query), xl = ready0.filter(r => r.excel), rowsQ = ready0.filter(r => (show === 'sql' ? r.query : show === 'none' ? !r.query : true) && `${r.id} ${r.title} ${r.full} ${r.query?.book ?? ''}`.toLowerCase().includes(word.toLowerCase())), near = made.filter(r => r.query!.place?.full && r.query!.place.full <= 5).length
-  const known = books.some(b => b.name === book), now = list.find(s => s.name === sheet), ready = known && opened.current === book && list.length > 0, cols = range ? [...new Set(range.rows.flatMap(r => Object.keys(r.cells).map(c => c.replace(/\d+/g, ''))))].sort((a, b) => a.length - b.length || a.localeCompare(b)) : [], question = qs.find(x => x.id === qid)
+  const known = books.some(b => b.name === book), now = list.find(s => s.name === sheet), ready = known && opened.current === book && list.length > 0, cols = range ? [...new Set(range.rows.flatMap(r => Object.keys(r.cells).map(c => c.replace(/\d+/g, ''))))].sort((a, b) => a.length - b.length || a.localeCompare(b)) : [], question = qs.find(x => x.id === qid), activeReady = qid ? readyById.get(qid) : undefined
   return <>
-    <fieldset className="stages"><legend>Which tool?</legend>{STAGES.map(([k, n, w]) => <label key={k} className={stage === k ? 'on' : ''}><input type="radio" name="stage" value={k} checked={stage === k} onChange={() => { setStage(k); setErr('') }} /><span><b>{k} {n}</b><small>{w}</small></span></label>)}</fieldset>
+    <fieldset className="stages"><legend>Which tool?</legend>{STAGES.map(([k, n, w]) => {
+      const routed = activeReady?.query ? k === 'S1' : question ? (k === 'S5' && (!activeReady || activeReady.excel)) : false
+      return <label key={k} className={stage === k ? 'on' : ''}><input type="radio" name="stage" value={k} checked={stage === k} onChange={() => { setStage(k); setErr('') }} /><span><b>{k} {n}</b>{routed && <small style={{ color: 'var(--teal)', fontWeight: 700, display: 'block' }}>Answered this query</small>}<small>{w}</small></span></label>
+    })}</fieldset>
+
+    <section>
+      <div className="pick3"><label>Question with a known answer <select value={qid} onChange={e => pickQuestion(e.target.value)}><option value="">None, just search</option>{qs.map(x => {
+        const r = readyById.get(x.id)
+        const tag = r?.query ? '[S1 SQL] ' : r?.excel ? '[S5 Sheet] ' : ''
+        return <option key={x.id} value={x.id}>{tag}{x.title}</option>
+      })}</select></label></div>
+      {question && <p>{question.full}<br /><small>Known answer: {question.known}</small></p>}
+    </section>
 
     {stage === 'S5' ? <section>
-      <div className="pick3"><label>Question with a known answer <select value={qid} onChange={e => { const x = qs.find(y => y.id === e.target.value); setQid(e.target.value); if (x) { setQ(x.title); search(x.title, x.id) } }}><option value="">None, just search</option>{qs.map(x => <option key={x.id} value={x.id}>{x.title}</option>)}</select></label></div>
-      {question && <p>{question.full}<br /><small>Known answer: {question.known}</small></p>}
       <form onSubmit={e => { e.preventDefault(); if (q.trim()) search(q, qid) }}><label className="wide">Search the sheets<input type="text" value={q} onChange={e => setQ(e.target.value)} /></label><button className="solid" disabled={!!busy || !q.trim()}>Search</button></form></section>
       : <section><form onSubmit={e => { e.preventDefault(); if (known) open(book) }}><label className="wide">Workbook<input type="text" list="books" value={book} onChange={e => setBook(e.target.value)} placeholder="Type a part of the name, or find one with S5" /></label><datalist id="books">{books.map(b => <option key={b.name} value={b.name}>{b.folder}</option>)}</datalist><button className="solid" disabled={!!busy || !known}>Open</button></form>
         {ready && stage !== 'S3' && <div className="pick3"><label>Sheet <select value={sheet} onChange={e => { const s = list.find(x => x.name === e.target.value)!; pick(s); act('Reading…', () => read(book, s.name, 1)) }}>{list.map(s => <option key={s.name} value={s.name}>{s.name} ({s.rows} rows)</option>)}</select></label></div>}
