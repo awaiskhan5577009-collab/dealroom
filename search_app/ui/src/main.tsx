@@ -7,6 +7,7 @@ import Benchmarks from './Benchmarks'
 import Bm25 from './Bm25'
 import Boxes from './Boxes'
 import Compare from './Compare'
+import CragHyde from './CragHyde'
 import Excel from './Excel'
 import Extraction from './Extraction'
 import Failures from './Failures'
@@ -28,6 +29,7 @@ const PAGES: Record<string, { link: string; title: string; about: ReactNode; pag
   '/questions': { link: 'All questions', title: 'All questions: hops, solved or not, and the rewrite', about: <>Like the issue list of the <b>corporate-ma</b> app, for the 370 questions on <b>media-recap</b>.</>, page: <Questions /> },
   '/try': { link: 'Test a query', title: 'Test a query', about: <>Add words to a question and see at which place the right passage lands. Real BM25 on the 186,769 passages of <b>media-recap</b>.</>, page: <Tryout /> },
   '/bm25-models': { link: 'BM25 + models', title: 'BM25 with model boxes', about: <>Switch the embedding, the reranker and the answering model on or off, and see which questions move. All model results are saved, so nothing is run again.</>, page: <Boxes method="bm25" /> },
+  '/crag': { link: 'BM25 + CRAG + HyDE', title: 'BM25 + CRAG + HyDE (“Other words” fixes)', about: <>Detect low-confidence BM25 retrieval at runtime, trigger <b>CRAG query rewrite</b> and <b>HyDE expansion</b>, and abstain to ask the user to reformulate when nothing matches.</>, page: <CragHyde /> },
   '/beam-models': { link: 'Beam search + models', title: 'Beam search with model boxes', about: <>Switch each model box on or off and see which questions move. All model results are saved, so nothing is run again.</>, page: <Boxes method="beam" /> },
   '/mcts-models': { link: 'MCTS + models', title: 'MCTS with model boxes', about: <>Switch each model box on or off and see which questions move. All model results are saved, so nothing is run again.</>, page: <Boxes method="mcts" /> },
   '/xlsx': { link: 'Excel search', title: 'Excel search', about: <>The 5 Excel tools (<b>S5, S2, S1, S4, S3</b>) on the 5 Excel issues from <b>corporate-ma/task.json</b>. Stepping through the dropdown automatically switches the active tool radio button.</>, page: <Sheets /> },
