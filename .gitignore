@@ -27,3 +27,10 @@ __pycache__/
 # Session transcripts contain live API keys (OpenRouter, Nous)
 transcripts/
 node_modules
+
+# Local worktrees, scratch backups, and large Colab upload archives
+.worktrees/
+_to_delete/
+search_app/colab/*.json.gz
+search_app/colab/*.zip
+
