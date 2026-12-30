@@ -121,6 +121,20 @@ export default function Boxes({ method }: { method: Method }) {
       {method !== 'bm25' && r0.place !== null && !r0.trail?.length && <p className="soft">The path to this passage isn’t saved: it was marked as right after the search was made.</p>}
       {!!r0.trail?.length && <ol className="trail">{r0.trail.map((t, i) => <li key={i}>{i > 0 && <p className="soft">Followed the clue <b>“{r0.clues![i - 1]}”</b> to:</p>}<b>{t.file}</b>{i === r0.trail!.length - 1 && <> <span className={'chip ' + (r0.place !== null ? 'top' : 'out')}>{r0.place !== null ? 'Holds the answer' : 'Holds the answer, never opened'}</span></>}<br />{t.text}…</li>)}</ol>}{r0.place === null || r0.place > 10 ? <Helps key={r0.id} id={r0.id} /> : null}</div>}
 
+    {method === 'bm25' && (() => {
+      const crowdedRows = d.rows.filter(r => r.place === null && r.cause === 'crowded')
+      return <section><h2>What causes “Crowded out”? ({crowdedRows.length})</h2>
+        <p>The right passage <b>contains every single query word</b> (so it is neither a vocabulary mismatch nor a chunk-boundary split), but <b>more than 100 other passages scored higher in BM25</b> and pushed it out of the top 100 before the reranker ever sees it.</p>
+        <ul className="fly">
+          <li><b>High-frequency / generic terms</b> (e.g. <code>notice</code>, <code>covenant</code>, <code>reserve</code>, <code>royalty</code>) repeat across summaries, tables of contents, emails, and boilerplate in the 2,600 files.</li>
+          <li><b>BM25 TF + length bias</b> scores shorter or repetitive passages (or title matches) higher than the denser answer passage — which is why <b>Hill climber</b> tunes <code>cap</code> (passages per file), <code>b</code> (length penalty), and <code>title</code> weight.</li>
+        </ul>
+        {crowdedRows.length > 0 && <div className="scroll"><table><thead><tr><th>Task</th><th>Search query</th><th>Full question</th><th>Known answer</th></tr></thead>
+          <tbody>{crowdedRows.map(r => <tr key={r.id}><td><code>{r.id}</code></td><td><button className="link" onClick={() => setPick(r.id)}>{r.question}</button></td><td>{r.full}</td><td><small>{r.answer}</small></td></tr>)}</tbody>
+        </table></div>}
+      </section>
+    })()}
+
     <section><h2>Compare the mixes</h2><p>Every mix that is saved in this source. Click one to see it above. The verdict compares the first 10 with all boxes off.</p>
       <div className="scroll"><table><thead><tr><th>Mix</th><th>First 1</th><th>First 10</th><th>First 100</th><th>Won / lost</th><th>Verdict</th><th>Right answers</th><th>With every detail</th></tr></thead><tbody>{d.table.map(x => { const [, e, t, r] = x.key.split('|'); return <tr key={x.key} className={x.key === d.key ? 'here' : ''}><td><button className="link" onClick={() => { setNote(''); setPick(null); load({ e: e === '1', t: t === '1', r: r === '1', a: on.a && x.answers > 0 }, d.set) }}>{say(x.key)}</button></td><td>{x.first[1]}</td><td className={x.first[10] === best && d.table.length > 1 ? 'top' : ''}>{x.first[10]}</td><td>{x.first[100]}</td><td>{x.verdict ? `${x.won} / ${x.lost}` : ''}</td><td className={x.verdict === 'Better' ? 'top' : x.verdict === 'Worse' ? 'hit' : ''}>{x.verdict || 'All off'}</td><td>{x.judged ? `${x.right} of ${x.judged}` : 'not run'}</td><td>{x.every_of ? `${x.every} of ${x.every_of}` : ''}</td></tr> })}</tbody></table></div>
       <p className="soft">Of {total} questions. “Can’t tell” means it could be luck. “Right answers” checks only what the question asks for, in questions with a figure or a name to check. “With every detail” wants every figure and date of the grading point, which a finished report needs to pass it. With many mixes, the best one is partly luck too, so check it on new questions before you rely on it.</p>
