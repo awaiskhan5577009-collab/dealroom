@@ -29,12 +29,64 @@ export const points = (x: number, d = 1) => `${x < 0 ? '−' : '+'}${Math.abs(10
 export const roomName = (s: string) => { const t = s.replace(/-/g, ' ').replace(/\bpe\b/, 'PE'); return t[0].toUpperCase() + t.slice(1) }
 export const num = (n: number) => n.toLocaleString('en-US')
 
+let staticMode = false
+let staticActiveId = ''
+const staticCache = new Map<string, unknown>()
+
+async function staticJson<T>(file: string): Promise<T> {
+  if (staticCache.has(file)) return staticCache.get(file) as T
+  const r = await fetch(`/static/${file}`)
+  if (!r.ok) throw new Error(`Static snapshot missing: ${file}`)
+  const data = await r.json()
+  staticCache.set(file, data)
+  return data as T
+}
+
+async function staticCall<T>(path: string, body?: unknown): Promise<T> {
+  const [route, query = ''] = path.split('?')
+  if (route === '/api/info') return staticJson<T>('info.json')
+  if (route === '/api/runs') return staticJson<T>('runs.json')
+  if (route === '/api/run') {
+    const runs = await staticJson<Past[]>('runs.json')
+    const id = staticActiveId || runs[0]?.id || ''
+    if (!id) return { id: '', steps: [], since: 0, state: 'none', test: null, busy: '', problem: '' } as unknown as T
+    const run = await staticJson<Run>(`run_${id}.json`)
+    const params = new URLSearchParams(query)
+    const reqId = params.get('id') || ''
+    const since = reqId === run.id ? Number(params.get('since') || '0') : 0
+    return { ...run, steps: run.steps.slice(since), since, busy: '', problem: '' } as unknown as T
+  }
+  if (route === '/api/open') {
+    const id = (body as { id?: string } | undefined)?.id || ''
+    if (!id) throw new Error('That run is not there.')
+    await staticJson<Run>(`run_${id}.json`)
+    staticActiveId = id
+    return { ok: true } as unknown as T
+  }
+  throw new Error('Static demo mode — live climbing and testing require the local server: python3 climber/server.py')
+}
+
 export async function call<T>(path: string, body?: unknown): Promise<T> {
+  if (staticMode) return staticCall<T>(path, body)
   let r: Response
   try { r = await fetch(path, body === undefined ? undefined : { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }) }
-  catch { throw new Error('The server doesn’t answer. Start it again: python3 climber/server.py') }
+  catch {
+    staticMode = true
+    return staticCall<T>(path, body)
+  }
+  const ct = r.headers.get('content-type') || ''
+  if (!ct.includes('application/json')) {
+    staticMode = true
+    return staticCall<T>(path, body)
+  }
   const x = await r.json().catch(() => ({}))
-  if (!r.ok) throw new Error(x.error || `Error ${r.status}`)
+  if (!r.ok) {
+    if (r.status === 404 || r.status === 405) {
+      staticMode = true
+      return staticCall<T>(path, body)
+    }
+    throw new Error(x.error || `Error ${r.status}`)
+  }
   return x
 }
 
