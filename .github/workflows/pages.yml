@@ -1,0 +1,46 @@
+# Publishes the demo sites on GitHub Pages: https://dougc333.github.io/dealroom/
+# A repo has one Pages site and each publish replaces all of it, so every site is built every time.
+name: GitHub Pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - "climber/ui/**"
+      - "search_app/ui/**"
+      - "tools/tasks_ui/**"
+      - "tools/xlsx_workbench_ui/**"
+      - ".github/pages/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            .github/pages
+            climber/ui
+            search_app/ui
+            tools/tasks_ui
+            tools/xlsx_workbench_ui
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: bash .github/pages/build.sh _site
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5
