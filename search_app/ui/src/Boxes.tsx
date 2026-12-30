@@ -122,17 +122,43 @@ export default function Boxes({ method }: { method: Method }) {
       {!!r0.trail?.length && <ol className="trail">{r0.trail.map((t, i) => <li key={i}>{i > 0 && <p className="soft">Followed the clue <b>“{r0.clues![i - 1]}”</b> to:</p>}<b>{t.file}</b>{i === r0.trail!.length - 1 && <> <span className={'chip ' + (r0.place !== null ? 'top' : 'out')}>{r0.place !== null ? 'Holds the answer' : 'Holds the answer, never opened'}</span></>}<br />{t.text}…</li>)}</ol>}{r0.place === null || r0.place > 10 ? <Helps key={r0.id} id={r0.id} /> : null}</div>}
 
     {method === 'bm25' && (() => {
+      const otherRows = d.rows.filter(r => r.place === null && r.cause === 'wording')
+      const contextRows = d.rows.filter(r => r.place === null && r.cause === 'context')
       const crowdedRows = d.rows.filter(r => r.place === null && r.cause === 'crowded')
-      return <section><h2>What causes “Crowded out”? ({crowdedRows.length})</h2>
-        <p>The right passage <b>contains every single query word</b> (so it is neither a vocabulary mismatch nor a chunk-boundary split), but <b>more than 100 other passages scored higher in BM25</b> and pushed it out of the top 100 before the reranker ever sees it.</p>
-        <ul className="fly">
-          <li><b>High-frequency / generic terms</b> (e.g. <code>notice</code>, <code>covenant</code>, <code>reserve</code>, <code>royalty</code>) repeat across summaries, tables of contents, emails, and boilerplate in the 2,600 files.</li>
-          <li><b>BM25 TF + length bias</b> scores shorter or repetitive passages (or title matches) higher than the denser answer passage — which is why <b>Hill climber</b> tunes <code>cap</code> (passages per file), <code>b</code> (length penalty), and <code>title</code> weight.</li>
-        </ul>
-        {crowdedRows.length > 0 && <div className="scroll"><table><thead><tr><th>Task</th><th>Search query</th><th>Full question</th><th>Known answer</th></tr></thead>
-          <tbody>{crowdedRows.map(r => <tr key={r.id}><td><code>{r.id}</code></td><td><button className="link" onClick={() => setPick(r.id)}>{r.question}</button></td><td>{r.full}</td><td><small>{r.answer}</small></td></tr>)}</tbody>
-        </table></div>}
-      </section>
+      return <>
+        <section><h2>What causes “Other words”? ({otherRows.length})</h2>
+          <p>The right passage <b>uses different wording or synonyms</b> than the search query — one or more query words never appear in the passage at all, so exact-word BM25 cannot match it. {on.e ? <>With <b>Embedding + Vector DB</b> on, semantic search rescued the synonym matches it could recognize, leaving <b>{otherRows.length}</b> still outside the top 100.</> : <>Turning <b>Embedding + Vector DB</b> on matches by meaning instead of exact words and cuts this group from <b>44</b> down to <b>35</b>.</>}</p>
+          <ul className="fly">
+            <li><b>Vocabulary gap:</b> legal and financial terms often appear as synonyms or abbreviations (e.g. <i>“landlord approval”</i> vs. <i>“lessor consent”</i>, or a conclusion inferred from facts rather than stated verbatim).</li>
+            <li><b>Why Vector DB helps partially:</b> dense embeddings bridge common synonyms, but domain-specific legal phrasing or implicit conclusions still need query rewrites or multi-hop search.</li>
+          </ul>
+          {otherRows.length > 0 && <div className="scroll long"><table><thead><tr><th>Task</th><th>Search query</th><th>Missing words</th><th>Full question</th><th>Known answer</th></tr></thead>
+            <tbody>{otherRows.map(r => <tr key={r.id}><td><code>{r.id}</code></td><td><button className="link" onClick={() => setPick(r.id)}>{r.question}</button></td><td><code>{(r.missing ?? []).join(', ')}</code></td><td>{r.full}</td><td><small>{r.answer}</small></td></tr>)}</tbody>
+          </table></div>}
+        </section>
+
+        <section><h2>What causes “Context lost”? ({contextRows.length})</h2>
+          <p>Every word of the query is in the right document, but <b>cutting the file into ~1,200-char passages with no overlap</b> split a query word into a neighboring chunk while the answer landed in the next chunk. {on.e ? <>With <b>Embedding + Vector DB</b> on, merging the two ranked lists pushes <code>C-038</code> past #100, bringing this group from <b>9</b> to <b>{contextRows.length}</b>.</> : <>With <b>BM25 only</b>, <b>{contextRows.length}</b> questions are missed this way (and turning <b>Embedding + Vector DB</b> on adds <code>C-038</code>, making <b>10</b>).</>}</p>
+          <ul className="fly">
+            <li><b>Zero-overlap chunking (<code>SIZE = 1,200</code> chars):</b> headings, defined terms, or section context at the top of a section stay in chunk <i>N</i> while the actual number or clause sits in chunk <i>N+1</i>.</li>
+            <li><b>How to fix it:</b> add chunk overlap, prepend section/document headers to every chunk (contextual embedding), or expand to neighboring passages.</li>
+          </ul>
+          {contextRows.length > 0 && <div className="scroll"><table><thead><tr><th>Task</th><th>Search query</th><th>Word in neighbor chunk</th><th>Full question</th><th>Known answer</th></tr></thead>
+            <tbody>{contextRows.map(r => <tr key={r.id}><td><code>{r.id}</code></td><td><button className="link" onClick={() => setPick(r.id)}>{r.question}</button></td><td><code>{(r.near ?? []).join(', ')}</code></td><td>{r.full}</td><td><small>{r.answer}</small></td></tr>)}</tbody>
+          </table></div>}
+        </section>
+
+        <section><h2>What causes “Crowded out”? ({crowdedRows.length})</h2>
+          <p>The right passage <b>contains every single query word</b> (so it is neither a vocabulary mismatch nor a chunk-boundary split), but <b>more than 100 other passages scored higher</b> and pushed it out of the top 100 before the reranker ever sees it. {on.e ? <>With <b>Embedding + Vector DB</b> on, semantic search rescued 3 of the 4 into the top 100, leaving only <b>{crowdedRows.length}</b>.</> : <>Turning <b>Embedding + Vector DB</b> on rescues 3 of these 4 into the top 100 (down to <b>1</b>).</>}</p>
+          <ul className="fly">
+            <li><b>High-frequency / generic terms</b> (e.g. <code>notice</code>, <code>covenant</code>, <code>reserve</code>, <code>royalty</code>) repeat across summaries, tables of contents, emails, and boilerplate in the 2,600 files.</li>
+            <li><b>BM25 TF + length bias</b> scores shorter or repetitive passages (or title matches) higher than the denser answer passage — which is why <b>Hill climber</b> tunes <code>cap</code> (passages per file), <code>b</code> (length penalty), and <code>title</code> weight.</li>
+          </ul>
+          {crowdedRows.length > 0 && <div className="scroll"><table><thead><tr><th>Task</th><th>Search query</th><th>Full question</th><th>Known answer</th></tr></thead>
+            <tbody>{crowdedRows.map(r => <tr key={r.id}><td><code>{r.id}</code></td><td><button className="link" onClick={() => setPick(r.id)}>{r.question}</button></td><td>{r.full}</td><td><small>{r.answer}</small></td></tr>)}</tbody>
+          </table></div>}
+        </section>
+      </>
     })()}
 
     <section><h2>Compare the mixes</h2><p>Every mix that is saved in this source. Click one to see it above. The verdict compares the first 10 with all boxes off.</p>
